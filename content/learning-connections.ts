@@ -48,6 +48,11 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     revisit: { lessonId: 'lesson.uruk.first-city', prompt: 'Which problems change when a settlement becomes a city?' },
     reasoningSkill: 'Connect material evidence to daily life and weigh consequences.',
   },
+  'lesson.animals.domestication-and-pastoralism': {
+    retrieve: { lessonId: 'lesson.farming.settlements', prompt: 'How did a few sheep and goats fit into life at Boncuklu?' },
+    extend: 'Follow animals from hunted prey to managed herds, and see why moving with them became a way of life of its own.',
+    reasoningSkill: 'Compare two evidence patterns, hunted and herded bones, to infer people’s choices.',
+  },
   'lesson.uruk.first-city': {
     retrieve: { lessonId: 'lesson.farming.settlements', prompt: 'What opportunities and difficulties came with living close together?' },
     extend: 'Examine how food, work, and records connected people in a much larger city.',
@@ -83,13 +88,13 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     reasoningSkill: 'Distinguish evidence of local production from evidence that an object moved between communities.',
   },
   'lesson.mesopotamia.akkadian-empire': {
-    retrieve: { lessonId: 'lesson.nubia.kerma-and-nile-world', prompt: 'Why does an object from another kingdom not, by itself, prove political rule?' },
-    extend: 'Compare a ruler’s victories and image with traces of administration and royal ties at two northern cities.',
+    retrieve: { lessonId: 'lesson.nubia.kerma-and-nile-world', prompt: 'In Nubia, the kingdom of Kerma traded with Egypt without being ruled by it. What do you think one kingdom has to do to rule another?' },
+    extend: 'Follow Akkad’s kings from their boasts to two northern cities, Leilan and Urkesh, to see what it took to stay in charge after a victory.',
     reasoningSkill: 'Test a royal claim against place-specific evidence and qualify what kind of political connection it supports.',
   },
   'lesson.mesopotamia.law-and-kingship': {
-    retrieve: { lessonId: 'lesson.mesopotamia.akkadian-empire', prompt: 'What did a ruler need to do to bring several cities under one authority?' },
-    extend: 'Move from winning power to governing it: follow how fields, water, debts and property were handled across a growing kingdom.',
+    retrieve: { lessonId: 'lesson.mesopotamia.akkadian-empire', prompt: 'The kings of Akkad won many cities. What did they need so that those cities kept doing what they said?' },
+    extend: 'Follow Hammurabi from a small kingdom to a large one, then see how he ran it in writing: letters to his officials and laws carved in stone.',
     reasoningSkill: 'Explain a political change, then connect a legal case to the practical problem and responsibility it addresses.',
   },
 };

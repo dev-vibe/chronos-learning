@@ -77,6 +77,17 @@ Do not create a progress-bearing “Connections” or “Follow the idea forward
 
 Use multiple choice, ordering, matching, image hotspots, comparison, concise explanation, or source interpretation. Explanations use write → “Compare your thinking” → clearly labeled authored example/explanation → optional revision. Do not reveal feedback automatically at a character threshold or present an example as personalized evaluation. Preserve drafts and progress. Optional authored hints point to evidence; choices may have specific explanatory feedback. Sincere attempts are sufficient; completion does not certify mastery. No lives, countdowns, grades, loud failure states, or perfect-score completion gate.
 
+### Guess before reading
+
+A lesson may open with one ungraded question the learner answers before the rest of the lesson appears ([Stage 9](../content/lesson-creation-runbook.md#guess-before-reading)). It uses the same fixed prompt surface as the checks, with no extra label or slogan around it:
+
+- **Box.** The question in the prompt's serif, a short text box (two lines, resizable) whose placeholder is the optional sentence starter, and a plain secondary **Save my guess** button. A guess needs a few words, under the same sincere-attempt rule as written answers; a too-short guess gets a calm “Write a few words, then save your guess.” No right or wrong, no score, no feedback beyond **Saved**.
+- **Locked.** Until a guess is saved, nothing after it is on the page: no later sections, checks or completion panel. Below the box sits a quiet dashed panel, **Answer to keep reading**, in muted text. Jumping to a hidden section (journey drawer, People, places and words) brings the learner to the guess instead.
+- **Saved.** The box becomes the saved-answer surface (check, **Saved**, the guess, **Edit my guess**) and the rest of the lesson appears below with no animation. Focus moves to the saved guess, where the button was, so the page does not jump, and a polite status tells screen readers the rest of the lesson is open.
+- **Reopening.** A saved guess shows read-only (editable like a written answer) and the whole lesson is open. The lesson still opens at the top; nothing scrolls or takes focus on its own. A lesson finished before it had a guess shows no guess box.
+- **Payoff.** Just after the paragraph that answers the question, a warm note surface with a gold rule shows **You guessed:** and the learner's words in the reading serif.
+- **Review.** Parents see it first, in a dashed box headed **Guess before reading · not graded**, above **Written answers** and never mixed into them.
+
 ## Reading and inspectable evidence
 
 Evidence cards use the registered image dimensions: landscape images span the top with text below; square and portrait images sit to the left of text. Mobile and the largest reading size stack both. Keep the full image at its natural proportions, without fixed-height filler or cropping. Enlargement is a discreet, labeled 44px overlay control. An authored layout can override the default when evidence details need a different presentation; unrelated images must not be paired just to demonstrate comparison support.
@@ -86,6 +97,16 @@ Keep prose in reading order; use multi-column explanations only when comparison 
 Artifacts and maps can enlarge in an accessible viewer with keyboard/touch controls, focus containment and return, and text alternatives. Authored “Look here” notes and side-by-side comparisons use reviewed evidence. Keep relevant evidence available while answering. Opening maps must connect recognizable wider geography to the lesson places through their extent or a linked inset, with a visible native orientation sentence. Give maps enough width to read this connection without enlargement; do not squeeze them beside a timeline until labels become decoration. Maps/timelines disclose approximate dates, uncertain geography, deep-time units and any schematic scale; do not invent precision.
 
 Learner copy gives a warm next action. Keep internal terms such as “deterministic,” “reviewed path” and character thresholds out of ordinary instructions. Provenance remains inspectable in secondary surfaces.
+
+### Lesson terms
+
+Terms move “what is this?” explanations out of the reading line while keeping them one tap away. Authoring rules live in [Stage 9 of the creation runbook](../content/lesson-creation-runbook.md#lesson-terms).
+
+- **In-text term.** A dotted teal underline in the reading text's own font and color; hover and open states turn it solid with a faint teal wash. No bright highlight, icon or badge. Only the first marked occurrence in each section is a term, so a reader who jumps into a section still finds it without the page filling with underlines. Each term is a native button with an invisible hit area of at least 44px that does not change line height.
+- **Definition box.** One small box at a time: kind label (Person, People, Place, Word, Object) as a teal eyebrow, the label in the editorial serif, the definition in sans, and a 44px close button. It is anchored to the term with a small pointer, below it when there is room and above it otherwise, and stays clear of the sticky mobile header and tab bar, so it never covers the term. The same popover is used at every width; at 390px it is the full reading width (340px max). A bottom sheet was rejected because it can cover the term and takes the reader out of the line they were reading.
+- **Opening it.** Tap, click, Enter or Space opens it and moves focus into it (`role="dialog"`, non-modal, labelled by the term and described by the definition). Escape or the close button closes it and returns focus to the term; tapping elsewhere closes it. On devices that hover (`(hover: hover)`), resting on a term for about a third of a second shows the same box as a preview without moving focus; hover is never the only way in. Reduced motion removes the fade.
+- **People, places and words panel.** Directly below Time and place, in the same quiet bordered surface. It lists only featured terms (at most 8), grouped People, Places, Words, each as label plus a one-line gloss, so it reads as an index rather than a game element. Each item scrolls to its section (smoothly unless reduced motion is set) and moves focus to the section heading. It is a disclosure: open by default on wider screens, collapsed by default at 700px and below so the first section is not pushed far down. Nothing is remembered; reopening a lesson still starts at the top.
+- Lessons without terms render exactly as before: no panel, no marks.
 
 ## Home, discovery and adult support
 

@@ -131,13 +131,30 @@ Required sincere-attempt evidence:
 Story spine: <person, object, place or puzzle followed from opening to end>
 Memorable moments: <two to four true, specific details or stories a learner would retell>
 
+## Kid's question
+
+Plain words first, then checked against the claim ledger (runbook Stage 6A). The draft checks go in the Prompt rationale table.
+
+Kid's question: <the question a curious 12-year-old would ask, in their words>
+Kid's answer: <two or three sentences they could tell a friend: what happened and why, with one or two real details>
+Big question: <the one question this history raises that people still argue about, from a specific moment in the lesson, with no single right answer; or `none` and why>
+How we know, in one line: <the one piece of detective work the lesson tells>
+
 ## Section/component storyboard
 
-| Order | Section ID | Learner-facing heading | Authoring purpose (not shown) | Claims/sources | Module | Media/action | Transition |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| Order | Section ID | Learner-facing heading | Point (one sentence a kid could repeat) | Authoring purpose (not shown) | Claims/sources | Module | Media/action | Transition |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
+Point: each section's point is written before its prose and checked by the kid read; see [Point-first sections](../lesson-creation-runbook.md#point-first-sections). Purpose is written positively, never “then name its limits”.
 Heading voice: each learner-facing heading names the subject or job in ordinary words. Fail metaphors, riddles, and punchlines. If the heading needs explaining, rewrite it.
-Recurring type labels: evidence chrome **Surviving evidence**; close-read knowledge **What you can see**; labor/institution knowledge **Who did the work**; source-limit knowledge **What we can know**.
+Eyebrows and module titles: optional; say what this box holds in plain words; no stock labels reused from other lessons, and never a box of what the evidence can and cannot show.
+
+## Terms
+
+Optional. Rules: [creation runbook Stage 9, Lesson terms](../lesson-creation-runbook.md#lesson-terms). At most 8 featured; every definition cites claims and sources the lesson registers.
+
+| Term ID | Label (aliases) | Kind | Definition (≤ 30 words, two sentences) | Gloss (featured only, ≤ 10 words) | Featured | Primary section | Claims/sources | Marked in sections |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 ## Media decisions
 
@@ -220,8 +237,13 @@ Sources and visual brief:
 
 ## Prompt rationale
 
-| Prompt ID | Required | Understanding/evidence assessed | Misconception exposed | Feedback job | Plain-words check (what a 12-year-old does after one read) |
+| Prompt ID | Question (draft at 6A, final at 12) | Sentence of the kid's answer it checks | Plant list: what the lesson must show first | Misconception a wrong choice exposes | Kid reader's restatement and yes/sort of/no (14C) |
 | --- | --- | --- | --- | --- | --- |
+
+Guess before reading (optional, runbook Stage 9; not a check, never graded):
+
+| Guess ID | Question (one real question, no single right answer) | Sentence starter | Payoff module: the paragraph that answers it | Kid reader's restatement (14C) |
+| --- | --- | --- | --- | --- |
 
 ## Ages 11–15 transformations
 
@@ -263,6 +285,25 @@ Deterministic prototype gate: pass | fail
 | Intention ID | Section ID | Annotation shown | Review state | Disposition |
 | --- | --- | --- | --- | --- |
 
+### Targeted passes (Stage 14D)
+
+| Pass | Reader | Flags | Fixes made or reason kept |
+| --- | --- | --- | --- |
+| Names | | | |
+| Points and details | | | |
+| Plain words | | | |
+| Questions | | | |
+
+### Kid read (Stage 14C)
+
+Reader: <fresh agent/session/model; confirm it saw only `lesson:kid-read` output>
+`lesson:check-questions`: <no flags | flags kept, with reasons>
+
+| Round | Restatements match intent, with “yes”? | Answers on target? | Section points match? | Retelling matches kid's answer? | Flags | Fixes made |
+| --- | --- | --- | --- | --- | --- | --- |
+
+First round's question restatements (word for word):
+
 ### Author quality check (Stage 14B)
 
 Checked by/date:
@@ -274,6 +315,7 @@ Checked by/date:
 | Momentum | | | |
 | Cognitive load | | | |
 | Headings | | | |
+| Prompt fit | | | |
 | Evidence reasoning | | | |
 | Proportionality | | | |
 | Visual value | | | |

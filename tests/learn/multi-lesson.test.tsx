@@ -34,6 +34,12 @@ class MultiLessonGateway implements LearnProgressGateway {
     this.states.set(lessonId, next);
     return next;
   });
+  saveGuess = vi.fn(async (lessonId: string, guessId: string, guess: string) => {
+    const state = this.states.get(lessonId)!;
+    const next = { ...state, guesses: { ...(state.guesses ?? {}), [guessId]: guess } };
+    this.states.set(lessonId, next);
+    return next;
+  });
   submit = vi.fn(async (lessonId: string) => {
     const state = this.states.get(lessonId)!;
     const next: LearnState = { ...state, status: 'completed', completedAt: state.completedAt ?? new Date().toISOString(), review: { status: 'submitted', round: 1, submittedAt: '2026-09-25T00:00:00.000Z', cardIds: [] } };
@@ -84,6 +90,8 @@ describe('multi-lesson Learn runtime', () => {
       '/learn/lesson.humans.sahul-crossing',
       '/learn/lesson.farming.multiple-origins',
       '/learn/lesson.farming.settlements',
+      '/learn/lesson.animals.domestication-and-pastoralism',
+      '/learn/lesson.technology.wheels-metals-and-work',
       '/learn/lesson.uruk.first-city',
       '/learn/lesson.writing.early-systems',
       '/learn/lesson.egypt.nile-state',
@@ -98,6 +106,8 @@ describe('multi-lesson Learn runtime', () => {
       'lesson.humans.sahul-crossing',
       'lesson.farming.multiple-origins',
       'lesson.farming.settlements',
+      'lesson.animals.domestication-and-pastoralism',
+      'lesson.technology.wheels-metals-and-work',
       'lesson.uruk.first-city',
       'lesson.writing.early-systems',
       'lesson.egypt.nile-state',
@@ -106,6 +116,7 @@ describe('multi-lesson Learn runtime', () => {
       'lesson.indus.cities-and-signs',
       'lesson.nubia.kerma-and-nile-world',
       'lesson.mesopotamia.akkadian-empire',
+      'lesson.mesopotamia.law-and-kingship',
     ]);
   });
 
