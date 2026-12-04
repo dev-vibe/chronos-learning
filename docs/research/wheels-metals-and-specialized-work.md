@@ -8,7 +8,7 @@ Journey/chapter/position: required World History, chapter 02 (Cities, States, an
 Required or optional: required
 Accountable reviewer: Carlin Aylsworth
 Validation tier: ordinary (technology history with live origin debates; no sensitive material beyond Ötzi's violent death, which the lesson does not need)
-Queue status: `Active` from this branch's first commit; `Complete` only after the owner's hosted check. Carlin promoted the row from `Planned` on 2026-10-29 ("Do Wheels & Metals first") after being told that Bronze Age Exchange Networks (order 110) depends on it.
+Queue status: `Active` from this branch's first commit; `Complete` in the final commit after the owner's hosted check passed on 2026-12-04. Carlin promoted the row from `Planned` on 2026-10-29 ("Do Wheels & Metals first") after being told that Bronze Age Exchange Networks (order 110) depends on it.
 Branch: `cowork/ash-115-wheels-metals-and-work`
 
 ## Owner decision card (Stage 3B)
@@ -592,5 +592,5 @@ No generation. Full frame resized to 1600 px wide, JPEG quality 88.
 Research checkpoint response (owner touchpoint 1): 2026-10-29, “all yes”
 Prototype approval (owner touchpoint 2): 2026-10-29, “approved!”
 Implementation and release gates: pass 2026-10-29 (validate:content, test:domain and typecheck:chronos pass)
-Publication: status set to published on the PR branch; 13 media objects (4 sources, 9 derivatives) uploaded and remote-checksum-verified 2026-10-29; merge pending the owner check
-Owner hosted check (owner touchpoint 3): pending
+Publication: status set to published on the PR branch; 13 media objects (4 sources, 9 derivatives) uploaded and remote-checksum-verified 2026-10-29; branch brought up to date with main 2026-12-04 (validate:content, typecheck:chronos and the full vitest suite pass); merged after the owner check
+Owner hosted check (owner touchpoint 3): passed 2026-12-04, “ok approved”. Published as approved on 2026-10-29; the written prompt still asks two things, so a revision under the lesson revision runbook is a follow-up.
