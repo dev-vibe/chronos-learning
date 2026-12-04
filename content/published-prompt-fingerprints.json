@@ -14,6 +14,10 @@
       "lessonId": "lesson.mesopotamia.law-and-kingship",
       "fingerprint": "09cb6432a410df60f5b04c4fe51cc70e43a11d9ac18b8fa0832363fa1d341ea0"
     },
+    "guess.wheels-metals.what-it-took": {
+      "lessonId": "lesson.technology.wheels-metals-and-work",
+      "fingerprint": "95c7a5932dd3731c188ed1da7a0edf36732e08b2f547ce51fab1c6c368f04253"
+    },
     "prompt.akkad.evidence-of-rule": {
       "lessonId": "lesson.mesopotamia.akkadian-empire",
       "fingerprint": "b21ae067d56c1f3efb6019d5a5b3311af7edc96c88d36ec965f5f09a628e5145",
@@ -235,13 +239,23 @@
       "lessonId": "lesson.uruk.first-city",
       "fingerprint": "7647a5b4e72da8851429b924b7ece75c0b3b9924a6fbec026dab01a62c795ccb"
     },
+    "prompt.wheels-metals.make-or-depend": {
+      "lessonId": "lesson.technology.wheels-metals-and-work",
+      "fingerprint": "1d694a10131d26951dfb2002f5b11b181dcaf3fa39bdcbce82181ad552fafb15"
+    },
     "prompt.wheels-metals.what-it-needed": {
       "lessonId": "lesson.technology.wheels-metals-and-work",
-      "fingerprint": "9a2de156864efa380675550082eec80469208d26401fcf39447b7137d58fb41e"
+      "fingerprint": "9a2de156864efa380675550082eec80469208d26401fcf39447b7137d58fb41e",
+      "retired": true
+    },
+    "prompt.wheels-metals.what-mexico-lacked": {
+      "lessonId": "lesson.technology.wheels-metals-and-work",
+      "fingerprint": "a1f36eb7c82d8fdef01b63d08ecb48ecb2dbd098e1cb5c1391177f0e31756cb9"
     },
     "prompt.wheels-metals.where-wheels-began": {
       "lessonId": "lesson.technology.wheels-metals-and-work",
-      "fingerprint": "f3a801463a6891a1cb7b9ca6c4f1b0dfa8ae41b8956136020eab1cf7173e35bb"
+      "fingerprint": "f3a801463a6891a1cb7b9ca6c4f1b0dfa8ae41b8956136020eab1cf7173e35bb",
+      "retired": true
     },
     "prompt.writing.administration-evidence": {
       "lessonId": "lesson.writing.early-systems",
