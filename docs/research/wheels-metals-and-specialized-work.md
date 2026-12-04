@@ -609,7 +609,7 @@ Checked against the claim ledger: `axe-tuscany` (the copper’s origin, high), `
 
 Standard: 2026-11-11 (the big question, stakes without motives, restructure; set in [PR #101](https://github.com/dev-vibe/chronos-learning/pull/101))
 
-Branch: `revise/wheels-metals-and-work`. Started 2026-12-04, the day the lesson was published ([PR #87](https://github.com/dev-vibe/chronos-learning/pull/87)); Carlin asked for the revision because the published written prompt asked two things at once. Status: **waiting for the owner check.**
+Branch: `revise/wheels-metals-and-work`. Started 2026-12-04, the day the lesson was published ([PR #87](https://github.com/dev-vibe/chronos-learning/pull/87)); Carlin asked for the revision because the published written prompt asked two things at once. Status: **approved by the owner 2026-12-04 (“approved! merge it”) and merged** ([PR #104](https://github.com/dev-vibe/chronos-learning/pull/104)). The two open items in the owner packet (no sourced copper-versus-stone comparison for the metal side of the big question; the runbook calls eyebrows optional while the content schema requires them on knowledge and map modules) were sent with it and are not part of this change.
 
 No restructure: section order, section IDs and every section’s teaching job are kept.
 
@@ -677,7 +677,7 @@ Three fresh readers on successive drafts, each with the feedback test, then a fo
 
 ## Prompt revision
 
-2026-12-04, inside the voice revision above.
+2026-12-04, inside the voice revision above ([PR #104](https://github.com/dev-vibe/chronos-learning/pull/104)). Approved by the owner 2026-12-04 with the revision.
 
 | Old ID | New ID | Why |
 | --- | --- | --- |
