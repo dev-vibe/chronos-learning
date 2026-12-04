@@ -44,8 +44,8 @@ export const wheelsMetalsMedia: MediaAsset[] = [
 ];
 
 export const wheelsMetalsLocatorVisual: LessonModule = {
-  id: 'module.wheels-metals.locator', type: 'historical-map', eyebrow: 'Place & landscape', title: 'From the Alps to southern Iraq',
-  body: 'The lesson moves across Europe and the Middle East. The early wheel finds stretch from Flintbek in northern Germany to Uruk in southern Iraq. Ötzi’s axe links the Alps to the copper of southern Tuscany, and the story ends at Ur.',
+  id: 'module.wheels-metals.locator', type: 'historical-map', eyebrow: 'Where these places are', title: 'From the Alps to southern Iraq',
+  body: 'The places in this lesson stretch from Ötzi’s pass in the Alps to the city of Ur in southern Iraq. The early cart finds are spread from northern Germany to southern Iraq.',
   mediaId: 'media.wheels-metals.locator-map', periodLabel: 'c. 3600–2000 BCE', focusPlace: 'Europe and western Asia', modernContext: 'Present-day Germany, Poland, Hungary, Slovenia, Italy, Serbia, Türkiye and Iraq',
   accessibleSummary: 'Flintbek is in the far north near the North Sea. Bronocice, Balatonberény and the Ljubljana Marshes lie in central Europe, with Tisenjoch in the Alps and southern Tuscany farther south in Italy. Belovode is in Serbia. Arslantepe is in eastern Türkiye, south of the Black Sea. Uruk and Ur sit close together in southern Iraq near the Persian Gulf. An inset places the whole area where Europe, Africa and Asia meet.',
   compactLabel: 'Modern coastlines and site points · no routes or borders',
@@ -58,9 +58,9 @@ export const wheelsMetalsLocatorVisual: LessonModule = {
 
 export const wheelsMetalsAxeVisual: LessonModule = {
   id: 'module.wheels-metals.axe-evidence', type: 'evidence', title: 'Look at the blade', artifactLabel: 'Copper blade of Ötzi’s axe · South Tyrol Museum of Archaeology',
-  body: 'This is the copper blade that Ötzi carried. It was cast, hammered and sharpened, and its metal came from southern Tuscany. This photograph shows the blade alone; its yew handle and leather binding are not in the picture.',
+  body: 'This is the copper blade that Ötzi carried, without its wooden handle.',
   mediaId: 'media.wheels-metals.iceman-axe', layout: 'stacked',
-  scaleNote: 'Modern museum photograph of the blade alone. The museum dates the axe to about 3300–3100 BCE.',
+  scaleNote: 'Modern museum photograph of the blade on its own. In Ötzi’s time it was fixed into a wooden handle with birch tar and leather straps.',
   claimIds: ['claim.wheels-metals.axe-making', 'claim.wheels-metals.axe-tuscany'], sourceIds: ['source.wheels-metals.axe-photo', 'source.wheels-metals.iceman-equipment', 'source.wheels-metals.artioli-2017'],
 };
 
@@ -72,16 +72,16 @@ export const wheelsMetalsWheelVisual: LessonModule = {
   lookHere: [
     { label: 'The join between the planks', detail: 'A long crack-like line runs across the disc where the two ash planks were fitted together.', sourceIds: ['source.wheels-metals.velusek-2009'] },
     { label: 'Raised strips', detail: 'The strips across the planks are the oak pieces that locked them together.', sourceIds: ['source.wheels-metals.velusek-2009'] },
-    { label: 'The axle end', detail: 'The thickened end of the axle shows where it fitted into a wheel.', sourceIds: ['source.wheels-metals.velusek-2009', 'source.wheels-metals.ljubljana-record'] },
+    { label: 'The axle end', detail: 'The thick end of the axle shows where it fitted into the wheel.', sourceIds: ['source.wheels-metals.velusek-2009', 'source.wheels-metals.ljubljana-record'] },
   ],
   claimIds: ['claim.wheels-metals.ljubljana-construction', 'claim.wheels-metals.ljubljana-find'], sourceIds: ['source.wheels-metals.wheel-photo', 'source.wheels-metals.velusek-2009', 'source.wheels-metals.ljubljana-record'],
 };
 
 export const wheelsMetalsStandardVisual: LessonModule = {
   id: 'module.wheels-metals.standard-evidence', type: 'evidence', title: 'Follow the wagons', artifactLabel: 'The Standard of Ur, war side · British Museum 121201',
-  body: 'Look at the bottom row. Follow the wagons from left to right: the first team walks, then the animals speed up until the last ones rear. Each wagon has solid wheels, like the Ljubljana wheel.',
+  body: 'Look at the bottom row. Follow the wagons from left to right: the first team walks, then the animals speed up until the last ones rear up on their back legs. Each wagon has solid wheels, like the Ljubljana Marshes wheel.',
   mediaId: 'media.wheels-metals.standard-of-ur', layout: 'stacked',
-  scaleNote: 'Modern museum photograph of a panel about 50 cm long, made around 2550–2400 BCE. The museum calls the vehicles chariots; they have four wheels, so this lesson calls them wagons.',
+  scaleNote: 'Modern museum photograph of a panel about 50 cm long, made around 2550–2400 BCE.',
   claimIds: ['claim.wheels-metals.ur-standard', 'claim.wheels-metals.kungas'], sourceIds: ['source.wheels-metals.standard-photo', 'source.wheels-metals.bm-standard', 'source.wheels-metals.bennett-2022'],
 };
 

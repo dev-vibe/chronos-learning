@@ -594,3 +594,111 @@ Prototype approval (owner touchpoint 2): 2026-10-29, “approved!”
 Implementation and release gates: pass 2026-10-29 (validate:content, test:domain and typecheck:chronos pass)
 Publication: status set to published on the PR branch; 13 media objects (4 sources, 9 derivatives) uploaded and remote-checksum-verified 2026-10-29; branch brought up to date with main 2026-12-04 (validate:content, typecheck:chronos and the full vitest suite pass); merged after the owner check
 Owner hosted check (owner touchpoint 3): passed 2026-12-04, “ok approved”. Published as approved on 2026-10-29; the written prompt still asks two things, so a revision under the lesson revision runbook is a follow-up.
+
+## Kid's question
+
+- **The kid's question:** What did it take to make a copper axe or a cart on wheels, 5,000 years ago?
+- **The kid's answer:** Making a copper axe took miners, people who got the metal out of the rock with fire, and smiths, and the copper in Ötzi’s axe came from hills hundreds of kilometers away. A cart needed a skilled woodworker, oxen trained to pull it, and paths to roll on. So nobody could make these new things alone, and in cities like Ur the rulers got the finest of them.
+- **The big question:** Would you rather make all your tools yourself from stone and wood, or depend on skilled people far away for metal ones? It grows out of Ötzi’s kit: he was carving his own bow and kept his own flint sharp, but his copper blade came from people far to the south. The lesson gives both sides: a copper axe could chop down trees and be sharpened again, bronze was harder still and a wheel took a skilled wheelwright; but smiths who needed tin could make no bronze if it did not arrive, and Ur’s smiths could make nothing without traders. The lesson does not say which is better. The written prompt asks it.
+- **How we know, in one line:** tiny traces of lead in Ötzi’s blade match copper from central Italy.
+- **Draft checks:** `prompt.wheels-metals.what-mexico-lacked` (multiple choice: why the people who made wheeled toys in ancient Mexico had no carts, checking the second sentence) and `prompt.wheels-metals.make-or-depend` (written: the big question). Both under `## Prompt revision` below.
+
+Checked against the claim ledger: `axe-tuscany` (the copper’s origin, high), `metal-chain`, `ljubljana-skill` (moderate: the researchers’ reading), `oxen`, `systems` (moderate), `ur-no-metal` (new, high), `otzi-own-gear` (new), `tin-scarce` (new).
+
+## Voice revision
+
+Standard: 2026-11-11 (the big question, stakes without motives, restructure; set in [PR #101](https://github.com/dev-vibe/chronos-learning/pull/101))
+
+Branch: `revise/wheels-metals-and-work`. Started 2026-12-04, the day the lesson was published ([PR #87](https://github.com/dev-vibe/chronos-learning/pull/87)); Carlin asked for the revision because the published written prompt asked two things at once. Status: **approved by the owner 2026-12-04 (“approved! merge it”) and merged** ([PR #104](https://github.com/dev-vibe/chronos-learning/pull/104)). The two open items in the owner packet (no sourced copper-versus-stone comparison for the metal side of the big question; the runbook calls eyebrows optional while the content schema requires them on knowledge and map modules) were sent with it and are not part of this change.
+
+No restructure: section order, section IDs and every section’s teaching job are kept.
+
+### Section points
+
+| Section | Point (one sentence a kid could repeat) |
+| --- | --- |
+| A copper axe in the Alps | Ötzi could make and fix a lot of his own gear, but his copper axe was made from copper dug far away in central Italy, so other people’s work went into it. |
+| How rock became metal | Turning rock into a metal tool took a chain of skilled jobs, and bronze needed tin that most smiths had to get from far away. |
+| Wheels appear across a wide region | Carts showed up across a huge area within a few centuries, so the wheel was not one person’s invention in one place. |
+| The Ljubljana Marshes wheel | This wheel shows that making a wheel took a skilled woodworker who knew which trees to use and how to fit the parts. |
+| What a wheel needed to work | A wheel only helps if there are animals trained to pull it, people to make and fix it, and paths to roll on; in Mexico people knew about wheels but no carts have been found. |
+| Wagons, bronze and the royal tombs of Ur | Ur had no metal of its own, so every metal thing there came from far away through traders, and the rulers got the finest of it. |
+
+### Audit of the published version (2026-10-29)
+
+Four targeted passes (names, points, plain words, questions) and one cold kid read, each a fresh subagent that saw only the `lesson:kid-read` text and its brief. `npm run lesson:check-questions` flagged both prompts.
+
+- **Kid read:** Q1 “sort of” (“a big wall of numbers”; three of its date ranges were not in the lesson); Q2 “sort of, leaning yes” (needed to be made or used? who is “the person using” a wheel?). Section points 5 of 6: Ur “can’t really tell… a list of facts”. Retelling matched the kid’s answer. Remembered: Ötzi in the ice, the barrel-lid wheel, Copper against Silver, the Mexican toys, the oldest swords. Confusing: the Çatalhöyük paragraph, the dating-margins paragraph, Ur and Uruk.
+- **Names:** about 41 names against a budget of about six; Ur and Uruk side by side at the end; Slovakia and Slovenia one section apart; Carpathian Basin, region and Carpathians; Mesopotamia, western Asia, southwest Asia and the Middle East never related.
+- **Points:** the main idea never stated plainly; nobody with anything at stake; two stock eyebrows (“What you can see” twice, “Place & landscape”); the origin debate and the Çatalhöyük story off the point of section 2; section 3 a lecture on dating margins and a correction.
+- **Plain words:** “chemical signature”, “fell apart under the microscope”, “carry margins of a century or two”, “make that hard to defend”, “reached across the Gulf”, “brought the most to those with the most power”, radiocarbon, bitumen, Sumerian, Mesopotamia unexplained.
+- **Questions:** Q1 was an exam stem (“Which conclusion fits this evidence best?”) that quizzed an evidence limit, its answer was the lesson’s sentence, and option B gave itself away; Q2 had numbered parts and both could be copied.
+- **Telling verdict:** revise every section except the dig story of the wheel, which kept its moment.
+- **Prompts:** `prompt.wheels-metals.where-wheels-began` `replace` (refocus off an evidence limit onto the kid’s question); `prompt.wheels-metals.what-it-needed` `replace` (ask the big question; the old two-part task goes).
+- **Card:** `keep`. The Ljubljana wheel photograph shown whole is still the best art; its facts and reveal match the revised lesson.
+
+### Changes
+
+- **Story spine:** Ötzi’s kit opens and closes the lesson: what he could make himself, and what he could not. The wheel is the second object; Ur ends it, where a whole city depended on traders.
+- **Memorable moments:** Ötzi carving his own bow, probably with the copper axe from far away; the wheel taken for a barrel lid after a digger sliced off a third of it; the repair wedge; Copper arguing with Silver; wheeled toys in Mexico with no carts.
+- **Opening, old:** “In September 1991, two hikers crossing a high pass in the Alps, on the border between Austria and Italy, saw a body sticking out of melting ice. … Among his tools was something rare and valuable in his world: an axe with a copper blade.”
+- **Opening, new:** the same find, then what Ötzi made and mended himself (bow, flint tools, clothes), then the copper axe as the one tool he could not make, then the lead test. A guess before reading (`guess.wheels-metals.what-it-took`) asks the kid’s question; the new closing paragraph answers it.
+- **Names:** cut Austria, Tuscany (now “hills in central Italy”), Belovode, Serbia, Çatalhöyük, Arslantepe, Anatolia, Flintbek, Bronocice, Slovakia, the Carpathians, the Black Sea, Uruk, Mesopotamia, Syria, Afghanistan, Oman, the Gulf and “Sumerian”. Türkiye is now Turkey. Remaining names to keep track of: Ötzi, the Alps, the Ljubljana Marshes, Ur, the Standard of Ur, kungas, plus everyday countries.
+- **Section 2:** origin debate down to one sentence; the Çatalhöyük story and the dates cut; the swords kept as the harder-metal example without the site name; tin now has stakes (“if the tin did not arrive, there was no bronze”).
+- **Section 3:** leads with what is clear (carts from northern Germany to southern Iraq within a few centuries), says the dating limit once, keeps the Mesopotamia-first correction once (a misconception named in the blueprint), and states the point; the Carpathian miners’ hypothesis cut (enrichment, low certainty).
+- **Sections 4–5:** axle explained in the sentence; “castrated” replaced with a plain description; paths no longer listed as people; the methods aside on ox bones cut; Mexico placed in time (“thousands of years later”).
+- **Section 6:** opens on Ur having no metal of its own (new claim `ur-no-metal`, Klein et al. 2016 p. 79); lapis lazuli now “deep-blue stone” both times; kungas without the DNA method; the chariots-versus-wagons caption note cut; a new closing paragraph (`module.wheels-metals.closing`) states the main idea plainly, including the rulers.
+- **Labels:** stock eyebrows replaced with ones that say what each box holds (“Four jobs between rock and blade”, “Four early traces of carts”, “What the maker had to know”, “Where these places are”). Masthead now “About 5,600 to 4,000 years ago”; place “from the Alps to southern Iraq”. BCE explained once.
+- **Terms:** eleven terms added (seven featured): Ötzi, ore, smelting, alloy, bronze, Ljubljana Marshes, wheelwright, oxen, Ur, Standard of Ur, kunga.
+- **New claims:** `otzi-own-gear` and `axe-use` (South Tyrol Museum of Archaeology, “Ötzi’s equipment”: the unfinished yew bow, worked “with his axe”; the retoucheur; grass repairs; copper axes used for felling trees and woodworking), `tin-scarce` (Berger et al. 2023, Introduction: tin “much rarer and inhomogeneously distributed”), `ur-no-metal` (Klein, La Niece and Hauptmann 2016, p. 79: “no metal-bearing deposits occur”; all metal at Ur imported), `standard-purpose` (British Museum record: purpose unknown; findspot “may suggest that it was mounted on a pole and carried in procession”). No new sources.
+- **Kept but no longer in the text:** claims `catalhoyuk` and `miners-hypothesis` stay registered for the record.
+- **Images:** none added. The axe and Standard captions lost their negative or off-point notes.
+- **Reading length** (`lesson:kid-read`, sections only): 2,155 → about 2,250 words.
+
+### Targeted passes on the revision (fresh readers)
+
+- **Names:** about nine names to keep track of after the first draft; cut Tuscany and lapis lazuli as names; Ljubljana Marshes and the Standard of Ur kept (the card and the picture need them), kungas kept (the story needs them).
+- **Points:** all six points said back; section 6 buried its point (fixed by opening on Ur’s missing metal); rulers dropped from the closing (fixed); swords a side trip (trimmed).
+- **Plain words:** “signs” used in two senses, “carries a drawing”, “a ruler’s palace kept them”, the hedged origin paragraph, the long barrel-lid sentence, “castrated”, “rear”: all fixed. “Arsenic” kept, unexplained (a kid may know it only as a poison; one word, no point depends on it).
+- **Questions:** the first-draft multiple-choice check (what had to happen before Ötzi had his axe) was answered in the opening before the guess, and Q2 said “for better ones”, which argued one side: the check was replaced with the Mexico question and Q2 made neutral.
+
+### Kid read of the revision
+
+Three fresh readers on successive drafts, each with the feedback test, then a fourth reader on the last question wording (one more than the runbook’s three rounds, because the round-3 reader showed the Q2 hint pointed at tin while the question asked about a copper axe).
+
+- **Round 1** (first draft): guess “sort of”; Q1 yes; Q2 sort of (“the lesson never says the copper axe was better”). Section points 6 of 6, Ur “sort of”.
+- **Round 2:** Q1 yes; Q2 sort of (“better for who?”). Section points 6 of 6, Ur “sort of”. Feedback: option C’s feedback sent the reader to the wrong place.
+- **Round 3:** guess sort of (“what it took” is open, as a guess should be); Q1 yes, picked A from the lesson; Q2 sort of (hint pointed at tin, question at a copper axe). Section points 6 of 6, Ur “hardest to pin down… until the last paragraph pulls them together”. Retelling: “nobody could make that stuff alone. You needed miners, metal guys, wheel makers, animal trainers and traders, sometimes really far away.” Remembered: Ötzi in the ice, the barrel-lid wheel, Copper and Silver, the Mexican toys.
+- **Fixes after round 3:** Q2 now asks about metal tools, so the tin and the copper axe both apply; flint explained; ore sentence reworded; “castrated” replaced; both wrong-choice feedbacks now open with “Not quite” and say something the hint does not.
+- **Round 4** (Q2 at metal tools): Q1 yes, “too easy”; Q2 sort of: the reader took the “make your own” side (“if the traders don’t come I’m not stuck. Ötzi could fix his own flint”) and found the metal side weaker (the axe chops trees and can be sharpened again, bronze is harder, but nothing says a copper axe beats a stone one). “In Ötzi’s time” changed to “back then”, because the tin in the hint comes after Ötzi. Retelling matched the kid’s answer. Stopped here (four rounds); the open item goes to the owner.
+- **Still open:** the metal side of the big question rests on the axe chopping trees and being resharpened and on bronze being harder; the lesson has no sourced line comparing copper and stone axes (owner decision). “c. 3600–2000 BCE” in the header comes from the shell’s chronology line; arsenic unexplained; Q2’s question sentence is 21 words (`lesson:check-questions` asks for about 20), kept because shortening it dropped “depend”, the lesson’s word.
+
+`npm run validate:content`, `npm run typecheck:chronos` and `npm test` passed.
+
+## Prompt revision
+
+2026-12-04, inside the voice revision above ([PR #104](https://github.com/dev-vibe/chronos-learning/pull/104)). Approved by the owner 2026-12-04 with the revision.
+
+| Old ID | New ID | Why |
+| --- | --- | --- |
+| `prompt.wheels-metals.where-wheels-began` | `prompt.wheels-metals.what-mexico-lacked` | Refocus: the old question was an exam stem about an evidence limit (the first place is unknown), with three date ranges the lesson never gave. The new one asks a step toward the kid’s question: what a wheel needed besides the idea. |
+| `prompt.wheels-metals.what-it-needed` | `prompt.wheels-metals.make-or-depend` | Ask the big question: the old prompt had numbered parts (1) and (2) and could be answered by copying. |
+
+**New prompts, word for word**
+
+- `prompt.wheels-metals.what-mexico-lacked` (multiple choice, required). “In ancient Mexico, people made clay toy animals that rolled on wheels, but no carts from there have been found. What do many researchers think was missing?” Options: **Animals big enough to be trained to pull a cart** (best); Knowing how a wheel turns on an axle; Trees with wood strong enough for wheels. Hint: “Look back at the toy animals in “What a wheel needed to work”. Why do researchers think no carts were used there?”
+- `prompt.wheels-metals.make-or-depend` (written, required, minimum 20 characters). “Imagine you lived back then. Would you rather make all your tools from stone and wood, or depend on skilled people far away for metal ones? Give one reason from the lesson.” Hint: “Look back at Ötzi’s bow, flint tools and copper axe in “A copper axe in the Alps”, and at the tin in “How rock became metal”. Start with: “I would rather … because…””
+
+**Support map**
+
+- Best option and its feedback: “What a wheel needed to work”, Mexico paragraph (“no large animals there that could be trained to pull”; claims `veracruz`, `veracruz-why`) and the oxen paragraph (`oxen`).
+- “Knowing how a wheel turns”: the same paragraph, “The toys show that they knew how a wheel and axle worked.”
+- “Trees with wood”: the same paragraph lists two reasons, and wood is neither.
+- Written prompt, depending: “A copper axe in the Alps” (`axe-use`, `axe-status`), “How rock became metal” (bronze harder), “The Ljubljana Marshes wheel” (`ljubljana-skill`). Making your own: “A copper axe in the Alps” (`otzi-own-gear`), “How rock became metal” (`tin-scarce`), the Ur section (`ur-no-metal`).
+- Two-sentence 12-year-old answer from the lesson’s words: “I would rather make my own tools, because if the traders don’t bring the tin you can’t make bronze. Ötzi could fix his own flint tools himself.”
+
+`npm run content:fingerprints` recorded the two new prompts and the guess and retired the two old prompts.
+
+## Guess before reading
+
+`guess.wheels-metals.what-it-took` (new, 2026-12-04): “What do you think it took to make a copper axe, or a cart that rolled on wheels, back then?” Starter “It took”. Payoff: `module.wheels-metals.closing` (“So a copper axe or a cart on wheels was never one person’s work. It took miners, smiths, woodworkers, herders, animal breeders and traders…”).
