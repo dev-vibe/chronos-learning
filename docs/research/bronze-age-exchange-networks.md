@@ -303,7 +303,7 @@ How we know, in one line: more than 23,000 of the merchants' own clay tablets su
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | section.exchange.tin-problem | Why tin had to travel | Bronze needed tin, and tin was rare and mined only in a few places far from the cities, so it had to travel a long way. | Open on the Uluburun find and establish the tin problem. | uluburun-discovery, bronze-mix, tin-rarity | prose, guess | Locator map (planned) | "Long before that ship sank…" |
 | 2 | section.exchange.gulf-copper | Copper and tin by sea, across the Gulf | Ships brought copper and tin to the cities of southern Iraq by way of Bahrain, and buyers had to trust sellers far away. | Early sea route and the trust it needed. | mesopotamia-resources, gulf-route, interpreter, ea-nasir-trader, nanni-letter | prose ×2 | Ea-nasir tablet photo (planned) | "In the same centuries, far to the north…" |
-| 3 | section.exchange.donkey-caravans | Donkey caravans from Assur to Kanesh | Merchant families in Assur sent tin and cloth by donkey about six weeks to Kanesh and sold them for silver, for their own profit; their tablets survived a fire. | Main mechanism and how we know. | assur-merchants, tin-origin, women-weaving, journey, big-caravan, profit, private-trade, merchant-quarter, tablets, fire, envelopes, letters-with-goods | prose ×3 | Met letter in envelope (planned); optional caravan hero | "Families ran the trade." |
+| 3 | section.exchange.donkey-caravans | Tin’s journey from Assur to Kanesh | Merchant families in Assur sent tin and cloth by donkey about six weeks to Kanesh and sold them for silver, for their own profit; their tablets survived a fire. | Main mechanism and how we know. | assur-merchants, tin-origin, women-weaving, journey, big-caravan, profit, private-trade, merchant-quarter, tablets, fire, envelopes, letters-with-goods | prose ×3 | Met letter in envelope (planned); optional caravan hero | "Families ran the trade." |
 | 4 | section.exchange.family-business | Lamassī and the family business | The trade was a family business: women in Assur wove the cloth, and letters kept families working together across 1,000 km. | Stakes and people. | family-firms, women-weaving, lamassi, cloth-size-time, cloth-price, lamassi-letter, women-shares | prose ×2 | none | "On the way to Kanesh…" |
 | 5 | section.exchange.taxes-and-roads | Taxes and safe roads | Rulers kept caravans safe and repaid robberies, and in return took taxes; some merchants smuggled to avoid paying. | Big-question material on both sides. | treaties, kanesh-tax, narrow-road | prose ×2 | none | "Around 1320 BCE, centuries after…" |
 | 6 | section.exchange.uluburun-ship | The Uluburun ship | One ship carried both metals of bronze, from different places, across the sea; scientists still argue where its tin was mined, but it came from far away. | Return to the wreck; evidence encounter. | uluburun-wreck, uluburun-metal, cyprus-copper, bronze-mix, uluburun-cargo, isotope-method, tin-debate | prose ×2 | Oxhide ingot photo (planned) | "So how did people get tin…" |
@@ -352,14 +352,14 @@ Sources and visual brief: pulak-2008, oxalid, powell-2022; art = Commons photogr
 
 | Prompt ID | Question (draft at 6A, final at 12) | Sentence of the kid's answer it checks | Plant list: what the lesson must show first | Misconception a wrong choice exposes | Kid reader's restatement and yes/sort of/no (14C) |
 | --- | --- | --- | --- | --- | --- |
-| prompt.exchange.how-tin-reached-kanesh | Around 1900 BCE, tin from far to the east was sold at Kanesh, in the middle of what is now Turkey. How did that tin get to Kanesh? | "Merchant families from Assur … sent it … on donkeys … to Kanesh … where they sold it for silver." | Assur families buy tin from the east; donkeys; six weeks; sold for silver; family businesses for profit (section 3) | king-gift: "trade was kings swapping gifts"; river-ships: mixing up the Gulf sea route with the overland route | (14C) |
-| prompt.exchange.tax-on-goods | The ruler of Kanesh kept caravans safe and took a share of every load. Some merchants took the narrow road to avoid paying. Should traders have to pay a ruler to bring goods into his land? Give one reason from the lesson. | "Kings along the road kept the caravans safe and taxed them." | Treaty promises (free travel, repaid robberies); tax rates; narrow road and assembly warning (section 5); what a weaver got back (section 4) | — (big question; no single answer) | (14C) |
+| prompt.exchange.how-tin-reached-kanesh | Around 1900 BCE, people at Kanesh, in what is now Turkey, bought tin that merchants brought from the city of Assur. How did the tin get from Assur to Kanesh? | "Merchant families from Assur … sent it … on donkeys … to Kanesh … where they sold it for silver." | Assur families buy tin from the east; donkeys; six weeks; sold for silver; family businesses for profit (section 3) | king-gift: "trade was kings swapping gifts"; river-ships: mixing up the Gulf sea route with the overland route | R1 "how did the tin get all the way to Kanesh?" yes; R2 sort of (whole trip or last leg?); R3 "How did the tin get from Assur to Kanesh?" yes |
+| prompt.exchange.tax-on-goods | Rulers kept caravans safe, and Kanesh’s palace taxed their tin and cloth. Should traders have to pay a ruler to bring goods into his land? There is no single right answer. Use one fact from the lesson to explain. | "Kings along the road kept the caravans safe and taxed them." | Treaty promises (free travel, repaid robberies); tax rates; narrow road and council warning (section 5); what a weaver got back (section 4) | — (big question; no single answer) | R1 "is it fair that traders have to pay the ruler, and why" sort of; R2 sort of (does a fact count as a reason; is no allowed?); R3 "Is it fair to make traders pay a king to bring stuff into his land? Pick a side and back it up" sort of until the hint, then yes |
 
 Guess before reading (optional, runbook Stage 9; not a check, never graded):
 
 | Guess ID | Question (one real question, no single right answer) | Sentence starter | Payoff module: the paragraph that answers it | Kid reader's restatement (14C) |
 | --- | --- | --- | --- | --- |
-| guess.exchange.tin-from-far-away | A city wants bronze, but the nearest tin is more than a thousand kilometres away. How do you think its people got tin? | I think they got tin by | module.exchange.closing ("So how did people get tin from so far away? …") | (14C) |
+| guess.exchange.tin-from-far-away | A city wants bronze, but the nearest tin is more than a thousand kilometres away. How do you think its people got tin? | I think they got tin by | module.exchange.closing ("So how did people get tin from so far away? …") | R1 "a city needs tin, but the tin is really far away, so how did they get it?" (sort of: "I can make something up"); R2 and R3 yes |
 
 ## Journey framing (Stage 13)
 
@@ -376,3 +376,80 @@ Initial drafting reference: roughly 12–13; age fit remains a hypothesis until 
 - Many Gulf names (Dilmun, Magan, Meluhha) → modern places (Bahrain, Oman) and "much farther east"; Ur and the Indus valley dropped from the text after the names pass.
 - Pūšu-kēn, Imdi-ilum, Nanni, Shu-ilishu, Nefertiti, Ur, the Tigris, Anatolia, Greece → described or cut (name budget).
 - Weaving time estimate → "probably took several months".
+
+## Learner-prototype review
+
+Prototype lesson ID: lesson.bronze-age.exchange-networks
+Research-note identity/version: Stage 4–14B learner prototype, 2026-12-04
+Preview route: `/learn/lesson.bronze-age.exchange-networks` (hosted: branch preview `/audit?on&next=%2Flearn%2Flesson.bronze-age.exchange-networks`)
+Prototype commit: see PR #103 head
+Validation tier: ordinary
+Deterministic prototype gate: pass (2026-12-04); `validate:content` pass; `lesson:check-questions` no flags; `tsc` 97 errors, all pre-existing on main in test files, none in changed paths
+
+### Media intentions
+
+| Intention ID | Section ID | Annotation shown | Review state | Disposition |
+| --- | --- | --- | --- | --- |
+| Locator map | tin-problem | yes (dev annotation) | planned | Stage 15, map runbook, Akkad standard |
+| Ea-nasir tablet | gulf-copper | yes | planned | Stage 15; Commons CC BY-SA 4.0 |
+| Kanesh letter in envelope | donkey-caravans | yes | planned | Stage 15; Met public domain |
+| Uluburun oxhide ingot (and card art) | uluburun-ship | yes | planned | Stage 15; Commons CC BY-SA 4.0 |
+| Caravan hero | donkey-caravans | yes | planned (optional) | Owner generates in ChatGPT from the prompt above |
+| No image | taxes-and-roads | yes | not-needed | Text is clearer |
+
+### Targeted passes (Stage 14D)
+
+| Pass | Reader | Flags | Fixes made or reason kept |
+| --- | --- | --- | --- |
+| Names | Fresh Opus subagent; saw only kid-read text and voice examples | 11 tracked names (budget ~6); 8 new names in the Gulf section; Ur/Assur look alike; Persian Gulf/Gulf and Anatolia/Turkey double names; Tigris, Greece, Egyptian queen, Central Asia unexplained | Ur, Indus, Pakistan, Tigris, Anatolia, Greece, "Persian" and the queen's adjective cut; Gulf explained once ("the sea between Iraq and Arabia"); Cyprus called an island. Kept: Oman, Bahrain (term box), Central Asia (the 2022 study's claim, needed for the open question), Britain. Tracked names now Ea-nasir, Bahrain, Assur, Kanesh, Lamassī, Uluburun (6) |
+| Points and details | Fresh Opus subagent; text, points, kid's answer | Gulf section never tied copper to tin; ship section's point implied; opening slow; dig statistics, 30 trading towns, villagers' sales, owner/Greece unrelated; three "nobody knows" sentences; closing missed Assur/Kanesh/silver | Gulf now carries tin ("tin from lands much farther east"); ship point stated ("So one ship carried both metals of bronze…"); opening turns to bronze in sentence 3; those details cut; unknowns reduced to the ship's owner and the tin debate, both where they matter; closing moved to its own place before the checks and names Assur, Kanesh, six weeks and silver |
+| Plain words | Fresh Opus subagent | "A few centuries later" wrong (Kanesh earlier than Ea-nasir); "thirty times less"; "half as much again"; "goods… met there"; "quarter", "assembly", "ventures"; "X, not servants of a king"; shekel unclear | All rewritten; time link now "While those ships were sailing… far to the north"; "the families kept the profit"; shekel explained as a set weight of silver used like money |
+| Questions | Fresh Opus subagent (with feedback) | Q1 said smiths used the tin (not in lesson); option C eliminated by the stem; A longest; hint gave answer; Q2 setup one-sided; "allowed" unclear | Q1 rewritten around Assur→Kanesh; new option C (river ships, the Gulf mix-up); options evened; hint and feedback point to paragraphs; Q2 rewritten with "There is no single right answer" and both sides in the lesson |
+
+### Kid read (Stage 14C)
+
+Reader: three fresh Opus subagents, one per round; each saw only the `lesson:kid-read` output (no note, runbook, source or conversation). Feedback tested by two further fresh readers with `--feedback`.
+`lesson:check-questions`: no flags (the 40-word limit flag was fixed by shortening Q2).
+
+| Round | Restatements match intent, with "yes"? | Answers on target? | Section points match? | Retelling matches kid's answer? | Flags | Fixes made |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Q1 yes; Q2 sort of; guess sort of | Q1 A; Q2 "yes, they should pay, because the ruler kept the roads safe…" | Yes, 7/7 (Lamassī "mostly about her being mad at her husband") | Partly: tin far away, donkeys, ships, clay letters; taxes missing | Translator/seal sentence; fire saving tablets unexplained; Q2 hint's Lamassī link; Ur only in the panel; "share" two meanings; shekel value | Seal explained; fire "baked … hard, like pottery"; hint rewritten; Ur removed; "tax" not "share"; Lamassī's letter given its point; heading renamed after feedback test showed "Donkey caravans…" gave away Q1 |
+| 2 | Q1 sort of (whole trip or last leg?); Q2 sort of (is a fact a reason; is no allowed?) | Q1 A; Q2 yes with the treaty reason | Yes, 7/7 | Yes, close to the kid's answer | Seal sentence still long; whose messenger; narrow road "around" Kanesh; Lamassī's point muddy; "parts" in tax | Q1 names Assur→Kanesh; Q2 adds "There is no single right answer. Use one fact from the lesson"; seal split; messenger fixed; narrow road "around the towns where taxes were paid"; percent |
+| 3 | Q1 yes; Q2 sort of until the hint, then yes; guess yes | Q1 A; Q2 "yes, … like paying for a bodyguard, and 3 percent isn't much" | Yes, 7/7 | Yes | Turkish tin at Uluburun seemed to contradict Kanesh importing tin; seal used before explained; Q1 "came from Assur"; "quarter" in a term box; "it would never meet" | All fixed after round 3; no fourth round (runbook limit). Residual: Q2 restated correctly but "sort of" before the hint — flagged to the owner |
+
+First round's question restatements (word for word):
+
+- Guess: "a city needs tin, but the tin is really far away, so how did they get it?" — "Sort of. I don't know anything about it, but I can make something up."
+- Q1: "how did the tin get all the way to Kanesh?" — "Yes. Donkeys. The donkey part was the bit that stuck."
+- Q2: "is it fair that traders have to pay the ruler, and why." — "Sort of. I have an opinion, but I don't know which 'reason from the lesson' they want."
+
+Prose flags kept, with reasons: BCE and "c." in the header come from the shared Learn shell, not this lesson (the masthead now reads "About 4,300 to 3,300 years ago"); `lesson:kid-read` prints the chronology twice in its own header line; names stay hard to pronounce (no pronunciation field exists in the module); Oman, Cyprus and Central Asia have no term boxes because the featured limit is reached and each is explained in its sentence ("the island of Cyprus", "far to the east"); the shekel and percentage numbers are kept because the big question needs both sides' costs.
+
+### Author quality check (Stage 14B)
+
+Checked by/date: main agent, 2026-12-04, against the kid-read text, the rendered hosted preview and the source note.
+
+| Question area | Pass/revise/blocking/N/A | Evidence from prototype | Disposition |
+| --- | --- | --- | --- |
+| Mental model | pass | Round 2 and 3 retellings match the kid's answer: tin far away; families, donkeys, six weeks, silver; ships; taxes | — |
+| Cumulative learning | pass | Opening re-says bronze = copper + tin (Wheels); clay letters retrieve early writing; rulers and distant cities extend Akkad | — |
+| Momentum | pass | Diver's "biscuits" open the question; Gulf → caravans → family → rules → back to the ship; closing answers the guess | — |
+| Cognitive load | pass (watch) | Six tracked names; numbers bunch in sections 4–5 (kid flagged) | Kept for the big question; owner may cut the 1-in-10 cloth detail |
+| Headings | pass | Plain subject headings; "Tin's journey…" no longer gives away Q1 | — |
+| Prompt fit | revise → pass with residual | Q1 yes after one read; Q2 understood but "sort of" before the hint | Flagged to owner |
+| Evidence reasoning | pass | Letters, tablets surviving the fire, ingot tests and the tin debate told as story; no evidence-limits box | — |
+| Proportionality | pass | Polanyi correction once, positively; tin sources contested and told as such; no ranking | — |
+| Visual value | pass (planned) | Four recommended images each answer a named question; map anchors the region | Stage 15 |
+| Story | pass | Retold moments: biscuits with ears, 348 donkeys, Ea-nasir's customer, Lamassī's reply, the fire, tin from Britain | — |
+| Next action | pass | Guess → read → two checks → journey continues | — |
+| Research integrity | pass | Every module cites claims; Pušu-kēn's arrest excluded; the 2022/2023 tin debate framed as unresolved | — |
+| Rights, media and accessibility | not applicable at prototype | No final media yet; licences recorded per intention | Stage 15 |
+| Technical integrity | pass | Gate, validation and question check pass; draft, unpublished, journey-reachable | — |
+
+### Product/editorial review
+
+Reviewer/date: Carlin Aylsworth, pending
+State: pending
+Material decisions: big question reworded from "goods that only pass through his land" to "bring goods into his land"; Gulf section kept short; card = Uluburun ingot.
+Blocking findings: none
+Explicit safe deferrals: optional caravan hero (owner generates in ChatGPT)
