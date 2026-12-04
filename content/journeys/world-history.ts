@@ -46,7 +46,8 @@ export const worldHistoryJourney: Journey = {
         { id: 'entry.world-history.indus-cities-and-signs', lessonId: 'lesson.indus.cities-and-signs', position: 6, required: true, framing: 'Use water systems, shared measures and seals to explain urban coordination while the inscriptions remain unread' },
         { id: 'entry.world-history.kerma-and-nile-world', lessonId: 'lesson.nubia.kerma-and-nile-world', position: 7, required: true, framing: 'Return to the Nile and see how food, skilled work and organized labor supported Kerma’s own kingdom' },
         { id: 'entry.world-history.akkadian-empire', lessonId: 'lesson.mesopotamia.akkadian-empire', position: 8, required: true, framing: 'Ask how Akkadian rulers won cities and tried to keep power across different communities' },
-        // Canonical positions 19 and 20 remain unauthored. This draft is visible
+        { id: 'entry.world-history.exchange-networks', lessonId: 'lesson.bronze-age.exchange-networks', position: 9, required: true, framing: 'Follow tin by donkey caravan and by ship to see who made long-distance trade work' },
+        // Canonical position 20 remains unauthored. Draft entries are visible
         // only in authoring preview; publication must preserve their prerequisites.
         { id: 'entry.world-history.law-and-kingship', lessonId: 'lesson.mesopotamia.law-and-kingship', position: 11, required: true, framing: 'See how Hammurabi turned a small kingdom into the most powerful in the land, then ran it with letters and laws carved in stone' },
       ],

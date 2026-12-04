@@ -2,7 +2,7 @@
 
 Issue: [ASH-103](https://linear.app/ashs-workshop/issue/ASH-103/research-and-publish-bronze-age-exchange-networks)
 Lesson ID: lesson.bronze-age.exchange-networks
-Research-note identity/version: Stage 0–3B research checkpoint, 2026-12-04
+Research-note identity/version: Stage 4–14B learner prototype, 2026-12-04
 Production record version: 2
 Journey/chapter/position: required World History, chapter 02 (Cities, States, and Bronze Age Networks), canonical position 19 (chapter entry position 9, after Akkad); production order 110
 Required or optional: required
@@ -25,14 +25,14 @@ Reply `all yes` or give numbered `yes / change / no` responses; a change needs o
 | # | Provisional teaching beat — one-sentence message | Visual that might help (or none) |
 | --- | --- | --- |
 | 1 | Bronze is copper plus a little tin, and tin is about thirty times rarer than copper and was mined only in a few places far from the cities, so every bronze tool depended on a long chain of people. | Map of copper and tin sources and the routes in this lesson |
-| 2 | By sea, around 2000–1750 BCE, merchants from Ur sailed down the Gulf to Bahrain to buy copper from Oman; one buyer's angry letter to the trader Ea-nasir about bad copper survives, and Sumer even had professional interpreters for traders from the Indus. | Photograph of the Ea-nasir tablet (CC BY-SA photo available) |
-| 3 | Overland, around 1950–1750 BCE, families from Assur sent tin and woollen cloth on donkeys about 1,000 km to Kanesh and sold them for silver; in Assur, Lamassī wove the cloth, spending months on each piece, and wrote to her husband defending its quality. About 23,000 of their letters survive because a fire baked them hard. | Photograph of a Kanesh letter in its sealed clay envelope (Met, public domain) |
-| 4 | The rulers of Kanesh signed treaties that kept caravans safe and repaid robberies, and in return took a share of the tin and cloth; some merchants slipped past on a "narrow road" to avoid the tax. This sets up the big question: should a ruler be allowed to tax goods that only pass through his land? | None; the story carries it |
+| 2 | By sea, from about 2300 to 1750 BCE, merchants from Ur sailed down the Gulf to Bahrain to buy copper from Oman; one buyer's angry letter to the trader Ea-nasir about bad copper survives, and centuries earlier a man in Sumer had a seal calling him an interpreter for the language of Meluhha, probably the Indus. | Photograph of the Ea-nasir tablet (CC BY-SA photo available) |
+| 3 | Overland, around 1950–1750 BCE, families from Assur sent tin and woollen cloth on donkeys about 1,000 km to Kanesh and sold them for silver; in Assur, Lamassī wove the cloth (probably months of work for each piece) and wrote back when her husband said it was not good enough. About 23,000 of the merchants' clay tablets survive because a fire baked them hard. | Photograph of a Kanesh letter in its sealed clay envelope (Met, public domain) |
+| 4 | The rulers of Kanesh signed treaties that kept caravans safe and repaid robberies, and in return took a small tax on the tin and cloth and first pick of the cloth; some merchants slipped past on a "narrow road" to avoid the tax. This sets up the big question: should a ruler be allowed to tax goods that only pass through his land? | None; the story carries it |
 | 5 | Around 1320 BCE a ship sank at Uluburun off Turkey carrying about ten tons of copper from Cyprus and one ton of tin, the right mix for bronze, plus glass, ebony and ivory from many lands; scientists still argue whether its tin came from Turkey, Central Asia or even Britain. | Photograph of a copper "oxhide" ingot from the wreck (CC BY-SA) |
 
 Material decision-changing caveat: the lesson can carry only about six names a reader must remember, so keeping beat 2 means the Gulf story stays short (Ea-nasir only, no Dilmun/Magan/Meluhha names); say `2 change: one sentence` to keep the Gulf as a brief earlier example instead.
 
-Optional explanation and the [research packet](#recent-challenge-audit-stages-3a3b) follow. Decision status: pending (shared 2026-12-04).
+Optional explanation and the [research packet](#recent-challenge-audit-stages-3a3b) follow. Decision status: responded 2026-12-04, “all yes”.
 
 ## Stage 0 — Work boundary
 
@@ -49,7 +49,7 @@ Supporting understandings:
 2. The best-recorded network ran overland: from about 1950 to 1750 BCE, merchant families from Assur sent tin and woollen cloth by donkey caravan about 1,000 km to Kanesh in central Anatolia and brought back silver and gold.
 3. The trade ran on family firms, letters, contracts, credit and taxes; women in Assur wove much of the cloth and wrote to their husbands about money and quality.
 4. Local rulers made treaties that kept caravans safe and in return took taxes and a first pick of the goods; some merchants dodged the taxes on a smuggling route.
-5. By sea the same need moved huge cargoes: the Uluburun ship, wrecked about 1300 BCE, carried about ten tons of Cypriot copper and about one ton of tin, the right mix for bronze, with goods from many lands.
+5. By sea the same need moved huge cargoes: the Uluburun ship, wrecked about 1320 BCE, carried about ten tons of Cypriot copper and about one ton of tin, the right mix for bronze, with goods from many lands.
 Evidence encounter: a Kanesh letter in its clay envelope (open-access Met records, below), with Lamassī's letter about her cloth (Michel 2020, text 165) as the quoted voice; the Uluburun copper and tin ingots as the second object.
 Prerequisites: lesson.technology.wheels-metals-and-work (bronze = copper + tin; tin rare and far away; Oman copper at Ur); lesson.writing.early-systems (clay tablets as records); lesson.mesopotamia.akkadian-empire (boats from distant lands at Agade; difference between contact and control).
 Common misconceptions: "trade in ancient times meant kings swapping gifts"; "ancient people did not travel far"; "bronze was made wherever people lived"; "merchants were the king's servants"; "trade began with coins" (no coins until much later; silver by weight); "the Bronze Age world was a set of separate civilizations".
@@ -172,5 +172,207 @@ Required main-lesson highlights: tin's rarity and distance; the Assur–Kanesh d
 Story Arc / Investigation depth candidates: "Where did the Uluburun tin come from?" (Powell vs Berger) as an Investigation with real isotope evidence; "How far did things travel?" (Baltic amber, Danish glass, Scandinavian copper); "Can a computer find a lost city?" (gravity model).
 Judgments or further research requested from product owner: (1) approve or change the five beats; (2) whether the Gulf sea route (beat 2, with Ea-nasir) earns its place given the name budget, or becomes one sentence; (3) whether the big question about taxing goods in transit is the right one.
 Packet shared (date/link): 2026-12-04, in the session handoff and on branch `cowork/ash-103-bronze-age-exchange-networks` (PR #103).
-Product-owner response: pending.
-Follow-up research and disposition: before claim selection, read the ATHE 62 edition (Pušu-kēn's arrest) or drop the arrest; resolve Ea-nasir's house location if used; verify BM image rights for the Ea-nasir tablet or use the CC BY-SA Commons photograph.
+Product-owner response: “all yes”, 2026-12-04 (11:21 ET). All five beats approved as written, including the short Gulf beat with Ea-nasir.
+Follow-up research and disposition (2026-12-04): Pušu-kēn's arrest is dropped from the lesson (ATHE 62 edition not read; the narrow road and the city assembly's warning carry beat 4). Ea-nasir's house is given only as "his house at Ur" (the street name conflicts between sources). The Ea-nasir tablet image will use the CC BY-SA 4.0 Commons photograph unless BM rights are confirmed. The big question was reworded from "goods that only pass through his land" to "make traders pay to bring goods into his land", because the Kanesh tax fell on goods entering the city to be sold (Veenhof 2020 p. 58); this is flagged in the touchpoint 2 packet.
+
+## Claim ledger
+
+All claims are registered in `content/lessons/bronze-age-exchange-networks.ts`. Review: main agent, 2026-12-04, against the source-ledger locators; subagent-read sources had their key numbers and pages re-checked by the main agent (Pulak 2008, Powell 2022) or rest on full-text transliteration plus translation (Nanni letter).
+
+| Claim ID and wording | Kind | Certainty | Sources | Counterevidence/limits | Missing perspective | Learner treatment | Review |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `claim.exchange.uluburun-discovery` — sponge diver, summer 1982, near Kaş; "biscuits with ears" | observation | high | pulak-2008, ina-uluburun | Diver's name (Mehmed Çakır) only in Bass 1986, not read | — | Opening hook | reviewed |
+| `claim.exchange.bronze-mix` — bronze = copper + a little tin; cargo ~10:1 | observation | high | pulak-2008, powell-2022 | Alloy ratios varied in practice | — | State | reviewed |
+| `claim.exchange.tin-rarity` — tin >30× less abundant; mined far from users | observation | high | powell-2022, dercksen-2022 | Crustal abundance is not the same as workable deposits | — | State | reviewed |
+| `claim.exchange.mesopotamia-resources` — southern Mesopotamia few natural resources | interpretation | high | horne-1998, met-first-cities-2003 | — | — | One clause | reviewed |
+| `claim.exchange.gulf-route` — Ur merchants to Dilmun/Bahrain; Magan copper, Indus goods; Dilmun few goods of its own | interpretation | high | met-first-cities-2003, cdli-uet5-81 | Dates span Akkadian to Old Babylonian; volumes secondary | Dilmun's own traders have no readable records | State with "about" dates | reviewed |
+| `claim.exchange.indus-goods` — ivory and carnelian from the Indus; some beads made at Ur | interpretation | moderate | met-first-cities-2003 | Local copies could also come through middlemen | — | One sentence | reviewed |
+| `claim.exchange.interpreter` — Shu-ilishu's seal: interpreter for Meluhha, probably the Indus | interpretation | moderate | met-first-cities-2003, possehl-2006 | Meluhha = Indus is consensus, not proof; seal date differs by chronology | — | "an interpreter for their language", no name | reviewed |
+| `claim.exchange.ea-nasir-trader` — Ea-nasir, Ur merchant c. 1750 BCE among Dilmun traders; letters found in his house | interpretation | high | cdli-uet5-81, moshenska-2026 | House location disputed; date by archive context | — | State | reviewed |
+| `claim.exchange.nanni-letter` — complaint: promised good copper, bad ingots offered, "take them or go", will choose ingots himself | observation | high | oppenheim-1967, cdli-uet5-81 | Only the customer's side survives | Ea-nasir's reply does not survive | Attributed paraphrase ("he wrote") | reviewed |
+| `claim.exchange.assur-merchants` — Assur families send tin and cloth to Kanesh, silver and gold back, c. 1950–1750 | observation | high | dercksen-2022, veenhof-2013 | Assur itself has almost no Old Assyrian evidence | — | State | reviewed |
+| `claim.exchange.tin-origin` — tin from the east via Susa; mines uncertain | interpretation | moderate | veenhof-2020-assur, dercksen-2022 | No tin of this trade isotope-tested | — | "perhaps as far as Afghanistan. Nobody knows exactly which mines" | reviewed |
+| `claim.exchange.journey` — ~1,000 km, ~six weeks | observation | high | dercksen-2022, veenhof-2013 | Veenhof also gives "at least five weeks" | — | State | reviewed |
+| `claim.exchange.big-caravan` — 348 donkeys, 5,655 kg tin, 6,612 textiles | observation | high | dercksen-2022 | One exceptional caravan | — | One vivid number | reviewed |
+| `claim.exchange.profit` — ~50% net profit | interpretation | moderate | dercksen-2022 | Modern estimate from accounts | — | "about half as much again" | reviewed |
+| `claim.exchange.merchant-quarter` — merchants' quarter at Kanesh; ~30 trading settlements | observation | high | veenhof-2013 | Counts vary (25–40) | — | "about 30" | reviewed |
+| `claim.exchange.tablets` — 23,000+ tablets; villagers sold many before 1948 excavations | observation | high | veenhof-2013, michel-2020 | Under half published | — | State | reviewed |
+| `claim.exchange.fire` — fire c. 1835 BCE; tablets preserved | observation | high | veenhof-2013, met-letter-case | Date on middle chronology | — | State | reviewed |
+| `claim.exchange.envelopes` — clay envelopes with recipients' names and sender's seal | observation | high | met-letter-case, veenhof-2013 | — | — | State | reviewed |
+| `claim.exchange.letters-with-goods` — letters travelled with goods | interpretation | high | met-private-letter, veenhof-2013 | — | — | State | reviewed |
+| `claim.exchange.family-firms` — family firms; partnerships of a dozen or so investors | observation | high | dercksen-2022 | — | — | State | reviewed |
+| `claim.exchange.private-trade` — trading for own profit, not salaried palace agents | interpretation | high | dale-polanyi, dercksen-2022 | Liverani: administered first and last stages | — | Stated once, positively | reviewed |
+| `claim.exchange.women-weaving` — wives and daughters wove much of the cloth, sold by male relatives | observation | high | dercksen-2022, michel-2020, veenhof-2013 | Much cloth also bought from southern Mesopotamia | — | State | reviewed |
+| `claim.exchange.lamassi` — Lamassī in Assur; husband Pūšu-kēn at Kanesh 20+ years | observation | high | michel-2020, veenhof-2013 | — | — | Husband not named (name budget) | reviewed |
+| `claim.exchange.cloth-size-time` — ~2.5 kg, ~4 × 4.5 m; probably months | interpretation | moderate | michel-2020 | Weaving time is an experimental estimate (142–155 days) | — | "probably took several months" | reviewed |
+| `claim.exchange.cloth-price` — ~15 shekels at Kanesh; ~10–12 back | interpretation | moderate | michel-2020 | Prices varied | — | State with "about" | reviewed |
+| `claim.exchange.lamassi-letter` — her reply about cloth "not good" and 10 shekels per trip | observation | high | michel-2020 | Translation is the editor's | Pūšu-kēn's letters to her largely lost or unpublished | Attributed paraphrase with one short quote | reviewed |
+| `claim.exchange.women-shares` — some women owned a share of a caravan | observation | high | dercksen-2022 | One named case on p. 89 | — | One sentence | reviewed |
+| `claim.exchange.treaties` — free movement even in war; compensation for robbery and killing | observation | high | veenhof-2020-assur, dercksen-2022 | Treaty texts survive from later in the period | — | State | reviewed |
+| `claim.exchange.kanesh-tax` — ~3% tin, 5% cloth, pre-emption of 10% cloth; Assur export tax | observation | high | veenhof-2020-assur | Rates changed over time | — | State as "about 3 in 100" | reviewed |
+| `claim.exchange.narrow-road` — smuggling route; city assembly warning | observation | high | gokcek-2017, veenhof-2020-assur | — | — | State plainly, no judgment | reviewed |
+| `claim.exchange.kanesh-end` — trade ended in the 1700s after wars | interpretation | moderate | dercksen-2022 | Several causes | — | One clause | reviewed |
+| `claim.exchange.uluburun-wreck` — c. 1320 BCE; 22,400+ dives, 42–61 m, 1984–1994 | observation | high | pulak-2008, ina-uluburun, powell-2022 | Date revised from c. 1305 | — | State | reviewed |
+| `claim.exchange.uluburun-metal` — ~10 t copper in 354 ingots, most oxhide; ~1 t tin | observation | high | pulak-2008, powell-2022 | — | — | State | reviewed |
+| `claim.exchange.cyprus-copper` — oxhide copper of this period from Cyprus | interpretation | high | oxalid, berger-2023 | Earliest Cretan oxhides partly non-Cypriot | — | "Tests of copper slabs like these show…" | reviewed |
+| `claim.exchange.uluburun-cargo` — glass, ebony, resin jars, gold ornament with Nefertiti's name, writing boards; many regions | observation | high | pulak-2008 | — | — | Queen unnamed (name budget) | reviewed |
+| `claim.exchange.uluburun-owner` — excavator: probably royal or elite shipment, Levant toward Greece; owner unknown | interpretation | moderate | pulak-2008 | Gift vs trade unresolved | — | Attributed to the excavator | reviewed |
+| `claim.exchange.isotope-method` — chemical traces compared with ores | interpretation | high | powell-2022, berger-2023 | Reference data incomplete | — | "a little like a fingerprint" (comparison stated as such) | reviewed |
+| `claim.exchange.tin-debate` — 2022 two-thirds Turkey, one-third Central Asia; 2023 rejects Central Asia, suggests Britain; unresolved | interpretation | contested | powell-2022, berger-2023, berger-2019 | — | — | Told once as detective work | reviewed |
+| `claim.exchange.dependence` — bronze cities depended on merchants, weavers, caravan workers, sailors and treaties | interpretation | moderate | dercksen-2022, veenhof-2020-assur, pulak-2008 | Synthesis | Donkey drivers and sailors leave few records | Closing statement | reviewed |
+
+## Central claim support
+
+| Claim ID | Source ID | Locator | Review |
+| --- | --- | --- | --- |
+| claim.exchange.assur-merchants | source.exchange.dercksen-2022 | pp. 75–79: tin and textiles exported from Assur to Anatolia for silver and gold | main agent, 2026-12-04, close-reviewed |
+| claim.exchange.assur-merchants | source.exchange.veenhof-2013 | p. 28: tin and textiles to Anatolia, silver and gold back | main agent, 2026-12-04, close-reviewed |
+| claim.exchange.journey | source.exchange.veenhof-2013 | p. 38 ("six weeks"); p. 41 ("at least five weeks") | main agent, 2026-12-04, close-reviewed |
+| claim.exchange.journey | source.exchange.dercksen-2022 | p. 76: Kanesh "a thousand kilometres away" | main agent, 2026-12-04, close-reviewed |
+| claim.exchange.big-caravan | source.exchange.dercksen-2022 | p. 90: Imdi-ilum's caravan, 348 donkeys, 5,655 kg tin, 6,612 textiles | main agent, 2026-12-04, close-reviewed |
+| claim.exchange.private-trade | source.exchange.dercksen-2022 | pp. 75, 85–86: family firms driven by profit; naruqqum partnerships | main agent, 2026-12-04, close-reviewed |
+| claim.exchange.private-trade | source.exchange.dale-polanyi | section on Old Assyrian trade: Veenhof 1972 p. 356 and Larsen 1982 against Polanyi's salaried, risk-free trader | main agent, 2026-12-04, close-reviewed |
+| claim.exchange.lamassi-letter | source.exchange.michel-2020 | p. 268, text 165 (BIN 6 11), obv. 7–10 and rev. 15–18 | main agent, 2026-12-04, close-reviewed |
+| claim.exchange.women-weaving | source.exchange.michel-2020 | pp. 256–263, section "Weaving as a Remunerative Profession" | main agent, 2026-12-04, close-reviewed |
+| claim.exchange.treaties | source.exchange.veenhof-2020-assur | p. 67 n. 34: free movement even during war; compensation for robbery and bloodshed | main agent, 2026-12-04, close-reviewed |
+| claim.exchange.kanesh-tax | source.exchange.veenhof-2020-assur | p. 58 (tin c. 3%, textiles 5%, 10% pre-emption); p. 70 (Assur export tax) | main agent, 2026-12-04, close-reviewed |
+| claim.exchange.narrow-road | source.exchange.gokcek-2017 | pp. 41–42: harrān sūqinnim, side route used to avoid taxes | main agent, 2026-12-04, close-reviewed |
+| claim.exchange.narrow-road | source.exchange.veenhof-2020-assur | p. 66: city assembly warning against smuggling | main agent, 2026-12-04, close-reviewed |
+| claim.exchange.nanni-letter | source.exchange.oppenheim-1967 | pp. 82–83, letter no. 12 (UET 5 81) | research subagent full read, main agent line check against CDLI, 2026-12-04, close-reviewed |
+| claim.exchange.nanni-letter | source.exchange.cdli-uet5-81 | object BM 131236: obv. 7–8, 11–15; rev. 6, 23–26 | research subagent and main agent, 2026-12-04, close-reviewed |
+| claim.exchange.uluburun-metal | source.exchange.pulak-2008 | p. 291 (354 copper ingots, 317 oxhide, ~10 t); p. 293 (tin nearly one ton) | main agent re-check, 2026-12-04, close-reviewed |
+| claim.exchange.uluburun-wreck | source.exchange.pulak-2008 | p. 289: 1982 discovery, 42–61 m, 22,400+ dives | main agent re-check, 2026-12-04, close-reviewed |
+| claim.exchange.tin-debate | source.exchange.powell-2022 | section "Mesozoic-Cenozoic ore groups" (68 ingots, 65%, Taurus); section "Paleozoic ores groups" (35 ingots) | main agent re-check, 2026-12-04, close-reviewed |
+| claim.exchange.tin-debate | source.exchange.berger-2023 | section "The Mushiston deposit", Fig. 4; Conclusion (south-west England, "not incontrovertible") | research subagent full read, 2026-12-04, close-reviewed |
+| claim.exchange.cyprus-copper | source.exchange.oxalid | case study section on oxhide ingots: "only made of Cypriot copper" | research subagent, 2026-12-04, close-reviewed |
+| claim.exchange.gulf-route | source.exchange.met-first-cities-2003 | pp. 307–308 (Potts): Dilmun passing Magan copper and Indus goods to Ur | research subagent, 2026-12-04, close-reviewed |
+
+## Content triage
+
+| Candidate idea | Essential/supporting/enrichment/deferred/rejected | Why | Destination |
+| --- | --- | --- | --- |
+| Tin's rarity and distance | Essential | The problem the lesson answers | Section 1 |
+| Uluburun discovery as hook and return | Supporting | Story spine and evidence encounter | Sections 1 and 6 |
+| Gulf copper route and Ea-nasir letter | Supporting | Earlier sea route; trust at a distance (owner kept beat 2) | Section 2 |
+| Interpreter for the Indus language | Enrichment kept as one sentence | Surprising true detail; owner approved | Section 2 |
+| Assur–Kanesh caravans, numbers, profit | Essential | Main mechanism | Section 3 |
+| How the tablets survived | Supporting | How we know, once | Section 3 |
+| Family firms, Lamassī, women's weaving | Essential | People, stakes and the cost of cloth | Section 4 |
+| Treaties, taxes, narrow road | Essential | Big question material | Section 5 |
+| Pušu-kēn's arrest | Rejected for now | Single unread source | Note only |
+| Polanyi debate | Supporting, said positively | Corrects "kings swapped gifts" once | Section 3, one sentence |
+| Uluburun cargo, Cyprus copper, tin debate | Essential | Second network, evidence encounter, real open question | Section 6 |
+| Amarna letters from Alashiya | Deferred | Diplomacy and Rivalry (position 23) | — |
+| Seima-Turbino, Scandinavia, amber, Danish glass | Deferred | Steppe lesson; possible Investigation | — |
+| Gravity model of lost cities | Deferred | Investigation | — |
+| Ea-nasir meme | Rejected | Contradicted framing; motive claims | — |
+| Cape Gelidonya | Rejected for now | Adds a name; no teaching job here | — |
+
+## Learning blueprint
+
+Essential question: How did people get tin for their bronze when it came from so far away, and who made that trade work?
+Durable understanding: Bronze Age cities needed metals they could not get at home, so they depended on merchant families, weavers, caravan workers, sailors and rulers' agreements to move tin and copper across mountains and seas.
+Supporting understandings: (1) Tin was rare and mined far away. (2) Assur's families sent tin and cloth by donkey to Kanesh and sold them for silver, for profit. (3) The trade was a family business, with women weaving the cloth and letters holding it together. (4) Rulers kept roads safe in return for taxes; some merchants smuggled. (5) By about 1320 BCE single ships carried copper and tin in bronze proportions, and where the tin was mined is still argued.
+Prerequisites: bronze is copper plus tin and tin was rare (lesson.technology.wheels-metals-and-work); clay tablets as records (lesson.writing.early-systems); rulers dealing with distant cities (lesson.mesopotamia.akkadian-empire).
+Misconceptions: "ancient trade was kings swapping gifts"; "merchants worked for the king"; "people in the past did not travel far"; "bronze could be made anywhere".
+Indispensable vocabulary: bronze, tin, caravan, treaty, tax, ingot, shekel (explained in the sentence).
+Evidence encounter: a Kanesh letter in its sealed clay envelope; Lamassī's letter; the Uluburun copper ingot.
+Historical-thinking move: explaining how something worked across distance (cause and mechanism), then weighing a trade-off (the tax).
+Retrieve: lesson.technology.wheels-metals-and-work — bronze needs tin, and tin is found in few places far from the cities (re-said in the opening, not assumed).
+Extend: the same tin problem is answered by people: family firms, contracts, letters, treaties and taxes; the Akkad lesson's "contact is not control" returns as private traders working under many rulers.
+Revisit: lesson.steppe.chariots-and-mobility (planned; other networks moving metal and horses) and lesson.bronze-age.diplomacy-and-rivalry (planned; kings' letters and gifts, including copper from Cyprus).
+Reasoning progression: Wheels compared dated finds to say where wheels appeared → this lesson explains a working system from its own records and weighs a rule (the tax) → Diplomacy and Rivalry weighs what kings' letters claim against trade evidence.
+Transfer plan: the Uluburun tin debate gives the learner unfamiliar scientific evidence to read in the prose; a full transfer task on isotope evidence is deferred to a possible Investigation ("Where did the Uluburun tin come from?").
+Completion versus mastery: completion records the multiple-choice best answer and a sincere written position; a parent's review of the written reason is the only check of understanding; mastery would show as a learner explaining a different trade route (for example Ghana's gold and salt, position 66) with the same parts.
+Required sincere-attempt evidence: the multiple-choice best answer and a written answer of at least 20 characters to the big question.
+Story spine: the Uluburun "biscuits with ears" open the lesson and return at the end; between them, tin travels with the Assur families.
+Memorable moments: the diver's "biscuits with ears"; the angry copper letter to Ea-nasir; Lamassī answering that her cloth is good enough; the 348-donkey caravan; smugglers on the narrow road; ten tons of copper and one ton of tin on one ship.
+
+## Kid's question
+
+Plain words first, then checked against the claim ledger (runbook Stage 6A). The draft checks go in the Prompt rationale table.
+
+Kid's question: How did people get tin for their bronze when it came from so far away?
+Kid's answer: Merchant families from Assur bought tin that came from far to the east and sent it, with cloth the women wove, on donkeys for six weeks to Kanesh in Turkey, where they sold it for silver. Kings along the road kept the caravans safe and taxed them. Later, whole ships carried copper and tin across the sea.
+Big question: Should traders have to pay a ruler to bring goods into his land? (From the Kanesh treaty: safe roads and repaid robberies in return for a share of every load; some merchants took the narrow road.)
+How we know, in one line: more than 23,000 of the merchants' own clay tablets survived a fire at Kanesh.
+
+## Section/component storyboard
+
+| Order | Section ID | Learner-facing heading | Point (one sentence a kid could repeat) | Authoring purpose (not shown) | Claims/sources | Module | Media/action | Transition |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | section.exchange.tin-problem | Why tin had to travel | Bronze needed tin, and tin was rare and mined only in a few places far from the cities, so it had to travel a long way. | Open on the Uluburun find and establish the tin problem. | uluburun-discovery, bronze-mix, tin-rarity | prose, guess | Locator map (planned) | "Long before that ship sank…" |
+| 2 | section.exchange.gulf-copper | Copper and tin by sea, across the Gulf | Ships brought copper and tin to the cities of southern Iraq by way of Bahrain, and buyers had to trust sellers far away. | Early sea route and the trust it needed. | mesopotamia-resources, gulf-route, interpreter, ea-nasir-trader, nanni-letter | prose ×2 | Ea-nasir tablet photo (planned) | "In the same centuries, far to the north…" |
+| 3 | section.exchange.donkey-caravans | Donkey caravans from Assur to Kanesh | Merchant families in Assur sent tin and cloth by donkey about six weeks to Kanesh and sold them for silver, for their own profit; their tablets survived a fire. | Main mechanism and how we know. | assur-merchants, tin-origin, women-weaving, journey, big-caravan, profit, private-trade, merchant-quarter, tablets, fire, envelopes, letters-with-goods | prose ×3 | Met letter in envelope (planned); optional caravan hero | "Families ran the trade." |
+| 4 | section.exchange.family-business | Lamassī and the family business | The trade was a family business: women in Assur wove the cloth, and letters kept families working together across 1,000 km. | Stakes and people. | family-firms, women-weaving, lamassi, cloth-size-time, cloth-price, lamassi-letter, women-shares | prose ×2 | none | "On the way to Kanesh…" |
+| 5 | section.exchange.taxes-and-roads | Taxes and safe roads | Rulers kept caravans safe and repaid robberies, and in return took taxes; some merchants smuggled to avoid paying. | Big-question material on both sides. | treaties, kanesh-tax, narrow-road | prose ×2 | none | "Around 1320 BCE, centuries after…" |
+| 6 | section.exchange.uluburun-ship | The Uluburun ship | One ship carried both metals of bronze, from different places, across the sea; scientists still argue where its tin was mined, but it came from far away. | Return to the wreck; evidence encounter. | uluburun-wreck, uluburun-metal, cyprus-copper, bronze-mix, uluburun-cargo, isotope-method, tin-debate | prose ×2 | Oxhide ingot photo (planned) | "So how did people get tin…" |
+| 7 | section.exchange.understanding | How tin reached the cities | Families, caravans, ships, weavers, letters and rulers together moved tin to the cities that needed it. | Answer the opening question (guess payoff), then checks. | dependence, assur-merchants, journey, treaties | prose, prompt ×2 | — | journey next action |
+
+## Terms
+
+| Term ID | Label (aliases) | Kind | Definition (≤ 30 words, two sentences) | Gloss (featured only, ≤ 10 words) | Featured | Primary section | Claims/sources | Marked in sections |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| term.exchange.assur | Assur | place | Ancient city on the Tigris in northern Iraq; its merchant families sent tin and cloth to Kanesh. | City whose merchant families ran the tin trade | yes | donkey-caravans | assur-merchants / dercksen-2022 | 3 |
+| term.exchange.kanesh | Kanesh | place | Ancient city in the middle of Turkey; Assur's merchants lived in their own quarter there. | City in Turkey where the caravans sold their tin | yes | donkey-caravans | assur-merchants, merchant-quarter | 3 |
+| term.exchange.lamassi | Lamassī | person | Woman of Assur who wove cloth for her husband to sell; her letters survive. | Weaver in Assur who wrote to her husband | yes | family-business | lamassi, women-weaving | 4 |
+| term.exchange.ea-nasir | Ea-nasir | person | Merchant of Ur, in southern Iraq, c. 1750 BCE, who sailed to Bahrain for copper; a customer's complaint to him survives. | Merchant of Ur who sailed to Bahrain for copper | yes | gulf-copper | ea-nasir-trader, nanni-letter | 2 |
+| term.exchange.uluburun | Uluburun | place | Rocky point on Turkey's south coast where a copper-and-tin ship sank c. 1320 BCE. | Rocky point in Turkey where a metal ship sank | yes | uluburun-ship | uluburun-wreck, uluburun-metal | 6 |
+| term.exchange.caravan | caravan | word | Pack animals and people travelling together. | Pack animals and people travelling together | yes | donkey-caravans | journey, big-caravan | 3 |
+| term.exchange.treaty | treaty | word | A sworn agreement between rulers or cities. | A sworn agreement between rulers or cities | yes | taxes-and-roads | treaties, kanesh-tax | 5 |
+| term.exchange.ingot (ingots) | ingot | word | A slab of metal made to be carried and traded. | A slab of metal made for carrying and trading | yes | uluburun-ship | uluburun-metal | 6 |
+| term.exchange.bronze | bronze | word | Hard metal of copper melted with a little tin. | — | no | tin-problem | bronze-mix | 1 |
+
+## Media decisions
+
+| Intention ID | Section ID | Teaching question | Form | Evidence/claim basis | Depiction label | Accessible equivalent | Stage 14A treatment | Final review |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| map (Recommended) | tin-problem | Where were the copper, the tin road and the cities? | Historical locator map, Akkad visual standard | gulf-route, assur-merchants, journey, uluburun-wreck, cyprus-copper | Map | Orientation sentence and place list | Dev annotation | Stage 15, map runbook |
+| Ea-nasir tablet (Recommended) | gulf-copper | What did the customer's letter look like? | Evidence photograph | ea-nasir-trader, nanni-letter | Photograph of the real object | Alt text describing a small, densely written clay tablet | Dev annotation | Commons CC BY-SA 4.0 (Zunkir); BM rights unconfirmed |
+| Kanesh letter in envelope (Recommended core) | donkey-caravans | What did a merchant's sealed letter look like? | Evidence photograph | envelopes, letters-with-goods | Photograph of the real object | Alt text: small clay envelope with seal rolled across it | Dev annotation | Met 1983.135.4c, public domain |
+| Oxhide ingot (Recommended core; card art) | uluburun-ship | What did ten tons of copper look like, one slab at a time? | Evidence photograph | uluburun-metal, cyprus-copper | Photograph of the real object | Alt text: flat four-cornered copper slab | Dev annotation | Commons CC BY-SA 4.0 (Zunkir) |
+| Caravan hero (Preferred / optional) | donkey-caravans | What might a caravan crossing hill country have looked like? | Generated reconstruction (ChatGPT, owner) | big-caravan, journey | Reconstruction | Caption saying it is an imagined scene | Dev annotation | Optional follow-up |
+| Taxes section | taxes-and-roads | — | No media | — | — | — | — | Text is clearer |
+
+ChatGPT-ready prompt for the optional caravan hero (owner's standing preference; no source image needed because it depicts no specific real object):
+
+```text
+Create a wide, realistic, painterly illustration for a history lesson for 12-year-olds. Scene: a donkey caravan around 1900 BCE crossing dry, rolling hill country with mountains ahead, on the route from the city of Assur (northern Iraq) toward central Anatolia (Turkey). About fifteen grey-brown donkeys walk in a line, each carrying two bulging packs: some packs are wrapped bundles of folded woollen cloth in natural cream, brown and muted red, others are smaller heavy sacks (tin). Five or six men walk with them in plain knee-length woollen tunics and cloaks, sandals, short beards, one holding a staff; no armour, no weapons except one short dagger at a belt. Late-afternoon light, dust, a narrow track. Do not show writing, banners, coins, horses, camels, chariots, wheeled carts, modern objects, or any lettering or labels in the image. Keep the style calm and natural, not heroic or cartoonish. Landscape 16:9.
+```
+
+## Knowledge Card decision
+
+Decision: card
+Rationale: the Uluburun copper ingot is the object a learner would want to keep: a real, striking slab that carries the lesson's whole problem (copper from Cyprus, packed with tin for bronze, on a ship from many lands), distinct from existing cards (wheel, Indus seal, law stele).
+Stable card ID, category, and class: `card.exchange.uluburun-ingot`, artifact, witness; `unlockLessonId: lesson.bronze-age.exchange-networks`.
+Understanding anchored: bronze depended on metal moved across long distances by many people.
+Sources and visual brief: pulak-2008, oxalid, powell-2022; art = Commons photograph of an Uluburun copper oxhide ingot in the Bodrum Museum (CC BY-SA 4.0), shown whole; depiction label "Photograph of a copper ingot from the Uluburun wreck". Draft facts: about ten tons of copper in 354 slabs; copper mined on Cyprus; carried with about one ton of tin, one part to ten; found after a sponge diver reported "biscuits with ears" in 1982.
+
+## Prompt rationale
+
+| Prompt ID | Question (draft at 6A, final at 12) | Sentence of the kid's answer it checks | Plant list: what the lesson must show first | Misconception a wrong choice exposes | Kid reader's restatement and yes/sort of/no (14C) |
+| --- | --- | --- | --- | --- | --- |
+| prompt.exchange.how-tin-reached-kanesh | Around 1900 BCE, tin from far to the east was sold at Kanesh, in the middle of what is now Turkey. How did that tin get to Kanesh? | "Merchant families from Assur … sent it … on donkeys … to Kanesh … where they sold it for silver." | Assur families buy tin from the east; donkeys; six weeks; sold for silver; family businesses for profit (section 3) | king-gift: "trade was kings swapping gifts"; river-ships: mixing up the Gulf sea route with the overland route | (14C) |
+| prompt.exchange.tax-on-goods | The ruler of Kanesh kept caravans safe and took a share of every load. Some merchants took the narrow road to avoid paying. Should traders have to pay a ruler to bring goods into his land? Give one reason from the lesson. | "Kings along the road kept the caravans safe and taxed them." | Treaty promises (free travel, repaid robberies); tax rates; narrow road and assembly warning (section 5); what a weaver got back (section 4) | — (big question; no single answer) | (14C) |
+
+Guess before reading (optional, runbook Stage 9; not a check, never graded):
+
+| Guess ID | Question (one real question, no single right answer) | Sentence starter | Payoff module: the paragraph that answers it | Kid reader's restatement (14C) |
+| --- | --- | --- | --- | --- |
+| guess.exchange.tin-from-far-away | A city wants bronze, but the nearest tin is more than a thousand kilometres away. How do you think its people got tin? | I think they got tin by | module.exchange.closing ("So how did people get tin from so far away? …") | (14C) |
+
+## Journey framing (Stage 13)
+
+Entry `entry.world-history.exchange-networks`, chapter "Cities, States, and Bronze Age Networks", position 9 (canonical position 19, after Akkad and before Hammurabi's Babylon; canonical position 20 remains unauthored). Framing: "Follow tin by donkey caravan and by ship to see who made long-distance trade work." No navigation section; the journey's next action follows completion.
+
+## Ages 11–15 transformations
+
+Initial drafting reference: roughly 12–13; age fit remains a hypothesis until observed with learners.
+
+- Isotope provenance → "tiny chemical traces, a little like a fingerprint", with the 2022/2023 disagreement told as one short detective story.
+- Polanyi vs market debate → one positive sentence: family businesses working for their own profit, not servants of a king.
+- Tax percentages → "about 3 parts in every 100" and "one piece in every ten".
+- Shekel → "a weight of silver", in the sentence.
+- Many Gulf names (Dilmun, Magan, Meluhha) → modern places (Bahrain, Oman) and "much farther east"; Ur and the Indus valley dropped from the text after the names pass.
+- Pūšu-kēn, Imdi-ilum, Nanni, Shu-ilishu, Nefertiti, Ur, the Tigris, Anatolia, Greece → described or cut (name budget).
+- Weaving time estimate → "probably took several months".
