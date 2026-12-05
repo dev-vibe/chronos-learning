@@ -211,7 +211,7 @@ export const exchangeTerms: NonNullable<Lesson['terms']> = [
 ];
 
 export const exchangeLesson: Lesson = {
-  id: lessonId, legacyAliases: [], status: 'draft',
+  id: lessonId, legacyAliases: [], status: 'published',
   title: 'Bronze Age Exchange Networks', masthead: 'About 4,300 to 3,300 years ago', place: 'The Middle East and eastern Mediterranean · from the Gulf to Turkey and Cyprus',
   chronology: { startYear: -2300, endYear: -1300, display: 'c. 2300–1300 BCE', approximate: true },
   significance: 'Cities that made bronze needed tin and copper from far away. Merchant families, weavers, sailors and the rulers who taxed and protected the roads moved metal, cloth and letters across seas and mountains.',

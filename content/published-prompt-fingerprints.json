@@ -10,6 +10,10 @@
       "lessonId": "lesson.mesopotamia.akkadian-empire",
       "fingerprint": "a7eb9e7b419fa8d2b946ba3f0c7d5affd98df9d75b96b9dbdbaa80d5924f4d07"
     },
+    "guess.exchange.tin-from-far-away": {
+      "lessonId": "lesson.bronze-age.exchange-networks",
+      "fingerprint": "5f9b4c22a840e51a3acfd95c9f2a8a497f3ca87fee50e266f04bd8307e4c7401"
+    },
     "guess.hammurabi.far-off-field": {
       "lessonId": "lesson.mesopotamia.law-and-kingship",
       "fingerprint": "09cb6432a410df60f5b04c4fe51cc70e43a11d9ac18b8fa0832363fa1d341ea0"
@@ -94,6 +98,14 @@
     "prompt.egypt.source-and-gap": {
       "lessonId": "lesson.egypt.nile-state",
       "fingerprint": "4157b639d9db3d4df0b6ee9c596ffb6f54b192255a9f0bd5f502e2d707828ff9"
+    },
+    "prompt.exchange.how-tin-reached-kanesh": {
+      "lessonId": "lesson.bronze-age.exchange-networks",
+      "fingerprint": "50a997380e828a8457d598c5fc6c62469a0e1bb286abc9b3ab66ebf0945e3b29"
+    },
+    "prompt.exchange.tax-on-goods": {
+      "lessonId": "lesson.bronze-age.exchange-networks",
+      "fingerprint": "bc32166c2e974f3bc2663754837223537f7f7efb415b283f71e47bc223c611e4"
     },
     "prompt.farming.house-pattern": {
       "lessonId": "lesson.farming.settlements",

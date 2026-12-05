@@ -1,5 +1,4 @@
 import type { LessonPrototypeReview } from '../src/infrastructure/content/prototypeReview';
-import { exchangePrototypeReview } from './prototype-reviews/bronze-age-exchange-networks';
 
 /**
  * Development and authoring-only review metadata.
@@ -8,4 +7,4 @@ import { exchangePrototypeReview } from './prototype-reviews/bronze-age-exchange
  * imports it only in Vite development preview mode, while lesson gate scripts
  * import it directly for deterministic validation.
  */
-export const chronosPrototypeReviews: readonly LessonPrototypeReview[] = [exchangePrototypeReview];
+export const chronosPrototypeReviews: readonly LessonPrototypeReview[] = [];
