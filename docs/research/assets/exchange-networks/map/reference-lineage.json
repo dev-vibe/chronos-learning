@@ -1,0 +1,186 @@
+{
+  "method": "deterministic palette edit of georeferenced Natural Earth relief (Akkad palette; water mask from Natural Earth 1:50m land and lake polygons), then reviewed site, sea-label and note overlays; modern orientation only",
+  "script": "scripts/media/exchange-networks-map.mjs",
+  "adaptedFrom": "scripts/media/wheels-metals-map.mjs",
+  "vectors": {
+    "land": {
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_land.geojson",
+      "version": "Natural Earth v5.1.2",
+      "sha256": "e874b27a51d146452be360cafb3cc50c86001074a67d534113e6534682f9826b"
+    },
+    "lakes": {
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_lakes.geojson",
+      "version": "Natural Earth v5.1.2",
+      "sha256": "d350b75978b26fe839b797c2c529b2fb8f47fb3983c03f4964e36d5df9378a52"
+    },
+    "license": "Public domain"
+  },
+  "raster": {
+    "url": "https://naturalearth.s3.amazonaws.com/50m_raster/HYP_50M_SR_W.zip",
+    "name": "Natural Earth 1:50m Cross Blended Hypso with Shaded Relief and Water (HYP_50M_SR_W)",
+    "version": "2.0.0",
+    "zipSha256": "57d89405e8f7d1e5d1cca11701d394b3d45aea75b301a6992ad5571eff64527a",
+    "tifSha256": "925ec796d213adf3036db5e316d2a17ebbadf9f03f29fb20d320b340944293d5",
+    "license": "Public domain"
+  },
+  "siteData": {
+    "path": "docs/research/assets/exchange-networks/map/sites.json",
+    "sha256": "eaef132a977780e6feb360f26761f8e0ce863ab21f0402e5a13df1c52aa0f31e",
+    "points": {
+      "Assur": [
+        886.1448000000001,
+        383.81566083999996
+      ],
+      "Kanesh": [
+        595.7193523809524,
+        231.33530480000005
+      ],
+      "Ur": [
+        994.4550095238096,
+        585.65698776
+      ],
+      "Bahrain": [
+        1162.6878476190475,
+        798.06619388
+      ],
+      "Copper mines of Oman": [
+        1452.473104761905,
+        952.1636249999999
+      ],
+      "Uluburun wreck": [
+        368.98411428571427,
+        353.58270403999995
+      ],
+      "Copper mines of Cyprus": [
+        499.70365714285714,
+        407.38046823999986
+      ]
+    }
+  },
+  "approximatePoints": [
+    "Copper mines of Oman",
+    "Uluburun wreck",
+    "Copper mines of Cyprus"
+  ],
+  "labelOffsets": {
+    "Assur": [
+      24,
+      -10,
+      "start"
+    ],
+    "Kanesh": [
+      24,
+      -10,
+      "start"
+    ],
+    "Ur": [
+      -24,
+      14,
+      "end"
+    ],
+    "Bahrain": [
+      -24,
+      20,
+      "end"
+    ],
+    "Copper mines of Oman": [
+      -24,
+      14,
+      "end"
+    ],
+    "Uluburun wreck": [
+      -20,
+      48,
+      "end"
+    ],
+    "Copper mines of Cyprus": [
+      24,
+      14,
+      "start"
+    ]
+  },
+  "seaLabels": [
+    [
+      "Mediterranean Sea",
+      26.2,
+      33.3
+    ],
+    [
+      "Black Sea",
+      35,
+      42.75
+    ],
+    [
+      "Persian Gulf",
+      52.6,
+      26.75,
+      "start"
+    ]
+  ],
+  "note": {
+    "lines": [
+      "Tin came from lands",
+      "far to the east"
+    ],
+    "anchorLonLat": [
+      61.6,
+      35.6
+    ],
+    "arrow": false
+  },
+  "bounds": {
+    "west": 20,
+    "east": 62,
+    "south": 19,
+    "north": 44
+  },
+  "insetBounds": {
+    "west": -25,
+    "east": 110,
+    "south": -40,
+    "north": 72
+  },
+  "inset": {
+    "x": 36,
+    "y": 778,
+    "width": 372,
+    "height": 309
+  },
+  "size": {
+    "width": 1600,
+    "height": 1123
+  },
+  "projection": "equidistant cylindrical (equirectangular), standard parallel 32°N; modern coastlines; no ancient border, shoreline, route or arrow",
+  "palette": {
+    "sourceCropSha256": "bd5ce68e239d57f86a54cc7d5017bf2837e0669425ecef4648c9e39d2fd25959",
+    "coloredBaseSha256": "0f49d30ce913c42b7f86893abd9d49d5583131771b563e5986987fac1b002cbb"
+  },
+  "approvedRasterLabels": [
+    "Assur",
+    "Kanesh",
+    "Ur",
+    "Bahrain",
+    "Oman copper",
+    "Uluburun wreck",
+    "Cyprus copper",
+    "Mediterranean Sea",
+    "Black Sea",
+    "Persian Gulf",
+    "Tin came from lands",
+    "far to the east",
+    "Europe",
+    "Africa",
+    "Asia"
+  ],
+  "outputSha256": "3f5c71e150ae60f171632017ca743f561e724cfbeab5808001db9b96b1f4b98c",
+  "runtime": {
+    "path": "public/images/exchange-networks/exchange-networks-locator.jpg",
+    "encoder": "sharp 0.35.3 (libvips 8.18.3)",
+    "options": {
+      "quality": 90,
+      "mozjpeg": true
+    },
+    "flattenBackground": "#ffffff",
+    "sha256": "70a0a86778a9c09cbce388318cda03e7b8cdd1bf452c881c5d29efeec36625bc"
+  }
+}

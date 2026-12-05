@@ -2,7 +2,7 @@
 
 Issue: [ASH-103](https://linear.app/ashs-workshop/issue/ASH-103/research-and-publish-bronze-age-exchange-networks)
 Lesson ID: lesson.bronze-age.exchange-networks
-Research-note identity/version: Stage 4–14B learner prototype, 2026-12-04
+Research-note identity/version: Stage 15–18 implementation and publication, 2026-12-05
 Production record version: 2
 Journey/chapter/position: required World History, chapter 02 (Cities, States, and Bronze Age Networks), canonical position 19 (chapter entry position 9, after Akkad); production order 110
 Required or optional: required
@@ -340,6 +340,264 @@ ChatGPT-ready prompt for the optional caravan hero (owner's standing preference;
 Create a wide, realistic, painterly illustration for a history lesson for 12-year-olds. Scene: a donkey caravan around 1900 BCE crossing dry, rolling hill country with mountains ahead, on the route from the city of Assur (northern Iraq) toward central Anatolia (Turkey). About fifteen grey-brown donkeys walk in a line, each carrying two bulging packs: some packs are wrapped bundles of folded woollen cloth in natural cream, brown and muted red, others are smaller heavy sacks (tin). Five or six men walk with them in plain knee-length woollen tunics and cloaks, sandals, short beards, one holding a staff; no armour, no weapons except one short dagger at a belt. Late-afternoon light, dust, a narrow track. Do not show writing, banners, coins, horses, camels, chariots, wheeled carts, modern objects, or any lettering or labels in the image. Keep the style calm and natural, not heroic or cartoonish. Landscape 16:9.
 ```
 
+## Image lifecycle
+
+All lesson images are listed here. The locator map block follows the photographs.
+
+### `media.exchange.ea-nasir-letter` — evidence: the customer’s letter to Ea-nasir
+
+#### 1. Reasoning and source basis
+
+- Teaching job: let the learner see the actual complaint letter the section tells
+- Governing claim IDs: claim.exchange.ea-nasir-trader, claim.exchange.nanni-letter
+- Factual/historical sources: cdli-uet5-81, oppenheim-1967, moshenska-2026
+- Why image instead of no media: the letter is a real surviving object; seeing it makes the story concrete
+- Depiction and uncertainty boundary: photograph of the real tablet (BM 131236); no translation shown in the image
+
+#### 2. Reference image or reviewed data actually used
+
+| Reference preview | Origin and permitted use |
+| --- | --- |
+| ![Reference for media.exchange.ea-nasir-letter](assets/exchange-networks/ea-nasir-tablet-zunkir-1920.jpg) | Creator/institution: Zunkir (Wikimedia Commons), object in the British Museum<br>Canonical origin: https://commons.wikimedia.org/wiki/File:Complaint_tablet_to_Ea-Nasir_2020.jpg (Commons 1920 px rendition; the full-size original was rate-limited)<br>License/use: CC BY-SA 4.0<br>Accessed: 2026-12-05 |
+
+- Repository research copy and SHA-256: `docs/research/assets/exchange-networks/ea-nasir-tablet-zunkir-1920.jpg` — ce36e48adb379f604d91f01179998c39ea737dd670d6c976ff2fb32611ed595c
+- Edit mode: direct use
+- Visual relationship to preserve: the whole object as photographed, its proportions, surface and every visible mark
+- Locked layout/detail invariants (required for style-only transformation): not applicable (direct use; resize and JPEG compression only)
+- Details not to copy or infer: nothing added, removed or retouched
+
+| Depicted real subject / composite panel | Actual subject reference and object/accession or figure ID | Input path and SHA-256 | Physical or measured details to preserve | Final fidelity verdict |
+| --- | --- | --- | --- | --- |
+| Clay letter to Ea-nasir, BM 131236 (UET 5 81) | the photograph itself | `docs/research/assets/exchange-networks/ea-nasir-tablet-zunkir-1920.jpg` — ce36e48adb379f604d91f01179998c39ea737dd670d6c976ff2fb32611ed595c | tablet shape, written face and inscribed left edge, museum stand | pass |
+
+- Separate style/layout-only references: none
+- Unsupported subjects omitted or replaced with native text: none
+
+#### 3. Generation or transformation
+
+- Operation: direct licensed use (resize and JPEG compression only)
+- Reviewed data/code paths and versions (for deterministic output): Pillow LANCZOS resize to the runtime width, JPEG quality 88, progressive
+- Every actual input path and SHA-256: `docs/research/assets/exchange-networks/ea-nasir-tablet-zunkir-1920.jpg` — ce36e48adb379f604d91f01179998c39ea737dd670d6c976ff2fb32611ed595c
+- Tool/model/date: Python Pillow, 2026-12-05
+- Complete prompt, including subject-to-reference mapping and prohibition on invented physical or measured details (`No generation` when applicable): No generation
+- Exact transformation:
+
+```text
+Pillow: Image.open('docs/research/assets/exchange-networks/ea-nasir-tablet-zunkir-1920.jpg').resize((1100, 1602), Image.LANCZOS).save('public/images/exchange-networks/ea-nasir-letter.jpg', quality=88, optimize=True, progressive=True)
+No crop, no colour change, no retouching. No generation.
+```
+
+- Candidate/rejection record: one candidate; accepted
+
+#### 4. Accepted final image
+
+| Reference used | Accepted final |
+| --- | --- |
+| ![Reference comparison for media.exchange.ea-nasir-letter](assets/exchange-networks/ea-nasir-tablet-zunkir-1920.jpg) | ![Accepted final for media.exchange.ea-nasir-letter](../../public/images/exchange-networks/ea-nasir-letter.jpg) |
+
+- Final master path, dimensions, and SHA-256: `docs/research/assets/exchange-networks/ea-nasir-tablet-zunkir-1920.jpg` (research copy is the master) — ce36e48adb379f604d91f01179998c39ea737dd670d6c976ff2fb32611ed595c
+- Runtime/fallback path and SHA-256: `public/images/exchange-networks/ea-nasir-letter.jpg`, 1100×1602 — 2c24381fcee4bb9f3aa4b832bc862a30186f5c2ab2a63adfd74651bc9138f424; optimized fallback generated by `media:build`
+- Reviewer/date/status: main agent, 2026-12-05, approved under the automated rights path (CC BY-SA 4.0); owner prototype approval 2026-12-05
+- Subject coverage verdict — every depicted real subject has an actual visual reference or reviewed factual data used by the method: yes
+- Subject fidelity verdict — every subject preserves its referenced physical or measured details: yes
+- Fidelity verdict — every locked invariant retained: yes
+- Lesson-size verdict — evidence-bearing differences remain visually distinct on desktop and mobile: yes
+- Comparison verdict — preserved relationship: whole tablet, stand and background unchanged
+- Comparison verdict — intentional changes: downscaled from 1920×2796 to 1100×1602
+- Comparison verdict — unsupported details checked: none added; no retouching
+
+### `media.exchange.kanesh-envelope` — evidence: a merchant’s letter in its sealed clay envelope
+
+#### 1. Reasoning and source basis
+
+- Teaching job: show what the merchants’ letters and sealed envelopes looked like
+- Governing claim IDs: claim.exchange.envelopes, claim.exchange.seal-use
+- Factual/historical sources: met-letter-case, veenhof-2013
+- Why image instead of no media: the lesson rests on these records; the seal-rolled envelope explains "rolled his seal across it"
+- Depiction and uncertainty boundary: photograph of a real letter bought "probably from Kültepe"; the object label says so
+
+#### 2. Reference image or reviewed data actually used
+
+| Reference preview | Origin and permitted use |
+| --- | --- |
+| ![Reference for media.exchange.kanesh-envelope](assets/exchange-networks/kanesh-letter-envelope-met-1983-135-4c-original.jpg) | Creator/institution: The Metropolitan Museum of Art, photograph DP-13441-020<br>Canonical origin: https://www.metmuseum.org/art/collection/search/328894 (image via the Met collection API)<br>License/use: Open Access, public domain<br>Accessed: 2026-12-05 |
+
+- Repository research copy and SHA-256: `docs/research/assets/exchange-networks/kanesh-letter-envelope-met-1983-135-4c-original.jpg` — ddbd4eb13c7e18a294c92fe804dd88fa37883722f22fbb810f1da63b2a51260d
+- Edit mode: direct use
+- Visual relationship to preserve: the whole object as photographed, its proportions, surface and every visible mark
+- Locked layout/detail invariants (required for style-only transformation): not applicable (direct use; resize and JPEG compression only)
+- Details not to copy or infer: nothing added, removed or retouched
+
+| Depicted real subject / composite panel | Actual subject reference and object/accession or figure ID | Input path and SHA-256 | Physical or measured details to preserve | Final fidelity verdict |
+| --- | --- | --- | --- | --- |
+| Envelope 1983.135.4c with letter tablets 1983.135.4a–b | the photograph itself | `docs/research/assets/exchange-networks/kanesh-letter-envelope-met-1983-135-4c-original.jpg` — ddbd4eb13c7e18a294c92fe804dd88fa37883722f22fbb810f1da63b2a51260d | three pieces in their order, seal impressions, writing on the tablet, envelope interior | pass |
+
+- Separate style/layout-only references: none
+- Unsupported subjects omitted or replaced with native text: none
+
+#### 3. Generation or transformation
+
+- Operation: direct licensed use (resize and JPEG compression only)
+- Reviewed data/code paths and versions (for deterministic output): Pillow LANCZOS resize to the runtime width, JPEG quality 88, progressive
+- Every actual input path and SHA-256: `docs/research/assets/exchange-networks/kanesh-letter-envelope-met-1983-135-4c-original.jpg` — ddbd4eb13c7e18a294c92fe804dd88fa37883722f22fbb810f1da63b2a51260d
+- Tool/model/date: Python Pillow, 2026-12-05
+- Complete prompt, including subject-to-reference mapping and prohibition on invented physical or measured details (`No generation` when applicable): No generation
+- Exact transformation:
+
+```text
+Pillow: Image.open('docs/research/assets/exchange-networks/kanesh-letter-envelope-met-1983-135-4c-original.jpg').resize((1600, 814), Image.LANCZOS).save('public/images/exchange-networks/kanesh-letter-envelope.jpg', quality=88, optimize=True, progressive=True)
+No crop, no colour change, no retouching. No generation.
+```
+
+- Candidate/rejection record: one candidate; accepted
+
+#### 4. Accepted final image
+
+| Reference used | Accepted final |
+| --- | --- |
+| ![Reference comparison for media.exchange.kanesh-envelope](assets/exchange-networks/kanesh-letter-envelope-met-1983-135-4c-original.jpg) | ![Accepted final for media.exchange.kanesh-envelope](../../public/images/exchange-networks/kanesh-letter-envelope.jpg) |
+
+- Final master path, dimensions, and SHA-256: `docs/research/assets/exchange-networks/kanesh-letter-envelope-met-1983-135-4c-original.jpg` (research copy is the master) — ddbd4eb13c7e18a294c92fe804dd88fa37883722f22fbb810f1da63b2a51260d
+- Runtime/fallback path and SHA-256: `public/images/exchange-networks/kanesh-letter-envelope.jpg`, 1600×814 — b06199387033630f6f2d1217cd4db1bfaa1f4de4ce760143d70bd00f4efaa702; optimized fallback generated by `media:build`
+- Reviewer/date/status: main agent, 2026-12-05, approved under the automated rights path (public domain); owner prototype approval 2026-12-05
+- Subject coverage verdict — every depicted real subject has an actual visual reference or reviewed factual data used by the method: yes
+- Subject fidelity verdict — every subject preserves its referenced physical or measured details: yes
+- Fidelity verdict — every locked invariant retained: yes
+- Lesson-size verdict — evidence-bearing differences remain visually distinct on desktop and mobile: yes
+- Comparison verdict — preserved relationship: all three pieces in the museum’s arrangement
+- Comparison verdict — intentional changes: downscaled from 4000×2034 to 1600×814
+- Comparison verdict — unsupported details checked: none added; no retouching
+
+### `media.exchange.uluburun-ingot` — evidence and card art: a copper oxhide ingot from the Uluburun wreck
+
+#### 1. Reasoning and source basis
+
+- Teaching job: show one of the "biscuits with ears" and what ten tons of copper looked like one slab at a time
+- Governing claim IDs: claim.exchange.uluburun-metal, claim.exchange.uluburun-discovery
+- Factual/historical sources: pulak-2008, ina-uluburun
+- Why image instead of no media: the shape is the diver’s "ears" and is hard to imagine from words
+- Depiction and uncertainty boundary: photograph of a real ingot from the wreck in the Bodrum Museum
+
+#### 2. Reference image or reviewed data actually used
+
+| Reference preview | Origin and permitted use |
+| --- | --- |
+| ![Reference for media.exchange.uluburun-ingot](assets/exchange-networks/uluburun-copper-ingot-zunkir-1920.jpg) | Creator/institution: Zunkir (Wikimedia Commons), object in the Bodrum Museum of Underwater Archaeology<br>Canonical origin: https://commons.wikimedia.org/wiki/File:Uluburun_copper_ingot_oxhide_shaped.jpg (Commons 1920 px rendition)<br>License/use: CC BY-SA 4.0<br>Accessed: 2026-12-05 |
+
+- Repository research copy and SHA-256: `docs/research/assets/exchange-networks/uluburun-copper-ingot-zunkir-1920.jpg` — 87a4207fc0ed8b0eb8b7ee161432c2fdea992d2e23730f854343fdb32a7efd29
+- Edit mode: direct use
+- Visual relationship to preserve: the whole object as photographed, its proportions, surface and every visible mark
+- Locked layout/detail invariants (required for style-only transformation): not applicable (direct use; resize and JPEG compression only)
+- Details not to copy or infer: nothing added, removed or retouched
+
+| Depicted real subject / composite panel | Actual subject reference and object/accession or figure ID | Input path and SHA-256 | Physical or measured details to preserve | Final fidelity verdict |
+| --- | --- | --- | --- | --- |
+| Oxhide copper ingot from the Uluburun wreck, Bodrum Museum | the photograph itself | `docs/research/assets/exchange-networks/uluburun-copper-ingot-zunkir-1920.jpg` — 87a4207fc0ed8b0eb8b7ee161432c2fdea992d2e23730f854343fdb32a7efd29 | four protruding corners, rough corroded surface, incised mark on the left side | pass |
+
+- Separate style/layout-only references: none
+- Unsupported subjects omitted or replaced with native text: none
+
+#### 3. Generation or transformation
+
+- Operation: direct licensed use (resize and JPEG compression only)
+- Reviewed data/code paths and versions (for deterministic output): Pillow LANCZOS resize to the runtime width, JPEG quality 88, progressive
+- Every actual input path and SHA-256: `docs/research/assets/exchange-networks/uluburun-copper-ingot-zunkir-1920.jpg` — 87a4207fc0ed8b0eb8b7ee161432c2fdea992d2e23730f854343fdb32a7efd29
+- Tool/model/date: Python Pillow, 2026-12-05
+- Complete prompt, including subject-to-reference mapping and prohibition on invented physical or measured details (`No generation` when applicable): No generation
+- Exact transformation:
+
+```text
+Pillow: Image.open('docs/research/assets/exchange-networks/uluburun-copper-ingot-zunkir-1920.jpg').resize((1600, 912), Image.LANCZOS).save('public/images/exchange-networks/uluburun-copper-ingot.jpg', quality=88, optimize=True, progressive=True)
+No crop, no colour change, no retouching. No generation.
+```
+
+- Candidate/rejection record: one candidate; accepted
+
+#### 4. Accepted final image
+
+| Reference used | Accepted final |
+| --- | --- |
+| ![Reference comparison for media.exchange.uluburun-ingot](assets/exchange-networks/uluburun-copper-ingot-zunkir-1920.jpg) | ![Accepted final for media.exchange.uluburun-ingot](../../public/images/exchange-networks/uluburun-copper-ingot.jpg) |
+
+- Final master path, dimensions, and SHA-256: `docs/research/assets/exchange-networks/uluburun-copper-ingot-zunkir-1920.jpg` (research copy is the master) — 87a4207fc0ed8b0eb8b7ee161432c2fdea992d2e23730f854343fdb32a7efd29
+- Runtime/fallback path and SHA-256: `public/images/exchange-networks/uluburun-copper-ingot.jpg`, 1600×912 — 5e2f1a310f8cc5a34797954dce7e4aae563baf46cd6665e06e2b3c74bdc94851; optimized fallback generated by `media:build`
+- Reviewer/date/status: main agent, 2026-12-05, approved under the automated rights path (CC BY-SA 4.0); owner prototype approval 2026-12-05
+- Subject coverage verdict — every depicted real subject has an actual visual reference or reviewed factual data used by the method: yes
+- Subject fidelity verdict — every subject preserves its referenced physical or measured details: yes
+- Fidelity verdict — every locked invariant retained: yes
+- Lesson-size verdict — evidence-bearing differences remain visually distinct on desktop and mobile: yes
+- Comparison verdict — preserved relationship: whole ingot, stand and edge of a neighbouring object at top unchanged
+- Comparison verdict — intentional changes: downscaled from 1920×1095 to 1600×912
+- Comparison verdict — unsupported details checked: none added; no retouching
+
+### `media.exchange.locator-map` — orientation: where the lesson's places are
+
+#### 1. Reasoning and source basis
+
+- Teaching job: anchor the lesson's places (Ur, Bahrain, Oman, Assur, Kanesh, Cyprus, Uluburun) between Africa, Europe and Asia, and show that tin came from beyond the eastern edge.
+- Governing claim IDs: claim.exchange.gulf-route, claim.exchange.assur-merchants, claim.exchange.uluburun-wreck, claim.exchange.cyprus-copper, claim.exchange.tin-origin
+- Factual/historical sources: Natural Earth 1:50m relief, land and lakes (public domain); site points in `docs/research/assets/exchange-networks/map/sites.json` (Pleiades and Wikidata records, OpenStreetMap cross-checks)
+- Why image instead of no media: the lesson moves across five modern countries and two seas; text alone cannot place them.
+- Depiction and uncertainty boundary: modern coastlines; points only; no routes, borders or arrows; Oman copper, Cyprus copper and the Uluburun wreck are approximate (hollow markers); "Tin came from lands far to the east" is a text note, not a route.
+
+#### 2. Reference image or reviewed data actually used
+
+Reviewed data: `docs/research/assets/exchange-networks/map/sites.json` and `docs/research/assets/exchange-networks/map/reference-lineage.json` (Natural Earth HYP_50M_SR_W v2.0.0, zip SHA-256 57d89405e8f7d1e5d1cca11701d394b3d45aea75b301a6992ad5571eff64527a, TIFF 925ec796d213adf3036db5e316d2a17ebbadf9f03f29fb20d320b340944293d5; ne_50m_land v5.1.2 e874b27a51d146452be360cafb3cc50c86001074a67d534113e6534682f9826b; ne_50m_lakes v5.1.2 d350b75978b26fe839b797c2c529b2fb8f47fb3983c03f4964e36d5df9378a52). Rendered reference view:
+
+| Reference preview | Origin and permitted use |
+| --- | --- |
+| ![Reference for media.exchange.locator-map](assets/exchange-networks/map/exchange-networks-relief-reference.png) | Creator/institution: Natural Earth contributors<br>Canonical origin: https://www.naturalearthdata.com/<br>License/use: public domain<br>Accessed: 2026-12-05 |
+
+- Repository research copy and SHA-256: `docs/research/assets/exchange-networks/map/exchange-networks-relief-reference.png` — bd5ce68e239d57f86a54cc7d5017bf2837e0669425ecef4648c9e39d2fd25959
+- Edit mode: direct use (deterministic rendering)
+- Visual relationship to preserve: crop west 20°, east 62°, south 19°, north 44°; equirectangular with standard parallel 32°N; coastlines, relief and point positions from the data
+- Locked layout/detail invariants (required for style-only transformation): not applicable
+- Details not to copy or infer: no routes, borders, ancient shorelines or invented terrain
+
+| Depicted real subject / composite panel | Actual subject reference and object/accession or figure ID | Input path and SHA-256 | Physical or measured details to preserve | Final fidelity verdict |
+| --- | --- | --- | --- | --- |
+| Modern geography of the region | Natural Earth relief, land and lakes | reference-lineage.json hashes above | coastline, islands (Cyprus, Bahrain), Gulf shape, relief | pass |
+| Assur, Kanesh, Ur, Bahrain (exact) | Pleiades 893945; Pleiades 58129442 / Wikidata Q538605; Wikidata Q5699 / Pleiades 912985; Wikidata Q740104 / Pleiades 932478 | sites.json eaef132a977780e6feb360f26761f8e0ce863ab21f0402e5a13df1c52aa0f31e | point positions | pass |
+| Oman copper, Cyprus copper, Uluburun wreck (approximate) | Maysar/Samad (OpenStreetMap; Pleiades 650751935, 29806); Apliki (Pleiades 172140914); Uluburun (Wikipedia coordinate, vici.org 44147) | sites.json | hollow markers, region not mine | pass |
+
+- Separate style/layout-only references: Akkad locator palette and grain (benchmark only)
+- Unsupported subjects omitted or replaced with native text: tin sources omitted as points (unknown); a text note stands in
+
+#### 3. Generation or transformation
+
+- Operation: deterministic/native/vector rendering
+- Reviewed data/code paths and versions: `scripts/media/exchange-networks-map.mjs` (adapted from `scripts/media/wheels-metals-map.mjs`), `docs/research/assets/exchange-networks/map/sites.json`, `docs/research/assets/exchange-networks/map/reference-lineage.json`; two runs produce byte-identical outputs
+- Every actual input path and SHA-256: see reference-lineage.json and the hashes above
+- Tool/model/date: Node.js with sharp, research subagent, 2026-12-05; reviewed by the main agent
+- Complete prompt, including subject-to-reference mapping and prohibition on invented physical or measured details (`No generation` when applicable): No generation
+- Exact transformation:
+
+```text
+node scripts/media/exchange-networks-map.mjs
+Inputs: Natural Earth HYP_50M_SR_W (v2.0.0), ne_50m_land and ne_50m_lakes (v5.1.2), docs/research/assets/exchange-networks/map/sites.json.
+Crop west 20, east 62, south 19, north 44; equirectangular, standard parallel 32°N; Akkad-style palette over source luminance; water mask from Natural Earth polygons; points, labels, text note and world inset drawn as SVG; runtime JPEG via sharp, flattened on white, quality 90, mozjpeg.
+No generation.
+```
+
+- Candidate/rejection record: label offsets iterated for no overlaps at 1600, 720 and 375 px; "Cyprus copper" label kept to the right of the island (below it collided with the sea label)
+
+#### 4. Accepted final image
+
+| Reference used | Accepted final |
+| --- | --- |
+| ![Reference comparison for media.exchange.locator-map](assets/exchange-networks/map/exchange-networks-relief-reference.png) | ![Accepted final for media.exchange.locator-map](assets/exchange-networks/map/exchange-networks-locator-master.png) |
+
+- Final master path, dimensions, and SHA-256: `docs/research/assets/exchange-networks/map/exchange-networks-locator-master.png`, 1600×1123 — 3f5c71e150ae60f171632017ca743f561e724cfbeab5808001db9b96b1f4b98c
+- Runtime/fallback path and SHA-256: `public/images/exchange-networks/exchange-networks-locator.jpg`, 1600×1123, JPEG q90 mozjpeg — 70a0a86778a9c09cbce388318cda03e7b8cdd1bf452c881c5d29efeec36625bc
+- Reviewer/date/status: main agent, 2026-12-05, approved (public-domain data, Chronos-original rendering)
+- Subject coverage verdict — every depicted real subject has an actual visual reference or reviewed factual data used by the method: yes
+- Subject fidelity verdict — every subject preserves its referenced physical or measured details: yes
+- Fidelity verdict — every locked invariant retained: yes
+- Lesson-size verdict — evidence-bearing differences remain visually distinct on desktop and mobile: yes (solid vs hollow markers legible at 375 px)
+- Comparison verdict — preserved relationship: coastlines, relief and point positions match the data
+- Comparison verdict — intentional changes: Akkad-style palette and grain; labels, markers and world inset added
+- Comparison verdict — unsupported details checked: no routes, borders or arrows; the Cyprus and Uluburun cross-checks repeat their sources' points and are recorded as approximate
+
 ## Knowledge Card decision
 
 Decision: card
@@ -448,8 +706,16 @@ Checked by/date: main agent, 2026-12-04, against the kid-read text, the rendered
 
 ### Product/editorial review
 
-Reviewer/date: Carlin Aylsworth, pending
-State: pending
+Reviewer/date: Carlin Aylsworth, 2026-12-05
+State: approved ("Approved", 2026-12-05). This also authorizes final media and publication.
 Material decisions: big question reworded from "goods that only pass through his land" to "bring goods into his land"; Gulf section kept short; card = Uluburun ingot.
 Blocking findings: none
-Explicit safe deferrals: optional caravan hero (owner generates in ChatGPT)
+Explicit safe deferrals: optional caravan hero (owner generates in ChatGPT; prompt above). Owner did not change the title, the big question wording or question 2.
+
+## Final sign-off
+
+Research checkpoint response (owner touchpoint 1): "all yes", 2026-12-04
+Prototype approval (owner touchpoint 2): "Approved", 2026-12-05
+Implementation and release gates: pass 2026-12-05
+Publication: PR #103; media upload and owner hosted check recorded below when done
+Owner hosted check (owner touchpoint 3): pending
