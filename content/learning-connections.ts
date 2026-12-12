@@ -102,4 +102,9 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'Follow Hammurabi from a small kingdom to a large one, then see how he ran it in writing: letters to his officials and laws carved in stone.',
     reasoningSkill: 'Explain a political change, then connect a legal case to the practical problem and responsibility it addresses.',
   },
+  'lesson.china.shang-bronze-and-writing': {
+    retrieve: { lessonId: 'lesson.technology.wheels-metals-and-work', prompt: 'What did workers need to know how to do to turn copper and tin into a bronze jar?' },
+    extend: 'Find out why making a bronze jar mattered to a family that ruled a kingdom.',
+    reasoningSkill: 'Distinguish what a king thought would happen from what a writer later reported.',
+  },
 };

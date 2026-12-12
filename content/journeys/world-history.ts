@@ -50,6 +50,7 @@ export const worldHistoryJourney: Journey = {
         // Canonical position 20 remains unauthored. Draft entries are visible
         // only in authoring preview; publication must preserve their prerequisites.
         { id: 'entry.world-history.law-and-kingship', lessonId: 'lesson.mesopotamia.law-and-kingship', position: 11, required: true, framing: 'See how Hammurabi turned a small kingdom into the most powerful in the land, then ran it with letters and laws carved in stone' },
+        { id: 'entry.world-history.shang', lessonId: 'lesson.china.shang-bronze-and-writing', position: 12, required: true, framing: 'Follow the name inside two bronze owls to a royal family that asked its ancestors for help' },
       ],
     },
   ],
