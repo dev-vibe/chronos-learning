@@ -22,7 +22,7 @@
 
 - Issue: [ASH-106](https://linear.app/ashs-workshop/issue/ASH-106/research-and-publish-shang-power-bronze-and-oracle-bones) · `lesson/ash-106-shang-power-bronze-and-oracle-bones`
 - Lesson ID: `lesson.china.shang-bronze-and-writing`
-- Research-note identity/version: `shang-power-bronze-and-oracle-bones` v1 · 2026-12-12
+- Research-note identity/version: `shang-power-bronze-and-oracle-bones` v2 · [prototype PR](https://github.com/dev-vibe/chronos-learning/pull/105) · 2026-12-12
 Production record version: 2
 - Journey/chapter/position: World History → Cities, States, and Bronze Age Networks (02) → canonical 22, chapter slot 12 (zero-based).
 - Required or optional: required
@@ -118,4 +118,212 @@ Discovery only: [Virginia Kane, M5 attribution](https://www.cambridge.org/core/j
 - Judgment requested: the five provisional beats above, especially whether to keep the regional contrast. No extra research decision required unless the scope changes.
 - Packet shared: 2026-12-12 · [decision card](#owner-decision-card-stage-3b)
 - Product-owner response: Carlin, 2026-12-12, “nice, approved.” Research direction only; no prototype or publication approval.
-- Follow-up research and disposition: no changes requested. Resume at Stage 4 after the separate runbook update.
+- Follow-up research and disposition: no changes requested. All five beats retained.
+
+## Claim ledger
+
+IDs below use the `claim.shang.` and `source.shang.` prefixes. AI close review for the draft, 2026-12-12; Carlin's prototype review pending. Court divinations favor elite concerns; the exceptional burial and public ceremonies do not give a cross-section of household practice. Source-specific limitations remain in the ledger above.
+
+| Claim suffix and scope | Kind / certainty | Sources | Limit and treatment |
+| --- | --- | --- | --- |
+| period — Shang c. 1600–1046 BCE, northern China; last capital at Anyang, focus c. 1200 BCE | interpretation / high at this scale | campbell, yinxu, liu, anyang | Conventional dates, not a precise founding or reign. |
+| owls — pair from the 1976 tomb, 妇好 inside, smaller owl on one tail | observation / high | nmc, henan | Different objects; keep small owl with the national collection example. |
+| identification — the name on shells and vessels and the burial context point to Fu Hao, wife of Wu Ding | interpretation / moderate | yinxu, h3, ping, chaffin | Common title objection; attribute to archaeologists. |
+| bronze — skilled workers made bronze from copper, tin and sometimes lead in large workshops | observation / high | anyang, campbell | Do not specify the composition of one owl or the owner of a foundry. |
+| offerings — elite families presented food and drink to ancestors in bronze vessels | interpretation / high | anyang, jing, eno | Wine vessel class, no claim about a particular liquid in a particular owl. |
+| authority — kings sought ancestral help because they believed the dead could affect the living; royal ritual was part of governing | interpretation / high | jing, eno | Attribute the belief; no universal assent or exclusive right to divine. |
+| cracks — people heated shell or cattle shoulder bone, read cracks and wrote records; some give later outcomes | observation / high | chaffin, eno, h3 | Distinguish making, interpreting and recording. |
+| script — the Anyang texts are an early extensive readable body of Chinese writing | interpretation / high | dematte, anyang | No invention date. |
+| birth — a separate turtle shell concerns Fu Hao giving birth | observation / high | ping | R041287 only. No conflation with examples below. |
+| weather — wine offering, king's warning of possible thunder, morning rain reported | observation / high | eno | Reported events, no verdict on whether thunder occurred. |
+| service — Fu Hao led ceremonies and troops | interpretation / high | henan, chaffin, eno | No rank, precise numbers, tactical detail or victory inferred from a question. |
+| decision — one inquiry considers Fu Hao joining another leader in war; another asks about support from ancestors | observation / high | eno | Separate examples 8 and 9; no result in 8. |
+| burial — excavators count 468 bronze objects and interpret 16 people as sacrifices | interpretation / high | yinxu, henan, chaffin | Acknowledge cost, no graphic detail, named culprit or motive. |
+| figure — Sanxingdui in southwest China; kneeling bronze with a vessel on its head | observation / high | li | Pit 3, not a Pit 4 date. |
+| regions — multiple centers made distinct ceremonial objects | interpretation / high | li, anyang, campbell | Compare uses of a shared form, no political border or direct contact inferred. |
+
+## Central claim support
+
+| Claim ID | Source ID | Locator | Review |
+| --- | --- | --- | --- |
+| claim.shang.period | source.shang.campbell | Table 1 and section 1.3.5, early vs late Shang | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.period | source.shang.yinxu | Table “A brief genealogy of the kings of the Shang Dynasty” and passage after Bamboo Annals quotation | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.period | source.shang.liu | Section on the year of conquest after King Wu Ding’s Ruling Time | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.period | source.shang.anyang | Section Making the Shang Capital: The Early Kings, Huan and Wu Ding | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.owls | source.shang.nmc | Object “妇好”青铜鸮尊, opening two paragraphs including tail and inscription | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.owls | source.shang.henan | Object 妇好鸮尊, findspot, date and 简介 ¶1 | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.identification | source.shang.yinxu | Passage “The famous Tomb of Fu Hao”, stratigraphy and repeated name | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.identification | source.shang.h3 | Section 1.6, p. 20, Lady Hao and Wu Ding | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.identification | source.shang.ping | Object R041287, Wu Ting and Fu Hao | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.identification | source.shang.chaffin | Section Oracle bones, name known before 1976 | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.bronze | source.shang.anyang | Section The Eternal Feast, early vessel group and production | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.bronze | source.shang.campbell | Passage “Another economic institution of the Late Shang”, overlapping production | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.offerings | source.shang.anyang | Section The Eternal Feast, vessels and ancestors | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.offerings | source.shang.eno | Passage 4, proposed wine offering | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.offerings | source.shang.jing | Passage “Divination was one of the most important institutions”, offerings to deceased royalty | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.authority | source.shang.jing | Passage “Ancestor worship was directly tied”, power and fortune | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.authority | source.shang.eno | Passage 9, ancestral help and disaster | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.cracks | source.shang.chaffin | Section Oracle bones, hollows and scribal sequence | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.cracks | source.shang.eno | Passage introducing oracle texts and examples 4 and 6 | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.cracks | source.shang.h3 | Section 1.1, shells, shoulder blades and scribes | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.script | source.shang.dematte | Figure 2.1 discussion, readable texts vs earlier marks | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.script | source.shang.anyang | Section Making the Shang Capital, developed writing | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.birth | source.shang.ping | Object R041287, plastron Ping 0247 from YH127 | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.weather | source.shang.eno | Passage 4, bing-shen to yisi, warning and rain | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.service | source.shang.henan | Section 简介 ¶3, royal ceremonies and campaigns | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.service | source.shang.chaffin | Section Who was Fu Hao?, participation and command | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.service | source.shang.eno | Passage 8, corroborates planning only | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.decision | source.shang.eno | Passage 8 and passage 9, separate campaign inquiries | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.burial | source.shang.yinxu | Passage accompanying photograph 15, tally and victims | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.burial | source.shang.henan | Section 专家点评, Zheng's count | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.burial | source.shang.chaffin | Section Tomb structure and inventory, human sacrifices | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.figure | source.shang.li | Figure 5 left, Pit 3 description and introduction | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.regions | source.shang.li | Section Discussion, comparison with other centers | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.regions | source.shang.anyang | Section The Eternal Feast, northern ceremonial forms | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.regions | source.shang.campbell | Section 1.3.5 and table 1, northern center | Authoring AI, 2026-12-12, close-reviewed |
+
+## Content triage
+
+Essential: owl and name, royal family, belief and offerings, trained work, divination and writing, decisions in war. Supporting: rain as a rare recorded sequel, cost of a royal funeral and one regional comparison. Enrichment: the second owl on a tail rewards close looking. Defer competing reign lengths, earlier signs and court genealogy to an investigation. Reject a royal monopoly on workshops, predictions as outcomes and a map of modern China colored as a single ancient state.
+
+## Learning blueprint
+
+Essential question: Why would a king ask his dead relatives for help running a kingdom?
+Durable understanding: Shang rulers believed their ancestors could affect the kingdom, so leading ceremonies and asking for help before major decisions were part of ruling.
+Supporting understandings: skilled work made offerings possible; writers recorded decisions and sometimes outcomes; Fu Hao led people in ceremony and war; bronze traditions differed across regions.
+Prerequisites: mixing metals and specialized labor, plus the everyday difference between predicting and reporting.
+Misconceptions: the king acted alone; a question about war records a victory; all ancient bronze centers belonged to one kingdom.
+Indispensable vocabulary: ancestor, bronze, oracle bone, scribe.
+Evidence encounter: a wine offering recorded with a forecast and a later weather report.
+Historical-thinking move: separate the king's reading from what the scribe later reported.
+Retrieve: `lesson.technology.wheels-metals-and-work` — how many different skills went into making a bronze object?
+Extend: connect that work to offerings and decisions for a whole kingdom.
+Revisit: `lesson.china.zhou-mandate-and-order` (planned) will compare another explanation of the right to rule.
+Reasoning progression: recognize an object → explain a ceremony → choose which part of a court record to preserve and justify it.
+Transfer plan: reserve an unfamiliar royal justification for the planned Zhou comparison; the present text already compares two kinds of record and two centers.
+Completion versus mastery: correct selection and sincere writing record study. Independent transfer would mean distinguishing a forecast from a result in another text unaided.
+Required sincere-attempt evidence: a choice between two lines and a reason grounded in the record.
+Story spine: follow Fu Hao's name from inside the owl to a royal decision, then back to the tomb.
+Memorable moments: the little owl on the tail; the king expects possible thunder, the scribe notes rain; a kneeling figure balances a vessel.
+
+## Kid's question
+
+Kid's question: Why would a king ask his dead relatives for help running a kingdom?
+Kid's answer: Shang kings believed their ancestors could help or hurt them. They gave them food and drink and looked for signs before big decisions, even about war.
+Big question: A museum sign has room for one story about oracle bones. Would you pick the king’s warning about thunder or the scribe’s note about rain?
+How we know, in one line: archaeologists recognized the name on the bronze owls from writing on turtle shells.
+
+## Prompt rationale
+
+| Prompt suffix | Draft question | Target | What must be clear first | Misunderstandings |
+| --- | --- | --- | --- | --- |
+| ancestors | How could ancestors help during war? | Belief in the ancestors' influence | Dead relatives; a request for help distinct from recording a result | Confusing living leaders or the person reading cracks with ancestors |
+| keep-a-line | Which part of a record would you put on a museum sign? | What is worth preserving | King’s warning and a later observation; why each mattered | No settled verdict or answer to copy |
+
+No opening guess: the historical belief is unfamiliar and the hook already asks the central question. Final wording and feedback live in the lesson module.
+
+## Section/component storyboard
+
+IDs below use `section.shang.`. Module IDs share the `module.shang.` prefix.
+
+| Section | Heading | Point and purpose | Support | Form / transition |
+| --- | --- | --- | --- | --- |
+| owls | Fu Hao’s bronze owls | A name links a tomb to a royal family. Introduce the puzzle. | owls, identification, period | Prose → what the owls held |
+| offerings | Food and drink for ancestors | People made elaborate containers because gifts to ancestors mattered to the kingdom. | bronze, offerings, authority, period | Prose → compare another center |
+| regions | Bronze in another city | A shared metal could take different forms. | figure, regions, offerings, owls | Prose → what the words at Anyang add |
+| records | What the king predicted | A scribe could record both a prediction and the result. | cracks, script, weather, birth | Prose → decisions beyond a ceremony |
+| leadership | Fu Hao led ceremonies and soldiers | Royal decisions involved living family members and requests for ancestral help. | service, decision, burial, authority | Prose → return to the owls and explain a king's duties |
+| questions | Questions about Shang kings | Explain why the dead mattered to a king, then choose a line to preserve. | authority, decision, weather | Two required prompts, explicit finish |
+
+## Media decisions
+
+| Section | Intention / priority | Evidence and accessible alternative | Prototype / final |
+| --- | --- | --- | --- |
+| owls | Core evidence: whole National Museum owl; interior detail only if verified | nmc, owls. Describe lid, feet, tail and two signs in native text. No invented lettering. | Annotation / rights and fidelity pending |
+| offerings | Recommended locator: East Asia context, present-day China, Anyang in north and Sanxingdui southwest | period, figure; two points, no borders of a kingdom. Legible embedded/mobile; prose gives locations. The owl carries the craft story; no speculative workshop. | Annotation / reviewed geographic source required before rendering |
+| records | Core evidence: photographed oracle bone, prefer Ping 0247 | ping, birth. Caption the actual inquiry; wine and war records remain separate text. Describe marks without guessing which crack belongs to which line. | Annotation / licensed original required |
+| leadership | Text alone | Eno 8 and 9 paraphrased separately. No invented portrait or scene of death. | No asset |
+| regions | Recommended evidence: Pit 3 kneeling figure | li fig. 5 left; prose describes vessel and posture. | Annotation / clearance pending |
+| questions | Text alone | Questions refer to details already offered in prose. | No asset |
+
+## Knowledge Card decision
+
+Propose `card.shang.bronze-owl`, artifact / Witness, unlocked by this lesson only after a parent pass. Use the whole National Museum owl, labeled surviving evidence; no new illustration. Recall why a royal family used bronze to offer food or wine. Anchor facts: pair from one tomb, name inside, a second bird on the tail, wine vessel. Sources: nmc, henan, anyang. Final art and card await approval and rights.
+
+## Ages 11–15 transformations
+
+Define ancestors in terms of family, explain the physical crack before interpreting it, avoid a second vocabulary list for divination and ritual. Paraphrase the two pieces of the weather record without quoting a modern translation. Treat sacrifices in one direct, non-graphic sentence. No assumption that all families shared the court's beliefs.
+
+## Prototype review packet
+
+**Carlin — pending, 2026-12-12.** [Open the Shang draft on the review branch](https://chronos-learning-git-lesson-ash-106-s-48bf5f-dev-vibes-projects.vercel.app/audit?on&next=%2Flearn%2Flesson.china.shang-bronze-and-writing) (enables preview for that browser; Vercel sign-in may be required). [Local Learn shell with four planned-media annotations](http://localhost:3000/learn/lesson.china.shang-bronze-and-writing). Prototype commit `ae717e0`. Unpublished; no new cards, images, migrations or changes to existing prompts.
+
+**Shang Power, Bronze, and Oracle Bones** follows Fu Hao at Anyang around 1200 BCE, within the broader Shang period. **Why would a king ask his dead relatives for help running a kingdom?** He believed they could affect the safety of his people. Leading ceremonies was part of ruling. The name inside the owls connects material wealth, the people who made it and the family that used it. The identification of the tomb is an inference; no claim that the royal household controlled every workshop, that rain proves thunder, or that a campaign under consideration took place. Earlier marks, chronology disputes, the Zhou account of conquest and a reconstruction of Fu Hao are out of scope.
+
+**What changed since research:** keep all five beats but compare the jars together, before the record and war. The comparison had felt detached after a funeral. Keep the real birth shell distinct from the weather text, with the birth topic in its planned caption. The regional map and photographs are intentions, not licensed assets; see [section plans](#media-decisions) and [owl card](#knowledge-card-decision). For ages 11–15 explain terms in the story, distinguish belief from outcome and address human sacrifice without graphic detail or invented reasons.
+
+**Decision:** Is the revised museum choice clear enough without the hint, and does the full draft work for final media and publication? The last cold reader understood the task but hesitated over whether both answers were valid. “Either works” is now in the question. Three rounds reached; the final edits below have not had another cold read. Approval requires inspecting the prototype.
+
+### Understanding checks as displayed
+
+1. **How did Shang kings believe their ancestors could help the kingdom during a war?**
+   - A. By leading the king’s soldiers into battle. → Look back at “Fu Hao led ceremonies and soldiers”. Compare what the king asked his wife to do with what he asked his ancestors to do.
+   - B (best). By keeping the people of the kingdom safe from harm. → Yes. As you read in “Food and drink for ancestors”, the king believed his dead relatives could protect the people he ruled.
+   - C. By studying the cracks and predicting what would happen. → Look back at “What the king predicted”. Who studied the shape of a crack?
+   - Hint: Read “Fu Hao led ceremonies and soldiers” again. What did the king ask his dead relatives for?
+   - Explanation: The king believed his ancestors could bring good luck or disaster. He asked for their help when his people faced danger.
+2. **A museum sign has room for one story about oracle bones. Would you pick the king’s warning about thunder or the scribe’s note about rain? Either works. Explain your choice in one or two sentences using the lesson.**
+   - Hint: Look back at “What the king predicted”. Try “I’d pick … because it shows visitors what the Shang wrote down about …”
+   - Parent guidance: Either choice works. The warning preserves what the king thought might happen when people offered wine to an ancestor. The rain report preserves what people actually noticed that morning. Look for a reason tied to the record, not a verdict on whether the king was right.
+
+### Targeted passes (Stage 14D)
+
+Four separate fresh AI readers, learner exports and matching briefs/examples only; points reader also received the planned points and kid's answer. No research or source files. No claim of child testing.
+
+- Names: removed Wu Ding from running prose and both city names from the masthead. Keep Anyang (city) distinct from Shang (kingdom), and Sanxingdui for the regional comparison and map. Chinese refers to writing, not just geography. Fu Hao is identified immediately; the title names subjects explained in the story.
+- Points and details: moved the name forward, removed 1976 and the extra alloy ingredient, joined offerings to labor, headed the prediction section for its payoff, and made the wartime use of cracks explicit. Keep the little owl as a looking task, the early script to explain how we know, and the burial inventory and victims to show the scale and human cost. The separate shell belongs with its photograph.
+- Plain words: removed “seek guidance”, tense mismatch, unnamed asker, double disclaimer, private expectation and transformation metaphor. The king offers the wine; makers shape a jar.
+- Questions: matched option structures, replaced the weak scribal distractor with a confusion about who interprets cracks, removed the assumption of participation in a specific campaign, named a section in each response and replaced “weather record” with the two concrete details. No copyable verdict.
+
+### Kid read (Stage 14C)
+
+Three fresh AI cold readers saw only exported `lesson:kid-read` learner text. Three other fresh AI readers received the corresponding feedback exports. These are clarity proxies, not evidence about real children. `lesson:check-questions`: no flags on final text.
+
+First round's question restatements (word for word):
+
+1. “Why did the king think his dead family could help him when he went to war?” — Yes.
+2. “If I could only keep one of the two things written about the wine thing, which one would I keep and why?” — Sort of.
+
+- **Round 1:** B, protection; keep rain to show what actually happened. Correct retelling of gifts, protection, cracks, soldiers and owls. Identified the tomb, gifts, predictions and later reports, Fu Hao's two jobs and the two tasks. Unsure why compare cities or for whom to save a line. Clarified name location, family generations, time, materials, luck, written report, and the absence of a thunder verdict. Supplied a museum audience.
+- **Round 2:** yes on ancestors, sort of on explaining what visitors learn. B and thunder to show how the king predicted weather. Retold the family story accurately; remembered the tiny owl and people killed at burial, not the reason to change cities. Changed why to how, specified the sign topic, put bronze at first use, made the difference between the statue and the owl explicit. Neither reader inferred victory.
+- **Round 3:** “What did the kings think their dead family members could do for them when they were fighting a war?” — yes, B because the king sought protection; Fu Hao led soldiers. “Which thing would I put on a museum sign to explain what people did with the bones, and why would I pick that one?” — **sort of**, thunder because the king used cracks to predict events. Retold the king asking dead relatives for help, gifts, shells, Fu Hao and the owls. Got the section points (name, belief, prediction vs report, living and dead roles, different bronze forms and two tasks) but questioned ending on the second city. Tiny owl and funeral memorable. Feedback reader correctly returned to the family roles and the person studying the crack, without a giveaway.
+- **Disposition after round 3:** no additional cold round. Named the kingdom and war directly, switched the hint to the war section, limited the museum sign to one story, moved permission to pick either into the visible question, required a reason from the lesson and made the starter work for a later note. Moved the comparison next to the workshops, clarified what the scribe carved and defined sacrifice in place. Retain plain descriptions plus planned pictures/map for the unfamiliar forms and names. BCE is prior journey vocabulary; use the elapsed-time anchor. No unverified pronunciation guides, omen code, liquid placement, identities or motives for the deaths, leader identification or assumption of a shared war. The opening question invites reading, with no input until the checks.
+
+### Author quality check (Stage 14B)
+
+Authoring AI, 2026-12-12, real Learn route, desktop 1280 × 800 and phone 390 × 844, both themes.
+
+- Mental model — pass. All three retellings related royal gifts to the belief that ancestors could protect people.
+- Section points — revise. Readers recognized regional variation but questioned its place. Moved the comparison directly after bronze work and introduced the inscriptions from there. Owner to judge new flow.
+- Cumulative learning — pass. Orientation recalls Wheels, Metals, and Specialized Work. Follow copper and tin into royal gifts, distinguish a forecast from an observation, and leave a future Zhou contrast.
+- Momentum — revise. End on the owl and family responsibilities instead of introducing a new geography after the funeral.
+- Cognitive load — pass with follow-up. Prose explains ancestors, bronze, scribe and oracle bones. City names and shape comparison will benefit from planned visual support.
+- Headings — pass. Six subject headings, no puzzle labels.
+- Prompt fit — revise. Selection was understood; written choice on target but not an unaided yes. Final change visible on mobile before opening the hint. Owner review outstanding.
+- Evidence reasoning — pass. Two inscriptions about war remain separate. The rain report does not settle thunder. Wrong choices send readers to different people and tasks.
+- Proportionality — pass. Belief attributed, burial identification qualified, deaths acknowledged without reconstructing them. No political boundary inferred from bronze.
+- Visual value — pass for plan. Four marked non-learner notes; two points for the map, actual evidence for the three objects. Text carries the meaning without images.
+- Meaning — pass. Either warning or report can teach visitors about a royal record; no correct preference.
+- Story — pass. Owl on an owl, thunder and rain, and Fu Hao leading soldiers. The exceptional funeral remains a serious moment.
+- Next action — pass for draft. Radio group, check, hint, written field and save action rendered; scrolling to the hint left completion disabled. No real learner submission.
+- Research — pass. Fifteen claims, thirteen sources; [locators](#central-claim-support) distinguish object, record and interpretation.
+- Rights, media and accessibility — pass for draft only. No borrowed assets; native named controls, themed text and working hint. At 390 px every section measured 362 px content and scroll width. Final rights, fidelity, captions, keyboard and contrast checks remain before release.
+- Technical — pass for prototype. Content validation, prototype gate, question check, `typecheck:chronos` and build passed. 339 tests passed across 49 files with `NODE_OPTIONS=--no-experimental-webstorage` on Node 25, `VITE_UNLOCK_PREVIEW_LESSONS=false`, `--maxWorkers=3 --testTimeout=15000`. Updated journey order and stale expectations for the previously published Exchange lesson. Repository-wide `typecheck` still reports errors in legacy content and UI outside this change. No changes to learner state, completion, awards or published prompt fingerprints.
+
+### Product/editorial review
+
+Reviewer/date: Carlin / pending
+State: pending
+Material decisions: review the rendered story, revised question, media plan and proposed owl card.
+Blocking findings: no technical prototype blocker. No publication without owner approval; round-three clarity reservation disclosed above.
+Explicit safe deferrals: final assets, rights, map geography, card, release validation and hosted publication smoke check.
