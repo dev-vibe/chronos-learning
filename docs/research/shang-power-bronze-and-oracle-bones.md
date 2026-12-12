@@ -16,14 +16,14 @@
 
 **Why it matters:** At one of early China's great cities, leading ceremonies was part of how a royal family led a kingdom.
 
-Reply `all yes` or give numbered `yes / change / no` responses. [Research packet](#recent-challenge-audit-stages-3a3b) · **Pending Carlin's response.**
+[Research packet](#recent-challenge-audit-stages-3a3b) · **Research direction approved by Carlin, 2026-12-12.**
 
 ## Work boundary
 
 - Issue: [ASH-106](https://linear.app/ashs-workshop/issue/ASH-106/research-and-publish-shang-power-bronze-and-oracle-bones) · `lesson/ash-106-shang-power-bronze-and-oracle-bones`
 - Lesson ID: `lesson.china.shang-bronze-and-writing`
 - Research-note identity/version: `shang-power-bronze-and-oracle-bones` v1 · 2026-12-12
-- Production record version: 2
+Production record version: 2
 - Journey/chapter/position: World History → Cities, States, and Bronze Age Networks (02) → canonical 22, chapter slot 12 (zero-based).
 - Required or optional: required
 - Accountable reviewer: Carlin
@@ -117,5 +117,5 @@ Discovery only: [Virginia Kane, M5 attribution](https://www.cambridge.org/core/j
 
 - Judgment requested: the five provisional beats above, especially whether to keep the regional contrast. No extra research decision required unless the scope changes.
 - Packet shared: 2026-12-12 · [decision card](#owner-decision-card-stage-3b)
-- Product-owner response: pending. The change of subject is not approval of these beats.
-- Follow-up research and disposition: pending response. No claim selection, lesson copy, prompts, media commitments, card or prototype yet.
+- Product-owner response: Carlin, 2026-12-12, “nice, approved.” Research direction only; no prototype or publication approval.
+- Follow-up research and disposition: no changes requested. Resume at Stage 4 after the separate runbook update.
