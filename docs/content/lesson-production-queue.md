@@ -1,14 +1,8 @@
 # Chronos lesson production queue
 
-Linear anchor: [ASH-65 — Maintain the canonical Chronos lesson production queue](https://linear.app/ashs-workshop/issue/ASH-65/maintain-the-canonical-chronos-lesson-production-queue)
+The [creation runbook](lesson-creation-runbook.md) orchestrates the work. This table owns production priority and eligibility. The [roster data](data/world-spine-canonical-roster.csv) owns identity, scope, chronology, prerequisites and neighbors; its planning labels are not production status. Match by canonical lesson ID.
 
-Curriculum source: [Canonical World Spine roster](world-spine-canonical-roster.md) and [World Spine audit](world-spine-audit.md)
-
-Status lives only in the table below and in each lesson's PR. Do not add dated narrative paragraphs here.
-
-This is the version-controlled source of truth for which canonical lesson is produced next. It is an editorially curated production queue, not the complete knowledge graph, legacy-data order, or a promise that every canonical node is ready for lesson production.
-
-The canonical workflow is [`docs/content/lesson-creation-runbook.md`](lesson-creation-runbook.md), tracked by [ASH-64](https://linear.app/ashs-workshop/issue/ASH-64/create-the-canonical-end-to-end-lesson-creation-runbook). A request equivalent to “Let's create the next Chronos lesson” invokes the runbook and this queue automatically.
+Use branch and PR heads for work in progress, the branch's `docs/research/` note for decisions, and merged `main` for completion. Do not maintain a second plan, dated narrative here or separate issue status. Existing Linear links are optional history ([queue](https://linear.app/ashs-workshop/issue/ASH-65/maintain-the-canonical-chronos-lesson-production-queue), [runbook](https://linear.app/ashs-workshop/issue/ASH-64/create-the-canonical-end-to-end-lesson-creation-runbook)). Put any new owner constraints in the repo, not only in an issue.
 
 ## Curriculum prerequisites and production dependencies
 
@@ -18,16 +12,11 @@ Implementation order never overrides canonical Journey order. Completing a later
 
 ## Selection rules
 
-1. Continue an existing active row before starting new work.
-2. The only active state is `Active`.
-3. If there is no active row, select the lowest production-order `Ready` row whose production dependencies are satisfied.
-4. Skip `Planned`, `Blocked`, `Active`, and `Complete` rows when selecting new work.
-5. Never silently promote `Planned` or `Blocked` work, change production order, or invent a replacement.
-6. Normally only one lesson is active. A second requires explicit parallel-ownership approval and must not create shared-runtime or migration conflicts.
-7. Create a per-lesson Linear issue only when the row becomes active (if one does not already exist). Linear follows the branch and PR through the issue key; do not update it by hand.
-8. The row changes twice, both in the lesson's own PR: `Active` in its first commit and `Complete` in its last.
-9. Set `Complete` in the lesson's own PR, in its last commit before merge (after the owner's hosted check passes). Merging that PR completes the lesson. Never open a separate PR to record completion or verify production after merge.
-10. Keep at least three reviewed future candidates when possible. Queue curation is a product/curriculum decision, not automatic agent inference.
+1. Resume an `Active` row on main or an unmerged lesson head first. A final `Complete` commit awaiting merge still owns the lesson: finish that PR. Do not restart it or assume it satisfied a dependency. A closed, unmerged PR or conflicting heads require reconciliation, not automatic abandonment.
+2. Normally only one lesson is active. Parallel ownership requires explicit approval and independent scopes. If multiple claims conflict or an owner redirect would displace active work, preserve it and resolve ownership before claiming more.
+3. Otherwise take the lowest production-order `Ready` row satisfying the owner's explicit constraints (e.g. era or exclusion) and production dependencies. Verify prerequisites for production against merged content. A condition explicitly due **before drafting** belongs in the research brief. Record a one-off selection in the note, without reordering the table or learner journey.
+4. Never silently promote, invent or reorder rows. If nothing qualifies, name the blocking dependencies and ask for the smallest curriculum decision. Maintain at least three reviewed future candidates when possible; flag a shortfall rather than filling it automatically.
+5. Follow the [claim procedure](lesson-creation-runbook.md#invocation-contract-create-the-next-lesson). Two queue changes in that lesson's PR: `Active` in its first commit, then `Complete` with PR link in the final commit **after** Carlin passes the hosted check. No follow-up PR or post-merge verification.
 
 ## Status vocabulary
 
@@ -35,7 +24,7 @@ Implementation order never overrides canonical Journey order. Completing a later
 | --- | --- |
 | `Planned` | Canonical inclusion is approved, but the node is not approved for automatic selection. |
 | `Ready` | Scope and production candidacy are approved; production dependencies still control eligibility. |
-| `Active` | The lesson is in production on its branch and PR. Where it stands (research checkpoint, prototype, publication) is visible in the PR. |
+| `Active` | Claimed on its branch; the draft PR points to the latest research note and checkpoint. |
 | `Blocked` | A named decision, dependency, rights issue, or platform gap prevents work. |
 | `Complete` | Owner-checked and published; recorded in the lesson PR, which is merged. |
 
@@ -43,7 +32,7 @@ Implementation order never overrides canonical Journey order. Completing a later
 
 The production order below is operational and may differ from canonical learner order. That difference does not change the ordered World Spine or its curriculum prerequisites.
 
-| Production order | Lesson | Spine position | Why it is queued | Production dependencies | Status | Linear / PR |
+| Production order | Lesson | Spine position | Why it is queued | Production dependencies | Status | PR / optional references |
 | ---: | --- | ---: | --- | --- | --- | --- |
 | 10 | `lesson.humans.migrations-and-interbreeding` — Migrations, Encounters, and Ancient DNA | 2 | Product-owner direction: continue the World History opening sequence immediately after Human Origins. | Human Origins merged and verified; source and claim brief approved with a Neanderthal card | `Complete` | [ASH-73](https://linear.app/ashs-workshop/issue/ASH-73/research-and-publish-migrations-encounters-and-ancient-dna) · [PR #19 merged](https://github.com/dev-vibe/chronos-learning/pull/19) |
 | 15 | `lesson.humans.sahul-crossing` — Crossing to Sahul | 3 | Product-owner direction (2026-09-03): backfill first-era World Spine position 3 in parallel with Pyramids, Builders, and Evidence. | Satisfied | `Complete` | [ASH-109](https://linear.app/ashs-workshop/issue/ASH-109/research-and-publish-crossing-to-sahul) · [PR #35 merged](https://github.com/dev-vibe/chronos-learning/pull/35) |
@@ -86,7 +75,7 @@ This queue records World Spine positions 1–3, each added by explicit product-o
 - [ ] Production dependencies and blocking decisions are named.
 - [ ] Curriculum prerequisites remain authoritative in the canonical roster.
 - [ ] Status follows the vocabulary above.
-- [ ] Linear issue and PR are linked when they exist.
+- [ ] Completed row links the lesson PR. Preserve existing historical links; no Linear issue required.
 - [ ] Reordering or promotion to `Ready` has product/curriculum approval.
 - [ ] `Complete` was recorded in the lesson's own PR, not a follow-up PR.
 - [ ] At least three future candidates remain, or the runway gap is explicitly flagged.
