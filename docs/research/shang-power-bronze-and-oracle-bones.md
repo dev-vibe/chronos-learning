@@ -322,8 +322,8 @@ Authoring AI, 2026-12-12, real Learn route, desktop 1280 × 800 and phone 390 ×
 
 ### Product/editorial review
 
-Reviewer/date: Carlin / pending
-State: pending
-Material decisions: review the rendered story, revised question, media plan and proposed owl card.
-Blocking findings: no technical prototype blocker. No publication without owner approval; round-three clarity reservation disclosed above.
-Explicit safe deferrals: final assets, rights, map geography, card, release validation and hosted publication smoke check.
+Reviewer/date: Carlin / 2026-12-12
+State: approved
+Material decisions: “looks good to me” in response to the prototype and request for approval of final media and publication. Keep the revised museum question, story, four visual jobs and owl card.
+Blocking findings: none at prototype approval; round-three clarity reservation disclosed above.
+Explicit safe deferrals: none of the planned visual jobs. Hosted owner check remains separate.

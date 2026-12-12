@@ -12,5 +12,8 @@ export const shangPrototypeReview: LessonPrototypeReview = {
     { sectionId: 'section.shang.regions', kind: 'evidence', status: 'planned', purpose: 'Recommended comparison: the kneeling bronze figure from Pit 3 at Sanxingdui. A jar rests on its head. Compare it with the jar shaped like an owl.' },
     { sectionId: 'section.shang.questions', kind: 'other', status: 'not-needed', purpose: 'Both questions draw on the story. No picture is needed to answer.' },
   ],
-  productReview: { state: 'pending' },
+  productReview: {
+    state: 'approved', reviewedBy: 'Carlin', reviewedOn: '2026-12-12',
+    notes: 'Carlin approved the prototype (“looks good to me”), including the museum sign question, media plan, bronze owl card and publication.',
+  },
 };
