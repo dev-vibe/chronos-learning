@@ -15,11 +15,12 @@ import { indusContent } from './lessons/indus-cities-and-signs';
 import { kermaContent } from './lessons/kerma-and-middle-nile';
 import { akkadContent } from './lessons/akkad-and-empire';
 import { hammurabiContent } from './lessons/law-kingship-hammurabi-babylon';
+import { exchangeContent } from './lessons/bronze-age-exchange-networks';
 import { worldHistoryJourney } from './journeys/world-history';
 import { journeyInvitations } from './journeys/invitations';
 
 export const chronosContent = assembleContent(
-  [homoSapiensOriginsContent, migrationsAncientDnaContent, sahulCrossingContent, manyBeginningsOfFarmingContent, farmingSettlementsContent, animalsHerdingContent, wheelsMetalsContent, urukContent, earlyWritingSystemsContent, egyptNileStateContent, caralAndeanUrbanismContent, pyramidsPowerStateLaborContent, indusContent, kermaContent, akkadContent, hammurabiContent],
+  [homoSapiensOriginsContent, migrationsAncientDnaContent, sahulCrossingContent, manyBeginningsOfFarmingContent, farmingSettlementsContent, animalsHerdingContent, wheelsMetalsContent, urukContent, earlyWritingSystemsContent, egyptNileStateContent, caralAndeanUrbanismContent, pyramidsPowerStateLaborContent, indusContent, kermaContent, akkadContent, exchangeContent, hammurabiContent],
   [worldHistoryJourney],
   journeyInvitations,
 );

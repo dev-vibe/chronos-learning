@@ -92,6 +92,11 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'Follow Akkad’s kings from their boasts to two northern cities, Leilan and Urkesh, to see what it took to stay in charge after a victory.',
     reasoningSkill: 'Test a royal claim against place-specific evidence and qualify what kind of political connection it supports.',
   },
+  'lesson.bronze-age.exchange-networks': {
+    retrieve: { lessonId: 'lesson.technology.wheels-metals-and-work', prompt: 'Bronze is copper mixed with a little tin. Why was tin so much harder to get than copper?' },
+    extend: 'Follow tin by donkey caravan from Assur to Kanesh and by ship past Uluburun, to see the families, weavers, sailors and rulers who made long-distance trade work.',
+    reasoningSkill: 'Explain how a system worked from the records of the people inside it, then weigh a trade-off between safety and cost.',
+  },
   'lesson.mesopotamia.law-and-kingship': {
     retrieve: { lessonId: 'lesson.mesopotamia.akkadian-empire', prompt: 'The kings of Akkad won many cities. What did they need so that those cities kept doing what they said?' },
     extend: 'Follow Hammurabi from a small kingdom to a large one, then see how he ran it in writing: letters to his officials and laws carved in stone.',

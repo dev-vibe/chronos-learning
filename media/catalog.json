@@ -186,6 +186,53 @@
       ]
     },
     {
+      "id": "media.exchange.ea-nasir-letter",
+      "collection": "exchange-networks",
+      "sourcePath": "public/images/exchange-networks/ea-nasir-letter.jpg",
+      "fallbackPath": "/images/optimized/exchange-networks/ea-nasir-letter.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960
+      ]
+    },
+    {
+      "id": "media.exchange.kanesh-envelope",
+      "collection": "exchange-networks",
+      "sourcePath": "public/images/exchange-networks/kanesh-letter-envelope.jpg",
+      "fallbackPath": "/images/optimized/exchange-networks/kanesh-letter-envelope.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.exchange.locator-map",
+      "collection": "exchange-networks",
+      "sourcePath": "public/images/exchange-networks/exchange-networks-locator.jpg",
+      "fallbackPath": "/images/optimized/exchange-networks/exchange-networks-locator.optimized.webp",
+      "preset": "picture",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.exchange.uluburun-ingot",
+      "collection": "exchange-networks",
+      "sourcePath": "public/images/exchange-networks/uluburun-copper-ingot.jpg",
+      "fallbackPath": "/images/optimized/exchange-networks/uluburun-copper-ingot.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
       "id": "media.farming.catalhoyuk-card",
       "collection": "farming",
       "sourcePath": "public/images/places/catalhoyuk-card.webp",

@@ -874,6 +874,196 @@
       }
     },
     {
+      "id": "media.exchange.ea-nasir-letter",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/exchange-networks/ea-nasir-letter.optimized.jpg",
+          "width": 1100,
+          "height": 1602
+        },
+        "variants": [
+          {
+            "objectKey": "exchange-networks/media.exchange.ea-nasir-letter/2c24381fcee4bb9f/optimized/ql-v1/1100w-source-jpeg-2c24381fcee4bb9f.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 369258,
+            "sha256": "2c24381fcee4bb9f3aa4b832bc862a30186f5c2ab2a63adfd74651bc9138f424",
+            "width": 1100,
+            "height": 1602,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "media.exchange.kanesh-envelope",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/exchange-networks/kanesh-letter-envelope.optimized.jpg",
+          "width": 1600,
+          "height": 814
+        },
+        "variants": [
+          {
+            "objectKey": "exchange-networks/media.exchange.kanesh-envelope/b06199387033630f/optimized/ql-v1/480w-webp-lossless-f1535e3e95be0246.webp",
+            "mimeType": "image/webp",
+            "bytes": 83494,
+            "sha256": "f1535e3e95be02463a0215e3db65e433b32e8ede9d1a53da805588db9c2591a5",
+            "width": 480,
+            "height": 244,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "exchange-networks/media.exchange.kanesh-envelope/b06199387033630f/optimized/ql-v1/1600w-source-jpeg-b06199387033630f.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 204273,
+            "sha256": "b06199387033630f6f2d1217cd4db1bfaa1f4de4ce760143d70bd00f4efaa702",
+            "width": 1600,
+            "height": 814,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "media.exchange.locator-map",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/exchange-networks/exchange-networks-locator.optimized.webp",
+          "width": 1600,
+          "height": 1123
+        },
+        "variants": [
+          {
+            "objectKey": "exchange-networks/media.exchange.locator-map/70a0a86778a9c09c/optimized/ql-v1/480w-webp-lossless-e36c4b5b7d998b8b.webp",
+            "mimeType": "image/webp",
+            "bytes": 169028,
+            "sha256": "e36c4b5b7d998b8b4830a4a10f1caf22a78d2bd8091795950264fa243a8f787c",
+            "width": 480,
+            "height": 337,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "exchange-networks/media.exchange.locator-map/70a0a86778a9c09c/optimized/ql-v1/1600w-webp-q92-9a84e76a4ebc192d.webp",
+            "mimeType": "image/webp",
+            "bytes": 261444,
+            "sha256": "9a84e76a4ebc192dfa58629e371d64212d76d58671a7caf0b94877bb1ff40830",
+            "width": 1600,
+            "height": 1123,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossy",
+              "quality": 92
+            },
+            "fidelity": {
+              "mode": "measured-quasi-lossless",
+              "psnrDb": 45.3,
+              "meanAbsoluteError": 0.808,
+              "maximumChannelDelta": 16
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "media.exchange.uluburun-ingot",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/exchange-networks/uluburun-copper-ingot.optimized.jpg",
+          "width": 1600,
+          "height": 912
+        },
+        "variants": [
+          {
+            "objectKey": "exchange-networks/media.exchange.uluburun-ingot/5e2f1a310f8cc5a3/optimized/ql-v1/480w-webp-lossless-8908218e566618e1.webp",
+            "mimeType": "image/webp",
+            "bytes": 195428,
+            "sha256": "8908218e566618e10a0071d750ee3bfcea2e783aa78e4f5f1b315dd22b23c79a",
+            "width": 480,
+            "height": 274,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "exchange-networks/media.exchange.uluburun-ingot/5e2f1a310f8cc5a3/optimized/ql-v1/1600w-source-jpeg-5e2f1a310f8cc5a3.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 525802,
+            "sha256": "5e2f1a310f8cc5a34797954dce7e4aae563baf46cd6665e06e2b3c74bdc94851",
+            "width": 1600,
+            "height": 912,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "media.farming.catalhoyuk-card",
       "locator": {
         "provider": "object-storage",
