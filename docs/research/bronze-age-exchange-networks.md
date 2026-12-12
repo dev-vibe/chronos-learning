@@ -717,5 +717,5 @@ Explicit safe deferrals: optional caravan hero (owner generates in ChatGPT; prom
 Research checkpoint response (owner touchpoint 1): "all yes", 2026-12-04
 Prototype approval (owner touchpoint 2): "Approved", 2026-12-05
 Implementation and release gates: pass 2026-12-05
-Publication: PR #103; media upload and owner hosted check recorded below when done
+Publication: PR #103; 11 media objects uploaded 2026-12-12 with `npm run media:publish` (4 originals to media-source, 7 optimized derivatives to media-public; all 7 public objects load over HTTPS)
 Owner hosted check (owner touchpoint 3): pending
