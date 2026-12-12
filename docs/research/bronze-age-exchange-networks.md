@@ -8,7 +8,7 @@ Journey/chapter/position: required World History, chapter 02 (Cities, States, an
 Required or optional: required
 Accountable reviewer: Carlin Aylsworth
 Validation tier: ordinary (economic and archaeological history with live provenance debates; no sensitive material beyond a shipwreck's lost crew and a merchant's prison spell, neither of which needs detail)
-Queue status: `Active` from this branch's first commit (4c6518d); `Complete` only in the PR's final commit after the owner's hosted check.
+Queue status: `Active` from this branch's first commit (4c6518d); `Complete` in the PR's final commit after the owner's hosted check passed on 2026-12-12.
 Branch: `cowork/ash-103-bronze-age-exchange-networks` · [PR #103](https://github.com/dev-vibe/chronos-learning/pull/103)
 
 ## Owner decision card (Stage 3B)
@@ -718,4 +718,4 @@ Research checkpoint response (owner touchpoint 1): "all yes", 2026-12-04
 Prototype approval (owner touchpoint 2): "Approved", 2026-12-05
 Implementation and release gates: pass 2026-12-05
 Publication: PR #103; 11 media objects uploaded 2026-12-12 with `npm run media:publish` (4 originals to media-source, 7 optimized derivatives to media-public; all 7 public objects load over HTTPS)
-Owner hosted check (owner touchpoint 3): pending
+Owner hosted check (owner touchpoint 3): pass, 2026-12-12 ("works, please finish")
