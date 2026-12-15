@@ -53,9 +53,9 @@ For an approved lesson after a pause, inspect the branch note and actual state. 
    npm run lesson:prepare-publication -- --lesson <lesson-id> --note <path> --apply-status
    ```
 
-   This checks the release gate, sets `status` to `published`, records the lesson's prompt fingerprints, unregisters the lesson from `content/prototype-reviews.ts` (removing the draft-only notes) and prints the media to upload. Keep the archived review file under `content/prototype-reviews/`.
-2. Run `npm run validate:content` and `npm test` once on the cutover. These instructions supersede older CLI hints to use only `test:domain`, which skips `tests/learn`. CI covers typecheck and build.
-3. Upload and verify only the listed assets under the [media publishing runbook](../../architecture/media-publishing.md): `npm run media:publish -- --asset <id> --asset <id>` and `npm run media:verify:remote -- --asset <id> --asset <id>`. Use existing project credentials. If there are no assets, skip both commands, never run an unscoped upload.
+   This checks the release gate, sets `status` to `published`, records the lesson's prompt fingerprints, unregisters the lesson from `content/prototype-reviews.ts` (removing the draft-only notes) and lists the lesson media IDs. Keep the archived review file under `content/prototype-reviews/`.
+2. Run `npm run validate:content` and `npm test` once on the cutover. CI covers typecheck and build.
+3. Follow [lesson releases](../../architecture/media-publishing.md#lesson-releases) for the listed IDs only. Use the scoped Vercel Blob steps for selected assets and the existing release path for others. Skip uploads if there are no eligible IDs. Record provider, IDs and verification results in the research note. Keep the hosted lesson check with the owner.
 4. Commit, push and put the [direct preview link](../lesson-creation-runbook.md#preview-link-handoff-contract) in the same PR.
 5. **Owner touchpoint 3.** Send the owner the direct preview link to `/learn/<lesson-id>` and ask them to report whether:
    - the lesson opens at the top;
@@ -73,7 +73,7 @@ If a command fails, fix that command rather than inventing a parallel pipeline.
 ### Corrections after release
 
 1. Assess severity and learner harm. Unpublish immediately for a serious factual, rights, safety or provenance issue.
-2. Update the research note, claims and sources, content, media and tests as needed, in one PR. Unpublishing is setting `status` back to `draft`; learners' saved progress and cards are kept.
+2. Update the research note, claims and sources, content, media and tests as needed, in one PR. For replacement images, follow [lesson releases](../../architecture/media-publishing.md#lesson-releases) for the affected IDs. For a rights withdrawal, also flag every exposed URL for takedown. Removing a reference or a delivery receipt leaves previously published bytes accessible. Unpublishing is setting `status` back to `draft`; learners' saved progress and cards are kept.
 3. Keep stable IDs when meaning is unchanged; create a new canonical lesson or a reviewed mapping when meaning changes materially.
    A published prompt's explanation, feedback, hint text and option order may be corrected under the same ID. Fixing its question, options, best answer, required flag or minimum length means a new prompt ID: follow the [prompt revision runbook](../prompt-revision-runbook.md) in the correction PR ([policy](../../architecture/prompt-changes.md)).
 4. Send the owner the direct lesson preview link, following the preview-link contract, even for a one-line fix.

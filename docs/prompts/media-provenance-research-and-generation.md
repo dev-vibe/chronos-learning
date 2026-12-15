@@ -69,7 +69,7 @@ Record the reviewed source data, precise passages/figures/objects or geographic 
    - prepare the runtime source as the [media publishing runbook](../architecture/media-publishing.md) requires: keep the archival master in research; use a JPEG catalog source and the `photo` preset for large reconstructions; never overwrite a different asset's identity;
    - run media:add when the catalog entry is new;
    - run media:build, media:verify, validate:content, and tests;
-   - publish with the trusted server-side credential and verify remote checksums.
+   - for lessons, defer uploads to the release or revision step. Follow [lesson releases](../architecture/media-publishing.md#lesson-releases) for the approved IDs, including any selected for Vercel Blob. Keep credentials and private preview URLs out of the record.
 10. If blocked, report the precise missing evidence and offer one or more clearly licensed/generated replacements. Never weaken the publisher gate.
 
 ## Required response

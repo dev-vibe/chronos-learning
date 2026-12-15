@@ -43,9 +43,9 @@ Do not expand the old monolithic `App.tsx`, XP/level system, rarity/stats model,
 
 ## Asset hosting
 
-For Blob infrastructure or cross-project asset work, read [the media publishing runbook](docs/architecture/media-publishing.md).
-Use `npm run assets -- doctor` and `npm run assets -- search <term>` to discover the setup.
-Normal app builds never publish media. Keep the current lesson approval and rights gates.
+For lesson images, follow the current lesson phase and [media release instructions](docs/architecture/media-publishing.md#lesson-releases). Chronos uses Vercel Blob only for explicitly selected assets on opted-in builds. Preserve the existing release path for other assets and keep bundled fallbacks. Normal builds never publish. Never infer a migration from a connected store.
+
+For Blob work, start with `npm run assets -- doctor` and `npm run assets -- search <term>`. Use the Chronos catalog adapter for lessons. For another project, follow the [asset kit setup](tools/asset-kit/README.md#new-project) with its own stores. Keep approval and rights checks in the consuming project.
 Do not give the browser cloud credentials or copy signed previews into logs, issues, or PRs.
 
 ## Engineering workflow

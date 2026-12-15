@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { chronosContent } from '../../content/chronos';
-import { mediaPublishCommand, planLessonPublication, publicationNextSteps } from '../../scripts/lesson/publication-plan';
+import { planLessonPublication, publicationNextSteps } from '../../scripts/lesson/publication-plan';
 
 describe('lesson publication plan', () => {
   it('derives a no-card World History lesson from authored content', () => {
@@ -25,10 +25,26 @@ describe('lesson publication plan', () => {
     expect(() => planLessonPublication(bundle, 'lesson.caral.andean-urbanism')).toThrow('requires at least one required prompt');
   });
 
+  it('routes the scoped media list to the release guide without prescribing an upload', () => {
+    const plan = planLessonPublication(chronosContent, 'lesson.animals.domestication-and-pastoralism');
+    const steps = publicationNextSteps(plan).join('\n');
+    expect(steps).toContain('docs/architecture/media-publishing.md#lesson-releases');
+    expect(steps).toContain('Vercel Blob');
+    expect(steps).toContain('media.animals.herding-regions-map');
+    expect(steps).not.toMatch(/media:publish|assets -- publish/);
+  });
+
+  it('skips uploads entirely for a lesson with no images', () => {
+    const plan = planLessonPublication(chronosContent, 'lesson.caral.andean-urbanism');
+    const steps = publicationNextSteps({ ...plan, mediaIds: [] }).join('\n');
+    expect(steps).toContain('Skip uploads and remote verification');
+    expect(steps).not.toMatch(/media:publish|assets -- publish|media:verify:remote/);
+  });
+
   it('publishes by merging, with no database step', () => {
     const plan = planLessonPublication(chronosContent, 'lesson.caral.andean-urbanism');
     const steps = publicationNextSteps(plan).join('\n');
-    expect(steps).toContain(mediaPublishCommand(plan));
+    expect(steps).toContain('npm test');
     expect(steps).toContain('there is no database step');
     expect(steps).not.toMatch(/migration/i);
   });

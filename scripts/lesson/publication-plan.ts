@@ -55,17 +55,21 @@ export function planLessonPublication(bundle: ChronosContentBundle, lessonId: st
   };
 }
 
-export function mediaPublishCommand(plan: LessonPublicationPlan): string {
-  if (plan.mediaIds.length === 0) return 'npm run media:publish';
-  return `npm run media:publish -- ${plan.mediaIds.map((id) => `--asset ${id}`).join(' ')}`;
+export function mediaPublicationGuidance(plan: LessonPublicationPlan): string {
+  if (!plan.mediaIds.length) return 'No lesson media. Skip uploads and remote verification.';
+  return [
+    'Follow docs/architecture/media-publishing.md#lesson-releases for these IDs only:',
+    plan.mediaIds.join(', ') + '.',
+    'Use the existing release path unless Vercel Blob is explicitly in scope.',
+  ].join(' ');
 }
 
 export function publicationNextSteps(plan: LessonPublicationPlan): string[] {
   return [
     'npm run validate:content',
-    'npm run test:domain',
-    mediaPublishCommand(plan),
-    'Push the branch. Let CI run the full suite. Do not re-run npm test or npm run build locally unless CI fails.',
+    'npm test',
+    mediaPublicationGuidance(plan),
+    'Push the branch. CI covers typecheck and build.',
     `Give the product owner the direct hosted preview for /learn/${plan.lessonId}; the owner checks sincere attempts, finishing and sending for review, a pass from /review awarding the card or no-card ending, reopen at the top, and removal of draft-only notes.`,
     'Merge. The lesson is live once main deploys; there is no database step.',
   ];
