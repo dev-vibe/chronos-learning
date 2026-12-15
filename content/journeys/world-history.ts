@@ -47,8 +47,7 @@ export const worldHistoryJourney: Journey = {
         { id: 'entry.world-history.kerma-and-nile-world', lessonId: 'lesson.nubia.kerma-and-nile-world', position: 7, required: true, framing: 'Return to the Nile and see how food, skilled work and organized labor supported Kerma’s own kingdom' },
         { id: 'entry.world-history.akkadian-empire', lessonId: 'lesson.mesopotamia.akkadian-empire', position: 8, required: true, framing: 'Ask how Akkadian rulers won cities and tried to keep power across different communities' },
         { id: 'entry.world-history.exchange-networks', lessonId: 'lesson.bronze-age.exchange-networks', position: 9, required: true, framing: 'Follow tin by donkey caravan and by ship to see who made long-distance trade work' },
-        // Canonical position 20 remains unauthored. Draft entries are visible
-        // only in authoring preview; publication must preserve their prerequisites.
+        { id: 'entry.world-history.steppe', lessonId: 'lesson.steppe.chariots-and-mobility', position: 10, required: true, framing: 'From the donkeys that carried tin to the horses that carried kings, meet the people who made a chariot ride possible' },
         { id: 'entry.world-history.law-and-kingship', lessonId: 'lesson.mesopotamia.law-and-kingship', position: 11, required: true, framing: 'See how Hammurabi turned a small kingdom into the most powerful in the land, then ran it with letters and laws carved in stone' },
         { id: 'entry.world-history.shang', lessonId: 'lesson.china.shang-bronze-and-writing', position: 12, required: true, framing: 'Follow the name inside two bronze owls to a royal family that asked its ancestors for help' },
       ],

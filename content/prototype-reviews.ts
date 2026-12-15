@@ -1,3 +1,4 @@
+import { steppePrototypeReview } from './prototype-reviews/steppe-mobility-and-the-chariot';
 import type { LessonPrototypeReview } from '../src/infrastructure/content/prototypeReview';
 
 /**
@@ -7,4 +8,4 @@ import type { LessonPrototypeReview } from '../src/infrastructure/content/protot
  * imports it only in Vite development preview mode, while lesson gate scripts
  * import it directly for deterministic validation.
  */
-export const chronosPrototypeReviews: readonly LessonPrototypeReview[] = [];
+export const chronosPrototypeReviews: readonly LessonPrototypeReview[] = [steppePrototypeReview];
