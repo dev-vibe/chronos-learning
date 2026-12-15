@@ -46,10 +46,14 @@ store. On success it updates `content/media/blob-delivery.json` with the public
 origin and paths. Only the public receipt is reviewable in Git. CI snapshots are
 temporary. To retain a backup, use a separate private backup destination.
 
-For a preview, set `VITE_MEDIA_PROVIDER=vercel-blob` for that build only. Inspect
-the lesson on phone and desktop. Confirm public image requests, srcset sizes,
-attribution, and repository fallback when blocking the Blob hostname. Other
-lessons should retain their current local paths. A missing variant, changed path
+For a preview, set `VITE_MEDIA_PROVIDER=vercel-blob` for that build only.
+Run `npm run build`, then `npm run test:blob-delivery`. Install the Playwright
+browser with `npx playwright install chromium` or point `CHROME_PATH` at an
+installed Chrome executable. The check serves dist on loopback and uses the
+lesson's audit route at 390 and 1440 CSS pixels. It checks decoded images,
+responsive URLs, and attribution panels, then blocks the public Blob host in
+the browser to verify all three bundled fallbacks. It needs public CDN access
+and no store credentials. Other lessons retain their existing media paths. A missing variant, changed path
 or lost approval makes the entire affected image use its repository fallback.
 Revert to `VITE_MEDIA_PROVIDER=repository` and redeploy for immediate rollback.
 
