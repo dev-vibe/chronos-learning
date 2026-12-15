@@ -60,7 +60,7 @@ function meetsPolicy(candidate: EncodedCandidate) {
     && candidate.fidelity.maximumChannelDelta <= QUALITY_POLICY.maximumChannelDelta;
 }
 
-const webpOptions = (quality?: number, preset?: WebpOptions['preset']): WebpOptions => quality === undefined
+export const webpOptions = (quality?: number, preset?: WebpOptions['preset']): WebpOptions => quality === undefined
   ? { lossless: true, effort: 6, exact: true, preset }
   : { quality, effort: 6, exact: true, smartSubsample: true, preset };
 

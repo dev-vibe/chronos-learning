@@ -3,6 +3,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { media } from '../../content/chronos';
+import { materialize } from './materialize';
 import { backup, checked, digest, fromDisk, plan, publicCheck, sync } from '../../tools/asset-kit/kit.mjs';
 import { openStores, run } from '../../tools/asset-kit/cli.mjs';
 import type { Manifest } from './publisher';
@@ -39,7 +40,8 @@ async function release(ids: string[]) {
   const previous = JSON.parse(await readFile(path, 'utf8'));
   if (previous.base !== remote.base) throw Error('Receipt belongs to another store');
   console.log('Preparing approved assets', ids.length);
-  prepare(ids);
+  await materialize(root, staging, ids);
+  console.log('Prepared and checked', objects.length, 'objects');
 
   const sources = objects.filter(o => o.access === 'private');
   const variants = objects.filter(o => o.access === 'public');
