@@ -333,45 +333,48 @@ Explicit safe deferrals: none of the planned visual jobs. Hosted owner check rem
 
 The original four visual jobs were checked on 2026-12-12. The new opening is documented separately below. Reference photographs are the archival masters. The final JPEGs and all resized copies of each photograph remain under the photographer's stated share-alike licence, without applying it to unrelated lesson text. Those four images contain no generated objects or altered inscriptions. All paths below are relative to this note unless specified. `public/images/optimized/shang/<name>.optimized.jpg` is the full-size fallback for each `public/images/shang/<name>.jpg`, with the same SHA-256 (source passthrough). Responsive sizes and checksums: [release manifest](../../media/manifests/chronos-release.json).
 
-### media.shang.ceremony — opening reconstruction
+### media.shang.sunrise — opening reconstruction
 
 #### 1. Reasoning and source basis
 
-A learner first sees a person carrying the heavy jar, then can compare its shape with the museum photograph below. This connects the object to the work of preparing an ancestral offering. The [National Museum object](https://en.chnmuseum.cn/collections_577/collection_highlights_608/archaeological_discoveries_609/202108/t20210819_251069.html) informs the vessel. See `claim.shang.owls`, `claim.shang.offerings` and `claim.shang.period` above. [Yin Xu](https://whc.unesco.org/en/list/1114/) documents rammed earth and timber remains in the royal precinct. [Anyang](https://asia.si.edu/whats-on/exhibitions/anyang-chinas-ancient-city-of-kings/) supplies the urban context. [The Smithsonian overview](https://asia.si.edu/wp-content/uploads/2020/06/LP13-Technology-and-Production_Ancient-Chinese-Bronzes-FA2.pdf) connects bronze containers to food and wine offerings. Research use only for those publications.
+The two people carrying pots lead the viewer into a working neighborhood. The lesson then turns to a particular vessel that survives, the bronze owl in the museum photograph. The pots in the painting are ordinary ceramics. No connection between this imagined workshop and the bronze jar is implied.
 
-The scene illustrates a possible activity around 1200 BCE. The anonymous attendant is an imagined person. The setting, thatch, dress, light, people, other utensils and staging are generalized. No particular hall, excavation plan, ritual sequence, owner of the jar or documented event is identified. The evidence photograph remains the source for close study.
+[Life in the City: An Anyang Neighborhood](https://asia.si.edu/explore-art-culture/interactives/life-in-the-city-an-anyang-neighborhood/) (Smithsonian National Museum of Asian Art, checked 2026-12-15) describes excavated roads, canals and a large pottery production area near Liujiazhuang. See also Jing on neighborhoods (`source.shang.jing`), the [Yin Xu nomination](https://whc.unesco.org/uploads/nominations/1114.pdf) on the built environment and [Anyang](https://asia.si.edu/whats-on/exhibitions/anyang-chinas-ancient-city-of-kings/) for the city and its crafts. The date follows `claim.shang.period`.
 
-#### 2. Reference image actually used
+#### 2. Visual references and limits
 
-| Reference preview | Origin and permitted use |
-| --- | --- |
-| ![Reference for media.shang.ceremony](../../public/images/optimized/shang/owl.optimized.jpg) | [Windmemories, National Museum of China, 8 April 2026](https://commons.wikimedia.org/wiki/File:20260408_Bronze_Owl-Shaped_Zun_with_Inscriptions_of_Fu_Hao,_National_Museum_of_China.jpg). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), accessed 2026-12-14. The painted adaptation and its resized versions share that license. |
+Text-only atmospheric reconstruction. No input image, borrowed composition, named portrait, identifiable artifact, inscription or specific excavated building. No subject or style reference files apply. The publications inform the choice of activities and setting. No museum image or excavation plan was copied.
 
-| Depicted real subject | Actual subject reference | Input path and SHA-256 | Physical details to preserve | Final fidelity verdict |
-| --- | --- | --- | --- | --- |
-| Owl-shaped wine jar from tomb M5 | National Museum example, photograph above | `public/images/optimized/shang/owl.optimized.jpg` (960 × 1440), `3ec94077fe44ebb349153cbdd95edf609c229f5ca93193c5af654fea31d6b0bd` | Left-facing profile, hooked beak, lid ornaments, loop handle, spiral wing, feet and supporting tail | Pass at scene scale. Surface relief simplified and bronze color imagined before burial. |
+| Visible feature | Evidence and limits | Review |
+| --- | --- | --- |
+| Pots, workers and smoking kiln | Pottery production is documented. Forms, firing equipment, clothes and gestures are conjectural. | Suitable for atmosphere. Do not infer a firing method or an individual object type. |
+| Road, canal and bridge | Roads and canals are attested. Their layout, the bridge, the sightline to raised halls and the river bend are invented. | Suitable as a composite view. Use the separate locator for geography. |
+| People, animals and buildings at dawn | Imagined residents, animal placement, thatch, number and spacing of buildings, light and weather. | No portrait, precise city plan, historic event or population estimate is claimed. |
 
-The only specific object is the owl. No additional style inputs. No inscription is visible. No museum case or display base was carried into the painting.
+#### 3. Generation and selection
 
-#### 3. Generation or transformation
+OpenAI ImageGen, 2026-12-14, model version unavailable. Original text-to-image generation. The complete verbatim prompt was unavailable when the chosen file was retrieved. The following records the brief, with the retained end of the prompt quoted separately.
 
-Adapted composition. OpenAI ImageGen, 2026-12-14, model version unavailable. Single input above, supplied as `owl.jpg`. First candidate retained. No rejected drafts.
+Wide 2.7:1 panoramic painting of a late Shang working neighborhood at sunrise in northern China around 1200 BCE. A pair of figures carrying pottery in baskets draws the viewer down a road toward workshops and water. Keep the action legible in a phone crop. No labels or specific monuments.
 
 ```text
-Create one exceptionally beautiful, wide panoramic historical painting for a premium illustrated history book. Landscape 2.7:1 ultra wide composition, edge to edge art. Late Shang northern China, Anyang region circa 1200 BCE. An intimate human moment with an epic sense of place. Stand in shadow facing across a broad, sunlit packed-earth courtyard as a household prepares a wine offering for royal ancestors. On the right foreground, an adult northern Chinese woman attendant, in profile facing left, her black hair pinned simply in a bun with a single bone pin, dressed in a textured muted madder-red woven wrap tunic with narrow dark woven trim, carefully carries the heavy owl-shaped ritual bronze wine vessel from the supplied museum image. Both of her hands support it from beneath at upper chest height with the weight felt, elbows bent. Her absorbed, serious face and the owl share the same band of light, gazing left. Make the photographed bronze the unmistakable visual focus, seen in the SAME left-facing side view as in the reference, realistically about 45 cm tall, two head heights, dark warm metallic bronze with bright honey highlights on raised ornament, without modern green burial corrosion. Closely preserve the curled blunt beak, round eye, upright lid ornaments, handle behind, spiral wing relief, sturdy legs and supporting tail. No writing. No museum setting. Compose with the owl centered at 60% from the left and the woman's head at 76%. BOTH face and vessel must fit entirely inside the middle horizontal 55 percent of image height for a very wide website crop. Pull back for space above heads and beneath hands. On the left in the middle distance across the courtyard, a small gathering of people in plain ochre and charcoal woven clothing are assembling, a second attendant approaches with a shallow offering bowl. An open timber hall, weighty plain unpainted posts on a low broad raised earth platform, deep shadow beneath a simple straight thatched roof. A distant glimpse of further low thatched rooftops and trees in mist, flat river plain. A thin curl of smoke crossing the sunlight. Real textures. A horizontal procession of light through the image. Strong silhouette, spacious layered atmospheric depth, restrained warm color against deep cool umber shadows, fine visible brushwork, museum-quality figurative realism with the drama of a film still. It should feel like an inhabited Bronze Age world, quiet and solemn yet alive. No named portraits, no spectacle, no later imperial architecture, no tile, pagodas, curved eaves, fantasy or hanfu court costumes, scrolls, lanterns, crowns, modern objects, weapons, text, graphics, border, letterboxing, watermarks, captions, UI or labels.
+A shallow narrow canal glinting like beaten silver and an ochre dirt lane weave diagonally through the middle ground into the immense city. People carrying baskets, potters arranging clay vessels to dry, a dog, a few grazing cattle, small groups crossing a modest flat plank footbridge, low compounds of closely spaced earthen workshops and thatched timber houses. Further away across the bend of a wider river stand a handful of larger, long, low, open timber halls on pale earthen terraces. Atmospheric depth on a spectacular scale. Smoke columns from workshops mingle with morning river mist, shafts of low peach-gold light graze textured straw roofs and clay, willows and reeds, cool jade and blue shadows, far fields and pale hills on the horizon. Sparse rooftop silhouettes fading far into the distance. Sun breaking through a bank of lavender cloud. Emphasize the layered activity of a prosperous working city and the unexpected breadth and bustle of its neighborhoods. Lived in, irregular and thoroughly Bronze Age, no monumental stone masonry, no grand city walls, no cut stone streets, no medieval China, no stylized grid, no towering mountains, no fantasy capital, no canal gondolas, no flags.
 ```
+
+Carlin selected option 3 on 2026-12-15. The [earlier owl offering](https://github.com/dev-vibe/chronos-learning/blob/9c5935949bed43a4766cd6b30252e55986e1e470/docs/research/shang-power-bronze-and-oracle-bones.md#mediashangceremony--opening-reconstruction) repeated the object featured below. The diviner and bronze workshop alternatives showed individual tasks. The selected panorama establishes a wider setting for both. No material from those images was incorporated.
 
 #### 4. Accepted final image
 
-| Reference used | Accepted final |
-| --- | --- |
-| ![Reference comparison for media.shang.ceremony](../../public/images/optimized/shang/owl.optimized.jpg) | ![Final reconstruction for media.shang.ceremony](assets/shang/ceremony.png) |
+![Two people carrying pots along a road beside workshops and a canal at sunrise](assets/shang/sunrise.png)
 
-- Final master path, dimensions and SHA-256 — `docs/research/assets/shang/ceremony.png`, 2060 × 763, `c2926fc85344dd50fba3477e825108f437f5409fb1dffe8fc75118a35432725e`.
-- Runtime source — `public/images/shang/ceremony.jpg`, Sharp 1600 × 593, JPEG quality 94, 4:4:4, mozjpeg, photo preset, `e43a3337bb34dabf8ba438dfc3144a23c53dce84a27d76e0234feaaae1bc39ee`.
-- Subject coverage and fidelity — yes for the single identifiable subject. This is an adapted composition. Pose, scale relative to the people, finish and surroundings are interpretive. Learners can inspect the real object below.
-- Review — AI visual comparison on 2026-12-14. Carlin approved the direction in chat (“perfect, approved”). Preview review pending.
-- Fallback — `public/images/optimized/shang/ceremony.optimized.jpg` has the same SHA-256 as the runtime JPEG. The new asset passed the isolated media build and check. The 480 and 960 px WebP versions are lossless against the resized JPEG and 1600 px uses the JPEG itself. See [release manifest](../../media/manifests/chronos-release.json) for exact widths and hashes. Remote storage verification pending.
+- Master — `docs/research/assets/shang/sunrise.png`, 2060 × 763, SHA-256 `ea1d2129c4c05cac2739f9805d959ae0bbbd2d983c05466fea4ea210dfa65695`.
+- Runtime — `public/images/optimized/shang/sunrise.optimized.jpg`, Sharp resize to 1600 × 593, JPEG quality 94, 4:4:4, mozjpeg. SHA-256 `7e85b70c49dc1e8f7866eecad772784da35e3d8201db3db9c6c2644a5d31ed09`.
+- Delivery — repository locator in both delivery modes. The image ships with the app. The isolated build also verified 480 and 960 px WebP derivatives, which are not deployed. The existing storage manifest covers the original four Shang assets. The publisher excludes repository images from storage operations.
+- Review — 2026-12-15, local production build of Learn at 1440, 390 and 320 px. Both carriers, the bridge, the rising sun and the distant halls remain visible. The label overlaps the lower foreground on phones. The caption, locator and separate evidence photo remain available without horizontal overflow.
+
+### Earlier offering concept (unused)
+
+[Offering painting](assets/shang/ceremony.png) and both repository JPEGs of that painting adapt [Windmemories’ photograph of Fu Hao’s owl-shaped zun](https://commons.wikimedia.org/wiki/File:20260408_Bronze_Owl-Shaped_Zun_with_Inscriptions_of_Fu_Hao,_National_Museum_of_China.jpg) into an imagined courtyard scene. The painting and resized copies remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the [original production record](https://github.com/dev-vibe/chronos-learning/blob/9c5935949bed43a4766cd6b30252e55986e1e470/docs/research/shang-power-bronze-and-oracle-bones.md#mediashangceremony--opening-reconstruction). These files are retained for reference and are not loaded in the lesson.
 
 ### media.shang.owl — wine jar and Witness card
 
@@ -515,6 +518,6 @@ Local draft check, 2026-12-14: all four images decoded without cropping or horiz
 ## Voice revision
 Standard: 2026-11-11
 
-**Opening artwork only, 2026-12-14.** Carlin requested a view of people in their setting and approved the preparation of a royal offering. This adds one masthead image before the locator. The opening leads from the carried jar to the real bronze, then to the question of why rulers made offerings. The museum photo remains on the card. The explanatory caption distinguishes the reconstructed setting from the surviving object. No change to claims, sections, prose, checks, feedback, card, progression or completion. No new historical event or identifiable portrait. No prompt replacement, migration or separate reader exercise for the unchanged text. The original release’s authenticated check remains distinct from this visual revision.
+**Opening artwork only, 2026-12-15.** Carlin chose the sunrise view of Anyang after comparing three alternatives to the original offering scene. The new caption separates the excavated features from the imagined morning. The owl photograph remains in the lesson and on the card. The locator, lesson text, checks, feedback, progress and completion are unchanged. No prompt replacement or migration. The original release’s authenticated check remains separate.
 
 **Review pending.** Inspect the opening in Learn before merging. The publication record above covers the original four images only.

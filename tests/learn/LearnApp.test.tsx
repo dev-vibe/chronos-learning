@@ -49,13 +49,17 @@ describe('Learn route and interactions', () => {
   it('uses one visible responsive hero in object-storage mode without a separate largest-derivative request surface', async () => { vi.stubEnv('VITE_MEDIA_PROVIDER', 'object-storage'); vi.stubEnv('VITE_MEDIA_BASE_URL', 'https://media.example.test/public'); const gateway = new TestGateway(); render(<LearnApp lessonId="lesson.uruk.first-city" gatewayFactory={async () => gateway} />); await screen.findByRole('heading', { name: 'Uruk: Life in an Early City' }); const hero = document.querySelector('.hero-media') as HTMLImageElement; expect(hero).toBeTruthy(); expect(hero.getAttribute('srcset')).toContain(' 480w'); expect(hero.getAttribute('srcset')).toContain(' 960w'); expect(hero.getAttribute('srcset')).toContain(' 1600w'); expect(hero.getAttribute('sizes')).toBe('(max-width: 800px) 100vw, 60vw'); expect(document.querySelectorAll('.hero-image img')).toHaveLength(1); expect(document.querySelector('.hero-image')?.hasAttribute('style')).toBe(false); expect(document.querySelector('.hero-probe')).toBeNull(); });
   it('opens Shang with a labeled reconstruction, a separate locator and the surviving owl', async () => {
     const gateway = new TestGateway();
+    setUnlockPreviewLessonsForTests(true);
+    vi.stubEnv('VITE_MEDIA_PROVIDER', 'object-storage');
+    vi.stubEnv('VITE_MEDIA_BASE_URL', 'https://media.example.test/public');
     const lessonId = 'lesson.china.shang-bronze-and-writing';
     gateway.state = { ...initial(), lessonId };
     render(<LearnApp lessonId={lessonId} gatewayFactory={async () => gateway} />);
     await screen.findByRole('heading', { name: 'Shang Power, Bronze, and Oracle Bones', level: 1 });
-    const hero = screen.getByRole('img', { name: /An attendant carries an owl-shaped bronze jar/ });
+    const hero = screen.getByRole('img', { name: /Two people carry baskets of pots/ });
     expect(hero.closest('.masthead')?.textContent).toContain('Historical reconstruction');
-    expect(hero.closest('figure')?.textContent).toContain('imagined');
+    expect(hero.getAttribute('src')).toBe('/images/optimized/shang/sunrise.optimized.jpg');
+    expect(hero.closest('figure')?.textContent).toContain('The artist imagined');
     expect(document.querySelectorAll('.orientation-map img')).toHaveLength(1);
     expect(screen.getByAltText(/A bronze owl seen from the side/)).toBeTruthy();
   });

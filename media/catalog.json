@@ -649,18 +649,6 @@
       ]
     },
     {
-      "id": "media.shang.ceremony",
-      "collection": "shang",
-      "sourcePath": "public/images/shang/ceremony.jpg",
-      "fallbackPath": "/images/optimized/shang/ceremony.optimized.jpg",
-      "preset": "photo",
-      "widths": [
-        480,
-        960,
-        1600
-      ]
-    },
-    {
       "id": "media.shang.figure",
       "collection": "shang",
       "sourcePath": "public/images/shang/figure.jpg",
