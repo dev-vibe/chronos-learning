@@ -649,6 +649,54 @@
       ]
     },
     {
+      "id": "media.shang.figure",
+      "collection": "shang",
+      "sourcePath": "public/images/shang/figure.jpg",
+      "fallbackPath": "/images/optimized/shang/figure.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.shang.locator",
+      "collection": "shang",
+      "sourcePath": "public/images/shang/locator.jpg",
+      "fallbackPath": "/images/optimized/shang/locator.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.shang.owl",
+      "collection": "shang",
+      "sourcePath": "public/images/shang/owl.jpg",
+      "fallbackPath": "/images/optimized/shang/owl.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.shang.shell",
+      "collection": "shang",
+      "sourcePath": "public/images/shang/shell.jpg",
+      "fallbackPath": "/images/optimized/shang/shell.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
       "id": "media.uruk.clay-envelope",
       "collection": "uruk",
       "sourcePath": "public/images/inventions/clay_envelope.jpg",

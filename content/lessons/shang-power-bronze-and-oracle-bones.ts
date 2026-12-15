@@ -1,5 +1,6 @@
 import type { Claim, Lesson, Source, UnderstandingPrompt } from '../../src/domains/contracts';
 import type { AuthoredContentModule } from '../assemble';
+import { shangFigure, shangLocator, shangMedia, shangMediaSources, shangOwl, shangOwlCard, shangShell } from './shang-media';
 
 const lessonId = 'lesson.china.shang-bronze-and-writing';
 
@@ -24,10 +25,12 @@ const sources: Source[] = [
   source('source.shang.liu', 'Radiocarbon Dating of Oracle Bones of Late Shang Period in Ancient China', 'Kexin Liu et al., Radiocarbon', 'https://doi.org/10.1017/RDC.2020.90'),
   source('source.shang.dematte', 'The Origins of Chinese Writing', 'Paola Demattè, Oxford University Press', 'https://academic.oup.com/book/58672/chapter/485387630'),
   source('source.shang.chaffin', 'War and Sacrifice: The Tomb of Fu Hao', 'Cortney E. Chaffin, Smarthistory', 'https://smarthistory.org/tomb-of-fu-hao/'),
+  source('source.shang.ban', '“王为般卜”刻辞龟甲 (The king divines for Ban)', 'National Museum of China', 'https://www.chnmuseum.cn/zp/zpml/kgfjp/202108/t20210802_250929.shtml'),
+  ...shangMediaSources,
 ];
 
 function claim(id: string, statement: string, kind: Claim['kind'], sourceIds: string[], certainty: Claim['certainty'] = 'high'): Claim {
-  return { id, statement, kind, sourceIds, certainty, reviewStatus: 'editorial-review-required' };
+  return { id, statement, kind, sourceIds, certainty, reviewStatus: 'reviewed' };
 }
 
 const period = claim('claim.shang.period', 'The Shang ruled in northern China c. 1600–1046 BCE. Around 1200 BCE their capital was at Anyang on the Huan River.', 'interpretation',
@@ -47,6 +50,7 @@ const cracks = claim('claim.shang.cracks', 'Diviners heated turtle shells or cat
 const script = claim('claim.shang.script', 'The late Shang records from Anyang are among the earliest readable Chinese texts.', 'interpretation',
   ['source.shang.dematte', 'source.shang.anyang']);
 const birth = claim('claim.shang.birth', 'The inquiry on turtle shell Ping 0247 concerns Fu Hao giving birth.', 'observation', ['source.shang.ping']);
+const shell = claim('claim.shang.shell', 'The king’s inquiry on Heji 4264r concerns possible misfortune for a nobleman. Numbers record repeated divinations.', 'observation', ['source.shang.ban']);
 const weather = claim('claim.shang.weather', 'In one record about offering wine, the king warned of possible thunder. The account reports rain early on the day of the offering.', 'observation', ['source.shang.eno']);
 const service = claim('claim.shang.service', 'Fu Hao led royal ceremonies and commanded soldiers.', 'interpretation',
   ['source.shang.henan', 'source.shang.chaffin', 'source.shang.eno']);
@@ -57,7 +61,7 @@ const figure = claim('claim.shang.figure', 'At Sanxingdui in southwest China, Pi
 const regions = claim('claim.shang.regions', 'Distinct centers of bronze working in ancient China made different forms of ceremonial objects.', 'interpretation',
   ['source.shang.li', 'source.shang.anyang', 'source.shang.campbell']);
 
-const claims = [period, owls, identification, bronze, offerings, authority, cracks, script, birth, weather, service, decision, burial, figure, regions];
+const claims = [period, owls, identification, bronze, offerings, authority, cracks, script, birth, shell, weather, service, decision, burial, figure, regions];
 
 function support(...items: Claim[]) {
   return {
@@ -95,6 +99,7 @@ const sections: Lesson['sections'] = [
         id: 'module.shang.owls', type: 'prose', ...support(owls, identification, period, authority, offerings, bronze),
         body: 'In northern China, archaeologists digging up an ancient grave found two jars shaped like owls. Both were made of a metal called [[bronze]]. The same name was written on the inside of both jars: [[Fu Hao]]. The archaeologists had seen that name before, carved into turtle shells found elsewhere.\n\nFu Hao was one of the wives of the king who ruled the Shang kingdom about 3,200 years ago. Her name appeared on so many objects in the grave, or tomb, that archaeologists think she was buried there.\n\nOne owl has a lid just behind its head and a tiny owl on its tail. Both jars were made to hold wine. At family ceremonies, the king offered wine from jars like these as a gift to relatives who had died.\n\nWhy would a king ask his dead relatives for help running a kingdom?',
       },
+      shangOwl,
     ],
   },
   {
@@ -105,6 +110,7 @@ const sections: Lesson['sections'] = [
         id: 'module.shang.workshops', type: 'prose', ...support(period, bronze, owls, offerings, authority),
         body: 'Back in Fu Hao’s day, around 1200 BCE, the king ruled from a city called [[Anyang]]. Wealthy families there gave food and wine to their [[ancestors]], family members like grandparents and great-grandparents who had died.\n\nSome of the king’s ancestors had been kings themselves. He believed they could bring good luck or disaster to the people he ruled. So he led ceremonies to give them gifts and ask for their help.\n\nMaking the jars for those ceremonies took teams of skilled workers. In large workshops at Anyang, they melted two metals together, copper and tin, to make bronze.',
       },
+      shangLocator,
     ],
   },
   {
@@ -115,6 +121,7 @@ const sections: Lesson['sections'] = [
         id: 'module.shang.figure', type: 'prose', ...support(figure, regions, offerings, owls, script),
         body: 'The Shang weren’t the only people in ancient China who made bronze jars for ceremonies. In [[Sanxingdui]], a city far to the southwest of Anyang, workers made a bronze statue of a kneeling person. A bronze jar rests on the person’s head.\n\nAt Sanxingdui, the statue carries the jar. At Anyang, the owl itself is the jar. Both cities had skilled bronze workers, and each had its own way of making things for ceremonies.\n\nAt Anyang we can go a step further. We can read what the king said before one of those ceremonies.',
       },
+      shangFigure,
     ],
   },
   {
@@ -122,9 +129,10 @@ const sections: Lesson['sections'] = [
     purpose: 'Separate a royal reading from the later report on the same record.',
     modules: [
       {
-        id: 'module.shang.shell', type: 'prose', ...support(cracks, script, birth, weather, offerings),
+        id: 'module.shang.shell', type: 'prose', ...support(cracks, script, weather, offerings),
         body: 'What might happen on the day the king offered wine to an ancestor? The king looked for an answer in the shape of a crack.\n\nPeople trained to make these cracks heated a spot on a turtle shell or a shoulder bone from cattle. The king studied the crack and said what he thought would happen. A scribe, someone whose job was to write, carved the king’s prediction into the shell or bone.\n\nWe call these shells and bones [[oracle bones]]. The words on them are among the earliest examples of Chinese writing that experts can read. That’s how we know what the king predicted about the day of the wine ceremony. He warned that there might be thunder.\n\nSometimes a scribe added what happened later. This time the scribe wrote that it rained early on the morning of the ceremony. The note says nothing about whether anyone heard thunder.',
       },
+      shangShell,
     ],
   },
   {
@@ -156,7 +164,8 @@ const lesson: Lesson = {
   learningOutcome: 'You explained why Shang kings turned to their ancestors and chose what you would keep from one of their records.',
   sections, sectionIdsRequired: sections.map(section => section.id),
   claimIds: claims.map(item => item.id), sourceIds: sources.map(item => item.id),
-  mediaIds: [], promptIds: [ancestorsCheck.id, recordQuestion.id],
+  mediaIds: shangMedia.map(item => item.id), orientationMapModuleId: shangLocator.id,
+  promptIds: [ancestorsCheck.id, recordQuestion.id],
   terms: [
     { id: 'term.shang.fu-hao', label: 'Fu Hao', kind: 'person', featured: true, primarySectionId: 'section.shang.owls',
       gloss: 'A king’s wife who led soldiers and ceremonies',
@@ -177,5 +186,5 @@ const lesson: Lesson = {
 };
 
 export const shangContent: AuthoredContentModule = {
-  sources, claims, lessons: [lesson], prompts: [ancestorsCheck, recordQuestion], media: [], cards: [],
+  sources, claims, lessons: [lesson], prompts: [ancestorsCheck, recordQuestion], media: shangMedia, cards: [shangOwlCard],
 };

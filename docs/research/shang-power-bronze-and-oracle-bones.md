@@ -122,7 +122,7 @@ Discovery only: [Virginia Kane, M5 attribution](https://www.cambridge.org/core/j
 
 ## Claim ledger
 
-IDs below use the `claim.shang.` and `source.shang.` prefixes. AI close review for the draft, 2026-12-12; Carlin's prototype review pending. Court divinations favor elite concerns; the exceptional burial and public ceremonies do not give a cross-section of household practice. Source-specific limitations remain in the ledger above.
+IDs below use the `claim.shang.` and `source.shang.` prefixes. AI close review and Carlin's prototype approval, 2026-12-12. Court divinations favor elite concerns; the exceptional burial and public ceremonies do not give a cross-section of household practice. Source-specific limitations remain in the ledger above.
 
 | Claim suffix and scope | Kind / certainty | Sources | Limit and treatment |
 | --- | --- | --- | --- |
@@ -169,6 +169,7 @@ IDs below use the `claim.shang.` and `source.shang.` prefixes. AI close review f
 | claim.shang.script | source.shang.dematte | Figure 2.1 discussion, readable texts vs earlier marks | Authoring AI, 2026-12-12, close-reviewed |
 | claim.shang.script | source.shang.anyang | Section Making the Shang Capital, developed writing | Authoring AI, 2026-12-12, close-reviewed |
 | claim.shang.birth | source.shang.ping | Object R041287, plastron Ping 0247 from YH127 | Authoring AI, 2026-12-12, close-reviewed |
+| claim.shang.shell | source.shang.ban | Object “王为般卜”刻辞龟甲, first paragraph on the subject, two columns and inner numbers | Authoring AI, 2026-12-12, close-reviewed |
 | claim.shang.weather | source.shang.eno | Passage 4, bing-shen to yisi, warning and rain | Authoring AI, 2026-12-12, close-reviewed |
 | claim.shang.service | source.shang.henan | Section 简介 ¶3, royal ceremonies and campaigns | Authoring AI, 2026-12-12, close-reviewed |
 | claim.shang.service | source.shang.chaffin | Section Who was Fu Hao?, participation and command | Authoring AI, 2026-12-12, close-reviewed |
@@ -239,11 +240,11 @@ IDs below use `section.shang.`. Module IDs share the `module.shang.` prefix.
 
 | Section | Intention / priority | Evidence and accessible alternative | Prototype / final |
 | --- | --- | --- | --- |
-| owls | Core evidence: whole National Museum owl; interior detail only if verified | nmc, owls. Describe lid, feet, tail and two signs in native text. No invented lettering. | Annotation / rights and fidelity pending |
-| offerings | Recommended locator: East Asia context, present-day China, Anyang in north and Sanxingdui southwest | period, figure; two points, no borders of a kingdom. Legible embedded/mobile; prose gives locations. The owl carries the craft story; no speculative workshop. | Annotation / reviewed geographic source required before rendering |
-| records | Core evidence: photographed oracle bone, prefer Ping 0247 | ping, birth. Caption the actual inquiry; wine and war records remain separate text. Describe marks without guessing which crack belongs to which line. | Annotation / licensed original required |
+| owls | Core evidence: whole National Museum owl; interior detail only if verified | nmc, owls. Describe lid, feet, tail and two signs in native text. No invented lettering. | Annotation / whole owl; name inside described in text |
+| offerings | Recommended locator: East Asia context, present-day China, Anyang in north and Sanxingdui southwest | period, figure; two points, no borders of a kingdom. Legible embedded/mobile; prose gives locations. The owl carries the craft story; no speculative workshop. | Annotation / original locator using Natural Earth and UNESCO |
+| records | Core evidence: photographed oracle bone, initially preferred Ping 0247 | ban, shell. Caption the actual inquiry; wine and war records remain separate text. Describe marks without guessing which crack belongs to which line. | Annotation / licensed Heji 4264r with its own inquiry |
 | leadership | Text alone | Eno 8 and 9 paraphrased separately. No invented portrait or scene of death. | No asset |
-| regions | Recommended evidence: Pit 3 kneeling figure | li fig. 5 left; prose describes vessel and posture. | Annotation / clearance pending |
+| regions | Recommended evidence: Pit 3 kneeling figure | li fig. 5 left; prose describes vessel and posture. | Annotation / licensed photograph matched to excavation report |
 | questions | Text alone | Questions refer to details already offered in prose. | No asset |
 
 ## Knowledge Card decision
@@ -256,7 +257,7 @@ Define ancestors in terms of family, explain the physical crack before interpret
 
 ## Prototype review packet
 
-**Carlin — pending, 2026-12-12.** [Open the Shang draft on the review branch](https://chronos-learning-git-lesson-ash-106-s-48bf5f-dev-vibes-projects.vercel.app/audit?on&next=%2Flearn%2Flesson.china.shang-bronze-and-writing) (enables preview for that browser; Vercel sign-in may be required). [Local Learn shell with four planned-media annotations](http://localhost:3000/learn/lesson.china.shang-bronze-and-writing). Prototype commit `ae717e0`. Unpublished; no new cards, images, migrations or changes to existing prompts.
+**Carlin — approved, 2026-12-12.** [Shang on the review branch](https://chronos-learning-git-lesson-ash-106-s-48bf5f-dev-vibes-projects.vercel.app/audit?on&next=%2Flearn%2Flesson.china.shang-bronze-and-writing) (Vercel sign-in may be required). Prototype commit `ae717e0` had four planned-media annotations in the [local Learn shell](http://localhost:3000/learn/lesson.china.shang-bronze-and-writing). The links follow the latest build.
 
 **Shang Power, Bronze, and Oracle Bones** follows Fu Hao at Anyang around 1200 BCE, within the broader Shang period. **Why would a king ask his dead relatives for help running a kingdom?** He believed they could affect the safety of his people. Leading ceremonies was part of ruling. The name inside the owls connects material wealth, the people who made it and the family that used it. The identification of the tomb is an inference; no claim that the royal household controlled every workshop, that rain proves thunder, or that a campaign under consideration took place. Earlier marks, chronology disputes, the Zhou account of conquest and a reconstruction of Fu Hao are out of scope.
 
@@ -327,3 +328,146 @@ State: approved
 Material decisions: “looks good to me” in response to the prototype and request for approval of final media and publication. Keep the revised museum question, story, four visual jobs and owl card.
 Blocking findings: none at prototype approval; round-three clarity reservation disclosed above.
 Explicit safe deferrals: none of the planned visual jobs. Hosted owner check remains separate.
+
+## Image lifecycle
+
+Four approved visual jobs. Checked 2026-12-12. Reference photographs are the archival masters. The final JPEGs and all resized copies of each photograph remain under the photographer's stated share-alike licence, without applying it to unrelated lesson text. No generated objects, altered inscriptions or video. All paths below are relative to this note unless specified. `public/images/optimized/shang/<name>.optimized.jpg` is the full-size fallback for each `public/images/shang/<name>.jpg`, with the same SHA-256 (source passthrough). Responsive sizes and checksums: [release manifest](../../media/manifests/chronos-release.json).
+
+### media.shang.owl — wine jar and Witness card
+
+#### 1. Reasoning and source basis
+
+`claim.shang.owls`, `claim.shang.offerings`. Compare the [National Museum object](https://www.chnmuseum.cn/zp/zpml/kgfjp/202107/t20210728_250872.shtml) and its [Henan companion](https://www.chnmus.net/ch/collection/treasure/details.html?id=508163196212274341). The side view explains how an owl can be a jar: lid, handle, wings and tail support. No claim to see the inscription or the face of the small bird from this angle.
+
+#### 2. Reference image or reviewed data actually used
+
+| Subject and actual reference | Origin, scope and rights |
+| --- | --- |
+| ![Whole owl, side view](assets/shang/owl.jpg) | National Museum of China, “妇好”青铜鸮尊, from M5. [Windmemories, 8 April 2026, original photograph](https://commons.wikimedia.org/wiki/File:20260408_Bronze_Owl-Shaped_Zun_with_Inscriptions_of_Fu_Hao,_National_Museum_of_China.jpg), own work, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Retain profile, feet, back, lid and tail; no painted-in details. |
+
+Master/input `assets/shang/owl.jpg`, 1200 × 1800, SHA-256 `7cc185c81b4a289193e0be6fb2bcd657b8786e2bcef63e88615ba6fe13e05d4a`. No style reference.
+
+#### 3. Generation or transformation
+
+Operation: direct licensed use. Windmemories · CC BY-SA 4.0 · resized and compressed. Chose the profile over view 02 for the clear handle and support. No rear view from the other collection substituted.
+
+```text
+No generation. Sharp 0.35.3 / libvips 8.18.3, 2026-12-12. Full input above; resize to width 960, retain aspect; mozjpeg quality 91. No cropping, retouching or lettering.
+```
+
+#### 4. Accepted final image
+
+| Reference used | Accepted final |
+| --- | --- |
+| ![Owl reference](assets/shang/owl.jpg) | ![Full owl for evidence and card](../../public/images/shang/owl.jpg) |
+
+Runtime 960 × 1440, SHA-256 `3ec94077fe44ebb349153cbdd95edf609c229f5ca93193c5af654fea31d6b0bd`. Reviewer/date/status: authoring AI / 2026-12-12 / approved under automated rights policy. Fidelity verdict: pass. Whole subject retained; spiral wing, handle opening and tail remain distinct at 540 and 360 px. Artifact class uses contain.
+
+### media.shang.locator — East Asia orientation
+
+#### 1. Reasoning and source basis
+
+`claim.shang.period`, `claim.shang.figure`, `claim.shang.regions`. The two dots let a reader compare direction and distance without mistaking two bronze traditions for one political territory. See [map brief](#map-brief-and-coordinate-checks).
+
+#### 2. Reference image or reviewed data actually used
+
+| Subject / actual reference | Origin, scope and rights |
+| --- | --- |
+| ![Regional geographic data](assets/shang/relief.png) | [Natural Earth 1:50m shaded relief](https://www.naturalearthdata.com/downloads/50m-raster-data/50m-cross-blend-hypso/), [physical vectors](https://www.naturalearthdata.com/downloads/50m-physical-vectors/), contributors, [public domain](https://www.naturalearthdata.com/about/terms-of-use/); `assets/shang/relief.png` SHA-256 `5cd2a6daebb787729e990e98d0d1031f0100c51e88b16d61bb396b3a9d013040`. |
+| ![Inset geographic data](assets/shang/inset.png) | Same dataset, `assets/shang/inset.png` SHA-256 `0d35c960b57c6a1a8f78f457c95da1c9fbcba52c485e3927d2dd6e3c74b17a33`. Preserve the exact main rectangle within Asia. |
+| Two site points | [Yin Xu 1114-001](https://whc.unesco.org/en/list/1114/maps/) and [Sanxingdui, tentative list 5816](https://whc.unesco.org/en/tentativelists/5816/). Coordinate facts only. |
+
+#### 3. Generation or transformation
+
+Operation: deterministic/native/vector rendering
+Reviewed data/code paths and versions: [scripts/media/shang-map.mjs](../../scripts/media/shang-map.mjs), Natural Earth raster 2.0.0 and vectors 5.1.2. The script checks all three original SHA-256 values before rendering. [Akkad](../../public/images/akkad/akkad-locator.jpg) informed color and hierarchy only. No unverified borders or rivers.
+
+```text
+No generation. Node 25.3, Sharp 0.35.3 / libvips 8.18.3, 2026-12-12.
+node scripts/media/shang-map.mjs
+Project the two public data crops and polygons, apply relief-preserving colors, superimpose the five labels, two points and the crop locator. Export PNG and quality-90 mozjpeg. No alternate geography.
+```
+
+#### 4. Accepted final image
+
+| Reference used | Accepted final |
+| --- | --- |
+| ![Relief and coast](assets/shang/relief.png) ![Inset extent](assets/shang/inset.png) | ![Locator master](assets/shang/locator.png) |
+
+Master 1600 × 1112 `assets/shang/locator.png`, SHA-256 `e2664cbfef6c4892a4c6d861f4e2b811c5258ffd447fbb30893e4f2d252aa65c`. [Runtime](../../public/images/shang/locator.jpg) same dimensions, SHA-256 `5aa372bc8629d9a4ac61152a4c593d9a4603ec42c86cc1fb374ab2ac2b0588cd`. Reviewer/date/status: authoring AI / 2026-12-12 / approved, original Chronos rendering. Fidelity verdict: pass. North China plain, inland basin, peninsula, island arc, inset crop and southwest relationship match. Checked all five labels at 540 and 360 px. No rejected render.
+
+### media.shang.figure — a jar above a kneeling figure
+
+#### 1. Reasoning and source basis
+
+`claim.shang.figure`, `claim.shang.regions`. A tall flaring jar on a figure makes the contrast to the animal-shaped jar concrete. Match by inspection against [Li et al., Bronze objects, fig. 5 left](https://www.cambridge.org/core/journals/antiquity/article/new-discoveries-at-the-sanxingdui-bronze-age-site-in-southwest-china/D96494368471CF7CBA817690CDCA5A75), research only. This is a museum view after excavation, not a view of the pit, a complete ancient installation or a depiction of a ceremony.
+
+#### 2. Reference image or reviewed data actually used
+
+| Subject / actual reference | Origin, scope and rights |
+| --- | --- |
+| ![Sanxingdui museum photograph](assets/shang/figure.png) | Pit 3 figure with zun, fig. 5 left. [陳寅恪, 三星堆出土文物45, 30 July 2023](https://commons.wikimedia.org/wiki/File:三星堆出土文物45.png), own work, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Clasped hands, base on head, projecting ornament and broken flared rim match the field report. |
+
+Master/input `assets/shang/figure.png`, Commons 960 × 1280 rendition, SHA-256 `16b333309b17913f6574cfde31141fad57c71f38f3509193a84133042dc6e0aa`. No style reference or additions from other pits.
+
+#### 3. Generation or transformation
+
+Operation: direct licensed use. 陳寅恪 · CC BY-SA 4.0 · Commons resize and JPEG compression. Rejected the hands-to-one-side figure (Pit 4), cropped views 34/72 and the copyrighted excavation photograph for publication.
+
+```text
+No generation. Sharp 0.35.3 / libvips 8.18.3, 2026-12-12. Full PNG above to mozjpeg quality 91 at source dimensions. Retain gaps, case, mount and surviving pieces. No digital repair.
+```
+
+#### 4. Accepted final image
+
+| Reference used | Accepted final |
+| --- | --- |
+| ![Museum reference](assets/shang/figure.png) | ![Kneeling bronze with vessel](../../public/images/shang/figure.jpg) |
+
+Runtime 960 × 1280, SHA-256 `95a01edbf5e254ec092b38686253d779adc51a455f51586c071f27135206c10c`. Reviewer/date/status: authoring AI / 2026-12-12 / approved under automated rights policy. Fidelity verdict: pass. No changes to visible figure, surface losses or position of vessel relative to head, hands and legs. Silhouette and rim legible at 540 and 360 px.
+
+### media.shang.shell — writing and cracks
+
+#### 1. Reasoning and source basis
+
+`claim.shang.cracks`, `claim.shang.script`, `claim.shang.shell` (observation, high). [National Museum of China, “王为般卜”刻辞龟甲](https://www.chnmuseum.cn/zp/zpml/kgfjp/202108/t20210802_250929.shtml), paragraph 1: the king's inquiry concerns possible misfortune for a nobleman. Numbers inside the text record repeated tests. Research and paraphrase only. A real surface makes the rows of signs distinct from cracks. Different shell from Ping 0247, different record from Eno 4; no speculative reading of individual strokes.
+
+#### 2. Reference image or reviewed data actually used
+
+| Subject / actual reference | Origin, scope and rights |
+| --- | --- |
+| ![Heji 4264r face](assets/shang/shell.jpg) | National Museum of China, Heji 4264r. [BabelStone, Shang dynasty inscribed tortoise plastron](https://commons.wikimedia.org/wiki/File:Shang_dynasty_inscribed_tortoise_plastron.jpg), photographer's [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Preserve both edges, rows, dark fissures and bottom notch. |
+
+Master/input `assets/shang/shell.jpg`, Commons 960 × 1582 rendition, SHA-256 `cbe8e208787b0949e45baa0268adde3d417c656db473c2d0ea76b5b7991afd47`. No style reference. No attribution of every break to heating.
+
+#### 3. Generation or transformation
+
+Operation: direct licensed use. BabelStone · CC BY-SA 3.0 · Commons resize and JPEG compression. Ping 0247 was preferred, not required; no clear redistribution licence established for its museum photograph. Chose a documented, readable alternative and changed the photograph caption, not the weather account.
+
+```text
+No generation. Sharp 0.35.3 / libvips 8.18.3, 2026-12-12. Full input above to mozjpeg quality 91 at source dimensions. No tracing, inpainting, highlighting or new marks.
+```
+
+#### 4. Accepted final image
+
+| Reference used | Accepted final |
+| --- | --- |
+| ![Shell reference](assets/shang/shell.jpg) | ![Two columns on shell](../../public/images/shang/shell.jpg) |
+
+Runtime 960 × 1582, SHA-256 `f7f0b0326e78f006ea74a8529f838e38070d3666905e3b0bcd7de519c66fb7fa`. Reviewer/date/status: authoring AI / 2026-12-12 / approved under automated rights policy. Fidelity verdict: pass. Whole face, sign positions, inner short strokes and crossing cracks remain distinct at 540 and 360 px.
+
+## Map brief and coordinate checks
+
+2026-12-12 · `lesson.china.shang-bronze-and-writing` · `module.shang.locator` · `media.shang.locator`. Illustrative modern locator for late Shang study around 1200 BCE, not an assertion of exactly contemporary deposits. Author in offerings; display in opening orientation. Native text: “Both cities are in East Asia, in what is now China. Anyang is in the north. Sanxingdui lies far to its southwest, inland from the Pacific Ocean.” No prior knowledge of Henan or Sichuan assumed.
+
+- Primary geography: [Natural Earth HYP_50M_SR_W](https://naturalearth.s3.amazonaws.com/50m_raster/HYP_50M_SR_W.zip) v2.0.0, plus v5.1.2 [land](https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_land.geojson) and [lakes](https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_lakes.geojson). Extract TIFF and save vectors as `land.geojson` and `lakes.geojson` in `tmp/shang-map`. Generalized modern shoreline and relief only.
+- Coordinate-verified: UNESCO palace and ancestral shrine area 36°07′19.121″ N 114°19′30.583″ E → (768,487); China's 2013 tentative-list entry 30°59′38″ N 104°11′58″ E → (494,654). Positions represent sites, not pit or tomb coordinates. Independent checks: Smithsonian Anyang exhibition on the Huan, Li et al. fig. 1 and introduction on Guanghan northeast of Chengdu. Older nomination's 36°07′17″ N 114°19′01″ E for the first area differs by less than one image pixel; used current UNESCO component coordinates.
+- North up. Equirectangular 86–145° E, 17–51° N, effective standard parallel about 34° N. Inset 20° W–170° E, 36° S–78° N. The rectangle is the projected view, never territory. Only labels: Asia, East Asia, Anyang, Sanxingdui, Pacific Ocean. Coast and islands locate the region, raised ground west of the plain is from data. Ancient shorelines, borders, rivers and travel paths omitted. The two sites do not imply one government.
+
+Local draft check, 2026-12-14: all four images decoded without cropping or horizontal overflow in light and dark themes at 1280, 768 and 390 px. Map widths were 938, 678 and 328 px respectively. Both sites, the inset and ocean label remained visible. Enter opened the map; Escape closed it and restored focus. An initial console 404 did not recur on a fresh preview. All four full-width fallbacks matched the runtime JPEGs byte for byte. Of nine responsive variants, eight were pixel-exact against their targets; the 480 px shell measured 45.04 dB PSNR, 0.938 MAE.
+
+## Final sign-off
+
+- Editorial: Carlin approved the prototype on 2026-12-12.
+- Media: local draft reviewed; remote verification pending.
+- Owner check: pending on the hosted release preview with the card and parent-review flow enabled.
