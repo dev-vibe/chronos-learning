@@ -1,7 +1,7 @@
 # Asset kit
 
 One toolset, distinct stores per app. Chronos has its own catalog adapter in
-`scripts/media/assets.ts`. For the lesson pilot and release steps see
+`scripts/media/assets.ts`. For required lesson release steps see
 [the Chronos runbook](../../docs/architecture/media-publishing.md).
 
 ## New project

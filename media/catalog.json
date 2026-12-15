@@ -661,6 +661,30 @@
       ]
     },
     {
+      "id": "media.shang.hairpin",
+      "collection": "shang",
+      "sourcePath": "public/images/shang/hairpin.webp",
+      "fallbackPath": "/images/optimized/shang/hairpin.optimized.webp",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.shang.jade",
+      "collection": "shang",
+      "sourcePath": "public/images/shang/jade.jpg",
+      "fallbackPath": "/images/optimized/shang/jade.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
       "id": "media.shang.locator",
       "collection": "shang",
       "sourcePath": "public/images/shang/locator.jpg",
@@ -689,6 +713,18 @@
       "collection": "shang",
       "sourcePath": "public/images/shang/shell.jpg",
       "fallbackPath": "/images/optimized/shang/shell.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.shang.sunrise",
+      "collection": "shang",
+      "sourcePath": "public/images/shang/sunrise.jpg",
+      "fallbackPath": "/images/optimized/shang/sunrise.optimized.jpg",
       "preset": "photo",
       "widths": [
         480,

@@ -3170,6 +3170,93 @@
       }
     },
     {
+      "id": "media.shang.hairpin",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/shang/hairpin.optimized.webp",
+          "width": 960,
+          "height": 1440
+        },
+        "variants": [
+          {
+            "objectKey": "shang/media.shang.hairpin/6bb0d414df402bd8/optimized/ql-v1/960w-webp-q88-6894ee5dd4822a90.webp",
+            "mimeType": "image/webp",
+            "bytes": 70590,
+            "sha256": "6894ee5dd4822a90c504532912042be013a1b119b785adf2e3e3eabd5b7c1d2a",
+            "width": 960,
+            "height": 1440,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossy",
+              "quality": 88
+            },
+            "fidelity": {
+              "mode": "measured-quasi-lossless",
+              "psnrDb": 48.4,
+              "meanAbsoluteError": 0.389,
+              "maximumChannelDelta": 14
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "media.shang.jade",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/shang/jade.optimized.jpg",
+          "width": 960,
+          "height": 1120
+        },
+        "variants": [
+          {
+            "objectKey": "shang/media.shang.jade/efce1e0f5c16d436/optimized/ql-v1/480w-webp-q96-daa45d5692f5b751.webp",
+            "mimeType": "image/webp",
+            "bytes": 53594,
+            "sha256": "daa45d5692f5b751a58347e1b7f4735a8bfdde19f79ac972f574e42dcacc3a94",
+            "width": 480,
+            "height": 560,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossy",
+              "quality": 96
+            },
+            "fidelity": {
+              "mode": "measured-quasi-lossless",
+              "psnrDb": 46.03,
+              "meanAbsoluteError": 0.834,
+              "maximumChannelDelta": 13
+            }
+          },
+          {
+            "objectKey": "shang/media.shang.jade/efce1e0f5c16d436/optimized/ql-v1/960w-source-jpeg-efce1e0f5c16d436.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 123241,
+            "sha256": "efce1e0f5c16d4362da433795c90d0a75d70ccff646f8f0f74694fcade739437",
+            "width": 960,
+            "height": 1120,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "media.shang.locator",
       "locator": {
         "provider": "object-storage",
@@ -3292,6 +3379,77 @@
             "sha256": "f7f0b0326e78f006ea74a8529f838e38070d3666905e3b0bcd7de519c66fb7fa",
             "width": 960,
             "height": 1582,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "media.shang.sunrise",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/shang/sunrise.optimized.jpg",
+          "width": 1600,
+          "height": 593
+        },
+        "variants": [
+          {
+            "objectKey": "shang/media.shang.sunrise/7e85b70c49dc1e8f/optimized/ql-v1/480w-webp-lossless-1fcdf8d6ffeac7d5.webp",
+            "mimeType": "image/webp",
+            "bytes": 142062,
+            "sha256": "1fcdf8d6ffeac7d50d1da32724e77aca44a21fc1bc17c8c1cc3163e91f496b0b",
+            "width": 480,
+            "height": 178,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "shang/media.shang.sunrise/7e85b70c49dc1e8f/optimized/ql-v1/960w-webp-lossless-add6a09660773850.webp",
+            "mimeType": "image/webp",
+            "bytes": 565534,
+            "sha256": "add6a09660773850d32c6049d13d6bc26a4597dbe68c1d386411c152c8652a44",
+            "width": 960,
+            "height": 356,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "shang/media.shang.sunrise/7e85b70c49dc1e8f/optimized/ql-v1/1600w-source-jpeg-7e85b70c49dc1e8f.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 654422,
+            "sha256": "7e85b70c49dc1e8f7866eecad772784da35e3d8201db3db9c6c2644a5d31ed09",
+            "width": 1600,
+            "height": 593,
             "compression": {
               "profile": "ql-v1",
               "codec": "jpeg",

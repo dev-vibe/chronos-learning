@@ -1,7 +1,7 @@
 import delivery from '../../content/media/blob-delivery.json';
 import type { MediaAsset } from '../domains/contracts';
+import { hasBlobDelivery, type BlobDelivery } from './blob';
 
-type BlobDelivery = { base: string; delivered: readonly string[] };
 export type MediaDeliveryMode = 'repository' | 'object-storage' | 'vercel-blob';
 export type MediaResolutionOptions = { mode?: MediaDeliveryMode; publicBaseUrl?: string; delivery?: BlobDelivery };
 export type ResolvedMedia = {
@@ -26,17 +26,7 @@ function environmentBaseUrl() {
 function environmentMode(): MediaDeliveryMode {
   const configured = import.meta.env.VITE_MEDIA_PROVIDER?.trim();
   if (configured === 'vercel-blob' || configured === 'repository' || configured === 'object-storage') return configured;
-  return 'repository';
-}
-
-// A new variant or withdrawn approval immediately returns that asset to local delivery.
-function verifiedOrigin(asset: MediaAsset, receipt: BlobDelivery) {
-  const locator = asset.locator;
-  if (locator.provider !== 'object-storage' || asset.reviewStatus !== 'approved' ||
-      locator.bucket !== 'media-public' ||
-      !/^https:\/\/[a-z0-9]+\.public\.blob\.vercel-storage\.com$/.test(receipt.base)) return;
-  return locator.variants.every(v => receipt.delivered.includes(locator.bucket + '/' + v.objectKey))
-    ? receipt.base : undefined;
+  return 'vercel-blob';
 }
 
 export function resolveMediaAsset(asset: MediaAsset, options: MediaResolutionOptions = {}): ResolvedMedia {
@@ -46,8 +36,9 @@ export function resolveMediaAsset(asset: MediaAsset, options: MediaResolutionOpt
   }
 
   const mode = options.mode ?? environmentMode();
+  const receipt = options.delivery ?? delivery;
   const publicBaseUrl = mode === 'vercel-blob'
-    ? verifiedOrigin(asset, options.delivery ?? delivery)
+    ? (hasBlobDelivery(asset, receipt) ? receipt.base : undefined)
     : options.publicBaseUrl === undefined ? environmentBaseUrl() : trimTrailingSlash(options.publicBaseUrl);
   const fallback = locator.fallback;
   if (mode === 'repository' || !publicBaseUrl) {

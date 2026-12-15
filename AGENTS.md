@@ -43,9 +43,9 @@ Do not expand the old monolithic `App.tsx`, XP/level system, rarity/stats model,
 
 ## Asset hosting
 
-For Blob infrastructure or cross-project asset work, read [the media publishing runbook](docs/architecture/media-publishing.md).
-Use `npm run assets -- doctor` and `npm run assets -- search <term>` to discover the setup.
-Normal app builds never publish media. Keep the current lesson approval and rights gates.
+For lesson images, follow the current lesson phase and [media release instructions](docs/architecture/media-publishing.md#lesson-releases). Every approved lesson image, hero and card requires Vercel Blob. Keep optimized local fallbacks. Release only affected approved IDs and commit the verified receipt. Normal builds check coverage without uploading. Never bypass the requirement with repository-only locators or a provider override.
+
+For Blob work, start with `npm run assets -- doctor` and `npm run assets -- search <term>`. Use the Chronos catalog adapter for lessons. For another project, follow the [asset kit setup](tools/asset-kit/README.md#new-project) with its own stores. Keep approval and rights checks in the consuming project.
 Do not give the browser cloud credentials or copy signed previews into logs, issues, or PRs.
 
 ## Engineering workflow
