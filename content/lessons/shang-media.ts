@@ -78,7 +78,7 @@ const owlLabel = 'Surviving bronze wine jar · modern museum photograph';
 export const shangMedia: MediaAsset[] = [
   {
     id: 'media.shang.sunrise',
-    locator: { provider: 'repository', path: '/images/optimized/shang/sunrise.optimized.jpg', width: 1600, height: 593 },
+    locator: mediaLocator('media.shang.sunrise'),
     alt: 'Two people carry baskets of pots down a busy road. Smoke rises from a kiln, and a footbridge crosses a canal toward more workshops.',
     depictionMode: 'evidence-based-reconstruction', depictionLabel: 'Anyang, c. 1200 BCE',
     sourceIds: ['source.shang.neighborhood', 'source.shang.jing', 'source.shang.yinxu', 'source.shang.anyang'],
@@ -93,13 +93,13 @@ export const shangMedia: MediaAsset[] = [
     visualBriefRef: lifecycle, reviewStatus: 'approved',
   },
   {
-    id: 'media.shang.jade', locator: { provider: 'repository', path: '/images/optimized/shang/jade.optimized.jpg', width: 960, height: 1120 },
+    id: 'media.shang.jade', locator: mediaLocator('media.shang.jade'),
     alt: 'A small seated person carved in dark green and brown jade. The hands rest on the knees. Curving designs run along the sleeves and the lower edge of the robe.',
     depictionMode: 'evidence', depictionLabel: 'Jade figure from Fu Hao’s tomb · museum photograph', sourceIds: jadeSources,
     rightsLabel: 'Gary Todd · CC0 1.0 · resized and compressed', visualBriefRef: encounterRecord, reviewStatus: 'approved',
   },
   {
-    id: 'media.shang.hairpin', locator: { provider: 'repository', path: '/images/optimized/shang/hairpin.optimized.webp', width: 960, height: 1440 },
+    id: 'media.shang.hairpin', locator: mediaLocator('media.shang.hairpin'),
     alt: 'Five upright bone pins above two larger carvings. The pin at the far right of the top row has a little bird facing left, with its tail sticking up.',
     depictionMode: 'evidence', depictionLabel: 'Shang bone hairpins · Royal Ontario Museum', sourceIds: hairpinSources,
     rightsLabel: 'Thomas Quine · CC BY 2.0 · resized and compressed', visualBriefRef: encounterRecord, reviewStatus: 'approved',

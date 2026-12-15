@@ -3,7 +3,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { media } from '../../content/chronos';
-import { backup, checked, fromDisk, plan, publicCheck, sync } from '../../tools/asset-kit/kit.mjs';
+import { backup, checked, digest, fromDisk, plan, publicCheck, sync } from '../../tools/asset-kit/kit.mjs';
 import { openStores, run } from '../../tools/asset-kit/cli.mjs';
 import type { Manifest } from './publisher';
 
@@ -28,48 +28,41 @@ function prepare(ids: string[]) {
 const staging = join(root, 'tmp/chronos-media');
 const output = join(root, 'tmp/blob-assets');
 
-// Manually invoked pilot only. No normal app build or PR hook publishes assets.
-async function pilot() {
-  if (process.argv.length !== 3 || process.env.VERCEL_ENV === 'production')
-    throw Error('Run the pilot explicitly outside production');
-  const ids = [
-    'media.animals.ganj-dareh-hoofprints',
-    'media.animals.ganj-dareh-survival-chart',
-    'media.animals.herding-regions-map',
-  ];
+// A trusted release runs explicitly against reviewed IDs. Ordinary builds are read-only.
+async function release(ids: string[]) {
+  if (process.env.VERCEL_ENV === 'preview' &&
+      (!process.env.VERCEL_GIT_COMMIT_SHA || process.env.CHRONOS_RELEASE_SHA !== process.env.VERCEL_GIT_COMMIT_SHA))
+    throw Error('Use a trusted release job pinned to this reviewed commit');
   const objects = plan(catalog, ids);
-  prepare(ids);
   const remote = await openStores();
-  const sources = objects.filter(o => o.access === 'private');
-  const result = await sync(sources, remote, fromDisk(staging));
-  for (const original of sources) await remote.verifyPrivacy(original);
-  console.log('Verified stored bytes and anonymous denial for all originals', result);
-  const link = await remote.preview(objects[0]);
-  const response = await fetch(link.presignedUrl, { redirect: 'error' }).catch(() => { throw Error('Private preview request failed'); });
-  if (!response.ok) throw Error('Private preview failed with status ' + response.status);
-  checked(objects[0], Buffer.from(await response.arrayBuffer()));
-  console.log('Signed preview verified');
-  const variants = objects.filter(o => o.access === 'public');
-  console.log('Verifying approved variants against', remote.base);
-  await sync(variants, remote, fromDisk(staging));
-  const receipt = await publicCheck(objects, remote.base);
-  console.log('Anonymous public delivery verified', receipt.delivered.length);
-  const snapshot = join(output, 'backup');
-  await backup(objects, remote, snapshot);
-  for (const o of objects) checked(o, await fromDisk(snapshot)(o));
-  console.log('Backup checksums verified', objects.length);
-  const rerun = await sync(objects, remote);
-  console.log('Verified backup and read-only rerun', rerun);
   const path = join(root, 'content/media/blob-delivery.json');
   const previous = JSON.parse(await readFile(path, 'utf8'));
-  if (previous.base && previous.base !== receipt.base) throw Error('Receipt belongs to another store');
+  if (previous.base !== remote.base) throw Error('Receipt belongs to another store');
+  console.log('Preparing approved assets', ids.length);
+  prepare(ids);
+
+  const sources = objects.filter(o => o.access === 'private');
+  const variants = objects.filter(o => o.access === 'public');
+  const staged = fromDisk(staging);
+  for (const o of objects) checked(o, await staged(o));
+  const result = await sync(sources, remote, staged);
+  for (const original of sources) await remote.verifyPrivacy(original);
+  console.log('Verified private checksums and anonymous denial', result);
+  const published = await sync(variants, remote, staged);
+  console.log('Verified public uploads', published);
+  const receipt = await publicCheck(objects, remote.base);
+  console.log('Verified public MIME and SHA-256', receipt.delivered.length);
+  const snapshot = join(output, 'backup');
+  await backup(objects, remote, snapshot);
+  console.log('Backup checksums verified', objects.length);
   receipt.delivered = [...new Set<string>([...previous.delivered, ...receipt.delivered])].sort();
-  await writeFile(path, JSON.stringify(receipt, null, 2) + '\n');
-  return { verified: rerun.verified, publicOrigin: receipt.base, delivered: receipt.delivered.length };
+  const json = JSON.stringify(receipt, null, 2) + '\n';
+  await writeFile(path, json);
+  return { private: sources.length, public: variants.length, receiptSha256: digest(json) };
 }
 
 try {
-  const result = process.argv[2] === 'pilot' ? await pilot() :
+  const result = process.argv[2] === 'release' ? await release(process.argv.slice(3)) :
     await run({ catalog, prepare, staging, output }, process.argv.slice(2));
   if (result !== undefined) console.log(JSON.stringify(result, null, 2));
 } catch (error) {
