@@ -118,6 +118,7 @@ describe('multi-lesson Learn runtime', () => {
       'lesson.mesopotamia.akkadian-empire',
       'lesson.bronze-age.exchange-networks',
       'lesson.mesopotamia.law-and-kingship',
+      'lesson.china.shang-bronze-and-writing',
     ]);
   });
 

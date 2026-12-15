@@ -469,5 +469,5 @@ Local draft check, 2026-12-14: all four images decoded without cropping or horiz
 ## Final sign-off
 
 - Editorial: Carlin approved the prototype on 2026-12-12.
-- Media: local draft reviewed; remote verification pending.
+- Media: 2026-12-14, local draft reviewed and manifests verified. Of nine candidates, six public derivatives were retained (the others were larger in bytes than higher-resolution versions). All four sources and six derivatives were uploaded and downloaded again for SHA-256 verification against the release manifest. All matched.
 - Owner check: pending on the hosted release preview with the card and parent-review flow enabled.

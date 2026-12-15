@@ -156,7 +156,7 @@ const sections: Lesson['sections'] = [
 ];
 
 const lesson: Lesson = {
-  id: lessonId, status: 'draft', legacyAliases: [],
+  id: lessonId, status: 'published', legacyAliases: [],
   title: 'Shang Power, Bronze, and Oracle Bones',
   masthead: 'About 3,200 years ago', place: 'East Asia · Northern China',
   chronology: { startYear: -1600, endYear: -1046, display: 'Shang kingdom, about 1600–1046 BCE', approximate: true },

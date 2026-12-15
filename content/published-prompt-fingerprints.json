@@ -243,6 +243,14 @@
       "lessonId": "lesson.egypt.pyramids-and-state-labor",
       "fingerprint": "89ac6674d03331c6a7b8365e98e6461472445d18c05242b56b1bcdb9374178b4"
     },
+    "prompt.shang.ancestors": {
+      "lessonId": "lesson.china.shang-bronze-and-writing",
+      "fingerprint": "db8adf99d402940eb0f0c7de67fba308081f3382d79498ae6d57241a92acce4c"
+    },
+    "prompt.shang.keep-a-line": {
+      "lessonId": "lesson.china.shang-bronze-and-writing",
+      "fingerprint": "93e493818f2f879a182b394fd56ad79eb2518e0590ac3e774f6009053fdc3405"
+    },
     "prompt.uruk.administration-evidence": {
       "lessonId": "lesson.uruk.first-city",
       "fingerprint": "08b32acdae828c746a178a41061fd52fb32d73c011fd932fe302c4336cd988fb"
