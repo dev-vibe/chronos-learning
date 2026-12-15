@@ -1,5 +1,72 @@
 # Media ingestion and publishing runbook
 
+## Vercel Blob pilot
+
+For selected, approved catalog assets, test Vercel Blob through the shared
+[asset kit](../../tools/asset-kit/README.md). Chronos owns its two stores.
+The application only needs a public delivery list. A routine deployment never
+runs the publisher. Supabase and bundled media remain usable.
+
+Use Node 22 or 24. With app dependencies installed, start from the repository root.
+
+```sh
+npm install --prefix tools/asset-kit --ignore-scripts
+npm run assets -- doctor
+npm run assets -- search herding
+npm run assets -- plan media.animals.herding-regions-map
+npm run assets -- prepare media.animals.herding-regions-map
+npm run test:assets
+node tools/asset-kit/smoke.mjs
+```
+
+The catalog covers manifest-backed records only. A repository-only asset stays
+local. Search, plan, and prepare work offline with the app dependencies. Prepare
+re-encodes selected assets and checks both manifests and the optimized fallback.
+It never updates the catalog. Keep ordinary ingestion and its fidelity checks for
+new images. Do not run a full catalog rebuild concurrently in the same checkout.
+
+Use project OIDC with ORIGINALS_STORE_ID for private sources and PUBLISHED_STORE_ID
+for public delivery. DELIVERY_STORE_ID takes precedence when a replacement public
+store has been connected. The prefixes are names only. Confirm access modes in
+Storage. Do not give untrusted branches access to the stores. The CLI guard is
+not a permissions boundary. Keep a separate private backup of original artwork.
+The Chronos catalog source can be a compressed web input while the archival master
+lives in research. Copying the catalog source to private storage does not hide
+files already in public/ or move the research originals.
+
+### Run the scoped pilot
+
+In a trusted, manually launched checkout with both stores connected, run
+`npm run assets -- pilot`. This is the sole built-in pilot write path for a
+preview. It takes no user-supplied IDs. It selects the three approved catalog
+images from the animal domestication lesson, regenerates the six delivery files,
+checks anonymous denial and a ten-minute signed preview, verifies the public
+files over HTTPS, exports and checks a temporary snapshot, then rechecks the
+store. On success it updates `content/media/blob-delivery.json` with the public
+origin and paths. Only the public receipt is reviewable in Git. CI snapshots are
+temporary. To retain a backup, use a separate private backup destination.
+
+For a preview, set `VITE_MEDIA_PROVIDER=vercel-blob` for that build only. Inspect
+the lesson on phone and desktop. Confirm public image requests, srcset sizes,
+attribution, and repository fallback when blocking the Blob hostname. Other
+lessons should retain their current local paths. A missing variant, changed path
+or lost approval makes the entire affected image use its repository fallback.
+Revert to `VITE_MEDIA_PROVIDER=repository` and redeploy for immediate rollback.
+
+### Other selected records
+
+`npm run assets -- stage ID` stores the private catalog input only. Use
+`preview ID` in a private terminal, or `pull ID` to retrieve it by hash.
+For an approved batch run `publish ID ...` from a trusted release job and
+`verify ID ...` for an independent read. Both produce a public receipt under
+`tmp/blob-assets/`. Review and union the verified paths for the same origin into
+the delivery list before enabling them. Never overwrite old paths. Run
+`backup ID ...` and copy the resulting backup folder off the build machine.
+The kit README describes recovery. The default application build does not
+require the optional SDK dependencies or cloud access.
+
+## Existing Supabase workflow
+
 The media pipeline keeps canonical sources unchanged, commits a compact optimized rollback copy, stages responsive derivatives under ignored tmp/chronos-media/, and publishes immutable objects to Supabase Storage. ADR 004 defines the measured ql-v1 compression contract.
 
 ## Where records and bytes live

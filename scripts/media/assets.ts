@@ -40,14 +40,18 @@ async function pilot() {
   const objects = plan(catalog, ids);
   prepare(ids);
   const remote = await openStores();
-  const result = await sync(objects, remote, fromDisk(staging));
-  for (const original of objects.filter(o => o.access === 'private')) await remote.verifyPrivacy(original);
+  const sources = objects.filter(o => o.access === 'private');
+  const result = await sync(sources, remote, fromDisk(staging));
+  for (const original of sources) await remote.verifyPrivacy(original);
   console.log('Verified stored bytes and anonymous denial for all originals', result);
   const link = await remote.preview(objects[0]);
   const response = await fetch(link.presignedUrl, { redirect: 'error' }).catch(() => { throw Error('Private preview request failed'); });
   if (!response.ok) throw Error('Private preview failed with status ' + response.status);
   checked(objects[0], Buffer.from(await response.arrayBuffer()));
   console.log('Signed preview verified');
+  const variants = objects.filter(o => o.access === 'public');
+  console.log('Verifying approved variants against', remote.base);
+  await sync(variants, remote, fromDisk(staging));
   const receipt = await publicCheck(objects, remote.base);
   const snapshot = join(output, 'backup');
   await backup(objects, remote, snapshot);
@@ -59,7 +63,7 @@ async function pilot() {
   if (previous.base && previous.base !== receipt.base) throw Error('Receipt belongs to another store');
   receipt.delivered = [...new Set<string>([...previous.delivered, ...receipt.delivered])].sort();
   await writeFile(path, JSON.stringify(receipt, null, 2) + '\n');
-  return { verified: result.verified, publicOrigin: receipt.base, delivered: receipt.delivered.length };
+  return { verified: rerun.verified, publicOrigin: receipt.base, delivered: receipt.delivered.length };
 }
 
 try {

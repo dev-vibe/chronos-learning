@@ -7,7 +7,8 @@ const normalized = id => id?.replace(/^store_/, '').toLowerCase();
 const safePath = key => typeof key === 'string' && key.split('/').every(part => /^[a-z0-9][a-z0-9._-]*$/i.test(part));
 
 export function credentials(env, access) {
-  const prefix = access === 'private' ? 'ORIGINALS' : 'PUBLISHED';
+  const prefix = access === 'private' ? 'ORIGINALS'
+    : env.DELIVERY_STORE_ID || env.DELIVERY_BLOB_STORE_ID ? 'DELIVERY' : 'PUBLISHED';
   const storeId = env[prefix + '_BLOB_STORE_ID'] || env[prefix + '_STORE_ID'];
   if (!storeId || !/^(store_)?[a-z0-9]+$/i.test(storeId))
     throw Error('Set ' + prefix + '_BLOB_STORE_ID on this project');

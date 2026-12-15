@@ -41,6 +41,13 @@ Keep this repository and its useful content/assets, but replace the old tactical
 
 Do not expand the old monolithic `App.tsx`, XP/level system, rarity/stats model, index-based collectible references, or perfect-quiz completion gate.
 
+## Asset hosting
+
+For Blob infrastructure or cross-project asset work, read [the media publishing runbook](docs/architecture/media-publishing.md).
+Use `npm run assets -- doctor` and `npm run assets -- search <term>` to discover the setup.
+Normal app builds never publish media. Keep the current lesson approval and rights gates.
+Do not give the browser cloud credentials or copy signed previews into logs, issues, or PRs.
+
 ## Engineering workflow
 
 - PostgreSQL/Supabase is the durable learner-progress store. All schema changes are committed migrations; never make production-only dashboard changes.
