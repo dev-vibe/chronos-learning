@@ -53,9 +53,11 @@ async function pilot() {
   console.log('Verifying approved variants against', remote.base);
   await sync(variants, remote, fromDisk(staging));
   const receipt = await publicCheck(objects, remote.base);
+  console.log('Anonymous public delivery verified', receipt.delivered.length);
   const snapshot = join(output, 'backup');
   await backup(objects, remote, snapshot);
   for (const o of objects) checked(o, await fromDisk(snapshot)(o));
+  console.log('Backup checksums verified', objects.length);
   const rerun = await sync(objects, remote);
   console.log('Verified backup and read-only rerun', rerun);
   const path = join(root, 'content/media/blob-delivery.json');

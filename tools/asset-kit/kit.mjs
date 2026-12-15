@@ -57,11 +57,29 @@ export function checked(object, bytes) {
   return bytes;
 }
 
-export function blobStore(sdk, env, publicNeeded) {
+// A public URL may temporarily return a miss immediately after a write. Only
+// retry a missing response for known files. Never retry mismatches or denials.
+async function publicBytes(o, base, request) {
+  for (const delay of [0, 250, 1000, 3000, 6000]) {
+    if (delay) await new Promise(resolve => setTimeout(resolve, delay));
+    const response = await request(base + '/' + o.path, { redirect: 'error', signal: AbortSignal.timeout(30000) });
+    if (response.status === 404) {
+      await response.body?.cancel();
+      continue;
+    }
+    if (response.status !== 200 || response.headers.get('content-type')?.split(';')[0] !== o.mimeType)
+      throw Error('Public delivery failed (' + response.status + '): ' + o.path);
+    return checked(o, Buffer.from(await response.arrayBuffer()));
+  }
+  throw Error('Public delivery still missing after retries: ' + o.path);
+}
+
+export function blobStore(sdk, env, publicNeeded, request = fetch) {
   const originals = credentials(env, 'private');
   const published = publicNeeded ? credentials(env, 'public') : null;
   if (published && normalized(originals.storeId) === normalized(published.storeId))
     throw Error('Separate private and public stores required');
+  const base = published ? 'https://' + normalized(published.storeId) + '.public.blob.vercel-storage.com' : null;
   function options(o) {
     if (o.access === 'private') return { ...originals, access: 'private' };
     if (o.access === 'public' && published) return { ...published, access: 'public' };
@@ -69,7 +87,18 @@ export function blobStore(sdk, env, publicNeeded) {
   }
   return {
     async read(o) {
-      const result = await sdk.get(o.path, { ...options(o), useCache: false });
+      const auth = options(o);
+      if (o.access === 'public') {
+        // Check the store API first so we don't cache a CDN miss before uploading.
+        try {
+          await sdk.head(o.path, auth);
+        } catch (err) {
+          if (err instanceof sdk.BlobNotFoundError) return null;
+          throw err;
+        }
+        return publicBytes(o, base, request);
+      }
+      const result = await sdk.get(o.path, { ...auth, useCache: false });
       if (result === null) return null;
       if (result.statusCode !== 200 || result.blob.contentType.split(';')[0] !== o.mimeType)
         throw Error('Unexpected response or MIME type: ' + o.path);
@@ -98,7 +127,7 @@ export function blobStore(sdk, env, publicNeeded) {
       await response.body?.cancel();
       if (![401, 403, 404].includes(response.status)) throw Error('Private access check failed: ' + o.path);
     },
-    base: published ? 'https://' + normalized(published.storeId) + '.public.blob.vercel-storage.com' : null,
+    base,
   };
 }
 
@@ -162,10 +191,7 @@ export async function publicCheck(objects, base, request = fetch) {
     throw Error('Expected the public Blob store origin');
   const delivered = [];
   for (const o of objects.filter(o => o.access === 'public')) {
-    const response = await request(base + '/' + o.path, { redirect: 'error', signal: AbortSignal.timeout(30000) });
-    if (response.status !== 200 || response.headers.get('content-type')?.split(';')[0] !== o.mimeType)
-      throw Error('Public delivery failed: ' + o.path);
-    checked(o, Buffer.from(await response.arrayBuffer()));
+    await publicBytes(o, base, request);
     delivered.push(o.path);
   }
   if (!delivered.length) throw Error('No public objects');

@@ -135,3 +135,39 @@ test('standalone game: register, block drafts, verify files and reject duplicate
     assert.equal(invoke('prepare','harbor.wave').verified, 2);
   } finally { await rm(cwd, { recursive: true, force: true }); }
 });
+
+test('public preflight avoids CDN misses and a temporary 404 never triggers a duplicate write', async () => {
+  const missing = class extends Error {};
+  let exists = false, requests = 0, writes = 0;
+  const store = blobStore({
+    BlobNotFoundError: missing,
+    async head(path, opts) {
+      assert.equal(opts.storeId, 'store_two');
+      if (!exists) throw new missing();
+    },
+    async put() { exists = true; writes++; },
+  }, env, true, async url => {
+    assert.ok(exists);
+    assert.equal(url, 'https://two.public.blob.vercel-storage.com/' + objects[1].path);
+    if (++requests === 1) return new Response(null, { status: 404 });
+    return new Response(data, { headers: { 'content-type': 'image/webp' } });
+  });
+  await sync([objects[1]], store, load);
+  await sync([objects[1]], store, load);
+  assert.equal(requests, 3);
+  assert.equal(writes, 1);
+});
+
+test('API failures and public access denials fail closed', async () => {
+  const store = blobStore({
+    BlobNotFoundError: class extends Error {},
+    async head() { throw Error('unauthorized'); },
+  }, env, true);
+  await assert.rejects(store.read(objects[1]), /unauthorized/);
+  let count = 0;
+  await assert.rejects(publicCheck(objects, store.base, async () => {
+    count++;
+    return new Response(null, { status: 403 });
+  }), /403/);
+  assert.equal(count, 1);
+});

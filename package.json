@@ -16,6 +16,7 @@
     "lesson:kid-read": "tsx scripts/lesson/kid-read-text.ts",
     "lesson:check-questions": "tsx scripts/lesson/check-questions.ts",
     "assets": "tsx scripts/media/assets.ts",
+    "test:blob-delivery": "node scripts/verify-blob-delivery.mjs",
     "test:assets": "node --test tools/asset-kit/checks.mjs",
     "media:add": "tsx scripts/media/add.ts",
     "media:build": "tsx scripts/media/build.ts",
