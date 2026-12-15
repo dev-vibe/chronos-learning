@@ -47,6 +47,14 @@ const owlLabel = 'Surviving bronze wine jar · modern museum photograph';
 
 export const shangMedia: MediaAsset[] = [
   {
+    id: 'media.shang.ceremony', locator: mediaLocator('media.shang.ceremony'),
+    alt: 'An attendant carries an owl-shaped bronze jar in both hands. Across the courtyard, people prepare food beside a timber hall.',
+    depictionMode: 'evidence-based-reconstruction', depictionLabel: 'Preparing an offering at Anyang, around 1200 BCE',
+    sourceIds: [...owlSources, 'source.shang.yinxu', 'source.shang.anyang'],
+    rightsLabel: 'Chronos · AI reconstruction adapted from Windmemories’ owl photograph · CC BY-SA 4.0',
+    visualBriefRef: lifecycle, reviewStatus: 'approved',
+  },
+  {
     id: 'media.shang.owl', locator: mediaLocator('media.shang.owl'),
     alt: 'A bronze owl seen from the side, with a curled beak, a spiral on its wing and a loop handle on its back. Its tail reaches the ground behind its feet.',
     depictionMode: 'evidence', depictionLabel: owlLabel, sourceIds: owlSources,

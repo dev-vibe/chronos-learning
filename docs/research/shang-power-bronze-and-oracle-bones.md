@@ -331,7 +331,47 @@ Explicit safe deferrals: none of the planned visual jobs. Hosted owner check rem
 
 ## Image lifecycle
 
-Four approved visual jobs. Checked 2026-12-12. Reference photographs are the archival masters. The final JPEGs and all resized copies of each photograph remain under the photographer's stated share-alike licence, without applying it to unrelated lesson text. No generated objects, altered inscriptions or video. All paths below are relative to this note unless specified. `public/images/optimized/shang/<name>.optimized.jpg` is the full-size fallback for each `public/images/shang/<name>.jpg`, with the same SHA-256 (source passthrough). Responsive sizes and checksums: [release manifest](../../media/manifests/chronos-release.json).
+The original four visual jobs were checked on 2026-12-12. The new opening is documented separately below. Reference photographs are the archival masters. The final JPEGs and all resized copies of each photograph remain under the photographer's stated share-alike licence, without applying it to unrelated lesson text. Those four images contain no generated objects or altered inscriptions. All paths below are relative to this note unless specified. `public/images/optimized/shang/<name>.optimized.jpg` is the full-size fallback for each `public/images/shang/<name>.jpg`, with the same SHA-256 (source passthrough). Responsive sizes and checksums: [release manifest](../../media/manifests/chronos-release.json).
+
+### media.shang.ceremony — opening reconstruction
+
+#### 1. Reasoning and source basis
+
+A learner first sees a person carrying the heavy jar, then can compare its shape with the museum photograph below. This connects the object to the work of preparing an ancestral offering. The [National Museum object](https://en.chnmuseum.cn/collections_577/collection_highlights_608/archaeological_discoveries_609/202108/t20210819_251069.html) informs the vessel. See `claim.shang.owls`, `claim.shang.offerings` and `claim.shang.period` above. [Yin Xu](https://whc.unesco.org/en/list/1114/) documents rammed earth and timber remains in the royal precinct. [Anyang](https://asia.si.edu/whats-on/exhibitions/anyang-chinas-ancient-city-of-kings/) supplies the urban context. [The Smithsonian overview](https://asia.si.edu/wp-content/uploads/2020/06/LP13-Technology-and-Production_Ancient-Chinese-Bronzes-FA2.pdf) connects bronze containers to food and wine offerings. Research use only for those publications.
+
+The scene illustrates a possible activity around 1200 BCE. The anonymous attendant is an imagined person. The setting, thatch, dress, light, people, other utensils and staging are generalized. No particular hall, excavation plan, ritual sequence, owner of the jar or documented event is identified. The evidence photograph remains the source for close study.
+
+#### 2. Reference image actually used
+
+| Reference preview | Origin and permitted use |
+| --- | --- |
+| ![Reference for media.shang.ceremony](../../public/images/optimized/shang/owl.optimized.jpg) | [Windmemories, National Museum of China, 8 April 2026](https://commons.wikimedia.org/wiki/File:20260408_Bronze_Owl-Shaped_Zun_with_Inscriptions_of_Fu_Hao,_National_Museum_of_China.jpg). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), accessed 2026-12-14. The painted adaptation and its resized versions share that license. |
+
+| Depicted real subject | Actual subject reference | Input path and SHA-256 | Physical details to preserve | Final fidelity verdict |
+| --- | --- | --- | --- | --- |
+| Owl-shaped wine jar from tomb M5 | National Museum example, photograph above | `public/images/optimized/shang/owl.optimized.jpg` (960 × 1440), `3ec94077fe44ebb349153cbdd95edf609c229f5ca93193c5af654fea31d6b0bd` | Left-facing profile, hooked beak, lid ornaments, loop handle, spiral wing, feet and supporting tail | Pass at scene scale. Surface relief simplified and bronze color imagined before burial. |
+
+The only specific object is the owl. No additional style inputs. No inscription is visible. No museum case or display base was carried into the painting.
+
+#### 3. Generation or transformation
+
+Adapted composition. OpenAI ImageGen, 2026-12-14, model version unavailable. Single input above, supplied as `owl.jpg`. First candidate retained. No rejected drafts.
+
+```text
+Create one exceptionally beautiful, wide panoramic historical painting for a premium illustrated history book. Landscape 2.7:1 ultra wide composition, edge to edge art. Late Shang northern China, Anyang region circa 1200 BCE. An intimate human moment with an epic sense of place. Stand in shadow facing across a broad, sunlit packed-earth courtyard as a household prepares a wine offering for royal ancestors. On the right foreground, an adult northern Chinese woman attendant, in profile facing left, her black hair pinned simply in a bun with a single bone pin, dressed in a textured muted madder-red woven wrap tunic with narrow dark woven trim, carefully carries the heavy owl-shaped ritual bronze wine vessel from the supplied museum image. Both of her hands support it from beneath at upper chest height with the weight felt, elbows bent. Her absorbed, serious face and the owl share the same band of light, gazing left. Make the photographed bronze the unmistakable visual focus, seen in the SAME left-facing side view as in the reference, realistically about 45 cm tall, two head heights, dark warm metallic bronze with bright honey highlights on raised ornament, without modern green burial corrosion. Closely preserve the curled blunt beak, round eye, upright lid ornaments, handle behind, spiral wing relief, sturdy legs and supporting tail. No writing. No museum setting. Compose with the owl centered at 60% from the left and the woman's head at 76%. BOTH face and vessel must fit entirely inside the middle horizontal 55 percent of image height for a very wide website crop. Pull back for space above heads and beneath hands. On the left in the middle distance across the courtyard, a small gathering of people in plain ochre and charcoal woven clothing are assembling, a second attendant approaches with a shallow offering bowl. An open timber hall, weighty plain unpainted posts on a low broad raised earth platform, deep shadow beneath a simple straight thatched roof. A distant glimpse of further low thatched rooftops and trees in mist, flat river plain. A thin curl of smoke crossing the sunlight. Real textures. A horizontal procession of light through the image. Strong silhouette, spacious layered atmospheric depth, restrained warm color against deep cool umber shadows, fine visible brushwork, museum-quality figurative realism with the drama of a film still. It should feel like an inhabited Bronze Age world, quiet and solemn yet alive. No named portraits, no spectacle, no later imperial architecture, no tile, pagodas, curved eaves, fantasy or hanfu court costumes, scrolls, lanterns, crowns, modern objects, weapons, text, graphics, border, letterboxing, watermarks, captions, UI or labels.
+```
+
+#### 4. Accepted final image
+
+| Reference used | Accepted final |
+| --- | --- |
+| ![Reference comparison for media.shang.ceremony](../../public/images/optimized/shang/owl.optimized.jpg) | ![Final reconstruction for media.shang.ceremony](assets/shang/ceremony.png) |
+
+- Final master path, dimensions and SHA-256 — `docs/research/assets/shang/ceremony.png`, 2060 × 763, `c2926fc85344dd50fba3477e825108f437f5409fb1dffe8fc75118a35432725e`.
+- Runtime source — `public/images/shang/ceremony.jpg`, Sharp 1600 × 593, JPEG quality 94, 4:4:4, mozjpeg, photo preset, `e43a3337bb34dabf8ba438dfc3144a23c53dce84a27d76e0234feaaae1bc39ee`.
+- Subject coverage and fidelity — yes for the single identifiable subject. This is an adapted composition. Pose, scale relative to the people, finish and surroundings are interpretive. Learners can inspect the real object below.
+- Review — AI visual comparison on 2026-12-14. Carlin approved the direction in chat (“perfect, approved”). Preview review pending.
+- Fallback — `public/images/optimized/shang/ceremony.optimized.jpg` has the same SHA-256 as the runtime JPEG. The new asset passed the isolated media build and check. The 480 and 960 px WebP versions are lossless against the resized JPEG and 1600 px uses the JPEG itself. See [release manifest](../../media/manifests/chronos-release.json) for exact widths and hashes. Remote storage verification pending.
 
 ### media.shang.owl — wine jar and Witness card
 
@@ -471,3 +511,10 @@ Local draft check, 2026-12-14: all four images decoded without cropping or horiz
 - Editorial: Carlin approved the prototype on 2026-12-12.
 - Media: 2026-12-14, local draft reviewed and manifests verified. Of nine candidates, six public derivatives were retained (the others were larger in bytes than higher-resolution versions). All four sources and six derivatives were uploaded and downloaded again for SHA-256 verification against the release manifest. All matched.
 - Owner check: pending on the hosted release preview with the card and parent-review flow enabled.
+
+## Voice revision
+Standard: 2026-11-11
+
+**Opening artwork only, 2026-12-14.** Carlin requested a view of people in their setting and approved the preparation of a royal offering. This adds one masthead image before the locator. The opening leads from the carried jar to the real bronze, then to the question of why rulers made offerings. The museum photo remains on the card. The explanatory caption distinguishes the reconstructed setting from the surviving object. No change to claims, sections, prose, checks, feedback, card, progression or completion. No new historical event or identifiable portrait. No prompt replacement, migration or separate reader exercise for the unchanged text. The original release’s authenticated check remains distinct from this visual revision.
+
+**Review pending.** Inspect the opening in Learn before merging. The publication record above covers the original four images only.
