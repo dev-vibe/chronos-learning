@@ -1,13 +1,15 @@
 # Targeted passes
 
-Status: the briefs for creation runbook Stage 14D. Each pass checks one thing, run by a fresh reader that sees only the learner-facing text, this brief and the matching section of [voice examples](voice-examples.md). A reader checking one thing finds far more of it than one checking fifteen.
+Stage 14D pilot: one independent editor checks all four areas. The detailed single-focus briefs below are for escalation, not four routine assignments. This changes how we collect evidence, not what counts as clear writing.
 
 ## How to run them
 
-1. Run `npm run lesson:kid-read -- --lesson <lesson-id>` and save the output to a file outside the repository.
-2. Start one separate agent per pass (a subagent, a new session or another model), each with the lesson text, its brief below, and the examples file. The passes do not depend on each other; run them in parallel. Pass 2 also gets the storyboard's Point column and the kid's answer; no pass gets the research note.
-3. Each pass returns flags as exact quotes with a one-line reason. Fix every flag, or record in the research note why one stays.
-4. Then run the Stage 14C kid read on the fixed text with another fresh reader.
+1. After the question check, save `npm run lesson:kid-read -- --lesson <lesson-id> --feedback` output outside the repo. Give one fresh editor that text, the intended section points, the kid's answer and the brief below. No research note, source file or author conversation.
+2. **Combined brief:** “Compare each section to its intended point. Flag confusing or unnecessary names, unsupported jumps in time or cause, distracting details, unclear language or invented motives. Check each question can be understood, answered from the lesson without copying, and retried without giveaways. Quote each problem and briefly explain it. Report separately on names, points and details, plain words, and questions.”
+3. Use an additional fresh specialist only for a triggered area: dense or confusable names → 1; disputed sequence, missed point or failed retelling → 2; persistent vocabulary confusion → 3; ambiguous prompt, answer tell or misread task → 4. Send only learner text, relevant brief and [examples](voice-examples.md); add intended points and kid's answer for 2, feedback for 4. The author checks disputed facts against sources, not reader votes.
+4. Record findings and dispositions once in `Targeted passes`. Fix question defects; fix prose flags or justify keeping them. Run the [blind read and separate feedback check](review.md#stage-14c--kid-read-a-fresh-reader-tries-the-lesson-cold) on the corrected version. For an audit of existing text, capture findings before editing.
+
+**Pilot evaluation, not a per-lesson gate:** compare the combined and separate briefs on identical archived drafts, including Exchange Networks before its fixes. Hold model version and input constant; hide previous findings. Compare missed material defects, ambiguous questions, rewrites, time and cost where measured. Restore separate passes if the pilot misses consequential problems. Do not infer quality or savings from reader count alone.
 
 ## Pass 1 — Names
 
@@ -23,6 +25,4 @@ Status: the briefs for creation runbook Stage 14D. Each pass checks one thing, r
 
 ## Pass 4 — Questions
 
-> You are an editor checking one thing: the questions at the end. For each question: say in one sentence what it asks; flag any word that is not in the lesson or everyday speech, any label (a clue, the evidence, a find), any “not”, any second question; search the lesson for a sentence that answers the written question, and quote it if you find one (the question must make the learner take a side or use the idea, not copy it); if the written question asks the learner to take a side, say whether the lesson gives them facts to argue either way, and whether the lesson has already answered it for them; for multiple choice, cover the question and say whether the options alone give the answer away, and whether each wrong option is a mistake a real kid could make; read each piece of feedback and say whether it sends the learner to a named part of the lesson without giving the answer.
-
-Also run `npm run lesson:check-questions -- --lesson <lesson-id>` before this pass.
+> Restate each question in one sentence. Flag unfamiliar words, vague labels, negatives or a second task. Can a learner copy the written answer? Quote any giveaway. For debates, check that facts support both sides without settling the question. For multiple choice, hide the stem and look for wording tells. Is each wrong answer a plausible misunderstanding? Does its feedback give a specific place to look without revealing the answer?

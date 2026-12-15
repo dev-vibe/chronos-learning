@@ -1,6 +1,6 @@
 # Chronos lesson revision runbook
 
-Status: the one process for revising an already-published lesson. It audits the whole lesson (the telling, each understanding prompt and the Knowledge Card) and improves whichever of them need it, following the voice and storytelling rules in the [lesson creation runbook](lesson-creation-runbook.md#voice-and-storytelling). A revision changes how the lesson is told and checked, not what it teaches. Read this file and the parts of the creation runbook named below; nothing else is required reading. (The file keeps its old name, `lesson-voice-revision-runbook.md`, because research notes link to it.)
+Use this for an already-published lesson. A revision changes how the lesson is told and checked, not what it teaches. For a single named part, audit and change only that part. A prompt-only replacement follows the [prompt revision runbook](prompt-revision-runbook.md) directly.
 
 ## When to use it
 
@@ -29,15 +29,15 @@ Name each one in the owner packet.
 
 A request such as “Revise the Akkad lesson” or “Revise the next old lesson” is a complete instruction.
 
-1. Fetch `dev-vibe/chronos-learning` and create a branch from the latest `main` named `revise/<lesson-slug>`.
-2. Revise the lesson the owner names. For “the next one”, take the first lesson in `content/journeys/world-history.ts` order whose research note has no `## Voice revision` section recording the current revision standard (below).
-3. One lesson per branch and PR, and one owner check covering everything the PR changes. There is no Linear issue and no queue change; the research note and the PR are the record.
+1. Fetch `dev-vibe/chronos-learning` and check local and remote revision branches and open PRs. Resume the matching revision before creating `revise/<lesson-slug>` from latest `main`. Do not start duplicate work or replace an existing branch.
+2. Revise the lesson the owner names. For “the next one”, resume an unfinished full revision first; otherwise take the first published lesson in `content/journeys/world-history.ts` order whose research note has no `## Voice revision` section recording the current revision standard (below).
+3. One lesson per branch and PR, one final owner check for all changes. No Linear or queue change. The note and PR are the record. The outline permission above still applies before restructuring.
 
 **Current revision standard: 2026-11-11 (the big question, stakes without motives, restructure; on top of 2026-11-01: point-first sections, lesson terms, name budget, targeted passes).** Every revision writes `Standard: <date>` as the first line of its `## Voice revision` section. When the voice, prompt or card rules change enough that earlier revisions fall short, the PR that changes them bumps this date, and lessons revised under an older standard (or with no `Standard:` line) become eligible for “the next one” again, in journey order. A lesson revised under an older standard keeps its old `## Voice revision` section; the new revision adds another above it.
 
 ## Read
 
-- The creation runbook's **Chronos in brief**, **Non-negotiable product rules**, **Stage 6A** (the kid's question), **Stage 7** (especially **Voice and storytelling**), the heading rules in **Stage 8**, the learner-facing labels in **Stage 9**, the card-art rule in **Stage 11**, **Stage 12** (prompts), **Stage 14C** (kid read) and the review questions in **Stage 14B**.
+- [Shared rules](lesson-creation-runbook.md#non-negotiable-product-rules) and only relevant parts of [authoring](lesson-production/authoring.md) (6A–11), [prompts](lesson-production/prompts.md) and [review](lesson-production/review.md) (14D/C/B). No creation queue claim, draft gate or publication cutover.
 - The lesson module `content/lessons/<slug>.ts` (and `<slug>-media.ts` if present), including its prompts and card.
 - The lesson's research note, especially the claim ledger (`later-tradition` claims), the content triage's Enrichment, Deferred and Rejected items, the source ledger, the image lifecycle captions and the card facts. Colorful material cut from the first version usually lives there.
 
@@ -51,7 +51,7 @@ Add a `## Voice revision` section to the research note (the heading stays for ev
 
 **Next, write each section's point** (creation runbook, [Point-first sections](lesson-creation-runbook.md#point-first-sections)): one sentence a kid could repeat, restating what the section already teaches. This does not change the section's teaching job.
 
-**Then run the targeted passes and a cold kid read of the lesson as it stands** (creation runbook Stage 14D, then Stage 14C steps 1–3), and run `npm run lesson:check-questions -- --lesson <lesson-id>`. Their reports are the most useful part of the audit: it shows which words and questions a reader stumbles on.
+**Audit the existing text once.** Run `npm run lesson:check-questions -- --lesson <lesson-id>` and inspect the current lesson against the criteria below. If the problem is unclear, use a blind read (Stage 14C steps 1–3) to diagnose it. Save the independent editorial, cold and feedback reviews for the revised text. Do not run two complete rounds on a known rewrite.
 
 Then audit three parts.
 
@@ -119,7 +119,7 @@ Replacing or removing an existing image is still a material revision; report the
 
 ## Step 4 — Check
 
-1. Run the Stage 14D targeted passes on the revised lesson with fresh readers and fix what they find. Then run `npm run lesson:check-questions -- --lesson <lesson-id>` and the Stage 14C kid read on the revised lesson with a fresh reader (not the one from the audit), including the feedback test, and repeat until it passes. This one read covers every replaced prompt. Record it under `## Voice revision`.
+1. For revised lesson text or prompts, run `npm run lesson:check-questions -- --lesson <lesson-id>` on the finished version, then [14D and 14C](lesson-production/review.md#stage-14d--targeted-passes-before-the-kid-read) with fresh readers and the same escalation rules and three-round limit. One review covers all revised prompts. Record findings in the applicable note section. For card-only changes check the rendered card, art, sources and unlock behavior; do not retest unchanged lesson prose.
 2. Re-run the Stage 14B review questions on the changed sections, focusing on Section points, Prompt fit, Story, Evidence reasoning, Proportionality, Cognitive load and Headings, plus Visual value and Rights, media and accessibility for any image you added. Re-read every prompt against the revised text: each option, best answer and piece of feedback must still be supported by the lesson. Record the findings in the `## Voice revision` section. Fix anything `blocking`.
 3. Run `npm run validate:content` and `npm test` (the full suite: `test:domain` skips `tests/learn`, which renders lessons and pins lesson text). If a test pins old text that you changed on purpose, update that expectation in the same PR. Never edit a test to hide an ID or behavior change.
 4. Do not run lesson gates (they apply to drafts) or write a migration (prose and media are not stored in the database). CI runs the full suite and build.
@@ -127,20 +127,7 @@ Replacing or removing an existing image is still a material revision; report the
 
 ## Step 5 — Owner review (the only touchpoint)
 
-Push, open the PR, and let CI run. Once the branch preview deploys, send the owner:
-
-- the direct link to the revised lesson preview, following the creation runbook's preview-link contract (a fresh visitor sees a locked lesson, so link through audit mode: `/audit?on&next=%2Flearn%2F<lesson-id>`);
-- the story spine and the memorable moments, one line each;
-- the old and new opening paragraph, side by side;
-- any claims or sources you added, one line each;
-- any images you added, with their source, license and where they appear;
-- anything you left out because the evidence was too thin;
-- the kid's question, the kid's answer and the big question, and how the final reader answered the big question;
-- if the lesson was restructured, the outline the owner approved;
-- the kid read: what the first reader stumbled on, and how the final reader restated and answered each question;
-- the audit verdict for each prompt and the card, one line each, naming any split or refocused prompt;
-- for each replaced prompt, the prompt revision runbook's owner-check items;
-- if the card changed, its old and new art, facts and reveal text.
+Push, open or update the PR and let CI run. Send the [direct preview](lesson-creation-runbook.md#preview-link-handoff-contract) (`/audit?on&next=%2Flearn%2F<lesson-id>`), a short summary of material changes, any residual reader or evidence concerns and the decision needed. Surface prompt replacements and learner impact explicitly. Link the commit diff and note for comparisons, sources, image rights, approved outline, prompt and card decisions and independent findings. Do not transcribe unchanged text or request separate sign-offs.
 
 The owner reads the lesson on the preview. If they ask for changes, revise and send the link again.
 

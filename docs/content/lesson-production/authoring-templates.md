@@ -1,14 +1,35 @@
 # Chronos lesson production authoring templates
 
-Copy the needed blocks into the lesson's single `docs/research/<lesson>.md` record. Fill every applicable field and record why an item is not applicable. Do not keep an independent checklist elsewhere.
+Use one `docs/research/<lesson>.md` note. Copy only the current block: [research](#research-and-design-record), [design](#design-record), [prototype review](#prototype-review-record), [images if used](#image-record) and [sign-off](#final-sign-off). Replace placeholders with evidence. Omit unused optional blocks; explain consequential omissions. Keep exact headings and unindented version, blueprint and support fields for the gate scripts.
 
 ## Research and design record
 
 ```markdown
 # <Lesson title> research and editorial note
 
-Issue:
+## Owner decision card (Stage 3B)
+
+Recommended focus:
+Kid's question (provisional):
+Tell a friend (one sentence):
+Why this matters historically:
+Reply `all yes` or give numbered `yes / change / no` responses. Use 3–5 rows.
+
+| # | Provisional teaching beat — one-sentence message | Visual that might help (or none) |
+| --- | --- | --- |
+| 1 | | |
+| 2 | | |
+| 3 | | |
+
+Decision-changing caveat, if any:
+[Research packet](#recent-challenge-audit-stages-3a3b) · Decision status:
+
+## Work boundary
+
 Lesson ID:
+Branch / draft PR:
+Production order, dependency evidence and any owner constraint:
+Optional issue reference:
 Research-note identity/version:
 Production record version: 2
 Journey/chapter/position:
@@ -16,24 +37,9 @@ Required or optional:
 Accountable reviewer:
 Validation tier: reference | high-risk | ordinary
 
-## Owner decision card (Stage 3B)
-
-Recommended focus: <one short sentence>
-Reply `all yes` or give numbered `yes / change / no` responses; a change needs only a few words.
-
-| # | Provisional teaching beat — one-sentence message | Visual that might help (or none) |
-| --- | --- | --- |
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-
-Material decision-changing caveat, if any: <one sentence; otherwise omit>
-Optional explanation and [research packet](#recent-challenge-audit-stages-3a3b) follow. Decision status: pending | responded with date/link.
-
 ## Node proposal
 
+Provisional until Stage 3B; refine this brief in place, preserving the decision card and dated response.
 Essential question:
 Durable understanding:
 Supporting understandings:
@@ -46,13 +52,15 @@ Non-goals/deferred material:
 Bridge from previous lesson:
 Bridge to next lesson:
 Geographic orientation: recognizable wider-world anchor → region → lesson places:
-Visible native orientation sentence and intended map size:
+Orientation sentence and map size (only if a map is proposed, at Stage 10):
 
 ## Research questions
 
 - <question>
 
 ## Source ledger
+
+Access date (ISO), reviewer and exceptions:
 
 | Source ID | Citation/link | Type/expertise | Role (central supporting / qualifying / discovery lead) | Claims supported and exact location | Limits/bias | Corroboration | Rights | Review |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -75,12 +83,7 @@ Comparative analyses considered:
 
 ### Coverage statement
 
-- Search terms and terminology variants:
-- Databases, repositories, and citation trails:
-- Disciplines and evidence classes:
-- Independent or claim-owner channels:
-- Inaccessible evidence:
-- Known gaps:
+<Actual search window, terms, channels and evidence trails; strongest contrary finding, inaccessible evidence and material gaps. Expand only where the story could change.>
 
 ### Research-direction packet and product-owner response
 
@@ -90,9 +93,15 @@ Required main-lesson highlights:
 Story Arc / Investigation depth candidates:
 Judgments or further research requested from product owner:
 Packet shared (date/link):
-Product-owner response:
+Product-owner response (date and reference):
 Follow-up research and disposition:
+```
 
+## Design record
+
+After direction approval, append the following. The node proposal is the shared brief. Do not copy it into the blueprint. Only for a lesson outside five to eight sections, add `Section-count exception:` followed on the same line by the specific teaching reason in the storyboard.
+
+```markdown
 ## Claim ledger
 
 | Claim ID and wording | Kind | Certainty | Sources | Counterevidence/limits | Missing perspective | Learner treatment | Review |
@@ -113,13 +122,7 @@ List every claim carrying the explanation, chronology, attribution, key visual r
 
 ## Learning blueprint
 
-Essential question:
-Durable understanding:
-Supporting understandings:
-Prerequisites:
-Misconceptions:
 Indispensable vocabulary:
-Evidence encounter:
 Historical-thinking move:
 Retrieve: <earlier idea and existing lesson ID, or everyday prior knowledge for an opening lesson>
 Extend: <how the explanation develops or complicates that idea>
@@ -145,22 +148,28 @@ How we know, in one line: <the one piece of detective work the lesson tells>
 | Order | Section ID | Learner-facing heading | Point (one sentence a kid could repeat) | Authoring purpose (not shown) | Claims/sources | Module | Media/action | Transition |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
-Point: each section's point is written before its prose and checked by the kid read; see [Point-first sections](../lesson-creation-runbook.md#point-first-sections). Purpose is written positively, never “then name its limits”.
+Point: each section's point is written before its prose and checked by the kid read; see [Point-first sections](authoring.md#point-first-sections). Purpose is written positively, never “then name its limits”.
 Heading voice: each learner-facing heading names the subject or job in ordinary words. Fail metaphors, riddles, and punchlines. If the heading needs explaining, rewrite it.
 Eyebrows and module titles: optional; say what this box holds in plain words; no stock labels reused from other lessons, and never a box of what the evidence can and cannot show.
 
 ## Terms
 
-Optional. Rules: [creation runbook Stage 9, Lesson terms](../lesson-creation-runbook.md#lesson-terms). At most 8 featured; every definition cites claims and sources the lesson registers.
+Optional. Rules: [creation runbook Stage 9, Lesson terms](authoring.md#lesson-terms). At most 8 featured; every definition cites claims and sources the lesson registers.
 
 | Term ID | Label (aliases) | Kind | Definition (≤ 30 words, two sentences) | Gloss (featured only, ≤ 10 words) | Featured | Primary section | Claims/sources | Marked in sections |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 ## Media decisions
 
-| Intention ID | Section ID | Teaching question | Form | Evidence/claim basis | Depiction label | Accessible equivalent | Stage 14A treatment | Final review |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Intention ID | Section ID | Teaching question | Form | Evidence/claim basis | Depiction label | Accessible equivalent | Stage 14A treatment | Commitment / deferral | Final review |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+```
 
+Continue with [card and prompts](#card-and-prompts). The image block is for final production only.
+
+## Image record
+
+````markdown
 ## Image lifecycle
 
 Use one block below for every accepted image. Keep every actual subject reference and the final image visible in rendered Markdown so reviewers can compare them without locating files manually. Repeat the reference preview row for every input; style/layout references do not count as evidence for a real subject.
@@ -226,7 +235,11 @@ For direct evidence and image-based transformations, show the actual reference i
 - Comparison verdict — preserved relationship:
 - Comparison verdict — intentional changes:
 - Comparison verdict — unsupported details checked:
+````
 
+## Card and prompts
+
+```markdown
 ## Knowledge Card decision
 
 Decision: card | no card
@@ -237,7 +250,7 @@ Sources and visual brief:
 
 ## Prompt rationale
 
-| Prompt ID | Question (draft at 6A, final at 12) | Sentence of the kid's answer it checks | Plant list: what the lesson must show first | Misconception a wrong choice exposes | Kid reader's restatement and yes/sort of/no (14C) |
+| Prompt ID | Draft question (6A), then link to authored wording (12) | Sentence it checks or big question | What the lesson must show first | Misconception a wrong choice exposes | Link to kid read (14C) |
 | --- | --- | --- | --- | --- | --- |
 
 Guess before reading (optional, runbook Stage 9; not a check, never graded):
@@ -287,6 +300,9 @@ Deterministic prototype gate: pass | fail
 
 ### Targeted passes (Stage 14D)
 
+Editorial reader and version reviewed:
+Specialist escalation if triggered (reason, reader and result):
+
 | Pass | Reader | Flags | Fixes made or reason kept |
 | --- | --- | --- | --- |
 | Names | | | |
@@ -297,6 +313,7 @@ Deterministic prototype gate: pass | fail
 ### Kid read (Stage 14C)
 
 Reader: <fresh agent/session/model; confirm it saw only `lesson:kid-read` output>
+Feedback reader and result (if applicable):
 `lesson:check-questions`: <no flags | flags kept, with reasons>
 
 | Round | Restatements match intent, with “yes”? | Answers on target? | Section points match? | Retelling matches kid's answer? | Flags | Fixes made |
@@ -311,6 +328,7 @@ Checked by/date:
 | Question area | Pass/revise/blocking/N/A | Evidence from prototype | Disposition |
 | --- | --- | --- | --- |
 | Mental model | | | |
+| Section points | | | |
 | Cumulative learning | | | |
 | Momentum | | | |
 | Cognitive load | | | |
@@ -319,6 +337,7 @@ Checked by/date:
 | Evidence reasoning | | | |
 | Proportionality | | | |
 | Visual value | | | |
+| Meaning | | | |
 | Story | | | |
 | Next action | | | |
 | Research integrity | | | |
@@ -342,6 +361,6 @@ Explicit safe deferrals:
 Research checkpoint response (owner touchpoint 1): <date / link>
 Prototype approval (owner touchpoint 2): <date / link>
 Implementation and release gates: pass <date>
-Publication: merged <PR link>; <n> media objects checksum-verified
+Publication: <PR link>; <n> media objects checksum-verified or no media; PR merge records publication
 Owner hosted check (owner touchpoint 3): pass <date>
 ```
