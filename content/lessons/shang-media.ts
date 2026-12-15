@@ -94,16 +94,16 @@ export const shangMedia: MediaAsset[] = [
 
 export const shangLocator: LessonModule = {
   id: 'module.shang.locator', type: 'historical-map', mediaId: 'media.shang.locator',
-  eyebrow: 'Place & landscape', title: 'Anyang and Sanxingdui',
-  body: 'The box in the small map shows which part of Asia you’re looking at. The two dots mark places where people made bronze jars for ceremonies.',
+  eyebrow: 'Bronze working in two cities', title: 'Anyang and Sanxingdui',
+  body: 'Find Anyang, where Fu Hao’s owls were buried. Follow the map southwest to Sanxingdui to see how another city used bronze.',
   periodLabel: 'Late Shang · around 1200 BCE', focusPlace: 'Anyang and Sanxingdui',
   modernContext: 'Both cities are in East Asia, in what is now China. Anyang is in the north. Sanxingdui lies far to its southwest, inland from the Pacific Ocean.',
   accessibleSummary: 'The inset locates the eastern coast of Asia. From Anyang on the plain in northern China, travel south and west to reach Sanxingdui in the Sichuan Basin.',
   compactLabel: 'Modern coastline · no kingdom borders shown',
   coordinateNote: 'The points use the locations of the palace area at Yin Xu and the Sanxingdui site in UNESCO records.',
   uncertaintyNote: 'The box shows the area enlarged on the map. We don’t know exactly where Shang rule ended.',
-  depictionStatus: 'illustrative-reconstruction', claimIds: ['claim.shang.period', 'claim.shang.figure', 'claim.shang.regions'],
-  sourceIds: [...mapSources, 'source.shang.yinxu', 'source.shang.li'],
+  depictionStatus: 'illustrative-reconstruction', claimIds: ['claim.shang.period', 'claim.shang.figure', 'claim.shang.regions', 'claim.shang.owls'],
+  sourceIds: [...mapSources, 'source.shang.yinxu', 'source.shang.li', 'source.shang.henan'],
 };
 
 export const shangOwl: LessonModule = {
@@ -117,15 +117,15 @@ export const shangOwl: LessonModule = {
 export const shangFigure: LessonModule = {
   id: 'module.shang.figure-photo', type: 'evidence', mediaId: 'media.shang.figure', layout: 'side-by-side',
   title: 'A jar above a kneeling figure', artifactLabel: 'Bronze figure and jar · Sanxingdui, Pit 3',
-  body: 'Start at the hands, held together in front of the body. Look up past the face to the flat support under the jar. Its wide rim is broken, but you can still see how it curves outwards.',
+  body: 'How does the figure hold up the jar? Look at the hands. They’re together in front of the body, well below the jar. The jar rests on a flat support on top of the head.',
   claimIds: ['claim.shang.figure', 'claim.shang.regions'], sourceIds: figureSources,
 };
 
 export const shangShell: LessonModule = {
   id: 'module.shang.shell-photo', type: 'evidence', mediaId: 'media.shang.shell', layout: 'side-by-side',
-  title: 'Writing on a turtle shell', artifactLabel: 'Inscribed shell · National Museum of China, Heji 4264r',
-  body: 'Look for the writing down each side and the thin cracks between the two rows. This shell records a different question from the one about wine. The king asked whether something bad would happen to a nobleman.',
-  scaleNote: 'The groups of short strokes just inside the writing are numbers. They kept track of repeated tests.',
+  title: 'Writing on a turtle shell', artifactLabel: 'Turtle shell · National Museum of China, Heji 4264r',
+  body: 'Look for the writing down each side and the thin cracks between the two rows. This shell records a different question from the one about wine. The king asked whether something bad would happen to a nobleman, a man of high rank.',
+  scaleNote: 'The short strokes beside the writing are numbers. They helped people keep track of repeated tests.',
   claimIds: ['claim.shang.shell', 'claim.shang.cracks', 'claim.shang.script'], sourceIds: shellSources,
 };
 
@@ -135,13 +135,13 @@ export const shangOwlCard: KnowledgeCard = {
   place: 'Anyang · northern China', mediaId: 'media.shang.owl', depictionLabel: owlLabel,
   significance: 'A wine jar shaped like an owl connects a royal family’s ceremonies with the work of ruling a kingdom.',
   revealTitle: 'The name inside the owl',
-  revealBody: 'You followed Fu Hao’s name from a bronze jar to the family that ruled the Shang kingdom. They offered wine to ancestors they believed could protect their people.',
+  revealBody: 'Inside this owl is the name of a woman who led both ceremonies and soldiers. On an oracle bone, her name appears in a question about going to war.',
   facts: [
     'Archaeologists found two bronze owls in one tomb in 1976.',
     'Both jars have Fu Hao’s name inside.',
     'A smaller owl decorates the tail of this one.',
-    'The tail helps the jar stand upright.',
+    'Even empty, this jar weighs nearly 37 pounds.',
   ],
   recallPrompt: 'Why would a Shang king offer wine to relatives who had died?',
-  lessonIds: [lessonId], unlockLessonId: lessonId, sourceIds: [...owlSources, 'source.shang.anyang', 'source.shang.jing'],
+  lessonIds: [lessonId], unlockLessonId: lessonId, sourceIds: [...owlSources, 'source.shang.anyang', 'source.shang.jing', 'source.shang.owl-measurements', 'source.shang.eno', 'source.shang.chaffin'],
 };
