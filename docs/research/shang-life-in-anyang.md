@@ -3,6 +3,9 @@
 A teaching and image guide for the [Shang lesson](../../content/lessons/shang-power-bronze-and-oracle-bones.ts) · 15 December 2026 · [PR 108](https://github.com/dev-vibe/chronos-learning/pull/108)
 
 ## Voice revision
+Standard: 2026-11-11
+
+Carlin approved the revised Shang lesson, its two new photographs and the first-encounter guidance on 15 December 2026 in [PR #108](https://github.com/dev-vibe/chronos-learning/pull/108). The [reviewed version](https://github.com/dev-vibe/chronos-learning/commit/c7b584e98f1881657a2d9a51023afa6cbd409c54) keeps the sunrise and the owl card. The card now connects Fu Hao’s name to her command of soldiers and gives the weight of the photographed jar.
 
 This is the first sustained visit to a Shang community in World History. Follow the two baskets in the sunrise painting down to street level. A reader should be able to picture potters making bowls, a carver working on a sleeve in miniature and a bird peeking out of someone’s hair. Distinguish the imagined journey in the painting from the excavated workshop, the clothing on one carving and the surviving pins.
 
