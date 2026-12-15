@@ -2,98 +2,54 @@
 
 ## Lesson releases
 
-Use this section at Stage 18, when adding images in a revision, or when correcting media. The [lesson publication procedure](../content/lesson-production/publication.md#publication-procedure) owns the approval and owner checks. Keep drafts local. Complete rights review, [runtime source preparation](#prepare-the-runtime-source), ingestion and local verification first.
+Vercel Blob is required for approved lesson images, heroes and Knowledge Card art. A normal build checks the delivery receipt and serves Blob by default. It never uploads files and needs no store credentials. Supabase continues to store learner progress.
 
-Use the lesson plan's IDs for a release, or only the affected IDs for a revision or correction. Check the authored locator and release manifest. Skip remote commands entirely for an empty list. Never run an unscoped publisher.
+Keep the [owner checkpoints](../content/lesson-production/publication.md#publication-procedure) and rights checks. Use local files for prototypes. At Stage 18, or when revising or correcting an image, publish only the affected approved IDs. If there are none, skip remote commands. Do not publish abandoned catalog records or native diagrams. Unchanged images keep their verified paths.
 
-| Asset scope | Action |
-| --- | --- |
-| Repository locator or native diagram | Keep it local and check its file or data. |
-| Catalog image explicitly selected for Blob, or already covered by the Blob receipt | Follow [scoped Blob publication](#scoped-blob-publication). For unchanged objects run verification only. |
-| Other catalog images | Continue [scoped Supabase publication](#publish) for the existing release. |
+1. Finish the rights record, [runtime source](#prepare-the-runtime-source), catalog, local verification and fallback. Use `mediaLocator(id)` for every new lesson image. Never use a repository-only locator to bypass publication.
+2. Read the IDs from `lesson:prepare-publication` for a new lesson. For revisions use only changed or added images. Use [scoped Blob publication](#scoped-blob-publication) below. Resolve missing credentials or failed checks before merging. Do not switch providers to pass a check.
+3. Commit the generated public receipt with the lesson and record the IDs and verification outcome in its existing note. Keep the normal owner preview check. A successful fallback alone cannot prove delivery.
 
-A catalog locator called `object-storage` is used by both remote providers. A connected store alone does not select Blob. If replacing an image, carry forward its intended provider from the previous release and verify the new paths. Split mixed batches by provider. Do not upload to both by default.
+Four pre-existing Uruk images still require provenance review. They stay local, identified by media ID and source hash in `scripts/media/coverage.ts`. The exception ends for each image when approved or replaced. Do not extend it to new work. A withdrawn image may still be reachable on the CDN or in public files. Address exposed URLs separately during a takedown.
 
-Record the provider, IDs, checksum result and any pending work in the existing lesson note. A missing credential, rejected publication or failed verification stays pending. Keep the fallback and report the precise blocker without sharing secrets. Do not change production settings to finish a lesson.
+## Vercel Blob setup
 
-**Delivery is a separate build choice.** `VITE_MEDIA_PROVIDER=vercel-blob` uses verified public paths for approved images with complete receipts and bundled fallbacks for the rest. It does not cascade to Supabase. `object-storage` uses the configured storage base. An unset provider or `repository` serves local files. Keep local sources and fallbacks until a separate migration with a durable private backup.
-
-## Vercel Blob pilot
-
-For selected, approved catalog assets, use Vercel Blob through the shared
-[asset kit](../../tools/asset-kit/README.md). Chronos owns its two stores.
-The application only needs a public delivery list. A routine deployment never
-runs the publisher. Supabase and bundled media remain usable.
-
-Use Node 22 or 24. With app dependencies installed, start from the repository root.
+Use Node 22 or 24 from the repository root. Install app dependencies and run the following before remote work.
 
 ```sh
 npm install --prefix tools/asset-kit --ignore-scripts
 npm run assets -- doctor
 npm run assets -- search herding
-npm run assets -- plan media.animals.herding-regions-map
-npm run assets -- prepare media.animals.herding-regions-map
-npm run test:assets
-node tools/asset-kit/smoke.mjs
 ```
 
-The catalog covers manifest-backed records only. A repository-only asset stays
-local. Search, plan, and prepare work offline with the app dependencies. Prepare
-re-encodes selected assets and checks both manifests and the optimized fallback.
-It never updates the catalog. Keep ordinary ingestion and its fidelity checks for
-new images. Do not run a full catalog rebuild concurrently in the same checkout.
-
-Use project OIDC with ORIGINALS_STORE_ID for private sources and PUBLISHED_STORE_ID
-for public delivery. DELIVERY_STORE_ID takes precedence when a replacement public
-store has been connected. The prefixes are names only. Confirm access modes in
-Storage. Do not give untrusted branches access to the stores. The CLI guard is
-not a permissions boundary. Keep a separate private backup of original artwork.
-The Chronos catalog source can be a compressed web input while the archival master
-lives in research. Copying the catalog source to private storage does not hide
-files already in public/ or move the research originals.
-
-### Run the scoped pilot
-
-In a trusted, manually launched checkout with both stores connected, run
-`npm run assets -- pilot`. This is the sole built-in pilot write path for a
-preview. It takes no user-supplied IDs. It selects the three approved catalog
-images from the animal domestication lesson, regenerates the six delivery files,
-checks anonymous denial and a ten-minute signed preview, verifies the public
-files over HTTPS, exports and checks a temporary snapshot, then rechecks the
-store. On success it updates `content/media/blob-delivery.json` with the public
-origin and paths. Only the public receipt is reviewable in Git. CI snapshots are
-temporary. To retain a backup, use a separate private backup destination.
-
-For a preview, set `VITE_MEDIA_PROVIDER=vercel-blob` for that build only.
-Run `npm run build`, then `npm run test:blob-delivery`. Install the Playwright
-browser with `npx playwright install chromium` or point `CHROME_PATH` at an
-installed Chrome executable. The check serves dist on loopback and uses the
-lesson's audit route at 390 and 1440 CSS pixels. It checks decoded images,
-responsive URLs, and attribution panels, then blocks the public Blob host in
-the browser to verify all three bundled fallbacks. It needs public CDN access
-and no store credentials. Other lessons retain their existing media paths. A missing variant, changed path
-or lost approval makes the entire affected image use its repository fallback.
-Revert to `VITE_MEDIA_PROVIDER=repository` and redeploy for immediate rollback.
+Use Chronos project OIDC with private `ORIGINALS_STORE_ID` and public `PUBLISHED_STORE_ID`. Confirm the actual access modes. The CLI also accepts prefixed `*_BLOB_STORE_ID` keys. A configured `DELIVERY_STORE_ID` overrides the published store. The public origin is pinned in `src/media/blob.ts`. Never expose store tokens to the browser, trust arbitrary PR code with credentials, or put signed URLs in logs. Read-only MCP discovery uses `asset_search` and `asset_plan`. Other projects use the [asset kit](../../tools/asset-kit/README.md#new-project) with separate stores.
 
 ### Scoped Blob publication
 
-Use the Chronos adapter from the repository root with the dependencies and store connections above. The read-only MCP tools `asset_search` and `asset_plan` also support discovery. The fixed `pilot` command and `test:blob-delivery` browser check cover the animal domestication lesson only. Never use them to publish or sign off another lesson.
-
-Replace `ID` with the exact approved catalog ID. For a batch, pass space-separated IDs to each command. Use a trusted release environment for writes. Ordinary preview deployments reject `publish` and `restore`. For a verification-only pass, skip `prepare` and `publish`. Check the plan and target stores before running any write.
+Replace `ID` with a real media ID. For a batch, use the same space-separated approved IDs throughout. First review the plan for the expected private input, public variants and store. Never pass the entire catalog for a lesson.
 
 ```sh
-npm run assets -- doctor
 npm run assets -- plan ID
-npm run assets -- prepare ID
-npm run assets -- publish ID
+npm run assets -- release ID
 npm run assets -- verify ID
+npm run assets -- check
 ```
 
-1. Confirm the expected private source and public variants. Stop on a missing ID, missing approval, unexpected store or manifest mismatch.
-2. Check the receipt returned by `verify` under `tmp/blob-assets/`. Confirm its public origin matches `content/media/blob-delivery.json` and all expected public variants are present. For new paths, merge only the verified `delivered` entries into that file, preserving other entries, removing duplicates and sorting. Review and commit the public receipt change with the lesson. Never commit the temporary directory, private URLs or credentials.
-3. Verify that the build under review uses the intended provider. Include the provider and any local fallback in the normal owner handoff. Publishing a receipt alone leaves the build setting unchanged.
+- `release` checks the selected files against both manifests, reproduces the recorded encodings, and refuses any checksum change before uploading. It verifies private reads and anonymous denial, verifies anonymous public MIME and SHA-256, checks a backup and updates `content/media/blob-delivery.json`. Uploads are immutable. Repeating the command reuses matching files.
+- `verify` rereads the selected objects without uploading. Use it alone for an independent remote check. `check` is offline and runs in `npm run build`. A published image without all verified paths blocks the build. A missing credential or failed verification remains pending.
+- For a trusted Vercel job, use a manually launched preview pinned to a reviewed commit, install the kit as above, and set `CHRONOS_RELEASE_SHA` to that exact full Git SHA for the release command only. This prevents accidental preview writes. It does not replace credential isolation. Use the returned `receiptSha256` with `npm run assets -- record DIGEST ID` in the same checkout revision, then run `npm run assets -- check`. A mismatched digest fails without changing the receipt. Never put a publisher in a routine build command.
+- Existing `media:publish`, `media:verify:remote` and `media:ingest-sources` commands target Blob and accept repeated `--asset ID` pairs. For private-only staging use `npm run assets -- stage ID`. Use `preview ID` only in a private terminal. Never commit temporary output.
+- `npm run assets -- backup ID` exports a checked copy under `tmp/blob-assets/backup`. Retain an independent private snapshot before retiring any repository files. Build output is temporary. [Recovery instructions](../../tools/asset-kit/README.md) cover restoring immutable keys.
 
-For private-only staging use `npm run assets -- stage ID`. Use `preview ID` only in a private terminal, or `pull ID` to retrieve a checked copy. For backup, run `npm run assets -- backup ID` and retain the snapshot in a separate private location. See [recovery instructions](../../tools/asset-kit/README.md). A build directory is temporary.
+## Publish
+
+Use [scoped Blob publication](#scoped-blob-publication) above. Do not publish to Supabase Storage. No lesson-specific environment variable or SQL change is needed.
+
+## Cutover and rollback
+
+Leave `VITE_MEDIA_PROVIDER` unset. To roll back delivery during an outage, set it to `repository` and redeploy. Remove that override to restore Blob. The legacy `object-storage` resolver remains for compatibility. It is not a release destination. A failed image request falls back to its local optimized copy. Private catalog copies do not hide previously public files or archive the full research masters.
+
+For infrastructure QA, run `npm run build` and then `npm run test:blob-delivery` with Playwright Chromium installed or `CHROME_PATH` configured. The browser test samples the animal domestication lesson at 390 and 1440 CSS pixels, then blocks the public origin to verify the fallbacks. It does not replace lesson owner review.
 
 ## Shared catalog and storage
 
@@ -105,10 +61,9 @@ This split is the intended agentic path. Review identity and provenance in Git; 
 
 | Home | What belongs there |
 | --- | --- |
-| Git | Stable media IDs, license/provenance, catalog, manifests, captions, and the canary rollback copies under `public/images/optimized/` |
+| Git | Stable media IDs, license/provenance, catalog, manifests, captions, and the rollback copies under `public/images/optimized/` |
 | Vercel Blob | Private catalog inputs in the originals store and approved derivatives in the public store. Git tracks verified delivery paths in `content/media/blob-delivery.json`. |
-| Supabase Storage | Existing private `media-source` and public `media-public` buckets for the Supabase workflow |
-| Postgres | Learner progress and published lesson snapshots. Image bytes do not belong here |
+| Postgres | Learner progress. Image bytes do not belong here |
 
 `media:build` currently re-encodes the whole catalog. That is expected at the current corpus size. A few thousand finished-course images still belong in Storage, not in Git history and not in the database. A ql-v1 size or fidelity refusal is an ingest-prep problem: fix the runtime source and preset, then rebuild.
 
@@ -132,7 +87,7 @@ Do this before `media:add`. The archival master and the catalog source are not a
 - Leave the accepted generation master in `docs/research/` (typically PNG). Record it in the image lifecycle as the reviewed final. Do not make a multi-megabyte lossless PNG the catalog source.
 - For photographs, and for painterly reconstructions or heroes that cannot meet the 768 KiB lossless-style `picture` budget at 1600px, write a high-quality JPEG runtime source under `public/images/` and catalog that file with `--preset photo`. The archival PNG stays pixel-for-pixel in research; only the web source and derivatives are compressed.
 - Choose the preset on the first add: `photo` for photographs and those reconstructions; `picture` for mixed illustrations that already fit the budget; `drawing` only after checking its output; `default` when unsure. Do not start a large PNG panorama as `picture` and switch presets after the build fails.
-- While the canary rollback period is active, the runtime source still lives under `public/images/`. Do not pre-compress it further or overwrite the archival research master.
+- The runtime source lives under `public/images/`. Do not pre-compress it further or overwrite the archival research master.
 
 ## Add an image
 
@@ -162,7 +117,7 @@ The build writes:
 
 - content/media/generated/chronos-media.json: browser-safe provider-neutral locators;
 - media/manifests/chronos-release.json: sources, checksums, compression, and fidelity;
-- public/images/optimized/: committed canary rollback files;
+- public/images/optimized/: committed rollback files;
 - tmp/chronos-media/media-source/: unchanged private source objects;
 - tmp/chronos-media/media-public/: immutable learner-facing derivatives.
 
@@ -179,32 +134,3 @@ Object keys include the source checksum, optimized/ql-v1, encoder, and derivativ
 | Proto-cuneiform tablet | 1,014,869 B | 728,374 B | Public-domain photograph; WebP q92; PSNR 47.08 dB |
 
 Responsive variants provide the larger learner-bandwidth win. Widths that are bigger in bytes than a larger alternative are omitted from the manifest.
-
-## Publish
-
-**Supabase only.** Use the existing project configuration for lesson releases. For first-time infrastructure setup, apply supabase/migrations/20260715024631_configure_chronos_media_storage.sql. It creates public media-public, private media-source, strict MIME/size limits, and no browser mutation policies.
-
-Set trusted release credentials, never a VITE-prefixed secret:
-
-    $env:SUPABASE_URL='https://<project-ref>.supabase.co'
-    $env:SUPABASE_SECRET_KEY='<server-side-secret-key>'
-
-Private canonical sources can be ingested before public rights approval:
-
-    npm run media:ingest-sources -- --asset media.uruk.example
-
-Publish an approved asset and verify its immutable objects. Do not rebuild the whole catalog at go-live; follow [runbook Stage 18](../content/lesson-creation-runbook.md#stage-18--publish-then-correct-when-needed).
-
-    npm run media:publish -- --asset media.uruk.example
-    npm run media:verify:remote -- --asset media.uruk.example
-
-For multiple IDs, repeat `--asset <id>` on both commands. Omitting `--asset` targets the collection and is unsafe for lesson work. Public publication fails closed for every selected asset whose reviewStatus is not approved. Upload uses upsert false, verifies existing checksums, and gives public immutable keys a one-year browser cache. See the [Supabase upload reference](https://supabase.com/docs/reference/javascript/file-buckets-upload) and [Smart CDN cache guidance](https://supabase.com/docs/guides/storage/cdn/smart-cdn).
-
-## Cutover and rollback
-
-For a separately authorized Supabase cutover after remote checksum verification, set:
-
-    VITE_MEDIA_PROVIDER=object-storage
-    VITE_SUPABASE_URL=https://<project-ref>.supabase.co
-
-VITE_MEDIA_BASE_URL can point the same provider-neutral manifest at another object store or CDN. For immediate rollback, set VITE_MEDIA_PROVIDER=repository and redeploy; each image uses its committed optimized fallback.

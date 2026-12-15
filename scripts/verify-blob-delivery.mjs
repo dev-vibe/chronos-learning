@@ -1,4 +1,4 @@
-// Run against a VITE_MEDIA_PROVIDER=vercel-blob build. Only public media is requested.
+// Run against a default Chronos build. Only public media is requested.
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { chromium } from 'playwright';
@@ -53,6 +53,7 @@ async function check(browser, origin, width, blocked) {
     sizes.push(current.url.split('/').at(-1));
   }
   assert.ok(await page.locator('.evidence-provenance').count() >= 2, 'Missing attribution panels');
+  await context.close();
   console.log('Verified ' + width + 'px ' + (blocked ? 'local fallback' : 'Blob') + ': ' + sizes.join(', '));
 }
 

@@ -51,7 +51,8 @@ export function planLessonPublication(bundle: ChronosContentBundle, lessonId: st
     required: entry.required,
     requiredPromptIds,
     cardIds: bundle.cards.filter((card) => card.unlockLessonId === lessonId).map((card) => card.id),
-    mediaIds: [...new Set([...lesson.mediaIds, ...(lesson.heroMediaId ? [lesson.heroMediaId] : [])])],
+    mediaIds: [...new Set([...lesson.mediaIds, ...(lesson.heroMediaId ? [lesson.heroMediaId] : []),
+      ...bundle.cards.filter(card => card.unlockLessonId === lessonId).flatMap(card => card.mediaId ? [card.mediaId] : [])])],
   };
 }
 
@@ -60,7 +61,7 @@ export function mediaPublicationGuidance(plan: LessonPublicationPlan): string {
   return [
     'Follow docs/architecture/media-publishing.md#lesson-releases for these IDs only:',
     plan.mediaIds.join(', ') + '.',
-    'Use the existing release path unless Vercel Blob is explicitly in scope.',
+    'Release approved images to Vercel Blob and verify the receipt with npm run assets -- check. Never upload pending media.',
   ].join(' ');
 }
 

@@ -5,7 +5,7 @@
 - Decision owners: Chronos product and engineering
 - Related work: ASH-56 / CHR-058 through CHR-061, ASH-63 / CHR-073 through CHR-082
 
-> **December 2026 update.** [PR #110](https://github.com/dev-vibe/chronos-learning/pull/110) added opt-in Vercel Blob delivery for selected approved media alongside the existing Supabase path. The decision below records the original rollout. Follow the [current media runbook](../media-publishing.md#lesson-releases) for release commands and scope.
+> **December 2026 update.** [PR #110](https://github.com/dev-vibe/chronos-learning/pull/110) introduced Vercel Blob. Chronos now requires Blob delivery for approved lesson media. This supersedes the Supabase media hosting choice below. The original analysis is retained for context. Follow the [current media runbook](../media-publishing.md#lesson-releases) for release commands and scope.
 
 ## Decision summary
 

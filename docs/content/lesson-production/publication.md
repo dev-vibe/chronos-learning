@@ -55,7 +55,7 @@ For an approved lesson after a pause, inspect the branch note and actual state. 
 
    This checks the release gate, sets `status` to `published`, records the lesson's prompt fingerprints, unregisters the lesson from `content/prototype-reviews.ts` (removing the draft-only notes) and lists the lesson media IDs. Keep the archived review file under `content/prototype-reviews/`.
 2. Run `npm run validate:content` and `npm test` once on the cutover. CI covers typecheck and build.
-3. Follow [lesson releases](../../architecture/media-publishing.md#lesson-releases) for the listed IDs only. Use the scoped Vercel Blob steps for selected assets and the existing release path for others. Skip uploads if there are no eligible IDs. Record provider, IDs and verification results in the research note. Keep the hosted lesson check with the owner.
+3. Follow [lesson releases](../../architecture/media-publishing.md#lesson-releases) for the listed IDs only. Publish all approved lesson, hero and card images to Vercel Blob. Commit the verified delivery receipt and run `npm run assets -- check` before merging. Skip uploads if there are no eligible IDs. Record provider, IDs and verification results in the research note. Keep the hosted lesson check with the owner.
 4. Commit, push and put the [direct preview link](../lesson-creation-runbook.md#preview-link-handoff-contract) in the same PR.
 5. **Owner touchpoint 3.** Send the owner the direct preview link to `/learn/<lesson-id>` and ask them to report whether:
    - the lesson opens at the top;
