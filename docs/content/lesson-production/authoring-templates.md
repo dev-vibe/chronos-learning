@@ -148,13 +148,13 @@ How we know, in one line: <the one piece of detective work the lesson tells>
 | Order | Section ID | Learner-facing heading | Point (one sentence a kid could repeat) | Authoring purpose (not shown) | Claims/sources | Module | Media/action | Transition |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
-Point: each section's point is written before its prose and checked by the kid read; see [Point-first sections](../content/lesson-production/authoring.md#point-first-sections). Purpose is written positively, never “then name its limits”.
+Point: each section's point is written before its prose and checked by the kid read; see [Point-first sections](authoring.md#point-first-sections). Purpose is written positively, never “then name its limits”.
 Heading voice: each learner-facing heading names the subject or job in ordinary words. Fail metaphors, riddles, and punchlines. If the heading needs explaining, rewrite it.
 Eyebrows and module titles: optional; say what this box holds in plain words; no stock labels reused from other lessons, and never a box of what the evidence can and cannot show.
 
 ## Terms
 
-Optional. Rules: [creation runbook Stage 9, Lesson terms](../content/lesson-production/authoring.md#lesson-terms). At most 8 featured; every definition cites claims and sources the lesson registers.
+Optional. Rules: [creation runbook Stage 9, Lesson terms](authoring.md#lesson-terms). At most 8 featured; every definition cites claims and sources the lesson registers.
 
 | Term ID | Label (aliases) | Kind | Definition (≤ 30 words, two sentences) | Gloss (featured only, ≤ 10 words) | Featured | Primary section | Claims/sources | Marked in sections |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
