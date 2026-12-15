@@ -48,9 +48,19 @@ Evidence awareness supports the historical explanation. Repeated reminders that 
 
 At Stage 3B, include a plain sentence explaining why the subject matters historically. At Stage 14B, check what a learner could tell someone about the subject after reading. If the retelling consists mainly of cautions about evidence while omitting the defining development or achievement, mark the draft **blocking** and rewrite its argument before handoff.
 
+### First encounters
+
+Check the learner’s path before settling the scope. Is this the first sustained visit to a people or society? A dot on an earlier map, a passing mention or an optional journey the learner may never open does not count. On a return visit, recall something familiar and show what changed when that helps. A new region, period or community within a familiar civilization may deserve a fresh introduction. For a survey, choose the community the story actually follows.
+
+On a first visit, give the learner a second thing to take away alongside the answer to the main question. What would they recognize about life in this particular place and time? Put a sentence in the node proposal and show where it fits in the existing decision card. Keep the same story, owner checkpoints and number of questions.
+
 ## Stage 2 — Plan the research
 
 Before searching, write the questions that could change the explanation. Cover time and place, what changed and why, who benefited or bore costs, a memorable person or event and a primary source learners could examine. Flag sensitive treatment, vocabulary or rights constraints that could alter the story. Name the strongest plausible disproof and where to look for it. Include any queue-specific research condition.
+
+For a first encounter, look for people at a human scale. Consider dress and hair, houses and streets, meals and work, children and households, differences of rank, shared beliefs, art and customs. These are leads. Choose the few that open up this story. Look beyond the best documented people, especially when a court or a burial supplies most of the evidence. Who made, carried, cooked or repaired something the story depends on?
+
+Find a visual source early. Record whose experience it shows, where and when, and what remains uncertain. A carving can show the cut of one sleeve. A burial can tell us who was buried with an ornament. Neither establishes how everyone dressed. When evidence is thin, use a better supported activity or place, and document the limit in the note. Never fill gaps with a neighboring society or a later dynasty.
 
 ## Stage 3 — Gather sources in a deliberate order
 

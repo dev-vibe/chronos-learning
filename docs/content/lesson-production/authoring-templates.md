@@ -54,6 +54,9 @@ Bridge to next lesson:
 Geographic orientation: recognizable wider-world anchor → region → lesson places:
 Orientation sentence and map size (only if a map is proposed, at Stage 10):
 
+First encounter or return (and why, based on the learner’s path):
+Life here, if applicable: <what the reader should picture, whose experience it is and where the story shows it>
+
 ## Research questions
 
 - <question>
@@ -320,6 +323,7 @@ Feedback reader and result (if applicable):
 | --- | --- | --- | --- | --- | --- | --- |
 
 First round's question restatements (word for word):
+Reader’s picture of life here (detail, source in the lesson, any guess and resulting edit):
 
 ### Author quality check (Stage 14B)
 
@@ -336,6 +340,7 @@ Checked by/date:
 | Prompt fit | | | |
 | Evidence reasoning | | | |
 | Proportionality | | | |
+| First encounter | | | |
 | Visual value | | | |
 | Meaning | | | |
 | Story | | | |
