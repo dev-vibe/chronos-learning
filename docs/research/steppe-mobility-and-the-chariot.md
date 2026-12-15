@@ -22,7 +22,7 @@ The Egyptian account is a separate window onto royal travel. No known itinerary 
 
 Reply **all yes** or give a **yes / change / no** for each number.
 
-[Source ledger](#source-ledger) · [Research packet](#recent-challenge-audit-stages-3a3b) · Decision status: awaiting Carlin, 2026-12-15.
+[Source ledger](#source-ledger) · [Research packet](#recent-challenge-audit-stages-3a3b) · Decision status: approved for authoring.
 
 ## Work boundary
 
@@ -124,5 +124,5 @@ Searched English and Russian terms for Kamennyi/Kamennyj Ambar wells, livestock 
 - **Depth candidates.** An Investigation could compare the two dating models and Anatolian seals. A Story Arc could follow horse keeping before widespread transport or later court institutions.
 - **Decision requested.** Carlin to consider the five beats above. No pre-drafting dependency beyond direction approval. No final media, claims, assessment or learner draft selected.
 - **Packet shared:** 2026-12-15 in the Chronos next-lesson thread, [draft PR #109](https://github.com/dev-vibe/chronos-learning/pull/109).
-- **Product-owner response:** Pending.
-- **Follow-up research and disposition:** Pending response. Verify visual originals before using them. If a plan cannot be verified, retain the verbal puzzle.
+- **Product-owner response:** Carlin, 2026-12-15, “yes!” in the Chronos next-lesson thread in answer to the five-beat decision card [at 9a85686](https://github.com/dev-vibe/chronos-learning/blob/9a856867fb3490a7ec136c93960fd16469fd3909/docs/research/steppe-mobility-and-the-chariot.md). All five accepted.
+- **Follow-up research and disposition:** Verify visual originals before using them. If a plan cannot be verified, retain the verbal puzzle.
