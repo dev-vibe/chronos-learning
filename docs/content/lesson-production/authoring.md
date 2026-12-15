@@ -346,6 +346,21 @@ For each proposed asset, complete:
 
 Media must either provide evidence, explain a relationship, orient the learner, or create a historically responsible imaginative entry. “The page needs another picture” is not a teaching purpose.
 
+### Choosing the opening image
+
+For each new lesson or visual revision, ask **What would you see people doing here that helps you understand this story?** Start with a concrete action that the reader will recognize again in the lesson. Consider an immersive historical reconstruction first. Choose the scale by the evidence for this particular scene, even within a well-documented period.
+
+| Evidence for the scene | Opening to consider |
+| --- | --- |
+| Archaeology and contemporary records support an activity and its setting | A detailed scene with people engaged in that activity |
+| Material remains show how people lived or worked | A closer view of a task, with the surroundings kept simple |
+| Place is clearer than the details of dress, buildings or tools | A landscape with only the human activity the evidence supports |
+| A scene would invite a misleading guess | A surviving object, site photograph, map or another evidence-led opening |
+
+Record the choice and its limits in the media plan. If no image improves the opening, explain why. The [media method and fidelity policy](#media-method-and-fidelity-policy) applies to every hero. Preserve the evidence images learners will inspect later.
+
+Use the lesson’s `heroMediaId`, `heroLabel` and `heroCaption` for a masthead image. Label a reconstruction in the interface and explain in one short caption what survives and what the artist imagined. Include meaningful alt text and record attribution, permitted adaptations and the visual references in the image lifecycle. Check the wide desktop and taller phone crops in Learn, including the label overlay. Keep the key action visible in both and check that the locator still works.
+
 ### Choosing the form
 
 - Use a **surviving object or primary visual source** when the learner should observe evidence.

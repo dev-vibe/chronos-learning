@@ -7,6 +7,13 @@ const reviewed = { accessedOn: '2026-12-12', reviewStatus: 'reviewed' } as const
 
 export const shangMediaSources: Source[] = [
   {
+    id: 'source.shang.neighborhood', title: 'Life in the City: An Anyang Neighborhood',
+    publisher: 'Smithsonian National Museum of Asian Art',
+    url: 'https://asia.si.edu/explore-art-culture/interactives/life-in-the-city-an-anyang-neighborhood/',
+    accessedOn: '2026-12-15', reviewStatus: 'reviewed',
+    licenseOrUse: 'Archaeological context only. No photographs or site plans reproduced.',
+  },
+  {
     ...reviewed, id: 'source.shang.owl-photo', title: 'Bronze Owl-Shaped Zun with Inscriptions of Fu Hao, National Museum of China',
     publisher: 'Windmemories / Wikimedia Commons',
     url: 'https://commons.wikimedia.org/wiki/File:20260408_Bronze_Owl-Shaped_Zun_with_Inscriptions_of_Fu_Hao,_National_Museum_of_China.jpg',
@@ -46,6 +53,15 @@ const shellSources = ['source.shang.shell-photo', 'source.shang.ban'];
 const owlLabel = 'Surviving bronze wine jar · modern museum photograph';
 
 export const shangMedia: MediaAsset[] = [
+  {
+    id: 'media.shang.sunrise',
+    locator: { provider: 'repository', path: '/images/optimized/shang/sunrise.optimized.jpg', width: 1600, height: 593 },
+    alt: 'Two people carry baskets of pots down a busy road. Smoke rises from a kiln, and a footbridge crosses a canal toward more workshops.',
+    depictionMode: 'evidence-based-reconstruction', depictionLabel: 'Anyang, c. 1200 BCE',
+    sourceIds: ['source.shang.neighborhood', 'source.shang.jing', 'source.shang.yinxu', 'source.shang.anyang'],
+    rightsLabel: 'Chronos · AI-generated historical reconstruction',
+    visualBriefRef: lifecycle, reviewStatus: 'approved',
+  },
   {
     id: 'media.shang.owl', locator: mediaLocator('media.shang.owl'),
     alt: 'A bronze owl seen from the side, with a curled beak, a spiral on its wing and a loop handle on its back. Its tail reaches the ground behind its feet.',

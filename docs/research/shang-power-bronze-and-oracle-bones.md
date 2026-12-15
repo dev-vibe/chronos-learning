@@ -331,7 +331,50 @@ Explicit safe deferrals: none of the planned visual jobs. Hosted owner check rem
 
 ## Image lifecycle
 
-Four approved visual jobs. Checked 2026-12-12. Reference photographs are the archival masters. The final JPEGs and all resized copies of each photograph remain under the photographer's stated share-alike licence, without applying it to unrelated lesson text. No generated objects, altered inscriptions or video. All paths below are relative to this note unless specified. `public/images/optimized/shang/<name>.optimized.jpg` is the full-size fallback for each `public/images/shang/<name>.jpg`, with the same SHA-256 (source passthrough). Responsive sizes and checksums: [release manifest](../../media/manifests/chronos-release.json).
+The original four visual jobs were checked on 2026-12-12. The new opening is documented separately below. Reference photographs are the archival masters. The final JPEGs and all resized copies of each photograph remain under the photographer's stated share-alike licence, without applying it to unrelated lesson text. Those four images contain no generated objects or altered inscriptions. All paths below are relative to this note unless specified. `public/images/optimized/shang/<name>.optimized.jpg` is the full-size fallback for each `public/images/shang/<name>.jpg`, with the same SHA-256 (source passthrough). Responsive sizes and checksums: [release manifest](../../media/manifests/chronos-release.json).
+
+### media.shang.sunrise — opening reconstruction
+
+#### 1. Reasoning and source basis
+
+The two people carrying pots lead the viewer into a working neighborhood. The lesson then turns to a particular vessel that survives, the bronze owl in the museum photograph. The pots in the painting are ordinary ceramics. No connection between this imagined workshop and the bronze jar is implied.
+
+[Life in the City: An Anyang Neighborhood](https://asia.si.edu/explore-art-culture/interactives/life-in-the-city-an-anyang-neighborhood/) (Smithsonian National Museum of Asian Art, checked 2026-12-15) describes excavated roads, canals and a large pottery production area near Liujiazhuang. See also Jing on neighborhoods (`source.shang.jing`), the [Yin Xu nomination](https://whc.unesco.org/uploads/nominations/1114.pdf) on the built environment and [Anyang](https://asia.si.edu/whats-on/exhibitions/anyang-chinas-ancient-city-of-kings/) for the city and its crafts. The date follows `claim.shang.period`.
+
+#### 2. Visual references and limits
+
+Text-only atmospheric reconstruction. No input image, borrowed composition, named portrait, identifiable artifact, inscription or specific excavated building. No subject or style reference files apply. The publications inform the choice of activities and setting. No museum image or excavation plan was copied.
+
+| Visible feature | Evidence and limits | Review |
+| --- | --- | --- |
+| Pots, workers and smoking kiln | Pottery production is documented. Forms, firing equipment, clothes and gestures are conjectural. | Suitable for atmosphere. Do not infer a firing method or an individual object type. |
+| Road, canal and bridge | Roads and canals are attested. Their layout, the bridge, the sightline to raised halls and the river bend are invented. | Suitable as a composite view. Use the separate locator for geography. |
+| People, animals and buildings at dawn | Imagined residents, animal placement, thatch, number and spacing of buildings, light and weather. | No portrait, precise city plan, historic event or population estimate is claimed. |
+
+#### 3. Generation and selection
+
+OpenAI ImageGen, 2026-12-14, model version unavailable. Original text-to-image generation. The complete verbatim prompt was unavailable when the chosen file was retrieved. The following records the brief, with the retained end of the prompt quoted separately.
+
+Wide 2.7:1 panoramic painting of a late Shang working neighborhood at sunrise in northern China around 1200 BCE. A pair of figures carrying pottery in baskets draws the viewer down a road toward workshops and water. Keep the action legible in a phone crop. No labels or specific monuments.
+
+```text
+A shallow narrow canal glinting like beaten silver and an ochre dirt lane weave diagonally through the middle ground into the immense city. People carrying baskets, potters arranging clay vessels to dry, a dog, a few grazing cattle, small groups crossing a modest flat plank footbridge, low compounds of closely spaced earthen workshops and thatched timber houses. Further away across the bend of a wider river stand a handful of larger, long, low, open timber halls on pale earthen terraces. Atmospheric depth on a spectacular scale. Smoke columns from workshops mingle with morning river mist, shafts of low peach-gold light graze textured straw roofs and clay, willows and reeds, cool jade and blue shadows, far fields and pale hills on the horizon. Sparse rooftop silhouettes fading far into the distance. Sun breaking through a bank of lavender cloud. Emphasize the layered activity of a prosperous working city and the unexpected breadth and bustle of its neighborhoods. Lived in, irregular and thoroughly Bronze Age, no monumental stone masonry, no grand city walls, no cut stone streets, no medieval China, no stylized grid, no towering mountains, no fantasy capital, no canal gondolas, no flags.
+```
+
+Carlin selected option 3 on 2026-12-15. The [earlier owl offering](https://github.com/dev-vibe/chronos-learning/blob/9c5935949bed43a4766cd6b30252e55986e1e470/docs/research/shang-power-bronze-and-oracle-bones.md#mediashangceremony--opening-reconstruction) repeated the object featured below. The diviner and bronze workshop alternatives showed individual tasks. The selected panorama establishes a wider setting for both. No material from those images was incorporated.
+
+#### 4. Accepted final image
+
+![Two people carrying pots along a road beside workshops and a canal at sunrise](assets/shang/sunrise.png)
+
+- Master — `docs/research/assets/shang/sunrise.png`, 2060 × 763, SHA-256 `ea1d2129c4c05cac2739f9805d959ae0bbbd2d983c05466fea4ea210dfa65695`.
+- Runtime — `public/images/optimized/shang/sunrise.optimized.jpg`, Sharp resize to 1600 × 593, JPEG quality 94, 4:4:4, mozjpeg. SHA-256 `7e85b70c49dc1e8f7866eecad772784da35e3d8201db3db9c6c2644a5d31ed09`.
+- Delivery — repository locator in both delivery modes. The image ships with the app. The isolated build also verified 480 and 960 px WebP derivatives, which are not deployed. The existing storage manifest covers the original four Shang assets. The publisher excludes repository images from storage operations.
+- Review — 2026-12-15, local production build of Learn at 1440, 390 and 320 px. Both carriers, the bridge, the rising sun and the distant halls remain visible. The label overlaps the lower foreground on phones. The caption, locator and separate evidence photo remain available without horizontal overflow.
+
+### Earlier offering concept (unused)
+
+[Offering painting](assets/shang/ceremony.png) and both repository JPEGs of that painting adapt [Windmemories’ photograph of Fu Hao’s owl-shaped zun](https://commons.wikimedia.org/wiki/File:20260408_Bronze_Owl-Shaped_Zun_with_Inscriptions_of_Fu_Hao,_National_Museum_of_China.jpg) into an imagined courtyard scene. The painting and resized copies remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See the [original production record](https://github.com/dev-vibe/chronos-learning/blob/9c5935949bed43a4766cd6b30252e55986e1e470/docs/research/shang-power-bronze-and-oracle-bones.md#mediashangceremony--opening-reconstruction). These files are retained for reference and are not loaded in the lesson.
 
 ### media.shang.owl — wine jar and Witness card
 
@@ -471,3 +514,10 @@ Local draft check, 2026-12-14: all four images decoded without cropping or horiz
 - Editorial: Carlin approved the prototype on 2026-12-12.
 - Media: 2026-12-14, local draft reviewed and manifests verified. Of nine candidates, six public derivatives were retained (the others were larger in bytes than higher-resolution versions). All four sources and six derivatives were uploaded and downloaded again for SHA-256 verification against the release manifest. All matched.
 - Owner check: pending on the hosted release preview with the card and parent-review flow enabled.
+
+## Voice revision
+Standard: 2026-11-11
+
+**Opening artwork only, 2026-12-15.** Carlin chose the sunrise view of Anyang after comparing three alternatives to the original offering scene. The new caption separates the excavated features from the imagined morning. The owl photograph remains in the lesson and on the card. The locator, lesson text, checks, feedback, progress and completion are unchanged. No prompt replacement or migration. The original release’s authenticated check remains separate.
+
+**Review pending.** Inspect the opening in Learn before merging. The publication record above covers the original four images only.

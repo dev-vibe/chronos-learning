@@ -10,7 +10,8 @@ const args = process.argv.slice(2);
 const verifyOnly = args.includes('--verify-only');
 const sourcesOnly = args.includes('--sources-only');
 const requestedIds = args.flatMap((arg, index) => arg === '--asset' && args[index + 1] ? [args[index + 1]] : []);
-const mediaRecords = media.map((asset) => {
+// Repository images ship with the app and have no objects in the storage manifest.
+const mediaRecords = media.filter((asset) => asset.locator.provider !== 'repository').map((asset) => {
   if (!asset.id || !asset.reviewStatus) throw new Error('Media records require stable IDs and review status.');
   return { id: asset.id, reviewStatus: asset.reviewStatus };
 });
