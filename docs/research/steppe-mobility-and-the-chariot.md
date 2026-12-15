@@ -20,7 +20,7 @@
 
 The Egyptian account is a separate window onto royal travel. No known itinerary links this village to that king.
 
-Reply **all yes** or give a **yes / change / no** for each number.
+Direction approved. [Open the unpublished prototype](https://chronos-learning-git-lesson-lessonste-3b2552-dev-vibes-projects.vercel.app/audit?on&next=%2Flearn%2Flesson.steppe.chariots-and-mobility) · [Review record](#learner-prototype-review).
 
 [Source ledger](#source-ledger) · [Research packet](#recent-challenge-audit-stages-3a3b) · Decision status: approved for authoring.
 
@@ -35,18 +35,18 @@ Reply **all yes** or give a **yes / change / no** for each number.
 Production record version: 2
 
 - Journey/chapter/position: World History, chapter 02, canonical 20, gap between [Exchange and Babylon](../../content/journeys/world-history.ts) at chapter position 10.
-- Required or optional: required when published. No learner entry or completion during research.
+- Required or optional: required when published. Visible as a draft in preview. No learner release.
 - Accountable reviewer: Carlin Aylsworth
 - Validation tier: high-risk (contested chronology, burial interpretation, archaeological identity and reconstruction)
 
 ## Node proposal
 
-Provisional through Stage 3B.
+Approved direction, refined for the [draft lesson](https://chronos-learning-git-lesson-lessonste-3b2552-dev-vibes-projects.vercel.app/audit?on&next=%2Flearn%2Flesson.steppe.chariots-and-mobility).
 
-- Essential question: What did it take for a ruler to travel by chariot?
-- Durable understanding to test: A ruler could ride in a chariot because other people knew how to raise horses, make vehicles and get a team to move together.
-- Supporting understandings to test: Herders also lived in substantial settlements. A working team represented years of care and specialist knowledge. Burial traces preserve only parts of this story. New combinations of animal care and craft mattered beyond the steppe.
-- Evidence encounter: Could a reader spot a missing vehicle in a grave plan? Seek a second, independent record of a person travelling by chariot.
+- Essential question: Who made it possible for a king to ride in a chariot?
+- Durable understanding: A ruler could ride in a chariot because other people knew how to raise horses, make vehicles and get a team to move together.
+- Supporting understandings: Herders also lived in substantial settlements. A working team required care and specialist knowledge. Burial traces preserve only parts of this story. New combinations of animal care and craft mattered beyond the steppe.
+- Evidence encounter: Let the reader mentally fit wheels to two pits. Compare with a sailor’s own account of accompanying the king in Egypt.
 - Prerequisites: Animals, Herding, and Mobility. Recall wheels and specialist work. No inherited mastery assumed from an optional journey.
 - Common misconceptions: Herders never lived in permanent houses. All early horse bones mean riding. The oldest surviving example identifies a sole inventor. One invention explains conquest.
 - Scope: c. 2100–1500 BCE, southern Urals grasslands and one independently documented royal comparison. The question concerns the people and work behind mobility.
@@ -122,7 +122,7 @@ Searched English and Russian terms for Kamennyi/Kamennyj Ambar wells, livestock 
 - **Possible effect on the question.** The evidence moves the emphasis from naming an inventor to the combination of animal care and craft behind royal travel. The older wagon still had a job. Fast passenger travel mattered alongside heavy freight. Treat the people needed to make that possible as an inference, not a list of known palace employees.
 - **Main-lesson priorities if approved.** Keep the two banks and the sailor. If the ancestry comparison crowds out the household, compress it to one observation. Preserve the distinction between settlement finds and burial choices.
 - **Depth candidates.** An Investigation could compare the two dating models and Anatolian seals. A Story Arc could follow horse keeping before widespread transport or later court institutions.
-- **Decision requested.** Carlin to consider the five beats above. No pre-drafting dependency beyond direction approval. No final media, claims, assessment or learner draft selected.
+- **Decision requested at Stage 3B.** Direction only. No other pre-drafting dependency.
 - **Packet shared:** 2026-12-15 in the Chronos next-lesson thread, [draft PR #109](https://github.com/dev-vibe/chronos-learning/pull/109).
 - **Product-owner response:** Carlin, 2026-12-15, “yes!” in the Chronos next-lesson thread in answer to the five-beat decision card [at 9a85686](https://github.com/dev-vibe/chronos-learning/blob/9a856867fb3490a7ec136c93960fd16469fd3909/docs/research/steppe-mobility-and-the-chariot.md). All five accepted.
 - **Follow-up research and disposition:** Verify visual originals before using them. If a plan cannot be verified, retain the verbal puzzle.
@@ -136,7 +136,6 @@ Review below is an author check. Carlin’s historical review is pending. See so
 | claim.steppe.homes — About four thousand years ago, Sintashta herders lived in close-set houses on the grasslands east of the southern Urals. Their cemetery lay across the river. | interpretation | high | banks pits | Local overlap, no assignment to one family. | Families beyond the excavated area | State in context | Author |
 | claim.steppe.cattle — Cattle bones far outnumber horse bones in the valley settlements. | observation | high | valley | Remains cannot count the living herd. | Animals kept elsewhere | State in context | Author |
 | claim.steppe.well — In House 2 at Kamennyi Ambar, excavators found a ring of eight posts with wood woven between them low in well 2/1. | observation | high | house | Upper lining lost. | Maker unnamed | State in context | Author |
-| claim.steppe.slag — Excavators recovered slag at Kamennyi Ambar, including a piece in the fill of well 2/1. | observation | high | house survey valley | Metalworking waste could have moved. | Scale and workshop location | State in context | Author |
 | claim.steppe.grave — Two parallel pits, horse remains and bridle parts were recorded in grave 8 at Kamennyi Ambar-5. | observation | high | pits | The associated date is for a person. | Who laid them there | State in context | Author |
 | claim.steppe.wheels — The pits probably held chariot wheels. A complete vehicle may never have been deposited. | interpretation | moderate | pits critique | Parts could stand for a whole. | Funeral intentions | Qualify | Author |
 | claim.steppe.spokes — At the separate Sintashta cemetery, grave 12 preserved traces of wheels with spokes. | observation | high | pits | Separate site, described through published report. | Exact vehicle design | State in context | Author |
@@ -156,9 +155,6 @@ Review below is an author check. Carlin’s historical review is pending. See so
 | claim.steppe.homes | source.steppe.pits | pp. 361–362, regional introduction and settlement chronology | Codex, 2026-12-15, close-reviewed |
 | claim.steppe.cattle | source.steppe.valley | Passage “Основой экономики” on cattle and horse remains, “Скотоводство дополнялось” on wood and metalwork | Codex, 2026-12-15, close-reviewed |
 | claim.steppe.well | source.steppe.house | pp. 104–106, House 2, well 2/1 woven wood and slag, adjacent well 2/1a lined with boards | Codex, 2026-12-15, close-reviewed |
-| claim.steppe.slag | source.steppe.house | pp. 104–106, House 2, well 2/1 woven wood and slag, adjacent well 2/1a lined with boards | Codex, 2026-12-15, close-reviewed |
-| claim.steppe.slag | source.steppe.survey | Fig. 2.8, discussion of CS-KA-2 slag and ceramics | Codex, 2026-12-15, close-reviewed |
-| claim.steppe.slag | source.steppe.valley | Passage “Основой экономики” on cattle and horse remains, “Скотоводство дополнялось” on wood and metalwork | Codex, 2026-12-15, close-reviewed |
 | claim.steppe.grave | source.steppe.pits | Fig. 3 and table 1, KA-5 mound 2 grave 8, wheel pits, horse remains, bridle and OxA-12531 | Codex, 2026-12-15, close-reviewed |
 | claim.steppe.wheels | source.steppe.pits | Fig. 3 and table 1, KA-5 mound 2 grave 8, wheel pits, horse remains, bridle and OxA-12531 | Codex, 2026-12-15, close-reviewed |
 | claim.steppe.wheels | source.steppe.critique | pp. 31–32, notes 215–227, selective deposition and relative dates | Codex, 2026-12-15, close-reviewed |
@@ -181,7 +177,7 @@ Review below is an author check. Carlin’s historical review is pending. See so
 | Candidate idea | Priority | Why | Destination |
 | --- | --- | --- | --- |
 | Woven well and cattle | Essential | Ground the workers in one distinctive home | Opening |
-| Slag | Supporting | Connect to metalwork without claiming a foundry | One find |
+| Slag | Enrichment | A trace of metalwork, repeatedly distracted readers from the well. No basis for linking a workshop to this ride. | Research only, keep woodwork as the craft example |
 | Pits and separate spoke impressions | Essential | Make the absent object imaginable | Grave |
 | Transport jobs and people | Essential | Explain what changed | Comparison and ending |
 | Horse maternal lines | Supporting | Trace animals independently of vehicles | One contrast |
@@ -214,7 +210,7 @@ How we know, in one line: The horse remains and bridle parts help explain two em
 
 | Order | Section ID | Learner-facing heading | Point | Authoring purpose | Claim suffixes | Module | Media/action | Transition |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | section.steppe.homes | Life on the steppe | Herders lived in closely packed houses and worked wood as well as tending cattle. | Begin with the surprise of a well inside a home. | homes cattle well slag | Prose | Home and well | Across the river |
+| 1 | section.steppe.homes | Life on the steppe | Herders lived in closely packed houses and worked wood as well as tending cattle. | Begin with the surprise of a well inside a home. | homes cattle well | Prose | Home and well | Across the river |
 | 2 | section.steppe.grave | Two pits in a grave | Two slots beside horse gear probably held the wheels of a chariot. | Let readers place the wheels mentally and distinguish the second site. | homes grave wheels spokes | Prose | Picture wheel positions | What made this vehicle different? |
 | 3 | section.steppe.travel | Wagons and chariots | A light cart and horses pulling together let people travel faster than on an ox wagon. | Compare the work of the herder and the wheel maker. | transport spokes work origins | Prose | Compare two jobs | Where did the horses go? |
 | 4 | section.steppe.horses | Horses in Anatolia | Horse DNA helps us see that people brought horses from far away into local herds. | Use family lines to see animals moving between regions. | herds mares arrivals | Prose | Count lines | A different record of travel |
@@ -227,20 +223,20 @@ How we know, in one line: The horse remains and bridle parts help explain two em
 
 | ID suffix | Label | Kind | Definition | Gloss | Featured | Primary section | Claims | Marked |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-steppe | steppe | place | A wide stretch of grassland. The herders in this story lived east of the Ural Mountains. | Wide grassland where herders grazed cattle | true | homes | homes | homes
+steppe | steppe | place | A wide stretch of grassland. The herders in this story lived east of the Ural Mountains. | Grassland where cattle fed | true | homes | homes | homes
 settlement | Kamennyi Ambar | place | The modern name of a settlement in Russia. Archaeologists found wells inside houses here. | Herders’ homes beside a river | true | homes | homes well | homes
-sintashta | Sintashta | people | A name archaeologists use for communities that lived near the southern Ural Mountains about 4,000 years ago. | Herding communities near the southern Urals | true | homes | homes | homes
-chariot | chariot | thing | A two-wheeled cart for carrying people quickly. | Light cart pulled by horses | true | grave | transport | grave
-spokes | spokes | thing | Bars that join the center of a wheel to the rim, leaving gaps between them. |  | false | grave | spokes transport | grave
-anatolia | Anatolia | place | The part of Asia that makes up most of modern Turkey. People brought horses here around 2000 BCE. | Region where new horses joined local herds | true | horses | arrivals | horses
-dna | DNA | word | Instructions passed from parents to their young. Scientists can sometimes read DNA in old bones to find out how animals were related. |  | false | horses | mares | horses
+sintashta | Sintashta | people | A name archaeologists use for communities that lived near the southern Ural Mountains about 4,000 years ago. | Name for the herders and their neighbors | true | homes | homes | homes
+chariot | chariot | thing | A two-wheeled cart for carrying people quickly. | A light cart for fast travel | true | grave | transport | grave
+spokes | spokes | thing | Bars that run from the center of a wheel to its outer edge. |  | false | grave | spokes transport | grave
+anatolia | Anatolia | place | The part of Asia that makes up most of modern Turkey. People brought horses here around 2000 BCE. | Horses arrived here from far away | true | horses | arrivals | horses
+dna | DNA | word | Instructions passed from parents to their young. Comparing DNA can help scientists spot relatives. |  | false | horses | mares | horses
 ahmose | Ahmose | person | The sailor Ahmose described following King Ahmose on foot. The account survives in the sailor’s tomb. | Name shared by an Egyptian king and sailor | true | egypt | walk | egypt
 
 ## Media decisions
 
 | Intention ID | Section ID | Teaching question | Form | Evidence/claim basis | Depiction label | Accessible equivalent | Stage 14A treatment | Commitment | Final review |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| steppe-homes | section.steppe.homes | What did home look like? | reconstruction | homes cattle well slag | Reconstruction with observed features distinguished | Opening scene. Herders bring cattle past close-set houses by the river. Keep dress and buildings distant. A close view of the well could show wood woven between posts. | Prose and development annotation | Required hero, optional well detail | Pending |
+| steppe-homes | section.steppe.homes | What did home look like? | reconstruction | homes cattle well | Reconstruction with observed features distinguished | Opening scene. Herders bring cattle past close-set houses by the river. Keep dress and buildings distant. A close view of the well could show wood woven between posts. | Prose and development annotation | Required hero, optional well detail | Pending |
 | steppe-grave | section.steppe.grave | Where might wheels fit? | diagram | homes grave wheels spokes | Reconstruction with observed features distinguished | Let readers spot two parallel pits, then compare with two possible wheel positions. Mark the second view as a reconstruction. Verify the original plan before drawing. | Prose and development annotation | Conditional on original figure verification, otherwise verbal | Pending |
 | steppe-travel | section.steppe.travel | What changed? | reconstruction | transport spokes work origins | Illustrative reconstruction | Compare the broad wooden wheels of a loaded ox wagon with a light horse cart and the gaps between its spokes. Keep people in view for scale. | Prose and development annotation | Required comparison | Pending |
 | steppe-horses | section.steppe.horses | What did scientists count? | diagram | herds mares arrivals | Sample comparison | Compare two maternal lines in the earlier sample with fourteen in the later sample. Count family lines, not individual horses. | Prose and development annotation | Recommended, compare counts without inferring herd sizes | Pending |
@@ -261,7 +257,7 @@ Sources and visual brief: pits, critique and spread. Reuse the comparison's hors
 
 | Prompt ID | Authored wording | Target | Plant first | Wrong-choice misconception | Review |
 | --- | --- | --- | --- | --- | --- |
-| prompt.steppe.royal-ride | [Choice](../../content/lessons/steppe-mobility-and-the-chariot.ts) | Fast travel required both animal care and light wheels | Compare motive animals, cargo, spokes and coordinated movement | Swap oxen for horses or keep the solid disks | [Read](#kid-read-stage-14c) |
+| prompt.steppe.royal-ride | [Choice](../../content/lessons/steppe-mobility-and-the-chariot.ts) | Fast travel required both animal care and light wheels | Compare motive animals, cargo, spokes and coordinated movement | Swap oxen for horses, keep solid disks or choose the entire old freight combination. Four options cover the full comparison without a tell | [Read](#kid-read-stage-14c) |
 | prompt.steppe.one-picture | [Written](../../content/lessons/steppe-mobility-and-the-chariot.ts) | Big question about whose work deserves attention | Show why a light cart needs a team and why wheels matter to the horses | Either choice can earn credit with a reason | [Read](#kid-read-stage-14c) |
 
 Skip the opening guess. The verbal puzzle works best just before the wheels appear. Leave the reading uninterrupted.
@@ -278,3 +274,80 @@ Prototype lesson ID: lesson.steppe.chariots-and-mobility
 Research-note identity/version: Steppe v2  
 Preview route: /learn/lesson.steppe.chariots-and-mobility  
 Validation tier: high-risk  
+Deterministic prototype gate: pass  
+Prototype commit: [first shell version c75a307](https://github.com/dev-vibe/chronos-learning/commit/c75a3072bef07c6943ef7a02b73956774c147808). The review edits are in this note’s own revision alongside the [current learner module and questions](../../content/lessons/steppe-mobility-and-the-chariot.ts).  
+Verification: content, question checker, prototype gate, Chronos type check and Vite build passed. The first suite run caught the missing order assertion, Node 25 localStorage failures and two timeouts. Updated the order assertion. With Node’s experimental web storage disabled, three workers and a 20 second test limit, all 340 tests passed. Vite warns about the existing large bundle.
+
+### Media intentions
+
+| Intention ID | Section ID | Annotation shown | Review state | Disposition |
+| --- | --- | --- | --- | --- |
+| steppe-homes | section.steppe.homes | Herder, close-set houses, woven well | planned | Hero, possible detail |
+| steppe-grave | section.steppe.grave | Test wheel positions against paired pits | planned | Verify fig. 3 or retain mental comparison |
+| steppe-travel | section.steppe.travel | Wagon and chariot side by side | planned | Also supply card subject |
+| steppe-horses | section.steppe.horses | Maternal lines before and after | planned | Label samples and geography |
+| steppe-egypt | section.steppe.egypt | None | text | Sailor paraphrased |
+| steppe-questions | section.steppe.questions | None | text | Standalone checks |
+
+### Targeted passes (Stage 14D)
+
+Independent AI editor, initial learner export with feedback, points and kid answer. A separate question specialist inspected the first blind version with feedback and voice examples after both tasks drew “sort of”.
+
+| Pass | Reader | Flags | Fixes made or reason kept |
+| --- | --- | --- | --- |
+| Names | editor | Extra geographic names and identical personal names | Put shared name in panel, use jobs thereafter. Keep the community and site for specificity. Use a relative location for the adjacent sample. |
+| Points and details | editor | Metal detour, incomplete contrast, chronological jump and attribution | After repeated flags, move the metal find to the ledger, compare freight with people, add elapsed time, attribute only what the sailor recounts. |
+| Plain words | editor | Ambiguous pairing and maternal inheritance | Say what the horses do together. Both parents contribute DNA, one part is traced through mothers. |
+| Questions | editor, questions | Definition echoed the answer, three options produced an answer tell, “story” ambiguous | Remove definition giveaway, compare all four animal/wheel combinations, name the reading passage. Museum decision needs a reason. |
+
+### Kid read (Stage 14C)
+
+Independent fresh AI readers saw only the blind export. Separate readers saw only its feedback version. No child or user testing claimed.
+
+First round's question restatements (word for word):
+
+1. “What would I ride to get somewhere fast? A chariot, obviously. Does ‘as a chariot did’ mean I have to think of something else? Maybe a horse.”
+2. “Pick who I’d draw working and use something the sailor said to explain why. I’d pick the horse people, but the sailor only said the king rode and he walked. I don’t remember him saying anything about herders or wheel makers, so I’m not sure what counts.”
+
+| Round | Restatements match intent, with “yes”? | Answers on target? | Section points match? | Retelling matches kid's answer? | Flags | Fixes made |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1, reader | Sort of twice | B and herders teaching coordinated pulling | Yes, including tentative wheel placement and a regional shift in horse ancestry | Yes, weight, trained team and two Ahmoses | Scope of both questions, terminology, DNA digression, cemetery scene, uncertain dates | Explicit animals and wheels, named section for the reason, plain definitions, familiar bicycle, relative dates, family tree and transition to Egypt |
+| 2, second | Yes on animals and wheels. Sort of on whether the museum required ranking the jobs | B, herders starting horses together | All main points | Yes, recalled holes, bike comparison, coordination and both men | Wooden disk wording, ranking vs choice, metal detour, ambiguous pronouns, DNA family count felt slow | Use solid wood, name both tasks and accept either. Drop slag from the story, keep the woven well, tighten cemetery question, show how related horses share DNA, anchor Egypt to the change |
+| 3, blindfinal | Yes to both. Pick the pull animal and wheel type for speed. Choose one task to show and explain how it helped the king travel. | B with lower weight. Horse training because otherwise one animal might stay put. | Yes. Homes beside the river, missing cart, two transport jobs, incoming horses, workers omitted, apply | Yes. Recalled gaps, coordination and the two men who shared a name | DNA counting remained the least engaging moment. Location, new names, BCE order, spoked vs solid wood and a possible direct route | Kept the official title and familiar age in years. Anchored posts inside well, explained bridle link, no gaps in wagon wheel, no claim of village of origin. Shortened ancestry explanation with a family-name analogy and clarified that the sailor accompanied his king. |
+
+Reader’s picture of life here: all three pictured a worker weaving wood around posts like a giant basket. The last placed close houses and cattle on one side of the river and graves opposite. The imagined posture and clothing were correctly identified as guesses. No costume inferred from these reads.
+
+Feedback readers: feedback, secondfeedback, retryfinal. The first two wrong choices consistently pointed to the right feature. Revised the added freight option to send readers to both changes and the writing hint to the named section. The final feedback reader found all three retries specific without disclosure. After the third read, changed the hint from pulling wheels to pulling a cart, clarified the DNA comparison and tightened transitions. Both tasks and all answer choices stayed the same. No fourth blind read. The draft still relies on the planned picture to ease the numerical comparison. The shared panel and body explain steppe, names and spokes. Keep the chronological convention for consistency with other lessons and use relative dates in the story. The opening summary explains mobility as getting around. Two wheels, their spacing and the first site's lack of surviving wood are a mental exercise, not a scored guess.  
+`lesson:check-questions`: no flags.
+
+### Author quality check (Stage 14B)
+
+Checked by Codex, 2026-12-15. Local Chrome inspected the Learn shell at 390 × 844 and 1440 × 900 in both themes. The sandbox could start Vite but could not make a loopback connection from the test runner. Used Playwright routing to load local Vite output directly, with an additional development-flag build for the annotations. Legacy external CSS and script requests were blocked. This is local preview evidence, not a hosted parent review.
+
+| Question area | Result | Evidence from prototype | Disposition |
+| --- | --- | --- | --- |
+| Mental model | Pass | Wheel weight and horses pulling together recur in independent retellings | Keep both in the check |
+| Section points | Pass | Each heading led to its main idea, including the change of evidence from marks to DNA | Keep five plus questions |
+| Cumulative learning | Pass | Pasture, freight and wooden wheels support a new application | Return to a ruler's resources in Babylon |
+| Momentum | Pass | From the well across the river, through the wheel slots and on to the king | Keep the horse comparison short |
+| Cognitive load | Pass | Brief paragraphs at phone size, familiar objects, relative time and term boxes | Keep canonical names and title. No dates or pronunciation tested |
+| Headings | Pass | Literally name people, places, objects or action | Keep |
+| Prompt fit | Pass | Both jobs have evidence. Correct combination requires both features. Retry feedback checked in Chrome | See blind read |
+| Evidence reasoning | Pass | Alternative of wheels alone at first site, separated from spoke traces elsewhere | Verify plate before drawing |
+| Proportionality | Pass | No sole inventor, fixed transfer route or victory attributed to a vehicle | Keep comparison |
+| First encounter | Pass | Ring of posts and basket weave in a house, cattle outside, river crossing | Show task, no inferred uniform |
+| Visual value | Pass for prototype | Four development annotations and text equivalents, no assumed image needed to answer | Production images pending |
+| Meaning | Pass | Whose work should museum visitors see? A choice about credit follows the omission of both jobs | Keep one reason |
+| Story | Pass | Woven well, cart settling into pits, namesakes travelling differently | Keep shared name, distinguish by role |
+| Next action | Pass | Two checks and explicit finish control. Local anonymous mode asks for sign-in. Normal access rejects the draft | No live submission |
+| Research integrity | Pass for prototype | Locators linked to claims, retained wider research on metal, sample sizes interpreted as maternal groups | Human review pending |
+| Rights, media and accessibility | Pass for prototype | Text only, named term buttons, keyboard activation and Escape focus return, reduced motion, no horizontal overflow, both theme layouts inspected | No final image, contrast certification or reuse approval claimed |
+| Technical integrity | Pass for prototype | Registry and order assertion include the draft between Exchange and Babylon. Fresh local sessions exercised all three retries, correct response and text save | Published fingerprints unchanged. No DB change or award |
+
+### Product/editorial review
+
+Reviewer/date: Carlin, pending  
+State: pending  
+Material decisions: approve or revise learner text and checks, proposed hero, verified diagram if available, comparison, family-line visual and chariot card. Approval authorizes final media and publication subject to the hosted owner check.  
+Blocking findings: no technical blocker to prototype review. No published assets authorized yet.  
+Explicit safe deferrals: well detail optional. Keep the verbal puzzle if original geometry cannot be verified.
