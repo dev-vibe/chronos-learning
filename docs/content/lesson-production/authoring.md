@@ -49,7 +49,7 @@ These align with the Digital Inquiry Group’s [historical thinking framework](h
 
 Do not pour the research file into the lesson. Triage every candidate idea:
 
-- **Essential:** necessary to answer the essential question or understand the next lesson.
+- **Essential:** necessary to answer the essential question, picture the community on a [first encounter](research.md#first-encounters), or understand the next lesson.
 - **Supporting:** makes an essential idea intelligible, concrete, or memorable.
 - **Enrichment:** worthwhile but optional; possible knowledge block, later journey, card fact, or Deep Dive.
 - **Deferred:** belongs in another lesson or journey.
@@ -75,6 +75,12 @@ Refine the node proposal in place; preserve the original decision card and respo
 Prefer “Explain how clay tablets helped temple officials keep track of grain, workers and animals” over “Know about proto-cuneiform.”
 
 The U.S. Institute of Education Sciences recommends building world and word knowledge and giving grades 4–9 learners repeated chances to ask and answer questions while making sense of text. Apply that here by giving necessary context before demanding inference, defining essential vocabulary in use, and making the understanding check depend on the lesson’s evidence rather than trivia. See the [grades 4–9 practice guide](https://ies.ed.gov/ncee/wwc/PracticeGuide/29).
+
+### Bringing a community into the story
+
+For a first encounter, write one sentence describing what a reader should be able to picture. Anchor it in an action, an object or a setting. Give the people around a famous individual some agency. For example, follow a jar from a potter’s yard into a ceremony. Show what the worker actually did and what it meant to the people who used it. Rejoin the main question while the connection is visible.
+
+Mark the moment in the storyboard. It can run through several paragraphs or live in a single photograph and caption. Put enough in the normal reading path to work without opening hotspots, a card or an optional journey. Avoid a recurring list of facts about clothes, diet and religion. No extra quiz is required.
 
 ### Cumulative learning in every blueprint
 
@@ -172,7 +178,7 @@ A vivid section can still leave the learner unsure what it was for. Before draft
 2. **Describe** what can be seen or what happened, concretely.
 3. **State the point** plainly and positively, close to the point sentence. Do not leave it for the reader to infer from a clever line, and do not state it as a correction (“The stele is a message, not a battle report”).
 4. **Make each paragraph's link to the point visible.** Usually the content does this on its own. When a reader could wonder why a paragraph is there, make the connection explicit, in whatever way reads naturally. Do not open paragraphs the same way. A sentence that announces a link (“The stone’s later life makes the point sharper”) delivers it in the next sentence, or goes.
-5. **Keep details that serve the point.** A date, find spot, size or discovery fact stays in the text only if it carries the point. Otherwise it belongs in the image caption, a term definition (Stage 9) or the Knowledge Card, or nowhere. Test every detail, person and place: could a kid say why it is there? Interesting details that do not serve the point lower what learners remember (the “seductive details” effect), however vivid. A case that is there to compare with another (Urkesh against Leilan) says so where it begins.
+5. **Keep details that serve the point.** A date, find spot, size or discovery fact stays in the text only if it carries the point. Otherwise it belongs in the image caption, a term definition (Stage 9) or the Knowledge Card, or nowhere. On a first visit, helping the reader picture how people lived counts as a point in its own right. Test every detail, person and place: could a kid say why it is there? Interesting details that do not serve the point lower what learners remember (the “seductive details” effect), however vivid. A case that is there to compare with another (Urkesh against Leilan) says so where it begins.
 
 **The opening section is a hook and one question.** Open on the moment, then ask the lesson's question in one plain sentence. Where it helps, make that question a `guess` module (Stage 9): the learner writes a guess before the rest of the lesson appears, and sees it again where the ending answers it. Do not ask for a guess in the prose (“Make a guess before you read on.”); learners skip it, and a guess helps only when they commit to one. Keep it to two or three new names; dates, definitions and the places on the map come in the section that needs them. A short preview helps only when the reader can hold it.
 
@@ -193,7 +199,7 @@ These are review signals, not mechanical publication gates:
 - usually one or two modules per section;
 - short paragraphs, with the key relationship stated before qualifications pile up;
 - roughly five to nine indispensable new terms, not a glossary dump, and about six names to keep track of (see **Name budget**);
-- enough total reading for a focused lesson rather than a chapter-length article;
+- enough total reading for a focused lesson rather than a chapter-length article. A first encounter may run longer when a scene earns the time. Check the pace on a phone and cut repetition first. There is no target percentage or word quota;
 - visual or interaction changes that follow conceptual changes, not arbitrary alternating stripes;
 - one to three required prompts, usually two.
 
@@ -329,6 +335,8 @@ If the lesson genuinely needs a timeline, comparison table, audio source, diagra
 Native application text carries titles, explanations, labels, and captions. Do not bake educational prose into artwork.
 
 ## Stage 10 — Make the media plan
+
+On a first encounter, plan both the wider setting and a detail someone can inspect up close. A single strong image may do both jobs. Try a period portrayal of clothing, a workshop find or a household object. Let a reader notice something specific and explain what it tells them. Check that the detail survives at reading size and that the text gives equivalent access. If the view is reconstructed, distinguish what survives from what the artist supplied. If a useful view cannot be supported or cleared, use grounded prose and record why.
 
 For each proposed asset, complete:
 

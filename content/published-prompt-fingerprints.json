@@ -249,7 +249,17 @@
     },
     "prompt.shang.keep-a-line": {
       "lessonId": "lesson.china.shang-bronze-and-writing",
-      "fingerprint": "93e493818f2f879a182b394fd56ad79eb2518e0590ac3e774f6009053fdc3405"
+      "fingerprint": "93e493818f2f879a182b394fd56ad79eb2518e0590ac3e774f6009053fdc3405",
+      "retired": true
+    },
+    "prompt.shang.museum-sign": {
+      "lessonId": "lesson.china.shang-bronze-and-writing",
+      "fingerprint": "d8b396e79334d50a13c84bf3f46e4b12668679986d4730739254c172e167d3ea",
+      "retired": true
+    },
+    "prompt.shang.museum-visitor": {
+      "lessonId": "lesson.china.shang-bronze-and-writing",
+      "fingerprint": "3368def3cf1dbe677ad9ac741a364b2440aeead88d8df29d6aec62ea9fd1fecc"
     },
     "prompt.uruk.administration-evidence": {
       "lessonId": "lesson.uruk.first-city",

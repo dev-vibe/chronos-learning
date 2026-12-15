@@ -7,6 +7,26 @@ const reviewed = { accessedOn: '2026-12-12', reviewStatus: 'reviewed' } as const
 
 export const shangMediaSources: Source[] = [
   {
+    id: 'source.shang.jade-study', title: 'Jade from Fu Hao’s Tomb', publisher: 'University of Washington · A Visual Sourcebook of Chinese Civilization',
+    url: 'https://depts.washington.edu/chinaciv/archae/tfuhjade.htm', accessedOn: '2026-12-15', reviewStatus: 'reviewed',
+    licenseOrUse: 'Identification, height and description of the seated figure only. No image reproduced from this page.',
+  },
+  {
+    id: 'source.shang.jade-photo', title: 'Shang Jade Figure cropped', publisher: 'Gary Todd / Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Shang_Jade_Figure_cropped.jpg', accessedOn: '2026-12-15', reviewStatus: 'reviewed',
+    licenseOrUse: 'Gary Todd, 2011. CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/ · existing crop resized and compressed.',
+  },
+  {
+    id: 'source.shang.pin-record', title: 'Hairpin (ji) with trapezoidal and bird finial, S2012.9.400',
+    publisher: 'Smithsonian National Museum of Asian Art', url: 'https://asia-archive.si.edu/object/S2012.9.400/',
+    accessedOn: '2026-12-15', reviewStatus: 'reviewed', licenseOrUse: 'Comparative example only. No Smithsonian image reproduced.',
+  },
+  {
+    id: 'source.shang.pin-photo', title: 'Shang dynasty bone hairpins', publisher: 'Thomas Quine / Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Shang_dynasty_bone_hairpins.jpg', accessedOn: '2026-12-15', reviewStatus: 'reviewed',
+    licenseOrUse: 'Thomas Quine, 2017, Royal Ontario Museum. CC BY 2.0, https://creativecommons.org/licenses/by/2.0/ · resized and compressed.',
+  },
+  {
     id: 'source.shang.neighborhood', title: 'Life in the City: An Anyang Neighborhood',
     publisher: 'Smithsonian National Museum of Asian Art',
     url: 'https://asia.si.edu/explore-art-culture/interactives/life-in-the-city-an-anyang-neighborhood/',
@@ -50,6 +70,9 @@ const mapSources = ['source.shang.terrain', 'source.shang.yin-location', 'source
 const owlSources = ['source.shang.owl-photo', 'source.shang.nmc', 'source.shang.henan'];
 const figureSources = ['source.shang.figure-photo', 'source.shang.li'];
 const shellSources = ['source.shang.shell-photo', 'source.shang.ban'];
+const jadeSources = ['source.shang.jade-photo', 'source.shang.jade-study'];
+const hairpinSources = ['source.shang.pin-photo', 'source.shang.pin-record', 'source.shang.bone-work'];
+const encounterRecord = 'docs/research/shang-life-in-anyang.md#image-lifecycle';
 const owlLabel = 'Surviving bronze wine jar · modern museum photograph';
 
 export const shangMedia: MediaAsset[] = [
@@ -68,6 +91,18 @@ export const shangMedia: MediaAsset[] = [
     depictionMode: 'evidence', depictionLabel: owlLabel, sourceIds: owlSources,
     rightsLabel: 'Windmemories · CC BY-SA 4.0 · resized and compressed',
     visualBriefRef: lifecycle, reviewStatus: 'approved',
+  },
+  {
+    id: 'media.shang.jade', locator: { provider: 'repository', path: '/images/optimized/shang/jade.optimized.jpg', width: 960, height: 1120 },
+    alt: 'A small seated person carved in dark green and brown jade. The hands rest on the knees. Curving designs run along the sleeves and the lower edge of the robe.',
+    depictionMode: 'evidence', depictionLabel: 'Jade figure from Fu Hao’s tomb · museum photograph', sourceIds: jadeSources,
+    rightsLabel: 'Gary Todd · CC0 1.0 · resized and compressed', visualBriefRef: encounterRecord, reviewStatus: 'approved',
+  },
+  {
+    id: 'media.shang.hairpin', locator: { provider: 'repository', path: '/images/optimized/shang/hairpin.optimized.webp', width: 960, height: 1440 },
+    alt: 'Five upright bone pins above two larger carvings. The pin at the far right of the top row has a little bird facing left, with its tail sticking up.',
+    depictionMode: 'evidence', depictionLabel: 'Shang bone hairpins · Royal Ontario Museum', sourceIds: hairpinSources,
+    rightsLabel: 'Thomas Quine · CC BY 2.0 · resized and compressed', visualBriefRef: encounterRecord, reviewStatus: 'approved',
   },
   {
     id: 'media.shang.locator', locator: mediaLocator('media.shang.locator'),
@@ -94,16 +129,16 @@ export const shangMedia: MediaAsset[] = [
 
 export const shangLocator: LessonModule = {
   id: 'module.shang.locator', type: 'historical-map', mediaId: 'media.shang.locator',
-  eyebrow: 'Place & landscape', title: 'Anyang and Sanxingdui',
-  body: 'The box in the small map shows which part of Asia you’re looking at. The two dots mark places where people made bronze jars for ceremonies.',
+  eyebrow: 'Making bronze jars in two cities', title: 'Anyang and Sanxingdui',
+  body: 'Find Anyang, where Fu Hao’s owls were buried. Follow the map southwest to Sanxingdui to find another bronze jar with a surprising shape.',
   periodLabel: 'Late Shang · around 1200 BCE', focusPlace: 'Anyang and Sanxingdui',
   modernContext: 'Both cities are in East Asia, in what is now China. Anyang is in the north. Sanxingdui lies far to its southwest, inland from the Pacific Ocean.',
   accessibleSummary: 'The inset locates the eastern coast of Asia. From Anyang on the plain in northern China, travel south and west to reach Sanxingdui in the Sichuan Basin.',
   compactLabel: 'Modern coastline · no kingdom borders shown',
   coordinateNote: 'The points use the locations of the palace area at Yin Xu and the Sanxingdui site in UNESCO records.',
   uncertaintyNote: 'The box shows the area enlarged on the map. We don’t know exactly where Shang rule ended.',
-  depictionStatus: 'illustrative-reconstruction', claimIds: ['claim.shang.period', 'claim.shang.figure', 'claim.shang.regions'],
-  sourceIds: [...mapSources, 'source.shang.yinxu', 'source.shang.li'],
+  depictionStatus: 'illustrative-reconstruction', claimIds: ['claim.shang.period', 'claim.shang.figure', 'claim.shang.regions', 'claim.shang.owls'],
+  sourceIds: [...mapSources, 'source.shang.yinxu', 'source.shang.li', 'source.shang.henan'],
 };
 
 export const shangOwl: LessonModule = {
@@ -114,18 +149,33 @@ export const shangOwl: LessonModule = {
   claimIds: ['claim.shang.owls', 'claim.shang.identification'], sourceIds: owlSources,
 };
 
+export const shangJade: LessonModule = {
+  id: 'module.shang.jade-photo', type: 'evidence', mediaId: 'media.shang.jade', layout: 'side-by-side',
+  title: 'A robe carved in stone', artifactLabel: 'Seated figure from Fu Hao’s tomb',
+  body: 'Someone carved this figure out of a stone called jade. Can you follow the pattern down the sleeve? The carver gave this person a long robe and a wide sash, a band worn like a belt. The whole figure is less than three inches tall.',
+  scaleNote: 'A short braid hangs at the back of the neck, hidden from this angle. We don’t know who this person was.',
+  claimIds: ['claim.shang.clothing'], sourceIds: jadeSources,
+};
+
+export const shangHairpins: LessonModule = {
+  id: 'module.shang.hairpins', type: 'evidence', mediaId: 'media.shang.hairpin', layout: 'side-by-side',
+  title: 'A bird in your hair', artifactLabel: 'Shang bone hairpins · Royal Ontario Museum',
+  body: 'Which part of a pin would still show once you slipped it into your hair? Look along the tops of the five pins. On the far right, a tiny bird sticks up its tail.',
+  claimIds: ['claim.shang.pins'], sourceIds: hairpinSources,
+};
+
 export const shangFigure: LessonModule = {
   id: 'module.shang.figure-photo', type: 'evidence', mediaId: 'media.shang.figure', layout: 'side-by-side',
-  title: 'A jar above a kneeling figure', artifactLabel: 'Bronze figure and jar · Sanxingdui, Pit 3',
-  body: 'Start at the hands, held together in front of the body. Look up past the face to the flat support under the jar. Its wide rim is broken, but you can still see how it curves outwards.',
+  title: 'A jar above a kneeling figure', artifactLabel: 'Bronze figure and jar · Sanxingdui',
+  body: 'How does the figure hold up the jar? Look at the hands. They’re together in front of the body, well below the jar. The jar rests on a flat support on top of the head.',
   claimIds: ['claim.shang.figure', 'claim.shang.regions'], sourceIds: figureSources,
 };
 
 export const shangShell: LessonModule = {
   id: 'module.shang.shell-photo', type: 'evidence', mediaId: 'media.shang.shell', layout: 'side-by-side',
-  title: 'Writing on a turtle shell', artifactLabel: 'Inscribed shell · National Museum of China, Heji 4264r',
-  body: 'Look for the writing down each side and the thin cracks between the two rows. This shell records a different question from the one about wine. The king asked whether something bad would happen to a nobleman.',
-  scaleNote: 'The groups of short strokes just inside the writing are numbers. They kept track of repeated tests.',
+  title: 'Writing on a turtle shell', artifactLabel: 'Turtle shell · National Museum of China',
+  body: 'Look for the writing down each side and the thin cracks between the two rows. This shell records a different question from the one about wine. The king asked whether something bad would happen to a nobleman, a man of high rank.',
+  scaleNote: 'The small lines beside the writing are numbers. They helped people keep track of the cracks.',
   claimIds: ['claim.shang.shell', 'claim.shang.cracks', 'claim.shang.script'], sourceIds: shellSources,
 };
 
@@ -135,13 +185,13 @@ export const shangOwlCard: KnowledgeCard = {
   place: 'Anyang · northern China', mediaId: 'media.shang.owl', depictionLabel: owlLabel,
   significance: 'A wine jar shaped like an owl connects a royal family’s ceremonies with the work of ruling a kingdom.',
   revealTitle: 'The name inside the owl',
-  revealBody: 'You followed Fu Hao’s name from a bronze jar to the family that ruled the Shang kingdom. They offered wine to ancestors they believed could protect their people.',
+  revealBody: 'Inside this owl is the name of a woman who led both ceremonies and soldiers. On an oracle bone, her name appears in a question about going to war.',
   facts: [
     'Archaeologists found two bronze owls in one tomb in 1976.',
     'Both jars have Fu Hao’s name inside.',
     'A smaller owl decorates the tail of this one.',
-    'The tail helps the jar stand upright.',
+    'Even empty, this jar weighs nearly 37 pounds.',
   ],
   recallPrompt: 'Why would a Shang king offer wine to relatives who had died?',
-  lessonIds: [lessonId], unlockLessonId: lessonId, sourceIds: [...owlSources, 'source.shang.anyang', 'source.shang.jing'],
+  lessonIds: [lessonId], unlockLessonId: lessonId, sourceIds: [...owlSources, 'source.shang.anyang', 'source.shang.jing', 'source.shang.owl-measurements', 'source.shang.eno', 'source.shang.chaffin'],
 };

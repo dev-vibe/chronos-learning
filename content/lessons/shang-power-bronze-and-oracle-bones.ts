@@ -1,6 +1,6 @@
 import type { Claim, Lesson, Source, UnderstandingPrompt } from '../../src/domains/contracts';
 import type { AuthoredContentModule } from '../assemble';
-import { shangFigure, shangLocator, shangMedia, shangMediaSources, shangOwl, shangOwlCard, shangShell } from './shang-media';
+import { shangFigure, shangHairpins, shangJade, shangLocator, shangMedia, shangMediaSources, shangOwl, shangOwlCard, shangShell } from './shang-media';
 
 const lessonId = 'lesson.china.shang-bronze-and-writing';
 
@@ -12,6 +12,11 @@ function source(id: string, title: string, publisher: string, url: string): Sour
 }
 
 const sources: Source[] = [
+  {
+    id: 'source.shang.owl-measurements', title: '四海同春｜专家解读：翼伴灵蛇的青铜鸮尊',
+    publisher: 'National Museum of China', url: 'https://www.chnmuseum.cn/zx/gbxw/202501/t20250121_270932.shtml',
+    accessedOn: '2026-12-15', reviewStatus: 'reviewed', licenseOrUse: 'Object measurements and construction details only.',
+  },
   source('source.shang.henan', '妇好鸮尊 (Fu Hao’s owl-shaped wine vessel)', 'Henan Museum', 'https://www.chnmus.net/ch/collection/treasure/details.html?id=508163196212274341'),
   source('source.shang.nmc', '“妇好”青铜鸮尊 (Bronze owl vessel bearing Fu Hao’s name)', 'National Museum of China', 'https://www.chnmuseum.cn/zp/zpml/kgfjp/202107/t20210728_250872.shtml'),
   source('source.shang.yinxu', 'Yin Xu, World Heritage nomination 1114', 'China, via UNESCO World Heritage Centre', 'https://whc.unesco.org/uploads/nominations/1114.pdf'),
@@ -26,6 +31,16 @@ const sources: Source[] = [
   source('source.shang.dematte', 'The Origins of Chinese Writing', 'Paola Demattè, Oxford University Press', 'https://academic.oup.com/book/58672/chapter/485387630'),
   source('source.shang.chaffin', 'War and Sacrifice: The Tomb of Fu Hao', 'Cortney E. Chaffin, Smarthistory', 'https://smarthistory.org/tomb-of-fu-hao/'),
   source('source.shang.ban', '“王为般卜”刻辞龟甲 (The king divines for Ban)', 'National Museum of China', 'https://www.chnmuseum.cn/zp/zpml/kgfjp/202108/t20210802_250929.shtml'),
+  {
+    ...source('source.shang.kilns', 'The excavation of the pottery workshop site at Liujiazhuang Locus North of Yinxu in Anyang City, Henan',
+      'Anyang Archaeological Team, Institute of Archaeology, Chinese Academy of Social Sciences · Chinese Archaeology 14', 'https://doi.org/10.1515/char-2014-0012'),
+    accessedOn: '2026-12-15',
+  },
+  {
+    ...source('source.shang.bone-work', 'Consumption, exchange and production at the Great Settlement Shang: bone-working at Tiesanlu, Anyang',
+      'Roderick B. Campbell, Zhipeng Li, Yuling He and Yuan Jing · Antiquity 85', 'https://doi.org/10.1017/S0003598X00062050'),
+    accessedOn: '2026-12-15',
+  },
   ...shangMediaSources,
 ];
 
@@ -37,6 +52,8 @@ const period = claim('claim.shang.period', 'The Shang ruled in northern China c.
   ['source.shang.campbell', 'source.shang.yinxu', 'source.shang.liu', 'source.shang.anyang']);
 const owls = claim('claim.shang.owls', 'Two bronze owl vessels from the 1976 excavation have the name Fu Hao inside. The National Museum example has a lid behind its head and a smaller owl on its tail.', 'observation',
   ['source.shang.nmc', 'source.shang.henan']);
+const owlWeight = claim('claim.shang.owl-weight', 'The National Museum of China’s hollow owl wine vessel weighs 16.7 kg (about 37 lb) empty.', 'observation',
+  ['source.shang.owl-measurements']);
 const identification = claim('claim.shang.identification', 'The burial context and names on bronzes link the tomb to Fu Hao, a wife of King Wu Ding already known from divination records.', 'interpretation',
   ['source.shang.yinxu', 'source.shang.h3', 'source.shang.ping', 'source.shang.chaffin'], 'moderate');
 const bronze = claim('claim.shang.bronze', 'Skilled workers in large workshops made bronze vessels at Anyang using copper, tin and sometimes lead.', 'observation',
@@ -61,7 +78,14 @@ const figure = claim('claim.shang.figure', 'At Sanxingdui in southwest China, Pi
 const regions = claim('claim.shang.regions', 'Distinct centers of bronze working in ancient China made different forms of ceremonial objects.', 'interpretation',
   ['source.shang.li', 'source.shang.anyang', 'source.shang.campbell']);
 
-const claims = [period, owls, identification, bronze, offerings, authority, cracks, script, birth, shell, weather, service, decision, burial, figure, regions];
+const pots = claim('claim.shang.pots', 'A pottery workshop in southern Anyang near roads and canals had 24 excavated kilns. Its products included gray clay bowls, basins and steamers.', 'observation',
+  ['source.shang.neighborhood', 'source.shang.kilns', 'source.shang.jing']);
+const clothing = claim('claim.shang.clothing', 'A seven-centimeter jade figure from Fu Hao’s tomb wears a long robe and a wide sash. A short braid is described at the nape. The carving shows one portrayal.', 'observation',
+  ['source.shang.jade-study', 'source.shang.jade-photo']);
+const pins = claim('claim.shang.pins', 'Workers at Anyang made pins from animal bone. Surviving Shang hairpins include carved animal shapes and birds. The pictured set has no specific workshop attribution here.', 'observation',
+  ['source.shang.bone-work', 'source.shang.pin-record', 'source.shang.pin-photo']);
+
+const claims = [period, pots, clothing, pins, owls, owlWeight, identification, bronze, offerings, authority, cracks, script, birth, shell, weather, service, decision, burial, figure, regions];
 
 function support(...items: Claim[]) {
   return {
@@ -75,18 +99,18 @@ const ancestorsCheck: UnderstandingPrompt = {
   question: 'How did Shang kings believe their ancestors could help the kingdom during a war?',
   bestOptionId: 'option.shang.fortune',
   options: [
-    { id: 'option.shang.command', label: 'By leading the king’s soldiers into battle.', feedback: 'Look back at “Fu Hao led ceremonies and soldiers”. Compare what the king asked his wife to do with what he asked his ancestors to do.' },
-    { id: 'option.shang.fortune', label: 'By keeping the people of the kingdom safe from harm.', feedback: 'Yes. As you read in “Food and drink for ancestors”, the king believed his dead relatives could protect the people he ruled.' },
+    { id: 'option.shang.command', label: 'By leading the king’s soldiers into battle.', feedback: 'Look back at “Fu Hao led ceremonies and soldiers”. Who commanded soldiers in battle?' },
+    { id: 'option.shang.fortune', label: 'By keeping the people of the kingdom safe from harm.', feedback: 'Yes, the king believed his dead relatives could keep disaster away from his people.' },
     { id: 'option.shang.records', label: 'By studying the cracks and predicting what would happen.', feedback: 'Look back at “What the king predicted”. Who studied the shape of a crack?' },
   ],
-  hint: 'Read “Fu Hao led ceremonies and soldiers” again. What did the king ask his dead relatives for?',
+  hint: 'Look back at “Fu Hao led ceremonies and soldiers”. What did the king ask his dead relatives to do?',
   explanation: 'The king believed his ancestors could bring good luck or disaster. He asked for their help when his people faced danger.',
 };
 
 const recordQuestion: UnderstandingPrompt = {
-  id: 'prompt.shang.keep-a-line', lessonId, kind: 'concise-explanation', required: true, minimumResponseLength: 20,
-  question: 'A museum sign has room for one story about oracle bones. Would you pick the king’s warning about thunder or the scribe’s note about rain? Either works. Explain your choice in one or two sentences using the lesson.',
-  hint: 'Look back at “What the king predicted”. Try “I’d pick … because it shows visitors what the Shang wrote down about …”',
+  id: 'prompt.shang.museum-visitor', lessonId, kind: 'concise-explanation', required: true, minimumResponseLength: 20,
+  question: 'Which detail would you show a museum visitor, the king’s warning about thunder or the scribe’s note about rain? Choose one. In one or two sentences, explain what it shows about how the Shang used oracle bones.',
+  hint: 'Reread “What the king predicted”. Choose either the king’s prediction or the scribe’s later note. Try “I’d pick ___ because it shows visitors how ___.”',
   explanation: 'Either choice works. The warning preserves what the king thought might happen when people offered wine to an ancestor. The rain report preserves what people actually noticed that morning. Look for a reason tied to the record, not a verdict on whether the king was right.',
 };
 
@@ -96,10 +120,26 @@ const sections: Lesson['sections'] = [
     purpose: 'Connect a name found inside a vessel to the family that ruled the Shang kingdom.',
     modules: [
       {
-        id: 'module.shang.owls', type: 'prose', ...support(owls, identification, period, authority, offerings, bronze),
-        body: 'In northern China, archaeologists digging up an ancient grave found two jars shaped like owls. Both were made of a metal called [[bronze]]. The same name was written on the inside of both jars: [[Fu Hao]]. The archaeologists had seen that name before, carved into turtle shells found elsewhere.\n\nFu Hao was one of the wives of the king who ruled the Shang kingdom about 3,200 years ago. Her name appeared on so many objects in the grave, or tomb, that archaeologists think she was buried there.\n\nOne owl has a lid just behind its head and a tiny owl on its tail. Both jars were made to hold wine. At family ceremonies, the king offered wine from jars like these as a gift to relatives who had died.\n\nWhy would a king ask his dead relatives for help running a kingdom?',
+        id: 'module.shang.owls', type: 'prose', ...support(owls, owlWeight, identification, period, authority, offerings, bronze, script, cracks),
+        body: 'The owl in the photograph weighs nearly 37 pounds. That’s before you pour in the wine.\n\nIn 1976, archaeologists digging in northern China found this owl and its twin in a tomb, an ancient grave. Both were hollow jars made of a metal called [[bronze]]. Inside each jar was a name.\n\n[[Fu Hao]]. The same name appears in questions carved into turtle shells.\n\nFu Hao lived around 1200 BCE, about 3,200 years ago. She was married to the ruler of the Shang kingdom. Her name turned up on so many objects in the tomb that archaeologists believe she was buried there.\n\nThe royal family used jars like these to offer wine to relatives who had died.\n\nWhy would a king ask his dead relatives for help running a kingdom? He believed they still had the power to protect his people.',
       },
       shangOwl,
+    ],
+  },
+  {
+    id: 'section.shang.anyang', heading: 'Life in Anyang',
+    purpose: 'Picture people in the Shang capital through the things they made, wore and used at meals.',
+    modules: [
+      {
+        id: 'module.shang.city', type: 'prose', ...support(period, pots, clothing, identification),
+        body: 'In the painting at the top, two people carry baskets of pots through [[Anyang]], the city where the Shang king ruled. On the south side of the city, archaeologists found roads, channels people dug for water and a pottery workshop with 24 kilns. A kiln is an oven hot enough to turn soft clay into hard pottery.\n\nThe potters made gray bowls for serving food and even pots for steaming it. What did people wear in Fu Hao’s time? A little statue from her tomb shows us one outfit. The whole statue fits in your palm.',
+      },
+      shangJade,
+      {
+        id: 'module.shang.pin-makers', type: 'prose', ...support(pins),
+        body: 'People could hold their hair in place with a pin. In the workshops of Anyang, carvers made pins from the bones of animals such as cattle and deer.',
+      },
+      shangHairpins,
     ],
   },
   {
@@ -107,8 +147,8 @@ const sections: Lesson['sections'] = [
     purpose: 'Explain why a ceremony drew on the skilled work of a city.',
     modules: [
       {
-        id: 'module.shang.workshops', type: 'prose', ...support(period, bronze, owls, offerings, authority),
-        body: 'Back in Fu Hao’s day, around 1200 BCE, the king ruled from a city called [[Anyang]]. Wealthy families there gave food and wine to their [[ancestors]], family members like grandparents and great-grandparents who had died.\n\nSome of the king’s ancestors had been kings themselves. He believed they could bring good luck or disaster to the people he ruled. So he led ceremonies to give them gifts and ask for their help.\n\nMaking the jars for those ceremonies took teams of skilled workers. In large workshops at Anyang, they melted two metals together, copper and tin, to make bronze.',
+        id: 'module.shang.workshops', type: 'prose', ...support(period, pots, bronze, owls, offerings, authority),
+        body: 'From the bird on a hairpin, go back to the bronze owl. Who was the wine for?\n\nAt family ceremonies, the Shang king set out food and wine for his [[ancestors]]. These were relatives who had lived before him, like his grandparents and great-grandparents. Some had been kings themselves. He believed they could still bring good luck or disaster to the people he ruled.\n\nWealthy families put the wine in special bronze jars like Fu Hao’s owls. The king asked his ancestors to protect his people.\n\nIt took a team to make one of those jars. In large workshops at Anyang, skilled workers melted copper and tin together to make bronze. On one of Fu Hao’s jars, they even shaped a tiny owl on the big owl’s tail.',
       },
       shangLocator,
     ],
@@ -118,8 +158,8 @@ const sections: Lesson['sections'] = [
     purpose: 'Compare two cities’ uses of bronze jars and introduce the question of what the writing at Anyang adds.',
     modules: [
       {
-        id: 'module.shang.figure', type: 'prose', ...support(figure, regions, offerings, owls, script),
-        body: 'The Shang weren’t the only people in ancient China who made bronze jars for ceremonies. In [[Sanxingdui]], a city far to the southwest of Anyang, workers made a bronze statue of a kneeling person. A bronze jar rests on the person’s head.\n\nAt Sanxingdui, the statue carries the jar. At Anyang, the owl itself is the jar. Both cities had skilled bronze workers, and each had its own way of making things for ceremonies.\n\nAt Anyang we can go a step further. We can read what the king said before one of those ceremonies.',
+        id: 'module.shang.figure', type: 'prose', ...support(figure, regions, offerings, owls, script, weather),
+        body: 'Far to the southwest of Anyang, in a city called [[Sanxingdui]], bronze workers also made jars for ceremonies. Look at the photograph below. Where’s the jar?\n\nAt Sanxingdui, the kneeling bronze figure carries the jar on its head. At Anyang, the owl itself is the jar.\n\nThe jars show us what people made for ceremonies in each city. At Anyang, people carved words into shells and bones. That’s how we know what the king said before he offered wine.',
       },
       shangFigure,
     ],
@@ -130,7 +170,7 @@ const sections: Lesson['sections'] = [
     modules: [
       {
         id: 'module.shang.shell', type: 'prose', ...support(cracks, script, weather, offerings),
-        body: 'What might happen on the day the king offered wine to an ancestor? The king looked for an answer in the shape of a crack.\n\nPeople trained to make these cracks heated a spot on a turtle shell or a shoulder bone from cattle. The king studied the crack and said what he thought would happen. A scribe, someone whose job was to write, carved the king’s prediction into the shell or bone.\n\nWe call these shells and bones [[oracle bones]]. The words on them are among the earliest examples of Chinese writing that experts can read. That’s how we know what the king predicted about the day of the wine ceremony. He warned that there might be thunder.\n\nSometimes a scribe added what happened later. This time the scribe wrote that it rained early on the morning of the ceremony. The note says nothing about whether anyone heard thunder.',
+        body: 'The Shang king planned to offer wine to an ancestor. What would happen on the day of the ceremony? To find out, he studied a crack.\n\nTo make a crack, a trained worker heated one spot on a turtle shell or on a wide, flat bone from a cow’s shoulder. As the king studied the shape of the crack, he would say what he thought it meant. A scribe, someone whose job was to write, carved words into the shell or bone to record what the king said.\n\nWe call these shells and bones [[oracle bones]]. They hold some of the earliest Chinese writing we can still read. In the record about the wine offering, the king warned that there might be thunder.\n\nSometimes a scribe came back to add what happened later. In this case the scribe recorded rain early on the morning of the ceremony.\n\nDid anyone hear thunder? The note doesn’t say.',
       },
       shangShell,
     ],
@@ -141,7 +181,7 @@ const sections: Lesson['sections'] = [
     modules: [
       {
         id: 'module.shang.decisions', type: 'prose', ...support(service, decision, authority, burial, identification, cracks, owls, offerings),
-        body: 'Fu Hao led some of the royal ceremonies herself. She also led soldiers into battle. Before going to war, the royal family looked for signs in cracks just as they did before offering wine.\n\nThe writing on one oracle bone asks whether Fu Hao should go to war alongside another leader. A separate question about war asks whether the ancestors would help keep disaster away. The king could ask his wife to lead his soldiers. He asked his dead relatives for protection.\n\nRoyal ceremonies could cost people their lives. In the tomb with the two owls, archaeologists found the remains of 16 people. They believe those people were killed as part of the funeral ceremony, a practice called human sacrifice.\n\nThe owls were just two of the 468 bronze objects in the tomb. Now think of the work that went into making even one of those jars. When a Shang king offered wine to his ancestors, he believed he was asking for help for his whole kingdom. That made leading a family ceremony part of his job as king.',
+        body: 'One question on an oracle bone brings us back to the name inside the owls. Should Fu Hao go to war alongside another leader?\n\nThe question doesn’t tell us whether she went that time. Other oracle bones tell us that Fu Hao commanded soldiers in battle. She also led some of the royal ceremonies herself.\n\nBefore going to war, the royal family looked for signs in cracks just as they did before a wine offering.\n\nAnother oracle bone asks whether the king’s ancestors would help keep disaster away during a war. The king could ask his wife to lead his soldiers. He could ask his dead relatives to protect his people. For a Shang king, leading a family ceremony was part of running a kingdom.\n\nThe two owls take us back to one more royal ceremony, Fu Hao’s funeral. Archaeologists counted 468 bronze objects in her tomb, including the pair of wine jars.\n\nThey also found the remains of 16 people buried with her. Archaeologists believe those people were killed as part of the funeral, a practice called human sacrifice.',
       },
     ],
   },
@@ -160,27 +200,27 @@ const lesson: Lesson = {
   title: 'Shang Power, Bronze, and Oracle Bones',
   masthead: 'About 3,200 years ago', place: 'East Asia · Northern China',
   chronology: { startYear: -1600, endYear: -1046, display: 'Shang kingdom, about 1600–1046 BCE', approximate: true },
-  significance: 'The Shang royal family led ceremonies and sent soldiers to war. Their bronze jars and the words carved into bones and shells tell us why they asked their ancestors for help.',
+  significance: 'The same name turns up inside two bronze owls and in a question about going to war. Follow Fu Hao’s story to find out why a Shang king asked his dead relatives for help running a kingdom.',
   learningOutcome: 'You explained why Shang kings turned to their ancestors and chose what you would keep from one of their records.',
   sections, sectionIdsRequired: sections.map(section => section.id),
   claimIds: claims.map(item => item.id), sourceIds: sources.map(item => item.id),
   heroMediaId: 'media.shang.sunrise', heroLabel: 'Historical reconstruction',
-  heroCaption: 'Archaeologists found roads, canals and pottery workshops at Anyang. The artist imagined this morning in the city.',
+  heroCaption: 'Look for the baskets of pots. Archaeologists found roads, canals and pottery workshops here. The artist imagined the people and this morning’s journey.',
   mediaIds: shangMedia.map(item => item.id), orientationMapModuleId: shangLocator.id,
   promptIds: [ancestorsCheck.id, recordQuestion.id],
   terms: [
     { id: 'term.shang.fu-hao', label: 'Fu Hao', kind: 'person', featured: true, primarySectionId: 'section.shang.owls',
-      gloss: 'A king’s wife who led soldiers and ceremonies',
-      definition: 'One of King Wu Ding’s wives. Her name appears on bronze containers and in records carved on turtle shells.', ...support(identification, owls, birth, service) },
-    { id: 'term.shang.anyang', label: 'Anyang', kind: 'place', primarySectionId: 'section.shang.offerings',
-      definition: 'The last capital of the Shang kingdom, on the Huan River in northern China.', ...support(period) },
+      gloss: 'A Shang king’s wife named on two bronze jars',
+      definition: 'A wife of the Shang king. Her name appears on bronze jars and in records carved on turtle shells.', ...support(identification, owls, birth, service) },
+    { id: 'term.shang.anyang', label: 'Anyang', kind: 'place', primarySectionId: 'section.shang.anyang',
+      definition: 'The last capital of the Shang kingdom, in northern China.', ...support(period) },
     { id: 'term.shang.bronze', label: 'bronze', kind: 'word', primarySectionId: 'section.shang.owls',
       definition: 'A metal made by mixing copper with other metals such as tin.', ...support(bronze) },
     { id: 'term.shang.ancestors', label: 'ancestors', kind: 'word', featured: true, primarySectionId: 'section.shang.offerings',
       gloss: 'Family members like grandparents and great-grandparents',
-      definition: 'People you come from, like your grandparents and their grandparents. Shang kings made offerings to ancestors who had died.', ...support(offerings, authority) },
+      definition: 'Earlier generations of your family, such as your grandparents and their grandparents. Shang kings made offerings to ancestors who had died.', ...support(offerings, authority) },
     { id: 'term.shang.oracle-bones', label: 'oracle bones', kind: 'thing', featured: true, primarySectionId: 'section.shang.records',
-      gloss: 'Bones and shells studied for signs of the future',
+      gloss: 'Bones and shells people studied for signs of the future',
       definition: 'Animal bones and turtle shells that people heated to make cracks. They read the cracks as signs of what might happen.', ...support(cracks) },
     { id: 'term.shang.sanxingdui', label: 'Sanxingdui', kind: 'place', primarySectionId: 'section.shang.regions',
       definition: 'An ancient city in southwest China where people made bronze figures and jars for ceremonies.', ...support(figure, regions) },

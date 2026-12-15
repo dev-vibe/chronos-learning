@@ -62,6 +62,12 @@ describe('Learn route and interactions', () => {
     expect(hero.closest('figure')?.textContent).toContain('The artist imagined');
     expect(document.querySelectorAll('.orientation-map img')).toHaveLength(1);
     expect(screen.getByAltText(/A bronze owl seen from the side/)).toBeTruthy();
+    const city = document.getElementById('section.shang.anyang')!;
+    expect(within(city).getByRole('heading', { name: 'Life in Anyang' })).toBeTruthy();
+    const jade = within(city).getByAltText(/seated person carved/i);
+    const pins = within(city).getByAltText(/five upright bone pins/i);
+    expect(jade.getAttribute('src')).toBe('/images/optimized/shang/jade.optimized.jpg');
+    expect(pins.getAttribute('src')).toBe('/images/optimized/shang/hairpin.optimized.webp');
   });
 
   it('shows the map once at the opening while retaining geographic sources and stable sections', async () => {
