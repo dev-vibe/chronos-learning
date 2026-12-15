@@ -116,7 +116,9 @@ describe('multi-lesson Learn runtime', () => {
       'lesson.indus.cities-and-signs',
       'lesson.nubia.kerma-and-nile-world',
       'lesson.mesopotamia.akkadian-empire',
+      'lesson.bronze-age.exchange-networks',
       'lesson.mesopotamia.law-and-kingship',
+      'lesson.china.shang-bronze-and-writing',
     ]);
   });
 

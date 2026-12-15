@@ -3137,6 +3137,177 @@
       }
     },
     {
+      "id": "media.shang.figure",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/shang/figure.optimized.jpg",
+          "width": 960,
+          "height": 1280
+        },
+        "variants": [
+          {
+            "objectKey": "shang/media.shang.figure/95a01edbf5e254ec/optimized/ql-v1/960w-source-jpeg-95a01edbf5e254ec.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 217181,
+            "sha256": "95a01edbf5e254ec092b38686253d779adc51a455f51586c071f27135206c10c",
+            "width": 960,
+            "height": 1280,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "media.shang.locator",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/shang/locator.optimized.jpg",
+          "width": 1600,
+          "height": 1112
+        },
+        "variants": [
+          {
+            "objectKey": "shang/media.shang.locator/5aa372bc8629d9a4/optimized/ql-v1/480w-webp-lossless-300e29e154150024.webp",
+            "mimeType": "image/webp",
+            "bytes": 158372,
+            "sha256": "300e29e154150024e5932c87775eae7d8aa2e1f5d05168cddc0d3b3fca705f1d",
+            "width": 480,
+            "height": 334,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "shang/media.shang.locator/5aa372bc8629d9a4/optimized/ql-v1/1600w-source-jpeg-5aa372bc8629d9a4.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 298836,
+            "sha256": "5aa372bc8629d9a4ac61152a4c593d9a4603ec42c86cc1fb374ab2ac2b0588cd",
+            "width": 1600,
+            "height": 1112,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "media.shang.owl",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/shang/owl.optimized.jpg",
+          "width": 960,
+          "height": 1440
+        },
+        "variants": [
+          {
+            "objectKey": "shang/media.shang.owl/3ec94077fe44ebb3/optimized/ql-v1/960w-source-jpeg-3ec94077fe44ebb3.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 314141,
+            "sha256": "3ec94077fe44ebb349153cbdd95edf609c229f5ca93193c5af654fea31d6b0bd",
+            "width": 960,
+            "height": 1440,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "media.shang.shell",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/shang/shell.optimized.jpg",
+          "width": 960,
+          "height": 1582
+        },
+        "variants": [
+          {
+            "objectKey": "shang/media.shang.shell/f7f0b0326e78f006/optimized/ql-v1/480w-webp-q96-ba4bfedf3741311f.webp",
+            "mimeType": "image/webp",
+            "bytes": 130730,
+            "sha256": "ba4bfedf3741311f9010eb34c9af7727a48a3f983c8ac302a10f50ecd48de070",
+            "width": 480,
+            "height": 791,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossy",
+              "quality": 96
+            },
+            "fidelity": {
+              "mode": "measured-quasi-lossless",
+              "psnrDb": 45.04,
+              "meanAbsoluteError": 0.938,
+              "maximumChannelDelta": 12
+            }
+          },
+          {
+            "objectKey": "shang/media.shang.shell/f7f0b0326e78f006/optimized/ql-v1/960w-source-jpeg-f7f0b0326e78f006.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 278159,
+            "sha256": "f7f0b0326e78f006ea74a8529f838e38070d3666905e3b0bcd7de519c66fb7fa",
+            "width": 960,
+            "height": 1582,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "media.uruk.clay-envelope",
       "locator": {
         "provider": "object-storage",

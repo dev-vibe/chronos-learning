@@ -20,10 +20,12 @@ describe('canonical World Spine roadmap', () => {
   });
 
   it('keeps unfinished roadmap nodes visible but non-navigable', () => {
-    const view = createWorldSpineRoadmapView(worldSpineRoadmap, chronosContent.lessons, {}, 'lesson.uruk.first-city');
-    const exchange = view.flatMap((chapter) => chapter.nodes).find((node) => node.id === 'lesson.bronze-age.exchange-networks');
-    expect(exchange).toMatchObject({ status: 'preparing' });
-    expect(exchange?.href).toBeUndefined();
+    const shangId = 'lesson.china.shang-bronze-and-writing';
+    const draft = { ...publishedLesson(shangId), status: 'draft' as const };
+    const view = createWorldSpineRoadmapView(worldSpineRoadmap, [draft], {}, 'lesson.uruk.first-city');
+    const shang = view.flatMap((chapter) => chapter.nodes).find((node) => node.id === shangId);
+    expect(shang).toMatchObject({ status: 'preparing' });
+    expect(shang?.href).toBeUndefined();
   });
 
   it('opens authored draft spine nodes when preview unlock is on', () => {
