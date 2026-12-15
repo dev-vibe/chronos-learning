@@ -1,7 +1,9 @@
+import delivery from '../../content/media/blob-delivery.json';
 import type { MediaAsset } from '../domains/contracts';
 
-export type MediaDeliveryMode = 'repository' | 'object-storage';
-export type MediaResolutionOptions = { mode?: MediaDeliveryMode; publicBaseUrl?: string };
+type BlobDelivery = { base: string; delivered: readonly string[] };
+export type MediaDeliveryMode = 'repository' | 'object-storage' | 'vercel-blob';
+export type MediaResolutionOptions = { mode?: MediaDeliveryMode; publicBaseUrl?: string; delivery?: BlobDelivery };
 export type ResolvedMedia = {
   src: string;
   srcSet?: string;
@@ -23,8 +25,18 @@ function environmentBaseUrl() {
 
 function environmentMode(): MediaDeliveryMode {
   const configured = import.meta.env.VITE_MEDIA_PROVIDER?.trim();
-  if (configured === 'repository' || configured === 'object-storage') return configured;
+  if (configured === 'vercel-blob' || configured === 'repository' || configured === 'object-storage') return configured;
   return 'repository';
+}
+
+// A new variant or withdrawn approval immediately returns that asset to local delivery.
+function verifiedOrigin(asset: MediaAsset, receipt: BlobDelivery) {
+  const locator = asset.locator;
+  if (locator.provider !== 'object-storage' || asset.reviewStatus !== 'approved' ||
+      locator.bucket !== 'media-public' ||
+      !/^https:\/\/[a-z0-9]+\.public\.blob\.vercel-storage\.com$/.test(receipt.base)) return;
+  return locator.variants.every(v => receipt.delivered.includes(locator.bucket + '/' + v.objectKey))
+    ? receipt.base : undefined;
 }
 
 export function resolveMediaAsset(asset: MediaAsset, options: MediaResolutionOptions = {}): ResolvedMedia {
@@ -33,8 +45,10 @@ export function resolveMediaAsset(asset: MediaAsset, options: MediaResolutionOpt
     return { src: locator.path, fallbackSrc: locator.path, width: locator.width, height: locator.height, usesObjectStorage: false };
   }
 
-  const publicBaseUrl = options.publicBaseUrl === undefined ? environmentBaseUrl() : trimTrailingSlash(options.publicBaseUrl);
   const mode = options.mode ?? environmentMode();
+  const publicBaseUrl = mode === 'vercel-blob'
+    ? verifiedOrigin(asset, options.delivery ?? delivery)
+    : options.publicBaseUrl === undefined ? environmentBaseUrl() : trimTrailingSlash(options.publicBaseUrl);
   const fallback = locator.fallback;
   if (mode === 'repository' || !publicBaseUrl) {
     return { src: fallback.path, fallbackSrc: fallback.path, width: fallback.width, height: fallback.height, usesObjectStorage: false };

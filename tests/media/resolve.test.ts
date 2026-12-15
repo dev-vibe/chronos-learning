@@ -29,3 +29,24 @@ describe('media resolver', () => {
     expect(resolveMediaAsset(reconstruction, { mode: 'object-storage', publicBaseUrl: '' }).src).toBe('/images/optimized/uruk/reconstruction.optimized.webp');
   });
 });
+
+describe('selective Blob delivery', () => {
+  const asset = media.find(item => item.id === 'media.animals.herding-regions-map')!;
+  if (asset.locator.provider !== 'object-storage') throw Error('Expected variants');
+  const base = 'https://test.public.blob.vercel-storage.com';
+  const delivered = asset.locator.variants.map(v => 'media-public/' + v.objectKey);
+  const options = { mode: 'vercel-blob' as const, delivery: { base, delivered } };
+  it('activates the exact verified files and preserves rollback', () => {
+    const view = resolveMediaAsset(asset, options);
+    expect(view.src).toBe(base + '/' + delivered.at(-1));
+    expect(view.srcSet?.split(', ')).toHaveLength(delivered.length);
+    expect(resolveMediaAsset(asset, { ...options, mode: 'repository' }).src).toBe(view.fallbackSrc);
+  });
+  it('defaults to local images on partial or untrusted receipts and withdrawn approvals', () => {
+    for (const delivery of [{ base, delivered: delivered.slice(1) },
+      { base: base.replace('.public.', '.private.'), delivered }, { base: 'https://example.org', delivered }]) {
+      expect(resolveMediaAsset(asset, { ...options, delivery }).usesObjectStorage).toBe(false);
+    }
+    expect(resolveMediaAsset({ ...asset, reviewStatus: 'provenance-review-required' }, options).usesObjectStorage).toBe(false);
+  });
+});
