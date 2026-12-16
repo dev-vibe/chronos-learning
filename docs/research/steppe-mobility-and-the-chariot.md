@@ -393,7 +393,7 @@ sharp(original).resize(1440).jpeg({quality:90,mozjpeg:true})
 - Runtime `public/images/steppe/hero.jpg`. SHA-256 `1f816604baa6ab9e909e21958d4b8f6ab4a44ea7fefac6f7ee77208823ef0447`.
 - Fallback `public/images/optimized/steppe/hero.optimized.jpg`. SHA-256 `1f816604baa6ab9e909e21958d4b8f6ab4a44ea7fefac6f7ee77208823ef0447`.
 - Fidelity verdict: The herder follows the animals toward the water. Several roofs cluster on the far bank. The painted view is imaginary.
-- Reviewer/date/status: Codex, 2026-12-16, approved for the stated role. Owner hosted check pending.
+- Reviewer/date/status: Codex, 2026-12-16, approved for the stated role. See [final sign-off](#final-sign-off).
 
 ### media.steppe.wagon — Weight and freight
 
@@ -430,7 +430,7 @@ sharp(original).resize(1440).jpeg({quality:90,mozjpeg:true})
 - Runtime `public/images/steppe/wagon.jpg`. SHA-256 `5ee85770dfbbbdb9faa626cd7be0f8eb2bfdca354675bf52f6e7878b5785a174`.
 - Fallback `public/images/optimized/steppe/wagon.optimized.jpg`. SHA-256 `5ee85770dfbbbdb9faa626cd7be0f8eb2bfdca354675bf52f6e7878b5785a174`.
 - Fidelity verdict: Both near discs are closed. The load and walking figure remain visible. The pole disappears behind the nearer ox.
-- Reviewer/date/status: Codex, 2026-12-16, approved for the stated role. Owner hosted check pending.
+- Reviewer/date/status: Codex, 2026-12-16, approved for the stated role. See [final sign-off](#final-sign-off).
 
 ### media.steppe.team — A fast ride and the card
 
@@ -467,7 +467,7 @@ sharp(original).resize(1440).jpeg({quality:90,mozjpeg:true})
 - Runtime `public/images/steppe/team.jpg`. SHA-256 `8ed488f07128a24d51392dbd09934c3e01d5e0487ab6d3c4c634910302bb222a`.
 - Fallback `public/images/optimized/steppe/team.optimized.jpg`. SHA-256 `8ed488f07128a24d51392dbd09934c3e01d5e0487ab6d3c4c634910302bb222a`.
 - Fidelity verdict: The team, platform and open wheel remain in frame. The second wheel is hidden. The drawing represents a type of vehicle and does not reconstruct the grave deposit.
-- Reviewer/date/status: Codex, 2026-12-16, approved for the stated role. Owner hosted check pending.
+- Reviewer/date/status: Codex, 2026-12-16, approved for the stated role. See [final sign-off](#final-sign-off).
 
 ### media.steppe.lines — Count the family lines
 
@@ -501,15 +501,15 @@ Read docs/research/steppe/lines.svg. Draw 2 and 14 branch marks, arranged 2 and 
 - Runtime `public/images/steppe/lines.png`. SHA-256 `0089d8489ee08958a62a5e23066ef7186ff9deb9f5c508ba419cb9ff6a1276f7`.
 - Fallback `public/images/optimized/steppe/lines.optimized.webp`. SHA-256 `498942a14653247c155677f4a6d375f170427f91cfb861250582e06864f09b25`.
 - Fidelity verdict: Two marks above the divider, two rows of seven below. Equal symbols indicate equal counting units. The labels are readable at 360 px. Sample size and geography vary.
-- Reviewer/date/status: Codex, 2026-12-16, approved for the stated role. Owner hosted check pending.
+- Reviewer/date/status: Codex, 2026-12-16, approved for the stated role. See [final sign-off](#final-sign-off).
 
 ## Final sign-off
 
 Research checkpoint response (owner touchpoint 1): Carlin, 2026-12-15, recorded in the decision card.  
 Prototype approval (owner touchpoint 2): Carlin, 2026-12-16, recorded above.  
 Implementation and release gates: passed 2026-12-16 on the approved draft. Both prompt fingerprints recorded. Prototype unregistered.  
-Publication: [PR 109](https://github.com/dev-vibe/chronos-learning/pull/109), Vercel Blob verified 2026-12-16. Awaiting owner check and merge.  
-Owner hosted check (owner touchpoint 3): pending
+Publication: [PR 109](https://github.com/dev-vibe/chronos-learning/pull/109), Vercel Blob verified 2026-12-16. Approved for merge.  
+Owner hosted check (owner touchpoint 3): Carlin gave the release go-ahead in the Chronos App chat on 2026-12-16 (“ship it”) for [the hosted release candidate](https://github.com/dev-vibe/chronos-learning/commit/b6c36a97bf00ed16606f50e7f1875d87c361d3bb). No individual check results were reported.
 
 ### Delivery record
 
@@ -517,4 +517,4 @@ Only `media.steppe.hero`, `media.steppe.wagon`, `media.steppe.team` and `media.s
 
 The pinned Vercel job verified private checksums and anonymous denial on four sources, public MIME types and SHA-256 on seven objects, and all eleven backup checksums. A separate read verified delivery. The receipt was recorded against its SHA-256 and checked for coverage. It adds only the seven Steppe paths. Receipt SHA-256 `b1b7cd3e142cca3b50354bb4a364d146b21d23a84f6f98fadf65ff6943fe37b3`.
 
-The lesson includes a recall link to the earlier wheel lesson. The published catalogue test includes the Steppe entry between Bronze Age exchange and Hammurabi. Parent review and the card reveal still require the owner’s hosted check.
+The lesson includes a recall link to the earlier wheel lesson. The published catalogue test includes the Steppe entry between Bronze Age exchange and Hammurabi.
