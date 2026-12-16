@@ -1,4 +1,5 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
+import { BLOB_ORIGIN } from '../../src/media/blob';
 import { media } from '../../content/chronos';
 import { resolveMediaAsset } from '../../src/media/resolve';
 
@@ -27,5 +28,36 @@ describe('media resolver', () => {
 
   it('fails safely to the repository when no public object base URL is configured', () => {
     expect(resolveMediaAsset(reconstruction, { mode: 'object-storage', publicBaseUrl: '' }).src).toBe('/images/optimized/uruk/reconstruction.optimized.webp');
+  });
+});
+
+describe('default Blob delivery', () => {
+  const asset = media.find(item => item.id === 'media.animals.herding-regions-map')!;
+  if (asset.locator.provider !== 'object-storage') throw Error('Expected variants');
+  const base = BLOB_ORIGIN;
+  const delivered = asset.locator.variants.map(v => 'media-public/' + v.objectKey);
+  const options = { mode: 'vercel-blob' as const, delivery: { base, delivered } };
+  it('serves Blob without a flag and preserves explicit offline rollback', () => {
+    try {
+      for (const value of [undefined, '', 'typo']) {
+        vi.stubEnv('VITE_MEDIA_PROVIDER', value);
+        expect(resolveMediaAsset(asset).src).toBe(base + '/' + delivered.at(-1));
+      }
+      vi.stubEnv('VITE_MEDIA_PROVIDER', 'repository');
+      expect(resolveMediaAsset(asset).usesObjectStorage).toBe(false);
+    } finally { vi.unstubAllEnvs(); }
+  });
+  it('activates the exact verified files and preserves rollback', () => {
+    const view = resolveMediaAsset(asset, options);
+    expect(view.src).toBe(base + '/' + delivered.at(-1));
+    expect(view.srcSet?.split(', ')).toHaveLength(delivered.length);
+    expect(resolveMediaAsset(asset, { ...options, mode: 'repository' }).src).toBe(view.fallbackSrc);
+  });
+  it('defaults to local images on partial or untrusted receipts and withdrawn approvals', () => {
+    for (const delivery of [{ base, delivered: delivered.slice(1) },
+      { base: base.replace('.public.', '.private.'), delivered }, { base: 'https://example.org', delivered }, { base: 'https://other.public.blob.vercel-storage.com', delivered }]) {
+      expect(resolveMediaAsset(asset, { ...options, delivery }).usesObjectStorage).toBe(false);
+    }
+    expect(resolveMediaAsset({ ...asset, reviewStatus: 'provenance-review-required' }, options).usesObjectStorage).toBe(false);
   });
 });

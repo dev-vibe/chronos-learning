@@ -56,7 +56,7 @@ Open these only when triggered. They own their details; this runbook decides whe
 
 - Historical maps: [`historical-map-production.md`](historical-map-production.md)
 - Image research, rights, provenance or generation: [`media-provenance-research-and-generation.md`](../prompts/media-provenance-research-and-generation.md)
-- Asset ingestion, responsive derivatives, publishing and rollback: [`media-publishing.md`](../architecture/media-publishing.md)
+- For new, revised or corrected images, use the [media runbook](../architecture/media-publishing.md) for ingestion and [lesson releases](../architecture/media-publishing.md#lesson-releases) for required Vercel Blob publication, verification and rollback. Keep all release writes out of prototype builds.
 - A new reusable lesson module or other platform change is not lesson work. Handle it separately under `AGENTS.md`.
 
 ## Changing a published lesson

@@ -1,7 +1,9 @@
+import delivery from '../../content/media/blob-delivery.json';
 import type { MediaAsset } from '../domains/contracts';
+import { hasBlobDelivery, type BlobDelivery } from './blob';
 
-export type MediaDeliveryMode = 'repository' | 'object-storage';
-export type MediaResolutionOptions = { mode?: MediaDeliveryMode; publicBaseUrl?: string };
+export type MediaDeliveryMode = 'repository' | 'object-storage' | 'vercel-blob';
+export type MediaResolutionOptions = { mode?: MediaDeliveryMode; publicBaseUrl?: string; delivery?: BlobDelivery };
 export type ResolvedMedia = {
   src: string;
   srcSet?: string;
@@ -23,8 +25,8 @@ function environmentBaseUrl() {
 
 function environmentMode(): MediaDeliveryMode {
   const configured = import.meta.env.VITE_MEDIA_PROVIDER?.trim();
-  if (configured === 'repository' || configured === 'object-storage') return configured;
-  return 'repository';
+  if (configured === 'vercel-blob' || configured === 'repository' || configured === 'object-storage') return configured;
+  return 'vercel-blob';
 }
 
 export function resolveMediaAsset(asset: MediaAsset, options: MediaResolutionOptions = {}): ResolvedMedia {
@@ -33,8 +35,11 @@ export function resolveMediaAsset(asset: MediaAsset, options: MediaResolutionOpt
     return { src: locator.path, fallbackSrc: locator.path, width: locator.width, height: locator.height, usesObjectStorage: false };
   }
 
-  const publicBaseUrl = options.publicBaseUrl === undefined ? environmentBaseUrl() : trimTrailingSlash(options.publicBaseUrl);
   const mode = options.mode ?? environmentMode();
+  const receipt = options.delivery ?? delivery;
+  const publicBaseUrl = mode === 'vercel-blob'
+    ? (hasBlobDelivery(asset, receipt) ? receipt.base : undefined)
+    : options.publicBaseUrl === undefined ? environmentBaseUrl() : trimTrailingSlash(options.publicBaseUrl);
   const fallback = locator.fallback;
   if (mode === 'repository' || !publicBaseUrl) {
     return { src: fallback.path, fallbackSrc: fallback.path, width: fallback.width, height: fallback.height, usesObjectStorage: false };

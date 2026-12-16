@@ -5,6 +5,8 @@
 - Decision owners: Chronos product and engineering
 - Related work: ASH-56 / CHR-058 through CHR-061, ASH-63 / CHR-073 through CHR-082
 
+> **December 2026 update.** [PR #110](https://github.com/dev-vibe/chronos-learning/pull/110) introduced Vercel Blob. Chronos now requires Blob delivery for approved lesson media. This supersedes the Supabase media hosting choice below. The original analysis is retained for context. Follow the [current media runbook](../media-publishing.md#lesson-releases) for release commands and scope.
+
 ## Decision summary
 
 Keep code-integral assets and versioned media metadata in Git. Beginning with CHR-058, store approved historical-media binaries in Supabase Storage and deliver published derivatives directly from a public bucket through Supabase's CDN.

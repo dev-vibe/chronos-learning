@@ -1,3 +1,4 @@
+import { BLOB_ORIGIN } from '../../src/media/blob';
 // @vitest-environment jsdom
 import React from 'react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
@@ -50,15 +51,14 @@ describe('Learn route and interactions', () => {
   it('opens Shang with a labeled reconstruction, a separate locator and the surviving owl', async () => {
     const gateway = new TestGateway();
     setUnlockPreviewLessonsForTests(true);
-    vi.stubEnv('VITE_MEDIA_PROVIDER', 'object-storage');
-    vi.stubEnv('VITE_MEDIA_BASE_URL', 'https://media.example.test/public');
+    vi.stubEnv('VITE_MEDIA_PROVIDER', undefined);
     const lessonId = 'lesson.china.shang-bronze-and-writing';
     gateway.state = { ...initial(), lessonId };
     render(<LearnApp lessonId={lessonId} gatewayFactory={async () => gateway} />);
     await screen.findByRole('heading', { name: 'Shang Power, Bronze, and Oracle Bones', level: 1 });
     const hero = screen.getByRole('img', { name: /Two people carry baskets of pots/ });
     expect(hero.closest('.masthead')?.textContent).toContain('Historical reconstruction');
-    expect(hero.getAttribute('src')).toBe('/images/optimized/shang/sunrise.optimized.jpg');
+    expect(hero.getAttribute('srcset')).toContain(' 480w');
     expect(hero.closest('figure')?.textContent).toContain('The artist imagined');
     expect(document.querySelectorAll('.orientation-map img')).toHaveLength(1);
     expect(screen.getByAltText(/A bronze owl seen from the side/)).toBeTruthy();
@@ -66,8 +66,12 @@ describe('Learn route and interactions', () => {
     expect(within(city).getByRole('heading', { name: 'Life in Anyang' })).toBeTruthy();
     const jade = within(city).getByAltText(/seated person carved/i);
     const pins = within(city).getByAltText(/five upright bone pins/i);
-    expect(jade.getAttribute('src')).toBe('/images/optimized/shang/jade.optimized.jpg');
-    expect(pins.getAttribute('src')).toBe('/images/optimized/shang/hairpin.optimized.webp');
+    for (const [image, key, extension] of [[hero, 'sunrise', 'jpg'], [jade, 'jade', 'jpg'], [pins, 'hairpin', 'webp']] as const) {
+      expect(image.getAttribute('src')).toContain(BLOB_ORIGIN + '/media-public/shang/media.shang.' + key + '/');
+      fireEvent.error(image);
+      expect(image.getAttribute('src')).toBe('/images/optimized/shang/' + key + '.optimized.' + extension);
+      expect(image.hasAttribute('srcset')).toBe(false);
+    }
   });
 
   it('shows the map once at the opening while retaining geographic sources and stable sections', async () => {

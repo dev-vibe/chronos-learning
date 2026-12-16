@@ -31,7 +31,15 @@ const catalogPath = resolve(root, 'media/catalog.json');
 const runtimeManifestPath = resolve(root, 'content/media/generated/chronos-media.json');
 const releaseManifestPath = resolve(root, 'media/manifests/chronos-release.json');
 const optimizedFallbackRoot = resolve(root, 'public/images/optimized');
-const checkOnly = process.argv.includes('--check');
+const args = process.argv.slice(2);
+const checkOnly = args.includes('--check');
+const selected = new Set<string>();
+for (let i = 0; i < args.length; i++) {
+  if (args[i] === '--check') continue;
+  if (checkOnly && args[i] === '--asset' && args[i + 1] && !args[i + 1].startsWith('-')) {
+    selected.add(args[++i]);
+  } else throw new Error('Usage: media:build or media:verify [--asset ID ...]');
+}
 const browserExtensions = new Set(['.jpg', '.jpeg', '.png', '.webp']);
 const presets = new Set(['default', 'picture', 'photo', 'drawing', 'icon', 'text']);
 
@@ -84,10 +92,15 @@ async function commitOrCheckFallback(path: string, bytes: Buffer) {
 
 const catalog = validateCatalog(JSON.parse(await readFile(catalogPath, 'utf8')));
 assertInside(stagingRoot, resolve(root, 'tmp'), 'clean media staging');
-await rm(stagingRoot, { recursive: true, force: true });
+for (const id of selected) {
+  if (!catalog.assets.some(asset => asset.id === id)) throw new Error('Unknown media ID: ' + id);
+}
+// Targeted checks only write content-addressed objects. Preserve other agents' staged assets.
+if (!selected.size) await rm(stagingRoot, { recursive: true, force: true });
 
 const manifestAssets = [];
 for (const asset of catalog.assets) {
+  if (selected.size && !selected.has(asset.id)) continue;
   const sourcePath = resolve(root, asset.sourcePath);
   assertInside(sourcePath, resolve(root, 'public'), 'read media source');
   const sourceBytes = await readFile(sourcePath);
@@ -173,8 +186,15 @@ const releaseManifest = { schemaVersion: 1, collection: 'chronos', generatedBy, 
 const renderedRuntime = JSON.stringify(runtimeManifest, null, 2) + '\n';
 const renderedRelease = JSON.stringify(releaseManifest, null, 2) + '\n';
 if (checkOnly) {
-  const committedRuntime = await readFile(runtimeManifestPath, 'utf8').catch(() => '');
-  const committedRelease = await readFile(releaseManifestPath, 'utf8').catch(() => '');
+  async function comparable(path: string) {
+    const text = await readFile(path, 'utf8');
+    if (!selected.size) return text;
+    const value = JSON.parse(text);
+    value.assets = value.assets.filter((asset: { id: string }) => selected.has(asset.id));
+    return JSON.stringify(value, null, 2) + '\n';
+  }
+  const committedRuntime = await comparable(runtimeManifestPath);
+  const committedRelease = await comparable(releaseManifestPath);
   if (committedRuntime !== renderedRuntime || committedRelease !== renderedRelease) throw new Error('Media manifests are stale. Run npm run media:build and commit the result.');
   console.log('Verified ' + manifestAssets.length + ' assets and ' + manifestAssets.reduce((sum, asset) => sum + asset.locator.variants.length, 0) + ' derivatives.');
 } else {

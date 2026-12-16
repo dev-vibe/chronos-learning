@@ -4,7 +4,7 @@ import { chronosContent } from '../../content/chronos';
 import { chronosPrototypeReviews } from '../../content/prototype-reviews';
 import { argumentValue, hasFlag } from './arguments';
 import { validateLessonGate } from './gate-validation';
-import { mediaPublishCommand, planLessonPublication, publicationNextSteps } from './publication-plan';
+import { planLessonPublication, publicationNextSteps } from './publication-plan';
 import { unregisterPrototypeReview } from './prototype-registry';
 import { PROMPT_FINGERPRINTS_PATH, regeneratePromptFingerprints } from '../../src/infrastructure/content/promptFingerprints';
 
@@ -52,7 +52,6 @@ console.log(`- journey entry ${plan.entryId} at position ${plan.journeyPosition}
 console.log(`- required prompts: ${plan.requiredPromptIds.join(', ') || '(none)'}`);
 console.log(`- cards a parent's pass awards: ${plan.cardIds.join(', ') || 'none'}`);
 console.log(`- media: ${plan.mediaIds.join(', ') || 'none'}`);
-console.log(`- ${mediaPublishCommand(plan)}`);
 
 async function applyPublishedStatus(targetLessonId: string): Promise<void> {
   const files = await readdir(resolve(root, 'content/lessons'));
