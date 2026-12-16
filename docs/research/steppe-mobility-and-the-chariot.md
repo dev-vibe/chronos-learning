@@ -507,6 +507,14 @@ Read docs/research/steppe/lines.svg. Draw 2 and 14 branch marks, arranged 2 and 
 
 Research checkpoint response (owner touchpoint 1): Carlin, 2026-12-15, recorded in the decision card.  
 Prototype approval (owner touchpoint 2): Carlin, 2026-12-16, recorded above.  
-Implementation and release gates: pending  
-Publication: [PR 109](https://github.com/dev-vibe/chronos-learning/pull/109), pending Vercel Blob verification and merge.  
+Implementation and release gates: passed 2026-12-16 on the approved draft. Both prompt fingerprints recorded. Prototype unregistered.  
+Publication: [PR 109](https://github.com/dev-vibe/chronos-learning/pull/109), Vercel Blob verified 2026-12-16. Awaiting owner check and merge.  
 Owner hosted check (owner touchpoint 3): pending
+
+### Delivery record
+
+Only `media.steppe.hero`, `media.steppe.wagon`, `media.steppe.team` and `media.steppe.lines` were released. The card reuses the team. The full build reproduced all 73 earlier records unchanged. The scoped verification reproduced seven variants for the four new images. The illustration files were inspected at 336 and 760 px outside Learn. Both wheels and family counts remain legible.
+
+The pinned Vercel job verified private checksums and anonymous denial on four sources, public MIME types and SHA-256 on seven objects, and all eleven backup checksums. A separate read verified delivery. The receipt was recorded against its SHA-256 and checked for coverage. It adds only the seven Steppe paths. Receipt SHA-256 `b1b7cd3e142cca3b50354bb4a364d146b21d23a84f6f98fadf65ff6943fe37b3`.
+
+The lesson includes a recall link to the earlier wheel lesson. The published catalogue test includes the Steppe entry between Bronze Age exchange and Hammurabi. Parent review and the card reveal still require the owner’s hosted check.
