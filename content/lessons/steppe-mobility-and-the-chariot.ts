@@ -193,7 +193,7 @@ const terms: Lesson['terms'] = [
 ];
 
 const lesson: Lesson = {
-  id: lessonId, status: 'draft', legacyAliases: [],
+  id: lessonId, status: 'published', legacyAliases: [],
   title: 'Steppe Mobility and the Chariot', masthead: 'About 4,000 years ago',
   place: 'The Russian steppe, Anatolia and Egypt',
   chronology: { startYear: -2100, endYear: -1500, display: 'About 2100–1500 BCE', approximate: true },
