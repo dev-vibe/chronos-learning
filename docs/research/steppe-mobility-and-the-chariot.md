@@ -236,10 +236,10 @@ ahmose | Ahmose | person | The sailor Ahmose described following King Ahmose on 
 
 | Intention ID | Section ID | Teaching question | Form | Evidence/claim basis | Depiction label | Accessible equivalent | Stage 14A treatment | Commitment | Final review |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| steppe-homes | section.steppe.homes | What did home look like? | reconstruction | homes cattle well | Reconstruction with observed features distinguished | Opening scene. Herders bring cattle past close-set houses by the river. Keep dress and buildings distant. A close view of the well could show wood woven between posts. | Prose and development annotation | Required hero, optional well detail | Pending |
-| steppe-grave | section.steppe.grave | Where might wheels fit? | diagram | homes grave wheels spokes | Reconstruction with observed features distinguished | Let readers spot two parallel pits, then compare with two possible wheel positions. Mark the second view as a reconstruction. Verify the original plan before drawing. | Prose and development annotation | Conditional on original figure verification, otherwise verbal | Pending |
-| steppe-travel | section.steppe.travel | What changed? | reconstruction | transport spokes work origins | Illustrative reconstruction | Compare the broad wooden wheels of a loaded ox wagon with a light horse cart and the gaps between its spokes. Keep people in view for scale. | Prose and development annotation | Required comparison | Pending |
-| steppe-horses | section.steppe.horses | What did scientists count? | diagram | herds mares arrivals | Sample comparison | Compare two maternal lines in the earlier sample with fourteen in the later sample. Count family lines, not individual horses. | Prose and development annotation | Recommended, compare counts without inferring herd sizes | Pending |
+| steppe-homes | section.steppe.homes | What did home look like? | reconstruction | homes cattle well | Reconstruction with observed features distinguished | Opening scene. Herders bring cattle past close-set houses by the river. Keep dress and buildings distant. A close view of the well could show wood woven between posts. | Prose and development annotation | Required hero, optional well detail | Ready |
+| steppe-grave | section.steppe.grave | Where might wheels fit? | diagram | homes grave wheels spokes | Reconstruction with observed features distinguished | Let readers spot two parallel pits, then compare with two possible wheel positions. Mark the second view as a reconstruction. Verify the original plan before drawing. | Prose and development annotation | Conditional on original figure verification, otherwise verbal | Verbal fallback |
+| steppe-travel | section.steppe.travel | What changed? | reconstruction | transport spokes work origins | Illustrative reconstruction | Compare the broad wooden wheels of a loaded ox wagon with a light horse cart and the gaps between its spokes. Keep people in view for scale. | Prose and development annotation | Required comparison | Ready |
+| steppe-horses | section.steppe.horses | What did scientists count? | diagram | herds mares arrivals | Sample comparison | Compare two maternal lines in the earlier sample with fourteen in the later sample. Count family lines, not individual horses. | Prose and development annotation | Recommended, compare counts without inferring herd sizes | Ready |
 | steppe-egypt | section.steppe.egypt | Who rode? | other | walk work | Text | Use the sailor’s account in plain words. A later royal picture could be mistaken for this ride. | Prose and development annotation | Paraphrase | Pending |
 | steppe-questions | section.steppe.questions | Whose work would you show? | other | work transport walk | Text | Answer from the story without needing a picture. | Prose and development annotation | Text | Pending |
 
@@ -247,7 +247,7 @@ Use a wide river landscape with the herder and cattle central enough for both cr
 
 ## Knowledge Card decision
 
-Decision: card proposed, not yet awarded.  
+Decision: approved for the parent-pass reward on 2026-12-16.  
 Rationale: a horse team pulling a light vehicle combines both jobs in one image.  
 Stable card ID, category, class, and unlock lesson if applicable: card.steppe.chariot, invention, breakthrough, lesson.steppe.chariots-and-mobility.  
 Understanding anchored: light wheels and a trained team made fast passenger travel possible. Southern Urals, around 2000 BCE. Recall the paired pits, spokes at a different site, and skilled horse care.  
@@ -282,10 +282,10 @@ Verification: content, question checker, prototype gate, Chronos type check and 
 
 | Intention ID | Section ID | Annotation shown | Review state | Disposition |
 | --- | --- | --- | --- | --- |
-| steppe-homes | section.steppe.homes | Herder, close-set houses, woven well | planned | Hero, possible detail |
-| steppe-grave | section.steppe.grave | Test wheel positions against paired pits | planned | Verify fig. 3 or retain mental comparison |
-| steppe-travel | section.steppe.travel | Wagon and chariot side by side | planned | Also supply card subject |
-| steppe-horses | section.steppe.horses | Maternal lines before and after | planned | Label samples and geography |
+| steppe-homes | section.steppe.homes | Herder, close-set houses, woven well | ready | Hero, possible detail |
+| steppe-grave | section.steppe.grave | Test wheel positions against paired pits | verbal | Verify fig. 3 or retain mental comparison |
+| steppe-travel | section.steppe.travel | Wagon and chariot side by side | ready | Also supply card subject |
+| steppe-horses | section.steppe.horses | Maternal lines before and after | ready | Label samples and geography |
 | steppe-egypt | section.steppe.egypt | None | text | Sailor paraphrased |
 | steppe-questions | section.steppe.questions | None | text | Standalone checks |
 
@@ -346,8 +346,167 @@ Checked by Codex, 2026-12-15. Local Chrome inspected the Learn shell at 390 × 8
 
 ### Product/editorial review
 
-Reviewer/date: Carlin, pending  
-State: pending  
-Material decisions: approve or revise learner text and checks, proposed hero, verified diagram if available, comparison, family-line visual and chariot card. Approval authorizes final media and publication subject to the hosted owner check.  
-Blocking findings: no technical blocker to prototype review. No published assets authorized yet.  
-Explicit safe deferrals: well detail optional. Keep the verbal puzzle if original geometry cannot be verified.
+Reviewer/date: Carlin, 2026-12-16  
+State: approved  
+Response: “excellent, lets do it!” on the [reviewed Learn prototype](https://github.com/dev-vibe/chronos-learning/tree/48d5b762b5a03b80a12e276b991babf9cb02ed43). The five beats, questions, hero, comparison, DNA diagram and chariot card can proceed. The hosted check is separate.  
+Scope: both prompt IDs, options, answer and minimum length remain unchanged. The two paintings compare generic vehicles. The card reuses the horse team. The well stays in the story.  
+Conditional decision: use the verbal wheel puzzle. Lindner’s [figure 3 record](https://doi.org/10.15184/aqy.2020.37) confirms parallel pits at KA-5. The image itself could not be inspected. No grave plan, inferred pit dimensions, vehicle outline or funerary scene is drawn. Keep the spoke traces at the other cemetery.
+
+## Image lifecycle
+
+The paintings are general reconstructions. No excavated object, identifiable building, measured site, manuscript, inscription, person or ancient image was copied. The sources below constrain the relationships depicted. The people, weather, clothes, loads, harness details and precise silhouettes are imagined. In particular, these are not technical drawings from which to infer construction, dimensions or spoke counts.
+
+Chronos produced these illustrations in this thread on 2026-12-16 using OpenAI ImageGen. The interface did not return a model version. Only our own earlier generated studies were used for style and composition. No downloaded image was supplied. The initial local session disconnected during transfer. Earlier study files and their individual checksums are unavailable here. The reviewed final paintings are archived byte for byte as numbered PNG parts because the upload channel could not carry a complete master. Run `node docs/research/steppe/restore.mjs` from the repository root to verify the SHA-256 values and reconstruct them under `tmp/steppe-masters/`. The previews below use the deliverable files. Chronos permits publishing and resizing these original illustrations with their reconstruction labels. No third-party image rights are asserted.
+
+### media.steppe.hero — Life by the river
+
+#### 1. Reasoning and source basis
+
+A herder and grazing ground give the well story a wider setting. Claims `claim.steppe.homes`, `claim.steppe.cattle`. See [Frikke et al., site description](https://ipae.uran.ru/sites/default/files/publications/users/Frikke%20et%20al.%2C%202022.pdf), valley animal counts and Lindner’s settlement context.
+
+#### 2. Reference image or reviewed data actually used
+
+![Cattle in open grassland, river bend, low grouped roofs. No site plan or reconstructed well.](steppe/hero-brief.svg)
+
+| Subject | Reviewed relationship | Limits |
+| --- | --- | --- |
+| Life by the river | Cattle in open grassland, river bend, low grouped roofs. No site plan or reconstructed well. | Generic scene. No identified individual, object, site plan or metric detail. |
+
+Chronos visual summary of the factual brief, drawn for this review after generation. This schematic is neither an excavation drawing nor a style input. The only image references were in-thread Chronos studies.
+
+#### 3. Generation or transformation
+
+Operation: adapted composition. OpenAI ImageGen, 2026-12-16, Chronos study selected by subject in the conversation. No external files. Use the complete, uncropped scene to retain visual context. The earlier study established this light and arrangement. The final version leaves a quiet margin at the right.
+
+```text
+Create a standalone full-bleed 2:1 panoramic image in the same naturalistic traditional gouache painting style as the supplied studies, luminous ochre sunlight, muted blue and gold. Preserve the scene, side, figures, proportions and important shapes of the selected study. Generalized Bronze Age steppe reconstruction only, no specific real person, site, or artifact. No invented measured details, archaeological marks, inscriptions, decoration, metal hardware, modern features, text, watermarks, UI, weapons or borders. No montage or labels. Use only the cattle and river study. A herder seen from behind follows a small herd of long-horned cattle down a slope of golden grass toward a river, with a small cluster of low earthen house roofs in the distance. Flat grassy plains, silver river winding into the horizon, soft late summer wildflowers and a shaft of light under luminous cumulus clouds. No carts.
+
+Web conversion after generation with sharp 0.35.3
+sharp(original).resize(1440).jpeg({quality:90,mozjpeg:true})
+```
+
+#### 4. Accepted final image
+
+![Life by the river](../../public/images/steppe/hero.jpg)
+
+- Master `docs/research/steppe/masters/hero.png.*` in lexical order. SHA-256 `2d1c824ad8003ac08b7bdb450fd693eeda4cdf9d1f55769d9b8eb9e7149dec60`.
+- Runtime `public/images/steppe/hero.jpg`. SHA-256 `1f816604baa6ab9e909e21958d4b8f6ab4a44ea7fefac6f7ee77208823ef0447`.
+- Fallback `public/images/optimized/steppe/hero.optimized.jpg`. SHA-256 `1f816604baa6ab9e909e21958d4b8f6ab4a44ea7fefac6f7ee77208823ef0447`.
+- Fidelity verdict: The herder follows the animals toward the water. Several roofs cluster on the far bank. The painted view is imaginary.
+- Reviewer/date/status: Codex, 2026-12-16, approved for the stated role. Owner hosted check pending.
+
+### media.steppe.wagon — Weight and freight
+
+#### 1. Reasoning and source basis
+
+The broad sides of two wheels make the amount of wood easy to see. Claims `claim.steppe.transport`. See [Lindner, pp. 361–362](https://doi.org/10.15184/aqy.2020.37), freight and passenger transport distinction.
+
+#### 2. Reference image or reviewed data actually used
+
+![Oxen together, wooden disc wheels and cargo above both axles.](steppe/wagon-brief.svg)
+
+| Subject | Reviewed relationship | Limits |
+| --- | --- | --- |
+| Weight and freight | Oxen together, wooden disc wheels and cargo above both axles. | Generic scene. No identified individual, object, site plan or metric detail. |
+
+Chronos visual summary of the factual brief, drawn for this review after generation. This schematic is neither an excavation drawing nor a style input. The only image references were in-thread Chronos studies.
+
+#### 3. Generation or transformation
+
+Operation: adapted composition. OpenAI ImageGen, 2026-12-16, Chronos study selected by subject in the conversation. No external files. Use the complete, uncropped scene to retain visual context. Rejected the first study with a disconnected pole at the flank. The corrected Chronos study supplied the overall arrangement.
+
+```text
+Create a standalone full-bleed 2:1 panoramic image in the same naturalistic traditional gouache painting style as the supplied studies, luminous ochre sunlight, muted blue and gold. Preserve the scene, side, figures, proportions and important shapes of the selected study. Generalized Bronze Age steppe reconstruction only, no specific real person, site, or artifact. No invented measured details, archaeological marks, inscriptions, decoration, metal hardware, modern features, text, watermarks, UI, weapons or borders. No montage or labels. Use only the ox wagon study. Preserve the whole load of sacks and bundles, walking human, the pair of oxen yoked side by side walking to the right, four heavy solid wood disk wheels (two nearest fully visible), and the drawpole disappearing behind the nearest ox to pass between the animals. No gaps or spokes in wheels. Show the full team with margins on all sides.
+
+Web conversion after generation with sharp 0.35.3
+sharp(original).resize(1440).jpeg({quality:90,mozjpeg:true})
+```
+
+#### 4. Accepted final image
+
+![Weight and freight](../../public/images/steppe/wagon.jpg)
+
+- Master `docs/research/steppe/masters/wagon.png.*` in lexical order. SHA-256 `3e756ef1ef02a5a8bcec2b259dcb9122c2655c231be6b6026aaf90c5792c2d61`.
+- Runtime `public/images/steppe/wagon.jpg`. SHA-256 `5ee85770dfbbbdb9faa626cd7be0f8eb2bfdca354675bf52f6e7878b5785a174`.
+- Fallback `public/images/optimized/steppe/wagon.optimized.jpg`. SHA-256 `5ee85770dfbbbdb9faa626cd7be0f8eb2bfdca354675bf52f6e7878b5785a174`.
+- Fidelity verdict: Both near discs are closed. The load and walking figure remain visible. The pole disappears behind the nearer ox.
+- Reviewer/date/status: Codex, 2026-12-16, approved for the stated role. Owner hosted check pending.
+
+### media.steppe.team — A fast ride and the card
+
+#### 1. Reasoning and source basis
+
+The open wheel and the team let a reader identify both kinds of work behind the ride. Claims `claim.steppe.transport`, `claim.steppe.work`, `claim.steppe.spokes`. See [Lindner, pp. 361–368](https://doi.org/10.15184/aqy.2020.37), the alternative reading of the deposits and wider horse research in the ledger.
+
+#### 2. Reference image or reviewed data actually used
+
+![Pair of horses abreast, one axle, driver standing, gaps visible through the near wheel.](steppe/team-brief.svg)
+
+| Subject | Reviewed relationship | Limits |
+| --- | --- | --- |
+| A fast ride and the card | Pair of horses abreast, one axle, driver standing, gaps visible through the near wheel. | Generic scene. No identified individual, object, site plan or metric detail. |
+
+Chronos visual summary of the factual brief, drawn for this review after generation. This schematic is neither an excavation drawing nor a style input. The only image references were in-thread Chronos studies.
+
+#### 3. Generation or transformation
+
+Operation: adapted composition. OpenAI ImageGen, 2026-12-16, Chronos study selected by subject in the conversation. No external files. Use the complete, uncropped scene to retain visual context. Rejected an earlier study with a pole across a horse’s flank. The corrected Chronos study supplied the composition. Extra sky keeps the driver clear of the edge.
+
+```text
+Create a standalone full-bleed 2:1 panoramic image in the same naturalistic traditional gouache painting style as the supplied studies, luminous ochre sunlight, muted blue and gold. Preserve the scene, side, figures, proportions and important shapes of the selected study. Generalized Bronze Age steppe reconstruction only, no specific real person, site, or artifact. No invented measured details, archaeological marks, inscriptions, decoration, metal hardware, modern features, text, watermarks, UI, weapons or borders. No montage or labels. Use the horse chariot study. Retain the adult driver standing in a russet tunic, the open lightweight platform, one axle with one visible wood wheel with crisp open gaps between its spokes, the entire pair of bay horses abreast going right, central pole disappearing behind the nearest horse and yoke over both shoulders. Natural overlapping legs. Keep the whole outline in the frame with room on all sides.
+
+Web conversion after generation with sharp 0.35.3
+sharp(original).resize(1440).jpeg({quality:90,mozjpeg:true})
+```
+
+#### 4. Accepted final image
+
+![A fast ride and the card](../../public/images/steppe/team.jpg)
+
+- Master `docs/research/steppe/masters/team.png.*` in lexical order. SHA-256 `80d8a51da948785cf5f3b1191d7faabae05abfca758ad9361ed083fd942fef53`.
+- Runtime `public/images/steppe/team.jpg`. SHA-256 `8ed488f07128a24d51392dbd09934c3e01d5e0487ab6d3c4c634910302bb222a`.
+- Fallback `public/images/optimized/steppe/team.optimized.jpg`. SHA-256 `8ed488f07128a24d51392dbd09934c3e01d5e0487ab6d3c4c634910302bb222a`.
+- Fidelity verdict: The team, platform and open wheel remain in frame. The second wheel is hidden. The drawing represents a type of vehicle and does not reconstruct the grave deposit.
+- Reviewer/date/status: Codex, 2026-12-16, approved for the stated role. Owner hosted check pending.
+
+### media.steppe.lines — Count the family lines
+
+#### 1. Reasoning and source basis
+
+One symbol per maternal line lets a reader check the change without confusing the count with herd size. Claims `claim.steppe.mares`. See [Guimaraes et al., figure 2 and discussion](https://doi.org/10.1126/sciadv.abb0030).
+
+#### 2. Reference image or reviewed data actually used
+
+![Earlier sample 2, later sample 14. Anatolia and southern Caucasus combined. No individual matches across the rows.](steppe/lines.svg)
+
+| Subject | Reviewed relationship | Limits |
+| --- | --- | --- |
+| Count the family lines | Earlier sample 2, later sample 14. Anatolia and southern Caucasus combined. No individual matches across the rows. | Both samples cover the combined region. The symbols do not trace particular lineages across time. |
+
+Chronos original vector data drawing, version 1. No published figure used as an image input.
+
+#### 3. Generation or transformation
+
+Operation: deterministic/native/vector rendering. No generation. Reviewed data/code paths and versions: steppe/lines.svg v1, sharp 0.35.3. No article artwork was used. Original visual encoding of reported counts only.
+
+```text
+Read docs/research/steppe/lines.svg. Draw 2 and 14 branch marks, arranged 2 and 7 + 7. Rasterize the 1200 × 480 canvas using sharp(original).png(). No cropping or tracing.
+```
+
+#### 4. Accepted final image
+
+![Count the family lines](../../public/images/steppe/lines.png)
+
+- Master `docs/research/steppe/lines.svg`. SHA-256 `fe8168c46741b912adda43dcb03330f6c97859186a6840b1acf97bd5b512ae60`.
+- Runtime `public/images/steppe/lines.png`. SHA-256 `0089d8489ee08958a62a5e23066ef7186ff9deb9f5c508ba419cb9ff6a1276f7`.
+- Fallback `public/images/optimized/steppe/lines.optimized.webp`. SHA-256 `498942a14653247c155677f4a6d375f170427f91cfb861250582e06864f09b25`.
+- Fidelity verdict: Two marks above the divider, two rows of seven below. Equal symbols indicate equal counting units. The labels are readable at 360 px. Sample size and geography vary.
+- Reviewer/date/status: Codex, 2026-12-16, approved for the stated role. Owner hosted check pending.
+
+## Final sign-off
+
+Research checkpoint response (owner touchpoint 1): Carlin, 2026-12-15, recorded in the decision card.  
+Prototype approval (owner touchpoint 2): Carlin, 2026-12-16, recorded above.  
+Implementation and release gates: pending  
+Publication: [PR 109](https://github.com/dev-vibe/chronos-learning/pull/109), pending Vercel Blob verification and merge.  
+Owner hosted check (owner touchpoint 3): pending
