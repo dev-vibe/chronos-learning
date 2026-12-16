@@ -261,6 +261,14 @@
       "lessonId": "lesson.china.shang-bronze-and-writing",
       "fingerprint": "3368def3cf1dbe677ad9ac741a364b2440aeead88d8df29d6aec62ea9fd1fecc"
     },
+    "prompt.steppe.one-picture": {
+      "lessonId": "lesson.steppe.chariots-and-mobility",
+      "fingerprint": "cd76de2d47dc9765fab6fecb2e0ccba3b5d75fe866e84fa904d8f38888529e74"
+    },
+    "prompt.steppe.royal-ride": {
+      "lessonId": "lesson.steppe.chariots-and-mobility",
+      "fingerprint": "08e3c0ba9709c5d0f4057f33ea8679c50df3d74902d48b768432405bf26307f1"
+    },
     "prompt.uruk.administration-evidence": {
       "lessonId": "lesson.uruk.first-city",
       "fingerprint": "08b32acdae828c746a178a41061fd52fb32d73c011fd932fe302c4336cd988fb"

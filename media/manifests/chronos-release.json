@@ -4042,6 +4042,231 @@
       }
     },
     {
+      "id": "media.steppe.hero",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/steppe/hero.optimized.jpg",
+          "width": 1440,
+          "height": 720
+        },
+        "variants": [
+          {
+            "objectKey": "steppe/media.steppe.hero/1f816604baa6ab9e/optimized/ql-v1/480w-webp-lossless-d9318e0e167834a2.webp",
+            "mimeType": "image/webp",
+            "bytes": 194810,
+            "sha256": "d9318e0e167834a2bac9b5fe532fa0266e28bbd4e42f41fa05aa3e8ae3e74a2f",
+            "width": 480,
+            "height": 240,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "steppe/media.steppe.hero/1f816604baa6ab9e/optimized/ql-v1/1440w-source-jpeg-1f816604baa6ab9e.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 312135,
+            "sha256": "1f816604baa6ab9e909e21958d4b8f6ab4a44ea7fefac6f7ee77208823ef0447",
+            "width": 1440,
+            "height": 720,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "steppe/media.steppe.hero/1f816604baa6ab9e909e21958d4b8f6ab4a44ea7fefac6f7ee77208823ef0447/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 312135,
+        "sha256": "1f816604baa6ab9e909e21958d4b8f6ab4a44ea7fefac6f7ee77208823ef0447",
+        "width": 1440,
+        "height": 720
+      }
+    },
+    {
+      "id": "media.steppe.lines",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/steppe/lines.optimized.webp",
+          "width": 1200,
+          "height": 480
+        },
+        "variants": [
+          {
+            "objectKey": "steppe/media.steppe.lines/0089d8489ee08958/optimized/ql-v1/1200w-webp-lossless-498942a14653247c.webp",
+            "mimeType": "image/webp",
+            "bytes": 6780,
+            "sha256": "498942a14653247c155677f4a6d375f170427f91cfb861250582e06864f09b25",
+            "width": 1200,
+            "height": 480,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "steppe/media.steppe.lines/0089d8489ee08958a62a5e23066ef7186ff9deb9f5c508ba419cb9ff6a1276f7/original.png",
+        "mimeType": "image/png",
+        "bytes": 29920,
+        "sha256": "0089d8489ee08958a62a5e23066ef7186ff9deb9f5c508ba419cb9ff6a1276f7",
+        "width": 1200,
+        "height": 480
+      }
+    },
+    {
+      "id": "media.steppe.team",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/steppe/team.optimized.jpg",
+          "width": 1440,
+          "height": 720
+        },
+        "variants": [
+          {
+            "objectKey": "steppe/media.steppe.team/8ed488f07128a24d/optimized/ql-v1/480w-webp-lossless-f52d1befac64c5d1.webp",
+            "mimeType": "image/webp",
+            "bytes": 178580,
+            "sha256": "f52d1befac64c5d170a56c55894c9d8d6223ddfd09caa35af8bd6b6d5c646efa",
+            "width": 480,
+            "height": 240,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "steppe/media.steppe.team/8ed488f07128a24d/optimized/ql-v1/1440w-source-jpeg-8ed488f07128a24d.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 251089,
+            "sha256": "8ed488f07128a24d51392dbd09934c3e01d5e0487ab6d3c4c634910302bb222a",
+            "width": 1440,
+            "height": 720,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "steppe/media.steppe.team/8ed488f07128a24d51392dbd09934c3e01d5e0487ab6d3c4c634910302bb222a/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 251089,
+        "sha256": "8ed488f07128a24d51392dbd09934c3e01d5e0487ab6d3c4c634910302bb222a",
+        "width": 1440,
+        "height": 720
+      }
+    },
+    {
+      "id": "media.steppe.wagon",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/steppe/wagon.optimized.jpg",
+          "width": 1440,
+          "height": 720
+        },
+        "variants": [
+          {
+            "objectKey": "steppe/media.steppe.wagon/5ee85770dfbbbdb9/optimized/ql-v1/480w-webp-lossless-46497c22552dcab4.webp",
+            "mimeType": "image/webp",
+            "bytes": 187648,
+            "sha256": "46497c22552dcab47a20f618168f2b2d7a43f00d91c9582fd8891c457a7ac23c",
+            "width": 480,
+            "height": 240,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "steppe/media.steppe.wagon/5ee85770dfbbbdb9/optimized/ql-v1/1440w-source-jpeg-5ee85770dfbbbdb9.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 288731,
+            "sha256": "5ee85770dfbbbdb9faa626cd7be0f8eb2bfdca354675bf52f6e7878b5785a174",
+            "width": 1440,
+            "height": 720,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "steppe/media.steppe.wagon/5ee85770dfbbbdb9faa626cd7be0f8eb2bfdca354675bf52f6e7878b5785a174/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 288731,
+        "sha256": "5ee85770dfbbbdb9faa626cd7be0f8eb2bfdca354675bf52f6e7878b5785a174",
+        "width": 1440,
+        "height": 720
+      }
+    },
+    {
       "id": "media.uruk.clay-envelope",
       "locator": {
         "provider": "object-storage",

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" width="600" height="190" font-family="sans-serif" font-size="28" fill="#30251f">
+<title>Teaching relationships only. No reconstruction of positions, scale or measurements.</title>
+<rect width="600" height="190" fill="#faf5e7"/>
+<path d="M0 112Q90 97 250 110T600 97V190H0" fill="#e0be7e"/><path d="M0 134Q160 90 310 134T600 116" stroke="#357d87" stroke-width="20" fill="none"/><g fill="#72523c"><path transform="translate(374 60)" d="M0 44V16L26 0L52 16V44Z"/><path transform="translate(430 60)" d="M0 44V16L26 0L52 16V44Z"/><path transform="translate(486 60)" d="M0 44V16L26 0L52 16V44Z"/></g><text x="30" y="54">Herding settlement</text><text x="30" y="92">Cattle and grassland</text><text x="411" y="178">River</text>
+</svg>

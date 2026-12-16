@@ -733,6 +733,50 @@
       ]
     },
     {
+      "id": "media.steppe.hero",
+      "collection": "steppe",
+      "sourcePath": "public/images/steppe/hero.jpg",
+      "fallbackPath": "/images/optimized/steppe/hero.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960
+      ]
+    },
+    {
+      "id": "media.steppe.lines",
+      "collection": "steppe",
+      "sourcePath": "public/images/steppe/lines.png",
+      "fallbackPath": "/images/optimized/steppe/lines.optimized.webp",
+      "preset": "drawing",
+      "widths": [
+        480,
+        960
+      ]
+    },
+    {
+      "id": "media.steppe.team",
+      "collection": "steppe",
+      "sourcePath": "public/images/steppe/team.jpg",
+      "fallbackPath": "/images/optimized/steppe/team.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960
+      ]
+    },
+    {
+      "id": "media.steppe.wagon",
+      "collection": "steppe",
+      "sourcePath": "public/images/steppe/wagon.jpg",
+      "fallbackPath": "/images/optimized/steppe/wagon.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960
+      ]
+    },
+    {
       "id": "media.uruk.clay-envelope",
       "collection": "uruk",
       "sourcePath": "public/images/inventions/clay_envelope.jpg",

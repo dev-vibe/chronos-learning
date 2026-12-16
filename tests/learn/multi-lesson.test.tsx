@@ -117,6 +117,7 @@ describe('multi-lesson Learn runtime', () => {
       'lesson.nubia.kerma-and-nile-world',
       'lesson.mesopotamia.akkadian-empire',
       'lesson.bronze-age.exchange-networks',
+      'lesson.steppe.chariots-and-mobility',
       'lesson.mesopotamia.law-and-kingship',
       'lesson.china.shang-bronze-and-writing',
     ]);
