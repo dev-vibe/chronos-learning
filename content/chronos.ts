@@ -18,11 +18,12 @@ import { hammurabiContent } from './lessons/law-kingship-hammurabi-babylon';
 import { steppeContent } from './lessons/steppe-mobility-and-the-chariot';
 import { exchangeContent } from './lessons/bronze-age-exchange-networks';
 import { shangContent } from './lessons/shang-power-bronze-and-oracle-bones';
+import { diplomacyContent } from './lessons/diplomacy-and-rivalry-in-the-late-bronze-age';
 import { worldHistoryJourney } from './journeys/world-history';
 import { journeyInvitations } from './journeys/invitations';
 
 export const chronosContent = assembleContent(
-  [homoSapiensOriginsContent, migrationsAncientDnaContent, sahulCrossingContent, manyBeginningsOfFarmingContent, farmingSettlementsContent, animalsHerdingContent, wheelsMetalsContent, urukContent, earlyWritingSystemsContent, egyptNileStateContent, caralAndeanUrbanismContent, pyramidsPowerStateLaborContent, indusContent, kermaContent, akkadContent, exchangeContent, steppeContent, hammurabiContent, shangContent],
+  [homoSapiensOriginsContent, migrationsAncientDnaContent, sahulCrossingContent, manyBeginningsOfFarmingContent, farmingSettlementsContent, animalsHerdingContent, wheelsMetalsContent, urukContent, earlyWritingSystemsContent, egyptNileStateContent, caralAndeanUrbanismContent, pyramidsPowerStateLaborContent, indusContent, kermaContent, akkadContent, exchangeContent, steppeContent, hammurabiContent, shangContent, diplomacyContent],
   [worldHistoryJourney],
   journeyInvitations,
 );

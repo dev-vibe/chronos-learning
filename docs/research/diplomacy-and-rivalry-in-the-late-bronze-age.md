@@ -19,7 +19,7 @@
 
 **Decision** — Approve this direction or flag a change by number. I’d keep Queen Puduhepa’s seal and role in a later royal marriage brief and save the Assyrian dispute for a deeper journey.
 
-[Source ledger](#source-ledger) · [Research packet](#recent-challenge-audit-stages-3a3b) · [Earlier proposal](https://github.com/dev-vibe/chronos-learning/blob/96552607b7e58eaaddb9f52fcb8bc5633f471b13/docs/research/diplomacy-and-rivalry-in-the-late-bronze-age.md) · Awaiting Carlin’s direction.
+[Source ledger](#source-ledger) · [Research packet](#recent-challenge-audit-stages-3a3b) · [Earlier proposal](https://github.com/dev-vibe/chronos-learning/blob/96552607b7e58eaaddb9f52fcb8bc5633f471b13/docs/research/diplomacy-and-rivalry-in-the-late-bronze-age.md) · Direction approved by Carlin, 2026-12-18. Prototype approval pending.
 
 ## Work boundary
 
@@ -40,7 +40,7 @@ Production record version: 2
 
 ## Node proposal
 
-Provisional until Stage 3B; refine this brief in place, preserving the decision card and dated response.
+Direction accepted on 2026-12-18. The early card remains above.
 
 - Essential question: What did kings owe each other when they called each other “brother”?
 - Durable understanding: Great kings addressed each other as equals and pressed claims on each other. They could still fight. A treaty could turn yesterday’s opponent into someone obliged to send help.
@@ -71,6 +71,8 @@ Access date 2026-12-18. Original review by Claude. Second pass by Codex marked b
 
 | Source ID | Citation/link | Type/expertise | Role | Claims supported and exact location | Limits/bias | Corroboration | Rights | Review |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| source.diplomacy.atlas | Mark Altaweel and Andrea Squitieri, [Revolutionizing a World](https://discovery.ucl.ac.uk/id/eprint/10043503/1/Revolutionizing-a-World.pdf#page=44), UCL Press | Archaeological synthesis | Supporting | Fig. 2.3, relative geography only | Multiple dates and maximum extents. Reject adjacent prose pairing Muwatalli with the treaty in light of the named parties in the text. | Knott on the Levant, Bryce on Syria | Research only | Codex, 2026-12-18 |
+| source.diplomacy.tyre-text | William Moran, Amarna Texts, no. 103, see linked Met edition in the met-tyre record | Specialist edition | Central | pp. 150–151, EA 153 lines 1–20 | Last lines uncertain | Same object as met-tyre | Paraphrase | Codex, 2026-12-18 |
 | source.diplomacy.gestoso | Graciela Gestoso Singer, [The gold and silver hoard from Tell El-Amarna](https://www.ub.edu/ipoa/wp-content/uploads/2021/08/20132AuOrGestoso.pdf#page=5), Aula Orientalis 31/2 (2013), pp. 249–259 | Specialist study of exchange | Central supporting | p. 253, EA 8 discussion and n. 41. Demand for repayment after reported killings in Canaan and warning of danger to envoys. | Another reading of the same accusation. Wording of punishment differs. | Moran EA 8, no independent witness to attack | Paraphrase | Codex read relevant discussion |
 | source.diplomacy.met-tyre | The Met, [24.2.12](https://www.metmuseum.org/art/collection/search/544696) and William Moran, [Amarna Texts, no. 103](https://resources.metmuseum.org/resources/metpublications/pdf/Cuneiform_Texts_in_The_Metropolitan_Museum_of_Art_Volume_I_Tablets_Cones_and_Bricks_of_the_Third_.pdf#page=206), pp. 150–151 | Object and specialist edition | Central supporting | EA 153 lines 1–2, 3–11 and 12–20. Abi-milku of Tyre calls himself a servant and reports obedience. The museum interprets the appeal as seeking protection. Clay, 7.7 × 5.2 cm. | Reading of the closing appeal is uncertain. Distinct tablet from EA 8 or EA 15. Give dimensions, no true-size screen claim. | Knott for convention, EA 8 for contrast | Object image marked Public Domain. Paraphrase text. | Codex read record and edition |
 | source.diplomacy.pallavini | Marta Pallavini, [The Case Studies](https://doi.org/10.1515/9783111712383-004), De Gruyter (2025), §2.2 | Hittitologist comparing sources across time | Central supporting | pp. 27–29, CTH 81 obv. ii 69–73 and KUB 21.17 obv. i 14–21, the Egyptian bulletin and poem. p. 31, earlier Amarna correspondence and gifts. | The Hittite retrospective does not name the battlefield. Participation in the campaign is explicit, identification with Kadesh is historical analysis. | Bryce pp. 2, 4 and EA 41 | CC BY 4.0, paraphrase | Codex read relevant sections |
@@ -143,7 +145,7 @@ Provisional synthesis: A ruler might press a claim by invoking equality, loyalty
 
 Possible effect on essential question and central argument: shift from methods of communication to what rulers could ask of one another. Keep the earlier letters and later agreement distinct in time, parties and purpose. The war was over competing power in Syria, not the missed gifts or the attack on merchants.
 
-Required main-lesson highlights if approved: the messenger warning, the contrast in rank, Hatti’s earlier appeal over gifts, the shift from opposing armies to conditional aid. Give Hattusa a concrete setting. Use the Egyptian description of Puduhepa’s seal to introduce her role in later marriage negotiations. Preserve the distinction between the queen and the daughter. No claim that the silver tablet itself survives.
+Approved highlights: the messenger warning, the contrast in rank, Hatti’s earlier appeal over gifts, the shift from opposing armies to conditional aid. Give Hattusa a concrete setting. Use the Egyptian description of Puduhepa’s seal to introduce her role in later marriage negotiations. Preserve the distinction between the queen and the daughter. No claim that the silver tablet itself survives.
 
 Candidates for the big question (Stage 6A decides): responsibility for harm done in territory a ruler claims to control, or the risks of promising help before knowing who might attack.
 
@@ -153,6 +155,158 @@ Judgments requested: approve the revised focus as a whole or identify the change
 
 Packet shared (date/link): [first proposal](https://github.com/dev-vibe/chronos-learning/blob/96552607b7e58eaaddb9f52fcb8bc5633f471b13/docs/research/diplomacy-and-rivalry-in-the-late-bronze-age.md) and [revised proposal in #112](https://github.com/dev-vibe/chronos-learning/pull/112), 2026-12-18.
 
-Product-owner response (date and reference): second pass requested 2026-12-18 in “Chronos:next lesson”. Direction approval pending.
+Product-owner response (date and reference): on 2026-12-18, in “Chronos:next lesson”, Carlin replied **“agree, let’s go”** to the [second direction](https://github.com/dev-vibe/chronos-learning/blob/82a51c01adb71e93364857066925ba86f983de7b/docs/research/diplomacy-and-rivalry-in-the-late-bronze-age.md) and workflow proposal #113. All four beats accepted. This covers research direction only for #112.
 
-Follow-up research and disposition: see coverage statement and revised rows above. Resume at Stage 4 only after explicit direction approval.
+Follow-up research and disposition: see coverage statement and revised rows above. Proceed to the draft.
+
+## Claim ledger
+
+The full source IDs and locators follow. Review here means a text check by the authoring agent on 2026-12-18. Human editorial, rights and historical decisions are pending.
+
+| Claim ID and wording | Kind | Certainty | Sources | Limits | Perspective and learner treatment | Review |
+| --- | --- | --- | --- | --- | --- | --- |
+| claim.diplomacy.complaint — Babylon’s king reports that his merchants were killed and robbed in Canaan. He holds Egypt responsible for intervening and demands repayment and punishment. | observation | high | moran-1992, gestoso | One party’s accusation. Keep remedies general where translations differ. | Attribute to sender. No judgment of guilt. | Checked |
+| claim.diplomacy.envoy — The king warns that further attacks could cut off messengers and asks for his own messenger back promptly with Egypt’s decision. The opening greets the pharaoh, family, horses and chariots. | observation | high | moran-1992, gestoso | A risk, no known outcome here. | Let the messenger’s return frame the risk. | Checked |
+| claim.diplomacy.places — Babylon lay east of Canaan, on the eastern side of the Mediterranean world. Egypt controlled cities in the Levant, including coastal Tyre. | interpretation | high | atlas, knott-2016, gestoso | Give relative locations. No merchant itinerary or precise borders. | Give named rulers a local voice. | Checked |
+| claim.diplomacy.clay — The fourteenth-century BCE letters found at Amarna in Egypt include clay tablets with wedge-shaped writing in Akkadian. Scribes pressed a reed stylus into soft clay. | observation | high | knott-2016, met-tyre | No exact findspot. | Show scribes at work. | Checked |
+| claim.diplomacy.rank — Rulers of large independent kingdoms could address one another as brothers to claim equal standing. Smaller rulers under Egypt used servant language. | interpretation | high | knott-2016, moran-1992, tyre-text | Political convention alone establishes neither kinship nor a duty to send troops. | Read the two greetings together. | Checked |
+| claim.diplomacy.tyre — On a tablet 7.7 cm tall, Tyre’s ruler calls himself a servant, describes bowing seven times and seven times again, and reports obedience. | observation | high | met-tyre, tyre-text | Formula on clay. Do not stage a physical audience. | Distinguish greeting from action. | Checked |
+| claim.diplomacy.protection — Tyre’s ruler appears to seek protection in return for loyalty. | interpretation | moderate | tyre-text, met-tyre, knott-2016 | Mark interpretation because final phrases are broken. | Use seems. | Checked |
+| claim.diplomacy.gifts — An earlier king of Hatti invokes his friendship with the new pharaoh’s father, asks for gifts and lists silver vessels shaped like a stag and a young ram among his own gifts. | observation | high | moran-1992, pallavini, atlas | The recipient’s identity is disputed. No proven delivery. The point of dispatch is not recorded. Use only the distance between courts. | Emphasize the new reign. | Checked |
+| claim.diplomacy.walls — At Hattusa in central Anatolia in modern Turkey, builders used unbaked mud bricks above stone foundations. Tower models helped guide a modern reconstruction of 65 metres of wall. | observation | high | dai, atlas | Separate ancient fabric from the experiment. | Show what builders made and what was rebuilt. | Checked |
+| claim.diplomacy.battle — As Hittite power spread into Syria both kingdoms claimed Kadesh. About 1274 BCE Ramesses II fought the army of the Hittite king Muwatalli II there. | interpretation | high | bryce-2006, memphis | Avoid a direct causal line from gift complaints. | Set the rival claims in Syria. | Checked |
+| claim.diplomacy.command — Hattusili, the Hittite king’s younger brother, commanded troops and chariots on that campaign. He later ruled Hatti. | interpretation | high | pallavini, bryce-2006 | Royal retrospective omits battle name. No immediate succession. | Name the brother who becomes king. | Checked |
+| claim.diplomacy.result — Ramesses presented a victory on temple walls. His army withdrew and campaigns continued in the region. | observation | high | memphis, bryce-2006, pallavini | Separate portrayal from result. | Separate two readings of victory. | Checked |
+| claim.diplomacy.benefit — Egypt faced threats from the west and Hatti from the east. Peace could free troops, but a request for aid could pull the other party into a war. | interpretation | moderate | bryce-2006, anet-goetze, anet-goetze | One possible benefit. The kings’ priorities are not recorded here. | Explain the practical benefit, avoid mind reading. | Checked |
+| claim.diplomacy.treaty — About 1259 BCE Ramesses and Hattusili made peace as brothers and pledged not to invade each other to take territory. Each court sent a version on silver. | observation | high | bryce-2006, anet-goetze, anet-wilson | Approximate BCE dates. Surviving copies differ from lost silver tablets. | Identify the two kings. | Checked |
+| claim.diplomacy.aid — If attacked by a foreign enemy, either ruler could call for help. The other pledged infantry and chariots. | observation | high | anet-goetze, bryce-2006 | Conditional promise. Neither compliance nor an automatic deployment. | Keep the request condition visible. | Checked |
+| claim.diplomacy.queen — Egypt’s account describes Hattusili’s seal and Queen Puduhepa’s on opposite sides. Later she corresponded with Ramesses over a marriage between him and her daughter. | observation | high | anet-wilson, archaeology-2010 | Keep the daughter distinct from the queen. No disputed cause of delay. | Give the queen an action of her own. | Checked |
+
+## Central claim support
+
+| Claim ID | Source ID | Locator | Review |
+| --- | --- | --- | --- |
+| claim.diplomacy.complaint | source.diplomacy.moran-1992 | passage EA 8 lines 8–33 | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.complaint | source.diplomacy.gestoso | p. 253, EA 8 and note 41 | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.envoy | source.diplomacy.moran-1992 | passage EA 8 lines 1–7 and 22–47 and notes 8–13 | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.envoy | source.diplomacy.gestoso | p. 253, warning to Pharaoh | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.places | source.diplomacy.atlas | fig. 2.3, Babylon, Tyre and Egypt | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.places | source.diplomacy.knott-2016 | passage on Levantine cities and the Egyptian king | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.places | source.diplomacy.gestoso | p. 253, Canaan in EA 8 | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.clay | source.diplomacy.knott-2016 | passage opening the essay and discussion of cuneiform | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.clay | source.diplomacy.met-tyre | object 24.2.12, medium and historical description | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.rank | source.diplomacy.knott-2016 | passage distinguishing two types of correspondence | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.rank | source.diplomacy.moran-1992 | passage EA 8 lines 1–12 | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.rank | source.diplomacy.tyre-text | passage EA 153 lines 1–11 | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.tyre | source.diplomacy.met-tyre | object 24.2.12, dimensions | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.tyre | source.diplomacy.tyre-text | passage EA 153 lines 1–11 | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.protection | source.diplomacy.tyre-text | passage EA 153 lines 12–20, restorations | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.protection | source.diplomacy.met-tyre | object 24.2.12, curatorial description | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.protection | source.diplomacy.knott-2016 | passage identifying Abi-milku’s practical purpose | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.gifts | source.diplomacy.moran-1992 | passage EA 41 lines 14–22 and 39–43, notes 2, 11 and 12 | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.gifts | source.diplomacy.pallavini | p. 31, Amarna letters from Hatti | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.gifts | source.diplomacy.atlas | fig. 2.3, Hatti and Egypt | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.walls | source.diplomacy.dai | passage on Hattusa, foundations, models and 2003–05 construction | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.walls | source.diplomacy.atlas | fig. 2.3, Anatolia | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.battle | source.diplomacy.bryce-2006 | p. 2, Syrian expansion and campaign | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.battle | source.diplomacy.memphis | passage on the battle of Kadesh and its location | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.command | source.diplomacy.pallavini | pp. 27–28, CTH 81 ii 69–73 and KUB 21.17 | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.command | source.diplomacy.bryce-2006 | pp. 2 and 4, youngest child of Mursili, command of northern forces | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.result | source.diplomacy.memphis | passage introducing Kadesh and subsequent campaigns | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.result | source.diplomacy.bryce-2006 | p. 2, withdrawal | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.result | source.diplomacy.pallavini | p. 29, bulletin and poem | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.benefit | source.diplomacy.bryce-2006 | pp. 3–4 and 8–10, regional and dynastic concerns | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.benefit | source.diplomacy.anet-goetze | passage obverse 25–40, help and succession | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.benefit | source.diplomacy.anet-goetze | passage obverse 25–35 | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.treaty | source.diplomacy.bryce-2006 | p. 1, versions and date | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.treaty | source.diplomacy.anet-goetze | passage obverse 15–25, brotherhood and territory | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.treaty | source.diplomacy.anet-wilson | pp. 199–201, Egyptian text | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.aid | source.diplomacy.anet-goetze | passage obverse 25–35, foreign enemy clauses | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.aid | source.diplomacy.bryce-2006 | p. 4, Egyptian aid to Hatti | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.queen | source.diplomacy.anet-wilson | p. 201, Description of the Tablet | Codex, 2026-12-18, close-reviewed |
+| claim.diplomacy.queen | source.diplomacy.archaeology-2010 | passage on the treaty seal and marriage correspondence | Codex, 2026-12-18, close-reviewed |
+
+## Content triage
+
+| Candidate | Priority | Reason | Destination |
+| --- | --- | --- | --- |
+| Merchant complaint, form of address, Tyre | Essential | Equal and subordinate rulers have distinct expectations | 1–2 |
+| Wall builders, gifts | Essential | Picture the first Hittite setting and see the link between rulers change at succession | 3 |
+| War, brothers and treaty | Essential | A written pact could establish a specific obligation | 4–5 |
+| Queen’s seal and correspondence | Supporting | Identify a participant besides the two men | 5 |
+| Assyria, dowry, fugitives and fragment | Deferred | New questions or uncertain detail | Deeper journeys |
+| Battle ends in immediate peace, identical Hittite kings, universal promise of protection | Rejected | Contradicted by the texts | Omit |
+
+## Learning blueprint
+
+Indispensable vocabulary: pharaoh, brother as an equal, treaty. Recognize Hatti as the kingdom and Hattusili as a person.
+Historical-thinking move: distinguish a request from an obligation by looking for what triggers a specific action.
+Retrieve: lesson.bronze-age.exchange-networks introduced letters and goods moving with people. Recall chariots from lesson.steppe.chariots-and-mobility.
+Extend: follow the danger to the messenger as well as the merchants and the wider consequences of asking for aid.
+Revisit: in lesson.bronze-age.transformation (planned), compare where contacts changed or continued. The journey framing links back to the contemporary Shang records.
+Reasoning progression: start from two greetings, test what they imply against war, then interpret a reciprocal promise.
+Transfer plan: reason from Egypt’s position about a call for help that could come when Egypt itself is safe. Later test a new route interruption in the transformation lesson if evidence permits.
+Completion versus mastery: best selection and a sincere short explanation enable explicit completion only when published. A later independent explanation of why an ally may be a liability would demonstrate transfer.
+Required sincere-attempt evidence: select the promised action and justify a choice using a detail from this agreement.
+Story spine: the messenger who needs an answer, and the hypothetical messenger who already has one in writing.
+Memorable moments: good wishes for chariots, a silver cup shaped like a stag, and the commander who could one day call on his opponents’ chariots.
+
+## Kid's question
+
+Kid's question: What did kings owe each other when they called each other brother?
+Kid's answer: They were saying they were equals. The same kingdoms could exchange gifts and go to war generations later. After a war, two kings wrote down when each would have to send soldiers to help the other.
+Big question: Would you risk sending soldiers away in exchange for the same protection?
+How we know, in one line: compare what the letters ask for with what the two kings actually promised in the treaty.
+
+## Section/component storyboard
+
+| Order | Section ID | Heading | Point | Purpose | Claims (diplomacy) | Module | Action | Transition |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | section.diplomacy.road | An attack in Canaan | Babylon’s king wanted Egypt to act because Egypt’s own messengers could be next. | Open on the urgent return and locate the disputed responsibility. | complaint envoy places rank | prose | Where did the merchants stop? Locate Canaan on the eastern Mediterranean coast, northeast of Egypt and west of Babylon. Show places without an invented route. | What does the greeting mean? |
+| 2 | section.diplomacy.letters | Two letters to Egypt | Babylon spoke to Egypt as an equal. Tyre owed Egypt obedience and expected protection. | Let the reader compare two openings on clay and hear the difference in rank. | clay rank tyre protection places | prose | Inspect the wedge marks on Tyre’s small clay letter, Met 24.2.12. Its ruler calls himself a servant. Babylon’s letter is a different tablet. | Would a new king keep up a friendship? |
+| 3 | section.diplomacy.gifts | Gifts for a new king | Hatti’s king asked a new ruler to continue a friendship by sending gifts. | Introduce Hatti through its builders and one specific exchange. | walls gifts rank | prose | At Hattusa, separate the surviving stone base from the towers rebuilt in mud brick. Show a close view of how builders laid the wall. | What could bring these kingdoms to war? |
+| 4 | section.diplomacy.kadesh | The battle at Kadesh | Two kingdoms claimed the same city. A future king led chariots against Egypt. | Distinguish the reigning king from his brother and the victory story from the outcome. | battle command result | prose | The campaign and withdrawal are told in words. No battle scene implying an uncontested victory. | Why make peace? |
+| 5 | section.diplomacy.peace | The treaty between Egypt and Hatti | The old enemies put in writing when each had to send help. | Connect the strategic gain to the cost of a reciprocal promise and make the queen visible. | benefit treaty aid queen command | prose and knowledge | Compare the promises in both directions in live text. The two seals are known through a description. | Would you agree? |
+| 6 | section.diplomacy.questions | Questions about the treaty | A promise to receive help was also a promise to risk soldiers. | Check the trigger for aid and invite a reasoned choice. | aid benefit | prompts | Use the agreement above to weigh the choice without a new picture. | Finish explicitly. |
+
+## Terms
+
+| Term | Label | Kind | Definition | Gloss | Featured | Primary section | Claims | Marked in |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| term.diplomacy.canaan | Canaan | place | A region along the eastern Mediterranean coast. During the time of these letters, many local rulers there answered to Egypt. | Land where the merchants stopped | yes | road | places complaint | road |
+| term.diplomacy.pharaoh | pharaoh | word | A title for the ruler of ancient Egypt. | — | no | road | rank | road |
+| term.diplomacy.tyre | Tyre | place | Its ruler wrote to Egypt about the orders he had followed. | Coastal city under Egyptian rule | yes | letters | tyre places | letters |
+| term.diplomacy.hatti | Hatti | place | A kingdom with its capital in what is now Turkey. Its kings competed with Egypt for control of cities in Syria. | Kingdom of the Hittites | yes | gifts | walls battle | gifts |
+| term.diplomacy.ramesses | Ramesses II | person | The pharaoh whose army fought the Hittites at Kadesh. He later made peace with their new king. | Egypt’s king at Kadesh | yes | kadesh | battle treaty | kadesh |
+| term.diplomacy.hattusili | Hattusili | person | Hattusili III led soldiers and chariots against Egypt. Years later he and Ramesses agreed to help defend each other. | Hittite commander who later became king | yes | kadesh | command aid | kadesh |
+| term.diplomacy.treaty | treaty | word | A formal agreement. This one set out what help each king promised if the other was attacked. | An agreement between rulers or countries | yes | peace | treaty aid | peace |
+
+## Media decisions
+
+Everything here is a proposed commitment for the next stage. No asset acquired or published. The draft carries the spatial and historical argument in text. Section annotations are development only.
+
+| Intention | Section | Question and accessible equivalent | Form and basis | Commitment |
+| --- | --- | --- | --- | --- |
+| diplomacy.locator | road | Where was Canaan relative to the sender and recipient? Eastern shore, northeast of Egypt, west of Babylon. | Historical map, places. Use a reviewed Natural Earth physical base, check cities against fig. 2.3 and regional relationships against the letters. Start with Egypt, Canaan, Babylon and Mediterranean Sea. No route, disputed boundaries or invented coast. Check labels at phone size. | Required. Complete map brief, rights and fidelity review before release. |
+| diplomacy.tyre | letters | How small was the surface that carried a ruler’s plea? Wedge marks across clay 7.7 cm high. | Direct evidence, Met 24.2.12. Show whole object, label as Tyre’s letter. Never stand it in for EA 8. | Required. Public domain record, verify original and crop. |
+| diplomacy.wall | gifts | What did builders at the capital make? Stone foundation under mud brick towers. | Hattusa, DAI and archaeological reconstruction. Label the rebuilt part. | Required view, prefer a licensed photograph of the reconstruction. Clear rights or use a reference-based reconstruction and label it. |
+| diplomacy.pact | peace | Which army had to move? Each side is named in text. | Two parallel clauses set in live type. | Required text in place. No need for a modern facsimile. |
+
+Opening: a dramatized attack would invent participants and a route. Prefer a restrained reconstruction of a scribe’s hand pressing a reed into damp clay, grounded in the Met record, if a reviewed period reference for the hand, tool and work surface exists. Otherwise use the locator as the opening visual. Do not invent readable text. No battle painting, wedding, audio or video. Test the three essential views in both themes, including their alternatives and rights at final review.
+
+## Knowledge Card decision
+
+Decision: one artifact, Witness, card.diplomacy.tyre-letter. Unlock from lesson.bronze-age.diplomacy-and-rivalry on parent pass. Subject: A letter from Tyre, 14th century BCE, Tyre to Egypt. Show the whole Met tablet. Facts: just over three inches tall, wedge marks on clay, its writer calls himself the pharaoh’s servant. Reveal “A letter from Tyre” — You spotted the difference between asking as a servant and asking as a brother. See met-tyre, tyre-text and knott-2016. Hold final art and registration for approval.
+
+## Prompt rationale
+
+| Prompt | Wording | Target | What comes first | Misreading |
+| --- | --- | --- | --- | --- |
+| prompt.diplomacy.aid | [An invasion](../../content/lessons/diplomacy-and-rivalry-in-the-late-bronze-age.ts) | Conditional defence | Appeal, gift exchange, then both promises | Mistaking news of an invasion or a request to join an attack for a call to defend an ally |
+| prompt.diplomacy.risk | [A choice about the promise](../../content/lessons/diplomacy-and-rivalry-in-the-late-bronze-age.ts) | Protection and cost | Fighting elsewhere, duties in both directions | Giving an opinion without a reason from the story |
+
+Guess before reading: omitted. Understanding this form of address depends on seeing both greetings first.
+
+## Ages 11–15 transformations
+
+Give Canaan’s location before explaining responsibility. Save the word treaty for the act of making one. Name only the Hittite brother who returns as king. Distinguish two generations of rulers and two uses of brother. Keep the violent accusation plain, with no attack scene. Use parallel sentences for the two directions of aid.
