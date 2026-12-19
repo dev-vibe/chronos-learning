@@ -752,6 +752,86 @@
       }
     },
     {
+      "id": "media.diplomacy.ford",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/diplomacy/ford.optimized.jpg",
+          "width": 1600,
+          "height": 640
+        },
+        "variants": [
+          {
+            "objectKey": "diplomacy/media.diplomacy.ford/d04c9201e76a71d7/optimized/ql-v1/480w-webp-lossless-91a6a7ea2e227545.webp",
+            "mimeType": "image/webp",
+            "bytes": 154376,
+            "sha256": "91a6a7ea2e2275450fc3516395dab3d90db7b323d6d43489d8ac088bfd982a17",
+            "width": 480,
+            "height": 192,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "diplomacy/media.diplomacy.ford/d04c9201e76a71d7/optimized/ql-v1/960w-webp-lossless-ef12a9f213bc6767.webp",
+            "mimeType": "image/webp",
+            "bytes": 594754,
+            "sha256": "ef12a9f213bc676732d2337cdc4392e38493f04df3ab7824a8afee6ff9210c0f",
+            "width": 960,
+            "height": 384,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "diplomacy/media.diplomacy.ford/d04c9201e76a71d7/optimized/ql-v1/1600w-source-jpeg-d04c9201e76a71d7.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 648103,
+            "sha256": "d04c9201e76a71d7df5a36c190f83bee1d6a06588f11003f6bb787ecdb72602f",
+            "width": 1600,
+            "height": 640,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "diplomacy/media.diplomacy.ford/d04c9201e76a71d7df5a36c190f83bee1d6a06588f11003f6bb787ecdb72602f/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 648103,
+        "sha256": "d04c9201e76a71d7df5a36c190f83bee1d6a06588f11003f6bb787ecdb72602f",
+        "width": 1600,
+        "height": 640
+      }
+    },
+    {
       "id": "media.diplomacy.locator",
       "locator": {
         "provider": "object-storage",

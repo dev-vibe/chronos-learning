@@ -7,6 +7,18 @@ const lessonId = 'lesson.bronze-age.diplomacy-and-rivalry';
 
 export const diplomacyMediaSources: Source[] = [
   {
+    ...reviewed, id: 'source.diplomacy.wilson-battle', title: 'The Texts of the Battle of Kadesh',
+    publisher: 'John A. Wilson · University of Chicago Press',
+    url: 'https://www.journals.uchicago.edu/doi/10.1086/370157',
+    licenseOrUse: 'The Record, lines 3–22, the Poem, lines 23, 38 and 53–54, and the relief caption on the arrival of reinforcements. Egyptian royal accounts. Short excerpt from the companion’s speech.',
+  },
+  {
+    ...reviewed, id: 'source.diplomacy.chariots', title: 'The Great Karnak Inscription of Merneptah',
+    publisher: 'Colleen Manassa · Yale Egyptological Seminar',
+    url: 'https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Egypt-Libya/PerireBattle-Manassa2003.pdf#page=93',
+    licenseOrUse: 'Page 79 on three-man chariots at Kadesh, spears and shields. Factual background only.',
+  },
+  {
     ...reviewed, id: 'source.diplomacy.relief', title: 'Natural Earth shaded relief and coastlines',
     publisher: 'Natural Earth contributors',
     url: 'https://www.naturalearthdata.com/downloads/50m-raster-data/50m-cross-blend-hypso/',
@@ -43,6 +55,14 @@ const tabletLabel = 'Surviving clay letter · The Metropolitan Museum of Art, 24
 
 export const diplomacyMedia: MediaAsset[] = [
   {
+    id: 'media.diplomacy.ford', locator: mediaLocator('media.diplomacy.ford'),
+    alt: 'Two horses throw up a sheet of water. Three men brace themselves in the chariot behind them, one holding a shield and another a spear.',
+    depictionMode: 'evidence-based-reconstruction', depictionLabel: 'Hittite chariots at Kadesh · about 1274 BCE',
+    sourceIds: ['source.diplomacy.wilson-battle', 'source.diplomacy.chariots'],
+    rightsLabel: 'Chronos · original AI-assisted historical illustration',
+    reviewStatus: 'approved', visualBriefRef: lifecycle,
+  },
+  {
     id: 'media.diplomacy.locator', locator: mediaLocator('media.diplomacy.locator'),
     alt: 'The inset marks where Africa meets Asia. Canaan lies beside the Mediterranean, northeast of Egypt and west of Babylon. Tyre is on the coast. Amarna is inland in Egypt.',
     depictionMode: 'map', depictionLabel: 'Locator with modern coastlines', sourceIds: places,
@@ -69,7 +89,7 @@ export const locator: LessonModule = {
   id: 'module.diplomacy.locator', type: 'historical-map', mediaId: 'media.diplomacy.locator',
   title: 'Egypt, Canaan and Babylon', eyebrow: 'Where the merchants stopped',
   periodLabel: 'Around 1350 BCE', focusPlace: 'Canaan',
-  body: 'Start at Babylon and look west until you reach the sea. The merchants stopped in Canaan. Now follow the coast southwest to Egypt, where their king sent his complaint.',
+  body: 'Look west from Babylon to the coast. That strip of land is Canaan. Why would a king in Babylon expect Egypt to solve a murder there?',
   modernContext: 'Egypt is in northeast Africa. Canaan lay to its northeast, along the coast of western Asia. Farther north was Hatti, in what’s now Turkey.',
   accessibleSummary: 'Canaan was west of Babylon and northeast of Egypt. Tyre was a coastal city in Canaan. Amarna was in Egypt, where the letters turned up.',
   compactLabel: 'Modern coastlines · ancient places',
@@ -90,8 +110,8 @@ export const tyreLetter: LessonModule = {
 export const wallView: LessonModule = {
   id: 'module.diplomacy.wall-view', type: 'evidence', mediaId: 'media.diplomacy.wall', layout: 'stacked',
   title: 'A rebuilt wall at Hattusa', artifactLabel: 'Hittite capital · modern reconstruction',
-  body: 'Look for the rough stones under this modern copy of the wall. At Hattusa, ancient stone foundations survived after the mud bricks wore away. How did the team know what to build on top?',
-  scaleNote: 'Archaeologists found small models of walls with towers. Those models helped the team rebuild this stretch of wall.',
+  body: 'A messenger carrying the pharaoh’s reply to the Hittite capital would have seen walls of mud brick on a stone base. After the bricks crumbled, how did anyone know what the towers looked like?',
+  scaleNote: 'Small models of towers survived. Builders used them and the stone foundations to recreate the wall you see here.',
   claimIds: ['claim.diplomacy.walls'], sourceIds: wall,
 };
 

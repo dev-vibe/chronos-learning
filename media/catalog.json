@@ -140,6 +140,18 @@
       ]
     },
     {
+      "id": "media.diplomacy.ford",
+      "collection": "diplomacy",
+      "sourcePath": "public/images/diplomacy/ford.jpg",
+      "fallbackPath": "/images/optimized/diplomacy/ford.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
       "id": "media.diplomacy.locator",
       "collection": "diplomacy",
       "sourcePath": "public/images/diplomacy/locator.jpg",
