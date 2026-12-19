@@ -17,7 +17,7 @@
 | 3 | A Hittite king asks Egypt’s new ruler to keep sending gifts. Generations later the two kingdoms fight at Kadesh. | Hattusa’s walls |
 | 4 | One of the Hittite commanders later becomes king. He and Ramesses pledge to send troops if the other asks for help against an invader. | Compare both promises |
 
-**Decision** — Approve this direction or flag a change by number. I’d keep Queen Puduhepa’s seal and role in a later royal marriage brief and save the Assyrian dispute for a deeper journey.
+**Approved direction** — Keep Queen Puduhepa’s seal and role in a later royal marriage brief and save the Assyrian dispute for a deeper journey. [Review the learner prototype](#learner-prototype-review).
 
 [Source ledger](#source-ledger) · [Research packet](#recent-challenge-audit-stages-3a3b) · [Earlier proposal](https://github.com/dev-vibe/chronos-learning/blob/96552607b7e58eaaddb9f52fcb8bc5633f471b13/docs/research/diplomacy-and-rivalry-in-the-late-bronze-age.md) · Direction approved by Carlin, 2026-12-18. Prototype approval pending.
 
@@ -310,3 +310,82 @@ Guess before reading: omitted. Understanding this form of address depends on see
 ## Ages 11–15 transformations
 
 Give Canaan’s location before explaining responsibility. Save the word treaty for the act of making one. Name only the Hittite brother who returns as king. Distinguish two generations of rulers and two uses of brother. Keep the violent accusation plain, with no attack scene. Use parallel sentences for the two directions of aid.
+
+## Learner-prototype review
+
+World History 23 · `lesson.bronze-age.diplomacy-and-rivalry` · high-risk · 2026-12-18
+
+Carlin approved the [research direction at 82a51c0](https://github.com/dev-vibe/chronos-learning/blob/82a51c01adb71e93364857066925ba86f983de7b/docs/research/diplomacy-and-rivalry-in-the-late-bronze-age.md). [First prototype](https://github.com/dev-vibe/chronos-learning/commit/d3d3c8a69fbdded3796bded0332e9eddcff9b46d) plus the one kinship clarification in this review commit. [PR #112](https://github.com/dev-vibe/chronos-learning/pull/112) links to the build for review. Use `/audit?on&next=%2Flearn%2Flesson.bronze-age.diplomacy-and-rivalry` on that deployment. The lesson remains a draft. Deterministic prototype gate passed.
+
+### Media intentions
+
+The [review module](../../content/prototype-reviews/diplomacy-and-rivalry-in-the-late-bronze-age.ts) holds the development annotations. The hosted review shows the reading and checks. No finished media or card yet.
+
+| Intention | Section suffix | What the reader should see | State | Disposition |
+| --- | --- | --- | --- | --- |
+| Locator | road | Egypt, Canaan and Babylon around the eastern Mediterranean | Planned | No invented route |
+| Evidence | letters | Wedges on the whole Tyre tablet, Met 24.2.12 | Planned | Distinguish it from Babylon’s complaint |
+| Reconstruction | gifts | Stone base and rebuilt mud-brick towers at Hattusa | Planned | Label what survives and what builders recreated |
+| Campaign | kadesh | Claim and outcome in sequence | No image needed | Omit battle tableau |
+| Pledges | peace | Each side’s promise in live text | No image needed | Keep both directions readable |
+| Checks | questions | Apply the agreement | No image needed | Return to the promises for help |
+
+### Targeted passes (Stage 14D)
+
+Independent editorial agent on the early full export with feedback. A separate reader checked the similar names, succession and the final clarification. These were editorial simulations. No child or human historical specialist has reviewed this draft.
+
+| Pass | Reader | Flag | Result |
+| --- | --- | --- | --- |
+| Names | Editor and names reader | Hatti, Hattusa and Hattusili in quick succession | Save the capital’s name for its visual. Identify the commander by role and name his older brother’s position. Follow-up found the relationship clear. |
+| Points and details | Editor | The wall interrupted the gift exchange | Shorten it and let a messenger approach it. Keep the queen’s seal as evidence of her role. |
+| Plain words | Editor | Whose frontier was threatened and how could peace help? | Place the threats west of Egypt and east of Hatti. Present the military advantage as one possibility. |
+| Questions | Editor | Recognition gave the answer away | Compare three imagined messages. Change who invaded or whether someone asked for help. Accept a reasoned choice on either side. |
+
+### Kid read (Stage 14C)
+
+Three different agents read successive story-only exports without the answers, rationale or note. The first two retold the story before seeing the questions. Both remembered that a commander could call on his former enemy’s chariots and chose to protect Egypt’s western border. The last read tested only the revised story. These checks help find ambiguous wording. A real learner may notice other problems.
+
+| Round | Restatements | Answers | Section points | Retelling | First snag | Revision |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Yes, both | B and a supported yes | All five | Yes | Lost time on royal brothers and the similar names. Wanted to know about the money. | Explain the greeting and role, clarify what the letter leaves unanswered and shorten the wall passage. |
+| 2 | Yes, both | B and a supported yes | All five | Yes | Paused over Hattusili and the wall. Saw why A and B begin alike. | Keep the matched openings. Tie the wall to the gifts and make the unknown outcome explicit. |
+| 3 | Story only | No prompt retest | All five | Yes | Briefly took “the two” to mean Ramesses and Hattusili. | “The king of the Hittites was Hattusili’s older brother.” Names reader confirmed the fix. |
+
+First reader’s restatements, verbatim
+
+1. “Which of the three messages would make Egypt have to send troops because of its promise?” **Yes.**
+2. “If I were Egypt’s ruler, would I agree to protect Hatti if they’d protect us too? Why, based on what I read?” **Yes.**
+
+The last reader pictured a scribe pressing a reed into clay and a messenger carrying a silver animal cup. The first comes from the writing passage. The second is an imagined journey based on the gifts. Keep the invitation to imagine and avoid showing an exact route. The good wishes to chariots stuck alongside the final reversal.
+
+Two independent feedback reads checked the wrong choices and hints. Direct the reader back to Egypt’s promise for the missing action or the direction of attack. The written hint points to the risk. The second reader found the hints clear and only the correct response spells out both conditions. `lesson:check-questions` passed.
+
+### Author quality check (Stage 14B)
+
+Authoring agent, 2026-12-18. Passes apply to the prototype only.
+
+| Area | Result | Evidence | Disposition |
+| --- | --- | --- | --- |
+| Mental model | Pass | An equal can ask. A treaty can commit both sides in advance. | Keep opening and closing messengers |
+| Section points | Pass | Responsibility, rank, gifts, battle, promise | All five retold |
+| Cumulative learning | Pass | Merchants and messengers rely on the earlier exchange network | No prerequisite quiz |
+| Momentum | Pass | An urgent request opens the story | Leave the outcome honestly open |
+| Cognitive load | Pass | Identify the returning commander by role | Save capital name for the visual |
+| Headings | Pass | Each heading locates the next event or comparison | Keep |
+| Prompt fit | Pass | Apply two conditions and justify a choice | Keep both |
+| Evidence reasoning | Pass | Compare the pharaoh’s victory claim with his withdrawal | Keep both accounts distinct |
+| Proportionality | Pass | The complaint and treaty carry the argument | Limit the marriage to one sentence |
+| First encounter | Pass | Canaan located and pharaoh defined in place | Term help available |
+| Visual value | Pass | Three specific jobs for visuals | Hold acquisition |
+| Meaning | Pass | Protection may cost soldiers a trip to another war | Accept either decision |
+| Story | Pass | Good wishes to chariots return as a military obligation | Keep |
+| Next action | Pass | Each prompt explains what to do | Retry and written response checked |
+| Research integrity | Pass | Source links, claim ledger and limits on inference | Human review pending |
+| Rights, media and accessibility | Deferred | Text and checks tested at two widths in both themes | Verify final assets, permissions, captions, alternatives and accessibility before release |
+| Technical integrity | Pass | 90 tests across 15 files, content validation, Chronos typecheck and prototype checks | Repeat after production changes |
+
+Local browser checks used the built app and development annotations at 390 and 1366 pixels in light and dark themes. The draft stayed unavailable outside preview. Checked a wrong answer, feedback, retry, a saved written response and the enabled finish action. No submission or parent pass.
+
+### Product/editorial review
+
+**Pending Carlin’s prototype review.** Direction approval covers the research only. No outstanding blocking author findings. Review the reading, both checks and the proposed visuals. If approved, produce the visuals and one Witness card, “A letter from Tyre”. Historical, rights, accessibility and final hosted review remain open. Keep the draft unpublished.

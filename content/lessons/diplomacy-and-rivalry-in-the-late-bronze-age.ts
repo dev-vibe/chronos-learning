@@ -468,7 +468,7 @@ const sections: Lesson['sections'] = [
       {
         id: "module.diplomacy.armies",
         type: "prose",
-        body: "Generations later, Egypt and Hatti both claimed a city called Kadesh, in what’s now Syria. As the Hittites took over more land in Syria, they came up against cities ruled by Egypt. Whose orders would the people of Kadesh have to follow?\n\nAround 1274 BCE, the pharaoh [[Ramesses II]] led his army to Kadesh. Facing him was a Hittite commander named [[Hattusili]]. He led soldiers and chariots against Egypt. He was also the Hittite king’s younger brother. This time the two really were family.",
+        body: "Generations later, Egypt and Hatti both claimed a city called Kadesh, in what’s now Syria. As the Hittites took over more land in Syria, they came up against cities ruled by Egypt. Whose orders would the people of Kadesh have to follow?\n\nAround 1274 BCE, the pharaoh [[Ramesses II]] led his army to Kadesh. Facing him was a Hittite commander named [[Hattusili]]. He led soldiers and chariots against Egypt. The king of the Hittites was Hattusili’s older brother.",
         claimIds: [
           "claim.diplomacy.battle",
           "claim.diplomacy.command"
