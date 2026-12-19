@@ -16,7 +16,14 @@ Implementation order never overrides canonical Journey order. Completing a later
 2. Normally only one lesson is active. Parallel ownership requires explicit approval and independent scopes. If multiple claims conflict or an owner redirect would displace active work, preserve it and resolve ownership before claiming more.
 3. Otherwise take the lowest production-order `Ready` row satisfying the owner's explicit constraints (e.g. era or exclusion) and production dependencies. Verify prerequisites for production against merged content. A condition explicitly due **before drafting** belongs in the research brief. Record a one-off selection in the note, without reordering the table or learner journey.
 4. Never silently promote, invent or reorder rows. If nothing qualifies, name the blocking dependencies and ask for the smallest curriculum decision. Maintain at least three reviewed future candidates when possible; flag a shortfall rather than filling it automatically.
-5. Follow the [claim procedure](lesson-creation-runbook.md#invocation-contract-create-the-next-lesson). Two queue changes in that lesson's PR: `Active` in its first commit, then `Complete` with PR link in the final commit **after** Carlin passes the hosted check. No follow-up PR or post-merge verification.
+5. Follow the [claim procedure](lesson-creation-runbook.md#invocation-contract-create-the-next-lesson). Two queue changes in that lesson's PR: `Active` in its first commit, then `Complete` with PR link in the final commit **after** Carlin passes the hosted check. No routine follow-up PR or post-merge verification. See [early merge](#early-merge) if the original PR can no longer take that commit.
+
+## Early merge
+
+If a lesson PR merged before sign-off was recorded, first compare the merged lesson with the version the owner checked. Verify the original PR, note, required checks and media receipts. Recover only missing work. A deployment or merge never implies approval.
+
+- If the hosted pass is missing or the reviewed lesson changed, keep the row open. Send the owner the actual published lesson link and the [five checks](lesson-production/publication.md#publication-procedure). Wait for an explicit pass on that version. Resolve any failed release requirement before recording completion.
+- Once verified, use a separate documentation commit in an existing queue PR, or a small repair PR if none exists. Record the real check date, owner reference, original merged PR and reason for the exception in the lesson note. Change only that row to `Complete` and keep its original PR link. Link the repair to later editors until it merges. Do not replay publication or bundle learner edits with the repair.
 
 ## Status vocabulary
 
@@ -26,7 +33,7 @@ Implementation order never overrides canonical Journey order. Completing a later
 | `Ready` | Scope and production candidacy are approved; production dependencies still control eligibility. |
 | `Active` | Claimed on its branch; the draft PR points to the latest research note and checkpoint. |
 | `Blocked` | A named decision, dependency, rights issue, or platform gap prevents work. |
-| `Complete` | Owner-checked and published; recorded in the lesson PR, which is merged. |
+| `Complete` | Owner-checked and published, with the record merged in the lesson PR or a documented early-merge repair. |
 
 ## Approved production runway
 
@@ -77,5 +84,5 @@ This queue records World Spine positions 1–3, each added by explicit product-o
 - [ ] Status follows the vocabulary above.
 - [ ] Completed row links the lesson PR. Preserve existing historical links; no Linear issue required.
 - [ ] Reordering or promotion to `Ready` has product/curriculum approval.
-- [ ] `Complete` was recorded in the lesson's own PR, not a follow-up PR.
+- [ ] `Complete` was recorded in the lesson PR or the [early-merge exception](#early-merge) is documented.
 - [ ] At least three future candidates remain, or the runway gap is explicitly flagged.
