@@ -11,8 +11,9 @@ import { argumentValue, hasFlag } from './arguments';
 const args = process.argv.slice(2);
 const lessonId = argumentValue(args, 'lesson');
 const withFeedback = hasFlag(args, 'feedback');
-if (!lessonId) {
-  console.error('Usage: npm run lesson:kid-read -- --lesson <lesson-id> [--feedback]');
+const storyOnly = hasFlag(args, 'story-only');
+if (!lessonId || (storyOnly && withFeedback)) {
+  console.error('Usage: npm run lesson:kid-read -- --lesson <lesson-id> [--story-only | --feedback]');
   process.exit(2);
 }
 
@@ -116,13 +117,16 @@ if (featured.length) {
   for (const group of featured) line(`${group.label}: ${group.terms.map((term) => `${term.label} (${term.gloss})`).join('; ')}`);
 }
 for (const section of lesson.sections) {
+  // Keep opening guesses and their payoffs, but withhold all assessment cues.
+  const modules = storyOnly ? section.modules.filter((module) => module.type !== 'prompt') : section.modules;
+  if (storyOnly && !modules.length) continue;
   line();
   line(`## ${section.heading}`);
-  section.modules.forEach(writeModule);
+  modules.forEach(writeModule);
   writePayoff(section.id);
 }
 writeChoicesAndHints();
-if (lesson.terms?.length) {
+if (!storyOnly && lesson.terms?.length) {
   line();
   line('## Word boxes (shown when a learner taps a marked word)');
   for (const term of lesson.terms) line(`- ${term.label} (${termKindLabels[term.kind]}): ${term.definition}`);

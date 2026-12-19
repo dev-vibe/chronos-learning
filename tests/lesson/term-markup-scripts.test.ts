@@ -24,6 +24,22 @@ describe('scripts that read lesson text', () => {
     expect(out).toMatch(/So what did it take to keep a city\?[^\n]*\n\[You guessed: /);
   }, 60_000);
 
+  it('withholds the checks and hidden definitions until the reader has retold the story', () => {
+    const args = ['--lesson', 'lesson.mesopotamia.akkadian-empire'];
+    const script = 'scripts/lesson/kid-read-text.ts';
+    const full = run(script, args);
+    const story = run(script, [...args, '--story-only']);
+    expect(full).toContain('Question 1:');
+    expect(full).toContain('## Choices and hints');
+    expect(story).toContain('Guess before reading:');
+    expect(story).toContain('## What Sargon’s records say');
+    expect(story).toContain('[You guessed:');
+    expect(story).not.toMatch(/Question \d+:|## Choices and hints|## Word boxes|Feedback shown/);
+    for (const question of full.matchAll(/^Question \d+: (.+)$/gm)) {
+      expect(story).not.toContain(question[1]);
+    }
+  }, 60_000);
+
   it('question checker never sees markup', () => {
     const out = run('scripts/lesson/check-questions.ts', ['--lesson', 'lesson.mesopotamia.akkadian-empire']);
     expect(out).not.toMatch(/\[\[|\]\]/);
