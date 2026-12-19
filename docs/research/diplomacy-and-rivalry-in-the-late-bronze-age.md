@@ -19,7 +19,7 @@
 
 **Approved direction** — Keep Queen Puduhepa’s seal and role in a later royal marriage brief and save the Assyrian dispute for a deeper journey. [Review the learner prototype](#learner-prototype-review).
 
-[Source ledger](#source-ledger) · [Research packet](#recent-challenge-audit-stages-3a3b) · [Earlier proposal](https://github.com/dev-vibe/chronos-learning/blob/96552607b7e58eaaddb9f52fcb8bc5633f471b13/docs/research/diplomacy-and-rivalry-in-the-late-bronze-age.md) · Direction approved by Carlin, 2026-12-18. Prototype approval pending.
+[Source ledger](#source-ledger) · [Research packet](#recent-challenge-audit-stages-3a3b) · [Earlier proposal](https://github.com/dev-vibe/chronos-learning/blob/96552607b7e58eaaddb9f52fcb8bc5633f471b13/docs/research/diplomacy-and-rivalry-in-the-late-bronze-age.md) · Direction approved by Carlin, 2026-12-18. Carlin approved the prototype on 2026-12-19.
 
 ## Work boundary
 
@@ -137,7 +137,7 @@ Comparative analyses considered: the two versions of the treaty; the openings of
 
 The [first review](https://github.com/dev-vibe/chronos-learning/blob/96552607b7e58eaaddb9f52fcb8bc5633f471b13/docs/research/diplomacy-and-rivalry-in-the-late-bronze-age.md#coverage-statement) records the original 1975–2026 search, older editions and access gaps. Second pass, 2026-12-18, focused on EA 8 merchants and messengers, EA 153 protection, EA 41 gifts, Hattusili’s command, Kadesh reliefs, the Hattusa treaty, motives and mudbrick construction. Followed Moran, Gestoso Singer, Met catalogue, Memphis, Pallavini, ANET (Wilson and Goetze), Bryce, Archaeology and DAI. The most important counterexample is the earlier friendly letter from Hatti itself. Friendly language survived a change of ruler as an expectation, yet did not guarantee peace across generations. No search establishes the fate of the Babylonian demand.
 
-The earlier access gaps on the substance of the military clauses, temple victory claim, Bryce article and Hattusa construction are resolved for this direction. Beckman’s edition and Brand’s book remain unread. The SBL links for Hoffner and the Amurru text did not reopen on this pass. Do not rely on those alone for verbatim wording. No distance in days, exact route, wedding scene or claim of literal screen scale is needed. The 2026 report is outside scope. No further queue condition applies. The required human reviews are still pending.
+The earlier access gaps on the substance of the military clauses, temple victory claim, Bryce article and Hattusa construction are resolved for this direction. Beckman’s edition and Brand’s book remain unread. The SBL links for Hoffner and the Amurru text did not reopen on this pass. Do not rely on those alone for verbatim wording. No distance in days, exact route, wedding scene or claim of literal screen scale is needed. The 2026 report is outside scope. No further queue condition applies. No separate human specialist review is claimed.
 
 ### Research-direction packet and product-owner response
 
@@ -161,7 +161,7 @@ Follow-up research and disposition: see coverage statement and revised rows abov
 
 ## Claim ledger
 
-The full source IDs and locators follow. Review here means a text check by the authoring agent on 2026-12-18. Human editorial, rights and historical decisions are pending.
+The full source IDs and locators follow. Review here means a text check by the authoring agent on 2026-12-18. See the dated product decision and image review below.
 
 | Claim ID and wording | Kind | Certainty | Sources | Limits | Perspective and learner treatment | Review |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -283,7 +283,7 @@ How we know, in one line: compare what the letters ask for with what the two kin
 
 ## Media decisions
 
-Everything here is a proposed commitment for the next stage. No asset acquired or published. The draft carries the spatial and historical argument in text. Section annotations are development only.
+These were the prototype commitments. See [Image lifecycle](#image-lifecycle) for the approved implementation.
 
 | Intention | Section | Question and accessible equivalent | Form and basis | Commitment |
 | --- | --- | --- | --- | --- |
@@ -388,4 +388,98 @@ Local browser checks used the built app and development annotations at 390 and 1
 
 ### Product/editorial review
 
-**Pending Carlin’s prototype review.** Direction approval covers the research only. No outstanding blocking author findings. Review the reading, both checks and the proposed visuals. If approved, produce the visuals and one Witness card, “A letter from Tyre”. Historical, rights, accessibility and final hosted review remain open. Keep the draft unpublished.
+Carlin approved [the learner prototype](https://github.com/dev-vibe/chronos-learning/commit/13309e095c0b5116b744100ae19e0149154a4631) on 2026-12-19 (“approved!”). The decision covers the story, both checks, locator, tablet, photograph of the reconstructed wall and one Witness card. Use the locator as the opening visual. A speculative attack or a scribe’s work surface would add unsupported detail. The two promises stay in live type. The tablet doubles as card art. No separate human historian review claimed.
+
+## Image lifecycle
+
+### media.diplomacy.locator
+
+#### 1. Reasoning and source basis
+
+Place the complaint in Canaan between Egypt and Babylon. The next section names Amarna and Tyre. [Map brief and coordinate audit](diplomacy-locator.md) · [Natural Earth terms](https://www.naturalearthdata.com/about/terms-of-use/). Public domain geography permits adaptation. Chronos owns its layout.
+
+#### 2. Reference image or reviewed data actually used
+
+Reviewed data/code paths and versions: [Exchange Networks atlas base](assets/exchange-networks/map/exchange-networks-atlas-base.png) and [lineage](assets/exchange-networks/map/reference-lineage.json), [Natural Earth land polygons](assets/hammurabi/map/ne_110m_land.geojson), [rendering code](../../scripts/media/diplomacy-map.mjs). Source revision 13309e0. Relief SHA-256 `0f49d30ce913c42b7f86893abd9d49d5583131771b563e5986987fac1b002cbb`.
+
+#### 3. Generation or transformation
+
+Operation: deterministic/native/vector rendering
+
+```text
+node scripts/media/diplomacy-map.mjs
+Crop the unlabelled base at 114,225 to 1029 × 764. Scale to 1600 × 1188.
+Render the sites, regional labels and inset from the same projection math.
+Save the PNG master and a quality 96 JPEG with 4:4:4 sampling.
+```
+
+#### 4. Accepted final image
+
+![Locator with eastern Mediterranean and an inset linking Africa to Asia](../../public/images/diplomacy/locator.jpg)
+
+[Master](assets/diplomacy/locator.png) SHA-256 `44a82796f412bf8d28d16af597ed9be96b614fdac440b91c5f2ce0e6ec914ee8`. Runtime SHA-256 `bc392d8a58d78870aafba52b4a642e043e3effa64308d80226503c3df7dd422c`.
+
+Fidelity verdict: coast, relief and all three dots align. Moved Amarna’s label left to avoid the Red Sea. Inset crop corresponds to the main view. Reviewer/date/status: Codex, 2026-12-19, approved.
+
+### media.diplomacy.tyre
+
+#### 1. Reasoning and source basis
+
+A real clay surface shows how much a scribe could fit on a small tablet. Use this object for Tyre’s letter and the earned card only. [Met 24.2.12](https://www.metmuseum.org/art/collection/search/544696), Egyptian Art, The Metropolitan Museum of Art, New York. Public Domain, [Open Access CC0](https://www.metmuseum.org/about-the-met/policies-and-documents/open-access). Resizing and redistribution allowed. Individual photographer unlisted.
+
+#### 2. Reference image actually used
+
+[Tyre’s appeal to the king of Egypt](https://collectionapi.metmuseum.org/api/collection/v1/iiif/544696/1509069/main-image), accessed 2026-12-19. Original 900 × 1200. SHA-256 `176dcb12f65ef656d6ed50a4ac8e9a36df996b4810df7c6b4d9c77e3a830b6d9`.
+
+![Tyre’s appeal to the king of Egypt, reference](https://collectionapi.metmuseum.org/api/collection/v1/iiif/544696/1509069/main-image)
+
+#### 3. Generation or transformation
+
+```text
+sharp 0.35.3
+sharp(original).rotate().resize({width:1600,height:1600,fit:"inside",withoutEnlargement:true}).jpeg({quality:95,mozjpeg:true})
+```
+
+Whole photograph. No content generation, crop or retouching. Local runtime copy and catalog derivatives only in the app.
+
+#### 4. Accepted final image
+
+![Tyre’s appeal to the king of Egypt, accepted](../../public/images/diplomacy/tyre.jpg)
+
+Runtime SHA-256 `53e114f500ef7d351a0f8fd563a89b259a2ac695251d8c0e273a02bba5b393ff`. Fidelity verdict: The complete tablet, rounded lower corners, damaged patches and closely spaced wedges remain visible. The three-inch scale is supplied in words. Reviewer/date/status: Codex, 2026-12-19, approved.
+
+### media.diplomacy.wall
+
+#### 1. Reasoning and source basis
+
+[Carole Raddato, 31 March 2016, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hattusa_reconstructed_wall_01.jpg). Photograph and resized versions under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). Attribution and same license retained. [German Archaeological Institute](https://www.dainst.org/blogs/experimental-archaeology-research-strategy-with-a-wow-factor/386) explains what guided this reconstruction.
+
+#### 2. Reference image actually used
+
+[Hattusa reconstructed wall 01](https://upload.wikimedia.org/wikipedia/commons/7/70/Hattusa_reconstructed_wall_01.jpg), accessed 2026-12-19. Original 4928 × 3264. SHA-256 `e7dd4c2aa960a5927d7ab85d0f0b64f1c002e46bdc95ea311fd36d49e5258a2a`.
+
+![Hattusa reconstructed wall 01, reference](https://upload.wikimedia.org/wikipedia/commons/7/70/Hattusa_reconstructed_wall_01.jpg)
+
+#### 3. Generation or transformation
+
+```text
+sharp 0.35.3
+sharp(original).rotate().resize({width:1600,height:1600,fit:"inside",withoutEnlargement:true}).jpeg({quality:95,mozjpeg:true})
+```
+
+Whole photograph. No content generation, crop or retouching. Local runtime copy and catalog derivatives only in the app.
+
+#### 4. Accepted final image
+
+![Hattusa reconstructed wall 01, accepted](../../public/images/diplomacy/wall.jpg)
+
+Runtime SHA-256 `931f903868134f3f30ee09ce631d949fc680256e726d53009865102417fa340d`. Fidelity verdict: Both reconstructed towers, the band of stone at their base and the separate foreground ruins remain in the frame. The caption avoids dating every visible stone or treating the towers as intact ancient masonry. Reviewer/date/status: Codex, 2026-12-19, approved.
+
+## Final sign-off
+
+- Research direction approved by Carlin on 2026-12-18.
+- Learner prototype approved by Carlin on 2026-12-19 at 13309e0.
+- Implementation gate passed. The local release rehearsal passed on 2026-12-19. Only this lesson’s two prompt fingerprints were added. The three original files and eight variants passed scoped media verification. The local catalog build reused unchanged entries after checking their inputs. The standard verifier reproduced the three new entries independently.
+- Local illustrated draft checked in Chrome at 390 and 1366 pixels in both themes. All three images fit. The map appears in Time and place. The wall is a real photograph of a physical reconstruction. Its heading and text now say so. The card uses the artifact layout that contains the whole photograph.
+- Blob verification pending. [Draft PR #112](https://github.com/dev-vibe/chronos-learning/pull/112).
+- Owner hosted check and merge pending.

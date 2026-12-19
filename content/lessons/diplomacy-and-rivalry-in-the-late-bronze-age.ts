@@ -1,9 +1,11 @@
 import type { Claim, Lesson, Source, UnderstandingPrompt } from '../../src/domains/contracts';
 import type { AuthoredContentModule } from '../assemble';
+import { diplomacyMedia, diplomacyMediaSources, locator, tyreCard, tyreLetter, wallView } from './diplomacy-media';
 
 const lessonId = 'lesson.bronze-age.diplomacy-and-rivalry';
 
 const sources: Source[] = [
+  ...diplomacyMediaSources,
   {
     id: "source.diplomacy.moran-1992",
     title: "The Amarna Letters",
@@ -369,6 +371,7 @@ const sections: Lesson['sections'] = [
           "source.diplomacy.knott-2016"
         ]
       },
+      locator,
       {
         id: "module.diplomacy.greeting",
         type: "prose",
@@ -406,7 +409,7 @@ const sections: Lesson['sections'] = [
       {
         id: "module.diplomacy.tyre",
         type: "prose",
-        body: "Another tablet, just over three inches tall, came from the coastal city of [[Tyre]]. Its ruler calls himself the pharaoh’s servant. He writes that he bows at the pharaoh’s feet seven times and seven times again.\n\nThen he reports that he has done what the pharaoh ordered. Some words near the end are hard to read, but he seems to be asking the pharaoh to keep him safe.\n\nBoth rulers wanted Egypt’s help. The ruler of Tyre could point to his obedience. The king of Babylon could speak to the pharaoh as an equal. That’s what the word “brother” told the person reading the letter.",
+        body: "Another tablet came from the coastal city of [[Tyre]]. Its ruler calls himself the pharaoh’s servant. He writes that he bows at the pharaoh’s feet seven times and seven times again.\n\nThen he reports that he has done what the pharaoh ordered. Some words near the end are hard to read, but he seems to be asking the pharaoh to keep him safe.\n\nBoth rulers wanted Egypt’s help. The ruler of Tyre could point to his obedience. The king of Babylon could speak to the pharaoh as an equal. That’s what the word “brother” told the person reading the letter.",
         claimIds: [
           "claim.diplomacy.places",
           "claim.diplomacy.tyre",
@@ -421,7 +424,8 @@ const sections: Lesson['sections'] = [
           "source.diplomacy.tyre-text",
           "source.diplomacy.moran-1992"
         ]
-      }
+      },
+      tyreLetter
     ]
   },
   {
@@ -457,7 +461,8 @@ const sections: Lesson['sections'] = [
           "source.diplomacy.pallavini",
           "source.diplomacy.atlas"
         ]
-      }
+      },
+      wallView
     ]
   },
   {
@@ -730,7 +735,7 @@ const lesson: Lesson = {
   learningOutcome: 'You traced how two enemies came to promise each other soldiers and chariots.',
   sections, terms, sectionIdsRequired: sections.map(section => section.id),
   claimIds: claims.map(claim => claim.id), sourceIds: sources.map(source => source.id),
-  mediaIds: [], promptIds: prompts.map(prompt => prompt.id),
+  orientationMapModuleId: locator.id, mediaIds: diplomacyMedia.map(item => item.id), promptIds: prompts.map(prompt => prompt.id),
 };
 
-export const diplomacyContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media: [], cards: [] };
+export const diplomacyContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media: diplomacyMedia, cards: [tyreCard] };
