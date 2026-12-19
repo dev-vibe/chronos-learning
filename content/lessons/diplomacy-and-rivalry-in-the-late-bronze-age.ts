@@ -127,8 +127,23 @@ const sources: Source[] = [
 
 const claims: Claim[] = [
   {
+    id: "claim.diplomacy.scouts",
+    statement: "In Egypt’s account two men give a false report of a distant enemy. Two captured scouts place the Hittites behind Kadesh. The attack across the ford hits marching troops as Ramesses confers. His camp is still being pitched.",
+    kind: "observation", certainty: "high", sourceIds: ["source.diplomacy.wilson-battle"], reviewStatus: "reviewed"
+  },
+  {
+    id: "claim.diplomacy.chariot-poem",
+    statement: "The Egyptian poem celebrates Ramesses fighting alone and also gives his chariot companion a speech about their isolation.",
+    kind: "observation", certainty: "high", sourceIds: ["source.diplomacy.wilson-battle"], reviewStatus: "reviewed"
+  },
+  {
+    id: "claim.diplomacy.ford-scene",
+    statement: "An imagined view of a team crossing the ford uses the three-man crews of the Egyptian accounts. The men, harness, colors, terrain and light are artistic choices.",
+    kind: "reconstruction", certainty: "moderate", sourceIds: ["source.diplomacy.wilson-battle", "source.diplomacy.chariots"], reviewStatus: "reviewed"
+  },
+  {
     id: "claim.diplomacy.complaint",
-    statement: "Babylon’s king reports that his merchants were killed and robbed in Canaan. He holds Egypt responsible for intervening and demands repayment and punishment.",
+    statement: "Babylon’s king reports that his merchants were killed and robbed in Canaan. He names two alleged instigators and calls for repayment and the killers’ execution.",
     kind: "observation",
     certainty: "high",
     sourceIds: [
@@ -208,7 +223,7 @@ const claims: Claim[] = [
   },
   {
     id: "claim.diplomacy.gifts",
-    statement: "An earlier king of Hatti invokes his friendship with the new pharaoh’s father, asks for gifts and lists silver vessels shaped like a stag and a young ram among his own gifts.",
+    statement: "An earlier king of Hatti invokes his friendship with the new pharaoh’s father, asks for gold statues, one standing and one seated, and lists silver vessels shaped like a stag and a young ram among his own gifts.",
     kind: "observation",
     certainty: "high",
     sourceIds: [
@@ -344,21 +359,64 @@ const prompts: UnderstandingPrompt[] = [
     required: true,
     minimumResponseLength: 20,
     question: "Imagine you rule Egypt. Would you promise to defend Hatti if Hatti promised to defend Egypt too? Give one reason from the story in a sentence or two.",
-    hint: "Reread the two promises and the paragraph about the risk. Try “I would agree because ___” or “I would say no because ___”.",
+    hint: "Reread the two promises. As Egypt’s ruler, what help could you get? What might you have to give? Try “I would agree because ___” or “I would say no because ___”.",
     explanation: "Either answer can work. Egypt could count on a former enemy for help if invaded. It also risked sending soldiers away to fight a war while Egypt itself was safe. Look for one reason tied to the promise."
   }
 ];
 
 const sections: Lesson['sections'] = [
   {
+    id: "section.diplomacy.kadesh",
+    heading: "The lie at Kadesh",
+    purpose: "Distinguish the reigning king from his brother and the victory story from the outcome.",
+    modules: [
+      {
+        id: "module.diplomacy.armies",
+        type: "prose",
+        body: "On the road to Kadesh, two men told [[Ramesses II]], the [[pharaoh]] of Egypt, that the Hittite army was far to the north.\n\nNow his soldiers have caught two Hittite scouts. Ramesses asks them where their army is.\n\nRight behind Kadesh.\n\nIt’s about 1274 BCE. Egypt and [[Hatti]], the kingdom of the Hittites, are fighting over Kadesh in what’s now Syria. According to the Egyptian account, the first two men were sent to fool Ramesses. While he’s still talking to his officers, Hittite chariots splash across the river and crash into a long line of Egyptian soldiers. The soldiers turn and run straight toward the pharaoh’s camp.",
+        claimIds: [
+          "claim.diplomacy.battle",
+          "claim.diplomacy.scouts",
+          "claim.diplomacy.ford-scene"
+        ],
+        sourceIds: [
+          "source.diplomacy.wilson-battle",
+          "source.diplomacy.chariots",
+          "source.diplomacy.bryce-2006",
+          "source.diplomacy.memphis",
+          "source.diplomacy.pallavini"
+        ]
+      },
+      {
+        id: "module.diplomacy.withdrawal",
+        type: "prose",
+        body: "Ramesses survives. Back home, he has the battle carved on temple walls as a great victory. In a poem about the battle, he keeps saying he fought alone. Then the man riding beside him in the chariot gets a speaking part.\n\n“We are standing alone…”\n\nThe Egyptian army pulled back from Kadesh. The fighting went on for years. One of the commanders who led chariots against Egypt was the Hittite king’s younger brother, [[Hattusili]].\n\nFifteen years later, Ramesses would call Hattusili his brother, too. The two men weren’t related. What could you ask of a brother who once tried to beat you in battle?\n\nTo find out what kings meant by “brother,” let’s read someone else’s mail. A king of Babylon used that word in a letter about a murder, some 70 years before Kadesh.",
+        claimIds: [
+          "claim.diplomacy.result",
+          "claim.diplomacy.command",
+          "claim.diplomacy.chariot-poem",
+          "claim.diplomacy.treaty"
+        ],
+        sourceIds: [
+          "source.diplomacy.wilson-battle",
+          "source.diplomacy.anet-goetze",
+          "source.diplomacy.memphis",
+          "source.diplomacy.bryce-2006",
+          "source.diplomacy.pallavini"
+        ]
+      }
+    ]
+  },
+  {
     id: "section.diplomacy.road",
-    heading: "An attack in Canaan",
+    heading: "A murder in Canaan",
     purpose: "Open on the urgent return and locate the disputed responsibility.",
     modules: [
+      locator,
       {
         id: "module.diplomacy.report",
         type: "prose",
-        body: "About 3,350 years ago, the king of Babylon sent a letter to Egypt. He wanted his messenger back right away, with an answer.\n\nSome of the king’s merchants had stopped to do business in [[Canaan]], a land on the eastern shore of the Mediterranean Sea. In his letter, the king said men had killed the merchants and stolen their money.\n\nBabylon lay far to the east. The rulers of cities in Canaan took orders from Egypt. So the king of Babylon demanded that the [[pharaoh]], Egypt’s king, punish the attackers and get the money back. What if the same men killed one of Egypt’s messengers next? The king warned that the two rulers might have to stop sending messengers altogether.",
+        body: "The letter starts politely. The king of Babylon wishes good health to his “brother” the pharaoh, his family, his horses and even his chariots. This was a different pharaoh, long before Ramesses ruled Egypt.\n\nThen he names two men he says sent killers after his merchants.\n\nThe merchants had stopped to do business in [[Canaan]], on the eastern shore of the Mediterranean Sea. Someone killed them and took their money, the king writes. He wants the money back. He wants the killers put to death.",
         claimIds: [
           "claim.diplomacy.complaint",
           "claim.diplomacy.envoy",
@@ -371,11 +429,10 @@ const sections: Lesson['sections'] = [
           "source.diplomacy.knott-2016"
         ]
       },
-      locator,
       {
         id: "module.diplomacy.greeting",
         type: "prose",
-        body: "We have the letter. We don’t know whether the king ever got the money back.\n\nGo back to the first lines, though, and you might wonder why the king sounded so friendly. The king of Babylon wished good health to the pharaoh, his family, his horses and even his chariots. And he called the pharaoh his brother.\n\nWhat did kings owe each other when they called each other “brother”?",
+        body: "Why write to Egypt? The rulers of cities in Canaan took orders from the pharaoh. And if he let the killers get away with it, the king warned, next time they might kill Egypt’s own messengers.\n\nImagine being the messenger who delivered that warning. Your king wants an answer right away. You have to make the trip back.\n\nWe still have the complaint. We don’t know whether Egypt ever paid for what was stolen.",
         claimIds: [
           "claim.diplomacy.envoy",
           "claim.diplomacy.rank"
@@ -391,13 +448,13 @@ const sections: Lesson['sections'] = [
   },
   {
     id: "section.diplomacy.letters",
-    heading: "Two letters to Egypt",
+    heading: "Fourteen bows for the pharaoh",
     purpose: "Let the reader compare two openings on clay and hear the difference in rank.",
     modules: [
       {
         id: "module.diplomacy.archive",
         type: "prose",
-        body: "That letter turned up in Egypt, at a place called Amarna. Hundreds of clay tablets survived there. Scribes pressed the tip of a reed into soft clay, leaving rows of tiny wedges. Many of the letters are in a language called Akkadian. Scribes in distant kingdoms could read it too.",
+        body: "Hundreds of clay tablets turned up at Amarna in Egypt. To write a letter, a scribe pressed the tip of a reed into soft clay. Each press left a tiny wedge. Many scribes wrote in Akkadian, a language people at distant royal courts could read.\n\nYou can tell a lot about who had power just by reading the first lines.",
         claimIds: [
           "claim.diplomacy.clay"
         ],
@@ -409,7 +466,7 @@ const sections: Lesson['sections'] = [
       {
         id: "module.diplomacy.tyre",
         type: "prose",
-        body: "Another tablet came from the coastal city of [[Tyre]]. Its ruler calls himself the pharaoh’s servant. He writes that he bows at the pharaoh’s feet seven times and seven times again.\n\nThen he reports that he has done what the pharaoh ordered. Some words near the end are hard to read, but he seems to be asking the pharaoh to keep him safe.\n\nBoth rulers wanted Egypt’s help. The ruler of Tyre could point to his obedience. The king of Babylon could speak to the pharaoh as an equal. That’s what the word “brother” told the person reading the letter.",
+        body: "The ruler of [[Tyre]], a city on the coast of Canaan, calls himself the pharaoh’s servant. He says he bows at the pharaoh’s feet seven times and seven times again. He’s done what he was told. The last lines are damaged, but he seems to be asking for protection.\n\nTry swapping the two greetings. Would the king of Babylon tell the pharaoh he bowed at his feet fourteen times? He called him “brother” because he expected to be treated as an equal.",
         claimIds: [
           "claim.diplomacy.places",
           "claim.diplomacy.tyre",
@@ -430,15 +487,16 @@ const sections: Lesson['sections'] = [
   },
   {
     id: "section.diplomacy.gifts",
-    heading: "Gifts for a new king",
+    heading: "The missing presents",
     purpose: "Introduce Hatti through its builders and one specific exchange.",
     modules: [
       {
         id: "module.diplomacy.walls",
         type: "prose",
-        body: "Imagine taking a message from Egypt to the king of [[Hatti]], the kingdom of the Hittites. Far to the north, in what’s now Turkey, you’d reach a capital ringed by towers and walls of mud brick built on stone. What else might you carry besides the letter?",
+        body: "Long before Hattusili became king, an earlier ruler of Hatti had a different complaint. He and the pharaoh had been trading presents. Then the pharaoh died. His son took the throne. The presents stopped.",
         claimIds: [
           "claim.diplomacy.walls",
+          "claim.diplomacy.gifts",
           "claim.diplomacy.rank"
         ],
         sourceIds: [
@@ -452,7 +510,7 @@ const sections: Lesson['sections'] = [
       {
         id: "module.diplomacy.cups",
         type: "prose",
-        body: "One Hittite king expected presents. In a letter to a new pharaoh, he called him brother and asked why the gifts had stopped. The pharaoh’s father used to send them.\n\nAt the end the Hittite king listed what he was sending to Egypt, including two silver drinking cups. One was shaped like a stag, the other like a young ram. Sending gifts back would be a way for the new pharaoh to say that the friendship would continue.",
+        body: "The Hittite king wrote to ask his new “brother” why. He included a wish list. Two gold statues, please. One standing and one sitting.\n\nHe was sending presents of his own, including two silver cups shaped like animals, a stag and a young ram.\n\nA gift in return would tell the king of Hatti that the new pharaoh wanted to keep his father’s friendship going.",
         claimIds: [
           "claim.diplomacy.gifts"
         ],
@@ -466,54 +524,22 @@ const sections: Lesson['sections'] = [
     ]
   },
   {
-    id: "section.diplomacy.kadesh",
-    heading: "The battle at Kadesh",
-    purpose: "Distinguish the reigning king from his brother and the victory story from the outcome.",
-    modules: [
-      {
-        id: "module.diplomacy.armies",
-        type: "prose",
-        body: "Generations later, Egypt and Hatti both claimed a city called Kadesh, in what’s now Syria. As the Hittites took over more land in Syria, they came up against cities ruled by Egypt. Whose orders would the people of Kadesh have to follow?\n\nAround 1274 BCE, the pharaoh [[Ramesses II]] led his army to Kadesh. Facing him was a Hittite commander named [[Hattusili]]. He led soldiers and chariots against Egypt. The king of the Hittites was Hattusili’s older brother.",
-        claimIds: [
-          "claim.diplomacy.battle",
-          "claim.diplomacy.command"
-        ],
-        sourceIds: [
-          "source.diplomacy.bryce-2006",
-          "source.diplomacy.memphis",
-          "source.diplomacy.pallavini"
-        ]
-      },
-      {
-        id: "module.diplomacy.withdrawal",
-        type: "prose",
-        body: "Back in Egypt, Ramesses had the battle carved as a victory on temple walls. His army had survived a fierce attack, but it had also pulled back from Kadesh. For years afterward, Ramesses kept sending armies into the region.",
-        claimIds: [
-          "claim.diplomacy.result"
-        ],
-        sourceIds: [
-          "source.diplomacy.memphis",
-          "source.diplomacy.bryce-2006",
-          "source.diplomacy.pallavini"
-        ]
-      }
-    ]
-  },
-  {
     id: "section.diplomacy.peace",
-    heading: "The treaty between Egypt and Hatti",
+    heading: "A promise to an old enemy",
     purpose: "Connect the strategic gain to the cost of a reciprocal promise and make the queen visible.",
     modules: [
       {
         id: "module.diplomacy.agreement",
         type: "prose",
-        body: "Fifteen years later, the commander [[Hattusili]] had become king of Hatti. Egypt faced the danger of an attack from the west. Hatti had enemies to the east. If the two kingdoms made peace, each could spare more soldiers to guard its other borders.\n\nAround 1259 BCE, Hattusili and Ramesses made a [[treaty]], a written agreement. They called each other brothers and promised to stop trying to take each other’s land. Then they went a step further.",
+        body: "Now it’s about 1259 BCE, fifteen years after the attack at Kadesh. Hattusili, the commander who fought Ramesses, has become king of Hatti.\n\nEgypt faces danger from the west. Hatti has enemies to the east. As long as the two kings keep fighting each other, they have fewer soldiers to guard those borders.\n\nThey agree to stop trying to take each other’s land. Each king sends the other a [[treaty]], a written agreement, on a tablet of silver. Egypt’s record describes the seals stamped on the Hittite tablet. One side carried the mark of Hattusili. Turn it over and you’d find the mark of Queen Puduhepa. Years later, she and Ramesses exchanged letters about his marriage to her daughter.\n\nOne promise in this peace treaty could send you to war.",
         claimIds: [
           "claim.diplomacy.command",
           "claim.diplomacy.benefit",
+          "claim.diplomacy.queen",
           "claim.diplomacy.treaty"
         ],
         sourceIds: [
+          "source.diplomacy.archaeology-2010",
           "source.diplomacy.pallavini",
           "source.diplomacy.bryce-2006",
           "source.diplomacy.anet-goetze",
@@ -525,7 +551,7 @@ const sections: Lesson['sections'] = [
         type: "knowledge",
         eyebrow: "Help against an invader",
         title: "What each king promised",
-        body: "Here are two parts of the treaty in everyday words.",
+        body: "Here’s what the two kings agreed to, in everyday words.",
         items: [
           {
             label: "Egypt’s promise",
@@ -547,7 +573,7 @@ const sections: Lesson['sections'] = [
       {
         id: "module.diplomacy.seals",
         type: "prose",
-        body: "Each king sent the other a copy on silver. The Egyptian record describes two seals, marks that showed whose agreement this was. One side of Hatti’s tablet bore the seal of Hattusili. On the other was the seal of the Hittite queen, Puduhepa. Years later, she and Ramesses exchanged letters about his marriage to her daughter.\n\nFor both kings the deal carried a risk. Even if your own people were safe, your soldiers might have to leave home to fight someone else’s war.\n\nThink of the messenger from Babylon who needed an answer. Calling the pharaoh “brother” let his king ask for help as an equal. The pharaoh still had to decide what to do.\n\nNow picture a messenger from Hatti bringing word of an invasion. If his king asked for help, Egypt had already given its answer. The man who once led chariots against Egypt could call on Egyptian chariots to come to his defense.",
+        body: "Imagine you drove a Hittite chariot at Kadesh. Now Egypt is under attack and Ramesses has asked for help. You could be driving straight back into battle, this time to save him.\n\nThe king of Babylon could call the pharaoh “brother” and still have to wait for an answer. Hattusili already had his answer, written on silver.\n\nAnd if Hatti were attacked and asked for help? Ramesses had promised to send Egyptian chariots to defend the man who once led chariots against him.",
         claimIds: [
           "claim.diplomacy.treaty",
           "claim.diplomacy.queen",
@@ -573,7 +599,7 @@ const sections: Lesson['sections'] = [
   },
   {
     id: "section.diplomacy.questions",
-    heading: "Questions about the treaty",
+    heading: "A message from Hatti",
     purpose: "Check the trigger for aid and invite a reasoned choice.",
     modules: [
       {
@@ -600,8 +626,7 @@ const terms: Lesson['terms'] = [
     label: "Canaan",
     kind: "place",
     primarySectionId: "section.diplomacy.road",
-    featured: true,
-    gloss: "Land where the merchants stopped",
+    featured: false,
     definition: "A region along the eastern Mediterranean coast. During the time of these letters, many local rulers there answered to Egypt.",
     claimIds: [
       "claim.diplomacy.places",
@@ -618,7 +643,7 @@ const terms: Lesson['terms'] = [
     id: "term.diplomacy.pharaoh",
     label: "pharaoh",
     kind: "word",
-    primarySectionId: "section.diplomacy.road",
+    primarySectionId: "section.diplomacy.kadesh",
     featured: false,
     definition: "A title for the ruler of ancient Egypt.",
     claimIds: [
@@ -635,8 +660,7 @@ const terms: Lesson['terms'] = [
     label: "Tyre",
     kind: "place",
     primarySectionId: "section.diplomacy.letters",
-    featured: true,
-    gloss: "Coastal city under Egyptian rule",
+    featured: false,
     definition: "Its ruler wrote to Egypt about the orders he had followed.",
     claimIds: [
       "claim.diplomacy.tyre",
@@ -654,7 +678,7 @@ const terms: Lesson['terms'] = [
     id: "term.diplomacy.hatti",
     label: "Hatti",
     kind: "place",
-    primarySectionId: "section.diplomacy.gifts",
+    primarySectionId: "section.diplomacy.kadesh",
     featured: true,
     gloss: "Kingdom of the Hittites",
     definition: "A kingdom with its capital in what is now Turkey. Its kings competed with Egypt for control of cities in Syria.",
@@ -711,8 +735,7 @@ const terms: Lesson['terms'] = [
     label: "treaty",
     kind: "word",
     primarySectionId: "section.diplomacy.peace",
-    featured: true,
-    gloss: "An agreement between rulers or countries",
+    featured: false,
     definition: "A formal agreement. This one set out what help each king promised if the other was attacked.",
     claimIds: [
       "claim.diplomacy.treaty",
@@ -727,11 +750,14 @@ const terms: Lesson['terms'] = [
 ];
 
 const lesson: Lesson = {
-  id: lessonId, status: 'draft', legacyAliases: [],
+  id: lessonId, status: 'published', legacyAliases: [],
   title: 'Diplomacy and Rivalry in the Late Bronze Age', masthead: 'About 3,300 years ago',
   place: 'Egypt, Canaan, Babylon and Hatti',
   chronology: { startYear: -1550, endYear: -1200, display: 'About 1550–1200 BCE', approximate: true },
-  significance: 'What did kings owe each other when they called each other “brother”?',
+  significance: 'Two men told the pharaoh his enemy was too scared to come near him. His soldiers were still pitching camp when the chariots came.',
+  heroMediaId: 'media.diplomacy.ford', heroLabel: 'Historical reconstruction',
+  heroCaption: 'Egypt’s account describes the river crossing. The artist imagined the crew and the view from the bank.',
+  orientationPlacement: 'after-opening',
   learningOutcome: 'You traced how two enemies came to promise each other soldiers and chariots.',
   sections, terms, sectionIdsRequired: sections.map(section => section.id),
   claimIds: claims.map(claim => claim.id), sourceIds: sources.map(source => source.id),

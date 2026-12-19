@@ -44,6 +44,8 @@ describe('lesson publication plan', () => {
   it('publishes by merging, with no database step', () => {
     const plan = planLessonPublication(chronosContent, 'lesson.caral.andean-urbanism');
     const steps = publicationNextSteps(plan).join('\n');
+    expect(steps).toContain('/audit?on&next=%2Flearn%2Flesson.caral.andean-urbanism');
+    expect(steps).toContain('/audit?off');
     expect(steps).toContain('npm test');
     expect(steps).toContain('there is no database step');
     expect(steps).not.toMatch(/migration/i);

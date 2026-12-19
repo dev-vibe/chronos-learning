@@ -71,7 +71,7 @@ export function publicationNextSteps(plan: LessonPublicationPlan): string[] {
     'npm test',
     mediaPublicationGuidance(plan),
     'Push the branch. CI covers typecheck and build.',
-    `Give the product owner the direct hosted preview for /learn/${plan.lessonId}; the owner checks sincere attempts, finishing and sending for review, a pass from /review awarding the card or no-card ending, reopen at the top, and removal of draft-only notes.`,
+    `On the preview host, give the owner /audit?on&next=${encodeURIComponent(`/learn/${plan.lessonId}`)} and /audit?off for leaving audit mode. The owner checks sincere attempts, finishing and sending for review, a pass from /review awarding the card or no-card ending, reopen at the top, and removal of draft-only notes.`,
     'Merge. The lesson is live once main deploys; there is no database step.',
   ];
 }

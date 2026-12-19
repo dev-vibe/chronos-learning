@@ -356,6 +356,8 @@ Media must either provide evidence, explain a relationship, orient the learner, 
 
 ### Choosing the opening image
 
+**Read the first screen as a newcomer.** Pair the hero with a short opening that gives the reader something to wonder about. Scroll once. Does the story deliver on what the image promised? If a map and a list of names interrupt the action, use `orientationPlacement: 'after-opening'` to put them after the first section. Keep the default when the reader needs the map to follow that section. Introduce names as people act and feature only the few a reader needs to keep straight. Check the transition back to the story, especially after a jump in time.
+
 For each new lesson or visual revision, ask **What would you see people doing here that helps you understand this story?** Start with a concrete action that the reader will recognize again in the lesson. Consider an immersive historical reconstruction first. Choose the scale by the evidence for this particular scene, even within a well-documented period.
 
 | Evidence for the scene | Opening to consider |
@@ -365,7 +367,7 @@ For each new lesson or visual revision, ask **What would you see people doing he
 | Place is clearer than the details of dress, buildings or tools | A landscape with only the human activity the evidence supports |
 | A scene would invite a misleading guess | A surviving object, site photograph, map or another evidence-led opening |
 
-Record the choice and its limits in the media plan. If no image improves the opening, explain why. The [media method and fidelity policy](#media-method-and-fidelity-policy) applies to every hero. Preserve the evidence images learners will inspect later.
+Plan a hero for every new lesson and reconsider it on revision. A locator in Time and place does not fill the masthead. If the strongest opening needs no image, show the owner that opening and explain the tradeoff before omitting the hero. Record the choice and its limits in the media plan. The [media method and fidelity policy](#media-method-and-fidelity-policy) applies to every hero. Preserve the evidence images learners will inspect later.
 
 Use the lesson’s `heroMediaId`, `heroLabel` and `heroCaption` for a masthead image. Label a reconstruction in the interface and explain in one short caption what survives and what the artist imagined. Include meaningful alt text and record attribution, permitted adaptations and the visual references in the image lifecycle. Check the wide desktop and taller phone crops in Learn, including the label overlay. Keep the key action visible in both and check that the locator still works.
 

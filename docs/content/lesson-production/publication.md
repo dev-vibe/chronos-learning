@@ -57,7 +57,7 @@ For an approved lesson after a pause, inspect the branch note and actual state. 
 2. Run `npm run validate:content` and `npm test` once on the cutover. CI covers typecheck and build.
 3. Follow [lesson releases](../../architecture/media-publishing.md#lesson-releases) for the listed IDs only. Publish all approved lesson, hero and card images to Vercel Blob. Commit the verified delivery receipt and run `npm run assets -- check` before merging. Skip uploads if there are no eligible IDs. Record provider, IDs and verification results in the research note. Keep the hosted lesson check with the owner.
 4. Commit, push and put the [direct preview link](../lesson-creation-runbook.md#preview-link-handoff-contract) in the same PR.
-5. **Owner touchpoint 3.** Send the owner the direct preview link to `/learn/<lesson-id>` and ask them to report whether:
+5. **Owner touchpoint 3.** Use the candidate preview host with `/audit?on&next=%2Flearn%2F<lesson-id>` so unfinished prerequisites cannot lock the owner out. Include `/audit?off` on the same host for leaving audit mode. Keep the normal learner route and production prerequisites unchanged. Ask the owner to report whether the following hold.
    - the lesson opens at the top;
    - each required prompt accepts a sincere attempt;
    - finishing sends the answers for review, and a pass from `/review` shows the celebration with the card (or the no-card ending);

@@ -114,7 +114,7 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
   },
   'lesson.bronze-age.diplomacy-and-rivalry': {
     retrieve: { lessonId: 'lesson.bronze-age.exchange-networks', prompt: 'What could happen to trade if merchants could no longer travel safely between kingdoms?' },
-    extend: 'Follow a complaint about an attack on merchants, then see how two kings made a promise that could send an army to war.',
+    extend: 'Long before the battle, the kings wrote to each other on clay. Some of those letters survived in Egypt.',
     reasoningSkill: 'Compare a request with a written promise and work out when a ruler had to act.',
   },
 };

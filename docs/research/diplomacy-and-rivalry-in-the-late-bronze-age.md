@@ -1,5 +1,26 @@
 # Diplomacy and Rivalry in the Late Bronze Age research and editorial note
 
+## Kadesh revision for hosted review
+
+**December 19, 2026 · awaiting owner review.** This revision supersedes the original storyboard and the earlier prototype approval for purposes of the hosted check. The owner found the first build dull and pointed out the missing hero. A proposed messenger scene was rejected and excluded. The earlier records below preserve what was reviewed at each step.
+
+**What could you ask of a brother who once tried to beat you in battle?** Start at the ford. The first pair of informants and the captured scouts give conflicting reports. Ramesses survives and claims a victory. His chariot companion gets the funniest line in the account. One of the commanders on the other side will become the pharaoh’s “brother.”
+
+**Why read the earlier letters?** The greeting in a murder complaint reveals what one ruler expected from an equal. Compare that with the bows in the letter from Tyre. A request for gold and an offer of animal-shaped cups raise the question of whether a friendship survives a change of king. Return to Kadesh’s former enemies and follow one promise all the way to the driver who might have to protect his old enemy. The last example is explicitly imagined. Both assessment tasks and their scored identities remain unchanged.
+
+### Source additions and limits
+
+- John A. Wilson, [The Texts of the Battle of Kadesh](https://www.journals.uchicago.edu/doi/10.1086/370157), Record lines 3–22, pp. 278–80, for the false report, interrogation, officers and attack across the ford. The relief caption on the arrival of the N‘arn, lines 1–6, puts the attack during camp setup. These are royal Egyptian accounts. The split reports are paraphrases. The Poem, lines 23, 38 and 53–54, juxtaposes the solitary hero with the companion’s speech. Four words quoted from Wilson, with an ellipsis. The apparent joke is our reading.
+- Colleen Manassa, [The Great Karnak Inscription of Merneptah](https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Egypt-Libya/PerireBattle-Manassa2003.pdf#page=93), p. 79, discussing KRI II 32.6–9, supports the three-man team and spear and shield in the Egyptian descriptions of Kadesh.
+- William Moran, *The Amarna Letters*, EA 8, pp. 16–17, especially lines 8–33. The accusation, penalty demanded and warning are the sender’s. The outcome is left open. EA 41, pp. 114–15, lines 14–28 and 39–43, gives the two poses and the two silver vessels. The gift as a sign of continued friendship is an interpretation. No claimed link between the murder and the later battle.
+- The earlier argument and source notes on Hattusili’s command, Egypt’s withdrawal, the threats to both kingdoms, aid, seals and wedding still apply. No human specialist review or child test is claimed.
+
+### Checks on the revision
+
+- The editor separated the two pairs of men, the king’s real brother and the diplomatic greeting. Fresh proxy readers independently recalled the ambush, the companion and the reversal fifteen years later. The jump back to the merchants needed an explicit purpose. The revised bridge explains why we read someone else’s mail. Reduced the terms panel to the main two people and Hatti. The last read flagged the date of the gift exchange, so the copy now explicitly identifies a predecessor. Three cold reads completed. The last wording change was not cold-read again.
+- Before seeing options, the reader named both conditions and defended an alliance using the border threat. After seeing them, the reader selected B for both reasons. A separate feedback read confirmed the hints and both retry paths. The second hint now keeps the learner in Egypt’s role throughout.
+- Local candidate opened through the audit redirect at 390×844 and 1366×900, light and dark. Initial scroll position zero, no horizontal overflow. The two horses, three men and wheel remain visible at 362×203 and 980×344. Locator follows the opening scene. The artifact and wall still load. The hosted owner check remains pending.
+
 ## Owner decision card (Stage 3B)
 
 **Recommended focus** — A king asks Egypt to act after an attack. Generations later, a former enemy can ask Egypt for an army.
@@ -392,6 +413,34 @@ Carlin approved [the learner prototype](https://github.com/dev-vibe/chronos-lear
 
 ## Image lifecycle
 
+### media.diplomacy.ford
+
+#### 1. Reasoning and source basis
+
+Show the danger before explaining the promise. The crossing comes from the Egyptian Record and the crew from the account discussed by Manassa above. This is a historical reconstruction of the action, with no portrait claim. The team is anonymous. No suggestion that this is Hattusili’s own vehicle.
+
+#### 2. Reference image or reviewed data actually used
+
+Text only. No reference image, copied relief or visual input. The crew arrangement, faces, harness, dress, light, colors and riverbank are illustrative choices. The caption distinguishes the recorded crossing from the imagined view.
+
+#### 3. Generation or transformation
+
+Original Chronos AI-assisted illustration generated with OpenAI image generation on December 19, 2026. Generation prompt follows.
+
+```text
+A spectacular panoramic 2.5:1 wide cinematic historical oil illustration for a premium young adult history book. Subject: the terrifying sudden appearance of a Hittite war chariot bursting through a shallow river ford in the Late Bronze Age around 1274 BCE. A single exhilarating coherent shot, camera at water level in front and slightly to the side of the oncoming team. In the center, two compact muscular spirited horses gallop side by side diagonally toward the viewer and toward the left, a blazing copper chestnut and a very dark bay, wet manes flying, dark flared nostrils. Two clearly separated heads in profile-three-quarter at x=41% and x=51%, y=42%. One anatomically correct PAIR pulling a SINGLE light open wooden chariot behind them to the right, simple period leather bridles, the yoke is low across their shoulders, central draught pole, taut reins to the driver's hands. Three adult Hittite men standing close together IN the one small chariot box, bracing as the vehicle tilts, one driver, one small square hide shield, one long slender bronze-tipped thrusting spear held angled upward. The three heads separately visible, set at x=59–69%, y=29–39%. Wind-streamed dark hair, plain earth-red and ochre wool tunics, no medieval, Roman or Greek clothing, no sword flourishes, no fancy armor. One visible large thin six-spoked wooden wheel at right under the box is half submerged in churning spray. The other is hidden behind the vehicle. No extra wheels. No saddles or riders. The foaming wave breaks almost at our feet and scatters a glittering arc across the composition, horses' lower legs disappear into the spray.
+Muted shapes of further troops obscured in a cloud of sunlit dust in the far background. Dark out of focus reeds at the extreme left and right edges frame our view. A glimpse of the opposite riverbank and low sun-baked tawny hills, no identifiable buildings, no city, no ruins. Eastern Mediterranean landscape. Late-afternoon sun breaks through enormous storm blue and golden clouds from left behind the action, incandescent rim light on the horses and wheel, dramatically contrasting cold turquoise river water, ivory foam and warm umber shadows. Dynamic asymmetry, monumental scale, compelling even at thumbnail size. A masterful hand-painted narrative illustration with muscular accurate animal anatomy, decisive broad visible oil brush strokes, saturated pigment, luminous dust. No gore or injuries. No people in the water, no foreground observers, no text, no insignia, no framing or borders. The action must be clear through a very wide crop. Keep all essential action in the central 60% of the width and middle 60% of the height for use on mobile and wide desktop. Leave top left clear.
+```
+
+[Original 1983×793 PNG](assets/diplomacy/ford.png), SHA-256 `b8fc0a985bf598180684076baad9dd6c8cd38710fd32706a6cb5ca1163229353`. Sharp resize to 1600 pixels wide, JPEG quality 94, MozJPEG and 4:4:4 chroma. No overlay or added lettering.
+
+#### 4. Accepted final image
+
+![Illustrated chariot at the ford](../../public/images/diplomacy/ford.jpg)
+
+[1600×640 JPEG](../../public/images/diplomacy/ford.jpg), SHA-256 `d04c9201e76a71d7df5a36c190f83bee1d6a06588f11003f6bb787ecdb72602f`. Selected for the review candidate. Original project artwork for Chronos with resizing, responsive cropping and web delivery. The in-product label identifies the reconstruction. [Scoped release](https://vercel.com/dev-vibes-projects/chronos-learning/FGKn7hwBzgGxXgF4F3hLhRHFJJKd) and [independent read](https://vercel.com/dev-vibes-projects/chronos-learning/8MxpaykT4QduTkzzZiKRMSdkjpy7) pinned to a52ff8c1c31c9299ef57dbac54379b72af389508. One private source and three public variants verified with backups. Receipt SHA-256 `4d7303ec737d42c5716dfea17f09cb5d2edc581d90e63f9e301e4359affe12e8`. Delivery check covers 74 verified images in 20 lessons. The existing four Uruk holds are unchanged.
+
+
 ### media.diplomacy.locator
 
 #### 1. Reasoning and source basis
@@ -476,6 +525,8 @@ Whole photograph. No content generation, crop or retouching. Local runtime copy 
 Runtime SHA-256 `931f903868134f3f30ee09ce631d949fc680256e726d53009865102417fa340d`. Fidelity verdict: Both reconstructed towers, the band of stone at their base and the separate foreground ruins remain in the frame. The caption avoids dating every visible stone or treating the towers as intact ancient masonry. Reviewer/date/status: Codex, 2026-12-19, approved.
 
 ## Final sign-off
+
+**Current status** — Kadesh revision awaiting Carlin’s hosted check. See the [new review record](#kadesh-revision-for-hosted-review). The following entries describe the preceding build.
 
 - Research direction approved by Carlin on 2026-12-18.
 - Learner prototype approved by Carlin on 2026-12-19 at 13309e0.
