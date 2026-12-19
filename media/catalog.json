@@ -140,6 +140,54 @@
       ]
     },
     {
+      "id": "media.diplomacy.ford",
+      "collection": "diplomacy",
+      "sourcePath": "public/images/diplomacy/ford.jpg",
+      "fallbackPath": "/images/optimized/diplomacy/ford.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.diplomacy.locator",
+      "collection": "diplomacy",
+      "sourcePath": "public/images/diplomacy/locator.jpg",
+      "fallbackPath": "/images/optimized/diplomacy/locator.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.diplomacy.tyre",
+      "collection": "diplomacy",
+      "sourcePath": "public/images/diplomacy/tyre.jpg",
+      "fallbackPath": "/images/optimized/diplomacy/tyre.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.diplomacy.wall",
+      "collection": "diplomacy",
+      "sourcePath": "public/images/diplomacy/wall.jpg",
+      "fallbackPath": "/images/optimized/diplomacy/wall.optimized.webp",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
       "id": "media.egypt.narmer-macehead",
       "collection": "egypt",
       "sourcePath": "public/images/evidence/egypt-narmer-macehead-quibell-1900.jpg",

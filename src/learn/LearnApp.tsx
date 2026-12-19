@@ -351,6 +351,11 @@ export function LearnApp({ lessonId, gatewayFactory = createProgressGateway }: {
   // A guess before reading holds back the rest of the lesson until the learner saves one.
   const gate = guessGate(lesson, state.guesses, state.status === 'completed');
   const guessSectionIndex = gate.guess ? lesson.sections.findIndex((section) => section.modules.some((module) => module.id === gate.guess!.id)) : -1;
+  const afterOpening = lesson.orientationPlacement === 'after-opening';
+  const orientation = <>
+    <LessonOrientation lesson={lesson} journey={journey} />
+    <KeyTermsPanel lesson={lesson} />
+  </>;
   const visibleSections = gate.locked && guessSectionIndex >= 0 ? lesson.sections.slice(0, guessSectionIndex + 1) : lesson.sections;
   return <div className="learn-app" data-theme={theme}>
     <GlobalNavigation
@@ -364,9 +369,12 @@ export function LearnApp({ lessonId, gatewayFactory = createProgressGateway }: {
     <header className="mobile-progress"><span className="mobile-progress-spacer" aria-hidden="true" /><div><strong>{lesson.title}</strong><span>{state.exploredSectionIds.length} of {lesson.sections.length} sections explored</span></div><button className="icon-button" onClick={toggleTheme} aria-label={'Use ' + (theme === 'light' ? 'dark' : 'light') + ' theme'}>{theme === 'light' ? <Moon /> : <Sun />}</button></header>
     <main className="lesson"><div className="lesson-toolbar"><JourneySwitcher currentJourneyId={journey.id} currentLessonId={lesson.id} /><span className="lesson-breadcrumb">{breadcrumbChapter} <ChevronRight /> {lesson.title}</span>{state.review?.status === 'returned' && <a className="review-chip" href="#completion-title"><MessageSquareQuote aria-hidden="true" /> Sent back · see the note</a>}</div>
       <GuessProvider value={{ ...gate, learnerId: state.learnerId, lessonId, onSave: saveGuess }}><LessonTermsProvider lesson={lesson}><article><header className="masthead"><div className="masthead-copy"><p className="eyebrow">{lesson.masthead} <span>·</span> {lesson.place}</p><h1>{lesson.title}</h1><p className="dek">{lesson.significance}</p></div>{hero && <figure className="hero"><div className={'hero-image hero-image-' + hero.depictionMode}><ResponsiveMedia className={`hero-media hero-${hero.depictionMode}`} media={hero} alt={hero.alt} sizes="(max-width: 800px) 100vw, 60vw" loading="eager" decoding="async" /><span className="depiction-label">{lesson.heroLabel}</span></div><figcaption><span>{hero.depictionLabel}</span><span>{lesson.heroCaption}</span></figcaption></figure>}</header>
-        <LessonOrientation lesson={lesson} journey={journey} />
-        <KeyTermsPanel lesson={lesson} />
-        {visibleSections.map((section) => <React.Fragment key={section.id}><Section section={section} state={state} onAttempt={attempt} openingMapId={openingMapId} /><PrototypeMediaIntentions lesson={lesson} review={prototypeReview} sectionId={section.id} /></React.Fragment>)}
+        {!afterOpening && orientation}
+        {visibleSections.map((section, index) => <React.Fragment key={section.id}>
+          <Section section={section} state={state} onAttempt={attempt} openingMapId={openingMapId} />
+          <PrototypeMediaIntentions lesson={lesson} review={prototypeReview} sectionId={section.id} />
+          {afterOpening && index === 0 && orientation}
+        </React.Fragment>)}
         {!gate.locked && <LessonReviewPanel lesson={lesson} state={state} prompts={lessonPrompts} configuredCards={configuredCards} ownedCards={ownedCards} next={next?.lesson} ready={requirement.ready} answeredIds={requirement.answeredIds} busy={busy} error={error} onSubmit={submit} />}
       </article></LessonTermsProvider></GuessProvider>
     </main>

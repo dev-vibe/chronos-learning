@@ -85,6 +85,14 @@
       "fingerprint": "7e57a0ecf7ae5efbeb6e2aa8be6dc2e514e2c9da614b09897cae4a2da65e3332",
       "retired": true
     },
+    "prompt.diplomacy.aid": {
+      "lessonId": "lesson.bronze-age.diplomacy-and-rivalry",
+      "fingerprint": "ba3181b08dccb8609f694764740b969706044aea2049433c7f2a5d44de76f7ff"
+    },
+    "prompt.diplomacy.risk": {
+      "lessonId": "lesson.bronze-age.diplomacy-and-rivalry",
+      "fingerprint": "311bc0ee0de991c0e71c4757b26cb45fe7f7961e8c67f0373ba26ef7283cef70"
+    },
     "prompt.egypt.evidence-and-limit": {
       "lessonId": "lesson.egypt.nile-state",
       "fingerprint": "cb38be423238cdeb5861f2475a9be41506f62093cb8509b0db8d7f8eaae6215e",

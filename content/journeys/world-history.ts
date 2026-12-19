@@ -50,6 +50,7 @@ export const worldHistoryJourney: Journey = {
         { id: 'entry.world-history.steppe', lessonId: 'lesson.steppe.chariots-and-mobility', position: 10, required: true, framing: 'From the donkeys that carried tin to the horses that carried kings, meet the people who made a chariot ride possible' },
         { id: 'entry.world-history.law-and-kingship', lessonId: 'lesson.mesopotamia.law-and-kingship', position: 11, required: true, framing: 'See how Hammurabi turned a small kingdom into the most powerful in the land, then ran it with letters and laws carved in stone' },
         { id: 'entry.world-history.shang', lessonId: 'lesson.china.shang-bronze-and-writing', position: 12, required: true, framing: 'Follow the name inside two bronze owls to a royal family that asked its ancestors for help' },
+        { id: 'entry.world-history.diplomacy', lessonId: 'lesson.bronze-age.diplomacy-and-rivalry', position: 13, required: true, framing: 'While Shang kings kept records on bone, rulers far to the west wrote to one another on clay. Find out what one king could ask of another.' },
       ],
     },
   ],
