@@ -727,7 +727,7 @@ const terms: Lesson['terms'] = [
 ];
 
 const lesson: Lesson = {
-  id: lessonId, status: 'draft', legacyAliases: [],
+  id: lessonId, status: 'published', legacyAliases: [],
   title: 'Diplomacy and Rivalry in the Late Bronze Age', masthead: 'About 3,300 years ago',
   place: 'Egypt, Canaan, Babylon and Hatti',
   chronology: { startYear: -1550, endYear: -1200, display: 'About 1550–1200 BCE', approximate: true },

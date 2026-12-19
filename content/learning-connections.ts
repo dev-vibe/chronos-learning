@@ -112,4 +112,9 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'Find out why making a bronze jar mattered to a family that ruled a kingdom.',
     reasoningSkill: 'Distinguish what a king thought would happen from what a writer later reported.',
   },
+  'lesson.bronze-age.diplomacy-and-rivalry': {
+    retrieve: { lessonId: 'lesson.bronze-age.exchange-networks', prompt: 'What could happen to trade if merchants could no longer travel safely between kingdoms?' },
+    extend: 'Follow a complaint about an attack on merchants, then see how two kings made a promise that could send an army to war.',
+    reasoningSkill: 'Compare a request with a written promise and work out when a ruler had to act.',
+  },
 };
