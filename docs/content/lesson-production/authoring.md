@@ -371,6 +371,8 @@ Plan a hero for every new lesson and reconsider it on revision. A locator in Tim
 
 Use the lesson’s `heroMediaId`, `heroLabel` and `heroCaption` for a masthead image. Label a reconstruction in the interface and explain in one short caption what survives and what the artist imagined. Include meaningful alt text and record attribution, permitted adaptations and the visual references in the image lifecycle. Check the wide desktop and taller phone crops in Learn, including the label overlay. Keep the key action visible in both and check that the locator still works.
 
+Before accepting a reconstruction, compare its details with a dated source for the particular people and action. Check faces, poses, hands, equipment and how anything in motion works. Can the reader tell what each person is doing at phone size? Correct accidental duplicates. If an ancient image is a ruler’s account of events, explain what it shows and where interpretation begins. Pair it with the story when a reader can spot something revealing for themselves.
+
 ### Choosing the form
 
 - Use a **surviving object or primary visual source** when the learner should observe evidence.

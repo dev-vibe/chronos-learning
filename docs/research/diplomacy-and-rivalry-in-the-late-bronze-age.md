@@ -1,5 +1,9 @@
 # Diplomacy and Rivalry in the Late Bronze Age research and editorial note
 
+## Visual revision of December 20
+
+The opening, a temple carving and a silver drinking vessel now let readers distinguish an imagined scene, a king’s own account and a surviving object from the period. See the [image records](#image-lifecycle). Moved the wall to the peace negotiations to leave the cup beside the gift exchange. The scored checks, card and sequence are unchanged. No specialist sign-off implied.
+
 ## Kadesh revision for hosted review
 
 **December 19, 2026 · awaiting owner review.** This revision supersedes the original storyboard and the earlier prototype approval for purposes of the hosted check. The owner found the first build dull and pointed out the missing hero. A proposed messenger scene was rejected and excluded. The earlier records below preserve what was reviewed at each step.
@@ -417,6 +421,72 @@ Carlin approved [the learner prototype](https://github.com/dev-vibe/chronos-lear
 
 #### 1. Reasoning and source basis
 
+The owner flagged the repeated faces and asked how much we could defend. Three riders are a defensible choice for a Hittite chariot at Kadesh. See Wilson and Manassa above and Anthony Spalinger, [The Battle of Kadesh. The Chariot Frieze at Abydos](https://doi.org/10.1553/AEundL13s163), [author copy](https://www.researchgate.net/publication/274888093_The_Battle_of_Kadesh_The_Chariot_Frieze_at_Abydos). Compare his discussion of the fifth and sixth teams in the group with a backward-facing third rider, and note 54 on the shield. The backward glance is one scholarly reading. The variations among the teams matter. Neither identical beards nor one standard arrangement is established.
+
+#### 2. Reference image or reviewed data actually used
+
+Egyptian descriptions of the ford and analysis of the Abydos frieze informed a new illustration from text alone. The reconstruction combines observations. It does not reproduce any one carving. Ages, faces, expressions, textile colors, individual roles, landscape, horses, harness details and camera angle are conjectural. Avoid counting spokes in the partly submerged wheel. The photograph of Egyptian royal imagery below is a separate object from a different temple.
+
+#### 3. Generation or transformation
+
+OpenAI image generation, December 20, 2026. [Original 1983×793 PNG](assets/diplomacy/turn.png), SHA-256 `b4e9aeba24ab7e9a4eabde06a2908ee73a0da72052321484d33ced81eca45a27`.
+
+```text
+Make a NEW museum-quality cinematic hand-painted historical panorama, very wide aspect 2.5:1. Exciting historical storytelling for an intelligent 12 year old. Kadesh in Syria circa 1274 BCE, surprise at the Orontes ford. A single compact two-horse Hittite war chariot comes storming out of the shallow river diagonally INTO OUR PATH, slightly towards the left. Startling low three-quarter frontal viewpoint almost at hoof level from the riverbank, foreground water fragments frozen in sunlight. Two distinct lean athletic small ancient horses, one dark bay with a small white star, one bright copper chestnut, heads high in distinct phases of motion, shallow splashing water, dramatically lit, plain functional dark leather bridles, shared simple wooden neck yoke and central pole between them. Wooden six-spoked wheel partly obscured by the spray on the right, light curved rawhide-covered cab behind the team, no wagon. The horses are large, the crew is tightly packed SIDE BY SIDE on one tiny standing platform behind them and partially occluded by the horses. Exactly THREE very different men, no clones. Their silhouettes tell the story. 1. Farthest left immediately above and between the horses' heads is the driver, lean older weathered man narrow face, short graying hair, clean-shaven, mouth tight, fierce concentration looking forward, hands low on taut reins, dark rust elbow-length woven tunic. 2. Closest to us, much younger stocky round-faced clean-shaven adult with dark short hair, crouches and squints at spray, shielding the driver, ONLY his eyes and hair peer over a broad unadorned dark umber oxhide shield with deeply indented sides like an hourglass, held up high close to his face. 3. Tall man at right shows his BACK to the viewer and turns to look back across the water AWAY from us and the others. Show back of dark blunt neck-length hair and his faded ochre tunic, one arm bracing himself against his companion. No weapons visible. No fantasy armor, no beards, no capes, no tattoos, no Vikings, no shiny metal. Very distant low dusty ochre hills, faint ghostlike silhouettes of other chariot teams far upstream in river mist. Mesmerizing sparkle of pale turquoise water against apricot ochre backlight and deep indigo storm clouds, luminous rims of dust and spray. Visceral immediacy, grounded physical weight, beautiful expressive visible oil brushwork in the tradition of great adventure book plates. Occupy the center 65% of width with ALL faces horses and crew, outer margins river and sky for narrower mobile cropping. Plenty of headroom. No text, no borders, no graphic design.
+```
+
+Sharp crop from (0,0) to 1810×654, resize to 1600 wide, JPEG quality 94, MozJPEG, 4:4:4. This leaves room for both horse heads on phones and the turned rider on wide screens.
+
+#### 4. Accepted final image
+
+![Revised chariot illustration](../../public/images/diplomacy/ford.jpg)
+
+SHA-256 `04c886b5cac59ed1181c807dcecfd61ed577925fd065a6aad695765e017d51fb`. Original AI-assisted Chronos illustration selected for owner review. Labeled reconstruction. The earlier version is superseded.
+
+### media.diplomacy.simbel
+
+#### 1. Reasoning and source basis
+
+Compare the companion’s speech in Wilson’s Poem to the single archer in this particular image. The gap is a way into royal storytelling, not proof of how the chariot was actually driven.
+
+#### 2. Reference image actually used
+
+[Abu Simbel 1999 25.jpg](https://commons.wikimedia.org/wiki/File:Abu_Simbel_1999_25.jpg), Great Temple at Abu Simbel. Photograph by LBM1948, April 1999. [Original JPEG](https://upload.wikimedia.org/wikipedia/commons/c/c9/Abu_Simbel_1999_25.jpg), 1073×721, SHA-256 `cb2d0976612b5d5ef67a248de8f355517dcb11823de90a803ee81a32199b01d4`.
+
+#### 3. Generation or transformation
+
+Resize to 960×645 with Sharp, MozJPEG quality 94, 4:4:4. No crop, retouching or synthetic content. Photograph and its derivatives licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Preserve attribution, change notice and license.
+
+#### 4. Accepted final image
+
+![Ramesses and his bow, LBM1948, CC BY-SA 4.0](../../public/images/diplomacy/simbel.jpg)
+
+SHA-256 `5a7a916b8acc16665c3e04a05bf02854ce47f142c9e58b7f6b4979476dc12811`. Both arms, the wheel and horses are visible.
+
+### media.diplomacy.stag
+
+#### 1. Reasoning and source basis
+
+The gift list in EA 41 includes animal-shaped silver vessels. Let the reader consider how a cup in the shape of an animal works. No connection between this specific vessel and the diplomatic exchange is known.
+
+#### 2. Reference image actually used
+
+[The Met, 1989.281.10](https://www.metmuseum.org/art/collection/search/327399), Gift of Norbert Schimmel Trust, 1989. Central Anatolia, ca. 14th–13th century BCE. Silver with gold inlay. [Open Access image](https://collectionapi.metmuseum.org/api/collection/v1/iiif/327399/2342767/main-image), public domain, CC0. Source SHA-256 `d3110186ef2377ea0cecb967399d131c84382fc48bd30f32885db231b0cad28f`.
+
+#### 3. Generation or transformation
+
+Full museum photograph resized with Sharp to 1200×960, JPEG quality 93. No crop, retouching or synthetic content.
+
+#### 4. Accepted final image
+
+![Silver stag, Metropolitan Museum of Art](../../public/images/diplomacy/stag.jpg)
+
+SHA-256 `ca51ab93822f9d891aa78dc59fb372a73734f0a1c5c85a7932d8e39e394d3160`. The off-axis rim is visible at phone size. Readers can enlarge to inspect its figures.
+
+### Superseded ford illustration from December 19
+
+#### 1. Reasoning and source basis
+
 Show the danger before explaining the promise. The crossing comes from the Egyptian Record and the crew from the account discussed by Manassa above. This is a historical reconstruction of the action, with no portrait claim. The team is anonymous. No suggestion that this is Hattusili’s own vehicle.
 
 #### 2. Reference image or reviewed data actually used
@@ -436,7 +506,7 @@ Muted shapes of further troops obscured in a cloud of sunlit dust in the far bac
 
 #### 4. Accepted final image
 
-![Illustrated chariot at the ford](../../public/images/diplomacy/ford.jpg)
+[Previous review candidate](https://github.com/dev-vibe/chronos-learning/blob/acf18fd69f94b55517cea919c8eb6420b6692086/public/images/diplomacy/ford.jpg)
 
 [1600×640 JPEG](../../public/images/diplomacy/ford.jpg), SHA-256 `d04c9201e76a71d7df5a36c190f83bee1d6a06588f11003f6bb787ecdb72602f`. Selected for the review candidate. Original project artwork for Chronos with resizing, responsive cropping and web delivery. The in-product label identifies the reconstruction. [Scoped release](https://vercel.com/dev-vibes-projects/chronos-learning/FGKn7hwBzgGxXgF4F3hLhRHFJJKd) and [independent read](https://vercel.com/dev-vibes-projects/chronos-learning/8MxpaykT4QduTkzzZiKRMSdkjpy7) pinned to a52ff8c1c31c9299ef57dbac54379b72af389508. One private source and three public variants verified with backups. Receipt SHA-256 `4d7303ec737d42c5716dfea17f09cb5d2edc581d90e63f9e301e4359affe12e8`. Delivery check covers 74 verified images in 20 lessons. The existing four Uruk holds are unchanged.
 
@@ -526,7 +596,10 @@ Runtime SHA-256 `931f903868134f3f30ee09ce631d949fc680256e726d53009865102417fa340
 
 ## Final sign-off
 
-**Current status** — Kadesh revision awaiting Carlin’s hosted check. See the [new review record](#kadesh-revision-for-hosted-review). The following entries describe the preceding build.
+December 20 visual revision awaiting Carlin’s hosted check. Local audit route checked in Chrome with both themes at 390 and 1366 pixels. Six images loaded without horizontal overflow. The new hero, carving and vessel also passed the scoped Learn test, media verification, validation and Chronos type check. [Release](https://vercel.com/dev-vibes-projects/chronos-learning/J3NCaRkStnxfD72NnNs7xHMji4qp) and [independent verification](https://vercel.com/dev-vibes-projects/chronos-learning/CrsSJVi1Rv7U6Smdi1RFijGkR6BH) at fa7bdf3a81215e097a4dac437e084d10ba2d631b covered three private sources and eight public variants with backups. Imported receipt SHA-256 `807e01c42d57c0ebb0006fb08c9c26dd1db8bdc8e18b77b94ed70f9ebff183a9`. Delivery check passed for 76 images, 20 lessons. Four previous Uruk holds remain unchanged.
+
+
+**December 19 status** — Kadesh revision awaiting Carlin’s hosted check. See the [new review record](#kadesh-revision-for-hosted-review). The following entries describe the preceding build.
 
 - Research direction approved by Carlin on 2026-12-18.
 - Learner prototype approved by Carlin on 2026-12-19 at 13309e0.

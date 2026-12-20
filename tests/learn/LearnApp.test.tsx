@@ -56,7 +56,10 @@ describe('Learn route and interactions', () => {
     render(<LearnApp lessonId={lessonId} gatewayFactory={async () => gateway} />);
     const hero = await screen.findByRole('img', { name: /Two horses throw up/ });
     expect(hero.closest('figure')?.textContent).toContain('Historical reconstruction');
+    expect(hero.getAttribute('alt')).toContain('a third looks back');
     const battle = document.getElementById('section.diplomacy.kadesh')!;
+    expect(within(battle).getByRole('img', { name: /A temple carving shows Ramesses/ })).toBeTruthy();
+    expect(screen.getByRole('img', { name: /A silver stag rests/ })).toBeTruthy();
     const maps = document.querySelectorAll('.orientation-map img');
     expect(maps).toHaveLength(1);
     const letters = document.getElementById('section.diplomacy.road')!;
