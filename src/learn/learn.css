@@ -239,3 +239,6 @@ h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500}
 .guess-payoff{max-width:780px;padding:12px 16px 14px;border-left:3px solid var(--gold);border-radius:4px 10px 10px 4px;background:color-mix(in srgb,var(--gold) 10%,var(--surface))}
 .guess-payoff-label{margin:0 0 4px;font-size:calc(.8rem * var(--reading-scale,1));font-weight:700;color:var(--muted)}
 .guess-payoff-text{margin:0;font:400 calc(1.05rem * var(--reading-scale,1))/1.6 Newsreader,Georgia,serif;white-space:pre-wrap;color:var(--ink)}
+
+/* Keep all three riders in view when the panorama is cropped on phones. */
+.hero-media[data-media-id="media.diplomacy.ford"]{object-position:86% center}

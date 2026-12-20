@@ -2,6 +2,8 @@
 
 ## Visual revision of December 20
 
+Carlin approved the sunlit gouache on December 20. It replaces the earlier bank-exit study. This approval covers the artwork.
+
 The opening, a temple carving and a silver drinking vessel now let readers distinguish an imagined scene, a king’s own account and a surviving object from the period. See the [image records](#image-lifecycle). Moved the wall to the peace negotiations to leave the cup beside the gift exchange. The scored checks, card and sequence are unchanged. No specialist sign-off implied.
 
 ## Kadesh revision for hosted review
@@ -417,7 +419,32 @@ Carlin approved [the learner prototype](https://github.com/dev-vibe/chronos-lear
 
 ## Image lifecycle
 
-### media.diplomacy.ford · December 20 correction
+### media.diplomacy.ford · approved Orontes gouache
+
+#### 1. Reasoning and source basis
+
+Carlin approved the sunlit gouache on December 20. It replaces the earlier bank-exit study. This approval covers the artwork. Wilson’s Record, lines 15–22, describes a crossing south of Kadesh. Egyptian accounts describe three-man teams. The Abydos reliefs inform the shield and backward glance. The crew’s appearance, equipment details, water, light and surrounding landscape are illustrative choices. The image shows the team in the water and does not establish a route or identify individual people.
+
+#### 2. Reference image actually used
+
+The artist used the panoramic Chronos gouache “Chariot adventure on the turquoise Orontes.png” from the December 20 color studies. The owner selected the final palette adjustment, “Sunlit horse-drawn river crossing.png”. The earlier close-up was excluded from the requested composition.
+
+#### 3. Generation or transformation
+
+OpenAI image edit, December 20, 2026. [Original approved PNG](assets/diplomacy/ford-gouache.png), 1983×793, SHA-256 `f09dc1aca29769c27789f455ee8a379bde46f130bf8013e2697d77216c884513`. Sharp resize to 1600×640 with MozJPEG quality 90 and 4:4:4 chroma. Narrow screens focus on the crew at 86% of the available horizontal crop.
+
+```text
+STRICT COLOR CORRECTION PASS on the vivid blue and green panoramic gouache painting with the clean-shaven black curly haired driver in a bright red tunic, two men standing tall behind him, all three men on the RIGHT THIRD of the frame, tall green trees at far left, sparkling blue water and stones at bottom left. Use THAT exact bright, wide scene as the only base. Do not use the muted closeup with bearded men at all. Keep every contour, exact faces, hair, ages, expressions, gestures, proportions, clean shaven look, visible brush strokes, horse anatomy, harness, trees, clouds, riverbank, splash shapes, full width framing and position of every object identical to the vivid gouache. DO NOT REDRAW or restyle. This is a selective pigment palette adjustment only.
+Keep a beautiful sense of sunny daylight, rich midtones, fresh bright white splashes and deep contrasting shadows. Shift the over-bright saturated candy colors to a sophisticated naturalistic painter's palette. Make the turquoise cyan water a deeper mineral blue-green with soft slate-blue reflections, greenish clear shallows showing warm grey stones. Change all the lime/yellow-green foliage to natural olive, eucalyptus green and deep cool forest green. Sky a slightly toned down atmospheric blue. Change scarlet clothing to muted brick madder and banana yellow to golden ochre. Bring orange chestnut horse toward natural reddish brown. Leave faces and skin alone. Preserve color separation and energy, just tame the overly sweet primary hues. NO grey haze, no brown wash or sepia, no dulling the light, no change of painting technique. One edge-to-edge 2.5:1 panoramic painting, no text or border.
+```
+
+#### 4. Accepted final image
+
+![Two horses draw a three-man chariot through the Orontes](../../public/images/diplomacy/ford.jpg)
+
+Chronos original AI-assisted reconstruction. The JPEG and full-size fallback share SHA-256 `de8463fafa71c7fdc2a7123ebcfa7389950f4de3702db41915db1c68e2da2926`. [Scoped release](https://vercel.com/dev-vibes-projects/chronos-learning/57YZm4Bf8vZpmiacDqAiN5wKWkhy) at `e9e7c594c900bf338621b8b949c295c0bd5e17e9` verified the private source, anonymous denial, both public derivatives and all three backup checksums. Lesson branch receipt `72ed1775211ec96f5ab60266669c9a4a74012952a5a896147a6f517e1c0f7ace`. Checked the phone crop at 320 and 390 pixels and the desktop crop at 1366 pixels.
+
+### Superseded bank-exit study · December 20
 
 #### 1. Reasoning and source basis
 
@@ -437,9 +464,9 @@ Edit this exact wide hand-painted history illustration. Retain this specific tea
 
 #### 4. Accepted final image
 
-![Leaving the ford](../../public/images/diplomacy/ford.jpg)
+[Previous bank-exit candidate](https://github.com/dev-vibe/chronos-learning/blob/d26bbaabe5fe1df6b2d7db98c222c8a458e78a14/public/images/diplomacy/ford.jpg)
 
-Editorial candidate. SHA-256 a50f90756a4e2457d0f0f53de62709d6c2b67c251c424462c217a8e5207a4b3e. Phone and desktop, light and dark, full image and hero alt checked. Vercel Blob [release](https://vercel.com/dev-vibes-projects/chronos-learning/8Xezp9oJdm9z6dziG4g3C1ytbpUd) and [second read](https://vercel.com/dev-vibes-projects/chronos-learning/GXQioCYNHDVfXiC7M4PsP3iE3iGs) verified one private source and two public variants. Receipt e23e83b087a686e966bfe4d9ebe72c500b225127f1d8de38b0fd42c3c05a5670. No changes to the assessment or progress. Awaiting inspection of this correction.
+Editorial candidate. SHA-256 a50f90756a4e2457d0f0f53de62709d6c2b67c251c424462c217a8e5207a4b3e. Phone and desktop, light and dark, full image and hero alt checked. Vercel Blob [release](https://vercel.com/dev-vibes-projects/chronos-learning/8Xezp9oJdm9z6dziG4g3C1ytbpUd) and [second read](https://vercel.com/dev-vibes-projects/chronos-learning/GXQioCYNHDVfXiC7M4PsP3iE3iGs) verified one private source and two public variants. Receipt e23e83b087a686e966bfe4d9ebe72c500b225127f1d8de38b0fd42c3c05a5670. No changes to the assessment or progress. The later gouache superseded this candidate.
 
 ### Prior three-man illustration · superseded
 
@@ -532,7 +559,7 @@ Muted shapes of further troops obscured in a cloud of sunlit dust in the far bac
 
 [Previous review candidate](https://github.com/dev-vibe/chronos-learning/blob/acf18fd69f94b55517cea919c8eb6420b6692086/public/images/diplomacy/ford.jpg)
 
-[1600×640 JPEG](../../public/images/diplomacy/ford.jpg), SHA-256 `d04c9201e76a71d7df5a36c190f83bee1d6a06588f11003f6bb787ecdb72602f`. Selected for the review candidate. Original project artwork for Chronos with resizing, responsive cropping and web delivery. The in-product label identifies the reconstruction. [Scoped release](https://vercel.com/dev-vibes-projects/chronos-learning/FGKn7hwBzgGxXgF4F3hLhRHFJJKd) and [independent read](https://vercel.com/dev-vibes-projects/chronos-learning/8MxpaykT4QduTkzzZiKRMSdkjpy7) pinned to a52ff8c1c31c9299ef57dbac54379b72af389508. One private source and three public variants verified with backups. Receipt SHA-256 `4d7303ec737d42c5716dfea17f09cb5d2edc581d90e63f9e301e4359affe12e8`. Delivery check covers 74 verified images in 20 lessons. The existing four Uruk holds are unchanged.
+[1600×640 JPEG](https://github.com/dev-vibe/chronos-learning/blob/acf18fd69f94b55517cea919c8eb6420b6692086/public/images/diplomacy/ford.jpg), SHA-256 `d04c9201e76a71d7df5a36c190f83bee1d6a06588f11003f6bb787ecdb72602f`. Selected for the review candidate. Original project artwork for Chronos with resizing, responsive cropping and web delivery. The in-product label identifies the reconstruction. [Scoped release](https://vercel.com/dev-vibes-projects/chronos-learning/FGKn7hwBzgGxXgF4F3hLhRHFJJKd) and [independent read](https://vercel.com/dev-vibes-projects/chronos-learning/8MxpaykT4QduTkzzZiKRMSdkjpy7) pinned to a52ff8c1c31c9299ef57dbac54379b72af389508. One private source and three public variants verified with backups. Receipt SHA-256 `4d7303ec737d42c5716dfea17f09cb5d2edc581d90e63f9e301e4359affe12e8`. Delivery check covers 74 verified images in 20 lessons. The existing four Uruk holds are unchanged.
 
 
 ### media.diplomacy.locator
@@ -620,7 +647,7 @@ Runtime SHA-256 `931f903868134f3f30ee09ce631d949fc680256e726d53009865102417fa340
 
 ## Final sign-off
 
-December 20 visual revision awaiting Carlin’s hosted check. Local audit route checked in Chrome with both themes at 390 and 1366 pixels. Six images loaded without horizontal overflow. The new hero, carving and vessel also passed the scoped Learn test, media verification, validation and Chronos type check. [Release](https://vercel.com/dev-vibes-projects/chronos-learning/J3NCaRkStnxfD72NnNs7xHMji4qp) and [independent verification](https://vercel.com/dev-vibes-projects/chronos-learning/CrsSJVi1Rv7U6Smdi1RFijGkR6BH) at fa7bdf3a81215e097a4dac437e084d10ba2d631b covered three private sources and eight public variants with backups. Imported receipt SHA-256 `807e01c42d57c0ebb0006fb08c9c26dd1db8bdc8e18b77b94ed70f9ebff183a9`. Delivery check passed for 76 images, 20 lessons. Four previous Uruk holds remain unchanged.
+Earlier December 20 visual review, before the approved gouache. Local audit route checked in Chrome with both themes at 390 and 1366 pixels. Six images loaded without horizontal overflow. The new hero, carving and vessel also passed the scoped Learn test, media verification, validation and Chronos type check. [Release](https://vercel.com/dev-vibes-projects/chronos-learning/J3NCaRkStnxfD72NnNs7xHMji4qp) and [independent verification](https://vercel.com/dev-vibes-projects/chronos-learning/CrsSJVi1Rv7U6Smdi1RFijGkR6BH) at fa7bdf3a81215e097a4dac437e084d10ba2d631b covered three private sources and eight public variants with backups. Imported receipt SHA-256 `807e01c42d57c0ebb0006fb08c9c26dd1db8bdc8e18b77b94ed70f9ebff183a9`. Delivery check passed for 76 images, 20 lessons. Four previous Uruk holds remain unchanged.
 
 
 **December 19 status** — Kadesh revision awaiting Carlin’s hosted check. See the [new review record](#kadesh-revision-for-hosted-review). The following entries describe the preceding build.

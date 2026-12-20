@@ -781,7 +781,7 @@ const lesson: Lesson = {
   chronology: { startYear: -1550, endYear: -1200, display: 'About 1550–1200 BCE', approximate: true },
   significance: 'Two men told the pharaoh his enemy was too scared to come near him. His soldiers were still pitching camp when the chariots came.',
   heroMediaId: 'media.diplomacy.ford', heroLabel: 'Historical reconstruction',
-  heroCaption: 'Egypt’s account says the chariots crossed at a shallow spot called a ford. The artist imagined this crew reaching the bank.',
+  heroCaption: 'Egypt’s account says the chariots crossed at a shallow spot called a ford. The artist imagined the three men and the landscape around them.',
   orientationPlacement: 'after-opening',
   learningOutcome: 'You traced how two enemies came to promise each other soldiers and chariots.',
   sections, terms, sectionIdsRequired: sections.map(section => section.id),

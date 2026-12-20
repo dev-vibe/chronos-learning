@@ -88,7 +88,7 @@ export const diplomacyMedia: MediaAsset[] = [
   },
   {
     id: 'media.diplomacy.ford', locator: mediaLocator('media.diplomacy.ford'),
-    alt: 'Two horses kick up dust on the near bank. The chariot wheels are still in the shallows. An older driver grips the reins, a second man peers over a shield and a third looks back across the river.',
+    alt: 'Two horses splash through the river, pulling a chariot to the left. The driver leans over the reins. Behind him, one man holds a round shield and another looks back.',
     depictionMode: 'evidence-based-reconstruction', depictionLabel: 'Hittite chariots at Kadesh · about 1274 BCE',
     sourceIds: ['source.diplomacy.wilson-battle', 'source.diplomacy.chariots', 'source.diplomacy.abydos'],
     rightsLabel: 'Chronos · original AI-assisted historical illustration',
