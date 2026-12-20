@@ -57,12 +57,12 @@ export const pyramidsPowerStateLaborMedia: MediaAsset[] = [
   {
     id: 'media.pyramids.giza-hero',
     locator: mediaLocator('media.pyramids.giza-hero'),
-    alt: 'Golden, weathered pyramids rise above smaller ruined pyramids at Giza, painted against a deep blue sky. Tiny visitors near the base show their enormous scale.',
+    alt: 'Three large pyramids tower over smaller ruined pyramids and tiny visitors at Giza. Pale casing still covers the top of the middle pyramid.',
     depictionMode: 'evidence-based-reconstruction',
     depictionLabel: 'Illustration after Ricardo Liberato · CC BY-SA 2.0',
     rightsLabel: 'Adapted from Ricardo Liberato, CC BY-SA 2.0; painterly rendering by Chronos; changes made · illustration CC BY-SA 2.0',
     sourceIds: ['source.pyramids.commons-giza-hero', 'source.pyramids.harvard-giza', 'source.pyramids.unesco-giza'],
-    visualBriefRef: 'docs/research/pyramids-power-and-state-labor.md#mediapyramidsgiza-hero--opening-invitation',
+    visualBriefRef: 'docs/research/chronos-heroes.md#scene-15',
     reviewStatus: 'approved',
   },
   {
@@ -153,7 +153,7 @@ export const pyramidsPowerStateLaborLesson: Lesson = {
   title: 'Pyramids, Builders, and Evidence',
   heroMediaId: 'media.pyramids.giza-hero',
   heroLabel: 'Illustrated view',
-  heroCaption: 'Giza today, reimagined in paint. The monument shapes follow a photograph; the colors and light are artistic.',
+  heroCaption: 'Giza today, reimagined in paint. The monument shapes follow a photograph. The artist chose the colors and light.',
   masthead: 'Giza around 2700–2500 BCE; clues from earlier Egypt to today',
   place: 'Giza, Abydos, Hawara, and museum collections in Egypt',
   chronology: { startYear: -2700, endYear: -2500, display: 'Giza c. 2700–2500 BCE', approximate: true },

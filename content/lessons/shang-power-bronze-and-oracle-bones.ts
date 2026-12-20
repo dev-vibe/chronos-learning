@@ -205,7 +205,7 @@ const lesson: Lesson = {
   learningOutcome: 'You explained why Shang kings turned to their ancestors and chose what you would keep from one of their records.',
   sections, sectionIdsRequired: sections.map(section => section.id),
   claimIds: claims.map(item => item.id), sourceIds: sources.map(item => item.id),
-  heroMediaId: 'media.shang.sunrise', heroLabel: 'Historical reconstruction',
+  heroMediaId: 'media.shang.sunrise', heroLabel: 'Reconstruction',
   heroCaption: 'Look for the baskets of pots. Archaeologists found roads, canals and pottery workshops here. The artist imagined the people and this morning’s journey.',
   mediaIds: shangMedia.map(item => item.id), orientationMapModuleId: shangLocator.id,
   promptIds: [ancestorsCheck.id, recordQuestion.id],

@@ -141,3 +141,17 @@ it('validates the assembled cross-module graph for duplicates and broken referen
   const errors = validateContent(missingUrukBundle).errors.join(' ');
   expect(errors).toMatch(/unreachable required journey entry lesson\.uruk\.first-city/);
 });
+
+it('keeps the painted writing opening separate from the surviving tablet', () => {
+  const lesson = chronosContent.lessons.find(item => item.id === 'lesson.writing.early-systems')!;
+  expect(lesson.heroMediaId).toBe('media.writing.record-keeper');
+  expect(chronosContent.media.find(item => item.id === lesson.heroMediaId)).toMatchObject({
+    depictionMode: 'evidence-based-reconstruction', reviewStatus: 'approved',
+  });
+  const tablet = 'media.writing.proto-cuneiform-tablet';
+  expect(lesson.sections.flatMap(section => section.modules)).toContainEqual(
+    expect.objectContaining({ type: 'evidence', mediaId: tablet }),
+  );
+  expect(chronosContent.cards.find(card => card.unlockLessonId === lesson.id)?.mediaId).toBe(tablet);
+  expect(chronosContent.media.find(item => item.id === tablet)?.depictionMode).toBe('evidence');
+});

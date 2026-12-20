@@ -202,7 +202,7 @@ const lesson: Lesson = {
   learningOutcome: 'You traced a chariot ride back to the people who raised horses and made light wheels.',
   sections, sectionIdsRequired: sections.map(section => section.id), terms,
   claimIds: claims.map(claim => claim.id), sourceIds: sources.map(source => source.id),
-  heroMediaId: 'media.steppe.hero', heroLabel: 'Historical reconstruction',
+  heroMediaId: 'media.steppe.hero', heroLabel: 'Reconstruction',
   heroCaption: 'Cattle bones and the remains of houses tell us about life by the river. The artist imagined this herder and the view home.',
   mediaIds: steppeMedia.map(item => item.id), promptIds: prompts.map(prompt => prompt.id),
 };

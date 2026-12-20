@@ -132,8 +132,8 @@ export const indusLesson: Lesson = {
   learningOutcome: 'You explored how water systems and shared measures connected Indus communities, and why organized work does not by itself identify who ruled.',
   orientationMapModuleId: 'module.indus.cities-locator-map',
   heroMediaId: 'media.indus.street-reconstruction',
-  heroLabel: 'A neighborhood at Mohenjo-daro',
-  heroCaption: 'Reconstruction based on documented household and street drains. The people, buildings and moment are imagined; part of the channel is exposed to show how it connects.',
+  heroLabel: 'Reconstruction',
+  heroCaption: 'Archaeologists found drains connecting homes to the street at Mohenjo-daro. The artist left part of this channel open so you can follow the water.',
   sectionIdsRequired: sections.map((section) => section.id), sections,
   claimIds: indusClaims.map((claim) => claim.id), sourceIds: indusSources.map((source) => source.id), mediaIds: indusMedia.map((media) => media.id), promptIds: indusPrompts.map((prompt) => prompt.id),
 };

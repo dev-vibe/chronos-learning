@@ -113,8 +113,7 @@
       "preset": "photo",
       "widths": [
         480,
-        960,
-        1600
+        1280
       ]
     },
     {
@@ -338,11 +337,10 @@
       "collection": "egypt",
       "sourcePath": "public/images/reconstructions/egypt-nile-landing-storehouse.jpg",
       "fallbackPath": "/images/optimized/egypt/nile-landing-reconstruction.optimized.jpg",
-      "preset": "picture",
+      "preset": "photo",
       "widths": [
         480,
-        960,
-        1600
+        1280
       ]
     },
     {
@@ -425,11 +423,12 @@
     {
       "id": "media.farming.catalhoyuk-rooftops",
       "collection": "farming",
-      "sourcePath": "public/images/places/catalhoyuk-rooftops.webp",
-      "fallbackPath": "/images/optimized/farming/catalhoyuk-rooftops.optimized.webp",
-      "preset": "picture",
+      "sourcePath": "public/images/places/catalhoyuk-rooftops.jpg",
+      "fallbackPath": "/images/optimized/farming/catalhoyuk-rooftops.optimized.jpg",
+      "preset": "photo",
       "widths": [
-        480
+        480,
+        1280
       ]
     },
     {
@@ -462,7 +461,7 @@
       "preset": "photo",
       "widths": [
         480,
-        1600
+        1280
       ]
     },
     {
@@ -565,7 +564,7 @@
       "preset": "photo",
       "widths": [
         480,
-        960
+        1280
       ]
     },
     {
@@ -678,7 +677,7 @@
       "preset": "photo",
       "widths": [
         480,
-        960
+        1280
       ]
     },
     {
@@ -888,8 +887,7 @@
       "preset": "photo",
       "widths": [
         480,
-        960,
-        1600
+        1280
       ]
     },
     {
@@ -900,7 +898,7 @@
       "preset": "photo",
       "widths": [
         480,
-        960
+        1280
       ]
     },
     {
@@ -951,13 +949,12 @@
     {
       "id": "media.uruk.reconstruction",
       "collection": "uruk",
-      "sourcePath": "public/images/places/uruk-reconstruction.webp",
-      "fallbackPath": "/images/optimized/uruk/reconstruction.optimized.webp",
-      "preset": "picture",
+      "sourcePath": "public/images/places/uruk-reconstruction.jpg",
+      "fallbackPath": "/images/optimized/uruk/reconstruction.optimized.jpg",
+      "preset": "photo",
       "widths": [
         480,
-        960,
-        1600
+        1280
       ]
     },
     {
@@ -1041,6 +1038,17 @@
         960,
         1600
       ]
+    },
+    {
+      "id": "media.writing.record-keeper",
+      "collection": "early-writing",
+      "sourcePath": "public/images/early-writing/record-keeper.jpg",
+      "fallbackPath": "/images/optimized/early-writing/record-keeper.optimized.jpg",
+      "widths": [
+        480,
+        1280
+      ],
+      "preset": "photo"
     }
   ]
 }

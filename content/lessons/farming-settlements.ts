@@ -254,12 +254,12 @@ export const farmingSettlementsMedia: MediaAsset[] = [
   {
     id: 'media.farming.catalhoyuk-rooftops',
     locator: mediaLocator('media.farming.catalhoyuk-rooftops'),
-    alt: 'Evidence-based reconstruction looking across adjoining mudbrick rooftops at Çatalhöyük, with roof openings, ladders, household activity, and the dry Konya plain beyond',
+    alt: 'A woman lowers a basket toward a ladder in a roof opening. The roofs of neighboring houses touch.',
     depictionMode: 'evidence-based-reconstruction',
-    depictionLabel: 'Evidence-based reconstruction · exact people and moment are illustrative',
+    depictionLabel: 'Çatalhöyük · Konya Plain',
     rightsLabel: 'Chronos original reconstruction',
     sourceIds: ['source.farming.unesco-catalhoyuk', 'source.farming.catalhoyuk-architecture'],
-    visualBriefRef: 'docs/research/farming-settlements-media.md#rooftop-settlement-hero',
+    visualBriefRef: 'docs/research/chronos-heroes.md#scene-8',
     reviewStatus: 'approved',
   },
   {
@@ -357,8 +357,8 @@ export const farmingSettlementsLesson: Lesson = {
   orientationPlacement: 'after-opening',
   significance: 'To visit a neighbor here, you walked across the roof. To reach the grain they’d saved, you had to climb inside.',
   heroMediaId: 'media.farming.catalhoyuk-rooftops',
-  heroLabel: 'Evidence-based reconstruction',
-  heroCaption: 'Architecture follows excavated patterns; the people, weather, and exact moment are reconstructed.',
+  heroLabel: 'Reconstruction',
+  heroCaption: 'At Çatalhöyük, many homes shared walls. People could cross the roofs and climb down into their homes. The artist imagined this morning’s work.',
   sectionIdsRequired: [
     'section.farming.enter-from-roof',
     'section.farming.slow-change',

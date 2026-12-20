@@ -532,17 +532,36 @@
         "bucket": "media-public",
         "fallback": {
           "path": "/images/optimized/caral/site-hero.optimized.jpg",
-          "width": 960,
-          "height": 640
+          "width": 1280,
+          "height": 512
         },
         "variants": [
           {
-            "objectKey": "caral/media.caral.site-hero/7df2621f21d2d51f/optimized/ql-v1/960w-source-jpeg-7df2621f21d2d51f.jpg",
+            "objectKey": "caral/media.caral.site-hero/7bdbc0a6ab9ed5ee/optimized/ql-v1/480w-webp-lossless-689510cd12d83f4a.webp",
+            "mimeType": "image/webp",
+            "bytes": 173328,
+            "sha256": "689510cd12d83f4a2a01f3be6a1844dac8f817991f35e2f007263dd3273a846c",
+            "width": 480,
+            "height": 192,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "caral/media.caral.site-hero/7bdbc0a6ab9ed5ee/optimized/ql-v1/1280w-source-jpeg-7bdbc0a6ab9ed5ee.jpg",
             "mimeType": "image/jpeg",
-            "bytes": 199774,
-            "sha256": "7df2621f21d2d51fb5381a4cd7bd15dbe840d527b1f1a6cd4ba2b16cd913f7d5",
-            "width": 960,
-            "height": 640,
+            "bytes": 383245,
+            "sha256": "7bdbc0a6ab9ed5eedf145351782553c9b8cbb9dc6f056844ebb92eebc073a354",
+            "width": 1280,
+            "height": 512,
             "compression": {
               "profile": "ql-v1",
               "codec": "jpeg",
@@ -1618,17 +1637,17 @@
         "bucket": "media-public",
         "fallback": {
           "path": "/images/optimized/egypt/nile-landing-reconstruction.optimized.jpg",
-          "width": 1659,
-          "height": 948
+          "width": 1280,
+          "height": 512
         },
         "variants": [
           {
-            "objectKey": "egypt/media.egypt.nile-landing-reconstruction/8b2577af9ca39d73/optimized/ql-v1/480w-webp-lossless-e6637e963cb8a2ca.webp",
+            "objectKey": "egypt/media.egypt.nile-landing-reconstruction/e6b5b1bf9a155815/optimized/ql-v1/480w-webp-lossless-b49da8955db5afa4.webp",
             "mimeType": "image/webp",
-            "bytes": 185172,
-            "sha256": "e6637e963cb8a2caa44dc5e1c79dd65318a16c77b79420211fdbfd2d5640acac",
+            "bytes": 177118,
+            "sha256": "b49da8955db5afa43ad33226be1c7331b6cb5e2b64ae51b84cd259409c79b4bf",
             "width": 480,
-            "height": 274,
+            "height": 192,
             "compression": {
               "profile": "ql-v1",
               "codec": "webp",
@@ -1642,12 +1661,12 @@
             }
           },
           {
-            "objectKey": "egypt/media.egypt.nile-landing-reconstruction/8b2577af9ca39d73/optimized/ql-v1/1659w-source-jpeg-8b2577af9ca39d73.jpg",
+            "objectKey": "egypt/media.egypt.nile-landing-reconstruction/e6b5b1bf9a155815/optimized/ql-v1/1280w-source-jpeg-e6b5b1bf9a155815.jpg",
             "mimeType": "image/jpeg",
-            "bytes": 487814,
-            "sha256": "8b2577af9ca39d73ef179c131687c86a43ab90b6bb94c16041e276e5a3a436fb",
-            "width": 1659,
-            "height": 948,
+            "bytes": 397677,
+            "sha256": "e6b5b1bf9a155815b4fd663d242da559bd1274949cb8db88b95d09de7ec9c930",
+            "width": 1280,
+            "height": 512,
             "compression": {
               "profile": "ql-v1",
               "codec": "jpeg",
@@ -2017,18 +2036,18 @@
         "provider": "object-storage",
         "bucket": "media-public",
         "fallback": {
-          "path": "/images/optimized/farming/catalhoyuk-rooftops.optimized.webp",
-          "width": 1536,
-          "height": 1024
+          "path": "/images/optimized/farming/catalhoyuk-rooftops.optimized.jpg",
+          "width": 1280,
+          "height": 512
         },
         "variants": [
           {
-            "objectKey": "farming/media.farming.catalhoyuk-rooftops/c52eaad1eb2b56f5/optimized/ql-v1/480w-webp-lossless-11680c200c5d0eda.webp",
+            "objectKey": "farming/media.farming.catalhoyuk-rooftops/8d3c04624a607aea/optimized/ql-v1/480w-webp-lossless-5c88d35abc83584b.webp",
             "mimeType": "image/webp",
-            "bytes": 219562,
-            "sha256": "11680c200c5d0eda924de369bf425931bafa6e057a8cc320d16dade70d6d36eb",
+            "bytes": 163232,
+            "sha256": "5c88d35abc83584b765a63ee6f685a20562c45767bca716429662d3e5c380cd3",
             "width": 480,
-            "height": 320,
+            "height": 192,
             "compression": {
               "profile": "ql-v1",
               "codec": "webp",
@@ -2042,15 +2061,15 @@
             }
           },
           {
-            "objectKey": "farming/media.farming.catalhoyuk-rooftops/c52eaad1eb2b56f5/optimized/ql-v1/1536w-source-webp-c52eaad1eb2b56f5.webp",
-            "mimeType": "image/webp",
-            "bytes": 620850,
-            "sha256": "c52eaad1eb2b56f529be69d0e2886f44c256ffb8703ed4ddd6ec307722704a41",
-            "width": 1536,
-            "height": 1024,
+            "objectKey": "farming/media.farming.catalhoyuk-rooftops/8d3c04624a607aea/optimized/ql-v1/1280w-source-jpeg-8d3c04624a607aea.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 355265,
+            "sha256": "8d3c04624a607aea2b4152ca209732e6a82bebc18fab50019a8ad545b6ac5c0a",
+            "width": 1280,
+            "height": 512,
             "compression": {
               "profile": "ql-v1",
-              "codec": "webp",
+              "codec": "jpeg",
               "encoder": "source-passthrough"
             },
             "fidelity": {
@@ -2193,17 +2212,17 @@
         "bucket": "media-public",
         "fallback": {
           "path": "/images/optimized/hammurabi/babylon-reconstruction.optimized.jpg",
-          "width": 1600,
-          "height": 900
+          "width": 1280,
+          "height": 512
         },
         "variants": [
           {
-            "objectKey": "hammurabi/media.hammurabi.babylon-hero/1480274a0cf52070/optimized/ql-v1/480w-webp-lossless-7ec1f2c43d5cc0c7.webp",
+            "objectKey": "hammurabi/media.hammurabi.babylon-hero/23abd685a88716d5/optimized/ql-v1/480w-webp-lossless-b33c7c6208b784bf.webp",
             "mimeType": "image/webp",
-            "bytes": 202360,
-            "sha256": "7ec1f2c43d5cc0c72ae8241ad717915fd9f6b342c30915c9ab16db91f3eb428e",
+            "bytes": 186666,
+            "sha256": "b33c7c6208b784bfcf75dcef8e881c5852de3d0169bdfb11d024ff270c1b5fe0",
             "width": 480,
-            "height": 270,
+            "height": 192,
             "compression": {
               "profile": "ql-v1",
               "codec": "webp",
@@ -2217,12 +2236,12 @@
             }
           },
           {
-            "objectKey": "hammurabi/media.hammurabi.babylon-hero/1480274a0cf52070/optimized/ql-v1/1600w-source-jpeg-1480274a0cf52070.jpg",
+            "objectKey": "hammurabi/media.hammurabi.babylon-hero/23abd685a88716d5/optimized/ql-v1/1280w-source-jpeg-23abd685a88716d5.jpg",
             "mimeType": "image/jpeg",
-            "bytes": 697558,
-            "sha256": "1480274a0cf52070e64be8956410b2ec704710c033eced23c65842b5411dfca5",
-            "width": 1600,
-            "height": 900,
+            "bytes": 448906,
+            "sha256": "23abd685a88716d5d06e11b6d091a82edf5233c334b29a315c8f43632d5a100f",
+            "width": 1280,
+            "height": 512,
             "compression": {
               "profile": "ql-v1",
               "codec": "jpeg",
@@ -2704,17 +2723,17 @@
         "bucket": "media-public",
         "fallback": {
           "path": "/images/optimized/human-origins/jebel-irhoud-landscape-reconstruction.optimized.jpg",
-          "width": 2119,
-          "height": 742
+          "width": 1280,
+          "height": 512
         },
         "variants": [
           {
-            "objectKey": "human-origins/media.humans.jebel-irhoud-landscape-reconstruction/ae08fde6986bff63/optimized/ql-v1/480w-webp-lossless-9f7113bdc791fa43.webp",
+            "objectKey": "human-origins/media.humans.jebel-irhoud-landscape-reconstruction/859ef2c17865491b/optimized/ql-v1/480w-webp-lossless-8045df66c5e0cb07.webp",
             "mimeType": "image/webp",
-            "bytes": 108400,
-            "sha256": "9f7113bdc791fa43704abd7870badbf306e93bcf1420e7ab867de5ccdb124ad5",
+            "bytes": 164502,
+            "sha256": "8045df66c5e0cb07503707e6665581ad8a43346021ba02a9fff18272d586588d",
             "width": 480,
-            "height": 168,
+            "height": 192,
             "compression": {
               "profile": "ql-v1",
               "codec": "webp",
@@ -2728,31 +2747,12 @@
             }
           },
           {
-            "objectKey": "human-origins/media.humans.jebel-irhoud-landscape-reconstruction/ae08fde6986bff63/optimized/ql-v1/960w-webp-lossless-198fbaec36636be3.webp",
-            "mimeType": "image/webp",
-            "bytes": 401364,
-            "sha256": "198fbaec36636be372003dd2608086ed8f488db5de3abf2aa5697c7dd3a56c7a",
-            "width": 960,
-            "height": 336,
-            "compression": {
-              "profile": "ql-v1",
-              "codec": "webp",
-              "encoder": "webp-lossless"
-            },
-            "fidelity": {
-              "mode": "pixel-exact",
-              "psnrDb": null,
-              "meanAbsoluteError": 0,
-              "maximumChannelDelta": 0
-            }
-          },
-          {
-            "objectKey": "human-origins/media.humans.jebel-irhoud-landscape-reconstruction/ae08fde6986bff63/optimized/ql-v1/2119w-source-jpeg-ae08fde6986bff63.jpg",
+            "objectKey": "human-origins/media.humans.jebel-irhoud-landscape-reconstruction/859ef2c17865491b/optimized/ql-v1/1280w-source-jpeg-859ef2c17865491b.jpg",
             "mimeType": "image/jpeg",
-            "bytes": 462521,
-            "sha256": "ae08fde6986bff63704ef9ad49bd961c47382d999cce14909e5a4ec759637a3b",
-            "width": 2119,
-            "height": 742,
+            "bytes": 349325,
+            "sha256": "859ef2c17865491b077382f0913d357031fecac54daed7cc4ada08a209cdc687",
+            "width": 1280,
+            "height": 512,
             "compression": {
               "profile": "ql-v1",
               "codec": "jpeg",
@@ -3287,17 +3287,17 @@
         "bucket": "media-public",
         "fallback": {
           "path": "/images/optimized/indus/street-reconstruction.optimized.jpg",
-          "width": 960,
-          "height": 640
+          "width": 1280,
+          "height": 512
         },
         "variants": [
           {
-            "objectKey": "indus/media.indus.street-reconstruction/0a4f953dd63417b6/optimized/ql-v1/480w-webp-lossless-dbd20eb6f9dce40b.webp",
+            "objectKey": "indus/media.indus.street-reconstruction/5f224510eb97b053/optimized/ql-v1/480w-webp-lossless-d6b108f71adaeb69.webp",
             "mimeType": "image/webp",
-            "bytes": 248750,
-            "sha256": "dbd20eb6f9dce40bc622e5a52bb0c0e8c550f15ef2f91f416003a2e357bb3b5a",
+            "bytes": 175162,
+            "sha256": "d6b108f71adaeb69ca4316a526d99cb0f59c84ab7fa4d2b9e144629d7757b2dd",
             "width": 480,
-            "height": 320,
+            "height": 192,
             "compression": {
               "profile": "ql-v1",
               "codec": "webp",
@@ -3311,12 +3311,12 @@
             }
           },
           {
-            "objectKey": "indus/media.indus.street-reconstruction/0a4f953dd63417b6/optimized/ql-v1/960w-source-jpeg-0a4f953dd63417b6.jpg",
+            "objectKey": "indus/media.indus.street-reconstruction/5f224510eb97b053/optimized/ql-v1/1280w-source-jpeg-5f224510eb97b053.jpg",
             "mimeType": "image/jpeg",
-            "bytes": 523289,
-            "sha256": "0a4f953dd63417b6e8ddc53f6bedb170f7ebd1c72c5a5600a5aaaae0bdb673ed",
-            "width": 960,
-            "height": 640,
+            "bytes": 381524,
+            "sha256": "5f224510eb97b05384846c6b8b1a818f8b22ebef2064338d3a0a16a191c18b4b",
+            "width": 1280,
+            "height": 512,
             "compression": {
               "profile": "ql-v1",
               "codec": "jpeg",
@@ -3636,16 +3636,16 @@
         "fallback": {
           "path": "/images/optimized/pyramids/giza-hero-wide.optimized.jpg",
           "width": 2174,
-          "height": 723
+          "height": 725
         },
         "variants": [
           {
-            "objectKey": "pyramids/media.pyramids.giza-hero/2b39fe1996521533/optimized/ql-v1/480w-webp-lossless-e69fe1855f9d7f02.webp",
+            "objectKey": "pyramids/media.pyramids.giza-hero/c3391de7f17cff25/optimized/ql-v1/480w-webp-lossless-96d7b9de85c2576f.webp",
             "mimeType": "image/webp",
-            "bytes": 87854,
-            "sha256": "e69fe1855f9d7f02ae18f2c31c807b80fd61165a3042324ed5ed8c79f8a250cc",
+            "bytes": 108218,
+            "sha256": "96d7b9de85c2576fefa77b144c007b7beae1149e40b7b6f3da0433438590ea29",
             "width": 480,
-            "height": 159,
+            "height": 160,
             "compression": {
               "profile": "ql-v1",
               "codec": "webp",
@@ -3659,12 +3659,12 @@
             }
           },
           {
-            "objectKey": "pyramids/media.pyramids.giza-hero/2b39fe1996521533/optimized/ql-v1/960w-webp-lossless-4efb5ba15b4502c8.webp",
+            "objectKey": "pyramids/media.pyramids.giza-hero/c3391de7f17cff25/optimized/ql-v1/960w-webp-lossless-b964019eae95541f.webp",
             "mimeType": "image/webp",
-            "bytes": 355792,
-            "sha256": "4efb5ba15b4502c84466a032d32c8f3d87f9b5ec305ce119f7854fd159a099f6",
+            "bytes": 429432,
+            "sha256": "b964019eae95541f79baa630e06d74c68a78d41d64282dd96e0af88f2112d638",
             "width": 960,
-            "height": 319,
+            "height": 320,
             "compression": {
               "profile": "ql-v1",
               "codec": "webp",
@@ -3678,12 +3678,12 @@
             }
           },
           {
-            "objectKey": "pyramids/media.pyramids.giza-hero/2b39fe1996521533/optimized/ql-v1/2174w-source-jpeg-2b39fe1996521533.jpg",
+            "objectKey": "pyramids/media.pyramids.giza-hero/c3391de7f17cff25/optimized/ql-v1/2174w-source-jpeg-c3391de7f17cff25.jpg",
             "mimeType": "image/jpeg",
-            "bytes": 677258,
-            "sha256": "2b39fe19965215337b758a7c66116b864b45de0d5696a8bbb45243f2387fb98a",
+            "bytes": 504315,
+            "sha256": "c3391de7f17cff25c20004a40dc6e66a8d2e12102020a651cc4214abfcf092de",
             "width": 2174,
-            "height": 723,
+            "height": 725,
             "compression": {
               "profile": "ql-v1",
               "codec": "jpeg",
@@ -4191,17 +4191,17 @@
         "bucket": "media-public",
         "fallback": {
           "path": "/images/optimized/shang/sunrise.optimized.jpg",
-          "width": 1600,
-          "height": 593
+          "width": 1280,
+          "height": 512
         },
         "variants": [
           {
-            "objectKey": "shang/media.shang.sunrise/7e85b70c49dc1e8f/optimized/ql-v1/480w-webp-lossless-1fcdf8d6ffeac7d5.webp",
+            "objectKey": "shang/media.shang.sunrise/bbd4457988e35073/optimized/ql-v1/480w-webp-lossless-61b3a729f37163f9.webp",
             "mimeType": "image/webp",
-            "bytes": 142062,
-            "sha256": "1fcdf8d6ffeac7d50d1da32724e77aca44a21fc1bc17c8c1cc3163e91f496b0b",
+            "bytes": 176550,
+            "sha256": "61b3a729f37163f9a52267b35393334463980eaff83ec0e55c50d0644445b14a",
             "width": 480,
-            "height": 178,
+            "height": 192,
             "compression": {
               "profile": "ql-v1",
               "codec": "webp",
@@ -4215,31 +4215,12 @@
             }
           },
           {
-            "objectKey": "shang/media.shang.sunrise/7e85b70c49dc1e8f/optimized/ql-v1/960w-webp-lossless-add6a09660773850.webp",
-            "mimeType": "image/webp",
-            "bytes": 565534,
-            "sha256": "add6a09660773850d32c6049d13d6bc26a4597dbe68c1d386411c152c8652a44",
-            "width": 960,
-            "height": 356,
-            "compression": {
-              "profile": "ql-v1",
-              "codec": "webp",
-              "encoder": "webp-lossless"
-            },
-            "fidelity": {
-              "mode": "pixel-exact",
-              "psnrDb": null,
-              "meanAbsoluteError": 0,
-              "maximumChannelDelta": 0
-            }
-          },
-          {
-            "objectKey": "shang/media.shang.sunrise/7e85b70c49dc1e8f/optimized/ql-v1/1600w-source-jpeg-7e85b70c49dc1e8f.jpg",
+            "objectKey": "shang/media.shang.sunrise/bbd4457988e35073/optimized/ql-v1/1280w-source-jpeg-bbd4457988e35073.jpg",
             "mimeType": "image/jpeg",
-            "bytes": 654422,
-            "sha256": "7e85b70c49dc1e8f7866eecad772784da35e3d8201db3db9c6c2644a5d31ed09",
-            "width": 1600,
-            "height": 593,
+            "bytes": 401859,
+            "sha256": "bbd4457988e35073cc2bcca66ca7b866f24adc16e132732644cd1a2f086fd91c",
+            "width": 1280,
+            "height": 512,
             "compression": {
               "profile": "ql-v1",
               "codec": "jpeg",
@@ -4262,17 +4243,17 @@
         "bucket": "media-public",
         "fallback": {
           "path": "/images/optimized/steppe/hero.optimized.jpg",
-          "width": 1440,
-          "height": 720
+          "width": 1280,
+          "height": 512
         },
         "variants": [
           {
-            "objectKey": "steppe/media.steppe.hero/1f816604baa6ab9e/optimized/ql-v1/480w-webp-lossless-d9318e0e167834a2.webp",
+            "objectKey": "steppe/media.steppe.hero/1e89b1f803ce9c24/optimized/ql-v1/480w-webp-lossless-b984014c1ac7e64e.webp",
             "mimeType": "image/webp",
-            "bytes": 194810,
-            "sha256": "d9318e0e167834a2bac9b5fe532fa0266e28bbd4e42f41fa05aa3e8ae3e74a2f",
+            "bytes": 171060,
+            "sha256": "b984014c1ac7e64e2a2d3f26285c4adea52e11f05ecf76d7ef1f35a1e63ccc21",
             "width": 480,
-            "height": 240,
+            "height": 192,
             "compression": {
               "profile": "ql-v1",
               "codec": "webp",
@@ -4286,12 +4267,12 @@
             }
           },
           {
-            "objectKey": "steppe/media.steppe.hero/1f816604baa6ab9e/optimized/ql-v1/1440w-source-jpeg-1f816604baa6ab9e.jpg",
+            "objectKey": "steppe/media.steppe.hero/1e89b1f803ce9c24/optimized/ql-v1/1280w-source-jpeg-1e89b1f803ce9c24.jpg",
             "mimeType": "image/jpeg",
-            "bytes": 312135,
-            "sha256": "1f816604baa6ab9e909e21958d4b8f6ab4a44ea7fefac6f7ee77208823ef0447",
-            "width": 1440,
-            "height": 720,
+            "bytes": 347588,
+            "sha256": "1e89b1f803ce9c24b59e0c668b13e878224c7821d363aac638393d0884bf23e2",
+            "width": 1280,
+            "height": 512,
             "compression": {
               "profile": "ql-v1",
               "codec": "jpeg",
@@ -4483,18 +4464,18 @@
         "provider": "object-storage",
         "bucket": "media-public",
         "fallback": {
-          "path": "/images/optimized/uruk/reconstruction.optimized.webp",
-          "width": 1600,
-          "height": 800
+          "path": "/images/optimized/uruk/reconstruction.optimized.jpg",
+          "width": 1280,
+          "height": 512
         },
         "variants": [
           {
-            "objectKey": "uruk/media.uruk.reconstruction/bfbc7a7253595793/optimized/ql-v1/480w-webp-lossless-a430adfc10f1f71b.webp",
+            "objectKey": "uruk/media.uruk.reconstruction/6777e9eca6c64858/optimized/ql-v1/480w-webp-lossless-73faa1189ef58c8e.webp",
             "mimeType": "image/webp",
-            "bytes": 167322,
-            "sha256": "a430adfc10f1f71bbf1df1d2caa4545e627407f8cd2f5dc05a93c3cfae1d24e4",
+            "bytes": 176182,
+            "sha256": "73faa1189ef58c8ee2bbbac641cb946d344c95e4429b42e63a6b991626694f13",
             "width": 480,
-            "height": 240,
+            "height": 192,
             "compression": {
               "profile": "ql-v1",
               "codec": "webp",
@@ -4508,35 +4489,15 @@
             }
           },
           {
-            "objectKey": "uruk/media.uruk.reconstruction/bfbc7a7253595793/optimized/ql-v1/960w-webp-q96-2e1fb0f83732b1c7.webp",
-            "mimeType": "image/webp",
-            "bytes": 224706,
-            "sha256": "2e1fb0f83732b1c792766edfaba0ef6306afe1d712be75e7ec77dcf3990b9689",
-            "width": 960,
-            "height": 480,
+            "objectKey": "uruk/media.uruk.reconstruction/6777e9eca6c64858/optimized/ql-v1/1280w-source-jpeg-6777e9eca6c64858.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 404303,
+            "sha256": "6777e9eca6c6485890395a327daa0121b0d2b8797f7cacafd53752bad41f758f",
+            "width": 1280,
+            "height": 512,
             "compression": {
               "profile": "ql-v1",
-              "codec": "webp",
-              "encoder": "webp-lossy",
-              "quality": 96
-            },
-            "fidelity": {
-              "mode": "measured-quasi-lossless",
-              "psnrDb": 45.76,
-              "meanAbsoluteError": 0.832,
-              "maximumChannelDelta": 10
-            }
-          },
-          {
-            "objectKey": "uruk/media.uruk.reconstruction/bfbc7a7253595793/optimized/ql-v1/1600w-source-webp-bfbc7a7253595793.webp",
-            "mimeType": "image/webp",
-            "bytes": 303742,
-            "sha256": "bfbc7a72535957939d835274f13dabaccfb65b74b644ae50e0e12460eb444420",
-            "width": 1600,
-            "height": 800,
-            "compression": {
-              "profile": "ql-v1",
-              "codec": "webp",
+              "codec": "jpeg",
               "encoder": "source-passthrough"
             },
             "fidelity": {
@@ -4976,6 +4937,58 @@
               "psnrDb": 47.08,
               "meanAbsoluteError": 0.525,
               "maximumChannelDelta": 16
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "media.writing.record-keeper",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/early-writing/record-keeper.optimized.jpg",
+          "width": 1280,
+          "height": 512
+        },
+        "variants": [
+          {
+            "objectKey": "early-writing/media.writing.record-keeper/b4db90e17d906fdc/optimized/ql-v1/480w-webp-lossless-79414eabe65bc0dd.webp",
+            "mimeType": "image/webp",
+            "bytes": 154206,
+            "sha256": "79414eabe65bc0ddbe20f3d9855ccbafa10c5225095f3f247d71581dc04b3b20",
+            "width": 480,
+            "height": 192,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "early-writing/media.writing.record-keeper/b4db90e17d906fdc/optimized/ql-v1/1280w-source-jpeg-b4db90e17d906fdc.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 293137,
+            "sha256": "b4db90e17d906fdcf870556a2e60cb1b7cdbe1cb373d1197af3f96cd1b42650a",
+            "width": 1280,
+            "height": 512,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
             }
           }
         ]

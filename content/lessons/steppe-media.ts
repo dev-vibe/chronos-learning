@@ -12,7 +12,8 @@ const reconstruction = {
 export const steppeMedia: MediaAsset[] = [
   {
     ...reconstruction, id: 'media.steppe.hero', locator: mediaLocator('media.steppe.hero'),
-    alt: 'A herder follows cattle downhill through tall grass. Across the bend of a river, low roofs stand close together.',
+    alt: 'A herder follows horned cattle down a grassy slope. A line of low roofs stands across the river.',
+    depictionLabel: 'A Bronze Age river valley', visualBriefRef: 'docs/research/chronos-heroes.md#scene-20',
     sourceIds: ['source.steppe.banks', 'source.steppe.valley', 'source.steppe.pits'],
   },
   {

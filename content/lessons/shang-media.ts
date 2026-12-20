@@ -79,11 +79,11 @@ export const shangMedia: MediaAsset[] = [
   {
     id: 'media.shang.sunrise',
     locator: mediaLocator('media.shang.sunrise'),
-    alt: 'Two people carry baskets of pots down a busy road. Smoke rises from a kiln, and a footbridge crosses a canal toward more workshops.',
+    alt: 'Two people carry baskets of pots downhill past a smoking kiln. A small bridge crosses a waterway ahead of them.',
     depictionMode: 'evidence-based-reconstruction', depictionLabel: 'Anyang, c. 1200 BCE',
     sourceIds: ['source.shang.neighborhood', 'source.shang.jing', 'source.shang.yinxu', 'source.shang.anyang'],
     rightsLabel: 'Chronos · AI-generated historical reconstruction',
-    visualBriefRef: lifecycle, reviewStatus: 'approved',
+    visualBriefRef: 'docs/research/chronos-heroes.md#scene-22', reviewStatus: 'approved',
   },
   {
     id: 'media.shang.owl', locator: mediaLocator('media.shang.owl'),
