@@ -288,10 +288,10 @@ export const earlyWritingPrompts: UnderstandingPrompt[] = [
     explanation: 'The tablet shows that someone recorded amounts of goods on clay, in a form another person could pick up and check later. With no verbs, it does not say who gave or received the goods, or why. Its number marks and boxes make it an account, not a practice word list; reading it took training; and like most tablets it was made for checking at the time, not as a message to the future.',
     required: true,
     options: [
-      { id: 'option.writing.counted-goods', label: 'Someone counted goods, but the tablet never says who gave them or why.', feedback: 'Yes. The boxes, signs for goods and number marks show a record of amounts, and the missing verbs leave the exchange itself unknown.' },
       { id: 'option.writing.practice-list', label: 'It is a word list that a student copied out as writing practice.', feedback: 'Reread “A record is not yet a sentence.” Some early tablets were practice word lists. What on this tablet shows something being counted?' },
       { id: 'option.writing.most-could-read', label: 'Most people in Uruk could read it and check the count themselves.', feedback: 'Reread “What records show — and leave out.” What did reading and writing these signs take?' },
       { id: 'option.writing.message-to-future', label: 'It was made so people in the future would know about life in Uruk.', feedback: 'Reread “When memory is not enough” and the end of “What records show — and leave out.” Who needed to check a record like this, and what happened to most tablets once they were used?' },
+      { id: 'option.writing.counted-goods', label: 'Someone counted goods, but the tablet never says who gave them or why.', feedback: 'Yes. The boxes, signs for goods and number marks show a record of amounts, and the missing verbs leave the exchange itself unknown.' },
     ],
   },
   {
@@ -299,7 +299,7 @@ export const earlyWritingPrompts: UnderstandingPrompt[] = [
     lessonId: 'lesson.writing.early-systems',
     kind: 'concise-explanation',
     question: '(1) Name one job a clay record could do that memory alone could not. (2) Imagine you could ask one of the workers counted on these tablets a question. What would you ask?',
-    hint: 'Look back at “Count, identify, and check” for part 1 and at “What records show — and leave out” for part 2: what would you want to hear in the workers’ own words?',
+    hint: 'Go back to “When memory is not enough.” What could a new worker check tomorrow? Then imagine asking a worker about a day the clay left out.',
     explanation: 'A strong answer covers both parts. (1) It names a real job a record did, such as counting grain, sharing it out, tracking who owed work, or checking one account against another long after the moment had passed. (2) It asks about something the tablets leave out, such as what the workers thought of their rations, who decided the amounts, why the grain was given, or how they came to be working for the temple. The Met tablet has no verbs, and the workers left no words of their own.',
     required: true,
     minimumResponseLength: 30,
@@ -319,7 +319,8 @@ export const earlyWritingLesson: Lesson = {
     display: 'c. 3200–2800 BCE',
     approximate: true,
   },
-  significance: 'After Uruk’s clay records, ask how people made important information last — and why these tablets were not yet like later written sentences.',
+  orientationPlacement: 'after-opening',
+  significance: 'A man and two dogs cross a reed marsh on a piece of clay small enough to fit in your palm. Somewhere in the same clay is an account of grain.',
   heroMediaId: 'media.writing.proto-cuneiform-tablet',
   heroLabel: 'Surviving evidence',
   heroCaption: 'The clay, signs, numbers, and seal impression survive. Their probable meaning is a scholarly interpretation.',
@@ -342,7 +343,7 @@ export const earlyWritingLesson: Lesson = {
         {
           id: 'module.writing.opening',
           type: 'prose',
-          body: 'About 5,000 years ago, probably in the city of Uruk, someone took a lump of clay about 6 centimeters across and rolled a small cylinder-shaped seal over it. The seal left a tiny scene on both faces and around the edges: a man guiding two dogs on a leash, hunting or herding boars in a reed marsh. Only then did someone draw signs into the clay with a pointed tool and press in round marks that stood for numbers.\n\nThe clay has outlasted everything around it. The seal itself seems not to have survived. The grain the tablet most likely counted, handed out by a large temple, was eaten long ago. Today the tablet sits in the Metropolitan Museum of Art in New York.\n\nIn Uruk you saw a city where grain, animals, cloth and work had to be shared out among many people. This lump of clay was one of the tools for doing it, and it belongs to what is probably the oldest writing system on Earth. It was made for a practical job: keeping track of who got what, after the people in the room had gone home.',
+          body: 'Start with the dogs. They went onto the clay before a single number did. About 5,000 years ago, probably in Uruk, someone rolled a small cylinder-shaped seal over a lump of clay just 6 centimeters across. The seal left a tiny scene on both faces and around the edges: a man guiding two dogs on a leash, hunting or herding boars in a reed marsh. Only then did someone draw signs into the clay with a pointed tool and press in round marks that stood for numbers.\n\nThe clay has outlasted everything around it. The seal itself seems not to have survived. The grain the tablet most likely counted, handed out by a large temple, was eaten long ago. Today the tablet sits in the Metropolitan Museum of Art in New York.\n\nIn Uruk you saw a city where grain, animals, cloth and work had to be shared out among many people. This lump of clay was one of the tools for doing it, and it belongs to what is probably the oldest writing system on Earth. It was made for a practical job: keeping track of who got what, after the people in the room had gone home.',
           claimIds: ['claim.writing.tablet-making', 'claim.writing.tablet-seal-scene', 'claim.writing.temple-grain-no-verbs', 'claim.writing.coordination-problem', 'claim.writing.among-oldest'],
           sourceIds: ['source.met.proto-cuneiform-tablet', 'source.met.writing-origins', 'source.antiquity.seals-signs', 'source.cdli.writing-epistemology'],
         },
@@ -379,7 +380,7 @@ export const earlyWritingLesson: Lesson = {
           type: 'knowledge',
           eyebrow: 'Earlier practices',
           title: 'Tokens, seals, and numerical tablets',
-          body: 'The seal on the Met tablet was the old part. Across South-west Asia, people were pressing seals into clay before anyone drew signs, and a seal stood for authority or ownership. Writing grew out of this world of clay, counting and sealing with, in one scholar’s words, “virtually no discontinuity.” It did not climb one neat ladder.',
+          body: 'The seal on the Met tablet was the old part. Across South-west Asia, people were pressing seals into clay before anyone drew signs, and a seal stood for authority or ownership. One scholar thinks the change was so gradual that you’d have trouble picking the day when keeping count turned into writing.',
           items: [
             { label: 'Sealings', detail: 'Lumps of clay pressed over jars and doors kept them closed, and the seal image marked the person or office behind them.' },
             { label: 'Tokens and clay balls', detail: 'Small clay shapes stood for counted goods. Some were sealed inside hollow clay balls whose surfaces could carry seal images and number marks.' },
@@ -459,7 +460,7 @@ export const earlyWritingLesson: Lesson = {
         {
           id: 'module.writing.power',
           type: 'prose',
-          body: 'A tablet let an office do things memory alone could not. It could share out grain, track who owed work, compare this month’s account with last month’s, and hold on to a decision after the people who made it had moved on. Reading and writing these signs took training, so the people who kept the tablets may also have controlled who could check or challenge them. That is a reasonable reading of the evidence; the tablets themselves do not name every writer or reader.\n\nThey say even less about the people at the other end of the account. In some early accounts, workers are listed by name with signs that one leading specialist reads as “dependent laborers,” probably captives taken in fighting with neighbors. Their names survive. What they thought about their rations does not.\n\nMost of the tablets we have were thrown away. About 5,000 early tablets were dug up at Uruk between 1928 and 1976, and virtually all of them came from ancient rubbish heaps, which is one reason they are so hard to date precisely. They were made for an office, not for us. Mesopotamia was also not the only place where people invented writing: as far as scholars can tell, Egypt, China and Mesoamerica each developed their own. This was one beginning, not the beginning.\n\nThe man with his two dogs is still walking across the Met tablet. The grain is gone, and so is everyone who ate it. The clay kept what the office needed, and almost nothing else.',
+          body: 'Imagine someone else takes over the grain store tomorrow. What could they learn from the tablet without asking you? With records, the next person could share out grain, track who owed work, compare this month’s account with last month’s, and hold on to a decision after the people who made it had moved on. Reading and writing these signs took training, so the people who kept the tablets may also have controlled who could check or challenge them. That is a reasonable reading of the evidence; the tablets themselves do not name every writer or reader.\n\nThey say even less about the people at the other end of the account. In some early accounts, workers are listed by name with signs that one leading specialist reads as “dependent laborers,” probably captives taken in fighting with neighbors. Their names survive. What they thought about their rations does not.\n\nMost of the tablets we have were thrown away. About 5,000 early tablets were dug up at Uruk between 1928 and 1976, and virtually all of them came from ancient rubbish heaps, which is one reason they are so hard to date precisely. They were made for an office, not for us. Mesopotamia was also not the only place where people invented writing: as far as scholars can tell, Egypt, China and Mesoamerica each developed their own. This was one beginning, not the beginning.\n\nThe man with his two dogs is still walking across the Met tablet. The grain is gone, and so is everyone who ate it. The clay kept what the office needed, and almost nothing else.',
           claimIds: ['claim.writing.coordination-problem', 'claim.writing.power-access', 'claim.writing.school-lists', 'claim.writing.dependent-laborers', 'claim.writing.limits', 'claim.writing.uruk-rubbish', 'claim.writing.independent-traditions', 'claim.writing.tablet-seal-scene'],
           sourceIds: ['source.cdli.writing-epistemology', 'source.isac.visible-language', 'source.met.writing-origins', 'source.cdli.englund-account-books', 'source.antiquity.seals-signs', 'source.met.proto-cuneiform-tablet'],
         },

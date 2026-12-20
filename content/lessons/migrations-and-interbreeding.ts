@@ -1,3 +1,4 @@
+import { mediaLocator as sceneLocator } from '../shared/media-locator';
 import type { Claim, KnowledgeCard, Lesson, MediaAsset, Source, UnderstandingPrompt } from '../../src/domains/contracts';
 import type { AuthoredContentModule } from '../assemble';
 import { mediaLocator } from '../shared/media-locator';
@@ -405,9 +406,9 @@ export const migrationsAncientDnaPrompts: UnderstandingPrompt[] = [
     required: true,
     options: [
       { id: 'option.humans.recent-neanderthal-ancestor', label: 'One of Oase 1’s recent ancestors was Neanderthal.', feedback: 'Yes. A long stretch has had few generations to be cut apart, so it points to a Neanderthal ancestor not long before Oase 1.' },
-      { id: 'option.humans.oase-was-neanderthal', label: 'Oase 1 was a Neanderthal rather than Homo sapiens.', feedback: 'Reread “A Neanderthal ancestor in one person’s DNA.” Does a stretch of Neanderthal DNA make the person who carries it a Neanderthal?' },
-      { id: 'option.humans.dna-reveals-language', label: 'The DNA tells us which language Oase 1 spoke.', feedback: 'Reread the end of “A Neanderthal ancestor in one person’s DNA.” What does it say DNA can and cannot tell us about how people met and what they spoke?' },
-      { id: 'option.humans.all-encounters-same', label: 'Every Homo sapiens group had the same encounter at the same time.', feedback: 'Reread “One shared encounter—and others.” How does Oase 1’s Neanderthal ancestry compare with the encounter that all non-Africans share?' },
+      { id: 'option.humans.oase-was-neanderthal', label: 'Oase 1 was a Neanderthal rather than Homo sapiens.', feedback: 'Look at the 6 to 9 percent figure. Is that all of Oase 1’s DNA or just part of it?' },
+      { id: 'option.humans.dna-reveals-language', label: 'The DNA tells us which language Oase 1 spoke.', feedback: 'Go back to the paragraph beginning “There the DNA stops.” Would the length of a piece of DNA tell you which words people spoke?' },
+      { id: 'option.humans.all-encounters-same', label: 'Every Homo sapiens group had the same encounter at the same time.', feedback: 'Count the people represented by the jaw in the cave. How many family trees are you looking at?' },
     ],
   },
   {
@@ -415,7 +416,7 @@ export const migrationsAncientDnaPrompts: UnderstandingPrompt[] = [
     lessonId: 'lesson.humans.migrations-and-interbreeding',
     kind: 'concise-explanation',
     question: 'Choose one example from the lesson. (1) What does ancient DNA reveal about an encounter between groups? (2) What else would you want to know about the people involved, and what kind of evidence might help?',
-    hint: 'Choose one example from the lesson, such as Oase 1, the people at Zlatý kůň and Ranis, or the finger bone from Denisova Cave. For part 2, look back at “What ancient DNA can and cannot tell us”: what do fossils and archaeology add?',
+    hint: 'Try the jaw from Oase. How far back was one relative? What would you ask that family? Think of something they might have left behind besides DNA that could help you answer it.',
     explanation: 'A strong answer can use Oase 1, the shared Neanderthal encounter, or Denisovan-related ancestry. For part 2, it asks about something DNA leaves to other evidence, such as their language, way of life, names or exact routes, and points to fossils, tools or other archaeology.',
     required: true,
     minimumResponseLength: 30,
@@ -435,10 +436,10 @@ export const migrationsAncientDnaLesson: Lesson = {
     display: 'c. 70,000–40,000 years ago',
     approximate: true,
   },
-  significance: 'People moved beyond Africa in more than one wave. When some groups met Neanderthals and Denisovans, those meetings became part of human ancestry.',
-  heroMediaId: 'media.humans.migrations-hero-map',
-  heroLabel: 'Ancient-genome evidence sites',
-  heroCaption: 'These six sites mark where remains survived and produced genome-wide data. They are evidence samples, not a route or a complete map of where people lived.',
+  orientationPlacement: 'after-opening',
+  significance: 'Someone who lived 40,000 years ago had a Neanderthal in the family. How many generations back would you have to look?',
+  heroMediaId: 'media.early-world.scene-2', heroLabel: 'Historical reconstruction',
+  heroCaption: 'Explorers found a human jaw among animal bones. The caver and the view inside are imagined.',
   sectionIdsRequired: [
     'section.humans.movement-not-march',
     'section.humans.other-humans-eurasia',
@@ -454,11 +455,23 @@ export const migrationsAncientDnaLesson: Lesson = {
       purpose: 'Replace the single-migration story with a branching history',
       modules: [
         {
+          id: 'module.humans.genome-sites', type: 'historical-map',
+          mediaId: 'media.humans.migrations-hero-map', title: 'Six places where ancient DNA survived',
+          eyebrow: 'Evidence sites', periodLabel: 'About 50,000 to 37,000 years ago', focusPlace: 'Eurasia',
+          body: 'Find Oase. Now look east to Tianyuan. Each dot marks a place where someone’s DNA survived long enough to study.',
+          modernContext: 'From Europe across Siberia to northern China',
+          accessibleSummary: 'Four sites lie in Europe, one in Siberia and one in northern China.',
+          compactLabel: 'Ancient DNA sites', coordinateNote: 'Each point marks a find site.',
+          uncertaintyNote: 'Gaps between dots can mean that DNA did not survive there. The dots do not trace anyone’s journey.',
+          depictionStatus: 'evidence-based-reconstruction',
+          claimIds: ['claim.humans.map-is-sample'], sourceIds: ['source.humans.sumer-2024-admixture'],
+        },
+        {
           id: 'module.humans.movement-opening',
           type: 'prose',
           body: `In February 2002, cave explorers near Anina in southwestern Romania climbed a 30-meter shaft and dug a passage just wide enough to crawl through. Beyond it lay galleries littered with the bones of bears, goats and wolves and, on the floor among them, a complete human lower jaw. The place became known as Peștera cu Oase: the Cave with Bones.
 
-Like Jebel Irhoud in the last lesson, it was found by people looking for something else. The jaw, Oase 1, belonged to a Homo sapiens who lived about 40,000 years ago. How did one of us get there? Not in one crowd on one day. And the land they reached was not empty.`,
+Like Jebel Irhoud in the last lesson, it was found by people looking for something else. The jaw, Oase 1, belonged to a Homo sapiens who lived about 40,000 years ago. Imagine trying to fill in this person’s family tree with just that jaw. You might start by asking how our species reached Europe from Africa. You’d also need to ask who was already there.`,
           claimIds: ['claim.humans.oase-cave-find', 'claim.humans.oase-neanderthal-share', 'claim.humans.dispersals-repeated', 'claim.humans.major-expansion-fifty-ka'],
           sourceIds: ['source.humans.trinkaus-zilhao-2007-oase-discovery', 'source.humans.fu-2015-oase', 'source.humans.hallett-2025-niche', 'source.humans.sumer-2024-admixture'],
         },
@@ -606,7 +619,7 @@ For years, Denisovans were a genome with almost no body. As the story was later 
 
 DNA cannot give back a name, a language or an identity, or map every journey. It is one strong line of evidence beside fossils and archaeology, not the whole story. Oase 1’s genome shows a Neanderthal a few branches up one family tree. It cannot say how that family began.
 
-Some groups kept moving east. Reaching Sahul would require another kind of movement: crossing open water.`,
+Far to the east, people faced a different problem. Even at the lowest sea levels, the last stretch of a journey to Sahul had to be made across water. How could we tell whether they meant to make that crossing?`,
           claimIds: ['claim.humans.oase-recent-ancestor', 'claim.humans.denisovans-known-genetically', 'claim.humans.adna-preservation-biased', 'claim.humans.adna-inference-limited', 'claim.humans.adna-ethical'],
           sourceIds: ['source.humans.fu-2015-oase', 'source.humans.reich-2010-denisova', 'source.humans.orlando-2021-adna', 'source.humans.alpaslan-roodenberg-2021-ethics'],
         },
@@ -632,7 +645,7 @@ Some groups kept moving east. Reaching Sahul would require another kind of movem
   ],
   claimIds: migrationsAncientDnaClaims.map((claim) => claim.id),
   sourceIds: migrationsAncientDnaSources.map((source) => source.id),
-  mediaIds: [
+  mediaIds: ['media.early-world.scene-2',
     'media.humans.migrations-hero-map',
     'media.humans.adna-clean-room',
     'media.humans.inherited-segments-diagram',
@@ -666,10 +679,18 @@ export const migrationsAncientDnaCards: KnowledgeCard[] = [
   },
 ];
 
+const openingScene: import('../../src/domains/contracts').MediaAsset = {
+  id: 'media.early-world.scene-2', locator: sceneLocator('media.early-world.scene-2'),
+  alt: 'A headlamp catches scattered animal bones on a cave floor as a caver crouches beside them.',
+  depictionMode: 'evidence-based-reconstruction', depictionLabel: 'The Cave with Bones · Romania',
+  sourceIds: ["source.humans.trinkaus-zilhao-2007-oase-discovery","source.humans.fu-2015-oase"], rightsLabel: 'Chronos · AI-assisted historical illustration',
+  reviewStatus: 'approved', visualBriefRef: 'docs/research/early-world-revision.md#scene-2',
+};
+
 export const migrationsAncientDnaContent: AuthoredContentModule = {
   sources: migrationsAncientDnaSources,
   claims: migrationsAncientDnaClaims,
-  media: migrationsAncientDnaMedia,
+  media: [...migrationsAncientDnaMedia, openingScene],
   prompts: migrationsAncientDnaPrompts,
   lessons: [migrationsAncientDnaLesson],
   cards: migrationsAncientDnaCards,

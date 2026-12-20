@@ -240,5 +240,10 @@ h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500}
 .guess-payoff-label{margin:0 0 4px;font-size:calc(.8rem * var(--reading-scale,1));font-weight:700;color:var(--muted)}
 .guess-payoff-text{margin:0;font:400 calc(1.05rem * var(--reading-scale,1))/1.6 Newsreader,Georgia,serif;white-space:pre-wrap;color:var(--ink)}
 
+/* Keep the hoofprint clear of the reconstruction label on narrow screens. */
+@media(max-width:620px){
+  .hero-media[data-media-id="media.early-world.scene-9"]{object-position:18% center}
+}
+
 /* Keep all three riders in view when the panorama is cropped on phones. */
 .hero-media[data-media-id="media.diplomacy.ford"]{object-position:86% center}

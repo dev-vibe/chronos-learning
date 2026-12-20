@@ -9,9 +9,9 @@ describe('Animals, Herding, and Mobility published lesson', () => {
 
   const lesson = chronosContent.lessons.find((item) => item.id === LESSON_ID);
 
-  it('opens as a published lesson with its three images and card', () => {
+  it('opens as a published lesson with its four images and card', () => {
     expect(lesson).toMatchObject({ status: 'published', title: 'Animals, Herding, and Mobility' });
-    expect(lesson!.mediaIds).toHaveLength(3);
+    expect(lesson!.mediaIds).toHaveLength(4);
     setUnlockPreviewLessonsForTests(false);
     expect(isLessonOpenable(lesson!)).toBe(true);
     expect(chronosContent.cards.find((card) => card.unlockLessonId === LESSON_ID)?.id).toBe('card.animals.ganj-dareh-hoofprints');

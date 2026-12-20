@@ -1,3 +1,4 @@
+import { mediaLocator as sceneLocator } from '../shared/media-locator';
 import type { Claim, KnowledgeCard, Lesson, MediaAsset, Source, UnderstandingPrompt } from '../../src/domains/contracts';
 import type { AuthoredContentModule } from '../assemble';
 import { mediaLocator } from '../shared/media-locator';
@@ -312,10 +313,10 @@ export const sahulCrossingPrompts: UnderstandingPrompt[] = [
     explanation: 'The method dates the burial of the sand. To use it to date human activity, researchers must check that the tools were buried at about the same time. Tools that moved down from a younger layer could be much younger than the sand around them.',
     required: true,
     options: [
-      { id: 'option.humans.sahul.sand-and-tools', label: 'Whether the tools were buried with that sand or moved down from a younger layer.', feedback: 'Yes. The date is for the sand, so the tools count only if they were buried with it and were not pushed down from above.' },
       { id: 'option.humans.sahul.age-of-stone', label: 'Whether the rock used to make the tools formed about 65,000 years ago.', feedback: 'Reread “Dating the earliest settlements.” The date belongs to the sand around the tools. Does it say anything about when the rock the tools were made from formed?' },
       { id: 'option.humans.sahul.tool-shape', label: 'Whether the tools have the same shape as tools from a site dated to 65,000 years ago.', feedback: 'Reread the note on the grinding stones in “Dating the earliest settlements.” Can the shape of a tool alone tell us when people used it?' },
       { id: 'option.humans.sahul.shelter-age', label: 'Whether the rock shelter itself formed about 65,000 years ago.', feedback: 'Reread “Dating the earliest settlements.” Would the age of the shelter’s rock tell you when people were there?' },
+      { id: 'option.humans.sahul.sand-and-tools', label: 'Whether the tools were buried with that sand or moved down from a younger layer.', feedback: 'Yes. The date is for the sand, so the tools count only if they were buried with it and were not pushed down from above.' },
     ],
   },
   {
@@ -323,7 +324,7 @@ export const sahulCrossingPrompts: UnderstandingPrompt[] = [
     lessonId: 'lesson.humans.sahul-crossing',
     kind: 'concise-explanation',
     question: '(1) Why do researchers think people planned their sea journeys to Sahul? Use an example from the lesson. (2) What is one thing about the journeys that researchers are still trying to find out?',
-    hint: 'For the example, look back at “Planning a sea crossing.” For part 2, look at “Reaching Sahul by sea” and “What other evidence can tell us.”',
+    hint: 'In “Planning a sea crossing,” compare the two trips on the computer. What could the model tell you, and what would you still want to ask a traveller?',
     explanation: 'Voyage models suggest that choosing when and where to travel made successful crossings more likely than drifting at random. Enough people also had to arrive to establish a community. Together, these findings support planning. For part 2, researchers are still trying to find out the exact routes, when people set out, and what their boats or rafts were like.',
     required: true,
     minimumResponseLength: 80,
@@ -368,7 +369,9 @@ export const sahulCrossingLesson: Lesson = {
     display: 'About 65,000–50,000 years ago',
     approximate: true,
   },
-  significance: 'Tens of thousands of years before farming, people crossed the sea to reach Australia and New Guinea. Their journeys reveal skills and cooperation that left few traces behind.',
+  heroMediaId: 'media.early-world.scene-3', heroLabel: 'Historical reconstruction',
+  heroCaption: 'Deep channels separated the islands. We can only imagine the travellers and the view they had.',
+  significance: 'Let the sea fall until Australia and New Guinea join. Now try to walk there from Asia. Somewhere along the way, you’ll run out of land.',
   sectionIdsRequired: [
     'section.humans.sahul.landmass',
     'section.humans.sahul.open-water',
@@ -386,11 +389,11 @@ export const sahulCrossingLesson: Lesson = {
         {
           id: 'module.humans.sahul.opening',
           type: 'prose',
-          body: `At the foot of a rocky outcrop in northern Australia, on the Country of the Mirarr people, is a rock shelter called Madjedbebe. In 2012 and 2015, archaeologists dug down through its deep, sandy floor, under an agreement that gave Mirarr senior custodians final control of the dig. In the lowest layers with artefacts, they found grinding stones, ochre “crayons” for making pigment, and stone hatchet heads with ground edges. The team dated those layers to about 65,000 years ago, a date still argued over.
+          body: `The first clue to a sea voyage lies under the sandy floor of a rock shelter. It’s called Madjedbebe, on Mirarr Country in northern Australia. In 2012 and 2015, archaeologists dug down through its deep, sandy floor, under an agreement that gave Mirarr senior custodians final control of the dig. In the lowest layers with artefacts, they found grinding stones, ochre “crayons” for making pigment, and stone hatchet heads with ground edges. The team dated those layers to about 65,000 years ago, a date still argued over.
 
 Whoever left those tools had ancestors who crossed the sea. During the Ice Age, lower seas joined Australia, New Guinea, and Tasmania into one landmass that researchers call Sahul. But Sahul was never joined to Asia by land.
 
-In the previous lesson, some groups of Homo sapiens kept moving east into the islands of Southeast Asia. From there, the only way on was across open water. How did people make that crossing, and when?`,
+Some groups of Homo sapiens moved east into the islands of Southeast Asia. From there, the only way on was across open water. How did people make that crossing, and when?`,
           claimIds: [
             'claim.humans.sahul.madjedbebe-dig',
             'claim.humans.sahul.lowest-layer-finds',
@@ -470,9 +473,11 @@ A few people surviving a lucky crossing would not have been enough. For a commun
         {
           id: 'module.humans.sahul.planning',
           type: 'prose',
-          body: `No boat or raft from these journeys has ever been found; wood and plant fibre rot away.
+          body: `Imagine launching two rafts from the same beach. One drifts wherever the current takes it. On the other, the crew waits for a good wind and steers toward land. How big a difference could that make?
 
-Instead, researchers test journeys on computers. One team fed in winds, currents, and how long people could last without fresh water, then set virtual craft adrift from island shores. Drifting at random, the craft rarely reached Sahul: the chance stayed below 5 percent unless at least 40 adults were swept out to sea every 20 years. But when travellers chose when to leave and headed for land, even very slowly, at less than 1 kilometre an hour, their chances of arriving rose sharply.
+Wood and plant fibre rot away. No boat or raft from these journeys has ever been found.
+
+Researchers can try both trips on a computer. One team fed in winds, currents, and how long people could last without fresh water, then set virtual craft adrift from island shores. In the model, it was hard to get enough people to Sahul by drifting alone to start a lasting community. But when travellers chose when to leave and headed for land, even very slowly, at less than 1 kilometre an hour, their chances of arriving rose sharply.
 
 The team concluded that by at least 50,000 years ago, people could plan and make open-sea voyages lasting several days. The model rests on assumptions about craft and weather, so it cannot show how any single voyage went. It does show that luck alone is a poor explanation.`,
           claimIds: ['claim.humans.sahul.planning-inferred', 'claim.humans.sahul.no-surviving-craft', 'claim.humans.sahul.drift-odds'],
@@ -553,7 +558,7 @@ That is the age of the sand, not the tools. If the tools were buried with it, pe
 
 Much later, the sea came back. As ice sheets melted, rising water drowned Sahul’s low coasts, and some Aboriginal Australian communities tell stories about it. Narrangga stories from Yorke Peninsula in South Australia recall a time when Spencer Gulf was not sea at all, but marshy country dotted with freshwater lagoons, until the sea came in. Researchers argue these stories may be more than 9,000 years old. They are traditions about a changing Country long after the first crossings, not accounts of the arrival.
 
-The first travellers’ boats, routes and names are gone. But in Madjedbebe’s earliest layers lie charred scraps of meals: peelings from cooked roots and tubers, and the shells of pandanus nuts, whose kernels take hard work with stone tools to get out. Somewhere in these people’s past was a planned crossing of open sea. In Sahul, they had worked out how to eat well in a new land, tens of thousands of years before farming. The sand those meals were buried in is still being argued over.`,
+The first travellers’ boats, routes and names are gone. But in Madjedbebe’s earliest layers lie charred scraps of meals: peelings from cooked roots and tubers, and the shells of pandanus nuts, whose kernels take hard work with stone tools to get out. Their ancestors probably planned their crossing of the open sea. In Sahul, they had worked out how to eat well in a new land, tens of thousands of years before farming. The sand those meals were buried in is still being argued over.`,
           claimIds: [
             'claim.humans.sahul.present-by-50ka',
             'claim.humans.sahul.planning-inferred',
@@ -600,7 +605,7 @@ The first travellers’ boats, routes and names are gone. But in Madjedbebe’s 
   ],
   claimIds: sahulCrossingClaims.map((claim) => claim.id),
   sourceIds: sahulCrossingSources.map((source) => source.id),
-  mediaIds: sahulCrossingMedia.map((media) => media.id),
+  mediaIds: ['media.early-world.scene-3', ...sahulCrossingMedia.map((media) => media.id)],
   promptIds: sahulCrossingPrompts.map((prompt) => prompt.id),
 };
 
@@ -629,11 +634,19 @@ export const sahulCrossingCards: KnowledgeCard[] = [
   },
 ];
 
+const openingScene: import('../../src/domains/contracts').MediaAsset = {
+  id: 'media.early-world.scene-3', locator: sceneLocator('media.early-world.scene-3'),
+  alt: 'Two people on a rocky headland look across a channel toward a distant island and a rainstorm.',
+  depictionMode: 'evidence-based-reconstruction', depictionLabel: 'An island crossing · Ice Age Southeast Asia',
+  sourceIds: ["source.humans.bird-2019-not-accident","source.humans.bird-2018-timor-roti"], rightsLabel: 'Chronos · AI-assisted historical illustration',
+  reviewStatus: 'approved', visualBriefRef: 'docs/research/early-world-revision.md#scene-3',
+};
+
 export const sahulCrossingContent: AuthoredContentModule = {
   sources: sahulCrossingSources,
   claims: sahulCrossingClaims,
   prompts: sahulCrossingPrompts,
   lessons: [sahulCrossingLesson],
-  media: sahulCrossingMedia,
+  media: [...sahulCrossingMedia, openingScene],
   cards: sahulCrossingCards,
 };

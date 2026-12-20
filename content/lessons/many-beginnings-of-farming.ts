@@ -1,3 +1,4 @@
+import { mediaLocator as sceneLocator } from '../shared/media-locator';
 import type { Claim, Lesson, MediaAsset, Source, UnderstandingPrompt } from '../../src/domains/contracts';
 import type { AuthoredContentModule } from '../assemble';
 import { mediaLocator } from '../shared/media-locator';
@@ -342,14 +343,14 @@ export const manyBeginningsOfFarmingPrompts: UnderstandingPrompt[] = [
     lessonId: 'lesson.farming.multiple-origins',
     kind: 'supported-selection',
     question: 'In Southwest Asia, early farmers grew wheat and barley. At Kuk in New Guinea, by at least 7,000 years ago, gardeners grew bananas, taro, and yams, not wheat. Which statement does this pattern support best?',
-    hint: 'Ask where each community got its plants, and what that suggests about where its ideas came from.',
+    hint: 'Start with the gardeners at Kuk. Where do researchers think people there learned to grow food? Then compare their crops with those of Southwest Asia.',
     explanation: 'Wheat and barley grew wild in Southwest Asia, and bananas, taro, and yams were local to New Guinea. People in each place worked with the plants around them, in different landscapes and on different timelines. That fits several independent beginnings, not one invention copied everywhere. It does not say which beginning came first or that every community lived the same way.',
     required: true,
     options: [
+      { id: 'option.farming.multi.copied-from-one-place', label: 'Farming began in Southwest Asia, and the people of Kuk learned it from there.', feedback: 'Different plants alone can’t tell you who taught whom. Go back to the opening at Kuk. What do researchers think happened there?' },
       { id: 'option.farming.multi.own-local-plants', label: 'Farming began separately in different places, using local plants.', feedback: 'Yes. Different regions worked with different local plants, and the lesson finds no single place that everyone copied.' },
-      { id: 'option.farming.multi.copied-from-one-place', label: 'Farming began in Southwest Asia, and the people of Kuk learned it from there.', feedback: 'Reread “Farming did not begin once.” What did the gardeners of Kuk grow, and what does that suggest about where their ideas came from?' },
       { id: 'option.farming.multi.village-before-farming', label: 'People had to settle in a permanent village before they could start farming.', feedback: 'Reread “Farming was not one lifestyle.” What did the people at Xihuatoxtla do with their settlements through the year?' },
-      { id: 'option.farming.multi.only-grain', label: 'Growing taro and bananas is gardening, not farming, so Kuk does not count.', feedback: 'Reread “Different plants leave different clues.” How can researchers show that people tended plants that leave no grain behind?' },
+      { id: 'option.farming.multi.only-grain', label: 'Growing taro and bananas is gardening, not farming, so Kuk does not count.', feedback: 'Find the old ditches and mounds at Kuk. How did people change the wet ground to grow food?' },
     ],
   },
   {
@@ -357,7 +358,7 @@ export const manyBeginningsOfFarmingPrompts: UnderstandingPrompt[] = [
     lessonId: 'lesson.farming.multiple-origins',
     kind: 'concise-explanation',
     question: 'Choose one region: Southwest Asia, China, New Guinea, Africa, or the Americas. (1) Name one crop or clue that shows people there worked out farming with their own local plants. (2) What is one question about those early farmers that researchers are still trying to answer?',
-    hint: 'Look back at “Several regions, different pathways” and “Different plants leave different clues.” Each clue answers one question and raises another.',
+    hint: 'Pick one place on the farming map. What grew there? What would you ask a gardener there that the plants and tools alone can’t tell us?',
     explanation: 'A strong answer covers both parts. (1) It names a crop or clue from one region and ties it to plants that were local there: for example the scars on wheat ears in Southwest Asia, taro starch and drained ditches at Kuk, pearl millet imprints in Mali pottery, maize and squash traces at Xihuatoxtla, or the millet and rice of China. (2) It asks a question the clue leaves open, such as whether a plant was wild or cultivated, who did the work, exactly when the first planting happened, why people did it, or whether they stayed in one place all year.',
     required: true,
     minimumResponseLength: 30,
@@ -377,7 +378,10 @@ export const manyBeginningsOfFarmingLesson: Lesson = {
     display: 'c. 10,000-3000 BCE',
     approximate: true,
   },
-  significance: 'Farming began more than once, as communities in different regions gradually changed local plants - and were changed by the work of growing them.',
+  heroMediaId: 'media.early-world.scene-7', heroLabel: 'Historical reconstruction',
+  heroCaption: 'Imagine gathering wheat by hand. How many grains would you lose on the way home?',
+  orientationPlacement: 'after-opening',
+  significance: 'Imagine trying to harvest a plant that drops its seeds the moment they’re ripe. Which seeds would make it home in your basket?',
   sectionIdsRequired: [
     'section.farming.multi.not-once',
     'section.farming.multi.what-domestication',
@@ -395,7 +399,7 @@ export const manyBeginningsOfFarmingLesson: Lesson = {
         {
           id: 'module.farming.multi.opening',
           type: 'prose',
-          body: 'In 1969, drainage channels began cutting across Kuk Swamp, 1,500 meters up in the highlands of New Guinea. The swamp was being drained for a new tea research station. But the fresh walls of the drains showed something nobody had planned for: the outlines of many much older ditches, buried in the layers of the swamp. The archaeologist Jack Golson came to look in 1970. Years of digging showed that people had been tending plants at Kuk for thousands of years, and that by at least 7,000 years ago they were farming there.\n\nKuk did not fit the story many history books told. That story put farming\'s birthplace at a single dot on the map, in Southwest Asia, in the region often called the Fertile Crescent: people there invented farming, and everyone else copied it. The gardeners of Kuk grew bananas, taro, and yams, not wheat, and they worked it out for themselves.\n\nKuk was one of several beginnings. After about 10,000 BCE, communities in far-apart regions began changing how they gathered, tended, planted, and harvested food: wheat and barley in Southwest Asia, millet and rice in China, pearl millet and sorghum in Africa, maize and squash in the Americas. Southwest Asia was an important early beginning, but not the only one. So the real question is not who invented farming first. It is how different people, in different landscapes, each came to grow their food.',
+          body: 'Wheat gives us one way into the story. The surprise came high in the mountains of New Guinea, where researchers were getting ready to grow tea. In 1969, workers dug drains at Kuk Swamp, 1,500 meters above sea level. But the fresh walls of the drains showed something nobody had planned for: the outlines of many much older ditches, buried in the layers of the swamp. The archaeologist Jack Golson came to look in 1970. Years of digging showed that people had been tending plants at Kuk for thousands of years, and that by at least 7,000 years ago they were farming there.\n\nKuk did not fit the story many history books told. That story put farming\'s birthplace at a single dot on the map, in Southwest Asia, in the region often called the Fertile Crescent: people there invented farming, and everyone else copied it. The gardeners of Kuk grew bananas, taro, and yams, not wheat, and they worked it out for themselves.\n\nKuk was one of several beginnings. After about 10,000 BCE, communities in far-apart regions began changing how they gathered, tended, planted, and harvested food: wheat and barley in Southwest Asia, millet and rice in China, pearl millet and sorghum in Africa, maize and squash in the Americas. Southwest Asia was an important early beginning, but not the only one. So the real question is not who invented farming first. It is how different people, in different landscapes, each came to grow their food.',
           claimIds: [
             'claim.farming.multi.independent-centers',
             'claim.farming.multi.not-one-revolution',
@@ -437,7 +441,7 @@ export const manyBeginningsOfFarmingLesson: Lesson = {
         {
           id: 'module.farming.multi.cereal-example',
           type: 'prose',
-          body: 'Wild wheat is built to scatter. As an ear ripens, the stem that holds its grains together turns brittle and breaks, and the grains drop to the ground a piece at a time. That is good for the plant. It is bad news for anyone hoping to gather a basketful.\n\nSo the grain people carried home came mostly from ears that were still holding together. When they planted some of it, the plants that clung to their seeds got another chance to grow. Nobody needed to know about genes or plan a breeding program. Harvest after harvest, those ordinary choices made the stay-attached trait more common, so slowly that in major cereals it took many generations to spread. Cultivation could be under way long before a crop crossed any neat line into "domesticated."\n\nGiven enough time, a plant could change almost beyond recognition. Maize comes from teosinte, a wild grass of Mexico\'s Balsas River valley. A teosinte ear is small and holds only 10 to 12 kernels, each sealed in a hard, inedible case. An ear of maize holds hundreds of kernels, bare and ready to eat.',
+          body: 'In Southwest Asia, follow a single ear of wild wheat from the hillside to someone’s basket. As an ear ripens, the stem that holds its grains together turns brittle and breaks, and the grains drop to the ground a piece at a time. The plant has scattered its seeds. Your basket is still empty.\n\nSo the grain people carried home came mostly from ears that were still holding together. When they planted some of it, the plants that clung to their seeds got another chance to grow. Nobody needed to know about genes or plan a breeding program. Harvest after harvest, those ordinary choices made the stay-attached trait more common, so slowly that in major cereals it took many generations to spread. Cultivation could be under way long before a crop crossed any neat line into "domesticated."\n\nGiven enough time, a plant could change almost beyond recognition. Maize comes from teosinte, a wild grass of Mexico\'s Balsas River valley. A teosinte ear is small and holds only 10 to 12 kernels, each sealed in a hard, inedible case. An ear of maize holds hundreds of kernels, bare and ready to eat.',
           claimIds: ['claim.farming.multi.domestication-process', 'claim.farming.multi.cereal-protracted', 'claim.farming.multi.teosinte-ancestor'],
           sourceIds: [
             'source.farming.fuller-2014-convergent',
@@ -452,7 +456,7 @@ export const manyBeginningsOfFarmingLesson: Lesson = {
           type: 'evidence',
           title: 'Which ear is easier to gather?',
           artifactLabel: 'Plant evidence model',
-          body: 'Compare the two ears. The wild ear on the right falls apart when ripe, and each piece breaks off cleanly, leaving a smooth scar. The domesticated ear on the left stays whole until people thresh it, and its pieces tear off with a rough scar. Archaeologists look for those same scars on ancient cereal remains. This is one mechanism in one crop; other crops and regions followed different pathways.',
+          body: 'Compare the two ears of wheat. The wild ear on the right falls apart when ripe, and each piece breaks off cleanly, leaving a smooth scar. The domesticated ear on the left stays whole until people thresh it, and its pieces tear off with a rough scar. Archaeologists look for those same scars on ancient cereal remains. This is one mechanism in one crop; other crops and regions followed different pathways.',
           mediaId: 'media.farming.wild-domesticated-wheat',
           claimIds: ['claim.farming.multi.domestication-process', 'claim.farming.multi.cereal-protracted'],
           sourceIds: ['source.farming.fuks-marom-2021-wheat', 'source.farming.fuller-2014-convergent'],
@@ -654,14 +658,22 @@ export const manyBeginningsOfFarmingLesson: Lesson = {
     'source.farming.baird-2018-anatolia',
     'source.farming.natural-earth',
   ],
-  mediaIds: ['media.farming.multiple-origins-map', 'media.farming.wild-domesticated-wheat'],
+  mediaIds: ['media.early-world.scene-7', 'media.farming.multiple-origins-map', 'media.farming.wild-domesticated-wheat'],
   promptIds: manyBeginningsOfFarmingPrompts.map((prompt) => prompt.id),
+};
+
+const openingScene: import('../../src/domains/contracts').MediaAsset = {
+  id: 'media.early-world.scene-7', locator: sceneLocator('media.early-world.scene-7'),
+  alt: 'A hand closes around ripe wheat as a few grains fall away.',
+  depictionMode: 'evidence-based-reconstruction', depictionLabel: 'Harvesting wheat · Southwest Asia',
+  sourceIds: ["source.farming.fuller-2014-convergent","source.farming.fuks-marom-2021-wheat"], rightsLabel: 'Chronos · AI-assisted historical illustration',
+  reviewStatus: 'approved', visualBriefRef: 'docs/research/early-world-revision.md#scene-7',
 };
 
 export const manyBeginningsOfFarmingContent: AuthoredContentModule = {
   sources: manyBeginningsOfFarmingSources,
   claims: manyBeginningsOfFarmingClaims,
-  media: manyBeginningsOfFarmingMedia,
+  media: [...manyBeginningsOfFarmingMedia, openingScene],
   prompts: manyBeginningsOfFarmingPrompts,
   lessons: [manyBeginningsOfFarmingLesson],
 };

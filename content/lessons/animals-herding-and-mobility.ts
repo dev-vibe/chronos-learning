@@ -1,3 +1,4 @@
+import { mediaLocator as sceneLocator } from '../shared/media-locator';
 import type { Claim, Lesson, MediaAsset, Source, UnderstandingPrompt } from '../../src/domains/contracts';
 import type { AuthoredContentModule } from '../assemble';
 import { animalsHoofprintsCard, animalsHoofprintsVisual, animalsMedia, animalsMediaSources, animalsRegionsMapVisual, animalsSurvivalChartVisual } from './animals-media';
@@ -339,10 +340,10 @@ export const animalsHerdingPrompts: UnderstandingPrompt[] = [
     explanation: 'Herders who want a herd to grow keep the females that give birth and eat most young males, because a few males are enough for breeding. That is the pattern at Ganj Dareh, and the newborn bones show goats were being born where people lived. The goats’ bodies still looked wild; that change came about 1,000 years later. The bones show how people managed goats, but not who owned them or how herding work was shared.',
     required: true,
     options: [
-      { id: 'option.animals.kept-females', label: 'People were keeping goats, eating young males and keeping females to breed.', feedback: 'Yes. Keeping females and eating young males is how a herd grows, and the newborn bones show goats being born in the village.' },
       { id: 'option.animals.better-hunters', label: 'People were hunting with better weapons, so they could catch goats of any age.', feedback: 'Better hunting would catch more goats, but would it leave most females alive? Look again at who survived at Ganj Dareh.' },
       { id: 'option.animals.new-breed', label: 'People were raising a new, smaller breed of goat that looked different from wild goats.', feedback: 'Look back at “How bones show herding.” When did goats’ bodies start to look different from wild goats?' },
       { id: 'option.animals.tender-meat', label: 'People were hunting young goats on purpose because their meat was more tender.', feedback: 'Hunters choosing young animals might explain the young males. What does the lesson say about the females, and about newborn bones?' },
+      { id: 'option.animals.kept-females', label: 'People were keeping goats, eating young males and keeping females to breed.', feedback: 'Yes. Keeping females and eating young males is how a herd grows, and the newborn bones show goats being born in the village.' },
     ],
   },
   {
@@ -380,7 +381,10 @@ export const animalsHerdingLesson: Lesson = {
     display: 'c. 9000–2000 BCE',
     approximate: true,
   },
-  significance: 'People in several regions turned hunted animals into herds by controlling which animals lived and bred, and moving with those herds became a skilled, lasting way of life alongside farming.',
+  heroMediaId: 'media.early-world.scene-9', heroLabel: 'Historical reconstruction',
+  heroCaption: 'Hoofprints survived in the bricks. The artist imagined one possible culprit.',
+  orientationPlacement: 'after-opening',
+  significance: 'Someone made a mud brick. Someone else stepped on it while it was still soft. The print has two toes.',
   sectionIdsRequired: [
     'section.animals.ganj-dareh',
     'section.animals.bones-show-herding',
@@ -399,7 +403,7 @@ export const animalsHerdingLesson: Lesson = {
         {
           id: 'module.animals.opening',
           type: 'prose',
-          body: 'About 10,000 years ago, people lived in the Zagros Mountains of western Iran, in a village of thick mud-brick walls at a place now called Ganj Dareh. Wild goats climbed the slopes all around them, and people in these mountains had hunted goats for thousands of years.\n\nWhen archaeologists dug at Ganj Dareh, they found bricks with hoofprints pressed into them. While the mud was still soft, before the bricks went into a wall, hoofed animals had walked across it. In 2017 the excavators found another brick with a set of three hoofprints.\n\nHoofprints in a builder’s mud are a small clue, but they point to a big change. Were the goats of Ganj Dareh still wild prey, brought home by hunters? Or were people now keeping animals among their houses? The answer is the start of a new way of living with animals. In several parts of the world, people learned to herd, and for many of them herding became a whole way of life, often one spent on the move.',
+          body: 'About 10,000 years ago, people lived in the Zagros Mountains of western Iran, in a village of thick mud-brick walls at a place now called Ganj Dareh. Wild goats climbed the slopes all around them, and people in these mountains had hunted goats for thousands of years.\n\nWhen archaeologists dug at Ganj Dareh, they found bricks with hoofprints pressed into them. While the mud was still soft, before the bricks went into a wall, hoofed animals had walked across it. In 2017 the excavators found another brick with a set of three hoofprints.\n\nHoofprints in a builder’s mud are a small clue, but they point to a big change. Were the goats of Ganj Dareh still wild prey, brought home by hunters? Or were people now keeping animals among their houses? A wild animal could have wandered through the mud, too. To tell the difference, we need to know which goats lived long enough to have young.',
           claimIds: ['claim.animals.hoofprints-newborns', 'claim.animals.ganj-dareh-management'],
           sourceIds: ['source.animals.daly-2021-ganj-dareh'],
         },
@@ -414,7 +418,7 @@ export const animalsHerdingLesson: Lesson = {
         {
           id: 'module.animals.kill-patterns',
           type: 'prose',
-          body: 'A goat’s bones record how old it was when it died, and the size of some bones shows whether it was male or female. So a pile of goat bones from a village is a record of choices: which animals people killed, and which they let live.\n\nHunters and herders make different choices. A hunter gets the most meat from a big adult male. A herder thinks about next year. Females give birth to more goats, and one male can father many young, so a herder keeps most females alive and eats most of the young males.\n\nAt Asiab, an older site in the same mountains used about 9750 to 9300 BCE, about 70 percent of the goats were more than four years old when they died, and there were more males than females. That is a hunters’ pattern. Ganj Dareh, by about 8200 BCE, looks completely different.',
+          body: 'A goat’s bones record how old it was when it died, and the size of some bones shows whether it was male or female. So a pile of goat bones from a village is a record of choices: which animals people killed, and which they let live.\n\nSuppose you want as much meat as you can get from one goat. A big adult male makes sense. Now suppose you want a herd twice as big in a few years. Which animals would you spare? Females give birth to more goats, and one male can father many young, so a herder keeps most females alive and eats most of the young males.\n\nAt Asiab, an older site in the same mountains used about 9750 to 9300 BCE, about 70 percent of the goats were more than four years old when they died, and there were more males than females. That is a hunters’ pattern. Ganj Dareh, by about 8200 BCE, looks completely different.',
           claimIds: ['claim.animals.asiab-hunting', 'claim.animals.ganj-dareh-management'],
           sourceIds: ['source.animals.daly-2021-ganj-dareh'],
         },
@@ -596,14 +600,22 @@ export const animalsHerdingLesson: Lesson = {
   ],
   claimIds: animalsHerdingClaims.map((claim) => claim.id),
   sourceIds: [...animalsHerdingSources, ...animalsMediaSources].map((source) => source.id),
-  mediaIds: animalsMedia.map((media) => media.id),
+  mediaIds: ['media.early-world.scene-9', ...animalsMedia.map((media) => media.id)],
   promptIds: animalsHerdingPrompts.map((prompt) => prompt.id),
+};
+
+const openingScene: import('../../src/domains/contracts').MediaAsset = {
+  id: 'media.early-world.scene-9', locator: sceneLocator('media.early-world.scene-9'),
+  alt: 'A young goat plants a hoof in a wet mud brick. An older goat stands behind it.',
+  depictionMode: 'evidence-based-reconstruction', depictionLabel: 'Ganj Dareh · Zagros Mountains',
+  sourceIds: ["source.animals.daly-2021-ganj-dareh"], rightsLabel: 'Chronos · AI-assisted historical illustration',
+  reviewStatus: 'approved', visualBriefRef: 'docs/research/early-world-revision.md#scene-9',
 };
 
 export const animalsHerdingContent: AuthoredContentModule = {
   sources: [...animalsHerdingSources, ...animalsMediaSources],
   claims: animalsHerdingClaims,
-  media: animalsHerdingMedia,
+  media: [...animalsHerdingMedia, openingScene],
   prompts: animalsHerdingPrompts,
   lessons: [animalsHerdingLesson],
   cards: [animalsHoofprintsCard],

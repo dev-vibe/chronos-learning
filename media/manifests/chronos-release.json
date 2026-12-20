@@ -1180,6 +1180,494 @@
       }
     },
     {
+      "id": "media.early-world.scene-10",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/early-world/scene-10.optimized.jpg",
+          "width": 1280,
+          "height": 465
+        },
+        "variants": [
+          {
+            "objectKey": "early-world/media.early-world.scene-10/3ab542c2c9bd4e34/optimized/ql-v1/480w-webp-lossless-2c65e1f1a814e202.webp",
+            "mimeType": "image/webp",
+            "bytes": 131454,
+            "sha256": "2c65e1f1a814e202c028b0c284362b5b70307533679edc17783dd39436f5cb90",
+            "width": 480,
+            "height": 174,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "early-world/media.early-world.scene-10/3ab542c2c9bd4e34/optimized/ql-v1/1280w-source-jpeg-3ab542c2c9bd4e34.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 232760,
+            "sha256": "3ab542c2c9bd4e34779b565c04f0f15774c68e257f1365c9ded27fe91736d0b9",
+            "width": 1280,
+            "height": 465,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "early-world/media.early-world.scene-10/3ab542c2c9bd4e34779b565c04f0f15774c68e257f1365c9ded27fe91736d0b9/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 232760,
+        "sha256": "3ab542c2c9bd4e34779b565c04f0f15774c68e257f1365c9ded27fe91736d0b9",
+        "width": 1280,
+        "height": 465
+      }
+    },
+    {
+      "id": "media.early-world.scene-17",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/early-world/scene-17.optimized.jpg",
+          "width": 1280,
+          "height": 465
+        },
+        "variants": [
+          {
+            "objectKey": "early-world/media.early-world.scene-17/80e5d8176cb84cbe/optimized/ql-v1/480w-webp-lossless-9e9a9da896250ff4.webp",
+            "mimeType": "image/webp",
+            "bytes": 121184,
+            "sha256": "9e9a9da896250ff426dc7d3dd7d1b21ada77088f71bdc0163d36d9d963b3df7e",
+            "width": 480,
+            "height": 174,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "early-world/media.early-world.scene-17/80e5d8176cb84cbe/optimized/ql-v1/1280w-source-jpeg-80e5d8176cb84cbe.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 197614,
+            "sha256": "80e5d8176cb84cbe9126e53641991379333565329269302734dd06e2ac1196d8",
+            "width": 1280,
+            "height": 465,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "early-world/media.early-world.scene-17/80e5d8176cb84cbe9126e53641991379333565329269302734dd06e2ac1196d8/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 197614,
+        "sha256": "80e5d8176cb84cbe9126e53641991379333565329269302734dd06e2ac1196d8",
+        "width": 1280,
+        "height": 465
+      }
+    },
+    {
+      "id": "media.early-world.scene-18",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/early-world/scene-18.optimized.jpg",
+          "width": 1280,
+          "height": 465
+        },
+        "variants": [
+          {
+            "objectKey": "early-world/media.early-world.scene-18/26cfb046574f0245/optimized/ql-v1/480w-webp-lossless-bcc1a10351042e70.webp",
+            "mimeType": "image/webp",
+            "bytes": 134048,
+            "sha256": "bcc1a10351042e7061d15cc833125b2544d0036ac4595ca188d23c128977c5e1",
+            "width": 480,
+            "height": 174,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "early-world/media.early-world.scene-18/26cfb046574f0245/optimized/ql-v1/1280w-source-jpeg-26cfb046574f0245.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 251369,
+            "sha256": "26cfb046574f0245d7300f9605a1990cdc8e6ebd0b4a69859c88dcc5ac0cbb05",
+            "width": 1280,
+            "height": 465,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "early-world/media.early-world.scene-18/26cfb046574f0245d7300f9605a1990cdc8e6ebd0b4a69859c88dcc5ac0cbb05/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 251369,
+        "sha256": "26cfb046574f0245d7300f9605a1990cdc8e6ebd0b4a69859c88dcc5ac0cbb05",
+        "width": 1280,
+        "height": 465
+      }
+    },
+    {
+      "id": "media.early-world.scene-19",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/early-world/scene-19.optimized.jpg",
+          "width": 1280,
+          "height": 465
+        },
+        "variants": [
+          {
+            "objectKey": "early-world/media.early-world.scene-19/07d8384f373dd6b6/optimized/ql-v1/480w-webp-lossless-97e76355b8015f40.webp",
+            "mimeType": "image/webp",
+            "bytes": 150084,
+            "sha256": "97e76355b8015f40bdf02b849b95c5cd46cc404ba91912a336f86138c7eaec92",
+            "width": 480,
+            "height": 174,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "early-world/media.early-world.scene-19/07d8384f373dd6b6/optimized/ql-v1/1280w-source-jpeg-07d8384f373dd6b6.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 287692,
+            "sha256": "07d8384f373dd6b61be0ed5d337b2866f39179496090e6bef5caf3d893edf677",
+            "width": 1280,
+            "height": 465,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "early-world/media.early-world.scene-19/07d8384f373dd6b61be0ed5d337b2866f39179496090e6bef5caf3d893edf677/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 287692,
+        "sha256": "07d8384f373dd6b61be0ed5d337b2866f39179496090e6bef5caf3d893edf677",
+        "width": 1280,
+        "height": 465
+      }
+    },
+    {
+      "id": "media.early-world.scene-2",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/early-world/scene-2.optimized.jpg",
+          "width": 1280,
+          "height": 465
+        },
+        "variants": [
+          {
+            "objectKey": "early-world/media.early-world.scene-2/bdc365500366da4b/optimized/ql-v1/480w-webp-lossless-c2cc7203ff368617.webp",
+            "mimeType": "image/webp",
+            "bytes": 133712,
+            "sha256": "c2cc7203ff36861749e6a6814cf09d0b0c755024fb66aa80fa4e0e7ed38e91ba",
+            "width": 480,
+            "height": 174,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "early-world/media.early-world.scene-2/bdc365500366da4b/optimized/ql-v1/1280w-source-jpeg-bdc365500366da4b.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 239634,
+            "sha256": "bdc365500366da4b1421f4f5917ad27d75145e033faf71d27e4cc3147b403be9",
+            "width": 1280,
+            "height": 465,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "early-world/media.early-world.scene-2/bdc365500366da4b1421f4f5917ad27d75145e033faf71d27e4cc3147b403be9/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 239634,
+        "sha256": "bdc365500366da4b1421f4f5917ad27d75145e033faf71d27e4cc3147b403be9",
+        "width": 1280,
+        "height": 465
+      }
+    },
+    {
+      "id": "media.early-world.scene-3",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/early-world/scene-3.optimized.jpg",
+          "width": 1280,
+          "height": 465
+        },
+        "variants": [
+          {
+            "objectKey": "early-world/media.early-world.scene-3/ecf0919f4f453d73/optimized/ql-v1/480w-webp-lossless-4ae2fd4efb75f547.webp",
+            "mimeType": "image/webp",
+            "bytes": 139622,
+            "sha256": "4ae2fd4efb75f547b65739e986b394afbc99b10b57e29ef756b53ce13dbcc76d",
+            "width": 480,
+            "height": 174,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "early-world/media.early-world.scene-3/ecf0919f4f453d73/optimized/ql-v1/1280w-source-jpeg-ecf0919f4f453d73.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 258328,
+            "sha256": "ecf0919f4f453d73b2bb202a531bb375efc24ec6bf598757f6dafdb3982ac385",
+            "width": 1280,
+            "height": 465,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "early-world/media.early-world.scene-3/ecf0919f4f453d73b2bb202a531bb375efc24ec6bf598757f6dafdb3982ac385/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 258328,
+        "sha256": "ecf0919f4f453d73b2bb202a531bb375efc24ec6bf598757f6dafdb3982ac385",
+        "width": 1280,
+        "height": 465
+      }
+    },
+    {
+      "id": "media.early-world.scene-7",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/early-world/scene-7.optimized.jpg",
+          "width": 1280,
+          "height": 465
+        },
+        "variants": [
+          {
+            "objectKey": "early-world/media.early-world.scene-7/06473964bffe71e5/optimized/ql-v1/480w-webp-lossless-91484f6199fd41d1.webp",
+            "mimeType": "image/webp",
+            "bytes": 143762,
+            "sha256": "91484f6199fd41d16901b8842a4ef57492fe44342614cd5f261cea7abb1f5de3",
+            "width": 480,
+            "height": 174,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "early-world/media.early-world.scene-7/06473964bffe71e5/optimized/ql-v1/1280w-source-jpeg-06473964bffe71e5.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 279386,
+            "sha256": "06473964bffe71e55af1a945b3b4616b1afe7fca5ec18b3f2c6214d7dd00dfbb",
+            "width": 1280,
+            "height": 465,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "early-world/media.early-world.scene-7/06473964bffe71e55af1a945b3b4616b1afe7fca5ec18b3f2c6214d7dd00dfbb/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 279386,
+        "sha256": "06473964bffe71e55af1a945b3b4616b1afe7fca5ec18b3f2c6214d7dd00dfbb",
+        "width": 1280,
+        "height": 465
+      }
+    },
+    {
+      "id": "media.early-world.scene-9",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/early-world/scene-9.optimized.jpg",
+          "width": 1280,
+          "height": 465
+        },
+        "variants": [
+          {
+            "objectKey": "early-world/media.early-world.scene-9/3eb16b45ca127d50/optimized/ql-v1/480w-webp-lossless-6943131b5e859bfe.webp",
+            "mimeType": "image/webp",
+            "bytes": 138022,
+            "sha256": "6943131b5e859bfea0e110566d542d09e0050514b1370a8762a23c8642831d63",
+            "width": 480,
+            "height": 174,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "early-world/media.early-world.scene-9/3eb16b45ca127d50/optimized/ql-v1/1280w-source-jpeg-3eb16b45ca127d50.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 256889,
+            "sha256": "3eb16b45ca127d5006f71981e224cc0ab6d267a5a64ac08bac1c2486b4941264",
+            "width": 1280,
+            "height": 465,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "early-world/media.early-world.scene-9/3eb16b45ca127d5006f71981e224cc0ab6d267a5a64ac08bac1c2486b4941264/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 256889,
+        "sha256": "3eb16b45ca127d5006f71981e224cc0ab6d267a5a64ac08bac1c2486b4941264",
+        "width": 1280,
+        "height": 465
+      }
+    },
+    {
       "id": "media.egypt.narmer-macehead",
       "locator": {
         "provider": "object-storage",

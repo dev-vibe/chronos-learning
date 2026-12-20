@@ -576,23 +576,23 @@ export const homoSapiensOriginsPrompts: UnderstandingPrompt[] = [
     id: 'prompt.humans.best-supported-conclusion', bestOptionId: 'option.humans.connected-populations',
     lessonId: 'lesson.humans.homo-sapiens-origins',
     kind: 'supported-selection',
-    hint: 'Compare where the finds were made and how far apart they are. Which statement could explain all three?',
+    hint: 'Compare the three skulls on the map. Then think about what the DNA tells us about families living far apart.',
     evidenceModuleIds: ['module.humans.africa-evidence-map'],
     question: 'Fossils of early Homo sapiens have been found in Morocco from about 315,000 years ago, in South Africa from about 259,000 years ago, and in Ethiopia from at least 233,000 years ago. They are thousands of kilometres apart, and they do not all share the same mix of features. Which conclusion does this set of finds best support?',
     explanation: 'The finds are spread across Africa, cover more than 150,000 years and mix features in different ways, which fits groups that were sometimes apart and sometimes in contact. One valley cannot explain finds that far apart. Different mixes of features do not make separate species either, because these groups kept exchanging genes. And “oldest known” is not the same as “first”: Jebel Irhoud is only the oldest evidence found so far, and it turned up by accident in a mine. The next dig could be older and somewhere else. This evidence rules out a simple one-place story without swapping in a different single place.',
     required: true,
     options: [
       {
-        id: 'option.humans.connected-populations',
-        label: 'Our species took shape among populations living in many parts of Africa that were sometimes separated and sometimes in contact.', feedback: 'Yes. Finds this far apart, with different mixes of features, fit connected populations across Africa, though they do not point to one exact birthplace.',
-      },
-      {
         id: 'option.humans.one-valley',
-        label: 'Our species began in one valley in eastern Africa and spread out from there.', feedback: 'Look at the three places in the question. Could one valley in eastern Africa explain a fossil in Morocco and one in South Africa as well as one in Ethiopia?',
+        label: 'Our species began in one valley in eastern Africa and spread out from there.', feedback: 'Each skull tells us where someone lived. Can any of them pin down the very first family to one valley?',
       },
       {
         id: 'option.humans.separate-species',
-        label: 'Each region of Africa evolved its own separate human species.', feedback: 'Reread “Connected, not sealed off.” What does the lesson say about contact between populations in Africa?',
+        label: 'Each region of Africa evolved its own separate human species.', feedback: 'Look at the DNA models near the end. What do they say about whether distant groups had children together?',
+      },
+      {
+        id: 'option.humans.connected-populations',
+        label: 'Our species took shape among populations living in many parts of Africa that were sometimes separated and sometimes in contact.', feedback: 'Yes. Finds this far apart, with different mixes of features, fit connected populations across Africa, though they do not point to one exact birthplace.',
       },
       {
         id: 'option.humans.morocco-first',
@@ -604,7 +604,7 @@ export const homoSapiensOriginsPrompts: UnderstandingPrompt[] = [
     id: 'prompt.humans.face-and-braincase',
     lessonId: 'lesson.humans.homo-sapiens-origins',
     kind: 'concise-explanation',
-    hint: 'Compare the face with the back of the skull. For part 2, look back at the end of “Read the skull” and at “Connected, not sealed off.”',
+    hint: 'Start at the face and move to the back of the skull. What looks familiar? Then choose a place on the map where another skull could help you test your idea.',
     evidenceModuleIds: ['module.humans.irhoud-cranium'],
     question: 'The Jebel Irhoud fossils have a face much like ours but a long, low braincase. (1) What does that mix suggest about how our species’ features appeared? (2) What would researchers want to find next to learn more, and where would they look?',
     explanation: 'The face looks much like ours while the braincase is long and low, which suggests these features appeared at different times rather than all at once. For part 2, a strong answer asks for more fossils, from other times or other parts of Africa (for example West and Central Africa, which have barely been studied), to learn where and when the other changes happened. One site cannot settle that on its own.',
@@ -626,7 +626,8 @@ export const homoSapiensOriginsLesson: Lesson = {
     display: 'approximately 315,000–160,000 years ago',
     approximate: true,
   },
-  significance: 'The oldest fossils of our species were found in Morocco, not East Africa. Bones, stone tools, and DNA together point to beginnings spread across the continent.',
+  orientationPlacement: 'after-opening',
+  significance: 'A skull turned up in a Moroccan mine. The first estimate put it at 40,000 years old. Then a few pieces of burnt stone changed everything.',
   learningOutcome: 'You explored how fossils, tools, and DNA inform accounts of our origins, and why surviving evidence leaves important questions open.',
   orientationMapModuleId: 'module.humans.africa-evidence-map',
   heroMediaId: 'media.humans.jebel-irhoud-landscape-reconstruction',
@@ -650,7 +651,7 @@ export const homoSapiensOriginsLesson: Lesson = {
         {
           id: 'module.humans.skull-in-the-wrong-place',
           type: 'prose',
-          body: 'In 1961, miners digging for barite in a limestone hill called Jebel Irhoud, in western Morocco, cut into what had once been a cave and uncovered a human skull. More bones followed. The experts who studied them decided these people were African Neanderthals, about 40,000 years old. Later work pushed the date back to roughly 160,000 years, and still the fossils fit nowhere comfortably.\n\nDecades later, a team from Morocco and Germany returned to dig a part of the site the miners had left undisturbed. Alongside new fossils they found flint tools that had been burned in a fire. Heat wipes a faint signal in flint back to zero, and the signal then builds up again, slowly, for as long as the stone lies buried. Measuring it gave an age of about 315,000 years.\n\nThat number is hard to hold in your head. All of written history — every date you will meet later in this journey — fits inside about the last five thousand years. Jebel Irhoud is more than sixty times further back than that.\n\nThe bones once filed as fairly recent Neanderthals had become the oldest known fossils of Homo sapiens, our own species. And they lay in the far northwest of Africa, more than five thousand kilometres from the eastern valleys where almost everyone had expected the oldest finds to turn up. Before deciding what that means, it helps to be clear about what we are looking for.',
+          body: 'The miners were after a mineral called barite. In 1961, digging into a hill at Jebel Irhoud in western Morocco, they broke into an ancient cave. Out came a human skull, then more bones. The experts who studied them decided these people were African Neanderthals, about 40,000 years old. Later work pushed the date back to roughly 160,000 years, and still the fossils fit nowhere comfortably.\n\nDecades later, a team from Morocco and Germany returned to dig a part of the site the miners had left undisturbed. Alongside new fossils they found flint tools that had been burned in a fire. Heat wipes a faint signal in flint back to zero, and the signal then builds up again, slowly, for as long as the stone lies buried. Measuring it gave an age of about 315,000 years.\n\nThat number is hard to hold in your head. People have been writing for roughly five thousand years. Jebel Irhoud is more than sixty times further back than that.\n\nThe bones once filed as fairly recent Neanderthals had become the oldest known fossils of Homo sapiens, our own species. And they lay in the far northwest of Africa, more than five thousand kilometres from the eastern valleys where almost everyone had expected the oldest finds to turn up. If miners had stopped digging a little sooner, would our species have a different birthplace? Or would we just have a different oldest find?',
           claimIds: [
             'claim.humans.irhoud-first-reading',
             'claim.humans.irhoud-age',
@@ -865,7 +866,7 @@ export const homoSapiensOriginsLesson: Lesson = {
         {
           id: 'module.humans.what-dna-adds',
           type: 'prose',
-          body: 'In 2023, a team of geneticists sequenced the genomes of 44 Nama people from southern Africa and set them beside genomes from groups across the continent. Then they tested which ancient family history best explains the patterns people carry today. They had to work from the living, because no DNA has ever been recovered from an African human fossil this old: heat and damp break it down long before 300,000 years pass.\n\nThe best fit was not one ancestral group splitting cleanly into branches. It was two or more groups, only slightly different from one another, exchanging people and genes back and forth for hundreds of thousands of years.\n\nThat is what a model fits, not something anyone watched happen, and the same researchers show how much the choice of model shapes the answer. Still, a third kind of evidence, after bone and stone, points the same way: many groups, spread out, staying in touch.',
+          body: 'In 2023, a team of geneticists sequenced the genomes of 44 Nama people from southern Africa and set them beside genomes from groups across the continent. Then they tested which ancient family history best explains the patterns people carry today. They had to work from the living, because no DNA has ever been recovered from an African human fossil this old: heat and damp break it down long before 300,000 years pass.\n\nThe best fit was not one ancestral group splitting cleanly into branches. It was two or more groups, only slightly different from one another, exchanging people and genes back and forth for hundreds of thousands of years.\n\nThat is what a model fits, not something anyone watched happen, and the same researchers show how much the choice of model shapes the answer. The skull gives us one place to put a pin. Fossils, tools and DNA together give us a much bigger picture of groups spread across Africa who sometimes met and had children together.',
           claimIds: [
             'claim.humans.adna-limits',
             'claim.humans.dna-weak-structure',
