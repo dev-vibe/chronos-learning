@@ -651,16 +651,16 @@
         "fallback": {
           "path": "/images/optimized/diplomacy/ford.optimized.jpg",
           "width": 1600,
-          "height": 578
+          "height": 593
         },
         "variants": [
           {
-            "objectKey": "diplomacy/media.diplomacy.ford/04c886b5cac59ed1/optimized/ql-v1/480w-webp-lossless-c4c400be5e8a6590.webp",
+            "objectKey": "diplomacy/media.diplomacy.ford/a50f90756a4e2457/optimized/ql-v1/480w-webp-lossless-4a347b3c489c36d8.webp",
             "mimeType": "image/webp",
-            "bytes": 128796,
-            "sha256": "c4c400be5e8a65902697b0d60d2d9daf2cb192bc06eac2a4471aef65fee89f58",
+            "bytes": 139786,
+            "sha256": "4a347b3c489c36d83cf8674ea0c6afc58e0f9f4069bc2bff8840968cec163179",
             "width": 480,
-            "height": 173,
+            "height": 178,
             "compression": {
               "profile": "ql-v1",
               "codec": "webp",
@@ -674,31 +674,12 @@
             }
           },
           {
-            "objectKey": "diplomacy/media.diplomacy.ford/04c886b5cac59ed1/optimized/ql-v1/960w-webp-lossless-3b74fed0862f0449.webp",
-            "mimeType": "image/webp",
-            "bytes": 498526,
-            "sha256": "3b74fed0862f04494e7871d3c957a86abe82e4a1d618e7af7a81843abf343f85",
-            "width": 960,
-            "height": 347,
-            "compression": {
-              "profile": "ql-v1",
-              "codec": "webp",
-              "encoder": "webp-lossless"
-            },
-            "fidelity": {
-              "mode": "pixel-exact",
-              "psnrDb": null,
-              "meanAbsoluteError": 0,
-              "maximumChannelDelta": 0
-            }
-          },
-          {
-            "objectKey": "diplomacy/media.diplomacy.ford/04c886b5cac59ed1/optimized/ql-v1/1600w-source-jpeg-04c886b5cac59ed1.jpg",
+            "objectKey": "diplomacy/media.diplomacy.ford/a50f90756a4e2457/optimized/ql-v1/1600w-source-jpeg-a50f90756a4e2457.jpg",
             "mimeType": "image/jpeg",
-            "bytes": 505598,
-            "sha256": "04c886b5cac59ed1181c807dcecfd61ed577925fd065a6aad695765e017d51fb",
+            "bytes": 466120,
+            "sha256": "a50f90756a4e2457d0f0f53de62709d6c2b67c251c424462c217a8e5207a4b3e",
             "width": 1600,
-            "height": 578,
+            "height": 593,
             "compression": {
               "profile": "ql-v1",
               "codec": "jpeg",

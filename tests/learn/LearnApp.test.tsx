@@ -54,7 +54,7 @@ describe('Learn route and interactions', () => {
     const lessonId = 'lesson.bronze-age.diplomacy-and-rivalry';
     gateway.state = { ...initial(), lessonId };
     render(<LearnApp lessonId={lessonId} gatewayFactory={async () => gateway} />);
-    const hero = await screen.findByRole('img', { name: /Two horses throw up/ });
+    const hero = await screen.findByRole('img', { name: /Two horses kick up dust/ });
     expect(hero.closest('figure')?.textContent).toContain('Historical reconstruction');
     expect(hero.getAttribute('alt')).toContain('a third looks back');
     const battle = document.getElementById('section.diplomacy.kadesh')!;
