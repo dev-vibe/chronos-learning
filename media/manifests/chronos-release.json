@@ -4229,17 +4229,17 @@
         "bucket": "media-public",
         "fallback": {
           "path": "/images/optimized/pyramids/giza-hero-wide.optimized.jpg",
-          "width": 1280,
-          "height": 512
+          "width": 2174,
+          "height": 725
         },
         "variants": [
           {
-            "objectKey": "pyramids/media.pyramids.giza-hero/2138f2a33953185c/optimized/ql-v1/480w-webp-lossless-2f6f80e24d77915a.webp",
+            "objectKey": "pyramids/media.pyramids.giza-hero/c3391de7f17cff25/optimized/ql-v1/480w-webp-lossless-96d7b9de85c2576f.webp",
             "mimeType": "image/webp",
-            "bytes": 134696,
-            "sha256": "2f6f80e24d77915a141f707fc46e48696c6fb0373d1e325ad6bc76632edb864d",
+            "bytes": 108218,
+            "sha256": "96d7b9de85c2576fefa77b144c007b7beae1149e40b7b6f3da0433438590ea29",
             "width": 480,
-            "height": 192,
+            "height": 160,
             "compression": {
               "profile": "ql-v1",
               "codec": "webp",
@@ -4253,12 +4253,31 @@
             }
           },
           {
-            "objectKey": "pyramids/media.pyramids.giza-hero/2138f2a33953185c/optimized/ql-v1/1280w-source-jpeg-2138f2a33953185c.jpg",
+            "objectKey": "pyramids/media.pyramids.giza-hero/c3391de7f17cff25/optimized/ql-v1/960w-webp-lossless-b964019eae95541f.webp",
+            "mimeType": "image/webp",
+            "bytes": 429432,
+            "sha256": "b964019eae95541f79baa630e06d74c68a78d41d64282dd96e0af88f2112d638",
+            "width": 960,
+            "height": 320,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "pyramids/media.pyramids.giza-hero/c3391de7f17cff25/optimized/ql-v1/2174w-source-jpeg-c3391de7f17cff25.jpg",
             "mimeType": "image/jpeg",
-            "bytes": 254305,
-            "sha256": "2138f2a33953185c91033b5bc70b420b22d8949c6d725ff7de0e636da65179f9",
-            "width": 1280,
-            "height": 512,
+            "bytes": 504315,
+            "sha256": "c3391de7f17cff25c20004a40dc6e66a8d2e12102020a651cc4214abfcf092de",
+            "width": 2174,
+            "height": 725,
             "compression": {
               "profile": "ql-v1",
               "codec": "jpeg",
@@ -4275,12 +4294,12 @@
       },
       "source": {
         "bucket": "media-source",
-        "objectKey": "pyramids/media.pyramids.giza-hero/2138f2a33953185c91033b5bc70b420b22d8949c6d725ff7de0e636da65179f9/original.jpg",
+        "objectKey": "pyramids/media.pyramids.giza-hero/c3391de7f17cff25c20004a40dc6e66a8d2e12102020a651cc4214abfcf092de/original.jpg",
         "mimeType": "image/jpeg",
-        "bytes": 254305,
-        "sha256": "2138f2a33953185c91033b5bc70b420b22d8949c6d725ff7de0e636da65179f9",
-        "width": 1280,
-        "height": 512
+        "bytes": 504315,
+        "sha256": "c3391de7f17cff25c20004a40dc6e66a8d2e12102020a651cc4214abfcf092de",
+        "width": 2174,
+        "height": 725
       }
     },
     {

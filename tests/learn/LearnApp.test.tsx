@@ -77,7 +77,7 @@ describe('Learn route and interactions', () => {
     render(<LearnApp lessonId={lessonId} gatewayFactory={async () => gateway} />);
     await screen.findByRole('heading', { name: 'Shang Power, Bronze, and Oracle Bones', level: 1 });
     const hero = screen.getByRole('img', { name: /Two people carry baskets of pots/ });
-    expect(hero.closest('.masthead')?.textContent).toContain('Historical reconstruction');
+    expect(hero.closest('figure')?.querySelector('.depiction-label')?.textContent).toBe('Reconstruction');
     expect(hero.getAttribute('srcset')).toContain(' 480w');
     expect(hero.closest('figure')?.textContent).toContain('The artist imagined');
     expect(document.querySelectorAll('.orientation-map img')).toHaveLength(1);
@@ -147,7 +147,7 @@ describe('Learn route and interactions', () => {
     render(<LearnApp lessonId="lesson.farming.settlements" gatewayFactory={async () => gateway} />);
     expect(await screen.findByRole('heading', { name: 'Farming and Settlements' })).toBeTruthy();
     expect(screen.getByRole('heading', { name: 'Enter from the roof' })).toBeTruthy();
-    expect(screen.getByRole('img', { name: /reconstruction looking across adjoining mudbrick rooftops/i })).toBeTruthy();
+    expect(screen.getByRole('img', { name: /A woman lowers a basket toward a ladder in a roof opening/i })).toBeTruthy();
     expect(screen.getByText('Follow the evidence from roof to pantry')).toBeTruthy();
     const map = within(document.querySelector('.lesson-orientation')!).getByRole('img', { name: /Editorial locator map.*Çatalhöyük/i });
     expect(map.closest('.lesson-orientation')).toBeTruthy();
