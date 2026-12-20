@@ -1,3 +1,4 @@
+import { mediaLocator as sceneLocator } from '../shared/media-locator';
 import type { Claim, Lesson, Source, UnderstandingPrompt } from '../../src/domains/contracts';
 import type { AuthoredContentModule } from '../assemble';
 import { kermaMedia, kermaMediaSources, kermaVisualModules } from './kerma-media';
@@ -114,11 +115,21 @@ export const kermaLesson: Lesson = {
   id: 'lesson.nubia.kerma-and-nile-world', legacyAliases: ['kerma'], status: 'published',
   title: 'Kerma and the Middle Nile', masthead: 'c. 2500–1500 BCE', place: 'Middle Nile · present-day Sudan',
   chronology: { startYear: -2500, endYear: -1500, display: 'c. 2500–1500 BCE', approximate: true },
+  heroMediaId: 'media.early-world.scene-17', heroLabel: 'Historical reconstruction',
+  heroCaption: 'A surviving cup inspired the shape and colors. We don’t know who made it.',
   significance: 'Food, skilled work and organized labor helped sustain Kerma, a kingdom with its own rulers and changing connections with Egypt.',
   learningOutcome: 'You explored how people’s work supported Kerma’s power, and why connections with Egypt did not always mean Egyptian rule.',
   orientationMapModuleId: 'module.kerma.nile-locator',
   sectionIdsRequired: sections.map((section) => section.id), sections,
-  claimIds: kermaClaims.map((claim) => claim.id), sourceIds: kermaSources.map((source) => source.id), mediaIds: kermaMedia.map((media) => media.id), promptIds: kermaPrompts.map((prompt) => prompt.id),
+  claimIds: kermaClaims.map((claim) => claim.id), sourceIds: kermaSources.map((source) => source.id), mediaIds: ['media.early-world.scene-17', ...kermaMedia.map((media) => media.id)], promptIds: kermaPrompts.map((prompt) => prompt.id),
 };
 
-export const kermaContent: AuthoredContentModule = { sources: kermaSources, claims: kermaClaims, media: kermaMedia, lessons: [kermaLesson], prompts: kermaPrompts };
+const openingScene: import('../../src/domains/contracts').MediaAsset = {
+  id: 'media.early-world.scene-17', locator: sceneLocator('media.early-world.scene-17'),
+  alt: 'A potter holds a small vessel up to the light. A pale band runs between its red base and black rim.',
+  depictionMode: 'evidence-based-reconstruction', depictionLabel: 'An imagined workshop · Kerma',
+  sourceIds: ["source.kerma.met-beaker"], rightsLabel: 'Chronos · AI-assisted historical illustration',
+  reviewStatus: 'approved', visualBriefRef: 'docs/research/early-world-revision.md#scene-17',
+};
+
+export const kermaContent: AuthoredContentModule = { sources: kermaSources, claims: kermaClaims, media: [...kermaMedia, openingScene], lessons: [kermaLesson], prompts: kermaPrompts };

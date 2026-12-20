@@ -1,3 +1,4 @@
+import { mediaLocator as sceneLocator } from '../shared/media-locator';
 import type { Claim, KnowledgeCard, Lesson, MediaAsset, Source, UnderstandingPrompt } from '../../src/domains/contracts';
 import type { AuthoredContentModule } from '../assemble';
 import { mediaLocator } from '../shared/media-locator';
@@ -436,9 +437,8 @@ export const migrationsAncientDnaLesson: Lesson = {
     approximate: true,
   },
   significance: 'People moved beyond Africa in more than one wave. When some groups met Neanderthals and Denisovans, those meetings became part of human ancestry.',
-  heroMediaId: 'media.humans.migrations-hero-map',
-  heroLabel: 'Ancient-genome evidence sites',
-  heroCaption: 'These six sites mark where remains survived and produced genome-wide data. They are evidence samples, not a route or a complete map of where people lived.',
+  heroMediaId: 'media.early-world.scene-2', heroLabel: 'Historical reconstruction',
+  heroCaption: 'Explorers found a human jaw among animal bones. The caver and the view inside are imagined.',
   sectionIdsRequired: [
     'section.humans.movement-not-march',
     'section.humans.other-humans-eurasia',
@@ -453,6 +453,18 @@ export const migrationsAncientDnaLesson: Lesson = {
       heading: 'Leaving was not one journey',
       purpose: 'Replace the single-migration story with a branching history',
       modules: [
+        {
+          id: 'module.humans.genome-sites', type: 'historical-map',
+          mediaId: 'media.humans.migrations-hero-map', title: 'Six places where ancient DNA survived',
+          eyebrow: 'Evidence sites', periodLabel: 'About 50,000 to 37,000 years ago', focusPlace: 'Eurasia',
+          body: 'Find Oase. Now look east to Tianyuan. Each dot marks a place where someone’s DNA survived long enough to study.',
+          modernContext: 'From Europe across Siberia to northern China',
+          accessibleSummary: 'Four sites lie in Europe, one in Siberia and one in northern China.',
+          compactLabel: 'Ancient DNA sites', coordinateNote: 'Each point marks a find site.',
+          uncertaintyNote: 'Gaps between dots can mean that DNA did not survive there. The dots do not trace anyone’s journey.',
+          depictionStatus: 'evidence-based-reconstruction',
+          claimIds: ['claim.humans.map-is-sample'], sourceIds: ['source.humans.sumer-2024-admixture'],
+        },
         {
           id: 'module.humans.movement-opening',
           type: 'prose',
@@ -632,7 +644,7 @@ Some groups kept moving east. Reaching Sahul would require another kind of movem
   ],
   claimIds: migrationsAncientDnaClaims.map((claim) => claim.id),
   sourceIds: migrationsAncientDnaSources.map((source) => source.id),
-  mediaIds: [
+  mediaIds: ['media.early-world.scene-2',
     'media.humans.migrations-hero-map',
     'media.humans.adna-clean-room',
     'media.humans.inherited-segments-diagram',
@@ -666,10 +678,18 @@ export const migrationsAncientDnaCards: KnowledgeCard[] = [
   },
 ];
 
+const openingScene: import('../../src/domains/contracts').MediaAsset = {
+  id: 'media.early-world.scene-2', locator: sceneLocator('media.early-world.scene-2'),
+  alt: 'A headlamp catches scattered animal bones on a cave floor as a caver crouches beside them.',
+  depictionMode: 'evidence-based-reconstruction', depictionLabel: 'The Cave with Bones · Romania',
+  sourceIds: ["source.humans.trinkaus-zilhao-2007-oase-discovery","source.humans.fu-2015-oase"], rightsLabel: 'Chronos · AI-assisted historical illustration',
+  reviewStatus: 'approved', visualBriefRef: 'docs/research/early-world-revision.md#scene-2',
+};
+
 export const migrationsAncientDnaContent: AuthoredContentModule = {
   sources: migrationsAncientDnaSources,
   claims: migrationsAncientDnaClaims,
-  media: migrationsAncientDnaMedia,
+  media: [...migrationsAncientDnaMedia, openingScene],
   prompts: migrationsAncientDnaPrompts,
   lessons: [migrationsAncientDnaLesson],
   cards: migrationsAncientDnaCards,

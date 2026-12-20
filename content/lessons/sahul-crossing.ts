@@ -1,3 +1,4 @@
+import { mediaLocator as sceneLocator } from '../shared/media-locator';
 import type { Claim, KnowledgeCard, Lesson, MediaAsset, Source, UnderstandingPrompt } from '../../src/domains/contracts';
 import type { AuthoredContentModule } from '../assemble';
 import { mediaLocator } from '../shared/media-locator';
@@ -368,6 +369,8 @@ export const sahulCrossingLesson: Lesson = {
     display: 'About 65,000–50,000 years ago',
     approximate: true,
   },
+  heroMediaId: 'media.early-world.scene-3', heroLabel: 'Historical reconstruction',
+  heroCaption: 'Deep channels separated the islands. We can only imagine the travellers and the view they had.',
   significance: 'Tens of thousands of years before farming, people crossed the sea to reach Australia and New Guinea. Their journeys reveal skills and cooperation that left few traces behind.',
   sectionIdsRequired: [
     'section.humans.sahul.landmass',
@@ -600,7 +603,7 @@ The first travellers’ boats, routes and names are gone. But in Madjedbebe’s 
   ],
   claimIds: sahulCrossingClaims.map((claim) => claim.id),
   sourceIds: sahulCrossingSources.map((source) => source.id),
-  mediaIds: sahulCrossingMedia.map((media) => media.id),
+  mediaIds: ['media.early-world.scene-3', ...sahulCrossingMedia.map((media) => media.id)],
   promptIds: sahulCrossingPrompts.map((prompt) => prompt.id),
 };
 
@@ -629,11 +632,19 @@ export const sahulCrossingCards: KnowledgeCard[] = [
   },
 ];
 
+const openingScene: import('../../src/domains/contracts').MediaAsset = {
+  id: 'media.early-world.scene-3', locator: sceneLocator('media.early-world.scene-3'),
+  alt: 'Two people on a rocky headland look across a channel toward a distant island and a rainstorm.',
+  depictionMode: 'evidence-based-reconstruction', depictionLabel: 'An island crossing · Ice Age Southeast Asia',
+  sourceIds: ["source.humans.bird-2019-not-accident","source.humans.bird-2018-timor-roti"], rightsLabel: 'Chronos · AI-assisted historical illustration',
+  reviewStatus: 'approved', visualBriefRef: 'docs/research/early-world-revision.md#scene-3',
+};
+
 export const sahulCrossingContent: AuthoredContentModule = {
   sources: sahulCrossingSources,
   claims: sahulCrossingClaims,
   prompts: sahulCrossingPrompts,
   lessons: [sahulCrossingLesson],
-  media: sahulCrossingMedia,
+  media: [...sahulCrossingMedia, openingScene],
   cards: sahulCrossingCards,
 };

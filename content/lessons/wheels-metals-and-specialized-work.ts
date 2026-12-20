@@ -1,3 +1,4 @@
+import { mediaLocator as sceneLocator } from '../shared/media-locator';
 import type { Claim, Lesson, Source, UnderstandingPrompt } from '../../src/domains/contracts';
 import type { AuthoredContentModule } from '../assemble';
 import { wheelsMetalsAxeVisual, wheelsMetalsLocatorVisual, wheelsMetalsMedia, wheelsMetalsMediaSources, wheelsMetalsStandardVisual, wheelsMetalsWheelCard, wheelsMetalsWheelVisual } from './wheels-metals-media';
@@ -213,10 +214,20 @@ export const wheelsMetalsLesson: Lesson = {
   id: lessonId, legacyAliases: ['bronze_age_begins', 'bronze_spreads', 'wheel', 'wheel_legacy'], status: 'published', orientationMapModuleId: 'module.wheels-metals.locator',
   title: 'Wheels, Metals, and Specialized Work', masthead: 'About 5,600 to 4,000 years ago', place: 'Europe and western Asia · from the Alps to southern Iraq',
   chronology: { startYear: -3600, endYear: -2000, display: 'c. 3600–2000 BCE', approximate: true },
+  heroMediaId: 'media.early-world.scene-10', heroLabel: 'Historical reconstruction',
+  heroCaption: 'Ötzi carried an unfinished bow. The weather and the path through the mountains are imagined.',
   significance: 'Copper tools and carts on wheels spread across Europe and western Asia in the same centuries. Each one took miners, smiths, woodworkers and trained animals working together.',
   learningOutcome: 'You followed a copper axe and a wooden wheel and saw how each depended on many people, materials and animals.',
   sectionIdsRequired: sections.map((section) => section.id), sections, terms: wheelsMetalsTerms,
-  claimIds: wheelsMetalsClaims.map((claim) => claim.id), sourceIds: wheelsMetalsSources.map((source) => source.id), mediaIds: wheelsMetalsMedia.map((media) => media.id), promptIds: wheelsMetalsPrompts.map((prompt) => prompt.id),
+  claimIds: wheelsMetalsClaims.map((claim) => claim.id), sourceIds: wheelsMetalsSources.map((source) => source.id), mediaIds: ['media.early-world.scene-10', ...wheelsMetalsMedia.map((media) => media.id)], promptIds: wheelsMetalsPrompts.map((prompt) => prompt.id),
 };
 
-export const wheelsMetalsContent: AuthoredContentModule = { sources: wheelsMetalsSources, claims: wheelsMetalsClaims, media: wheelsMetalsMedia, lessons: [wheelsMetalsLesson], prompts: wheelsMetalsPrompts, cards: [wheelsMetalsWheelCard] };
+const openingScene: import('../../src/domains/contracts').MediaAsset = {
+  id: 'media.early-world.scene-10', locator: sceneLocator('media.early-world.scene-10'),
+  alt: 'A lone figure carrying a long wooden stave crosses a snowy pass between cliffs.',
+  depictionMode: 'evidence-based-reconstruction', depictionLabel: 'A Copper Age traveller · the Alps',
+  sourceIds: ["source.wheels-metals.iceman-equipment","source.wheels-metals.iceman-discovery"], rightsLabel: 'Chronos · AI-assisted historical illustration',
+  reviewStatus: 'approved', visualBriefRef: 'docs/research/early-world-revision.md#scene-10',
+};
+
+export const wheelsMetalsContent: AuthoredContentModule = { sources: wheelsMetalsSources, claims: wheelsMetalsClaims, media: [...wheelsMetalsMedia, openingScene], lessons: [wheelsMetalsLesson], prompts: wheelsMetalsPrompts, cards: [wheelsMetalsWheelCard] };

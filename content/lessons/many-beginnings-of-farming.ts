@@ -1,3 +1,4 @@
+import { mediaLocator as sceneLocator } from '../shared/media-locator';
 import type { Claim, Lesson, MediaAsset, Source, UnderstandingPrompt } from '../../src/domains/contracts';
 import type { AuthoredContentModule } from '../assemble';
 import { mediaLocator } from '../shared/media-locator';
@@ -377,6 +378,8 @@ export const manyBeginningsOfFarmingLesson: Lesson = {
     display: 'c. 10,000-3000 BCE',
     approximate: true,
   },
+  heroMediaId: 'media.early-world.scene-7', heroLabel: 'Historical reconstruction',
+  heroCaption: 'Imagine gathering wheat by hand. How many grains would you lose on the way home?',
   significance: 'Farming began more than once, as communities in different regions gradually changed local plants - and were changed by the work of growing them.',
   sectionIdsRequired: [
     'section.farming.multi.not-once',
@@ -654,14 +657,22 @@ export const manyBeginningsOfFarmingLesson: Lesson = {
     'source.farming.baird-2018-anatolia',
     'source.farming.natural-earth',
   ],
-  mediaIds: ['media.farming.multiple-origins-map', 'media.farming.wild-domesticated-wheat'],
+  mediaIds: ['media.early-world.scene-7', 'media.farming.multiple-origins-map', 'media.farming.wild-domesticated-wheat'],
   promptIds: manyBeginningsOfFarmingPrompts.map((prompt) => prompt.id),
+};
+
+const openingScene: import('../../src/domains/contracts').MediaAsset = {
+  id: 'media.early-world.scene-7', locator: sceneLocator('media.early-world.scene-7'),
+  alt: 'A hand closes around ripe wheat as a few grains fall away.',
+  depictionMode: 'evidence-based-reconstruction', depictionLabel: 'Harvesting wheat · Southwest Asia',
+  sourceIds: ["source.farming.fuller-2014-convergent","source.farming.fuks-marom-2021-wheat"], rightsLabel: 'Chronos · AI-assisted historical illustration',
+  reviewStatus: 'approved', visualBriefRef: 'docs/research/early-world-revision.md#scene-7',
 };
 
 export const manyBeginningsOfFarmingContent: AuthoredContentModule = {
   sources: manyBeginningsOfFarmingSources,
   claims: manyBeginningsOfFarmingClaims,
-  media: manyBeginningsOfFarmingMedia,
+  media: [...manyBeginningsOfFarmingMedia, openingScene],
   prompts: manyBeginningsOfFarmingPrompts,
   lessons: [manyBeginningsOfFarmingLesson],
 };

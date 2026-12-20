@@ -1,3 +1,4 @@
+import { mediaLocator as sceneLocator } from '../shared/media-locator';
 import type { Claim, Lesson, MediaAsset, Source, UnderstandingPrompt } from '../../src/domains/contracts';
 import type { AuthoredContentModule } from '../assemble';
 import { animalsHoofprintsCard, animalsHoofprintsVisual, animalsMedia, animalsMediaSources, animalsRegionsMapVisual, animalsSurvivalChartVisual } from './animals-media';
@@ -380,6 +381,8 @@ export const animalsHerdingLesson: Lesson = {
     display: 'c. 9000–2000 BCE',
     approximate: true,
   },
+  heroMediaId: 'media.early-world.scene-9', heroLabel: 'Historical reconstruction',
+  heroCaption: 'Hoofprints survived in the bricks. The artist imagined one possible culprit.',
   significance: 'People in several regions turned hunted animals into herds by controlling which animals lived and bred, and moving with those herds became a skilled, lasting way of life alongside farming.',
   sectionIdsRequired: [
     'section.animals.ganj-dareh',
@@ -596,14 +599,22 @@ export const animalsHerdingLesson: Lesson = {
   ],
   claimIds: animalsHerdingClaims.map((claim) => claim.id),
   sourceIds: [...animalsHerdingSources, ...animalsMediaSources].map((source) => source.id),
-  mediaIds: animalsMedia.map((media) => media.id),
+  mediaIds: ['media.early-world.scene-9', ...animalsMedia.map((media) => media.id)],
   promptIds: animalsHerdingPrompts.map((prompt) => prompt.id),
+};
+
+const openingScene: import('../../src/domains/contracts').MediaAsset = {
+  id: 'media.early-world.scene-9', locator: sceneLocator('media.early-world.scene-9'),
+  alt: 'A young goat plants a hoof in a wet mud brick. An older goat stands behind it.',
+  depictionMode: 'evidence-based-reconstruction', depictionLabel: 'Ganj Dareh · Zagros Mountains',
+  sourceIds: ["source.animals.daly-2021-ganj-dareh"], rightsLabel: 'Chronos · AI-assisted historical illustration',
+  reviewStatus: 'approved', visualBriefRef: 'docs/research/early-world-revision.md#scene-9',
 };
 
 export const animalsHerdingContent: AuthoredContentModule = {
   sources: [...animalsHerdingSources, ...animalsMediaSources],
   claims: animalsHerdingClaims,
-  media: animalsHerdingMedia,
+  media: [...animalsHerdingMedia, openingScene],
   prompts: animalsHerdingPrompts,
   lessons: [animalsHerdingLesson],
   cards: [animalsHoofprintsCard],

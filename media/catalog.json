@@ -212,6 +212,94 @@
       ]
     },
     {
+      "id": "media.early-world.scene-10",
+      "collection": "early-world",
+      "sourcePath": "public/images/early-world/scene-10.jpg",
+      "fallbackPath": "/images/optimized/early-world/scene-10.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        1280
+      ]
+    },
+    {
+      "id": "media.early-world.scene-17",
+      "collection": "early-world",
+      "sourcePath": "public/images/early-world/scene-17.jpg",
+      "fallbackPath": "/images/optimized/early-world/scene-17.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        1280
+      ]
+    },
+    {
+      "id": "media.early-world.scene-18",
+      "collection": "early-world",
+      "sourcePath": "public/images/early-world/scene-18.jpg",
+      "fallbackPath": "/images/optimized/early-world/scene-18.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        1280
+      ]
+    },
+    {
+      "id": "media.early-world.scene-19",
+      "collection": "early-world",
+      "sourcePath": "public/images/early-world/scene-19.jpg",
+      "fallbackPath": "/images/optimized/early-world/scene-19.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        1280
+      ]
+    },
+    {
+      "id": "media.early-world.scene-2",
+      "collection": "early-world",
+      "sourcePath": "public/images/early-world/scene-2.jpg",
+      "fallbackPath": "/images/optimized/early-world/scene-2.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        1280
+      ]
+    },
+    {
+      "id": "media.early-world.scene-3",
+      "collection": "early-world",
+      "sourcePath": "public/images/early-world/scene-3.jpg",
+      "fallbackPath": "/images/optimized/early-world/scene-3.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        1280
+      ]
+    },
+    {
+      "id": "media.early-world.scene-7",
+      "collection": "early-world",
+      "sourcePath": "public/images/early-world/scene-7.jpg",
+      "fallbackPath": "/images/optimized/early-world/scene-7.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        1280
+      ]
+    },
+    {
+      "id": "media.early-world.scene-9",
+      "collection": "early-world",
+      "sourcePath": "public/images/early-world/scene-9.jpg",
+      "fallbackPath": "/images/optimized/early-world/scene-9.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        1280
+      ]
+    },
+    {
       "id": "media.egypt.narmer-macehead",
       "collection": "egypt",
       "sourcePath": "public/images/evidence/egypt-narmer-macehead-quibell-1900.jpg",

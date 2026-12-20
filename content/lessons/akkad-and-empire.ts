@@ -1,3 +1,4 @@
+import { mediaLocator as sceneLocator } from '../shared/media-locator';
 import type { Claim, Lesson, Source, UnderstandingPrompt } from '../../src/domains/contracts';
 import type { AuthoredContentModule } from '../assemble';
 import { akkadLocatorVisual, akkadMedia, akkadMediaSources, akkadSealExampleVisual, akkadSteleVisual } from './akkad-media';
@@ -183,12 +184,22 @@ export const akkadLesson: Lesson = {
   id: lessonId, legacyAliases: [], status: 'published',
   title: 'Akkad and the Problem of Empire', masthead: 'c. 2350–2150 BCE', place: 'Mesopotamia · present-day Iraq and neighboring regions',
   chronology: { startYear: -2350, endYear: -2150, display: 'c. 2350–2150 BCE', approximate: true },
+  heroMediaId: 'media.early-world.scene-18', heroLabel: 'Historical reconstruction',
+  heroCaption: 'Excavators found ovens and plant remains. The worker and the look of the room are imagined.',
   significance: 'Akkadian rulers claimed far-reaching victories, but keeping power across different cities depended on officials, supplies and local relationships.',
   learningOutcome: 'You explored why winning cities and governing them are different, and how local evidence can test a ruler’s claim.',
   orientationMapModuleId: 'module.akkad.locator',
   sectionIdsRequired: sections.map((section) => section.id), sections,
-  claimIds: akkadClaims.map((claim) => claim.id), sourceIds: akkadSources.map((source) => source.id), mediaIds: akkadMedia.map((media) => media.id), promptIds: akkadPrompts.map((prompt) => prompt.id),
+  claimIds: akkadClaims.map((claim) => claim.id), sourceIds: akkadSources.map((source) => source.id), mediaIds: ['media.early-world.scene-18', ...akkadMedia.map((media) => media.id)], promptIds: akkadPrompts.map((prompt) => prompt.id),
   terms: akkadTerms,
 };
 
-export const akkadContent: AuthoredContentModule = { sources: akkadSources, claims: akkadClaims, media: akkadMedia, lessons: [akkadLesson], prompts: akkadPrompts };
+const openingScene: import('../../src/domains/contracts').MediaAsset = {
+  id: 'media.early-world.scene-18', locator: sceneLocator('media.early-world.scene-18'),
+  alt: 'A worker carries a basket of grain beside a glowing oven. More grain lies scattered underfoot.',
+  depictionMode: 'evidence-based-reconstruction', depictionLabel: 'One of Akkad’s conquered cities · Leilan',
+  sourceIds: ["source.akkad.leilan"], rightsLabel: 'Chronos · AI-assisted historical illustration',
+  reviewStatus: 'approved', visualBriefRef: 'docs/research/early-world-revision.md#scene-18',
+};
+
+export const akkadContent: AuthoredContentModule = { sources: akkadSources, claims: akkadClaims, media: [...akkadMedia, openingScene], lessons: [akkadLesson], prompts: akkadPrompts };

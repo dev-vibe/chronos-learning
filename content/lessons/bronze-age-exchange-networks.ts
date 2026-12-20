@@ -1,3 +1,4 @@
+import { mediaLocator as sceneLocator } from '../shared/media-locator';
 import type { Claim, Lesson, Source, UnderstandingPrompt } from '../../src/domains/contracts';
 import type { AuthoredContentModule } from '../assemble';
 import { exchangeEaNasirVisual, exchangeEnvelopeVisual, exchangeIngotCard, exchangeIngotVisual, exchangeLocatorVisual, exchangeMedia, exchangeMediaSources } from './exchange-networks-media';
@@ -214,12 +215,22 @@ export const exchangeLesson: Lesson = {
   id: lessonId, legacyAliases: [], status: 'published',
   title: 'Bronze Age Exchange Networks', masthead: 'About 4,300 to 3,300 years ago', place: 'The Middle East and eastern Mediterranean · from the Gulf to Turkey and Cyprus',
   chronology: { startYear: -2300, endYear: -1300, display: 'c. 2300–1300 BCE', approximate: true },
+  heroMediaId: 'media.early-world.scene-19', heroLabel: 'Historical reconstruction',
+  heroCaption: 'Letters tell us what the donkeys carried. This stretch of mountain trail is imagined.',
   significance: 'Cities that made bronze needed tin and copper from far away. Merchant families, weavers, sailors and the rulers who taxed and protected the roads moved metal, cloth and letters across seas and mountains.',
   learningOutcome: 'You followed tin by donkey caravan and by ship, and explained who made the long trade work.',
   sectionIdsRequired: sections.map((section) => section.id), sections,
-  claimIds: exchangeClaims.map((claim) => claim.id), sourceIds: exchangeSources.map((source) => source.id), mediaIds: exchangeMedia.map((media) => media.id), promptIds: exchangePrompts.map((prompt) => prompt.id),
+  claimIds: exchangeClaims.map((claim) => claim.id), sourceIds: exchangeSources.map((source) => source.id), mediaIds: ['media.early-world.scene-19', ...exchangeMedia.map((media) => media.id)], promptIds: exchangePrompts.map((prompt) => prompt.id),
   orientationMapModuleId: 'module.exchange.locator',
   terms: exchangeTerms,
 };
 
-export const exchangeContent: AuthoredContentModule = { sources: exchangeSources, claims: exchangeClaims, media: exchangeMedia, lessons: [exchangeLesson], prompts: exchangePrompts, cards: [exchangeIngotCard] };
+const openingScene: import('../../src/domains/contracts').MediaAsset = {
+  id: 'media.early-world.scene-19', locator: sceneLocator('media.early-world.scene-19'),
+  alt: 'A man leads a loaded donkey along a ledge high above a river. More animals follow.',
+  depictionMode: 'evidence-based-reconstruction', depictionLabel: 'A caravan bound for Kanesh',
+  sourceIds: ["source.exchange.michel-2020","source.exchange.veenhof-2013"], rightsLabel: 'Chronos · AI-assisted historical illustration',
+  reviewStatus: 'approved', visualBriefRef: 'docs/research/early-world-revision.md#scene-19',
+};
+
+export const exchangeContent: AuthoredContentModule = { sources: exchangeSources, claims: exchangeClaims, media: [...exchangeMedia, openingScene], lessons: [exchangeLesson], prompts: exchangePrompts, cards: [exchangeIngotCard] };
