@@ -66,7 +66,7 @@ For an approved lesson after a pause, inspect the branch note and actual state. 
 
    Do not open the lesson in a browser yourself, delegate the check, or infer a pass from deployment status. Fix any finding and send the link again.
 6. After the owner's pass, make the final commit: set the queue row to `Complete` and fill the research note's `Final sign-off` (media verified, owner check).
-7. Push the final commit, mark the PR ready if still draft and merge when required checks pass. The lesson is live when main deploys. Do not verify production or open a follow-up PR.
+7. Push the final commit, mark the PR ready if still draft and merge when required checks pass. The lesson is live when main deploys. No routine post-merge check or follow-up PR. If the PR already merged without step 6, use the [early-merge recovery](../lesson-production-queue.md#early-merge).
 
 If a command fails, fix that command rather than inventing a parallel pipeline.
 

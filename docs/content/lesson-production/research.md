@@ -153,7 +153,15 @@ Record actual coverage in one short paragraph: window, terms, repositories and e
 
 ## Stage 3B — Present the research-direction checkpoint
 
-Write the audit into the lesson's research note. Lead both the note and the actual user-facing handoff with a **one-screen decision card**, not an explanatory essay or a link the owner must open. Give a recommended focus, then one line with the question a curious 12-year-old would ask about it and one plain sentence they could tell a friend afterward (provisional; Stage 6A settles them), then roughly three to five numbered provisional teaching beats. Each row uses plain language to say what the beat would teach and, in a few words, what visual might help or why none would. Offer `yes / change / no` for each row and accept a response such as `all yes` or `1 yes; 2 change: ...`. Keep source IDs, caveats, and argumentation in the linked research packet unless one uncertainty would materially change the owner's decision. The owner should be able to respond from the handoff message alone. These beats are editorial possibilities, not approved section headings, selected claims, storyboard rows, or media commitments. Put optional explanation and the detailed packet below the card; do not ask the owner to parse them for routine approval.
+Before asking for direction, try retelling the history without the list of topics. Who faced what problem, what could they do, and what changed for someone else? For a comparison, what does seeing the second case change about the first? Let the evidence decide which question fits. A survey can trace a pattern without a single hero. Keep independent events distinct. Never supply a cause just to join them.
+
+Lead the note and handoff with the same **one-screen decision card**. Give the owner one direction to approve or change.
+
+- Open with the strongest real moment and the question it raises for a 12-year-old. Say in plain words what a learner could tell a friend afterward and why it matters historically. Combine those lines when they say the same thing.
+- Give roughly three to five short, numbered beats. Each adds one discovery, choice, consequence or contrast. Put any useful visual alongside in a few words. Keep a strong extra example in the packet if removing it leaves the explanation intact. Treat legacy aliases as leads, never a coverage quota.
+- Name a consequential trade-off or uncertainty if it could change the decision. Link the packet. Invite one explicit yes or a change by number. Accept ordinary language, including the older `all yes` and per-row replies. Resolve partial replies before proceeding. A request for another pass leaves the decision open.
+
+These are provisional possibilities. Approval covers direction only. Keep research logistics, deferred examples, citations and unrelated housekeeping out of the card. Surface actual blockers separately.
 
 The note itself is the packet. Link the ledger and challenge analysis rather than restating them. Add the provisional synthesis, why the subject matters historically, what competing explanations or missing tests would change, what belongs in a deeper journey, and any specific decision needed. Resolve or explicitly block on any pre-drafting condition.
 

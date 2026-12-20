@@ -8,7 +8,7 @@ For an approved release, go directly to [Stage 18](lesson-production/publication
 
 - **What it is:** a history-learning app. Underneath, a knowledge graph; in use, a guided journey; over time, a personal illustrated atlas. The World History Spine teaches chronological orientation; optional Story Arcs, Idea Trails and Investigations go deeper. A lesson exists once and can appear in several journeys with journey-specific framing; completing it anywhere completes it everywhere.
 - **Who it serves:** learners aged 11–15, mainly homeschooling. Draft for a roughly 12–13-year-old reader; adults should still find it credible. Parents follow progress from their own account, outside the learner shell.
-- **What a lesson must achieve:** the learner forms an accurate, memorable, evidence-aware mental model, can tell someone in their own words what happened and why, has been asked one question about it that still matters to people today and has given their own answer (the big question, Stage 6A), and knows the next action. Shipping a page is not the goal.
+- **What a lesson must achieve:** the learner forms an accurate, memorable, evidence-aware mental model, can tell someone in their own words what happened and why, has used the history to make a judgment or explain a fresh case (Stage 6A), and knows the next action. Shipping a page is not the goal.
 - **Questions:** every question a learner reads sounds like a curious person asking, not an exam or a research paper. If a 12-year-old cannot tell what a question wants after one read, the question is wrong, not the learner.
 - **Tone:** warm, intelligent, calm and spacious, like an editorial history publication or a museum companion. Lessons are told as true stories: real people, places and objects, with stakes and surprises, told straight. Not a game, a terminal or a textbook dump. No mascots, loot, XP, streaks, timers or score spectacle.
 - **Shell:** every lesson renders in the same Learn shell: a journey rail plus one scrolling lesson of five to eight semantic sections, short understanding prompts and an explicit completion action. Reopening always starts at the top.
@@ -42,11 +42,11 @@ Before sending the final response, check: **Can the user open the lesson being d
 
 | Enter when | Read and produce | Exit |
 | --- | --- | --- |
-| New claim | [Research, 0–3B](lesson-production/research.md): bound the story, test evidence and alternatives, prepare the decision card. | **Stop 1:** send card and linked packet; wait for `yes / change / no`. |
+| New claim | [Research, 0–3B](lesson-production/research.md): bound the story, test evidence and alternatives, prepare the decision card. | **Stop 1:** send the card and linked packet. Wait for explicit direction approval or changes. |
 | Direction accepted | [Authoring, 4–13](lesson-production/authoring.md), including [prompts, 12](lesson-production/prompts.md): substantiate claims, refine the same brief and build the storyboard. | Continue directly to the draft. |
 | Storyboard ready | [Prototype and review, 14 → 14A → 14D → 14C → 14B](lesson-production/review.md): real Learn shell, checks, independent readers, author review. | **Stop 2:** preview and decisions. Explicit prototype approval authorizes final media and publication. |
 | Prototype approved | [Implementation and publication, 15–18](lesson-production/publication.md): finish approved media, validate the draft, cut over and verify the release candidate. | **Stop 3:** hosted preview and five checks for Carlin alone. |
-| Hosted check passed | [Finish in the same PR](lesson-production/publication.md#publication-procedure): final sign-off, `Complete`, merge. | Done. No production recheck or closeout PR. Flag fewer than three remaining `Ready` candidates. |
+| Hosted check passed | [Finish in the same PR](lesson-production/publication.md#publication-procedure): final sign-off, `Complete`, merge. | Done. No routine production recheck or closeout PR. [Recover an early merge](lesson-production-queue.md#early-merge) only if needed. Flag fewer than three remaining `Ready` candidates. |
 
 Keep the work draft if a requirement cannot be met. Record concrete blockers and the safe next action; do not repeat completed phases or turn optional material into mandatory paperwork.
 
@@ -63,7 +63,7 @@ Open these only when triggered. They own their details; this runbook decides whe
 
 - **Revision:** any request to revise, redo or improve a published lesson, or one of its prompts or its card, follows the [lesson revision runbook](lesson-voice-revision-runbook.md). Its audit decides whether the telling, each prompt and the card need work, and it does them in one PR with one owner check. A prompt whose question, options, best answer or answer logic changes gets a new ID through the [prompt revision runbook](prompt-revision-runbook.md), which the revision runbook calls.
 - **Material revision:** a change to the durable understanding, central claims or their certainty, a prompt's teaching job, adding or removing a prompt (except the three prompt fixes the revision runbook allows: splitting a two-part prompt, refocusing a prompt that quizzes an evidence limit onto the kid's question, and replacing the written prompt with the big question), dropping a section's teaching job, completion rules, the card's subject or adding or removing a card, the teaching job of an existing image, or journey position. Re-enter the earliest affected stage in the lesson's research note.
-- **Restructure:** narrowing a two-part essential question to one kid's question, or merging, splitting or reordering sections, is a revision when the owner approves a before-and-after outline first (revision runbook, **Restructure**). Without that approval it is a material revision.
+- **Restructure:** use the [revision rules](lesson-voice-revision-runbook.md#when-to-use-it) for changes that preserve every teaching job. Show simple regrouping in the final review. Get outline approval before narrowing the historical question or changing the order of teaching jobs.
 - **Correction** (an error or harm in the published lesson): [Stage 18's correction path](lesson-production/publication.md#corrections-after-release).
 
 ## Non-negotiable product rules

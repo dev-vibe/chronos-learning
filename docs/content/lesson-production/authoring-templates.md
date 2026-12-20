@@ -13,7 +13,7 @@ Recommended focus:
 Kid's question (provisional):
 Tell a friend (one sentence):
 Why this matters historically:
-Reply `all yes` or give numbered `yes / change / no` responses. Use 3–5 rows.
+Approve the direction or flag a change by number. Use 3–5 short rows. Combine the retelling and significance if they repeat.
 
 | # | Provisional teaching beat — one-sentence message | Visual that might help (or none) |
 | --- | --- | --- |
@@ -315,7 +315,8 @@ Specialist escalation if triggered (reason, reader and result):
 
 ### Kid read (Stage 14C)
 
-Reader: <fresh agent/session/model; confirm it saw only `lesson:kid-read` output>
+Reader: <fresh agent/session/model and what it saw before retelling>
+Unaided retelling and first point of confusion: <capture before showing checks, or explain a prompt-only retest>
 Feedback reader and result (if applicable):
 `lesson:check-questions`: <no flags | flags kept, with reasons>
 
