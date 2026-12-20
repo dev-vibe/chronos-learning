@@ -6,9 +6,16 @@ Carlin asked for a continuous pass through this era. Twenty playable entries sit
 
 Start with movement and encounters. Ask what made staying worthwhile, then follow the people needed to keep a city running. End with the limits of a king’s reach. The order lets a reader compare places without treating them as steps on one path. Each callback now names the lesson it draws on.
 
+## Voice revision
+Standard: 2026-11-11
+
+Carlin approved [PR #114](https://github.com/dev-vibe/chronos-learning/pull/114) and requested merge on 2026-12-20 after the Kadesh correction in [PR #112](https://github.com/dev-vibe/chronos-learning/pull/112). The sequence follows a question from the first discoveries in Africa to the treaty after Kadesh. When people depend on one another, who gets to make the rules?
+
+The [individual records](#individual-records) describe each opening, the evidence behind it and the choices about prompts and cards. The [artwork record](#artwork-and-delivery) covers eight new paintings. The gallery also uses the approved Kadesh crossing for its cover and final playable entry. [Hosted validation](https://vercel.com/dev-vibes-projects/chronos-learning/57ktRh7rpjc6DjiULqPvp2P4Zzu3) passed all 351 tests, content and prompt checks, type checking, image delivery and the build.
+
 ## Reading and progress
 
-Independent AI editorial and feedback reviews covered the previous 19 lessons. Two fresh AI readers retold the stories before restating the questions and then seeing choices and hints. They identified all 19 best choices with reasons. These are editorial checks, not a child study or new historical peer review. The last small wording and hint fixes below followed those reads. Owner review is open for each row.
+Independent AI editorial and feedback reviews covered the previous 19 lessons. Two fresh AI readers retold the stories before restating the questions and then seeing choices and hints. They identified all 19 best choices with reasons. These are editorial checks, not a child study or new historical peer review. The last small wording and hint fixes below followed those reads. Carlin approved the sequence on December 20.
 
 Preserve every published prompt and guess ID, stem, answer label, best answer, requirement and response length. Keep each existing card because the learning goals it rewards are unchanged. Vary the position of the correct choice, which previously appeared first in long runs. A wording scan still flags 26 questions across the existing collection. Retain published stems and choices here to preserve response identity. Prioritize a separate replacement review for the long fossil question, the echoed word in Uruk and the multi-site comparison at Giza. Keep verbs like “find” when directing a reader to an actual object. Do not treat a passing identity check as a reading score.
 
