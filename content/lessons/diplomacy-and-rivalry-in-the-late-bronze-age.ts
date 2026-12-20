@@ -1,6 +1,6 @@
 import type { Claim, Lesson, Source, UnderstandingPrompt } from '../../src/domains/contracts';
 import type { AuthoredContentModule } from '../assemble';
-import { diplomacyMedia, diplomacyMediaSources, locator, tyreCard, tyreLetter, wallView } from './diplomacy-media';
+import { diplomacyMedia, diplomacyMediaSources, locator, kingCarving, stagCup, tyreCard, tyreLetter, wallView } from './diplomacy-media';
 
 const lessonId = 'lesson.bronze-age.diplomacy-and-rivalry';
 
@@ -127,6 +127,16 @@ const sources: Source[] = [
 
 const claims: Claim[] = [
   {
+    id: "claim.diplomacy.simbel",
+    statement: "In this carved scene at Abu Simbel, Ramesses draws a bow and appears alone in his chariot.",
+    kind: "observation", certainty: "high", sourceIds: ["source.diplomacy.simbel"], reviewStatus: "reviewed"
+  },
+  {
+    id: "claim.diplomacy.stag",
+    statement: "The Met holds a Hittite silver drinking vessel shaped like a stag from about the 14th–13th centuries BCE. It is a comparison for the gift in EA 41.",
+    kind: "observation", certainty: "high", sourceIds: ["source.diplomacy.stag", "source.diplomacy.moran-1992"], reviewStatus: "reviewed"
+  },
+  {
     id: "claim.diplomacy.scouts",
     statement: "In Egypt’s account two men give a false report of a distant enemy. Two captured scouts place the Hittites behind Kadesh. The attack across the ford hits marching troops as Ramesses confers. His camp is still being pitched.",
     kind: "observation", certainty: "high", sourceIds: ["source.diplomacy.wilson-battle"], reviewStatus: "reviewed"
@@ -138,8 +148,8 @@ const claims: Claim[] = [
   },
   {
     id: "claim.diplomacy.ford-scene",
-    statement: "An imagined view of a team crossing the ford uses the three-man crews of the Egyptian accounts. The men, harness, colors, terrain and light are artistic choices.",
-    kind: "reconstruction", certainty: "moderate", sourceIds: ["source.diplomacy.wilson-battle", "source.diplomacy.chariots"], reviewStatus: "reviewed"
+    statement: "An imagined view of a team crossing the ford uses the three-man crews of the Egyptian accounts. The Abydos carvings inform the shield and backward glance. The combination of poses, faces, harness, colors, terrain and light are artistic choices.",
+    kind: "reconstruction", certainty: "moderate", sourceIds: ["source.diplomacy.wilson-battle", "source.diplomacy.chariots", "source.diplomacy.abydos"], reviewStatus: "reviewed"
   },
   {
     id: "claim.diplomacy.complaint",
@@ -382,6 +392,7 @@ const sections: Lesson['sections'] = [
         sourceIds: [
           "source.diplomacy.wilson-battle",
           "source.diplomacy.chariots",
+          "source.diplomacy.abydos",
           "source.diplomacy.bryce-2006",
           "source.diplomacy.memphis",
           "source.diplomacy.pallavini"
@@ -390,7 +401,14 @@ const sections: Lesson['sections'] = [
       {
         id: "module.diplomacy.withdrawal",
         type: "prose",
-        body: "Ramesses survives. Back home, he has the battle carved on temple walls as a great victory. In a poem about the battle, he keeps saying he fought alone. Then the man riding beside him in the chariot gets a speaking part.\n\n“We are standing alone…”\n\nThe Egyptian army pulled back from Kadesh. The fighting went on for years. One of the commanders who led chariots against Egypt was the Hittite king’s younger brother, [[Hattusili]].\n\nFifteen years later, Ramesses would call Hattusili his brother, too. The two men weren’t related. What could you ask of a brother who once tried to beat you in battle?\n\nTo find out what kings meant by “brother,” let’s read someone else’s mail. A king of Babylon used that word in a letter about a murder, some 70 years before Kadesh.",
+        body: "Ramesses survives. Back home, he has the battle carved on temple walls as a great victory. In a poem about the battle, he keeps saying he fought alone. Then the man riding beside him in the chariot gets a speaking part.\n\n“We are standing alone…”",
+        claimIds: ["claim.diplomacy.result", "claim.diplomacy.chariot-poem"],
+        sourceIds: ["source.diplomacy.wilson-battle", "source.diplomacy.memphis", "source.diplomacy.bryce-2006"]
+      },
+      kingCarving,
+      {
+        id: "module.diplomacy.commander", type: "prose",
+        body: "The Egyptian army pulled back from Kadesh. The fighting went on for years. One of the commanders who led chariots against Egypt was the Hittite king’s younger brother, [[Hattusili]].\n\nFifteen years later, Ramesses would call Hattusili his brother, too. The two men weren’t related. What could you ask of a brother who once tried to beat you in battle?\n\nTo find out what kings meant by “brother,” let’s read someone else’s mail. A king of Babylon used that word in a letter about a murder, some 70 years before Kadesh.",
         claimIds: [
           "claim.diplomacy.result",
           "claim.diplomacy.command",
@@ -520,7 +538,7 @@ const sections: Lesson['sections'] = [
           "source.diplomacy.atlas"
         ]
       },
-      wallView
+      stagCup
     ]
   },
   {
@@ -531,7 +549,14 @@ const sections: Lesson['sections'] = [
       {
         id: "module.diplomacy.agreement",
         type: "prose",
-        body: "Now it’s about 1259 BCE, fifteen years after the attack at Kadesh. Hattusili, the commander who fought Ramesses, has become king of Hatti.\n\nEgypt faces danger from the west. Hatti has enemies to the east. As long as the two kings keep fighting each other, they have fewer soldiers to guard those borders.\n\nThey agree to stop trying to take each other’s land. Each king sends the other a [[treaty]], a written agreement, on a tablet of silver. Egypt’s record describes the seals stamped on the Hittite tablet. One side carried the mark of Hattusili. Turn it over and you’d find the mark of Queen Puduhepa. Years later, she and Ramesses exchanged letters about his marriage to her daughter.\n\nOne promise in this peace treaty could send you to war.",
+        body: "Now it’s about 1259 BCE, fifteen years after the attack at Kadesh. Hattusili, the commander who fought Ramesses, has become king of Hatti.\n\nEgypt faces danger from the west. Hatti has enemies to the east. As long as the two kings keep fighting each other, they have fewer soldiers to guard those borders.\n\nThey agree to stop trying to take each other’s land.",
+        claimIds: ["claim.diplomacy.command", "claim.diplomacy.benefit", "claim.diplomacy.treaty"],
+        sourceIds: ["source.diplomacy.pallavini", "source.diplomacy.bryce-2006", "source.diplomacy.anet-goetze"]
+      },
+      wallView,
+      {
+        id: "module.diplomacy.silver", type: "prose",
+        body: "Each king sends the other a [[treaty]], a written agreement, on a tablet of silver. Egypt’s record describes the seals stamped on the Hittite tablet. One side carried the mark of Hattusili. Turn it over and you’d find the mark of Queen Puduhepa. Years later, she and Ramesses exchanged letters about his marriage to her daughter.\n\nOne promise in this peace treaty could send you to war.",
         claimIds: [
           "claim.diplomacy.command",
           "claim.diplomacy.benefit",
@@ -750,13 +775,13 @@ const terms: Lesson['terms'] = [
 ];
 
 const lesson: Lesson = {
-  id: lessonId, status: 'published', legacyAliases: [],
+  id: lessonId, status: 'draft', legacyAliases: [],
   title: 'Diplomacy and Rivalry in the Late Bronze Age', masthead: 'About 3,300 years ago',
   place: 'Egypt, Canaan, Babylon and Hatti',
   chronology: { startYear: -1550, endYear: -1200, display: 'About 1550–1200 BCE', approximate: true },
   significance: 'Two men told the pharaoh his enemy was too scared to come near him. His soldiers were still pitching camp when the chariots came.',
   heroMediaId: 'media.diplomacy.ford', heroLabel: 'Historical reconstruction',
-  heroCaption: 'Egypt’s account describes the river crossing. The artist imagined the crew and the view from the bank.',
+  heroCaption: 'Egyptian carvings show three men in a chariot. The artist imagined this crew crossing the river.',
   orientationPlacement: 'after-opening',
   learningOutcome: 'You traced how two enemies came to promise each other soldiers and chariots.',
   sections, terms, sectionIdsRequired: sections.map(section => section.id),

@@ -7,6 +7,24 @@ const lessonId = 'lesson.bronze-age.diplomacy-and-rivalry';
 
 export const diplomacyMediaSources: Source[] = [
   {
+    accessedOn: '2026-12-20', reviewStatus: 'reviewed', id: 'source.diplomacy.abydos',
+    title: 'The Battle of Kadesh. The Chariot Frieze at Abydos', publisher: 'Anthony Spalinger · Egypt and the Levant',
+    url: 'https://doi.org/10.1553/AEundL13s163',
+    licenseOrUse: 'Study of the carved chariot crews, shields and poses. Textual reference for the illustration. No plates reproduced.',
+  },
+  {
+    accessedOn: '2026-12-20', reviewStatus: 'reviewed', id: 'source.diplomacy.simbel',
+    title: 'Ramesses II in his chariot at Kadesh', publisher: 'LBM1948 · Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Abu_Simbel_1999_25.jpg',
+    licenseOrUse: 'LBM1948, April 1999. CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/. Image and resized or compressed copies under the same license.',
+  },
+  {
+    accessedOn: '2026-12-20', reviewStatus: 'reviewed', id: 'source.diplomacy.stag',
+    title: 'Vessel terminating in the forepart of a stag', publisher: 'The Metropolitan Museum of Art',
+    url: 'https://www.metmuseum.org/art/collection/search/327399',
+    licenseOrUse: 'Open Access, CC0. Gift of Norbert Schimmel Trust, 1989. 1989.281.10. A comparison from the period. No identification with the gift in EA 41.',
+  },
+  {
     ...reviewed, id: 'source.diplomacy.wilson-battle', title: 'The Texts of the Battle of Kadesh',
     publisher: 'John A. Wilson · University of Chicago Press',
     url: 'https://www.journals.uchicago.edu/doi/10.1086/370157',
@@ -55,10 +73,24 @@ const tabletLabel = 'Surviving clay letter · The Metropolitan Museum of Art, 24
 
 export const diplomacyMedia: MediaAsset[] = [
   {
+    id: 'media.diplomacy.simbel', locator: mediaLocator('media.diplomacy.simbel'),
+    alt: 'A temple carving shows Ramesses with both arms raised to shoot a bow. His horses rear up. He is the only person visible in the chariot.',
+    depictionMode: 'evidence', depictionLabel: 'Great Temple at Abu Simbel, Egypt',
+    sourceIds: ['source.diplomacy.simbel'], rightsLabel: 'LBM1948 · CC BY-SA 4.0 · resized and compressed',
+    reviewStatus: 'approved', visualBriefRef: lifecycle,
+  },
+  {
+    id: 'media.diplomacy.stag', locator: mediaLocator('media.diplomacy.stag'),
+    alt: 'A silver stag rests on folded legs. Its body ends in a wide opening facing sideways to the right.',
+    depictionMode: 'evidence', depictionLabel: 'Hittite silver vessel · Central Anatolia',
+    sourceIds: ['source.diplomacy.stag'], rightsLabel: 'The Metropolitan Museum of Art · Open Access, CC0',
+    reviewStatus: 'approved', visualBriefRef: lifecycle,
+  },
+  {
     id: 'media.diplomacy.ford', locator: mediaLocator('media.diplomacy.ford'),
-    alt: 'Two horses throw up a sheet of water. Three men brace themselves in the chariot behind them, one holding a shield and another a spear.',
+    alt: 'Two horses throw up a sheet of water. An older driver grips the reins, a second man peers over a shield and a third looks back across the river.',
     depictionMode: 'evidence-based-reconstruction', depictionLabel: 'Hittite chariots at Kadesh · about 1274 BCE',
-    sourceIds: ['source.diplomacy.wilson-battle', 'source.diplomacy.chariots'],
+    sourceIds: ['source.diplomacy.wilson-battle', 'source.diplomacy.chariots', 'source.diplomacy.abydos'],
     rightsLabel: 'Chronos · original AI-assisted historical illustration',
     reviewStatus: 'approved', visualBriefRef: lifecycle,
   },
@@ -97,6 +129,24 @@ export const locator: LessonModule = {
   uncertaintyNote: 'The letter names Canaan. We don’t know the merchants’ exact route.',
   depictionStatus: 'illustrative-reconstruction', claimIds: ['claim.diplomacy.places', 'claim.diplomacy.complaint', 'claim.diplomacy.clay'],
   sourceIds: [...places, 'source.diplomacy.moran-1992'],
+};
+
+export const kingCarving: LessonModule = {
+  id: 'module.diplomacy.simbel', type: 'evidence', mediaId: 'media.diplomacy.simbel', layout: 'stacked',
+  title: 'Where’s the other man?', artifactLabel: 'Ramesses at Kadesh · carved at Abu Simbel',
+  body: 'Find the wheel. Now follow the king’s arms. One hand holds the bow. The other pulls the string. Who’s driving?',
+  scaleNote: 'The poem gives the king a companion. In this carving, Ramesses gets the chariot all to himself. How would you want people to remember the battle if you were him?',
+  claimIds: ['claim.diplomacy.simbel', 'claim.diplomacy.chariot-poem'],
+  sourceIds: ['source.diplomacy.simbel', 'source.diplomacy.wilson-battle'],
+};
+
+export const stagCup: LessonModule = {
+  id: 'module.diplomacy.stag', type: 'evidence', mediaId: 'media.diplomacy.stag', layout: 'side-by-side',
+  title: 'Which way up does this cup go?', artifactLabel: 'Silver with gold inlay · 14th–13th century BCE',
+  body: 'The stag is sitting comfortably on its folded legs. Now imagine pouring water into the cup. What would happen if you set it down like this?',
+  scaleNote: 'The opening is on the right. Picture turning the antlers downward until the little figures around the rim stand upright. This Hittite cup is from the same period. We can’t tell what the king’s own gift looked like in detail.',
+  claimIds: ['claim.diplomacy.gifts', 'claim.diplomacy.stag'],
+  sourceIds: ['source.diplomacy.stag', 'source.diplomacy.moran-1992'],
 };
 
 export const tyreLetter: LessonModule = {

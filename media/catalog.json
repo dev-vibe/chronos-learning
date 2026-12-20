@@ -164,6 +164,30 @@
       ]
     },
     {
+      "id": "media.diplomacy.simbel",
+      "collection": "diplomacy",
+      "sourcePath": "public/images/diplomacy/simbel.jpg",
+      "fallbackPath": "/images/optimized/diplomacy/simbel.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.diplomacy.stag",
+      "collection": "diplomacy",
+      "sourcePath": "public/images/diplomacy/stag.jpg",
+      "fallbackPath": "/images/optimized/diplomacy/stag.optimized.webp",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
       "id": "media.diplomacy.tyre",
       "collection": "diplomacy",
       "sourcePath": "public/images/diplomacy/tyre.jpg",

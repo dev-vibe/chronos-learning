@@ -759,16 +759,16 @@
         "fallback": {
           "path": "/images/optimized/diplomacy/ford.optimized.jpg",
           "width": 1600,
-          "height": 640
+          "height": 578
         },
         "variants": [
           {
-            "objectKey": "diplomacy/media.diplomacy.ford/d04c9201e76a71d7/optimized/ql-v1/480w-webp-lossless-91a6a7ea2e227545.webp",
+            "objectKey": "diplomacy/media.diplomacy.ford/04c886b5cac59ed1/optimized/ql-v1/480w-webp-lossless-c4c400be5e8a6590.webp",
             "mimeType": "image/webp",
-            "bytes": 154376,
-            "sha256": "91a6a7ea2e2275450fc3516395dab3d90db7b323d6d43489d8ac088bfd982a17",
+            "bytes": 128796,
+            "sha256": "c4c400be5e8a65902697b0d60d2d9daf2cb192bc06eac2a4471aef65fee89f58",
             "width": 480,
-            "height": 192,
+            "height": 173,
             "compression": {
               "profile": "ql-v1",
               "codec": "webp",
@@ -782,12 +782,12 @@
             }
           },
           {
-            "objectKey": "diplomacy/media.diplomacy.ford/d04c9201e76a71d7/optimized/ql-v1/960w-webp-lossless-ef12a9f213bc6767.webp",
+            "objectKey": "diplomacy/media.diplomacy.ford/04c886b5cac59ed1/optimized/ql-v1/960w-webp-lossless-3b74fed0862f0449.webp",
             "mimeType": "image/webp",
-            "bytes": 594754,
-            "sha256": "ef12a9f213bc676732d2337cdc4392e38493f04df3ab7824a8afee6ff9210c0f",
+            "bytes": 498526,
+            "sha256": "3b74fed0862f04494e7871d3c957a86abe82e4a1d618e7af7a81843abf343f85",
             "width": 960,
-            "height": 384,
+            "height": 347,
             "compression": {
               "profile": "ql-v1",
               "codec": "webp",
@@ -801,12 +801,12 @@
             }
           },
           {
-            "objectKey": "diplomacy/media.diplomacy.ford/d04c9201e76a71d7/optimized/ql-v1/1600w-source-jpeg-d04c9201e76a71d7.jpg",
+            "objectKey": "diplomacy/media.diplomacy.ford/04c886b5cac59ed1/optimized/ql-v1/1600w-source-jpeg-04c886b5cac59ed1.jpg",
             "mimeType": "image/jpeg",
-            "bytes": 648103,
-            "sha256": "d04c9201e76a71d7df5a36c190f83bee1d6a06588f11003f6bb787ecdb72602f",
+            "bytes": 505598,
+            "sha256": "04c886b5cac59ed1181c807dcecfd61ed577925fd065a6aad695765e017d51fb",
             "width": 1600,
-            "height": 640,
+            "height": 578,
             "compression": {
               "profile": "ql-v1",
               "codec": "jpeg",
@@ -823,12 +823,12 @@
       },
       "source": {
         "bucket": "media-source",
-        "objectKey": "diplomacy/media.diplomacy.ford/d04c9201e76a71d7df5a36c190f83bee1d6a06588f11003f6bb787ecdb72602f/original.jpg",
+        "objectKey": "diplomacy/media.diplomacy.ford/04c886b5cac59ed1181c807dcecfd61ed577925fd065a6aad695765e017d51fb/original.jpg",
         "mimeType": "image/jpeg",
-        "bytes": 648103,
-        "sha256": "d04c9201e76a71d7df5a36c190f83bee1d6a06588f11003f6bb787ecdb72602f",
+        "bytes": 505598,
+        "sha256": "04c886b5cac59ed1181c807dcecfd61ed577925fd065a6aad695765e017d51fb",
         "width": 1600,
-        "height": 640
+        "height": 578
       }
     },
     {
@@ -909,6 +909,150 @@
         "sha256": "bc392d8a58d78870aafba52b4a642e043e3effa64308d80226503c3df7dd422c",
         "width": 1600,
         "height": 1188
+      }
+    },
+    {
+      "id": "media.diplomacy.simbel",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/diplomacy/simbel.optimized.jpg",
+          "width": 960,
+          "height": 645
+        },
+        "variants": [
+          {
+            "objectKey": "diplomacy/media.diplomacy.simbel/5a7a916b8acc1666/optimized/ql-v1/480w-webp-lossless-5d08a8210905def8.webp",
+            "mimeType": "image/webp",
+            "bytes": 293594,
+            "sha256": "5d08a8210905def84713b4a8c3be427dca45630f9c4a1c1d6be394d4a9434a81",
+            "width": 480,
+            "height": 323,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "diplomacy/media.diplomacy.simbel/5a7a916b8acc1666/optimized/ql-v1/960w-source-jpeg-5a7a916b8acc1666.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 470797,
+            "sha256": "5a7a916b8acc16665c3e04a05bf02854ce47f142c9e58b7f6b4979476dc12811",
+            "width": 960,
+            "height": 645,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "diplomacy/media.diplomacy.simbel/5a7a916b8acc16665c3e04a05bf02854ce47f142c9e58b7f6b4979476dc12811/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 470797,
+        "sha256": "5a7a916b8acc16665c3e04a05bf02854ce47f142c9e58b7f6b4979476dc12811",
+        "width": 960,
+        "height": 645
+      }
+    },
+    {
+      "id": "media.diplomacy.stag",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/diplomacy/stag.optimized.webp",
+          "width": 1200,
+          "height": 960
+        },
+        "variants": [
+          {
+            "objectKey": "diplomacy/media.diplomacy.stag/ca51ab93822f9d89/optimized/ql-v1/480w-webp-q92-0c1bc9fe088c6317.webp",
+            "mimeType": "image/webp",
+            "bytes": 20242,
+            "sha256": "0c1bc9fe088c6317e417debd3372f0fddf1b3d5983fdd75a523e1a432423f31c",
+            "width": 480,
+            "height": 384,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossy",
+              "quality": 92
+            },
+            "fidelity": {
+              "mode": "measured-quasi-lossless",
+              "psnrDb": 45.74,
+              "meanAbsoluteError": 0.61,
+              "maximumChannelDelta": 14
+            }
+          },
+          {
+            "objectKey": "diplomacy/media.diplomacy.stag/ca51ab93822f9d89/optimized/ql-v1/960w-webp-q92-72f8f313f1987e38.webp",
+            "mimeType": "image/webp",
+            "bytes": 75696,
+            "sha256": "72f8f313f1987e387647e7fe94ee8ec1b681383bcc5ead40e50719d8bc28c834",
+            "width": 960,
+            "height": 768,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossy",
+              "quality": 92
+            },
+            "fidelity": {
+              "mode": "measured-quasi-lossless",
+              "psnrDb": 46.21,
+              "meanAbsoluteError": 0.557,
+              "maximumChannelDelta": 16
+            }
+          },
+          {
+            "objectKey": "diplomacy/media.diplomacy.stag/ca51ab93822f9d89/optimized/ql-v1/1200w-webp-q92-ac54f7f1a3a9e851.webp",
+            "mimeType": "image/webp",
+            "bytes": 118212,
+            "sha256": "ac54f7f1a3a9e851ed505ea90ad1fc5a5670d01e3ffac4c0512f116a717fff8c",
+            "width": 1200,
+            "height": 960,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossy",
+              "quality": 92
+            },
+            "fidelity": {
+              "mode": "measured-quasi-lossless",
+              "psnrDb": 46.97,
+              "meanAbsoluteError": 0.481,
+              "maximumChannelDelta": 12
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "diplomacy/media.diplomacy.stag/ca51ab93822f9d891aa78dc59fb372a73734f0a1c5c85a7932d8e39e394d3160/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 131378,
+        "sha256": "ca51ab93822f9d891aa78dc59fb372a73734f0a1c5c85a7932d8e39e394d3160",
+        "width": 1200,
+        "height": 960
       }
     },
     {
