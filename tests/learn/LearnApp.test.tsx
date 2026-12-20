@@ -48,6 +48,26 @@ describe('Learn route and interactions', () => {
   it('renders the decoded-asset contract and typed editorial modules', async () => { const gateway = new TestGateway(); render(<LearnApp lessonId="lesson.uruk.first-city" gatewayFactory={async () => gateway} />); expect(await screen.findByRole('heading', { name: 'Uruk: Life in an Early City' })).toBeTruthy(); const hero = document.querySelector('.hero-media') as HTMLImageElement; expect(hero).toBeTruthy(); expect(hero.getAttribute('src')).toBe('/images/optimized/uruk/reconstruction.optimized.webp'); expect(hero.getAttribute('width')).toBe('1600'); expect(hero.getAttribute('height')).toBe('800'); expect(hero.classList.contains('responsive-media')).toBe(true); expect(hero.hasAttribute('data-loaded')).toBe(false); fireEvent.load(hero); expect(hero.getAttribute('data-loaded')).toBe('true'); expect(document.querySelector('.hero-image')?.hasAttribute('style')).toBe(false); expect(document.querySelector('.hero-probe')).toBeNull(); expect(screen.queryByText('At a glance')).toBeNull();expect(document.querySelector('.evidence-comparison')).toBeNull(); expect(Array.from(document.querySelectorAll('.evidence-type')).map((node) => node.textContent?.replace(/\s+/g, ' ').trim())).toEqual(['Photo of the real thing', 'Photo of the real thing']); const evidenceImages = Array.from(document.querySelectorAll('.evidence-visuals > .evidence-image > img')); expect(evidenceImages).toHaveLength(2); expect(evidenceImages.every((image) => image.getAttribute('loading') === 'eager')).toBe(true); expect(within(document.querySelector('.evidence-module')!).getByText(/records and ideas could travel beyond one person/i)).toBeTruthy(); expect(screen.queryByRole('heading', { name: 'Connections' })).toBeNull(); expect(screen.getByRole('heading', { name: 'World Check' })).toBeTruthy(); });
   it('shows a map hero once, in Time and place, when the lesson has no locator map of its own', async () => { const gateway = new TestGateway(); gateway.state = { ...initial(), lessonId: 'lesson.humans.migrations-and-interbreeding' }; render(<LearnApp lessonId="lesson.humans.migrations-and-interbreeding" gatewayFactory={async () => gateway} />); await screen.findByRole('heading', { name: 'Migrations, Encounters, and Ancient DNA', level: 1 }); expect(document.querySelector('.masthead .hero')).toBeNull(); expect(document.querySelectorAll('.orientation-map img')).toHaveLength(1); });
   it('uses one visible responsive hero in object-storage mode without a separate largest-derivative request surface', async () => { vi.stubEnv('VITE_MEDIA_PROVIDER', 'object-storage'); vi.stubEnv('VITE_MEDIA_BASE_URL', 'https://media.example.test/public'); const gateway = new TestGateway(); render(<LearnApp lessonId="lesson.uruk.first-city" gatewayFactory={async () => gateway} />); await screen.findByRole('heading', { name: 'Uruk: Life in an Early City' }); const hero = document.querySelector('.hero-media') as HTMLImageElement; expect(hero).toBeTruthy(); expect(hero.getAttribute('srcset')).toContain(' 480w'); expect(hero.getAttribute('srcset')).toContain(' 960w'); expect(hero.getAttribute('srcset')).toContain(' 1600w'); expect(hero.getAttribute('sizes')).toBe('(max-width: 800px) 100vw, 60vw'); expect(document.querySelectorAll('.hero-image img')).toHaveLength(1); expect(document.querySelector('.hero-image')?.hasAttribute('style')).toBe(false); expect(document.querySelector('.hero-probe')).toBeNull(); });
+  it('opens Diplomacy with the chariot scene, then shows the locator once before the letters', async () => {
+    const gateway = new TestGateway();
+    setUnlockPreviewLessonsForTests(true);
+    const lessonId = 'lesson.bronze-age.diplomacy-and-rivalry';
+    gateway.state = { ...initial(), lessonId };
+    render(<LearnApp lessonId={lessonId} gatewayFactory={async () => gateway} />);
+    const hero = await screen.findByRole('img', { name: /Two horses splash through the river/ });
+    expect(hero.closest('figure')?.textContent).toContain('Historical reconstruction');
+    expect(hero.getAttribute('alt')).toContain('one man holds a round shield and another looks back');
+    expect(hero.getAttribute('data-media-id')).toBe('media.diplomacy.ford');
+    const battle = document.getElementById('section.diplomacy.kadesh')!;
+    expect(within(battle).getByRole('img', { name: /A temple carving shows Ramesses/ })).toBeTruthy();
+    expect(screen.getByRole('img', { name: /A silver stag rests/ })).toBeTruthy();
+    const maps = document.querySelectorAll('.orientation-map img');
+    expect(maps).toHaveLength(1);
+    const letters = document.getElementById('section.diplomacy.road')!;
+    for (const [first, second] of [[hero, battle], [battle, maps[0]], [maps[0], letters]]) {
+      expect(first.compareDocumentPosition(second) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    }
+  });
   it('opens Shang with a labeled reconstruction, a separate locator and the surviving owl', async () => {
     const gateway = new TestGateway();
     setUnlockPreviewLessonsForTests(true);

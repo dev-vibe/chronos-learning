@@ -109,13 +109,16 @@ const writeModule = (module: LessonModule) => {
 
 line(`# ${lesson.title}`);
 line(`${lesson.masthead} · ${lesson.place} · ${lesson.chronology.display}`);
+line(lesson.significance);
 if (lesson.heroCaption) line(lesson.heroCaption);
 const featured = featuredTermGroups(lesson.terms);
-if (featured.length) {
+const writeFeatured = () => {
+  if (!featured.length) return;
   line();
-  line('## People, places and words (panel at the top)');
+  line('## People, places and words');
   for (const group of featured) line(`${group.label}: ${group.terms.map((term) => `${term.label} (${term.gloss})`).join('; ')}`);
-}
+};
+if (lesson.orientationPlacement !== 'after-opening') writeFeatured();
 for (const section of lesson.sections) {
   // Keep opening guesses and their payoffs, but withhold all assessment cues.
   const modules = storyOnly ? section.modules.filter((module) => module.type !== 'prompt') : section.modules;
@@ -124,6 +127,7 @@ for (const section of lesson.sections) {
   line(`## ${section.heading}`);
   modules.forEach(writeModule);
   writePayoff(section.id);
+  if (lesson.orientationPlacement === 'after-opening' && section === lesson.sections[0]) writeFeatured();
 }
 writeChoicesAndHints();
 if (!storyOnly && lesson.terms?.length) {

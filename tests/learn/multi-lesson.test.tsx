@@ -120,6 +120,7 @@ describe('multi-lesson Learn runtime', () => {
       'lesson.steppe.chariots-and-mobility',
       'lesson.mesopotamia.law-and-kingship',
       'lesson.china.shang-bronze-and-writing',
+      'lesson.bronze-age.diplomacy-and-rivalry',
     ]);
   });
 

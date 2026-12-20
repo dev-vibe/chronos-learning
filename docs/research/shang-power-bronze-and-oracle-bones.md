@@ -513,7 +513,7 @@ Local draft check, 2026-12-14: all four images decoded without cropping or horiz
 
 - Editorial: Carlin approved the prototype on 2026-12-12.
 - Media: 2026-12-14, local draft reviewed and manifests verified. Of nine candidates, six public derivatives were retained (the others were larger in bytes than higher-resolution versions). All four sources and six derivatives were uploaded and downloaded again for SHA-256 verification against the release manifest. All matched.
-- Owner check: pending on the hosted release preview with the card and parent-review flow enabled.
+- Owner check (owner touchpoint 3): Carlin confirmed on 2026-12-18, in the Cowork chat that started the next lesson, that the hosted Shang check passed (“Shang passed, mark Complete”). No individual check results were reported. PR 105 had merged on 2026-12-15 with this line still pending, so the pass and the queue row were recorded afterwards in the Diplomacy and Rivalry lesson PR.
 
 ## Voice revision
 Standard: 2026-11-11

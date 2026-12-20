@@ -752,6 +752,434 @@
       }
     },
     {
+      "id": "media.diplomacy.ford",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/diplomacy/ford.optimized.jpg",
+          "width": 1600,
+          "height": 640
+        },
+        "variants": [
+          {
+            "objectKey": "diplomacy/media.diplomacy.ford/de8463fafa71c7fd/optimized/ql-v1/480w-webp-lossless-396143caa7d37fcb.webp",
+            "mimeType": "image/webp",
+            "bytes": 157694,
+            "sha256": "396143caa7d37fcb76dc049857c4d54ca2abec82aa79cc9d5c6a69ae2ce6b238",
+            "width": 480,
+            "height": 192,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "diplomacy/media.diplomacy.ford/de8463fafa71c7fd/optimized/ql-v1/1600w-source-jpeg-de8463fafa71c7fd.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 496396,
+            "sha256": "de8463fafa71c7fdc2a7123ebcfa7389950f4de3702db41915db1c68e2da2926",
+            "width": 1600,
+            "height": 640,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "diplomacy/media.diplomacy.ford/de8463fafa71c7fdc2a7123ebcfa7389950f4de3702db41915db1c68e2da2926/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 496396,
+        "sha256": "de8463fafa71c7fdc2a7123ebcfa7389950f4de3702db41915db1c68e2da2926",
+        "width": 1600,
+        "height": 640
+      }
+    },
+    {
+      "id": "media.diplomacy.locator",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/diplomacy/locator.optimized.jpg",
+          "width": 1600,
+          "height": 1188
+        },
+        "variants": [
+          {
+            "objectKey": "diplomacy/media.diplomacy.locator/bc392d8a58d78870/optimized/ql-v1/480w-webp-lossless-b10afca513854a67.webp",
+            "mimeType": "image/webp",
+            "bytes": 160810,
+            "sha256": "b10afca513854a672b6615c38c490f599a7a51360ee22e9a6cb240edd1c022fb",
+            "width": 480,
+            "height": 356,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "diplomacy/media.diplomacy.locator/bc392d8a58d78870/optimized/ql-v1/960w-webp-lossless-467a169e5fd83dfa.webp",
+            "mimeType": "image/webp",
+            "bytes": 549916,
+            "sha256": "467a169e5fd83dfa790792e32d22f7247967d6ed79a47d9a1c595af32f7c131a",
+            "width": 960,
+            "height": 713,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "diplomacy/media.diplomacy.locator/bc392d8a58d78870/optimized/ql-v1/1600w-source-jpeg-bc392d8a58d78870.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 602565,
+            "sha256": "bc392d8a58d78870aafba52b4a642e043e3effa64308d80226503c3df7dd422c",
+            "width": 1600,
+            "height": 1188,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "diplomacy/media.diplomacy.locator/bc392d8a58d78870aafba52b4a642e043e3effa64308d80226503c3df7dd422c/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 602565,
+        "sha256": "bc392d8a58d78870aafba52b4a642e043e3effa64308d80226503c3df7dd422c",
+        "width": 1600,
+        "height": 1188
+      }
+    },
+    {
+      "id": "media.diplomacy.simbel",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/diplomacy/simbel.optimized.jpg",
+          "width": 960,
+          "height": 645
+        },
+        "variants": [
+          {
+            "objectKey": "diplomacy/media.diplomacy.simbel/5a7a916b8acc1666/optimized/ql-v1/480w-webp-lossless-5d08a8210905def8.webp",
+            "mimeType": "image/webp",
+            "bytes": 293594,
+            "sha256": "5d08a8210905def84713b4a8c3be427dca45630f9c4a1c1d6be394d4a9434a81",
+            "width": 480,
+            "height": 323,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "diplomacy/media.diplomacy.simbel/5a7a916b8acc1666/optimized/ql-v1/960w-source-jpeg-5a7a916b8acc1666.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 470797,
+            "sha256": "5a7a916b8acc16665c3e04a05bf02854ce47f142c9e58b7f6b4979476dc12811",
+            "width": 960,
+            "height": 645,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "diplomacy/media.diplomacy.simbel/5a7a916b8acc16665c3e04a05bf02854ce47f142c9e58b7f6b4979476dc12811/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 470797,
+        "sha256": "5a7a916b8acc16665c3e04a05bf02854ce47f142c9e58b7f6b4979476dc12811",
+        "width": 960,
+        "height": 645
+      }
+    },
+    {
+      "id": "media.diplomacy.stag",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/diplomacy/stag.optimized.webp",
+          "width": 1200,
+          "height": 960
+        },
+        "variants": [
+          {
+            "objectKey": "diplomacy/media.diplomacy.stag/ca51ab93822f9d89/optimized/ql-v1/480w-webp-q92-0c1bc9fe088c6317.webp",
+            "mimeType": "image/webp",
+            "bytes": 20242,
+            "sha256": "0c1bc9fe088c6317e417debd3372f0fddf1b3d5983fdd75a523e1a432423f31c",
+            "width": 480,
+            "height": 384,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossy",
+              "quality": 92
+            },
+            "fidelity": {
+              "mode": "measured-quasi-lossless",
+              "psnrDb": 45.74,
+              "meanAbsoluteError": 0.61,
+              "maximumChannelDelta": 14
+            }
+          },
+          {
+            "objectKey": "diplomacy/media.diplomacy.stag/ca51ab93822f9d89/optimized/ql-v1/960w-webp-q92-72f8f313f1987e38.webp",
+            "mimeType": "image/webp",
+            "bytes": 75696,
+            "sha256": "72f8f313f1987e387647e7fe94ee8ec1b681383bcc5ead40e50719d8bc28c834",
+            "width": 960,
+            "height": 768,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossy",
+              "quality": 92
+            },
+            "fidelity": {
+              "mode": "measured-quasi-lossless",
+              "psnrDb": 46.21,
+              "meanAbsoluteError": 0.557,
+              "maximumChannelDelta": 16
+            }
+          },
+          {
+            "objectKey": "diplomacy/media.diplomacy.stag/ca51ab93822f9d89/optimized/ql-v1/1200w-webp-q92-ac54f7f1a3a9e851.webp",
+            "mimeType": "image/webp",
+            "bytes": 118212,
+            "sha256": "ac54f7f1a3a9e851ed505ea90ad1fc5a5670d01e3ffac4c0512f116a717fff8c",
+            "width": 1200,
+            "height": 960,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossy",
+              "quality": 92
+            },
+            "fidelity": {
+              "mode": "measured-quasi-lossless",
+              "psnrDb": 46.97,
+              "meanAbsoluteError": 0.481,
+              "maximumChannelDelta": 12
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "diplomacy/media.diplomacy.stag/ca51ab93822f9d891aa78dc59fb372a73734f0a1c5c85a7932d8e39e394d3160/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 131378,
+        "sha256": "ca51ab93822f9d891aa78dc59fb372a73734f0a1c5c85a7932d8e39e394d3160",
+        "width": 1200,
+        "height": 960
+      }
+    },
+    {
+      "id": "media.diplomacy.tyre",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/diplomacy/tyre.optimized.jpg",
+          "width": 900,
+          "height": 1200
+        },
+        "variants": [
+          {
+            "objectKey": "diplomacy/media.diplomacy.tyre/53e114f500ef7d35/optimized/ql-v1/480w-webp-lossless-22067712d6dae993.webp",
+            "mimeType": "image/webp",
+            "bytes": 153716,
+            "sha256": "22067712d6dae993fdd2dd270bc527bb3cf4192fe2b481d7e3ac802e9387d4b1",
+            "width": 480,
+            "height": 640,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "diplomacy/media.diplomacy.tyre/53e114f500ef7d35/optimized/ql-v1/900w-source-jpeg-53e114f500ef7d35.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 157694,
+            "sha256": "53e114f500ef7d351a0f8fd563a89b259a2ac695251d8c0e273a02bba5b393ff",
+            "width": 900,
+            "height": 1200,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "diplomacy/media.diplomacy.tyre/53e114f500ef7d351a0f8fd563a89b259a2ac695251d8c0e273a02bba5b393ff/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 157694,
+        "sha256": "53e114f500ef7d351a0f8fd563a89b259a2ac695251d8c0e273a02bba5b393ff",
+        "width": 900,
+        "height": 1200
+      }
+    },
+    {
+      "id": "media.diplomacy.wall",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/diplomacy/wall.optimized.webp",
+          "width": 1600,
+          "height": 1060
+        },
+        "variants": [
+          {
+            "objectKey": "diplomacy/media.diplomacy.wall/931f903868134f3f/optimized/ql-v1/480w-webp-lossless-9f07c6e96dda035a.webp",
+            "mimeType": "image/webp",
+            "bytes": 158178,
+            "sha256": "9f07c6e96dda035aa2b40245dc3c60c91d7374bc475b772900d507a99941a0d7",
+            "width": 480,
+            "height": 318,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "diplomacy/media.diplomacy.wall/931f903868134f3f/optimized/ql-v1/960w-webp-q96-cae5f9ae18b7661a.webp",
+            "mimeType": "image/webp",
+            "bytes": 194266,
+            "sha256": "cae5f9ae18b7661a0398ed5afc4f4efa5e406511b1f597ac7b4d625267159e55",
+            "width": 960,
+            "height": 636,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossy",
+              "quality": 96
+            },
+            "fidelity": {
+              "mode": "measured-quasi-lossless",
+              "psnrDb": 45.92,
+              "meanAbsoluteError": 0.786,
+              "maximumChannelDelta": 16
+            }
+          },
+          {
+            "objectKey": "diplomacy/media.diplomacy.wall/931f903868134f3f/optimized/ql-v1/1600w-webp-q94-64e2221fe004cd26.webp",
+            "mimeType": "image/webp",
+            "bytes": 395724,
+            "sha256": "64e2221fe004cd26b8bf042cb6d546bc7a597a3455601162e0939ad732259f73",
+            "width": 1600,
+            "height": 1060,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossy",
+              "quality": 94
+            },
+            "fidelity": {
+              "mode": "measured-quasi-lossless",
+              "psnrDb": 45.34,
+              "meanAbsoluteError": 0.822,
+              "maximumChannelDelta": 12
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "diplomacy/media.diplomacy.wall/931f903868134f3f30ee09ce631d949fc680256e726d53009865102417fa340d/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 434922,
+        "sha256": "931f903868134f3f30ee09ce631d949fc680256e726d53009865102417fa340d",
+        "width": 1600,
+        "height": 1060
+      }
+    },
+    {
       "id": "media.egypt.narmer-macehead",
       "locator": {
         "provider": "object-storage",
