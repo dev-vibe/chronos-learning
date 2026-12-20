@@ -8,6 +8,12 @@ Runtime files use 1280-pixel JPEG at quality 89 and 4:4:4 chroma sampling. The t
 
 All reconstructed figures, precise layouts, weather and actions are interpretations. Caral and Giza show present-day remains. These paintings do not replace evidence or supply exact measurements. Jebel Irhoud and Giza are repainted adaptations under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), with original credits below. Other scenes are Chronos illustrations.
 
+## Publication
+
+The [scoped release](https://vercel.com/dev-vibes-projects/chronos-learning/DkqMBnFePzLxapnfP7X4e9UBGjX5) checked all eleven private inputs, denied anonymous access to them, verified the MIME types and SHA-256 hashes of 22 public variants and verified all 33 backups. [Independent verification](https://vercel.com/dev-vibes-projects/chronos-learning/2j9GXwybNseqmYPkzSGe2Lrvu2ST) reread all 33 objects. Receipt SHA-256 `e466e1c922bd786a766670bc2f829c802b0a08031d6fda3a95bf245846593cca`. The delivery check covers 86 verified images across 20 lessons. The remaining local exceptions are the Uruk site, map and clay envelope. No lesson opening relies on an exception.
+
+All 20 Learn openings rendered at 320, 390 and 1366 pixels with remote delivery blocked. Each check verified the fallback, alt text, caption, label and page width. The evidence module in the writing lesson loaded the Met image at all three sizes. Content validation and the Chronos type check passed. The earlier approval preview is separate from the catalog build.
+
 <a id="scene-1"></a>
 
 ## 1. Our Species Begins in Africa

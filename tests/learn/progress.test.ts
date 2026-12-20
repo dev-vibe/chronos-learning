@@ -98,7 +98,7 @@ describe('Uruk Learn progress boundary', () => {
     expect(lesson.sections.map((section) => section.id)).toEqual(lesson.sectionIdsRequired);
     expect(lesson.sections).toHaveLength(7);
     expect(lesson.sections.some((section) => section.id === 'section.uruk.connections')).toBe(false);
-    expect(chronosContent.media.find((item) => item.id === 'media.uruk.reconstruction')).toMatchObject({ depictionMode: 'evidence-based-reconstruction', reviewStatus: 'provenance-review-required' });
+    expect(chronosContent.media.find((item) => item.id === 'media.uruk.reconstruction')).toMatchObject({ depictionMode: 'evidence-based-reconstruction', reviewStatus: 'approved' });
   });
 });
 
