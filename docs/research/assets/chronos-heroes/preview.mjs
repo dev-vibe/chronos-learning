@@ -1,0 +1,22 @@
+// Only for the disposable art review checkout. The default build never runs this.
+import fs from 'node:fs';
+import sharp from 'sharp';
+import { fileURLToPath } from 'node:url';
+const here = fileURLToPath(new URL('.', import.meta.url));
+if (process.env.VERCEL_ENV !== 'preview' && !process.argv.includes('--scratch')) throw Error('Use an isolated preview checkout');
+const data = JSON.parse(fs.readFileSync(here+'scenes.json','utf8'));
+const lessons = data.filter(x=>x.fresh);
+const learn='src/learn/LearnApp.tsx';
+const original=fs.readFileSync(learn,'utf8');
+const marker='  const hero = heroMedia?.depictionMode';
+const left='<div className={\'hero-image hero-image-\' + hero.depictionMode}>';
+const right='</figcaption>';
+const start=original.indexOf(left);
+const end=original.indexOf(right,start)+right.length;
+if(start<0||!original.includes(marker)||end<right.length||original.includes('artPreview = '))throw Error('Inspect Learn masthead');
+fs.mkdirSync('public/paintings',{recursive:true});
+for(const x of lessons)await sharp(here+'scene-'+x.n+'.png').resize(1440).jpeg({quality:91,chromaSubsampling:'4:4:4'}).toFile('public/paintings/'+x.n+'.jpg');
+fs.writeFileSync('public/paintings.html',fs.readFileSync(here+'gallery.html','utf8').replace('__DATA__',JSON.stringify(data)));
+const preview='<><div className="hero-image"><img className="hero-media" src={artPreview.src} alt={artPreview.alt} style={{objectPosition:artPreview.pos+"% "+artPreview.y+"%"}} /><span className="depiction-label">{artPreview.label}</span></div><figcaption><span>{artPreview.depiction}</span><span>{artPreview.caption}</span></figcaption></>';
+const out=original.slice(0,start)+'{artPreview ? '+preview+' : <>'+original.slice(start,end)+'</>}'+original.slice(end);
+fs.writeFileSync(learn,out.replace(marker,'  const artPreview = '+JSON.stringify(lessons)+'.find(x=>x.id===lesson.id);\n'+marker));
