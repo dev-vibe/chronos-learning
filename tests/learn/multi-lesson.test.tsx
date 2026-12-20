@@ -75,8 +75,8 @@ describe('multi-lesson Learn runtime', () => {
     expect(document.title).toContain('From Marks to Proto-Cuneiform');
     expect(document.querySelectorAll('[data-section-id]')).toHaveLength(8);
     expect((document.querySelector('.hero-media') as HTMLImageElement).src).toContain('/images/optimized/early-writing/record-keeper.optimized.jpg');
-    const tablet = screen.getByRole('img', { name: /Small clay tablet with incised signs/i });
-    expect(tablet.closest('.evidence-module')).toBeTruthy();
+    const evidence = document.querySelector<HTMLElement>('.evidence-module')!;
+    const tablet = within(evidence).getByRole('img', { name: /Small clay tablet with incised signs/i });
     expect((tablet as HTMLImageElement).src).toContain('/images/optimized/early-writing/proto-cuneiform-tablet.optimized.webp');
     expect(screen.getByText('Public Domain · The Met Open Access')).toBeTruthy();
     const sourceLink = screen.getByRole('link', { name: 'The Metropolitan Museum of Art' });
