@@ -19,8 +19,8 @@ export type WorldSpineChapter = Readonly<{
 }>;
 
 const chapterDefinitions = [
-  { id: '01', title: 'Human Beginnings and Food Systems', period: 'c. 300,000\u20133500 BCE', purpose: 'Evidence, movement, climate, and food production changed human possibilities.' },
-  { id: '02', title: 'Cities, States, and Bronze Age Networks', period: 'c. 3500\u20131100 BCE', purpose: 'Cities, records, states, trade, and political power grew together.' },
+  { id: '01', title: 'Human Beginnings and Food Systems', period: 'c. 300,000\u20133500 BCE', purpose: 'What would you carry if you had to move tomorrow? Why might you decide to stay?' },
+  { id: '02', title: 'Cities, States, and Bronze Age Networks', period: 'c. 3500\u20131100 BCE', purpose: 'Who feeds a city, who makes its rules, and what happens when help stops coming?' },
   { id: '03', title: 'Iron Age Societies and Classical Foundations', period: 'c. 1100\u2013300 BCE', purpose: 'New states, ethical traditions, and connected political worlds took shape.' },
   { id: '04', title: 'Continental Empires and Belief Networks', period: 'c. 300 BCE\u2013500 CE', purpose: 'Empires, trade routes, religions, and knowledge systems crossed regions.' },
   { id: '05', title: 'Religious Empires and Regional Reconfiguration', period: 'c. 500\u20131000 CE', purpose: 'Post-Roman, Islamic, African, Asian, and Pacific worlds reorganized power and exchange.' },

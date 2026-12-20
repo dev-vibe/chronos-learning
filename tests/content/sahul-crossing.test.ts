@@ -15,7 +15,8 @@ describe('Crossing to Sahul published lesson', () => {
     expect(lesson).toMatchObject({
       status: 'published',
       title: 'Crossing to Sahul',
-      mediaIds: ['media.humans.sahul-landmass-map', 'media.humans.madjedbebe-grinding-stones'],
+      heroMediaId: 'media.early-world.scene-3',
+      mediaIds: ['media.early-world.scene-3', 'media.humans.sahul-landmass-map', 'media.humans.madjedbebe-grinding-stones'],
     });
     setUnlockPreviewLessonsForTests(false);
     expect(isLessonOpenable(lesson!)).toBe(true);

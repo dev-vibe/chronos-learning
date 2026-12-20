@@ -100,8 +100,8 @@ const ancestorsCheck: UnderstandingPrompt = {
   bestOptionId: 'option.shang.fortune',
   options: [
     { id: 'option.shang.command', label: 'By leading the king’s soldiers into battle.', feedback: 'Look back at “Fu Hao led ceremonies and soldiers”. Who commanded soldiers in battle?' },
-    { id: 'option.shang.fortune', label: 'By keeping the people of the kingdom safe from harm.', feedback: 'Yes, the king believed his dead relatives could keep disaster away from his people.' },
     { id: 'option.shang.records', label: 'By studying the cracks and predicting what would happen.', feedback: 'Look back at “What the king predicted”. Who studied the shape of a crack?' },
+    { id: 'option.shang.fortune', label: 'By keeping the people of the kingdom safe from harm.', feedback: 'Yes, the king believed his dead relatives could keep disaster away from his people.' },
   ],
   hint: 'Look back at “Fu Hao led ceremonies and soldiers”. What did the king ask his dead relatives to do?',
   explanation: 'The king believed his ancestors could bring good luck or disaster. He asked for their help when his people faced danger.',
@@ -121,7 +121,7 @@ const sections: Lesson['sections'] = [
     modules: [
       {
         id: 'module.shang.owls', type: 'prose', ...support(owls, owlWeight, identification, period, authority, offerings, bronze, script, cracks),
-        body: 'The owl in the photograph weighs nearly 37 pounds. That’s before you pour in the wine.\n\nIn 1976, archaeologists digging in northern China found this owl and its twin in a tomb, an ancient grave. Both were hollow jars made of a metal called [[bronze]]. Inside each jar was a name.\n\n[[Fu Hao]]. The same name appears in questions carved into turtle shells.\n\nFu Hao lived around 1200 BCE, about 3,200 years ago. She was married to the ruler of the Shang kingdom. Her name turned up on so many objects in the tomb that archaeologists believe she was buried there.\n\nThe royal family used jars like these to offer wine to relatives who had died.\n\nWhy would a king ask his dead relatives for help running a kingdom? He believed they still had the power to protect his people.',
+        body: 'The owl in the photograph weighs nearly 37 pounds. That’s before you pour in the wine.\n\nIn 1976, archaeologists digging in northern China found this owl and its twin in a tomb, an ancient grave. Both were hollow jars made of a metal called [[bronze]]. Inside each jar was a name.\n\n[[Fu Hao]]. The same name appears in questions carved into turtle shells.\n\nFu Hao lived around 1200 BCE, about 3,200 years ago. She was married to the ruler of the Shang kingdom. Her name turned up on so many objects in the tomb that archaeologists believe she was buried there.\n\nThe royal family used jars like these to offer wine to relatives who had died.\n\nThe king believed those relatives could still protect his people. Suppose he wanted to know whether they’d help in a war. How could he get an answer?',
       },
       shangOwl,
     ],
@@ -170,7 +170,7 @@ const sections: Lesson['sections'] = [
     modules: [
       {
         id: 'module.shang.shell', type: 'prose', ...support(cracks, script, weather, offerings),
-        body: 'The Shang king planned to offer wine to an ancestor. What would happen on the day of the ceremony? To find out, he studied a crack.\n\nTo make a crack, a trained worker heated one spot on a turtle shell or on a wide, flat bone from a cow’s shoulder. As the king studied the shape of the crack, he would say what he thought it meant. A scribe, someone whose job was to write, carved words into the shell or bone to record what the king said.\n\nWe call these shells and bones [[oracle bones]]. They hold some of the earliest Chinese writing we can still read. In the record about the wine offering, the king warned that there might be thunder.\n\nSometimes a scribe came back to add what happened later. In this case the scribe recorded rain early on the morning of the ceremony.\n\nDid anyone hear thunder? The note doesn’t say.',
+        body: 'The Shang king planned to offer wine to an ancestor. What would happen on the day of the ceremony? To find out, he studied a crack.\n\nTo make a crack, a trained worker heated one spot on a turtle shell or on a wide, flat bone from a cow’s shoulder. As the king studied the shape of the crack, he would say what he thought it meant. A scribe, someone whose job was to write, carved words into the shell or bone to record what the king said.\n\nWe call these shells and bones [[oracle bones]]. They hold some of the earliest Chinese writing we can still read. In the record about the wine offering, the king warned that there might be thunder.\n\nSometimes a scribe came back to add what happened later. In this case the scribe recorded rain early on the morning of the ceremony.\n\nDid the king get the forecast right? Rain and thunder can come together. But the note never says whether anyone heard thunder.',
       },
       shangShell,
     ],
@@ -181,7 +181,7 @@ const sections: Lesson['sections'] = [
     modules: [
       {
         id: 'module.shang.decisions', type: 'prose', ...support(service, decision, authority, burial, identification, cracks, owls, offerings),
-        body: 'One question on an oracle bone brings us back to the name inside the owls. Should Fu Hao go to war alongside another leader?\n\nThe question doesn’t tell us whether she went that time. Other oracle bones tell us that Fu Hao commanded soldiers in battle. She also led some of the royal ceremonies herself.\n\nBefore going to war, the royal family looked for signs in cracks just as they did before a wine offering.\n\nAnother oracle bone asks whether the king’s ancestors would help keep disaster away during a war. The king could ask his wife to lead his soldiers. He could ask his dead relatives to protect his people. For a Shang king, leading a family ceremony was part of running a kingdom.\n\nThe two owls take us back to one more royal ceremony, Fu Hao’s funeral. Archaeologists counted 468 bronze objects in her tomb, including the pair of wine jars.\n\nThey also found the remains of 16 people buried with her. Archaeologists believe those people were killed as part of the funeral, a practice called human sacrifice.',
+        body: 'One question on an oracle bone brings us back to the name inside the owls. Should Fu Hao go to war alongside another leader?\n\nThe question doesn’t tell us whether she went that time. Other oracle bones tell us that Fu Hao commanded soldiers in battle. She also led some of the royal ceremonies herself.\n\nBefore going to war, the royal family looked for signs in cracks just as they did before a wine offering.\n\nAnother oracle bone asks whether the king’s ancestors would help keep disaster away during a war. The king could ask his wife to lead his soldiers. He could ask his dead relatives to protect his people. For a Shang king, leading a family ceremony was part of running a kingdom.\n\nThe two owls take us back to one more royal ceremony, Fu Hao’s funeral. Archaeologists counted 468 bronze objects in her tomb, including the pair of wine jars.\n\nThey also found the remains of 16 people buried with her. Archaeologists believe those people were killed as part of the funeral, a practice called human sacrifice.\n\nWe followed Fu Hao’s name from her jars to the king’s questions. Whose side of life in the royal household would you want to hear next?',
       },
     ],
   },
@@ -200,7 +200,8 @@ const lesson: Lesson = {
   title: 'Shang Power, Bronze, and Oracle Bones',
   masthead: 'About 3,200 years ago', place: 'East Asia · Northern China',
   chronology: { startYear: -1600, endYear: -1046, display: 'Shang kingdom, about 1600–1046 BCE', approximate: true },
-  significance: 'The same name turns up inside two bronze owls and in a question about going to war. Follow Fu Hao’s story to find out why a Shang king asked his dead relatives for help running a kingdom.',
+  orientationPlacement: 'after-opening',
+  significance: 'A woman’s name appears inside two bronze owls and in a question about going to war. What did she have to do with both?',
   learningOutcome: 'You explained why Shang kings turned to their ancestors and chose what you would keep from one of their records.',
   sections, sectionIdsRequired: sections.map(section => section.id),
   claimIds: claims.map(item => item.id), sourceIds: sources.map(item => item.id),

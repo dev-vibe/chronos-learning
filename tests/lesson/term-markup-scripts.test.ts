@@ -14,7 +14,7 @@ describe('scripts that read lesson text', () => {
   it('kid read prints plain text plus the panel and the word boxes', () => {
     const out = run('scripts/lesson/kid-read-text.ts', ['--lesson', 'lesson.mesopotamia.akkadian-empire']);
     expect(out).not.toMatch(/\[\[|\]\]/);
-    expect(out).toContain('was king of Akkad, a kingdom in what is now Iraq');
+    expect(out).toContain('ruled Akkad in what’s now Iraq');
     expect(out).toContain('## People, places and words');
     expect(out).toMatch(/- stele \(Word\): A tall stone slab/);
     // The guess before reading prints where it appears, with a note that the lesson waits for it.
@@ -22,6 +22,22 @@ describe('scripts that read lesson text', () => {
     expect(out).toContain('the rest of the lesson appears only after the learner saves a guess');
     expect(out.indexOf('Guess before reading:')).toBeLessThan(out.indexOf('## What Sargon’s records say'));
     expect(out).toMatch(/So what did it take to keep a city\?[^\n]*\n\[You guessed: /);
+  }, 60_000);
+
+  it('withholds the checks and hidden definitions until the reader has retold the story', () => {
+    const args = ['--lesson', 'lesson.mesopotamia.akkadian-empire'];
+    const script = 'scripts/lesson/kid-read-text.ts';
+    const full = run(script, args);
+    const story = run(script, [...args, '--story-only']);
+    expect(full).toContain('Question 1:');
+    expect(full).toContain('## Choices and hints');
+    expect(story).toContain('Guess before reading:');
+    expect(story).toContain('## What Sargon’s records say');
+    expect(story).toContain('[You guessed:');
+    expect(story).not.toMatch(/Question \d+:|## Choices and hints|## Word boxes|Feedback shown/);
+    for (const question of full.matchAll(/^Question \d+: (.+)$/gm)) {
+      expect(story).not.toContain(question[1]);
+    }
   }, 60_000);
 
   it('question checker never sees markup', () => {

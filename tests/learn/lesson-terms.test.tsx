@@ -35,7 +35,7 @@ describe('in-text terms', () => {
     render(<LessonText lesson={akkad} />);
     const opening = document.getElementById('section.akkad.place-and-question')!;
     expect(within(opening).getAllByRole('button', { name: 'Sargon' })).toHaveLength(1);
-    expect(opening.textContent).toContain('was king of Akkad, a kingdom');
+    expect(opening.textContent).toContain('ruled Akkad in what’s now Iraq');
     expect(opening.textContent).not.toContain('[[');
   });
 
@@ -76,7 +76,7 @@ describe('in-text terms', () => {
     render(<LessonText lesson={akkad} />);
     await user.click(screen.getAllByRole('button', { name: 'Sargon' })[0]);
     expect(screen.getByRole('dialog')).toBeTruthy();
-    await user.click(screen.getByText(/was king of Akkad, a kingdom/));
+    await user.click(screen.getByText(/ruled Akkad in what’s now Iraq/));
     expect(screen.queryByRole('dialog')).toBeNull();
   });
 

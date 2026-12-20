@@ -9,11 +9,13 @@ describe('Migrations, Encounters, and Ancient DNA content', () => {
     expect(lesson).toMatchObject({
       status: 'published',
       title: 'Migrations, Encounters, and Ancient DNA',
-      heroMediaId: 'media.humans.migrations-hero-map',
+      heroMediaId: 'media.early-world.scene-2',
       mediaIds: expect.arrayContaining(['media.humans.migrations-hero-map', 'media.humans.adna-clean-room']),
       promptIds: ['prompt.humans.long-segments-inference', 'prompt.humans.adna-encounter'],
     });
     expect(lesson?.sections).toHaveLength(6);
+    expect(lesson?.sections.flatMap(section => section.modules).filter(m =>
+      m.type === 'historical-map' && m.mediaId === 'media.humans.migrations-hero-map')).toHaveLength(1);
     expect(lesson?.sections.flatMap((section) => section.modules).every((module) => LessonModuleSchema.safeParse(module).success)).toBe(true);
     expect(lesson?.sections.flatMap((section) => section.modules).find((module) => module.id === 'module.humans.adna-clean-room')).toMatchObject({
       type: 'evidence',

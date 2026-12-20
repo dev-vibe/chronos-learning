@@ -312,16 +312,16 @@ export const farmingSettlementsPrompts: UnderstandingPrompt[] = [
     required: true,
     options: [
       {
-        id: 'option.farming.own-stores-shared-meals',
-        label: 'Each household kept its own food, and people also came together to share meals.', feedback: 'Yes. Bins deep inside the houses fit food kept by each household, and horns and feast remains near the entrances fit meals shared more widely.',
-      },
-      {
         id: 'option.farming.ruler-central-store',
         label: 'A ruler collected grain from the houses and kept it in one large central store.', feedback: 'Reread “Private stores and shared occasions.” Where were the bins found, and does that fit one central store?',
       },
       {
         id: 'option.farming.similar-households',
         label: 'The households had similar amounts of food and a similar place in the community.', feedback: 'Reread “Private stores and shared occasions.” Does the position of the bins tell us how much food each household had, or how people ranked?',
+      },
+      {
+        id: 'option.farming.own-stores-shared-meals',
+        label: 'Each household kept its own food, and people also came together to share meals.', feedback: 'Yes. Bins deep inside the houses fit food kept by each household, and horns and feast remains near the entrances fit meals shared more widely.',
       },
       {
         id: 'option.farming.one-common-supply',
@@ -334,7 +334,7 @@ export const farmingSettlementsPrompts: UnderstandingPrompt[] = [
     lessonId: 'lesson.farming.settlements',
     kind: 'concise-explanation',
     question: 'How could staying in one dense settlement create both an advantage and a problem? Use one detail from the houses, stored food, work, or health evidence.',
-    hint: 'Look back at “The bargain of staying.” Pick one advantage and one problem, and say how they connect.',
+    hint: 'Look at the food bins and the close walls. What would make you want to stay? What might make you want to leave?',
     explanation: 'An explanation could link an advantage — food kept for later, sturdy homes, or nearby neighbors — to a problem such as repetitive work, crowding and illness, tension around private stores, or coordinating wall-to-wall households.',
     required: true,
     minimumResponseLength: 20,
@@ -354,7 +354,8 @@ export const farmingSettlementsLesson: Lesson = {
     display: 'approximately 7100–6000 BCE',
     approximate: true,
   },
-  significance: 'A roof-connected settlement shows how stored food changed both the chances — and the pressures — of staying in one place.',
+  orientationPlacement: 'after-opening',
+  significance: 'To visit a neighbor here, you walked across the roof. To reach the grain they’d saved, you had to climb inside.',
   heroMediaId: 'media.farming.catalhoyuk-rooftops',
   heroLabel: 'Evidence-based reconstruction',
   heroCaption: 'Architecture follows excavated patterns; the people, weather, and exact moment are reconstructed.',
@@ -376,7 +377,7 @@ export const farmingSettlementsLesson: Lesson = {
         {
           id: 'module.farming.rooftop-opening',
           type: 'prose',
-          body: 'Çatalhöyük had no streets. From about 7100 BCE, in what is now central Turkey, its mudbrick houses stood wall to wall, so people crossed the roofs to get around and climbed down a wooden ladder through an opening in the ceiling to go inside. A summary of one study of the settlement pictures neighbors “always in and out of each others’ houses,” in this case by way of the roof.\n\nThe opening picture is a reconstruction. The wall-to-wall plan and the roof openings follow what archaeologists dug up; the people, the weather and the moment are imagined. What the houses can tell us is how a community lived with food stored for later, in a place where people stayed for generations.\n\nÇatalhöyük is one case from central Anatolia, not the birthplace of farming for the whole world. Other communities, in other places and times, made different choices.',
+          body: 'Picture carrying a basket of grain home at Çatalhöyük, in what’s now central Turkey. There’s no street to follow. The mudbrick houses stand wall to wall. Cross the roofs, find the opening in your ceiling and climb down a wooden ladder.\n\nPeople began living here around 7100 BCE. Archaeologists can trace the walls and the openings. The people in the picture are imagined. Where would you put the grain so it would still be there when you needed it?\n\nThe answer is hidden in the rooms below. It’s one community’s solution to a problem that came with growing food.',
           claimIds: ['claim.farming.settlement-density', 'claim.farming.roof-ladder-entry', 'claim.farming.neighbors-via-roof', 'claim.farming.case-not-global'],
           sourceIds: ['source.farming.unesco-catalhoyuk', 'source.farming.catalhoyuk-architecture', 'source.farming.bogaard-2009-pantries', 'source.farming.baird-2018-anatolia'],
         },
