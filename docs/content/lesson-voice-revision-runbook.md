@@ -31,7 +31,15 @@ A request such as “Revise the Akkad lesson” or “Revise the next old lesson
 
 1. Fetch `dev-vibe/chronos-learning` and check local and remote revision branches and open PRs. Resume the matching revision before creating `revise/<lesson-slug>` from latest `main`. Do not start duplicate work or replace an existing branch.
 2. Revise the lesson the owner names. For “the next one”, resume an unfinished full revision first; otherwise take the first published lesson in `content/journeys/world-history.ts` order whose research note has no `## Voice revision` section recording the current revision standard (below).
-3. One lesson per branch and PR, one final owner check for all changes. No Linear or queue change. The note and PR are the record. The outline permission above still applies before restructuring.
+3. Default to one lesson per branch and PR, with one final owner check for all changes. When the owner explicitly requests an era or journey pass, review the sequence together. Use one branch, a linked review index and one record per lesson in a shared note. Keep production work already in review separate and link its PR. Mark future entries as plans. No Linear or queue change. The outline permission above still applies before restructuring.
+
+### Read the journey in order
+
+Read three openings together. Vary what the reader gets to do. They might follow a traveler, test a claim or decide what someone could afford to lose. Begin with a concrete detail the lesson can pay off. Put orientation where it helps, before the opening if the map is necessary to understand it. Anchor each memory question to the lesson that actually teaches the answer. Link the stories without implying that one society caused the next.
+
+Check the first screen at phone width. Give the reader a person, object or place worth looking closely at. Keep the map with its geographic job. For a reconstruction, check the human action as well as the costume. Could a crew get from the road into the water and out the other side? Can you tell who is doing each job? Label what was invented. Check that the picture leaves a real question for the learner.
+
+Keep a separate reader and evidence decision for each lesson. A shared review does not waive prompt identity, media provenance, independent reading, accessibility or the owner’s final check. Give the owner direct audit links to each playable stop. A gallery belongs in the preview, outside the learning interface.
 
 **Current revision standard: 2026-11-11 (the big question, stakes without motives, restructure; on top of 2026-11-01: point-first sections, lesson terms, name budget, targeted passes).** Every revision writes `Standard: <date>` as the first line of its `## Voice revision` section. When the voice, prompt or card rules change enough that earlier revisions fall short, the PR that changes them bumps this date, and lessons revised under an older standard (or with no `Standard:` line) become eligible for “the next one” again, in journey order. A lesson revised under an older standard keeps its old `## Voice revision` section; the new revision adds another above it.
 
