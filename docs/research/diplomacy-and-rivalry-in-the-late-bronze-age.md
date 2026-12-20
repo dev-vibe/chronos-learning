@@ -417,7 +417,31 @@ Carlin approved [the learner prototype](https://github.com/dev-vibe/chronos-lear
 
 ## Image lifecycle
 
-### media.diplomacy.ford
+### media.diplomacy.ford · December 20 correction
+
+#### 1. Reasoning and source basis
+
+Carlin approved the rest and questioned a charge down the river. Wilson, Record, lines 15–22, describes crossing a ford south of Kadesh. The previous composition could read as travelling along the channel. The revision shows the foreground team leaving the water. Positions of teams, river width, terrain, sky and clothing remain artistic choices.
+
+#### 2. Reference image actually used
+
+[Previous Chronos team](assets/diplomacy/turn.png), using the evidence recorded below. Input was the [prior review JPEG](https://github.com/dev-vibe/chronos-learning/blob/fadc8243de12af7c3f04a2a14730de3c2f1c196a/public/images/diplomacy/ford.jpg).
+
+#### 3. Generation or transformation
+
+OpenAI image edit. [New master](assets/diplomacy/ford-exit.png) 2060×763, SHA-256 e850754a967b5987476b2c78a1dd924835578cb6368d231e499cc12f02916d7d. Sharp resize to 1600 wide, MozJPEG quality 90, 4:4:4.
+
+```text
+Edit this exact wide hand-painted history illustration. Retain this specific team, the two distinct horses and three men with exact faces and poses, reins, shield, clothes and the same intense light. Fix the geography. The chariot is emerging ONTO DRY LAND after crossing a shallow river, heading directly toward us up a low dusty ochre gravel ramp. The two front hooves are already on dry gritty ochre earth kicking up a little dust. A few droplets on their legs, but NO water in the foreground. The wheel is emerging over the shallow wet edge behind them. Clearly show BOTH riverbanks. Behind the horses the river is a THIN horizontal strip of blue green water running LEFT TO RIGHT all the way across the picture, perpendicular to the horses' direction. Directly across the narrow strip of water at right a clear low earthen bank, reeds, and a SINGLE small distant chariot still on DRY ground approaching the water, with dust behind it on a dry pale gravel trail. Remove ALL those other little chariots from the water. NO charge along a river, no vast body of water, no huge spray. Dusty Syrian river valley. Slightly widen the framing of the scene to show a little more environment to either side of these horses so the crossing is unambiguous and so none of the three men's heads is clipped in a very wide crop. Keep the exact widescreen cinematic illustrated look, oil paint texture. Wide aspect 2.7:1 landscape, no text.
+```
+
+#### 4. Accepted final image
+
+![Leaving the ford](../../public/images/diplomacy/ford.jpg)
+
+Editorial candidate. SHA-256 a50f90756a4e2457d0f0f53de62709d6c2b67c251c424462c217a8e5207a4b3e. Phone and desktop, light and dark, full image and hero alt checked. Vercel Blob [release](https://vercel.com/dev-vibes-projects/chronos-learning/8Xezp9oJdm9z6dziG4g3C1ytbpUd) and [second read](https://vercel.com/dev-vibes-projects/chronos-learning/GXQioCYNHDVfXiC7M4PsP3iE3iGs) verified one private source and two public variants. Receipt e23e83b087a686e966bfe4d9ebe72c500b225127f1d8de38b0fd42c3c05a5670. No changes to the assessment or progress. Awaiting inspection of this correction.
+
+### Prior three-man illustration · superseded
 
 #### 1. Reasoning and source basis
 
@@ -439,7 +463,7 @@ Sharp crop from (0,0) to 1810×654, resize to 1600 wide, JPEG quality 94, MozJPE
 
 #### 4. Accepted final image
 
-![Revised chariot illustration](../../public/images/diplomacy/ford.jpg)
+[Former version](https://github.com/dev-vibe/chronos-learning/blob/fadc8243de12af7c3f04a2a14730de3c2f1c196a/public/images/diplomacy/ford.jpg)
 
 SHA-256 `04c886b5cac59ed1181c807dcecfd61ed577925fd065a6aad695765e017d51fb`. Original AI-assisted Chronos illustration selected for owner review. Labeled reconstruction. The earlier version is superseded.
 
