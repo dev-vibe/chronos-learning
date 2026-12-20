@@ -559,12 +559,12 @@ export const egyptNileStateMedia: MediaAsset[] = [
   {
     id: 'media.egypt.nile-landing-reconstruction',
     locator: mediaLocator('media.egypt.nile-landing-reconstruction'),
-    alt: 'Evidence-led reconstruction of workers unloading jars, baskets, and bundles from a Nile boat while others check closures and cords and carry goods into low mudbrick storehouses',
+    alt: 'On the Nile bank, workers tie cords around jars and baskets while others carry goods into a mudbrick storehouse.',
     depictionMode: 'evidence-based-reconstruction',
-    depictionLabel: 'Evidence-led reconstruction · the exact people, landing, and moment are illustrative',
+    depictionLabel: 'An imagined landing on the Nile',
     rightsLabel: 'Chronos original reconstruction · boat references from The Met, CC0, and Green and Quibell, Public Domain',
     sourceIds: ['source.egypt.regulski-writing', 'source.egypt.wengrow-state-formation', 'source.egypt.cambridge-nile', 'source.egypt.hierakonpolis-expedition', 'source.egypt.met-predynastic-boats', 'source.egypt.hierakonpolis-tomb-boat'],
-    visualBriefRef: 'docs/research/the-nile-and-an-early-egyptian-state.md#image-lifecycle',
+    visualBriefRef: 'docs/research/chronos-heroes.md#scene-13',
     reviewStatus: 'approved',
   },
 ];
@@ -614,7 +614,7 @@ export const egyptNileStateLesson: Lesson = {
   orientationPlacement: 'after-opening',
   significance: 'On one side of a carved stone, a king wears a tall white crown. Turn it over. Same king, different crown. Does that make him ruler of all Egypt?',
   heroMediaId: 'media.egypt.nile-landing-reconstruction',
-  heroLabel: 'Evidence-led reconstruction',
+  heroLabel: 'Reconstruction',
   heroCaption: 'The artist imagined workers moving goods from a boat into a storehouse.',
   sectionIdsRequired: [
     'section.egypt.river-corridor',

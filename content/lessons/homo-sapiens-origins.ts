@@ -481,16 +481,16 @@ export const homoSapiensOriginsMedia: MediaAsset[] = [
   {
     id: 'media.humans.jebel-irhoud-landscape-reconstruction',
     locator: mediaLocator('media.humans.jebel-irhoud-landscape-reconstruction'),
-    alt: 'Wide reconstruction of the Jebel Irhoud ridge at dawn, with golden-green open grassland, a shadowed cave in the limestone slope, and six tiny backlit human silhouettes near the cave and overlook',
+    alt: 'Tiny figures stand near a limestone cave above a grassy plain in Morocco.',
     depictionMode: 'evidence-based-reconstruction',
-    depictionLabel: 'Evidence-based reconstruction · Jebel Irhoud, about 315,000 years ago',
-    rightsLabel: 'Chronos reconstruction · based on Shannon McPherron / MPI EVA Leipzig references, CC BY-SA 2.0',
+    depictionLabel: 'Jebel Irhoud · after Shannon McPherron / MPI EVA Leipzig · CC BY-SA 2.0',
+    rightsLabel: 'After Shannon McPherron / MPI EVA Leipzig · repainted by Chronos · CC BY-SA 2.0',
     sourceIds: [
       'source.humans.mpi-irhoud-presskit',
       'source.humans.hublin-2017-irhoud',
       'source.humans.geraads-2013-irhoud-paleoenvironment',
     ],
-    visualBriefRef: 'docs/research/homo-sapiens-origins.md#mediahumansjebel-irhoud-landscape-reconstruction--lesson-hero',
+    visualBriefRef: 'docs/research/chronos-heroes.md#scene-1',
     reviewStatus: 'approved',
   },
   {
@@ -631,8 +631,8 @@ export const homoSapiensOriginsLesson: Lesson = {
   learningOutcome: 'You explored how fossils, tools, and DNA inform accounts of our origins, and why surviving evidence leaves important questions open.',
   orientationMapModuleId: 'module.humans.africa-evidence-map',
   heroMediaId: 'media.humans.jebel-irhoud-landscape-reconstruction',
-  heroLabel: 'Evidence-based reconstruction',
-  heroCaption: 'Jebel Irhoud, Morocco, around 315,000 years ago. The open landscape and the site’s lost cave form are reconstructed from environmental and archaeological evidence; the distant people show presence and scale, not known appearance or exact activity.',
+  heroLabel: 'Reconstruction',
+  heroCaption: 'Jebel Irhoud, Morocco, about 315,000 years ago. Scientists used clues from the site to picture the grassland. The cave’s shape and the people on the ridge are imagined.',
   sectionIdsRequired: [
     'section.humans.skull-in-the-wrong-place',
     'section.humans.what-counts-as-us',

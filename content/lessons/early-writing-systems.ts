@@ -265,6 +265,17 @@ export const earlyWritingClaims: Claim[] = [
 
 export const earlyWritingMedia: MediaAsset[] = [
   {
+    id: 'media.writing.record-keeper',
+    locator: mediaLocator('media.writing.record-keeper'),
+    alt: 'A person presses a reed into a small piece of clay beside a basket of grain. Another person carries a basket across the courtyard.',
+    depictionMode: 'evidence-based-reconstruction',
+    depictionLabel: 'An imagined scene in southern Mesopotamia',
+    rightsLabel: 'Chronos · AI-assisted reconstruction',
+    sourceIds: ['source.met.proto-cuneiform-tablet', 'source.cdli.uruk-iv-tablet'],
+    visualBriefRef: 'docs/research/chronos-heroes.md#scene-12',
+    reviewStatus: 'approved',
+  },
+  {
     id: 'media.writing.proto-cuneiform-tablet',
     locator: mediaLocator('media.writing.proto-cuneiform-tablet'),
     alt: 'Small clay tablet with incised signs, round numerical impressions, and part of a rolled cylinder-seal image',
@@ -321,9 +332,9 @@ export const earlyWritingLesson: Lesson = {
   },
   orientationPlacement: 'after-opening',
   significance: 'A man and two dogs cross a reed marsh on a piece of clay small enough to fit in your palm. Somewhere in the same clay is an account of grain.',
-  heroMediaId: 'media.writing.proto-cuneiform-tablet',
-  heroLabel: 'Surviving evidence',
-  heroCaption: 'The clay, signs, numbers, and seal impression survive. Their probable meaning is a scholarly interpretation.',
+  heroMediaId: 'media.writing.record-keeper',
+  heroLabel: 'Reconstruction',
+  heroCaption: 'A record keeper makes a mark in soft clay. The artist imagined this scene. Look for the surviving tablet later in the lesson.',
   sectionIdsRequired: [
     'section.writing.opening-question',
     'section.writing.coordination-problem',
@@ -490,7 +501,7 @@ export const earlyWritingLesson: Lesson = {
   ],
   claimIds: earlyWritingClaims.map((claim) => claim.id),
   sourceIds: earlyWritingSources.map((source) => source.id),
-  mediaIds: ['media.writing.proto-cuneiform-tablet'],
+  mediaIds: ['media.writing.record-keeper', 'media.writing.proto-cuneiform-tablet'],
   promptIds: [
     'prompt.writing.what-tablet-shows',
     'prompt.writing.records-and-gaps',

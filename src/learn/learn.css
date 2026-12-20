@@ -247,3 +247,13 @@ h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500}
 
 /* Keep all three riders in view when the panorama is cropped on phones. */
 .hero-media[data-media-id="media.diplomacy.ford"]{object-position:86% center}
+/* Keep Caral’s plaza below the steps and clear of the label. */
+.hero-media[data-media-id="media.caral.site-hero"]{object-position:3% 92%}
+@media(max-width:620px){
+  .hero-media[data-media-id="media.egypt.nile-landing-reconstruction"]{object-position:16% center}
+  .hero-media[data-media-id="media.pyramids.giza-hero"]{object-position:28% center}
+  .hero-media[data-media-id="media.indus.street-reconstruction"]{object-position:31% center}
+  .hero-media[data-media-id="media.steppe.hero"]{object-position:12% center}
+  .hero-media[data-media-id="media.hammurabi.babylon-hero"]{object-position:34% center}
+  .hero-media[data-media-id="media.shang.sunrise"]{object-position:32% center}
+}

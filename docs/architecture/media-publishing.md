@@ -10,7 +10,7 @@ Keep the [owner checkpoints](../content/lesson-production/publication.md#publica
 2. Read the IDs from `lesson:prepare-publication` for a new lesson. For revisions use only changed or added images. Use [scoped Blob publication](#scoped-blob-publication) below. Resolve missing credentials or failed checks before merging. Do not switch providers to pass a check.
 3. Commit the generated public receipt with the lesson and record the IDs and verification outcome in its existing note. Keep the normal owner preview check. A successful fallback alone cannot prove delivery.
 
-Four pre-existing Uruk images still require provenance review. They stay local, identified by media ID and source hash in `scripts/media/coverage.ts`. The exception ends for each image when approved or replaced. Do not extend it to new work. A withdrawn image may still be reachable on the CDN or in public files. Address exposed URLs separately during a takedown.
+Three pre-existing Uruk images still require provenance review. They stay local, identified by media ID and source hash in `scripts/media/coverage.ts`. The exception ends for each image when approved or replaced. Do not extend it to new work. A withdrawn image may still be reachable on the CDN or in public files. Address exposed URLs separately during a takedown.
 
 ## Vercel Blob setup
 

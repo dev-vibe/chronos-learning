@@ -374,12 +374,12 @@ export const caralAndeanUrbanismMedia: MediaAsset[] = [
   {
     id: 'media.caral.site-hero',
     locator: mediaLocator('media.caral.site-hero'),
-    alt: 'High-angle illustration of conserved Caral: a sunken circular plaza in the foreground, a central stairway, and the stepped Pirámide Mayor with room-like stone enclosures, dry terrace, and a green valley behind',
-    depictionMode: 'evidence',
-    depictionLabel: 'Illustrated from surviving ruins · not a photograph, not a reconstructed city',
+    alt: 'A sunken circular plaza faces a staircase leading up the weathered stone terraces of Caral’s Pirámide Mayor.',
+    depictionMode: 'evidence-based-reconstruction',
+    depictionLabel: 'Caral · Present-day ruins',
     rightsLabel: 'Chronos original illustration',
     sourceIds: ['source.caral.unesco-nomination', 'source.caral.commons-vista-frontal'],
-    visualBriefRef: 'docs/research/caral-andean-urbanism.md#image-lifecycle',
+    visualBriefRef: 'docs/research/chronos-heroes.md#scene-14',
     reviewStatus: 'approved',
   },
   {
@@ -452,7 +452,7 @@ export const caralAndeanUrbanismLesson: Lesson = {
   significance: 'How do you work out when someone built a mountain of stone? At Caral, the surprising thing to date was the bag.',
   heroMediaId: 'media.caral.site-hero',
   heroLabel: 'Illustrated ruins',
-  heroCaption: 'Illustrated from the conserved sunken circular plaza and stepped Pirámide Mayor. This is not a photograph or a reconstructed city of 2600 BCE.',
+  heroCaption: 'The circular plaza and the stepped Pirámide Mayor as they look today, painted from views of the surviving ruins.',
   sectionIdsRequired: [
     'section.caral.another-way',
     'section.caral.coast-and-valley',

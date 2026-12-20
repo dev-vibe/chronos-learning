@@ -1,14 +1,18 @@
 # Chronos lesson openings • Art review
 
-20 December 2026 · Pending owner review. This batch covers eleven remaining openings across twenty published lessons. The nine already approved (2, 3, 7, 9, 10, 17, 18, 19 and 23) keep their art. The lesson sequence, prompts, sections, source evidence, knowledge cards and completion rules stay the same.
+20 December 2026 · Carlin approved all eleven paintings in [PR #116](https://github.com/dev-vibe/chronos-learning/pull/116). This batch covers eleven remaining openings across twenty published lessons. The nine already approved (2, 3, 7, 9, 10, 17, 18, 19 and 23) keep their art. The lesson sequence, prompts, sections, source evidence, knowledge cards and completion rules stay the same.
 
 OpenAI image generation, model version unspecified, 1983 × 793 PNG. The [approved ford painting](https://github.com/dev-vibe/chronos-learning/blob/24098a89d10815927aeca1c0e5c34548633d1a34/public/images/optimized/diplomacy/ford.optimized.jpg) supplied style for every scene. Original scene inputs are linked below. For Uruk and early writing, the ford was the only image input. The former Uruk reconstruction still has unresolved provenance and was excluded as an input. The writing lesson keeps the [Met photograph](https://www.metmuseum.org/art/collection/search/329081) in *The tablet up close* and the card. The painting illustrates a possible activity and cannot establish who made the surviving tablet or what it recorded.
 
-[Review data and proposed alt text, captions and crops](assets/chronos-heroes/scenes.json). The review build uses local JPEGs. Only a disposable preview checkout should run the review script. The normal build does not use it. At sign-off, retire the preview scaffolding, wire the reviewed assets through the catalog, keep the real tablet as evidence with a distinct ID for its painted opening, retire only the superseded Uruk exception, run the scoped publication and verification and record delivery before merge.
+Runtime files use 1280-pixel JPEG at quality 89 and 4:4:4 chroma sampling. The two public sizes are a 480-pixel lossless WebP and the full JPEG. The approved PNGs remain here. The app uses the catalog for every hero. Local optimized images remain available on a network failure.
 
 All reconstructed figures, precise layouts, weather and actions are interpretations. Caral and Giza show present-day remains. These paintings do not replace evidence or supply exact measurements. Jebel Irhoud and Giza are repainted adaptations under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), with original credits below. Other scenes are Chronos illustrations.
 
+<a id="scene-1"></a>
+
 ## 1. Our Species Begins in Africa
+
+`media.humans.jebel-irhoud-landscape-reconstruction` · [Earlier research](homo-sapiens-origins.md#mediahumansjebel-irhoud-landscape-reconstruction--lesson-hero)
 
 `lesson.humans.homo-sapiens-origins` · [Prior scene](https://github.com/dev-vibe/chronos-learning/blob/24098a89d10815927aeca1c0e5c34548633d1a34/public/images/optimized/human-origins/jebel-irhoud-landscape-reconstruction.optimized.jpg) · [Shannon McPherron / MPI EVA Leipzig](https://www.eva.mpg.de/press/news/2017/2017-06-07-the-first-of-our-kind/) · CC BY-SA 2.0 · Repainted and reframed by Chronos.
 
@@ -26,7 +30,11 @@ Create one finished wide, full bleed 2.5:1 panoramic historical gouache painting
 
 </details>
 
+<a id="scene-8"></a>
+
 ## 8. Farming and Settlements
+
+`media.farming.catalhoyuk-rooftops` · [Earlier research](farming-settlements-media.md#rooftop-settlement-hero)
 
 `lesson.farming.settlements` · [Prior scene](https://github.com/dev-vibe/chronos-learning/blob/24098a89d10815927aeca1c0e5c34548633d1a34/public/images/optimized/farming/catalhoyuk-rooftops.optimized.webp) · Chronos original reconstruction
 
@@ -44,7 +52,11 @@ Create one finished wide, full bleed 2.5:1 panoramic historical gouache painting
 
 </details>
 
+<a id="scene-11"></a>
+
 ## 11. Uruk: Life in an Early City
+
+`media.uruk.reconstruction` · [Earlier research](../architecture/uruk-vertical-slice.md#evidence-and-reconstruction-treatment)
 
 `lesson.uruk.first-city` · Original scene · New Chronos reconstruction. The scene is illustrative and the terrace is not a plan of the site.
 
@@ -62,7 +74,11 @@ Create one finished wide, full bleed 2.5:1 panoramic historical gouache painting
 
 </details>
 
+<a id="scene-12"></a>
+
 ## 12. From Marks to Proto-Cuneiform
+
+`media.writing.record-keeper` · [Earlier research](early-writing-systems.md#media-and-knowledge-card-plan)
 
 `lesson.writing.early-systems` · Original scene · New Chronos reconstruction. The museum photograph remains Public Domain.
 
@@ -80,7 +96,11 @@ Create one finished wide, full bleed 2.5:1 panoramic historical gouache painting
 
 </details>
 
+<a id="scene-13"></a>
+
 ## 13. The Nile and an Early Egyptian State
+
+`media.egypt.nile-landing-reconstruction` · [Earlier research](the-nile-and-an-early-egyptian-state.md#image-lifecycle)
 
 `lesson.egypt.nile-state` · [Prior scene](https://github.com/dev-vibe/chronos-learning/blob/24098a89d10815927aeca1c0e5c34548633d1a34/public/images/optimized/egypt/nile-landing-reconstruction.optimized.jpg) · Chronos original reconstruction · boat references from The Met, CC0, and Green and Quibell, Public Domain
 
@@ -98,7 +118,11 @@ Create one finished wide, full bleed 2.5:1 panoramic historical gouache painting
 
 </details>
 
+<a id="scene-14"></a>
+
 ## 14. Caral and Early Andean Urbanism
+
+`media.caral.site-hero` · [Earlier research](caral-andean-urbanism.md#image-lifecycle)
 
 `lesson.caral.andean-urbanism` · [Prior scene](https://github.com/dev-vibe/chronos-learning/blob/24098a89d10815927aeca1c0e5c34548633d1a34/public/images/optimized/caral/site-hero.optimized.jpg) · Chronos original illustration
 
@@ -116,7 +140,11 @@ Create one finished wide, full bleed 2.5:1 panoramic historical gouache painting
 
 </details>
 
+<a id="scene-15"></a>
+
 ## 15. Pyramids, Builders, and Evidence
+
+`media.pyramids.giza-hero` · [Earlier research](pyramids-power-and-state-labor.md#mediapyramidsgiza-hero--opening-invitation)
 
 `lesson.egypt.pyramids-and-state-labor` · [Prior scene](https://github.com/dev-vibe/chronos-learning/blob/24098a89d10815927aeca1c0e5c34548633d1a34/public/images/optimized/pyramids/giza-hero-wide.optimized.jpg) · [Ricardo Liberato](https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg) · CC BY-SA 2.0 · Repainted and reframed by Chronos.
 
@@ -134,7 +162,11 @@ Create one finished wide, full bleed 2.5:1 panoramic historical gouache painting
 
 </details>
 
+<a id="scene-16"></a>
+
 ## 16. Indus Cities and Undeciphered Signs
+
+`media.indus.street-reconstruction` · [Earlier research](indus-cities-and-signs.md#image-lifecycle)
 
 `lesson.indus.cities-and-signs` · [Prior scene](https://github.com/dev-vibe/chronos-learning/blob/24098a89d10815927aeca1c0e5c34548633d1a34/public/images/optimized/indus/street-reconstruction.optimized.jpg) · Chronos original · AI-assisted archaeological reconstruction
 
@@ -152,7 +184,11 @@ Create one finished wide, full bleed 2.5:1 panoramic historical gouache painting
 
 </details>
 
+<a id="scene-20"></a>
+
 ## 20. Steppe Mobility and the Chariot
+
+`media.steppe.hero` · [Earlier research](steppe-mobility-and-the-chariot.md#image-lifecycle)
 
 `lesson.steppe.chariots-and-mobility` · [Prior scene](https://github.com/dev-vibe/chronos-learning/blob/24098a89d10815927aeca1c0e5c34548633d1a34/public/images/optimized/steppe/hero.optimized.jpg) · Chronos · AI-generated reconstruction
 
@@ -170,7 +206,11 @@ Create one finished wide, full bleed 2.5:1 panoramic historical gouache painting
 
 </details>
 
+<a id="scene-21"></a>
+
 ## 21. Law, Kingship, and Hammurabi's Babylon
+
+`media.hammurabi.babylon-hero` · [Earlier research](law-kingship-hammurabi-babylon.md#image-lifecycle)
 
 `lesson.mesopotamia.law-and-kingship` · [Prior scene](https://github.com/dev-vibe/chronos-learning/blob/24098a89d10815927aeca1c0e5c34548633d1a34/public/images/optimized/hammurabi/babylon-reconstruction.optimized.jpg) · Chronos original · AI-assisted reconstruction
 
@@ -188,7 +228,11 @@ Create one finished wide, full bleed 2.5:1 panoramic historical gouache painting
 
 </details>
 
+<a id="scene-22"></a>
+
 ## 22. Shang Power, Bronze, and Oracle Bones
+
+`media.shang.sunrise` · [Earlier research](shang-power-bronze-and-oracle-bones.md#image-lifecycle)
 
 `lesson.china.shang-bronze-and-writing` · [Prior scene](https://github.com/dev-vibe/chronos-learning/blob/24098a89d10815927aeca1c0e5c34548633d1a34/public/images/optimized/shang/sunrise.optimized.jpg) · Chronos · AI-generated historical reconstruction
 

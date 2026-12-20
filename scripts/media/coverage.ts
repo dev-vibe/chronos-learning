@@ -6,7 +6,6 @@ import type { Manifest } from './publisher';
 // can stay local. Approval immediately makes the ordinary Blob rule apply.
 const pending: Record<string, string> = {
   "media.uruk.clay-envelope": "b7fede35d1d9bcef065f722d319dbc81ce45a37cb975b81a6908436dede575ad",
-  "media.uruk.reconstruction": "bfbc7a72535957939d835274f13dabaccfb65b74b644ae50e0e12460eb444420",
   "media.uruk.site": "53dbaa3d51bc8b0e856750c9061234ca9b7ffe40e513edcdb18688a9182555f1",
   "media.uruk.southern-mesopotamia-map": "5294a3a24342d844c3d6cb1b5cd0be6d05511973f6172ba6752441eb6631da9b"
 };
