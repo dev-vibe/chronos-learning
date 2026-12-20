@@ -651,16 +651,16 @@
         "fallback": {
           "path": "/images/optimized/diplomacy/ford.optimized.jpg",
           "width": 1600,
-          "height": 593
+          "height": 640
         },
         "variants": [
           {
-            "objectKey": "diplomacy/media.diplomacy.ford/a50f90756a4e2457/optimized/ql-v1/480w-webp-lossless-4a347b3c489c36d8.webp",
+            "objectKey": "diplomacy/media.diplomacy.ford/de8463fafa71c7fd/optimized/ql-v1/480w-webp-lossless-396143caa7d37fcb.webp",
             "mimeType": "image/webp",
-            "bytes": 139786,
-            "sha256": "4a347b3c489c36d83cf8674ea0c6afc58e0f9f4069bc2bff8840968cec163179",
+            "bytes": 157694,
+            "sha256": "396143caa7d37fcb76dc049857c4d54ca2abec82aa79cc9d5c6a69ae2ce6b238",
             "width": 480,
-            "height": 178,
+            "height": 192,
             "compression": {
               "profile": "ql-v1",
               "codec": "webp",
@@ -674,12 +674,12 @@
             }
           },
           {
-            "objectKey": "diplomacy/media.diplomacy.ford/a50f90756a4e2457/optimized/ql-v1/1600w-source-jpeg-a50f90756a4e2457.jpg",
+            "objectKey": "diplomacy/media.diplomacy.ford/de8463fafa71c7fd/optimized/ql-v1/1600w-source-jpeg-de8463fafa71c7fd.jpg",
             "mimeType": "image/jpeg",
-            "bytes": 466120,
-            "sha256": "a50f90756a4e2457d0f0f53de62709d6c2b67c251c424462c217a8e5207a4b3e",
+            "bytes": 496396,
+            "sha256": "de8463fafa71c7fdc2a7123ebcfa7389950f4de3702db41915db1c68e2da2926",
             "width": 1600,
-            "height": 593,
+            "height": 640,
             "compression": {
               "profile": "ql-v1",
               "codec": "jpeg",
