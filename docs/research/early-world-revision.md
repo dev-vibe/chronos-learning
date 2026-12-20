@@ -180,16 +180,38 @@ Reviewed separately in #112 · 2 checks retained · Retained opening image · me
 
 Eight digital paintings created for Chronos with OpenAI image generation. Every invented scene is labeled as a reconstruction. People, precise viewpoints, weather and incidental details are imagined. The research images and original records in the lesson remain the evidence. Kerma uses the Met’s open-access beaker 20.2.45 as the shape and color reference. The initial tall vessel was rejected. The cave entrance replaces the map as an opening image while the geographic map remains available.
 
-The PNG masters in the repository are paired with 1280-pixel JPEG derivatives at quality 89 with 4:4:4 sampling. The manifest and delivery receipt identify the two public sizes. [Release](https://vercel.com/dev-vibes-projects/chronos-learning/8JmQWjanW2xyHWiiNGLCkhNvKazB) · [Independent object readback](https://vercel.com/dev-vibes-projects/chronos-learning/F7Nk3G3iixmqpRoFWmx8nirEBAKK). Eight private originals and sixteen public derivatives. The four pre-existing Uruk holds are unchanged. Local browser checks covered the 20 openings at widths of 390 and 1366 in light and dark with local image files. Those checks verify rendering separately from storage delivery.
+Carlin approved these eight gouache revisions on 20 December 2026. Approval covers the artwork only. The final Kadesh study informed the palette and visible brushwork. Each edit used only the corresponding Chronos JPEG from [the previous version](https://github.com/dev-vibe/chronos-learning/tree/ad6e4479abe691b0c342eb9b2efbd269acf816c4/public/images/early-world) as image input. OpenAI image generation, 20 December 2026, model version unspecified. Earlier prompts are retained for lineage. The original research and evidence limits above still apply.
+
+Keep the 2080 × 756 PNG masters here. The 1280-pixel JPEGs use quality 89 and 4:4:4 sampling. Each has a 480-pixel WebP and 1280-pixel JPEG for delivery. [Scoped release](https://vercel.com/dev-vibes-projects/chronos-learning/5B2CYan2nW8EAwuhBmxJBBydYcJa) and [independent verification](https://vercel.com/dev-vibes-projects/chronos-learning/C6GC25o8jEkvo8RWW64urXhMNg5L) covered eight private inputs and sixteen public variants. The recorded receipt digest is `ea668bd73f911c09aac29a8508023fb7e136fb0679f8bf010b8255f12cb3e77f`. The four Uruk exceptions remain unchanged.
+
+Checked all eight local openings at 320 pixels in light mode and 390 and 1366 pixels in both themes. All forty renders loaded without horizontal overflow. A small-screen crop adjustment keeps the goat’s hoof clear of the reconstruction label. Local rendering and remote object verification were separate checks.
 
 ### 2. The Cave with Bones · Romania
 
 Explorers found a human jaw among animal bones. The caver and the view inside are imagined. Evidence in source.humans.trinkaus-zilhao-2007-oase-discovery, source.humans.fu-2015-oase.
 
-[Master](assets/early-world/scene-2.png) · 2079 × 756 · SHA-256 `a6435fedb9b916be0b047105833486d3aeedd6c35d4895425d81496723d7dbb5`  
-[Derivative](../../public/images/early-world/scene-2.jpg) · SHA-256 `669ef97e578880075b08752013220ef5a8a1cdc445ab0529944169943f186543`
+<a id="scene-2"></a>
 
-<details><summary>Generation instruction for the selected version</summary>
+**media.early-world.scene-2** · Approved gouache · The modern caver and lamp still direct attention to the scattered animal bones. The image does not identify a human jaw.
+
+| Original Chronos illustration | Approved painting |
+| --- | --- |
+| ![Original illustration for The Cave with Bones](https://raw.githubusercontent.com/dev-vibe/chronos-learning/ad6e4479abe691b0c342eb9b2efbd269acf816c4/public/images/early-world/scene-2.jpg) | ![The Cave with Bones](assets/early-world/scene-2.png) |
+
+[Input JPEG](https://github.com/dev-vibe/chronos-learning/blob/ad6e4479abe691b0c342eb9b2efbd269acf816c4/public/images/early-world/scene-2.jpg) · SHA-256 `669ef97e578880075b08752013220ef5a8a1cdc445ab0529944169943f186543`
+
+[Master](assets/early-world/scene-2.png) · 2080 × 756 · SHA-256 `4edbbcd43988848596950e85305af4834000be9f3d5ec7c010dd6e7dc87621d8`
+
+[Derivative](../../public/images/early-world/scene-2.jpg) · SHA-256 `bdc365500366da4b1421f4f5917ad27d75145e033faf71d27e4cc3147b403be9`
+
+<details><summary>Style pass prompt for the approved painting</summary>
+
+Chronos history lesson. Do a STYLE-ONLY REPAINT of the supplied image, keeping its exact panoramic full-bleed 2.75:1 ratio, entire field of view, camera, poses, action, silhouettes, count, relative scale, layout and overlap of the subjects and setting. Preserve facial features, age, natural skin tones, clothing, and equipment. No additions, new characters or inventions. Repaint by hand in luminous opaque GOUACHE with the sophisticated color sense of a contemporary editorial artist working from life. It should unmistakably read as a painting even reduced to banner size. Substantial change from the current high-render oil realism: confident broad, visible planes of matte color from a loaded flat brush with an occasional dry edge; a few sparkling marks of a fine brush at the focal point. Carve form with grouped lights and chromatic shadows, simplify distant detail, keep precise anatomy, believable faces, clear silhouettes. Natural, rich, grown-up palette: cool slate and mineral blues, deep blue greens, olive instead of lime, madder instead of scarlet, ochre, warm flax and earth. Preserve the local colors and atmosphere of THIS scene. Lively without candy saturation. No brown wash, sepia, flat grey filter, HDR, airbrush, cinematic orange glow, exaggerated chiaroscuro, theatrical skies, halos, golden rim light, god rays or religious illustration aesthetic. No children's cartoon style, outlines, vector art, plastic smoothness, photo details, artificial texture overlay or thick oil impasto. Let the event carry the drama through movement and expressions. A single edge-to-edge artwork. No writing, signature, watermark, borders, panels or UI.
+A modern caver in Romania, 2002, no prehistoric figures. Preserve the crawling posture, focused expression, red helmet, pack, glove, direction of pale blue-white headlamp falling precisely onto the original scattered pale animal long bones at right. Keep the exact bone arrangement, no skull, jaw, skeleton or new evidence. Frame the cave gap with angular strokes of ink blue, wet slate, cool limestone and umber; a few warm ochre facets in the suit. Use the real lamp as source of light.
+
+</details>
+
+<details><summary>Earlier generation instruction for the input illustration</summary>
 
 Create a single panoramic historical illustration for a beautifully illustrated young reader's history. Extra wide 2.75:1 landscape. Dramatic narrative composition and expressive masterful hand-painted oils, textured brushwork, deep shadows, exquisite lighting and vibrant natural colour. Clear focal action in middle 58% of width and middle two thirds of height with landscape or atmosphere extending to margins for crops. No text, no signage, no legible symbols or writing, no borders or panels. Inside the Cave with Bones in Romania in 2002. Claustrophobic view through a narrow dark gap of jagged wet limestone into a cavern, rimlit by the blue-white cone of an adult modern caver's helmet light. One small modern caver with red helmet, amber suit and headlamp crouches at center left, gazing down at the beam picking out ancient pale scattered long animal bones on a silt covered rocky ledge. No complete skeleton, humans remains or skull visible. Giant deep shadows, luminous stone textures and reflected gold light. The modern moment of discovery, not a prehistoric scene.
 
@@ -199,10 +221,28 @@ Create a single panoramic historical illustration for a beautifully illustrated 
 
 Deep channels separated the islands. We can only imagine the travellers and the view they had. Evidence in source.humans.bird-2019-not-accident, source.humans.bird-2018-timor-roti.
 
-[Master](assets/early-world/scene-3.png) · 2079 × 756 · SHA-256 `1cc77080d51a13e9d3262788a5de3998849254f3d64431f0a2ec5344bd1bf6e1`  
-[Derivative](../../public/images/early-world/scene-3.jpg) · SHA-256 `a214fa11bce0e5a66454ff53916bf1a5cf8e381cbbd7b565894bd60d06edb8a1`
+<a id="scene-3"></a>
 
-<details><summary>Generation instruction for the selected version</summary>
+**media.early-world.scene-3** · Approved gouache · The two figures, open channel and distant squall remain legible. The island view is imagined.
+
+| Original Chronos illustration | Approved painting |
+| --- | --- |
+| ![Original illustration for Crossing to Sahul](https://raw.githubusercontent.com/dev-vibe/chronos-learning/ad6e4479abe691b0c342eb9b2efbd269acf816c4/public/images/early-world/scene-3.jpg) | ![Crossing to Sahul](assets/early-world/scene-3.png) |
+
+[Input JPEG](https://github.com/dev-vibe/chronos-learning/blob/ad6e4479abe691b0c342eb9b2efbd269acf816c4/public/images/early-world/scene-3.jpg) · SHA-256 `a214fa11bce0e5a66454ff53916bf1a5cf8e381cbbd7b565894bd60d06edb8a1`
+
+[Master](assets/early-world/scene-3.png) · 2080 × 756 · SHA-256 `8601920bc239caf3394b119d5126ddfa28675e3aeb78e152729e6d5a4c3221f5`
+
+[Derivative](../../public/images/early-world/scene-3.jpg) · SHA-256 `ecf0919f4f453d73b2bb202a531bb375efc24ec6bf598757f6dafdb3982ac385`
+
+<details><summary>Style pass prompt for the approved painting</summary>
+
+Chronos history lesson. Do a STYLE-ONLY REPAINT of the supplied image, keeping its exact panoramic full-bleed 2.75:1 ratio, entire field of view, camera, poses, action, silhouettes, count, relative scale, layout and overlap of the subjects and setting. Preserve facial features, age, natural skin tones, clothing, and equipment. No additions, new characters or inventions. Repaint by hand in luminous opaque GOUACHE with the sophisticated color sense of a contemporary editorial artist working from life. It should unmistakably read as a painting even reduced to banner size. Substantial change from the current high-render oil realism: confident broad, visible planes of matte color from a loaded flat brush with an occasional dry edge; a few sparkling marks of a fine brush at the focal point. Carve form with grouped lights and chromatic shadows, simplify distant detail, keep precise anatomy, believable faces, clear silhouettes. Natural, rich, grown-up palette: cool slate and mineral blues, deep blue greens, olive instead of lime, madder instead of scarlet, ochre, warm flax and earth. Preserve the local colors and atmosphere of THIS scene. Lively without candy saturation. No brown wash, sepia, flat grey filter, HDR, airbrush, cinematic orange glow, exaggerated chiaroscuro, theatrical skies, halos, golden rim light, god rays or religious illustration aesthetic. No children's cartoon style, outlines, vector art, plastic smoothness, photo details, artificial texture overlay or thick oil impasto. Let the event carry the drama through movement and expressions. A single edge-to-edge artwork. No writing, signature, watermark, borders, panels or UI.
+Ice Age island Southeast Asia, choice of crossing deep water. Keep two dark-skinned adults seen from behind, ochre hide wraps, hair blown left, one standing one crouching, lone sea eagle, high forested shore, open ocean, faint island and distant rain squall all precisely where they are. No boats. Deep ultramarine, greyed blue-green shallows, slate rain, horizontal broken whitecaps, earthy olive foliage. A luminous break in cloud without any golden or supernatural glow.
+
+</details>
+
+<details><summary>Earlier generation instruction for the input illustration</summary>
 
 Create a single panoramic historical illustration for a beautifully illustrated young reader's history. Extra wide 2.75:1 landscape. Dramatic narrative composition and expressive masterful hand-painted oils, textured brushwork, deep shadows, exquisite lighting and vibrant natural colour. Clear focal action in middle 58% of width and middle two thirds of height with landscape or atmosphere extending to margins for crops. No text, no signage, no legible symbols or writing, no borders or panels. From behind two distant adult sea travellers with deep brown skin and dark hair, clothed in simple ochre hide wraps at the edge of a high rocky tropical island, staring out across a deep ocean channel. Give the sea vast scale. An offshore wind ripples turquoise shallows turning to wave-tossed midnight blue water. Far away, the faintest silhouette of another island above cloud shadow and glinting sun on the horizon, an incoming distant rain squall. A sea eagle in the sky. Ice Age island Southeast Asia, a sense of a risky choice. No boats, buildings, ropes, cultivated fields or modern objects. The view across water is the subject.
 
@@ -212,10 +252,28 @@ Create a single panoramic historical illustration for a beautifully illustrated 
 
 Imagine gathering wheat by hand. How many grains would you lose on the way home? Evidence in source.farming.fuller-2014-convergent, source.farming.fuks-marom-2021-wheat.
 
-[Master](assets/early-world/scene-7.png) · 2079 × 756 · SHA-256 `9be9a34eccd21e63c62759677f2acb8ac74bbf12cf8ff62ec4ade5c5c21bdd29`  
-[Derivative](../../public/images/early-world/scene-7.jpg) · SHA-256 `f2a8325ef7755b0645e6d7eb903ff6547072a4344cd4afdcd88f7f1807261318`
+<a id="scene-7"></a>
 
-<details><summary>Generation instruction for the selected version</summary>
+**media.early-world.scene-7** · Approved gouache · The hand, long awns and loose spikelets remain distinct. The landscape shows no planted rows.
+
+| Original Chronos illustration | Approved painting |
+| --- | --- |
+| ![Original illustration for A handful of wheat](https://raw.githubusercontent.com/dev-vibe/chronos-learning/ad6e4479abe691b0c342eb9b2efbd269acf816c4/public/images/early-world/scene-7.jpg) | ![A handful of wheat](assets/early-world/scene-7.png) |
+
+[Input JPEG](https://github.com/dev-vibe/chronos-learning/blob/ad6e4479abe691b0c342eb9b2efbd269acf816c4/public/images/early-world/scene-7.jpg) · SHA-256 `f2a8325ef7755b0645e6d7eb903ff6547072a4344cd4afdcd88f7f1807261318`
+
+[Master](assets/early-world/scene-7.png) · 2080 × 756 · SHA-256 `001a6081848f3a4d172cf62683a06802eddf17df29f05f72fddc5a9faa9d5c53`
+
+[Derivative](../../public/images/early-world/scene-7.jpg) · SHA-256 `06473964bffe71e55af1a945b3b4616b1afe7fca5ec18b3f2c6214d7dd00dfbb`
+
+<details><summary>Style pass prompt for the approved painting</summary>
+
+Chronos history lesson. Do a STYLE-ONLY REPAINT of the supplied image, keeping its exact panoramic full-bleed 2.75:1 ratio, entire field of view, camera, poses, action, silhouettes, count, relative scale, layout and overlap of the subjects and setting. Preserve facial features, age, natural skin tones, clothing, and equipment. No additions, new characters or inventions. Repaint by hand in luminous opaque GOUACHE with the sophisticated color sense of a contemporary editorial artist working from life. It should unmistakably read as a painting even reduced to banner size. Substantial change from the current high-render oil realism: confident broad, visible planes of matte color from a loaded flat brush with an occasional dry edge; a few sparkling marks of a fine brush at the focal point. Carve form with grouped lights and chromatic shadows, simplify distant detail, keep precise anatomy, believable faces, clear silhouettes. Natural, rich, grown-up palette: cool slate and mineral blues, deep blue greens, olive instead of lime, madder instead of scarlet, ochre, warm flax and earth. Preserve the local colors and atmosphere of THIS scene. Lively without candy saturation. No brown wash, sepia, flat grey filter, HDR, airbrush, cinematic orange glow, exaggerated chiaroscuro, theatrical skies, halos, golden rim light, god rays or religious illustration aesthetic. No children's cartoon style, outlines, vector art, plastic smoothness, photo details, artificial texture overlay or thick oil impasto. Let the event carry the drama through movement and expressions. A single edge-to-edge artwork. No writing, signature, watermark, borders, panels or UI.
+First farming, Southwest Asia. Keep the exact single hand coming from upper left with anatomically coherent grip, and stalks incl. delicate long awns, a few distinct flying wheat spikelets at right. Preserve the original trees, grassland and hills, no tools or rows. Natural daylight on straw, warm muted ochre grain, deep umber shadows, olive oaks, pale mineral blue sky, air and wind. Sun hidden by the wheat without a halo.
+
+</details>
+
+<details><summary>Earlier generation instruction for the input illustration</summary>
 
 Create a single panoramic historical illustration for a beautifully illustrated young reader's history. Extra wide 2.75:1 landscape. Dramatic narrative composition and expressive masterful hand-painted oils, textured brushwork, deep shadows, exquisite lighting and vibrant natural colour. Clear focal action in middle 58% of width and middle two thirds of height with landscape or atmosphere extending to margins for crops. No text, no signage, no legible symbols or writing, no borders or panels. A harvester's eye view in southwest Asia at the beginnings of wheat cultivation. Extreme close focus at the level of wild wheat heads, one weathered brown human hand at center gathering a small handful of slender long-awned golden wheat heads while tiny dry spikelets scatter from neighbouring stalks on a breeze in warm sunlight. The drama is in that fistful of seeds, filaments glowing with the sun behind them. Natural grassland, rolling dry hills and scattered oaks in the soft distance. No machines, regular planted rows, buildings, jewelry or tools.
 
@@ -225,10 +283,28 @@ Create a single panoramic historical illustration for a beautifully illustrated 
 
 Hoofprints survived in the bricks. The artist imagined one possible culprit. Evidence in source.animals.daly-2021-ganj-dareh.
 
-[Master](assets/early-world/scene-9.png) · 2079 × 756 · SHA-256 `97de2ab639cea34ecf1a73f74cdc3bd1513ba91d3015dfba77f1f7857f5e40ce`  
-[Derivative](../../public/images/early-world/scene-9.jpg) · SHA-256 `de01c51930a2c79aae311202eb6f8f60da17a12c6ace049f74883df70cbb78fc`
+<a id="scene-9"></a>
 
-<details><summary>Generation instruction for the selected version</summary>
+**media.early-world.scene-9** · Approved gouache · The kid’s split hoof presses into wet clay. The adult goat and low wall remain in view.
+
+| Original Chronos illustration | Approved painting |
+| --- | --- |
+| ![Original illustration for A mark in the clay](https://raw.githubusercontent.com/dev-vibe/chronos-learning/ad6e4479abe691b0c342eb9b2efbd269acf816c4/public/images/early-world/scene-9.jpg) | ![A mark in the clay](assets/early-world/scene-9.png) |
+
+[Input JPEG](https://github.com/dev-vibe/chronos-learning/blob/ad6e4479abe691b0c342eb9b2efbd269acf816c4/public/images/early-world/scene-9.jpg) · SHA-256 `de01c51930a2c79aae311202eb6f8f60da17a12c6ace049f74883df70cbb78fc`
+
+[Master](assets/early-world/scene-9.png) · 2080 × 756 · SHA-256 `af3a5f9f5598b92310d6653499fc68943e5eb86cd6b4c455daef713e07dd3cd0`
+
+[Derivative](../../public/images/early-world/scene-9.jpg) · SHA-256 `3eb16b45ca127d5006f71981e224cc0ab6d267a5a64ac08bac1c2486b4941264`
+
+<details><summary>Style pass prompt for the approved painting</summary>
+
+Chronos history lesson. Do a STYLE-ONLY REPAINT of the supplied image, keeping its exact panoramic full-bleed 2.75:1 ratio, entire field of view, camera, poses, action, silhouettes, count, relative scale, layout and overlap of the subjects and setting. Preserve facial features, age, natural skin tones, clothing, and equipment. No additions, new characters or inventions. Repaint by hand in luminous opaque GOUACHE with the sophisticated color sense of a contemporary editorial artist working from life. It should unmistakably read as a painting even reduced to banner size. Substantial change from the current high-render oil realism: confident broad, visible planes of matte color from a loaded flat brush with an occasional dry edge; a few sparkling marks of a fine brush at the focal point. Carve form with grouped lights and chromatic shadows, simplify distant detail, keep precise anatomy, believable faces, clear silhouettes. Natural, rich, grown-up palette: cool slate and mineral blues, deep blue greens, olive instead of lime, madder instead of scarlet, ochre, warm flax and earth. Preserve the local colors and atmosphere of THIS scene. Lively without candy saturation. No brown wash, sepia, flat grey filter, HDR, airbrush, cinematic orange glow, exaggerated chiaroscuro, theatrical skies, halos, golden rim light, god rays or religious illustration aesthetic. No children's cartoon style, outlines, vector art, plastic smoothness, photo details, artificial texture overlay or thick oil impasto. Let the event carry the drama through movement and expressions. A single edge-to-edge artwork. No writing, signature, watermark, borders, panels or UI.
+Neolithic Zagros. Two anatomically realistic bezoar goats, an adult with long curved horns on the left and a kid with its exact curious tilt, one front hoof raised and one CLOVEN hoof sinking into glossy wet mud brick in the foreground. Emphasize this physical contact with a few highlights. Preserve mud wall, other bricks and rugged mountains. No collar or people. Fresh early light on earthen red-brown clay, sage, pale blue and slate mountain shadows. Replace the starburst sun with a quietly luminous morning sky.
+
+</details>
+
+<details><summary>Earlier generation instruction for the input illustration</summary>
 
 Create a single panoramic historical illustration for a beautifully illustrated young reader's history. Extra wide 2.75:1 landscape. Dramatic narrative composition and expressive masterful hand-painted oils, textured brushwork, deep shadows, exquisite lighting and vibrant natural colour. Clear focal action in middle 58% of width and middle two thirds of height with landscape or atmosphere extending to margins for crops. No text, no signage, no legible symbols or writing, no borders or panels. Extreme low view, Neolithic Zagros mountains of western Iran, warm first sunlight. One agile dark-striped brown bezoar goat kid has just stepped onto a big soft handmade mud brick set out to dry on a bare earthen yard leaving a deep cloven hoof print. Head cocked cheekily at us, one front foot pressing into clay, another lifted. Small horns and wiry brown hair. Behind, a single adult long-horned wild type goat stands near a rough low mud wall. Dry rugged mountain backdrop. The moment of mischief. Make the glistening soft clay at the kid's foot clear. No collars, fences, writing, modern buildings, industrial brick moulds or people.
 
@@ -238,10 +314,28 @@ Create a single panoramic historical illustration for a beautifully illustrated 
 
 Ötzi carried an unfinished bow. The weather and the path through the mountains are imagined. Evidence in source.wheels-metals.iceman-equipment, source.wheels-metals.iceman-discovery.
 
-[Master](assets/early-world/scene-10.png) · 2079 × 756 · SHA-256 `824b903f1ad476c9c76a9f133f96444f8531260aa8d37251f3dbd75a0842ffe6`  
-[Derivative](../../public/images/early-world/scene-10.jpg) · SHA-256 `1a5070a60dbb6fb06104f037f96bce5fe3cfae767bd8e8254d94c97e47737720`
+<a id="scene-10"></a>
 
-<details><summary>Generation instruction for the selected version</summary>
+**media.early-world.scene-10** · Approved gouache · The accepted traveler carries a single straight, unstrung stave. Two earlier attempts showed an apparent cord and were rejected.
+
+| Original Chronos illustration | Approved painting |
+| --- | --- |
+| ![Original illustration for The Alpine pass](https://raw.githubusercontent.com/dev-vibe/chronos-learning/ad6e4479abe691b0c342eb9b2efbd269acf816c4/public/images/early-world/scene-10.jpg) | ![The Alpine pass](assets/early-world/scene-10.png) |
+
+[Input JPEG](https://github.com/dev-vibe/chronos-learning/blob/ad6e4479abe691b0c342eb9b2efbd269acf816c4/public/images/early-world/scene-10.jpg) · SHA-256 `1a5070a60dbb6fb06104f037f96bce5fe3cfae767bd8e8254d94c97e47737720`
+
+[Master](assets/early-world/scene-10.png) · 2080 × 756 · SHA-256 `49e1a703a1a12db3118f701c59557bad449764fd8a3261abeefac39f150c7532`
+
+[Derivative](../../public/images/early-world/scene-10.jpg) · SHA-256 `3ab542c2c9bd4e34779b565c04f0f15774c68e257f1365c9ded27fe91736d0b9`
+
+<details><summary>Style pass prompt for the approved painting</summary>
+
+Chronos history lesson. Do a STYLE-ONLY REPAINT of the supplied image, keeping its exact panoramic full-bleed 2.75:1 ratio, entire field of view, camera, poses, action, silhouettes, count, relative scale, layout and overlap of the subjects and setting. Preserve facial features, age, natural skin tones, clothing, and equipment. No additions, new characters or inventions. Repaint by hand in luminous opaque GOUACHE with the sophisticated color sense of a contemporary editorial artist working from life. It should unmistakably read as a painting even reduced to banner size. Substantial change from the current high-render oil realism: confident broad, visible planes of matte color from a loaded flat brush with an occasional dry edge; a few sparkling marks of a fine brush at the focal point. Carve form with grouped lights and chromatic shadows, simplify distant detail, keep precise anatomy, believable faces, clear silhouettes. Natural, rich, grown-up palette: cool slate and mineral blues, deep blue greens, olive instead of lime, madder instead of scarlet, ochre, warm flax and earth. Preserve the local colors and atmosphere of THIS scene. Lively without candy saturation. No brown wash, sepia, flat grey filter, HDR, airbrush, cinematic orange glow, exaggerated chiaroscuro, theatrical skies, halos, golden rim light, god rays or religious illustration aesthetic. No children's cartoon style, outlines, vector art, plastic smoothness, photo details, artificial texture overlay or thick oil impasto. Let the event carry the drama through movement and expressions. A single edge-to-edge artwork. No writing, signature, watermark, borders, panels or UI.
+The European Alps, Copper Age. Maintain the small size of the one lone man walking away wearing a fur hat, striped brown and cream goatskin coat, leggings and hide shoes, leaving footprints. In his right hand exactly one plain slender straight length of unworked wood, like a walking staff, the same height as the man, one clean isolated straight silhouette with open blue mountains visible between the top of the staff and his shoulder. No attachments or cords. Copy this simple wooden pole directly from the supplied image. Preserve the snow track, glaciers and wisps of spindrift. Confident broad angled strokes in slate blues, muted violet greys, lichen ochre, chalk and cold white on snow. Cloud-filtered silver daylight on the ridge instead of a theatrical sunbeam.
+
+</details>
+
+<details><summary>Earlier generation instruction for the input illustration</summary>
 
 Create a single panoramic historical illustration for a beautifully illustrated young reader's history. Extra wide 2.75:1 landscape. Dramatic narrative composition and expressive masterful hand-painted oils, textured brushwork, deep shadows, exquisite lighting and vibrant natural colour. Clear focal action in middle 58% of width and middle two thirds of height with landscape or atmosphere extending to margins for crops. No text, no signage, no legible symbols or writing, no borders or panels. Copper Age around 3300 BCE in the European Alps. An ambitious overhead landscape shot looking down toward one lone traveller from behind in the middle distance far below. Surrounded by gigantic dark angular rocks in a narrow high pass, patches of white melting glacial ice, wind-driven spindrift, a steep craggy snowy Alpine skyline. Traveller is wrapped against the cold in a rough striped brown and beige stitched goatskin coat, fur hat, leggings and hide shoes. Carries a single long simple straight unfinished wooden bow stave. Windy weather. One trail of footprints crosses a snow patch toward the traveller. Silvery blue light and one shaft of sun. A small man isolated in a vast harsh place. No other people, historic tactical gear, modern items, dramatic wounds or body.
 
@@ -251,10 +345,28 @@ Create a single panoramic historical illustration for a beautifully illustrated 
 
 A surviving cup inspired the shape and colors. We don’t know who made it. Evidence in source.kerma.met-beaker.
 
-[Master](assets/early-world/scene-17.png) · 2079 × 756 · SHA-256 `506d835c7434cda34b1a4cd46879a227ef30f46542f65ca5394fa5be01e618c4`  
-[Derivative](../../public/images/early-world/scene-17.jpg) · SHA-256 `a9419eba93e950f204948fa21888e93d059736972514df5f7a9eb6cd104d1a1f`
+<a id="scene-17"></a>
 
-<details><summary>Generation instruction for the selected version</summary>
+**media.early-world.scene-17** · Approved gouache · The hand still supports a round-bottomed cup with a broad dark rim, pale band and red base. The potter is imagined.
+
+| Original Chronos illustration | Approved painting |
+| --- | --- |
+| ![Original illustration for The potter’s cup](https://raw.githubusercontent.com/dev-vibe/chronos-learning/ad6e4479abe691b0c342eb9b2efbd269acf816c4/public/images/early-world/scene-17.jpg) | ![The potter’s cup](assets/early-world/scene-17.png) |
+
+[Input JPEG](https://github.com/dev-vibe/chronos-learning/blob/ad6e4479abe691b0c342eb9b2efbd269acf816c4/public/images/early-world/scene-17.jpg) · SHA-256 `a9419eba93e950f204948fa21888e93d059736972514df5f7a9eb6cd104d1a1f`
+
+[Master](assets/early-world/scene-17.png) · 2080 × 756 · SHA-256 `c727edde2749f1ca345681a3011430d4bb9949b7dbee703865de01327c051eb7`
+
+[Derivative](../../public/images/early-world/scene-17.jpg) · SHA-256 `80e5d8176cb84cbe9126e53641991379333565329269302734dd06e2ac1196d8`
+
+<details><summary>Style pass prompt for the approved painting</summary>
+
+Chronos history lesson. Do a STYLE-ONLY REPAINT of the supplied image, keeping its exact panoramic full-bleed 2.75:1 ratio, entire field of view, camera, poses, action, silhouettes, count, relative scale, layout and overlap of the subjects and setting. Preserve facial features, age, natural skin tones, clothing, and equipment. No additions, new characters or inventions. Repaint by hand in luminous opaque GOUACHE with the sophisticated color sense of a contemporary editorial artist working from life. It should unmistakably read as a painting even reduced to banner size. Substantial change from the current high-render oil realism: confident broad, visible planes of matte color from a loaded flat brush with an occasional dry edge; a few sparkling marks of a fine brush at the focal point. Carve form with grouped lights and chromatic shadows, simplify distant detail, keep precise anatomy, believable faces, clear silhouettes. Natural, rich, grown-up palette: cool slate and mineral blues, deep blue greens, olive instead of lime, madder instead of scarlet, ochre, warm flax and earth. Preserve the local colors and atmosphere of THIS scene. Lively without candy saturation. No brown wash, sepia, flat grey filter, HDR, airbrush, cinematic orange glow, exaggerated chiaroscuro, theatrical skies, halos, golden rim light, god rays or religious illustration aesthetic. No children's cartoon style, outlines, vector art, plastic smoothness, photo details, artificial texture overlay or thick oil impasto. Let the event carry the drama through movement and expressions. A single edge-to-edge artwork. No writing, signature, watermark, borders, panels or UI.
+Ancient Kerma. Preserve this specific dark-skinned Nubian potter's face, pose and hand exactly. Highest priority: preserve the precise evidence-based shape and colors of the single pottery cup in his hand, identical aspect ratio, held at eye level, lip wider than height (14cm across by 10.8cm tall), subtly flared polished black upper section, irregular streaked pale middle band and ochre-red bowl with smooth convex bottom; no stem, no foot, no handle. Keep other pottery, Nile, palms, window. Soft bounced clay and daylight, deep aubergine shadows on rich brown skin, linen and a glint from the rim; remove theatrical shafts.
+
+</details>
+
+<details><summary>Earlier generation instruction for the input illustration</summary>
 
 Keep the first painting exactly as is EXCEPT replace the inaccurate long goblet with a small cup shaped and coloured just like the pottery in the second reference. The second is the real museum photo. Wide simple round-bottomed bowl with a smooth convex curve down to bottom, no pedestal, no foot or stem whatsoever. Height 10.8 cm in hand, width about 14 cm. Note the relative width at lip is greater than the height, wide softly flaring black lip, irregular streaked pale band around middle, ochre-red base. Make it new rather than damaged, carefully supported in his palm. Keep his pose and the dramatic lighting, ultra wide landscape ratio 2.75:1.
 
@@ -264,10 +376,28 @@ Keep the first painting exactly as is EXCEPT replace the inaccurate long goblet 
 
 Excavators found ovens and plant remains. The worker and the look of the room are imagined. Evidence in source.akkad.leilan.
 
-[Master](assets/early-world/scene-18.png) · 2079 × 756 · SHA-256 `4b35931664ceba4957b92addd6f72d6057674b6ab1d9d0ce6f102702138b42d2`  
-[Derivative](../../public/images/early-world/scene-18.jpg) · SHA-256 `84e56086a64186aed388bbdd069122e68d5c6d2f0fa7c6daf80a6331920cb959`
+<a id="scene-18"></a>
 
-<details><summary>Generation instruction for the selected version</summary>
+**media.early-world.scene-18** · Approved gouache · The worker carries barley in a shallow basket beside a clay oven. The room layout is conjectural.
+
+| Original Chronos illustration | Approved painting |
+| --- | --- |
+| ![Original illustration for The bakery at dawn](https://raw.githubusercontent.com/dev-vibe/chronos-learning/ad6e4479abe691b0c342eb9b2efbd269acf816c4/public/images/early-world/scene-18.jpg) | ![The bakery at dawn](assets/early-world/scene-18.png) |
+
+[Input JPEG](https://github.com/dev-vibe/chronos-learning/blob/ad6e4479abe691b0c342eb9b2efbd269acf816c4/public/images/early-world/scene-18.jpg) · SHA-256 `84e56086a64186aed388bbdd069122e68d5c6d2f0fa7c6daf80a6331920cb959`
+
+[Master](assets/early-world/scene-18.png) · 2080 × 756 · SHA-256 `99bb58fdf48c618e9d4ae6ddae8dced12e8fbc8fc7132ab8cde4aad826cfa544`
+
+[Derivative](../../public/images/early-world/scene-18.jpg) · SHA-256 `26cfb046574f0245d7300f9605a1990cdc8e6ebd0b4a69859c88dcc5ac0cbb05`
+
+<details><summary>Style pass prompt for the approved painting</summary>
+
+Chronos history lesson. Do a STYLE-ONLY REPAINT of the supplied image, keeping its exact panoramic full-bleed 2.75:1 ratio, entire field of view, camera, poses, action, silhouettes, count, relative scale, layout and overlap of the subjects and setting. Preserve facial features, age, natural skin tones, clothing, and equipment. No additions, new characters or inventions. Repaint by hand in luminous opaque GOUACHE with the sophisticated color sense of a contemporary editorial artist working from life. It should unmistakably read as a painting even reduced to banner size. Substantial change from the current high-render oil realism: confident broad, visible planes of matte color from a loaded flat brush with an occasional dry edge; a few sparkling marks of a fine brush at the focal point. Carve form with grouped lights and chromatic shadows, simplify distant detail, keep precise anatomy, believable faces, clear silhouettes. Natural, rich, grown-up palette: cool slate and mineral blues, deep blue greens, olive instead of lime, madder instead of scarlet, ochre, warm flax and earth. Preserve the local colors and atmosphere of THIS scene. Lively without candy saturation. No brown wash, sepia, flat grey filter, HDR, airbrush, cinematic orange glow, exaggerated chiaroscuro, theatrical skies, halos, golden rim light, god rays or religious illustration aesthetic. No children's cartoon style, outlines, vector art, plastic smoothness, photo details, artificial texture overlay or thick oil impasto. Let the event carry the drama through movement and expressions. A single edge-to-edge artwork. No writing, signature, watermark, borders, panels or UI.
+Akkadian Tell Leilan bakery. Preserve this particular Mesopotamian worker's face and beard, grip with both hands on the shallow wicker basket of barley, stray chaff and undyed clothing. Retain one distant figure, mudbrick doorway left and rounded clay oven with live coals right. Warm embers grounded in deep earthen red against quiet cool shadows on mud plaster. Natural early daylight from the door. Less orange firelight and no halo around the face. Focus on the grain, the weight of the basket and worker's concentration.
+
+</details>
+
+<details><summary>Earlier generation instruction for the input illustration</summary>
 
 Create a single panoramic historical illustration for a beautifully illustrated young reader's history. Extra wide 2.75:1 landscape. Dramatic narrative composition and expressive masterful hand-painted oils, textured brushwork, deep shadows, exquisite lighting and vibrant natural colour. Clear focal action in middle 58% of width and middle two thirds of height with landscape or atmosphere extending to margins for crops. No text, no signage, no legible symbols or writing, no borders or panels. Northern Mesopotamia Tell Leilan during the Akkadian empire. Intimate view inside a working mud-brick bakery at dawn. One tired adult worker with short dark curly hair and a trimmed beard in a plain sleeveless undyed woven garment with a large shallow wicker basket of barley, pauses mid-step, backlit by fiery copper orange light coming from a massive round clay baking oven with glowing coals set low in the ground to his side. Another worker just a small silhouette through a thick sunlit doorway. Focus on the face and the grain. Whirling chaff. Deep cool shadows. Small grains and chaff littering packed earth floor. No metal tools, no chimney or modern ovens, no pyramids, architecture simple, no soldiers, no torches.
 
@@ -277,10 +407,28 @@ Create a single panoramic historical illustration for a beautifully illustrated 
 
 Letters tell us what the donkeys carried. This stretch of mountain trail is imagined. Evidence in source.exchange.michel-2020, source.exchange.veenhof-2013.
 
-[Master](assets/early-world/scene-19.png) · 2079 × 756 · SHA-256 `8b6e364aba86a72416b9190f9d0c14489b1ca17a50da5a530516662881db03ce`  
-[Derivative](../../public/images/early-world/scene-19.jpg) · SHA-256 `f187efa09cc9b1d846d253d29471bef93bf5b7ec0f3233c6441fd77891d74dde`
+<a id="scene-19"></a>
 
-<details><summary>Generation instruction for the selected version</summary>
+**media.early-world.scene-19** · Approved gouache · A walking merchant leads a loaded donkey with two others following on the mountain path.
+
+| Original Chronos illustration | Approved painting |
+| --- | --- |
+| ![Original illustration for The road to Kanesh](https://raw.githubusercontent.com/dev-vibe/chronos-learning/ad6e4479abe691b0c342eb9b2efbd269acf816c4/public/images/early-world/scene-19.jpg) | ![The road to Kanesh](assets/early-world/scene-19.png) |
+
+[Input JPEG](https://github.com/dev-vibe/chronos-learning/blob/ad6e4479abe691b0c342eb9b2efbd269acf816c4/public/images/early-world/scene-19.jpg) · SHA-256 `f187efa09cc9b1d846d253d29471bef93bf5b7ec0f3233c6441fd77891d74dde`
+
+[Master](assets/early-world/scene-19.png) · 2080 × 756 · SHA-256 `4979a6756fbd06356b82d7b7a54b0d0e16dbcaeeaf8da90f96054c9c03bb228e`
+
+[Derivative](../../public/images/early-world/scene-19.jpg) · SHA-256 `07d8384f373dd6b61be0ed5d337b2866f39179496090e6bef5caf3d893edf677`
+
+<details><summary>Style pass prompt for the approved painting</summary>
+
+Chronos history lesson. Do a STYLE-ONLY REPAINT of the supplied image, keeping its exact panoramic full-bleed 2.75:1 ratio, entire field of view, camera, poses, action, silhouettes, count, relative scale, layout and overlap of the subjects and setting. Preserve facial features, age, natural skin tones, clothing, and equipment. No additions, new characters or inventions. Repaint by hand in luminous opaque GOUACHE with the sophisticated color sense of a contemporary editorial artist working from life. It should unmistakably read as a painting even reduced to banner size. Substantial change from the current high-render oil realism: confident broad, visible planes of matte color from a loaded flat brush with an occasional dry edge; a few sparkling marks of a fine brush at the focal point. Carve form with grouped lights and chromatic shadows, simplify distant detail, keep precise anatomy, believable faces, clear silhouettes. Natural, rich, grown-up palette: cool slate and mineral blues, deep blue greens, olive instead of lime, madder instead of scarlet, ochre, warm flax and earth. Preserve the local colors and atmosphere of THIS scene. Lively without candy saturation. No brown wash, sepia, flat grey filter, HDR, airbrush, cinematic orange glow, exaggerated chiaroscuro, theatrical skies, halos, golden rim light, god rays or religious illustration aesthetic. No children's cartoon style, outlines, vector art, plastic smoothness, photo details, artificial texture overlay or thick oil impasto. Let the event carry the drama through movement and expressions. A single edge-to-edge artwork. No writing, signature, watermark, borders, panels or UI.
+Old Assyrian merchant in Anatolia. Preserve exactly one man, his expression and rust-striped shawl, and THREE pack donkeys, one close grey donkey on a continuous rope halter carrying balanced bundles and TWO smaller loaded donkeys on the same winding pass. Keep relative placement and path width, the river below at right, rocky foreground, ridge and snow. Clear mountain light without a dramatic sunbeam. Cool atmospheric blue and olive landscape, warm stone, unbleached flax and toned-down brick reds. No riders, saddles or new equipment.
+
+</details>
+
+<details><summary>Earlier generation instruction for the input illustration</summary>
 
 Create a single panoramic historical illustration for a beautifully illustrated young reader's history. Extra wide 2.75:1 landscape. Dramatic narrative composition and expressive masterful hand-painted oils, textured brushwork, deep shadows, exquisite lighting and vibrant natural colour. Clear focal action in middle 58% of width and middle two thirds of height with landscape or atmosphere extending to margins for crops. No text, no signage, no legible symbols or writing, no borders or panels. A tense high mountain pass, Old Assyrian trade about 1900 BCE. A sturdy grey donkey in close foreground peers around an outcrop toward us, accompanied by one merchant with a short black curly beard walking, wearing a plain belted off-white wool wrap tunic and rust striped shawl. The donkey has a rope halter, two modest balanced bundles wrapped in weathered woven cloth, one either side over a pad across its back. Behind, two smaller pack donkeys in single file on a clearly walkable winding hillside path, edge of steep ravine. Wild uplands of Anatolia, high stone crags, tiny silver thread of river far below. Cool blue shadow and a diagonal shaft of warm sun on the donkey, wind stirring the cloth. No riders, military equipment, horses, wheels, modern pack frames, camels or monuments.
 
