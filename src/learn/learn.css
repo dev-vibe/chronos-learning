@@ -244,3 +244,6 @@ h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500}
 @media(max-width:620px){
   .hero-media[data-media-id="media.early-world.scene-9"]{object-position:18% center}
 }
+
+/* Keep all three riders in view when the panorama is cropped on phones. */
+.hero-media[data-media-id="media.diplomacy.ford"]{object-position:86% center}

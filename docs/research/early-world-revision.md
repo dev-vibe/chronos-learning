@@ -172,9 +172,9 @@ The reader remembered the owls, army and heated bones. Keep the court’s belief
 
 What could you ask of a brother who once tried to beat you in battle? Read a murder complaint and a treaty to find out what an enemy could ask of a king he called his brother.
 
-See the separate lesson record in #112. Both banks make the crossing readable. Carlin approved the other changes. Awaiting the corrected view.
+Carlin approved the gouache of the crossing. The [lesson record](diplomacy-and-rivalry-in-the-late-bronze-age.md#image-lifecycle) documents the final painting. The gallery header, tile and lesson share this artwork.
 
-Reviewed separately in #112 · 2 checks retained · Retained opening image · media.diplomacy.ford
+Reviewed separately in #112 · 2 checks retained · Approved gouache · media.diplomacy.ford
 
 ## Artwork and delivery
 
