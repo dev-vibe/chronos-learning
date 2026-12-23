@@ -281,4 +281,77 @@ Use the cart instead of a list of peoples, a missed share of food instead of an 
 
 ## Learner-prototype review
 
-Review in progress.
+Prototype lesson ID: lesson.bronze-age.transformation  
+Research-note identity/version: the-late-bronze-age-transformation v2  
+Preview route: [World History 24 in audit mode](https://chronos-learning-7sczuirkk-dev-vibes-projects.vercel.app/audit?on&next=/learn/lesson.bronze-age.transformation)  
+Prototype commit: dae3e21fbdcdd3860096dfe229b7a84a8805bc61  
+Validation tier: high-risk  
+Deterministic prototype gate: pass
+
+### Media intentions
+
+The [development annotations](../../content/prototype-reviews/the-late-bronze-age-transformation.ts) correspond to the media decisions above. In the hosted draft the text carries every point without final images. The cart, the ship and the tablets are different records. Never draw the Egyptian scene as an eyewitness view of Ugarit.
+
+### Targeted passes (Stage 14D)
+
+Independent combined editor on the early learner export, then separate readers for the revised story, questions and feedback. The first export omitted per-option feedback due to a local argument error. Discarded that feedback pass and an initial read where the choices were visible. Regenerated the exports with explicit flags and checked their boundaries. Three valid cold reads below. No human child testing.
+
+| Pass | Reader | Flags | Disposition |
+| --- | --- | --- | --- |
+| Names | Combined editor, then cold readers | Recipient vague, groups and cities crowded | Name Cyprus, keep one ancient group, make terms tappable without an opening list |
+| Points and details | Combined editor | Lost work implicit, voyage skipped a step | Name the lost customer and show why a ship might turn back. Cut the shovel detour |
+| Plain words | Combined editor, readers | Payday, script name, scribes | Sale, surviving writing, explain the scribes’ work |
+| Questions | Editor and feedback readers | Original trade question tested the wrong worker. Early hint echoed the answer | Use the carving and the report. Refer to each king’s particular account on retry |
+
+### Kid read (Stage 14C)
+
+Fresh agent sessions saw only the story first, then questions, then choices, hints and definitions. Feedback readers saw the export with per-option replies. These are editorial simulations.
+
+| Round | Restatements | Answers | Section points | Retelling | Flags and edits |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Sort of / yes | B, sail before food runs out | Matched | Several kingdoms, hunger and lost work | Wanted news of help. Added a separate letter and kept its date open |
+| 2 | Sort of / yes | B, sail because stores might be empty | Matched | Children, possible migration, several causes | Narrowed the question to the carving. Removed the up-front name panel and explained scribes |
+| 3 | Sort of / yes | B with reason and both limits, sail to avoid starvation | Matched all six teaching points | Several kingdoms fell, food and work at risk, drought and danger could interact | Recognized the question but hesitated about the strength of the link before seeing options. Preserve this as a remaining clarity concern at the three-round cap |
+
+First round's question restatements (word for word):
+
+1. “What clues make people think the Sea Peoples might have been on those seven ships?”
+2. “Would I risk sending food now or wait until it’s safer? I’d pick one and use something from the story to explain why.”
+
+Final reader: “What’s in the Egyptian picture that makes people think the same groups might’ve attacked Ugarit?” and “Would I risk sailing past enemy ships to get food to people now, or wait?” The reader was unsure how the picture connects the crews to Ugarit, then distinguished fighting at sea in the same period from proof of the attack. The merchant’s purpose became clear at the ruined palace. The reader pictured the children, the overturned ship and the thin rings, distinguished the imagined delivery, and would tap Enkomi.
+
+Feedback reader: A points to the pharaoh’s list, B explains the fit and limits, C compares the overturned ship and letter. Neither retry reveals the answer. Watch for a reader assuming that similar details identify the same ships.
+
+Question checker: no flags.
+
+### Author quality check (Stage 14B)
+
+Checked by Codex, 2026-12-23. Local Vite Learn shell with browser-local audit mode, 390 × 844 and 1366 × 900 in light and dark, reduced motion. GitHub connector used because shell Git could not reach the network. Local checks used an isolated copy of the existing Chronos project with all five authored TypeScript files verified against the branch. Vercel builds the full GitHub tree.
+
+| Question area | Result | Evidence and disposition |
+| --- | --- | --- |
+| Mental model | Pass | Final retelling connected closures to hunger and work, named competing pressures |
+| Section points | Pass | All six returned unaided or in the point check |
+| Cumulative learning | Pass | Earlier copper shipments and Hittite power now have consequences for a family |
+| Momentum | Pass | The warning precedes the timeline. The merchant’s order pays off at the palace |
+| Cognitive load | Pass | Place anchors retained on tap. The first screen leads straight into the crisis |
+| Headings | Pass | Literal subjects and decision |
+| Prompt fit | Revise | First question accurately paraphrased but only partial confidence before options in all three reads. No clean confidence pass claimed. Ask Carlin to judge whether the remaining uncertainty is productive before release |
+| Evidence reasoning | Pass | The letter and carvings stand apart, and the voyage is hypothetical |
+| Proportionality | Pass | Loss of kingdoms across decades, local recovery and no named culprit at Ugarit |
+| First encounter | Pass | The reader could describe a merchant and the fate of the order |
+| Visual value | Pass at draft stage | The opening works without images. Final fidelity checks deferred |
+| Meaning | Pass | Hungry families and endangered crews give reasons to argue either choice |
+| Story | Pass | Cart, capsized ship and burned palace remembered |
+| Next action | Pass | Wrong answer, retry, written save and explicit finish control exercised up to the point of completion. No submission or award |
+| Research integrity | Pass for prototype | Direct locators above. Historical owner review pending |
+| Rights, media and accessibility | Pass for prototype | Text only, no final art cleared, no horizontal overflow at checked sizes. Full release accessibility tests pending |
+| Technical integrity | Pass | Prototype gate, question checker and Chronos typecheck passed. No release changes |
+
+### Product/editorial review
+
+Reviewer: Carlin  
+State: pending  
+Material decisions: story and first question, illustrated harbor opening, relief comparison, map, Pylos evidence and proposed Sea Peoples Enigma card.  
+Blocking findings: no release before owner review of the prototype and resolution of the first-question flag.  
+Explicit safe deferrals: optional workshop micrograph and final asset work after approval.
