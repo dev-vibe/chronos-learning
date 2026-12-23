@@ -17,6 +17,9 @@ import { derivePromptRequirementState } from './prompt-requirements';
 import { JourneySwitcher } from '../app/JourneySwitcher';
 import { worldSpineRoadmap } from '../../content/world-spine/roadmap';
 import { continuation, discoveryAccess, lessonPath } from '../domains/journeys/discoveryAccess';
+import { bronzeAgeCase } from '../../content/investigations/bronze-age';
+import { canInvestigate, hostLesson } from '../domains/investigations';
+import { InvestigationWorkspace } from './InvestigationWorkspace';
 import { FirstTablets, tabletStudyIndex } from './FirstTablets';
 import { LessonPreview } from './LessonPreview';
 import { createJourneyDrawerState, JourneyDrawer, orderedJourneyEntries } from './JourneyDrawer';
@@ -206,6 +209,9 @@ function LearnStatusShell({
 
 export function LearnApp({ lessonId, gatewayFactory = createProgressGateway }: { lessonId: string; gatewayFactory?: () => Promise<LearnProgressGateway> }) {
   const studyIndex = tabletStudyIndex(lessonId, window.location.search);
+  const investigation = lessonId === hostLesson && new URLSearchParams(window.location.search).get('study') === 'bronze-age' &&
+    canInvestigate(bronzeAgeCase, chronosContent);
+  const optionalStudy = investigation || studyIndex >= 0;
   const lesson = lessonById.get(lessonId);
   const journey = lesson ? findJourney(lesson.id) : undefined;
   const entries = journey ? orderedJourneyEntries(journey) : [];
@@ -262,7 +268,7 @@ export function LearnApp({ lessonId, gatewayFactory = createProgressGateway }: {
       const summaries = await selected.loadJourneySummaries(publishedIds);
       if (!active) return;
       const locked = journey.kind === 'world-history' && !discoveryAccess(chronosContent, summaries, lessonId).accessible;
-      const detailed = locked || studyIndex >= 0 ? createJourneyDrawerState(lessonId) : await selected.load(lessonId);
+      const detailed = locked || optionalStudy ? createJourneyDrawerState(lessonId) : await selected.load(lessonId);
       if (active) {
         setCurrentProgress(detailed);
         setJourneySummaries(summaries);
@@ -270,7 +276,7 @@ export function LearnApp({ lessonId, gatewayFactory = createProgressGateway }: {
       }
     }).catch(() => { if (active) setError('Progress could not be loaded. Check your connection and retry.'); });
     return () => { active = false; };
-  }, [lessonId, lesson, journey, loadAttempt, gatewayFactory, studyIndex]);
+  }, [lessonId, lesson, journey, loadAttempt, gatewayFactory, optionalStudy]);
 
   const access = useMemo(() => journey?.kind === 'world-history'
     ? discoveryAccess(chronosContent, journeySummaries, lessonId)
@@ -283,7 +289,7 @@ export function LearnApp({ lessonId, gatewayFactory = createProgressGateway }: {
   }, []);
 
   useEffect(() => {
-    if (!state || !access.accessible || studyIndex >= 0) return;
+    if (!state || !access.accessible || optionalStudy) return;
     let active = true;
     const timers = new Map<string, number>();
     const recorded = new Set(state.exploredSectionIds);
@@ -317,7 +323,7 @@ export function LearnApp({ lessonId, gatewayFactory = createProgressGateway }: {
     }), { rootMargin: [inset(.15), '0px', inset(.65), '0px'].join(' '), threshold: [0, .01] });
     document.querySelectorAll('[data-section-id]').forEach((node) => observer.observe(node));
     return () => { active = false; observer.disconnect(); timers.forEach(timer => window.clearTimeout(timer)); };
-  }, [lessonId, Boolean(state), guessLocked, studyIndex, access.accessible, viewportHeight]);
+  }, [lessonId, Boolean(state), guessLocked, optionalStudy, access.accessible, viewportHeight]);
 
   const navigate = (id: string) => { const target = document.getElementById(id); if (!target) { focusGuessGate(); return; } target.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); target.focus({ preventScroll: true }); };
   const requirement = useMemo(() => derivePromptRequirementState(lesson?.promptIds ?? [], promptById, state?.responses ?? {}), [lesson, state?.responses]);
@@ -328,15 +334,17 @@ export function LearnApp({ lessonId, gatewayFactory = createProgressGateway }: {
   if (!state) return error
     ? <LearnStatusShell theme={theme} onTheme={toggleTheme} icon={<BookOpen />} eyebrow="Progress unavailable" title="We couldn’t open your progress." body={error} actions={<button className="primary" onClick={retryLoad}>Retry loading progress</button>} />
     : <LearnStatusShell theme={theme} onTheme={toggleTheme} icon={<Compass />} eyebrow="Opening lesson" title={`Opening ${lesson.title}…`} body="Gathering your journey and saved progress." busy />;
-  if (studyIndex >= 0) {
+  if (optionalStudy) {
     return <div className="learn-app" data-theme={theme}>
       <GlobalNavigation theme={theme} onTheme={toggleTheme} onWorldHistory={openDrawer}
         worldHistoryOpen={drawer} auditMode={unlockPreviewLessonsEnabled()} />
       <JourneyDrawer open={drawer} onClose={() => setDrawer(false)} onNavigate={() => undefined} showCurrentSections={false}
         lesson={lesson} journey={journey} summaries={journeySummaries} currentState={createJourneyDrawerState(lessonId, journeySummaries[lessonId])} returnFocus={menuRef} />
-      <header className="mobile-progress"><span className="mobile-progress-spacer" aria-hidden="true" /><div><strong>The first tablets</strong><span>Object {studyIndex + 1} of 2</span></div><button className="icon-button" onClick={toggleTheme} aria-label={'Use ' + (theme === 'light' ? 'dark' : 'light') + ' theme'}>{theme === 'light' ? <Moon /> : <Sun />}</button></header>
+      <header className="mobile-progress"><span className="mobile-progress-spacer" aria-hidden="true" /><div>{investigation ? <><strong>Bronze Age</strong><span>Investigation</span></> : <><strong>The first tablets</strong><span>Object {studyIndex + 1} of 2</span></>}</div><button className="icon-button" onClick={toggleTheme} aria-label={'Use ' + (theme === 'light' ? 'dark' : 'light') + ' theme'}>{theme === 'light' ? <Moon /> : <Sun />}</button></header>
       <main className="lesson">
-        <FirstTablets key={lesson.id} lesson={lesson} index={studyIndex} returnHref="/home" />
+        {investigation
+          ? <InvestigationWorkspace key={gatewayRef.current.workspaceProfile} profile={gatewayRef.current.workspaceProfile ?? 'guest'} />
+          : <FirstTablets key={lesson.id} lesson={lesson} index={studyIndex} returnHref="/home" />}
       </main>
     </div>;
   }

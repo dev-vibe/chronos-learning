@@ -23,6 +23,8 @@ import { useChronosTheme } from '../theme/useChronosTheme';
 import type { ChronosRoute } from './routes';
 import { GlobalNavigation } from './GlobalNavigation';
 import { tabletStudyHref, tabletStudyAvailable } from '../learn/FirstTablets';
+import { bronzeAgeCase } from '../../content/investigations/bronze-age';
+import { canInvestigate, caseHref } from '../domains/investigations';
 import { CardShelf } from './CardShelf';
 import '../learn/learn.css';
 import './app.css';
@@ -189,6 +191,11 @@ function LibraryPage({ content, snapshot, summaries, onOpenWorldHistory, drawerO
         <a href="#your-cards"><Bookmark aria-hidden="true" />Your cards</a>
       </div>
     </div>
+    {canInvestigate(bronzeAgeCase, content) && <a className="case-feature" href={caseHref}>
+      <div><span>Investigation · Five sources</span><strong>{bronzeAgeCase.title}</strong>
+        <span>Test a theory <ArrowRight size={17} aria-hidden="true" /></span></div>
+      <ResponsiveMedia media={content.media.find(m => m.id === bronzeAgeCase.openingMediaId)!} alt="" sizes="(max-width: 620px) 30vw, 380px" />
+    </a>}
     <section className="dashboard-section library-subjects" aria-labelledby="subjects-title">
       <div className="section-title"><h2 id="subjects-title">People, places, and evidence</h2></div>
       <div className="subject-grid">{subjects.map((lesson) => {

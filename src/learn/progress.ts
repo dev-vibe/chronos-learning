@@ -20,6 +20,7 @@ export type PassNotice = { lessonId: string; cardIds: string[]; feedback?: strin
 export type ReturnedNotice = { lessonId: string; feedback: string };
 export type ReviewInbox = { pending?: { lessonId: string }[]; passes: PassNotice[]; returned: ReturnedNotice[]; waitingForMyReview: number };
 export interface LearnProgressGateway {
+  readonly workspaceProfile?: string;
   load(lessonId: string): Promise<LearnState>;
   loadJourneySummaries(lessonIds: readonly string[]): Promise<Record<string, JourneyProgressSummary>>;
   markSection(lessonId: string, sectionId: string): Promise<LearnState>;
@@ -134,6 +135,7 @@ const mapReview = (row: any): LessonReview | undefined => {
 };
 
 export class SupabaseLearnGateway implements LearnProgressGateway {
+  get workspaceProfile() { return this.learnerId; }
   private active: ActiveLearner;
   /** `active` says whether this sign-in is acting as itself, a kid profile, or in parent view. */
   constructor(private learnerId: string, private client: SupabaseClient = supabase, active?: ActiveLearner) {
