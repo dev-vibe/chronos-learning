@@ -48,6 +48,12 @@ Evidence awareness supports the historical explanation. Repeated reminders that 
 
 At Stage 3B, include a plain sentence explaining why the subject matters historically. At Stage 14B, check what a learner could tell someone about the subject after reading. If the retelling consists mainly of cautions about evidence while omitting the defining development or achievement, mark the draft **blocking** and rewrite its argument before handoff.
 
+### What would make someone keep reading?
+
+Before narrowing the scope, ask what a curious reader would most want to hear about. Look for the person, mystery, discovery or reversal people remember about this subject. Investigate the strongest version that could be true. If the evidence leaves a live question, bring the reader into it. Tell them what happened, why people have proposed that explanation and where the trail runs out. Weigh explanations by their support. A famous story with no credible basis can be left out or explained as a later belief.
+
+For a great upheaval, establish the scale and speed and what stopped working for real people. Show the loss before qualifying its reach. For instance, a kingdom can disappear within a lifetime while workshops across the sea stay busy. The second fact should make the first more interesting to explain.
+
 ### First encounters
 
 Check the learner’s path before settling the scope. Is this the first sustained visit to a people or society? A dot on an earlier map, a passing mention or an optional journey the learner may never open does not count. On a return visit, recall something familiar and show what changed when that helps. A new region, period or community within a familiar civilization may deserve a fresh introduction. For a survey, choose the community the story actually follows.
@@ -165,4 +171,4 @@ These are provisional possibilities. Approval covers direction only. Keep resear
 
 The note itself is the packet. Link the ledger and challenge analysis rather than restating them. Add the provisional synthesis, why the subject matters historically, what competing explanations or missing tests would change, what belongs in a deeper journey, and any specific decision needed. Resolve or explicitly block on any pre-drafting condition.
 
-Stop after sharing the decision card and linked packet (owner touchpoint 1). Share the actual analytical outcome, not merely a report that a search was performed. Do not begin Stage 4, settle the durable understanding, select claims for learner treatment, storyboard sections, draft prose or prompts, plan final media or a card, or build the Learn-shell prototype until the product owner has considered the findings and responded. Record that response and any requested follow-up research in the note. If the response exposes a missing evidence class or materially changes the historical model, repeat Stages 3A–3B.
+Stop after sharing the decision card and linked packet (owner touchpoint 1). Share the actual analytical outcome, not merely a report that a search was performed. Do not begin Stage 4, settle the durable understanding, select claims for learner treatment, storyboard sections, draft prose or prompts, plan final media or a card, or build the Learn-shell prototype until the product owner has considered the findings and responded. Record that response and any requested follow-up research in the note. If an edit needs new evidence, extend the audit where it matters. Apply a clear owner instruction directly. Return to Stage 3B only if the findings change the central explanation in a way the owner has yet to consider or there is a genuine choice left open.
