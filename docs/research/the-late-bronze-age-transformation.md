@@ -146,7 +146,6 @@ Searched the 1976–2026 literature and older arguments through archaeological j
 | claim.collapse.metal Twelfth-century metalworking at Enkomi included likely remelting of bronze scrap, a practice already known there. | interpretation | moderate | cyprus.metal | Selected workshop residues. No direct link to a single shortage. | Individual testimony | Bronze workers on Cyprus | Reviewed |
 | claim.collapse.scale Over decades around 1200 BCE a system of palaces and exchange broke down across much of the eastern Mediterranean, while some towns and crafts continued. | interpretation | high | region.crisis region.sites cyprus.town region.systems | No sudden uniform end to human settlement or all exchange. | Individual testimony | Seven enemy ships, The fall of the palaces, Why so many kingdoms fell, Bronze workers on Cyprus | Reviewed |
 | claim.collapse.help In RS 88.2009 an official tells Ugarit’s elders to defend the town until reinforcements arrive. | observation | high | region.crisis | Neither its connection to the seven ships nor the arrival of aid is established. | Individual testimony | Seven enemy ships | Reviewed |
-
 | claim.collapse.watch Pylos lists groups of men, possibly watching the coast. | interpretation | moderate | catalog killen photo | No named enemy. | Tablet | The fall of the palaces | Reviewed |
 
 ## Central claim support
@@ -260,7 +259,7 @@ See the [six authored definitions, section anchors and sources](../../content/le
 | ships | section.collapse.ships | Seven enemy ships | reconstruction | letter fleet ports scale help | Painterly interpretation | At a port of Ugarit, a crew scans the horizon beside cargo. Keep the attackers distant and unidentified. | Text and dev annotation | Recommended | Approved |
 | sea-peoples | section.collapse.sea-peoples | The Sea Peoples | evidence | wall peoples fleet letter empire loss | evidence | Inspect the ox cart and children in the land relief and a separate overturned ship in the naval relief. | Text and dev annotation | Recommended | Approved |
 | port | section.collapse.port | A merchant in Ugarit | map | ports work orders | map | Find Ugarit on the Syrian coast, Cyprus opposite, Egypt to the south, Greece to the west and the Hittite heartland to the north. | Text and dev annotation | Recommended | Approved |
-| collapse | section.collapse.collapse | The fall of the palaces | evidence | loss orders ports empire clay scale | evidence | A palm-sized record from Pylos survives because the palace burned. Identify a real tablet and what it records. | Text and dev annotation | Recommended | Approved |
+| collapse | section.collapse.collapse | The fall of the palaces | evidence | loss orders ports empire clay scale | evidence | A clay record from Pylos survives because the palace burned. Identify a real tablet and what it records. | Text and dev annotation | Recommended | Approved |
 | causes | section.collapse.causes | Why so many kingdoms fell | other | dry pressure fleet loss scale | other | The grain example is hypothetical and belongs in words. | Text and dev annotation | Text only | No image |
 | cyprus | section.collapse.cyprus | Bronze workers on Cyprus | evidence | town metal scale orders fleet | evidence | Magnify the metal beads in workshop debris from Enkomi. Distinguish the trace from the inference about reuse. | Text and dev annotation | Optional if phase-secure | Omitted |
 | choice | section.collapse.choice | A decision at the harbor | other | Story | other | Use only details already in the story. | Text and dev annotation | Text only | No image |
@@ -349,7 +348,7 @@ Checked by Codex, 2026-12-23. Local Vite Learn shell with browser-local audit mo
 | Meaning | Pass | Hungry families and endangered crews give reasons to argue either choice |
 | Story | Pass | Cart, capsized ship and burned palace remembered |
 | Next action | Pass | Wrong answer, retry, written save and explicit finish control exercised up to the point of completion. No submission or award |
-| Research integrity | Pass for prototype | Direct locators above. Historical owner review pending |
+| Research integrity | Pass for prototype | Direct locators above. Owner approved the prototype |
 | Rights, media and accessibility | Pass for prototype | Text only, no final art cleared, no horizontal overflow at checked sizes. Full release accessibility tests pending |
 | Technical integrity | Pass | Prototype gate, question checker and Chronos typecheck passed. No release changes |
 
@@ -515,4 +514,8 @@ Reviewer/date/status — Codex, 2026-12-23, approved.
 
 ## Final sign-off
 
-Prototype approved by Carlin, 2026-12-23. Implementation and release gates passed. Two prompt fingerprints recorded. The unregistration helper missed the quoted lessonId key. Restored the empty registry and verified removal, retaining the archived review. Local draft rendered all five images at 390 and 1366 CSS pixels. Light and dark checks, retry and saved response passed. The scoped media build verified five inputs and thirteen derivatives. Blob delivery pending. Hosted owner check pending.
+Prototype approved by Carlin, 2026-12-23. Implementation and release gates passed. Two prompt fingerprints recorded. The unregistration helper left the draft review registered. Restored the empty registry and verified removal, retaining the archived review. Local draft rendered all five images at 390 and 1366 CSS pixels. Light and dark checks, retry and saved response passed. The scoped media build verified five inputs and thirteen derivatives. Content validation, Chronos typecheck and assets check passed. Local Node 24 test run passed 357 tests across 51 files, with four workers and a 20s test timeout. Added the retrieval bridge to Kadesh and updated the two ordered journey expectations.
+
+Vercel Blob release at 128e1aadcf846c2e9badb080ba783da10b3803de, 2026-12-23. IDs: media.collapse.harbor media.collapse.ship media.collapse.cart media.collapse.locator media.collapse.tablet. Verified five private source checksums and anonymous denial, thirteen public MIME types and checksums, and all eighteen backup objects. The upload job emitted receipt SHA-256 58f8627291627b11aa65efa15205e46bf58a3cd38a76d4ea432ab95b700042d7 before the temporary deployment reported an empty output directory. Imported the matching receipt and verified all paths offline. The actual lesson preview uses the standard build.
+
+Hosted owner check pending.
