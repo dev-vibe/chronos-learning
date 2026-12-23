@@ -272,12 +272,26 @@ export function LearnApp({ lessonId, gatewayFactory = createProgressGateway }: {
     return () => { active = false; };
   }, [lessonId, lesson, journey, loadAttempt, gatewayFactory, studyIndex]);
 
+  const access = useMemo(() => journey?.kind === 'world-history'
+    ? discoveryAccess(chronosContent, journeySummaries, lessonId)
+    : { accessible: true, steps: [] }, [journey, journeySummaries, lessonId]);
+  const [viewportHeight, setViewportHeight] = useState(() => window.innerHeight);
   useEffect(() => {
-    if (!state || studyIndex >= 0) return;
+    const measure = () => setViewportHeight(window.innerHeight);
+    window.addEventListener('resize', measure);
+    return () => window.removeEventListener('resize', measure);
+  }, []);
+
+  useEffect(() => {
+    if (!state || !access.accessible || studyIndex >= 0) return;
     let active = true;
     const timers = new Map<string, number>();
     const recorded = new Set(state.exploredSectionIds);
+    // Measure the reading band from viewport height. Percentage margins can
+    // collapse to zero on wide screens when resolved against the root width.
+    const inset = (fraction: number) => '-' + Math.round(viewportHeight * fraction) + 'px';
     const observer = new IntersectionObserver((items) => items.forEach((item) => {
+      if (!active) return;
       const id = (item.target as HTMLElement).dataset.sectionId!;
       if (!item.isIntersecting) {
         window.clearTimeout(timers.get(id));
@@ -300,16 +314,13 @@ export function LearnApp({ lessonId, gatewayFactory = createProgressGateway }: {
           if (active) setError('Section progress could not be saved. Your lesson remains open.');
         }
       }, 900));
-    }), { rootMargin: '-15% 0px -65% 0px', threshold: [0, .01] });
+    }), { rootMargin: [inset(.15), '0px', inset(.65), '0px'].join(' '), threshold: [0, .01] });
     document.querySelectorAll('[data-section-id]').forEach((node) => observer.observe(node));
     return () => { active = false; observer.disconnect(); timers.forEach(timer => window.clearTimeout(timer)); };
-  }, [lessonId, Boolean(state), guessLocked, studyIndex]);
+  }, [lessonId, Boolean(state), guessLocked, studyIndex, access.accessible, viewportHeight]);
 
   const navigate = (id: string) => { const target = document.getElementById(id); if (!target) { focusGuessGate(); return; } target.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); target.focus({ preventScroll: true }); };
   const requirement = useMemo(() => derivePromptRequirementState(lesson?.promptIds ?? [], promptById, state?.responses ?? {}), [lesson, state?.responses]);
-  const access = useMemo(() => journey?.kind === 'world-history'
-    ? discoveryAccess(chronosContent, journeySummaries, lessonId)
-    : { accessible: true, steps: [] }, [journey, journeySummaries, lessonId]);
   const worldSpineChapter = worldSpineRoadmap.find((chapter) => chapter.nodes.some((node) => node.id === lessonId));
   const breadcrumbChapter = journey?.kind === 'world-history' ? worldSpineChapter?.title : entries[currentIndex]?.chapter.title;
   if (!lesson) return <LearnStatusShell theme={theme} onTheme={toggleTheme} icon={<BookOpen />} eyebrow="Lesson not found" title="This archive entry isn’t available." body="Check the lesson address or return to the first published World History lesson." actions={<><a className="primary" href={`/learn/${firstPublishedLessonId}`}>Open World History</a><a className="secondary" href="/home">Return Home</a></>} />;

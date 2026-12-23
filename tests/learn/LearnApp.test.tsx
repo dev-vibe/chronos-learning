@@ -2,7 +2,7 @@ import { BLOB_ORIGIN } from '../../src/media/blob';
 // @vitest-environment jsdom
 import React from 'react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
+import { act, cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { LearnApp } from '../../src/learn/LearnApp';
 import { lessonIdFromPath } from '../../src/learn/route';
@@ -65,6 +65,45 @@ describe('Learn route and interactions', () => {
       expect(gateway.submit).not.toHaveBeenCalled();
     } finally {
       window.history.replaceState({}, '', origin);
+    }
+  });
+  it('measures reading position by viewport height and cancels a fleeting visit', async () => {
+    const gateway = new TestGateway();
+    let observer!: IntersectionObserverCallback;
+    let margin: string | undefined;
+    vi.stubGlobal('innerHeight', 800);
+    vi.stubGlobal('IntersectionObserver', class {
+      constructor(callback: IntersectionObserverCallback, options?: IntersectionObserverInit) {
+        observer = callback;
+        margin = options?.rootMargin;
+      }
+      observe() {}
+      disconnect() {}
+    });
+    render(<LearnApp lessonId="lesson.uruk.first-city" gatewayFactory={async () => gateway} />);
+    await screen.findByRole('heading', { name: 'Uruk: Life in an Early City' });
+    expect(margin).toBe('-120px 0px -520px 0px');
+    const target = document.querySelector<HTMLElement>('[data-section-id]')!;
+    const bounds = target.getBoundingClientRect();
+    const visibility = (isIntersecting: boolean) => observer([{
+      target, isIntersecting, boundingClientRect: bounds, intersectionRect: bounds,
+      intersectionRatio: isIntersecting ? 1 : 0, rootBounds: null, time: performance.now(),
+    }], {} as IntersectionObserver);
+    vi.useFakeTimers();
+    try {
+      await act(async () => {
+        visibility(true);
+        visibility(false);
+        await vi.advanceTimersByTimeAsync(1000);
+      });
+      expect(gateway.markSection).not.toHaveBeenCalled();
+      await act(async () => {
+        visibility(true);
+        await vi.advanceTimersByTimeAsync(1000);
+      });
+      expect(gateway.markSection).toHaveBeenCalledWith('lesson.uruk.first-city', target.dataset.sectionId);
+    } finally {
+      vi.useRealTimers();
     }
   });
   it('parses the stable route and rejects unrelated paths', () => { expect(lessonIdFromPath('/learn/lesson.uruk.first-city')).toBe('lesson.uruk.first-city'); expect(lessonIdFromPath('/legacy')).toBeNull(); expect(lessonIdFromPath('/learn/%E0%A4%A')).toBeNull(); });
@@ -258,6 +297,14 @@ describe('Learn route and interactions', () => {
   it('persists prompt feedback, finishes by sending answers for review, and gives a truthful next action', async () => { const gateway = new TestGateway(); render(<LearnApp lessonId="lesson.uruk.first-city" gatewayFactory={async () => gateway} />); await screen.findByRole('heading', { name: 'Uruk: Life in an Early City' }); expect(screen.getByText(/you earn the Uruk Knowledge Card/)).toBeTruthy(); await userEvent.click(screen.getByLabelText('Administrative tablets and cylinder seals')); await userEvent.click(screen.getByRole('button', { name: 'Check my answer' })); expect(await screen.findByText(/best-supported answer/)).toBeTruthy(); const text = screen.getByRole('textbox'); await userEvent.type(text, 'Specialized work created opportunity, while unequal labor was a serious cost.'); fireEvent.blur(text); await userEvent.click(screen.getByRole('button', { name: 'Save my answer' })); await waitFor(() => expect(screen.getByRole('button', { name: 'Finish and send for review' }).hasAttribute('disabled')).toBe(false)); await userEvent.click(screen.getByRole('button', { name: 'Finish and send for review' }));
     expect(await screen.findByText('Waiting for review')).toBeTruthy(); expect(gateway.submit).toHaveBeenCalledWith('lesson.uruk.first-city'); expect(document.querySelector('.review-status')?.textContent).toContain('Sent to your parent'); expect(document.querySelector('.card-reveal')).toBeNull(); const next = screen.getByRole('link', { name: /Continue: From Marks/ }); expect(next.getAttribute('href')).toBe('/learn/lesson.writing.early-systems'); });
   it('counts a multiple-choice check only once the best-supported answer is picked', async () => { const gateway = new TestGateway(); render(<LearnApp lessonId="lesson.uruk.first-city" gatewayFactory={async () => gateway} />); await screen.findByRole('heading', { name: 'Uruk: Life in an Early City' }); await userEvent.type(screen.getByRole('textbox'), 'Specialized work created opportunity, while unequal labor was a serious cost.'); await userEvent.click(screen.getByRole('button', { name: 'Save my answer' })); await userEvent.click(screen.getByLabelText('A reconstruction painting of the city')); await userEvent.click(screen.getByRole('button', { name: 'Check my answer' })); expect(await screen.findByText(/Not quite/)).toBeTruthy(); expect(screen.getByRole('button', { name: 'Answer the checks above' }).hasAttribute('disabled')).toBe(true); await userEvent.click(screen.getByLabelText('Administrative tablets and cylinder seals')); await userEvent.click(screen.getByRole('button', { name: 'Check my answer' })); await waitFor(() => expect(screen.getByRole('button', { name: 'Finish and send for review' }).hasAttribute('disabled')).toBe(false)); });
+  it('does not claim delivery to a parent when the learner has no link', async () => {
+    const gateway = new TestGateway();
+    gateway.state = { ...initial(), status: 'completed', account: { parentLinked: false },
+      review: { status: 'submitted', round: 1, submittedAt: '2026-09-25T12:00:00.000Z', cardIds: [] } };
+    render(<LearnApp lessonId="lesson.uruk.first-city" gatewayFactory={async () => gateway} />);
+    expect(await screen.findByText(/Saved for review/)).toBeTruthy();
+    expect(screen.queryByText(/Sent to your parent/)).toBeNull();
+  });
   it('asks a learner without a linked parent to link one, without blocking the finish', async () => { const gateway = new TestGateway(); gateway.state = { ...initial(), account: { parentLinked: false } }; render(<LearnApp lessonId="lesson.uruk.first-city" gatewayFactory={async () => gateway} />); await screen.findByRole('heading', { name: 'Uruk: Life in an Early City' }); expect(screen.getByRole('link', { name: 'Link one on your Account page' }).getAttribute('href')).toBe('/account'); expect(screen.getByRole('button', { name: 'Answer the checks above' })).toBeTruthy(); });
   it('lets a guest finish in this browser and invites them to sign in for cards', async () => { const gateway = new TestGateway(); const { account: _account, ...guest } = initial(); gateway.state = { ...guest, status: 'completed', completedAt: '2026-09-01T00:00:00.000Z' }; render(<LearnApp lessonId="lesson.uruk.first-city" gatewayFactory={async () => gateway} />); expect(await screen.findByRole('heading', { name: 'Lesson finished' })).toBeTruthy(); expect(screen.getByRole('link', { name: 'Sign in' }).getAttribute('href')).toBe('/account'); expect(document.querySelector('.card-reveal')).toBeNull(); });
   it('shows a sent-back note and resubmits from the same lesson page', async () => { const gateway = new TestGateway(); gateway.state = { ...initial(), status: 'completed', completedAt: '2026-09-01T00:00:00.000Z', attemptedPromptIds: ['prompt.uruk.administration-evidence', 'prompt.uruk.opportunity-and-cost'], responses: { 'prompt.uruk.administration-evidence': 'option.uruk.tablets', 'prompt.uruk.opportunity-and-cost': 'Work.' }, review: { status: 'returned', round: 1, submittedAt: '2026-09-01T00:00:00.000Z', reviewedAt: '2026-09-02T00:00:00.000Z', feedback: 'Say who did the work.', cardIds: [] } }; render(<LearnApp lessonId="lesson.uruk.first-city" gatewayFactory={async () => gateway} />); expect(await screen.findByRole('heading', { name: 'Your parent sent this back' })).toBeTruthy(); expect(screen.getByText('Say who did the work.')).toBeTruthy(); expect(screen.getByRole('link', { name: /Sent back · see the note/ }).getAttribute('href')).toBe('#completion-title'); expect(screen.getByRole('link', { name: /Name one opportunity/ }).getAttribute('href')).toBe('#prompt-prompt.uruk.opportunity-and-cost'); expect(screen.queryByRole('link', { name: /Which evidence/ })).toBeNull(); const essay = screen.getByRole('textbox') as HTMLTextAreaElement; expect(essay.value).toBe('Work.'); await userEvent.clear(essay); await userEvent.type(essay, 'Scribes and temple workers did the work.'); await userEvent.click(screen.getByRole('button', { name: 'Send it again' })); expect(gateway.saveAttempt).toHaveBeenCalledWith('lesson.uruk.first-city', 'prompt.uruk.opportunity-and-cost', 'Scribes and temple workers did the work.'); expect(gateway.submit).toHaveBeenCalledTimes(1); expect(await screen.findByText('Waiting for review')).toBeTruthy(); expect(screen.getByText('Their last note')).toBeTruthy(); });

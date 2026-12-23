@@ -206,6 +206,12 @@
   margin: 0;
 }
 
+/* Override intrinsic media height so the tile follows its responsive width. */
+.discovery-library .subject-card > img,
+.subject-evidence img {
+  height: auto;
+}
+
 .subject-evidence img {
   display: block;
   width: 100%;

@@ -92,7 +92,7 @@ function GuessBox({ module, context }: { module: GuessModule; context: GuessCont
         </>
       : <>
           <label htmlFor={module.id}><strong id={questionId}>{module.question}</strong></label>
-          <small>{context.sharedOnReview ? "Your parent can see this guess when you send the lesson. It isn’t graded." : "This guess isn’t graded."}</small>
+          <small>{context.sharedOnReview ? "A linked parent can see your guess when you submit this lesson. It isn’t graded." : "This guess isn’t graded."}</small>
           <textarea ref={input} id={module.id} rows={2} value={draft} placeholder={module.sentenceStarter ? `${module.sentenceStarter}…` : undefined} onChange={(event) => write(event.currentTarget.value)} aria-invalid={Boolean(error)} aria-describedby={error ? errorId : undefined} />
           <div className="prompt-actions">
             <button type="button" className="secondary" disabled={busy} onClick={save}>{busy ? 'Saving…' : 'Save my guess'}</button>
