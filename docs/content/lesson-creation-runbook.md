@@ -10,6 +10,7 @@ For an approved release, go directly to [Stage 18](lesson-production/publication
 - **Who it serves:** learners aged 11–15, mainly homeschooling. Draft for a roughly 12–13-year-old reader; adults should still find it credible. Parents follow progress from their own account, outside the learner shell.
 - **What a lesson must achieve:** the learner forms an accurate, memorable, evidence-aware mental model, can tell someone in their own words what happened and why, has used the history to make a judgment or explain a fresh case (Stage 6A), and knows the next action. Shipping a page is not the goal.
 - **Questions:** every question a learner reads sounds like a curious person asking, not an exam or a research paper. If a 12-year-old cannot tell what a question wants after one read, the question is wrong, not the learner.
+- **Editorial priority:** Tell the most compelling true story the evidence allows. Give a learner a reason to care, a question worth pursuing and a sense of how life changed. Let pacing, naming and layout guidance serve that goal. Preserve historical accuracy, source checks, accessibility and owner decisions.
 - **Tone:** warm, intelligent, calm and spacious, like an editorial history publication or a museum companion. Lessons are told as true stories: real people, places and objects, with stakes and surprises, told straight. Not a game, a terminal or a textbook dump. No mascots, loot, XP, streaks, timers or score spectacle.
 - **Shell:** every lesson renders in the same Learn shell: a journey rail plus one scrolling lesson of five to eight semantic sections, short understanding prompts and an explicit completion action. Reopening always starts at the top.
 - **Knowledge Cards:** deterministic memory anchors earned when a parent passes the learner's finished lesson. Never random, duplicated, ranked by rarity, or mandatory.
@@ -28,7 +29,7 @@ For an approved release, go directly to [Stage 18](lesson-production/publication
 
 ### Owner touchpoints
 
-Only Carlin can approve. Each of the three stops below requires an explicit response. Record it once, with date and reference, in the lesson note. A passing script, model assessment, deployment or elapsed time never substitutes. Reopen a decision only when its substance changes.
+Only Carlin can approve. Each of the three stops below requires an explicit response. Record it once, with date and reference, in the lesson note. A passing script, model assessment, deployment or elapsed time never substitutes. Reopen a decision only when its substance changes. A clear yes with a specific edit authorizes that direction including the edit. Record it, check the affected evidence and proceed. Ask again only about a real choice that remains unresolved or a new finding that changes what the owner approved.
 
 ### Preview-link handoff contract
 
