@@ -3,6 +3,7 @@ import { chronosContent as content } from '../../content/chronos';
 import { searchAliases } from '../../content/search/aliases';
 import { worldSpineRoadmap } from '../../content/world-spine/roadmap';
 import { setUnlockPreviewLessonsForTests } from '../../src/config/runtimeFlags';
+import { publishedEntries } from '../../src/domains/journeys/catalog';
 import { continuation, discoveryAccess, lessonPath } from '../../src/domains/journeys/discoveryAccess';
 import { createLocalSearchProvider } from '../../src/domains/search/search';
 import type { JourneyProgressSummary } from '../../src/learn/progress';
@@ -46,7 +47,15 @@ describe('ordinary access, including detours', () => {
     const next = continuation(world, content, partial, nile).lesson!;
     expect(next.id).not.toBe('lesson.caral.andean-urbanism');
     expect(discoveryAccess(content, partial, next.id).accessible).toBe(true);
-    expect(continuation(world, content, done(diplomacy), diplomacy).lesson?.id).toBe(world.entryLessonId);
+    const last = publishedEntries(world, content.lessons).filter(({ entry }) => entry.required).at(-1)!.entry.lessonId;
+    expect(continuation(world, content, done(last), last).lesson?.id).toBe(world.entryLessonId);
+  });
+
+  it('opens the Late Bronze Age transformation after Diplomacy but keeps a fresh visit read-only', () => {
+    const transformation = 'lesson.bronze-age.transformation';
+    expect(discoveryAccess(content, {}, transformation).accessible).toBe(false);
+    expect(continuation(world, content, done(diplomacy), diplomacy).lesson?.id).toBe(transformation);
+    expect(discoveryAccess(content, done(diplomacy), transformation).accessible).toBe(true);
   });
 
   it('refuses to invent a path through missing and cyclic prerequisites', () => {

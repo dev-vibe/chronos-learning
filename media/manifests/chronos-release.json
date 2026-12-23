@@ -771,6 +771,374 @@
       }
     },
     {
+      "id": "media.collapse.cart",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/collapse/cart.optimized.webp",
+          "width": 1110,
+          "height": 548
+        },
+        "variants": [
+          {
+            "objectKey": "collapse/media.collapse.cart/afb2a21b48fdf397/optimized/ql-v1/480w-webp-q92-975db5b04cbcda40.webp",
+            "mimeType": "image/webp",
+            "bytes": 54254,
+            "sha256": "975db5b04cbcda40b98428af115ded784029e5cc1c8d57d3dad85b3d35088940",
+            "width": 480,
+            "height": 237,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossy",
+              "quality": 92
+            },
+            "fidelity": {
+              "mode": "measured-quasi-lossless",
+              "psnrDb": 46.18,
+              "meanAbsoluteError": 0.654,
+              "maximumChannelDelta": 11
+            }
+          },
+          {
+            "objectKey": "collapse/media.collapse.cart/afb2a21b48fdf397/optimized/ql-v1/960w-webp-q92-b4121931dccc91af.webp",
+            "mimeType": "image/webp",
+            "bytes": 153506,
+            "sha256": "b4121931dccc91afb45032981e44ef158fd60940dab03fd2124f190f346b9485",
+            "width": 960,
+            "height": 474,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossy",
+              "quality": 92
+            },
+            "fidelity": {
+              "mode": "measured-quasi-lossless",
+              "psnrDb": 47.16,
+              "meanAbsoluteError": 0.523,
+              "maximumChannelDelta": 12
+            }
+          },
+          {
+            "objectKey": "collapse/media.collapse.cart/afb2a21b48fdf397/optimized/ql-v1/1110w-webp-q90-daa1259d4fde91af.webp",
+            "mimeType": "image/webp",
+            "bytes": 186954,
+            "sha256": "daa1259d4fde91af94f2fcfc3e245ffd897fe38f9694d2a44ecbe39eb6c9e9c7",
+            "width": 1110,
+            "height": 548,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossy",
+              "quality": 90
+            },
+            "fidelity": {
+              "mode": "measured-quasi-lossless",
+              "psnrDb": 46.41,
+              "meanAbsoluteError": 0.52,
+              "maximumChannelDelta": 15
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "collapse/media.collapse.cart/afb2a21b48fdf397455e34081d8ad859eea509d8e087ed73df1746464133015d/original.webp",
+        "mimeType": "image/webp",
+        "bytes": 209398,
+        "sha256": "afb2a21b48fdf397455e34081d8ad859eea509d8e087ed73df1746464133015d",
+        "width": 1110,
+        "height": 548
+      }
+    },
+    {
+      "id": "media.collapse.harbor",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/collapse/harbor.optimized.jpg",
+          "width": 1600,
+          "height": 800
+        },
+        "variants": [
+          {
+            "objectKey": "collapse/media.collapse.harbor/833e0c7846d120f7/optimized/ql-v1/480w-webp-lossless-51604f7cc93dc684.webp",
+            "mimeType": "image/webp",
+            "bytes": 185570,
+            "sha256": "51604f7cc93dc684b87c9a68aa6fd02fba9e4f6e5ea74e20e5805369259ca1dd",
+            "width": 480,
+            "height": 240,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "collapse/media.collapse.harbor/833e0c7846d120f7/optimized/ql-v1/960w-webp-lossless-20a954fcadb361d0.webp",
+            "mimeType": "image/webp",
+            "bytes": 722734,
+            "sha256": "20a954fcadb361d0d1f50f29be14a289574f874d78dcbfc581b33dd359ca76d2",
+            "width": 960,
+            "height": 480,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "collapse/media.collapse.harbor/833e0c7846d120f7/optimized/ql-v1/1600w-source-jpeg-833e0c7846d120f7.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 775563,
+            "sha256": "833e0c7846d120f7b290bdc8404d6387605bda5ad06c8ad2388b17b3a77c0ebd",
+            "width": 1600,
+            "height": 800,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "collapse/media.collapse.harbor/833e0c7846d120f7b290bdc8404d6387605bda5ad06c8ad2388b17b3a77c0ebd/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 775563,
+        "sha256": "833e0c7846d120f7b290bdc8404d6387605bda5ad06c8ad2388b17b3a77c0ebd",
+        "width": 1600,
+        "height": 800
+      }
+    },
+    {
+      "id": "media.collapse.locator",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/collapse/locator.optimized.jpg",
+          "width": 1600,
+          "height": 1195
+        },
+        "variants": [
+          {
+            "objectKey": "collapse/media.collapse.locator/5d411f8e67bb72fb/optimized/ql-v1/480w-webp-lossless-e3382174388a3941.webp",
+            "mimeType": "image/webp",
+            "bytes": 173210,
+            "sha256": "e3382174388a3941c7e4d84dbb11d46824a54827e57ef9eb3b7417fdadafcd0d",
+            "width": 480,
+            "height": 358,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "collapse/media.collapse.locator/5d411f8e67bb72fb/optimized/ql-v1/960w-webp-lossless-b15f61b0cd8c389c.webp",
+            "mimeType": "image/webp",
+            "bytes": 573802,
+            "sha256": "b15f61b0cd8c389cbc77d06f851e7ec0cd4d86e8c01a7e3af5933fe9a8e2275a",
+            "width": 960,
+            "height": 717,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "collapse/media.collapse.locator/5d411f8e67bb72fb/optimized/ql-v1/1600w-source-jpeg-5d411f8e67bb72fb.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 644176,
+            "sha256": "5d411f8e67bb72fb6b2017976d4b190321bc3df201796cf8c73cfeb114501fe8",
+            "width": 1600,
+            "height": 1195,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "collapse/media.collapse.locator/5d411f8e67bb72fb6b2017976d4b190321bc3df201796cf8c73cfeb114501fe8/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 644176,
+        "sha256": "5d411f8e67bb72fb6b2017976d4b190321bc3df201796cf8c73cfeb114501fe8",
+        "width": 1600,
+        "height": 1195
+      }
+    },
+    {
+      "id": "media.collapse.ship",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/collapse/ship.optimized.webp",
+          "width": 1250,
+          "height": 645
+        },
+        "variants": [
+          {
+            "objectKey": "collapse/media.collapse.ship/0390cf4e85746e8d/optimized/ql-v1/480w-webp-q92-8a94b94dda5e92ef.webp",
+            "mimeType": "image/webp",
+            "bytes": 54132,
+            "sha256": "8a94b94dda5e92ef596f07615fa084a3c6b820a82774c330db1056ef6a9c8862",
+            "width": 480,
+            "height": 248,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossy",
+              "quality": 92
+            },
+            "fidelity": {
+              "mode": "measured-quasi-lossless",
+              "psnrDb": 46.11,
+              "meanAbsoluteError": 0.659,
+              "maximumChannelDelta": 11
+            }
+          },
+          {
+            "objectKey": "collapse/media.collapse.ship/0390cf4e85746e8d/optimized/ql-v1/960w-webp-q92-c233932afa38b937.webp",
+            "mimeType": "image/webp",
+            "bytes": 157324,
+            "sha256": "c233932afa38b937cfd3312667a09fa59e24ccb9f259663f93891042ad2ee140",
+            "width": 960,
+            "height": 495,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossy",
+              "quality": 92
+            },
+            "fidelity": {
+              "mode": "measured-quasi-lossless",
+              "psnrDb": 47.32,
+              "meanAbsoluteError": 0.503,
+              "maximumChannelDelta": 13
+            }
+          },
+          {
+            "objectKey": "collapse/media.collapse.ship/0390cf4e85746e8d/optimized/ql-v1/1250w-webp-q90-e4aa2e6bdfeecda7.webp",
+            "mimeType": "image/webp",
+            "bytes": 228280,
+            "sha256": "e4aa2e6bdfeecda7128430f586c766a85523c4e50f6393d6f282ee0a1352b718",
+            "width": 1250,
+            "height": 645,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossy",
+              "quality": 90
+            },
+            "fidelity": {
+              "mode": "measured-quasi-lossless",
+              "psnrDb": 46.81,
+              "meanAbsoluteError": 0.475,
+              "maximumChannelDelta": 14
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "collapse/media.collapse.ship/0390cf4e85746e8dd0a6dc6de9effba3f7ddcebb0badb85cd77a2b9fb5b35c7c/original.webp",
+        "mimeType": "image/webp",
+        "bytes": 257080,
+        "sha256": "0390cf4e85746e8dd0a6dc6de9effba3f7ddcebb0badb85cd77a2b9fb5b35c7c",
+        "width": 1250,
+        "height": 645
+      }
+    },
+    {
+      "id": "media.collapse.tablet",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/collapse/tablet.optimized.webp",
+          "width": 840,
+          "height": 1120
+        },
+        "variants": [
+          {
+            "objectKey": "collapse/media.collapse.tablet/60f84b483071389e/optimized/ql-v1/840w-source-webp-60f84b483071389e.webp",
+            "mimeType": "image/webp",
+            "bytes": 219528,
+            "sha256": "60f84b483071389ec34a78c6a31562da1bd85aa60c7faf1681cf133a7c4d7c89",
+            "width": 840,
+            "height": 1120,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "collapse/media.collapse.tablet/60f84b483071389ec34a78c6a31562da1bd85aa60c7faf1681cf133a7c4d7c89/original.webp",
+        "mimeType": "image/webp",
+        "bytes": 219528,
+        "sha256": "60f84b483071389ec34a78c6a31562da1bd85aa60c7faf1681cf133a7c4d7c89",
+        "width": 840,
+        "height": 1120
+      }
+    },
+    {
       "id": "media.diplomacy.ford",
       "locator": {
         "provider": "object-storage",

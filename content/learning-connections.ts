@@ -117,4 +117,9 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'Follow a message about a murder on the road. What could one king expect another to do about it?',
     reasoningSkill: 'Compare a request with a written promise and work out when a ruler had to act.',
   },
+  'lesson.bronze-age.transformation': {
+    retrieve: { lessonId: 'lesson.bronze-age.diplomacy-and-rivalry', prompt: 'At Kadesh, what did the pharaoh leave out of the picture of his victory?' },
+    extend: 'Another pharaoh carved a victory into stone. This time, look for a child riding in an ox cart.',
+    reasoningSkill: 'Use two accounts to explain what might have happened and where the evidence runs out.',
+  },
 };
