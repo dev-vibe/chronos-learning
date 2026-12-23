@@ -2,38 +2,55 @@
 
 ## Owner decision card (Stage 3B)
 
-Pending research. No direction or release approved.
+Seven enemy ships. Ugarit’s king reported that towns were burning, and his own fleet was away.
+
+**When Ugarit fell, what happened to the people across the water who traded with it?**
+
+A kingdom could vanish while people who once supplied it kept working. That helps explain why the end of the Bronze Age looked so different from one shore to the other.
+
+| # | Provisional teaching beat | Possible visual |
+| --- | --- | --- |
+| 1 | The king asked the ruler across the sea to send word if more enemy ships appeared. | The clay letter |
+| 2 | Copper crossed from Cyprus to Ugarit’s ports. Sailors helped keep metalworkers supplied. | A bronze shovel from the port |
+| 3 | Fire brought down roofs in Ugarit. Nobody rebuilt the city as a royal capital. Who would a merchant with a palace order deliver it to now? | The ruined palace |
+| 4 | Across the sea at Enkomi, people rebuilt. Tiny beads of metal left in workshop debris suggest workers were melting down old bronze. | A close look at the metal |
+
+We can’t tell whether those seven ships destroyed the capital.
+
+[Research packet](#recent-challenge-audit-stages-3a3b) · [Source ledger](#source-ledger) · Direction pending. Approve or change a numbered beat.
 
 ## Work boundary
 
-Lesson ID: `lesson.bronze-age.transformation`  
-Branch / draft PR: `lesson/lesson.bronze-age.transformation` · [#117](https://github.com/dev-vibe/chronos-learning/pull/117)  
-Production order, dependency evidence and any owner constraint: 160, first eligible Ready row. [Queue](../content/lesson-production-queue.md) and [roster](../content/data/world-spine-canonical-roster.csv) checked at 85493b2. [Diplomacy and Rivalry](../../content/lessons/diplomacy-and-rivalry-in-the-late-bronze-age.ts) is published and registered in [Chronos](../../content/chronos.ts). No other claim found. Resolve regional variation before drafting.  
-Research-note identity/version: the-late-bronze-age-transformation, direction research v1, 2026-12-23  
+- Lesson ID: `lesson.bronze-age.transformation`
+- Branch / draft PR: `lesson/lesson.bronze-age.transformation` · [#117](https://github.com/dev-vibe/chronos-learning/pull/117)
+- Production order, dependency evidence and any owner constraint: 160, first eligible Ready row. [Queue](../content/lesson-production-queue.md) and [roster](../content/data/world-spine-canonical-roster.csv) checked at 85493b2. [Diplomacy and Rivalry](../../content/lessons/diplomacy-and-rivalry-in-the-late-bronze-age.ts) is published and registered in [Chronos](../../content/chronos.ts). No other claim found. Resolve regional variation before drafting.
+- Research-note identity/version: the-late-bronze-age-transformation, direction research v1, 2026-12-23
+
 Production record version: 2
-Journey/chapter/position: World History, 02, 24  
-Required or optional: Required, draft only, no completion  
-Accountable reviewer: Carlin Aylsworth  
-Validation tier: high-risk
+
+- Journey/chapter/position: World History, 02, 24
+- Required or optional: Required, draft only, no completion
+- Accountable reviewer: Carlin Aylsworth
+- Validation tier: high-risk
 
 ## Node proposal
 
 Provisional until the owner considers Stage 3B.
 
-- Essential question: How could one city disappear while people down the coast kept going?
-- Durable understanding to test: When several eastern Mediterranean kingdoms broke up, the people who depended on them had very different chances to keep working and trading.
-- Supporting understandings to test: A ruler could need ships already promised elsewhere. Losing a court could break arrangements beyond its walls. A fire and a long abandonment are separate events. Work might resume under changed conditions.
+- Essential question: When Ugarit fell, what happened to the people across the water who traded with it?
+- Durable understanding to test: A royal trading partner could disappear even as people across the sea rebuilt their town and kept working metal.
+- Supporting understandings to test: The same sea carried goods and warnings. A ruler with ships could still be exposed when they were far away. A court's disappearance ended a particular way of arranging business. People could rebuild and put old skills to use.
 - Evidence encounter: Read a warning from Ugarit against archaeological traces of what happened next in two places.
 - Prerequisites: lesson 23, especially the practical demands behind agreements between rulers. Recall copper cargoes from 19.
 - Common misconceptions: all cities fell together, every raid had the same author, or the end of a court meant everyone died.
-- Scope — dates/places/actors: c. 1250–1050 BCE, eastern Mediterranean. Follow the people sending, carrying and waiting for goods or aid, then the people deciding what to rebuild.
+- Scope — dates/places/actors: c. 1250–1050 BCE, eastern Mediterranean. Follow the people sending, carrying and waiting for goods or aid, then the rebuilding documented at Enkomi.
 - Why this is one lesson: Lessons 19 and 23 establish how shipments and alliances worked. This one asks what their disruption meant for people in different places. It closes the chapter and prepares for the changed states and technologies of 26.
 - Non-goals/deferred material: no general Iron Age origin, epic retelling, migration survey, new shell or shared component. No legacy aliases adopted. The roster leads on Philistines, Sea Peoples and the Trojan War have different scopes.
 - Bridge from previous lesson: What could a promise of help do if ships and troops were already away?
 - Bridge to next lesson: 25 turns to Bantu-language dispersals in Africa on a different, overlapping clock. No causal bridge.
-- Geographic orientation: Mediterranean Sea → eastern end → coast of present-day Syria facing Cyprus.
+- Geographic orientation: Mediterranean Sea → eastern end → Ugarit just inland from its ports on today’s Syrian coast, facing Cyprus → Enkomi on eastern Cyprus.
 - First encounter or return: First sustained visit to Ugarit. An earlier shipwreck and exchanges between courts supply context, not daily life in that city.
-- Life here to look for: someone who packed, weighed, recorded or received cargo, tied to a particular building or object.
+- Life here: At the ports, archaeologists found bronze tools, including a shovel. Merchants could work for the palace and also trade on their own account. The shovel in beat 2 gives the work a scale. Its owner and the origin of its metal are unknown. Enkomi gets a street and a workshop, beyond the earlier mention of Cyprus as a copper source.
 
 ## Research questions
 
@@ -42,3 +59,66 @@ Provisional until the owner considers Stage 3B.
 3. Which places burned, which stayed occupied and which rebuilt? Compare the same kinds of evidence over an explicit interval. Seek a second region. Would new occupation at Ugarit or a long gap at the comparison site reverse the proposed distinction?
 4. Could one raid, migration, earthquake or drought explain the pattern? Seek independent dates, local environmental data, excavators’ revisions and alternatives to a single campaign. Do ancient names actually identify the attackers?
 5. Can we show local work without inventing dress or ethnicity? Check image and translation rights before reuse. Keep victims’ fates open when the evidence runs out.
+
+## Source ledger
+
+Access date (ISO), reviewer and exceptions: 2026-12-23, Codex. Reviewed means the specified record or passage, in translation for ancient texts. No firsthand tablet collation, excavation or independent laboratory replication. Research use only throughout. No image, translation or rights clearance implied. Human review remains with Carlin.
+
+| Source ID | Citation/link | Type/expertise | Role | Claims supported and exact location | Limits/bias | Corroboration | Rights | Review |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ugarit.letter | F. C. Woudhuizen, [The Ethnicity of the Sea Peoples](https://pure.eur.nl/ws/portalfiles/portal/46313102/Woudhuizen%20bw.pdf#page=50), Erasmus University Rotterdam, 2006 | Akkadian text in transliteration and translation in a doctoral study | Central supporting | RS 20.238, lines 1–5 sender and addressee, 12–18 attacks on towns, 19–25 absent ships in Lukka, 26–36 seven ships and request for intelligence | Royal report with a purpose. Neither ruler named here. Avoid exact sequence, disputed troop ownership and thesis’s ethnic reconstructions | Halayqa and Knapp/Manning check the reading of the same tablet. Independent fire evidence cannot identify this raid | Research | Reviewed |
+| ugarit.texts | I. K. H. Halayqa, [The Demise of Ugarit](https://fada.birzeit.edu/jspui/bitstream/20.500.11889/4717/1/Halayqa-%20UF-42%20%20the%20Demise%20of%20Ugarit.pdf), Ugarit-Forschungen 42 | Specialist comparison of textual and material records | Central supporting | pp. 321–22, RS 20.238 and RS L 1, request for reports versus advice to fortify. p. 323, ash, plaster and fallen ceilings in palace | The personal attribution and linkage of letters are arguments. Find evidence partly derived from Yon | See letter, Singer and Millek. Overlapping field sources | Research | Reviewed |
+| ugarit.oven | Itamar Singer, [A Political History of Ugarit, in The Calm Before the Storm](https://www.sbl-site.org/wp-content/uploads/2024/11/Singer_CalmStorm_SBL.pdf), Society of Biblical Literature | History by a specialist in Hittite and Syrian texts | Qualifying | p. 104, Court V discussion and n. 341. pp. 126–27 §7.2, slight later reuse at the capital and more occupation at coastal sites | Reinterpretation of find circumstances. A fall from upstairs remains a reconstruction | Knapp/Manning review same context. Later occupation also discussed by Millek | Research | Reviewed |
+| region.crisis | A. B. Knapp & S. W. Manning, [Crisis in Context: The End of the Late Bronze Age in the Eastern Mediterranean](https://www.ajaonline.org/sites/default/files/1201_Knapp.pdf), AJA 120, 2016 | Regional archaeology and chronology review | Central supporting | pp. 119–20 nn. 138–46, reports about ships, oven correction and separate promise of reinforcements RS 88.2009. pp. 126–27 on Hattusa. Fig. 2 models Tell Tweini dates | Synchronization is the question. No continuous diary of the last days | Singer shares older evidence. Enkomi ceramics and Gordion wood independently test regional uniformity | Research | Reviewed |
+| ugarit.trade | A. Bernard Knapp, [Cyprus and Ugarit: A Tale of Two Late Bronze Age Mercantile Polities](https://anetoday.org/cyprus-and-ugarit/), ANE Today 13.3, 2025 | Cypriot archaeology specialist synthesizing ports, tools and documents | Central supporting | Figs. 1–2 and opening for geography. Text between Figs. 3 and 4 on copper, mould, workshop and tools. Merchant households paragraph on palace and private work | Regional exchange. No single consignment traced from Enkomi to this port. No assumption of a palace monopoly | Louvre object, workshop analysis and correspondence are different witnesses to work and contact | Research | Reviewed |
+| port.shovel | Musée du Louvre, Département des Antiquités orientales, [Pelle, AO 14752](https://collections.louvre.fr/ark:/53355/cl010139591) | Collection object record | Central supporting | Description, dimensions, material and findspot. Bronze shovel, 60 cm overall, Minet el-Beida, recovered 1931, catalogued 1550–1150 BCE | Broad dating. No specific cargo, worker, function in a foundry, ownership or claim this is the exact shovel Knapp describes | Knapp describes a tool assemblage at the port | Research, photograph uncleared | Record reviewed |
+| region.sites | Jesse M. Millek, [Exchange, Destruction, and a Transitioning Society: Interregional Exchange in the Southern Levant from the Late Bronze Age to the Iron I](https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/95107/SFB_09_Millek_ONLINE_28-11-2019_ps.pdf?isAllowed=y&sequence=1#page=52), Tübingen, 2019 | Archaeological reassessment | Central supporting | Ch. 2, Ugarit discussion esp. pp. 48–49, fire debris, arrowheads, end of government, slight reuse. §2.5.4 pp. 49–52 on Alashiya, Enkomi IIB and rebuilding | Same field reports underlie several reviews. City and ports distinct. Neither number of attacks nor fate of residents resolved | Halayqa and Singer share earlier excavations. Cypriot workshop residues give a separate line | Research | Reviewed |
+| cyprus.town | Ioannis Voskos & A. Bernard Knapp, [Cyprus at the End of the Late Bronze Age: Crisis and Colonization or Continuity and Hybridization?](https://ajaonline.org/wp-content/uploads/2011/12/1124_Voskos.pdf), AJA 112, 2008 | Archaeological comparison of settlement and pottery | Central supporting | pp. 664–65 rebuilt and abandoned sites, Architecture opening, fig. 4 Enkomi IIIA street plan, pp. 668–69 ceramic changes | Not every feature need have originated then. A plan cannot identify the builders’ ancestry | Millek reconsiders destruction, Ioannides et al. document actual work | Research | Reviewed |
+| cyprus.metal | D. Ioannides, V. Kassianidou & G. Papasavvas, [One city to rule them all? The production of copper in Enkomi, Cyprus: the evidence from the metallurgical ceramic assemblage](https://doi.org/10.1007/s12520-024-02067-5), Archaeological and Anthropological Sciences 16, 165, 2024 | Primary archaeometallurgical analysis | Central supporting | Materials and methods, Area III sampling and microscopy. Fig. 13 and surrounding discussion of tin and arsenic in prills in crucible slag, explicit Level IIIA example. Conclusions on later activity | Selected fragments, under 5% of site corpus. Metalworking secure, mixing scrap inferred, recycling also earlier. No buyer, motive, exact year or output volume | Town sequence and older workshop finds support occupation and craft, no independent repeat of specific chemical inference | Research, OA article | Reviewed text and figure caption, no reanalysis |
+| region.dry | S. W. Manning et al., [Severe multi-year drought coincident with Hittite collapse around 1198–1196 BC](https://doi.org/10.1038/s41586-022-05693-y), Nature 614, 2023 | Primary dendrochronology and isotope study | Qualifying | Opening Hittite historical context, Fig. 1 and Gordion chronology discussion, lowest-growth runs and multiple detrendings | Gordion about 230 km from Hattusa, dating ±3 years. A tree is not a harvest record | Widths and isotopes are complementary. Syrian crops test a different locality | Research | Reviewed [PDF](https://www.nature.com/articles/s41586-022-05693-y.pdf) |
+| syria.crops | B. T. Fuller et al., [Agropastoral and dietary practices of the northern Levant facing Late Holocene climate and environmental change: Isotopic analysis of plants, animals and humans from Bronze to Iron Age Tell Tweini](https://doi.org/10.1371/journal.pone.0301775), PLOS ONE, 2024 | Primary archaeobotanical isotope evidence | Qualifying | Fig. 6A, emmer and free-threshing wheat discussion, concluding cross-period comparison including grapes. Relatively good water availability for many crops | Time bins can hide a short shock. Farmers can irrigate. Different site from Ugarit | Independent of Anatolian wood, checks an extension of the drought hypothesis | Research | Reviewed |
+| syria.audit | Jesse Millek, [What Actually Happened in Syria at the end of the Late Bronze Age?](https://anetoday.org/syria-bronze-age/), ANE Today 8.7, 2020 | Specialist destruction-layer review | Qualifying | Tell Tweini reappraisal, Ugarit weapons plan after Callot fig. 309, Medinet Habu discussion on Carchemish and omission of Ugarit | Overlaps region.sites. Silence cannot exclude an attacker | Compare region.crisis and Bretschneider et al. | Research | Reviewed |
+| region.raids | J. Bretschneider, J. Driessen & A. Kanta, [Cyprus and Ugarit at the End of the Late Bronze Age: Insights from Pyla-Kokkinokremos](https://backoffice.biblio.ugent.be/download/8705278/8705282#page=3), Ougarit, un anniversaire | Excavators’ regional synthesis | Qualifying | p. 3 nn. 9–13, RS 20.238 versus separate RS 94.2169 describing danger close to the capital | Identification of Ra’su debated. Dispatch history and link to the fall inferred | Cline discusses related evidence, no independent identification | Research | Reviewed |
+| region.systems | E. Cline, [Who Were the Sea Peoples? And Did They Bring About the End of the Bronze Age?](https://anetoday.org/sea-peoples-bronze-age/), ANE Today, Sept. 2026 | Archaeologist's updated argument | Qualifying | Opening history of Maspero’s theory, two Ugarit reports, closing discussion of interacting stresses | Tests the framing. No local weather series or identification of the fleet supplied | Regional variation supported by region.sites, climate extent qualified by syria.crops | Research | Reviewed |
+
+## Recent-challenge audit (Stages 3A–3B)
+
+Baseline account that would otherwise be inherited: a fleet burned the coast in a single campaign around 1200 BCE, the king’s last letter was caught in the kiln, and trade stopped. Test each link separately. The strongest rival to that account is a set of partly connected crises in which local choices and resources mattered. Different outcomes alone cannot exclude a shared shock.
+
+Default search window and any extension beyond approximately 50 years: 1976–2026, following older excavation interpretations and nineteenth-century attributions through their reassessments. Source keys refer to the [ledger](#source-ledger).
+
+| Revision/upset and consequence | Origin/current form | Evidence/provenance | Method and inferential link | Independent corroboration | Strongest countercase | Discriminating test | Status | Lesson consequence |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| An unsent last message dates the attack | Schaeffer 1962, revised in the 1990s and reviewed in region.crisis | RS 20.238, palace Court V context, ugarit.oven | A supposed tablet kiln connected the writing and the fire. Later oven installation breaks that link | The text itself reports danger. Repeated editions are one witness | Other letters also report local danger, so a late date remains possible | A sealed firing batch in a working kiln or an independently dated duplicate would connect events. Neither established here | Original findspot argument contradicted. Exact date and delivery unresolved | Keep the request for news. No last night, named king, intercepted message or claim that aid failed |
+| One invading force destroyed the kingdom and its trading partners | Maspero’s nineteenth-century reading of Egyptian royal claims, challenged in syria.audit and region.systems | Ramesses III’s victory account as discussed there, the unnamed ships and separate RS 94.2169, streets and burned buildings | Matching seaborne threats with weapons and ash makes violence plausible. Transferring an Egyptian label requires another link | Arrowheads in residential spaces independently support fighting. The second letter strengthens the local threat | Local threats could belong to the same campaign. Conversely, the Egyptian list omits Ugarit, and neither letter names its crews | A securely dated local identification tied to the destruction, plus comparable dates across sites. Not met | Real threat reported, fighting probable, attacker and synchrony unresolved | Do not acquit or convict a particular group. Avoid a fleet drawn moving from city to city |
+| Shared drought triggered a regional cascade | Long drying models and Cline’s combined stresses, sharpened by Manning et al. 2023 | Gordion juniper growth and carbon data, Tell Tweini crops | A run of exceptionally narrow rings around 1198–1196 BCE suggests repeated dry years that could exhaust stores | Isotope data provide a different measure, with some shared samples. Separate Syrian plant remains test geographic reach | Many crops show adequate water. Broad averages, local water and irrigation can mask short stress | Match annual local deficits to independently dated crop losses, shortages and institutional breakdown. No such chain for this pair | Strong local climate signal, plausible pressure, universal mechanism unestablished | Brief context if needed. Never put Gordion’s weather in the mouth of Ugarit’s king |
+| The end of a major court halted the industry across the water | Strong version of economic collapse, tested against cyprus.town and cyprus.metal | Enkomi building sequence and Area III metal residues compared with Ras Shamra occupation | Compare urban reuse with urban reuse, then examine evidence for actual work. Tin and arsenic together suggest remelting mixed metal | Built streets and laboratory chemistry are distinct evidence classes, dependent on local phasing | A repaired town may have lost much of its trade. Older scrap can circulate. One workshop cannot measure exports | Later occupational contexts with evidence of processing support continued craft. Dated cargoes and volumes would test routes and scale, still open | Rebuilding and metalworking supported, scrap reuse likely, uninterrupted exports unproven | End on workers. Never imply they invented recycling, salvaged Ugarit’s bronze or supplied the same customer afterward |
+| Newcomers replaced everyone who worked there | Dikaios’s colonization reading and Voskos & Knapp’s reassessment | Enkomi layout, ceramics and craft evidence | Inferring a population from new styles assumes styles travel only with people | Pottery sequences give a test separate from workshop waste | Some forms predate destruction and others blend traditions. Migration and local persistence can coexist | Context-specific evidence of mobility across generations paired with household continuity would help. Street shapes cannot decide | Population composition unresolved | Say people rebuilt, leave their origins open |
+
+| Proposal / evidence lead | Why peripheral or deferred | Reconsider if |
+| --- | --- | --- |
+| Earthquake chain, region.crisis and syria.audit | Fallen masonry also follows burning. No independent synchronous seismic signature established for the pair | Dated structural and fault evidence separates shaking from combat and subsequent failure |
+| Tell Tweini as the matching second fire, [Kaniewski et al.](https://doi.org/10.1371/journal.pone.0020232) discovery lead, region.crisis fig. 2 and syria.audit | The assignment of debris to a destruction is disputed. Crop chemistry can be used independently | A phased field reassessment secures the deposit and dates it |
+| Palace location of Alashiya, [Goren et al.](https://ajaonline.org/article/1364/) discovery lead and region.sites §2.5.4 | Cyprus is the defensible regional anchor. No need to seat the recipient at Enkomi. Article abstract only | A city-level identification becomes necessary and full provenance data are available |
+| Philistines and Trojan tradition, region.systems and region.crisis | Neither ancestry at another site nor a later epic identifies this fleet | A separate investigation asks what later people remembered or who moved |
+
+Ancient, Indigenous, local, descendant, or transmitted accounts considered: Ugarit’s own diplomatic voice, reports from other correspondents and an Egyptian king’s victory narrative via specialist comparison. Royal writers had reason to seek help or stress victory. Workshop and household debris make other people visible. No later tradition supplies dialogue or names for the crew.
+
+Comparative analyses considered: The working comparison is two places connected by exchange, with settlement evidence before and during the twelfth century BCE. Ras Shamra lost its capital despite limited reuse. Enkomi saw substantial building activity and evidence of metalworking. Some nearby Syrian port sites also saw reuse and some Cypriot settlements were abandoned. These are local histories, not national winners and losers.
+
+### Coverage statement
+
+Searched the 1976–2026 literature and older arguments through archaeological journals, open university repositories, French museum records and specialist syntheses. Terms included RS 20.238, seven ships, kiln, RS 94.2169, Ras Shamra resettlement, Minet el-Beida pelle, Enkomi IIIA destruction, copper workshops, Tell Tweini rebuilding, Hittite drought, earthquake and Sea Peoples. The most consequential contrary findings were the revised oven context, a separate report of danger near Ugarit and evidence of later metalworking. The French mission portal required scripts and the Cyprus government site was unavailable. Used published site analyses and the Louvre record. Original excavation notebooks, full initial tablet editions and the individual Enkomi sample table were not independently checked. No exact synchronization, individual residue photograph attribution or provenance of a particular shipment rests on them.
+
+### Research-direction packet and product-owner response
+
+**Regional-variation condition resolved for the proposed scope.** Around 1200 BCE, merchants at Ugarit lost a royal customer and organizer when its government disappeared. A merchant could have private business too. A workshop across the sea could have other customers or melt down material already there. The latter practice has physical support at Enkomi. Neither adaptation can be traced to one cancelled order. In the wider setting the Hittite imperial administration also ended, but people kept living in parts of its former territory. The historical change was the breakup of arrangements that once connected distant rulers, merchants and workers, with different consequences for each.
+
+- Provisional synthesis and significance: The loss of a capital changed who could give orders, offer protection and receive cargo. Rebuilding and skilled work had their own histories. This is what the second city adds.
+- Possible effect on essential question and central argument: Shift from guessing who sank a missing ship to asking what could continue when a trading partner disappeared. A firm link between the fleet and the destruction would sharpen the first case. Revised workshop phasing that moved all later activity earlier would require replacing the ending.
+- Required main-lesson highlights if approved: the news the king wanted, working ties with Cyprus, the loss of the royal capital and the contrasting work in a rebuilt town. No particular shipment is known to have failed.
+- Story Arc / Investigation depth candidates: who the Egyptian records name, the oven’s changing interpretation, the duration of dry years and the separate history of Hittite successor states.
+- Judgments or further research requested from product owner: approve the four-beat direction or flag a numbered change.
+- Packet shared: 2026-12-23 · [decision card](#owner-decision-card-stage-3b) · [draft PR #117](https://github.com/dev-vibe/chronos-learning/pull/117)
+- Product-owner response: pending. No learner draft, final claims or media decisions yet.
+- Follow-up research and disposition: if a specific tablet or workshop photograph is proposed later, establish its catalogue identity and reuse rights before use.
