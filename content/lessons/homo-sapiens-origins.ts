@@ -675,15 +675,11 @@ export const homoSapiensOriginsLesson: Lesson = {
         {
           id: 'module.humans.irhoud-cranium',
           type: 'evidence',
-          title: 'Look at the face, then look at the back of the head',
+          title: 'What if only the face had survived?',
           artifactLabel: 'Composite reconstruction · Jebel Irhoud',
-          body: 'No single Jebel Irhoud fossil preserves a whole skull, so researchers scanned several pieces and combined them into one reconstruction. In the right-hand view, the blue shape fills the space where the brain once sat. Look at the face first: small, flat and tucked under the brow, a face that would not stand out among people today. Then look behind it. The braincase is long and low, stretched toward the back like those of earlier humans, and nothing like the high, rounded skull of anyone alive now.',
+          body: 'From that small, flat face, you might picture a high, rounded skull like ours. But the blue shape, a cast of the space the brain occupied, stretches back long and low. Researchers reconstructed the skull from scans of several fossils.',
           mediaId: 'media.humans.jebel-irhoud-cranium',
           layout: 'stacked',
-          lookHere: [
-            { label: 'The face', detail: 'Notice the small, flat face tucked under the brow.', sourceIds: ['source.humans.hublin-2017-irhoud'] },
-            { label: 'Behind the face', detail: 'The long, low braincase contrasts with the face. The blue shape shows the space inside it, not a surviving brain.', sourceIds: ['source.humans.mpi-irhoud-presskit'] },
-          ],
           claimIds: ['claim.humans.irhoud-mosaic'],
           sourceIds: [
             'source.humans.hublin-2017-irhoud',
@@ -694,7 +690,7 @@ export const homoSapiensOriginsLesson: Lesson = {
         {
           id: 'module.humans.mosaic-not-ladder',
           type: 'prose',
-          body: 'A face like ours on a braincase unlike ours is what researchers call a mosaic: old and new features in the same person, rather than a whole body changing at once.\n\nWhen researchers compared the inside shape of skulls across hundreds of thousands of years, they concluded that our rounded braincase arrived later, within our species, rather than at its start. That is a reading of a limited set of fossils, not something you can see on one bone, but it fits what Jebel Irhoud shows: our face and the shape of our braincase changed at different times.\n\nOne site, however old, cannot settle where a species began. For that, you have to look across the rest of the continent.',
+          body: 'Researchers call this mix of features a mosaic. The face looks much like ours, while the long, low braincase resembles those of earlier humans.\n\nWhich changed first? A single skull can’t tell you. When researchers compared skulls of different ages, they found that the rounded braincase became common later, among people who already belonged to our species.\n\nAnd if the miners had missed that cave, where else in Africa would we have looked?',
           claimIds: ['claim.humans.braincase-later', 'claim.humans.not-a-ladder'],
           sourceIds: [
             'source.humans.neubauer-2018-brain-shape',

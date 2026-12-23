@@ -90,3 +90,15 @@
 .inspection-image__description:not(:empty) {
   margin-top: 10px;
 }
+
+/* Keep the entire silhouette visible when the outline itself is evidence. */
+.evidence-type > .evidence-enlarge {
+  position: static;
+  margin-left: auto;
+  padding: 0;
+  min-width: 44px;
+  min-height: 44px;
+  justify-content: center;
+  border-radius: 50%;
+}
+.evidence-type > .evidence-enlarge > span { display: none; }

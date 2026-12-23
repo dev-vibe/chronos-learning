@@ -15,13 +15,17 @@ type InspectionDetail = {
 };
 
 export type MediaInspection = {
-  depictionHeading?: string;
   details: readonly [InspectionDetail, ...InspectionDetail[]];
+};
+
+// An accurate image credit is independent of whether a highlight helps.
+export const evidenceHeadings: Readonly<Partial<Record<string, string>>> = {
+  'media.humans.jebel-irhoud-cranium': 'Scientific reconstruction',
+  'media.diplomacy.simbel': 'Object photograph',
 };
 
 const inspections: Readonly<Partial<Record<string, MediaInspection>>> = {
   'media.diplomacy.simbel': {
-    depictionHeading: 'Object photograph',
     details: [
       {
         id: 'wheel',
@@ -34,23 +38,6 @@ const inspections: Readonly<Partial<Record<string, MediaInspection>>> = {
         label: 'See his hands',
         description: 'His outstretched hand holds the bow. His hand beside his face pulls the string. Who is holding the reins?',
         region: { left: 0.551, top: 0.151, width: 0.33, height: 0.115, rotation: -10 },
-      },
-    ],
-  },
-  'media.humans.jebel-irhoud-cranium': {
-    depictionHeading: 'Scientific reconstruction',
-    details: [
-      {
-        id: 'face',
-        label: 'Find the face',
-        description: 'In the left view, the small, flat face sits beneath the brow, above the teeth.',
-        region: { left: 0.051, top: 0.24, width: 0.22, height: 0.547 },
-      },
-      {
-        id: 'braincase',
-        label: 'See the braincase',
-        description: 'In the right view, the blue shape traces the space inside the skull. Notice how far that space stretches back.',
-        region: { left: 0.548, top: 0.025, width: 0.403, height: 0.58, rotation: 12 },
       },
     ],
   },

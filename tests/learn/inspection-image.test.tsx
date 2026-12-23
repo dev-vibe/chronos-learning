@@ -64,14 +64,12 @@ it('shows the relief in full and reveals one detail at a time through native con
 it('identifies the composite as scientific and preserves enlargement and attribution', async () => {
   const user = userEvent.setup();
   const { media, module } = renderEvidence(craniumId);
-  const [face, braincase] = inspectionForMedia(craniumId)!.details;
   expect(screen.getByText('Scientific reconstruction')).toBeTruthy();
-  expect(screen.queryByText(face.description)).toBeNull();
-  await user.click(screen.getByRole('button', { name: face.label }));
-  expect(screen.getByText(face.description)).toBeTruthy();
-  await user.click(screen.getByRole('button', { name: braincase.label }));
-  expect(screen.getByText(braincase.description)).toBeTruthy();
-
+  expect(screen.getByRole('heading', { name: 'What if only the face had survived?' })).toBeTruthy();
+  expect(screen.getByText(/from scans of several fossils/)).toBeTruthy();
+  expect(screen.queryByRole('group', { name: 'Look closer' })).toBeNull();
+  expect(screen.queryByText('Look here')).toBeNull();
+  expect(screen.getByRole('img', { name: media.alt })).toBeTruthy();
   const enlarge = screen.getByRole('button', { name: `Enlarge ${module.title}` });
   await user.click(enlarge);
   const dialog = screen.getByRole('dialog', { name: module.title });

@@ -232,7 +232,7 @@ Create a table:
 | Order | Stable section ID | Learner-facing heading | Point (one sentence a kid could repeat) | Authoring purpose (not shown) | Key claim(s) | Module(s) | Evidence/media | Learner action | Transition |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
-“Read” is a useful action when the story carries the moment. For an inspection, say what someone could notice before the caption or prose explains it. In the Kadesh carving, follow the wheel up to the rider and look at his hands. Then listen for the second voice in the poem. The carving alone cannot identify the driver. On a phone, check that the clue survives cropping and that a named control and equivalent description work without precise tapping.
+“Read” is a useful action when the story carries the moment. For an inspection, say what someone could notice before the caption or prose explains it. Give learners credit for what they can see. A highlight should reveal a hard-to-spot detail that changes an interpretation. If the task amounts to pointing at a familiar body part or repeating the caption, drop the control. At Jebel Irhoud, ask what a researcher might have assumed if only the face had survived. Let the full reconstruction challenge that assumption. In the Kadesh carving, follow the wheel up to the rider and look at his hands. Then listen for the second voice in the poem. The carving alone cannot identify the driver. On a phone, check that the clue survives cropping and that a named control and equivalent description work without precise tapping.
 
 Heading rules:
 
