@@ -82,7 +82,7 @@ describe('Learn route and interactions', () => {
     });
     render(<LearnApp lessonId="lesson.uruk.first-city" gatewayFactory={async () => gateway} />);
     await screen.findByRole('heading', { name: 'Uruk: Life in an Early City' });
-    expect(margin).toBe('-120px 0px -520px 0px');
+    await waitFor(() => expect(margin).toBe('-120px 0px -520px 0px'));
     const target = document.querySelector<HTMLElement>('[data-section-id]')!;
     const bounds = target.getBoundingClientRect();
     const visibility = (isIntersecting: boolean) => observer([{
