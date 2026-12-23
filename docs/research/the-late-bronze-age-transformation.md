@@ -17,7 +17,7 @@ A kingdom could vanish while people who once supplied it kept working. That help
 
 We can’t tell whether those seven ships destroyed the capital.
 
-[Research packet](#recent-challenge-audit-stages-3a3b) · [Source ledger](#source-ledger) · Direction pending. Approve or change a numbered beat.
+[Research packet](#recent-challenge-audit-stages-3a3b) · [Source ledger](#source-ledger) · Approved with edits on 2026-12-23. Original pitch retained above. The Sea Peoples and the pace, human cost and unresolved causes of collapse now drive the story.
 
 ## Work boundary
 
@@ -35,15 +35,15 @@ Production record version: 2
 
 ## Node proposal
 
-Provisional until the owner considers Stage 3B.
+Updated following owner direction.
 
-- Essential question: When Ugarit fell, what happened to the people across the water who traded with it?
-- Durable understanding to test: A royal trading partner could disappear even as people across the sea rebuilt their town and kept working metal.
+- Essential question: How did so many powerful kingdoms fall apart so fast?
+- Durable understanding: A system of kingdoms, work and exchange broke down in a few generations. Fighting and shortages could compound one another, and nobody has traced a single sequence across the whole region.
 - Supporting understandings to test: The same sea carried goods and warnings. A ruler with ships could still be exposed when they were far away. A court's disappearance ended a particular way of arranging business. People could rebuild and put old skills to use.
 - Evidence encounter: Read a warning from Ugarit against archaeological traces of what happened next in two places.
 - Prerequisites: lesson 23, especially the practical demands behind agreements between rulers. Recall copper cargoes from 19.
 - Common misconceptions: all cities fell together, every raid had the same author, or the end of a court meant everyone died.
-- Scope — dates/places/actors: c. 1250–1050 BCE, eastern Mediterranean. Follow the people sending, carrying and waiting for goods or aid, then the rebuilding documented at Enkomi.
+- Scope — dates/places/actors: c. 1250–1050 BCE. Ugarit and Cyprus anchor a comparison with Egypt’s victory claims, the Hittite empire and the loss of a Greek palace.
 - Why this is one lesson: Lessons 19 and 23 establish how shipments and alliances worked. This one asks what their disruption meant for people in different places. It closes the chapter and prepares for the changed states and technologies of 26.
 - Non-goals/deferred material: no general Iron Age origin, epic retelling, migration survey, new shell or shared component. No legacy aliases adopted. The roster leads on Philistines, Sea Peoples and the Trojan War have different scopes.
 - Bridge from previous lesson: What could a promise of help do if ships and troops were already away?
@@ -80,6 +80,12 @@ Access date (ISO), reviewer and exceptions: 2026-12-23, Codex. Reviewed means th
 | syria.audit | Jesse Millek, [What Actually Happened in Syria at the end of the Late Bronze Age?](https://anetoday.org/syria-bronze-age/), ANE Today 8.7, 2020 | Specialist destruction-layer review | Qualifying | Tell Tweini reappraisal, Ugarit weapons plan after Callot fig. 309, Medinet Habu discussion on Carchemish and omission of Ugarit | Overlaps region.sites. Silence cannot exclude an attacker | Compare region.crisis and Bretschneider et al. | Research | Reviewed |
 | region.raids | J. Bretschneider, J. Driessen & A. Kanta, [Cyprus and Ugarit at the End of the Late Bronze Age: Insights from Pyla-Kokkinokremos](https://backoffice.biblio.ugent.be/download/8705278/8705282#page=3), Ougarit, un anniversaire | Excavators’ regional synthesis | Qualifying | p. 3 nn. 9–13, RS 20.238 versus separate RS 94.2169 describing danger close to the capital | Identification of Ra’su debated. Dispatch history and link to the fall inferred | Cline discusses related evidence, no independent identification | Research | Reviewed |
 | region.systems | E. Cline, [Who Were the Sea Peoples? And Did They Bring About the End of the Bronze Age?](https://anetoday.org/sea-peoples-bronze-age/), ANE Today, Sept. 2026 | Archaeologist's updated argument | Qualifying | Opening history of Maspero’s theory, two Ugarit reports, closing discussion of interacting stresses | Tests the framing. No local weather series or identification of the fleet supplied | Regional variation supported by region.sites, climate extent qualified by syria.crops | Research | Reviewed |
+| egypt.reliefs | James Henry Breasted, [Ancient Records of Egypt IV](https://opusmagnum.org/wp-content/uploads/2018/05/Ancient-Records-of-Egypt-4.pdf#page=69) | Specialist text or site analysis | Central supporting | pp. 43–44 §§73–74, northern war, land carts and capsized ship | Early Egyptological scene description. Use the details depicted, leave family relationships and ethnic identifications open. | egypt.war | Research only | Reviewed |
+| egypt.war | Peter James, Antiguo Oriente 15 (2017), [The Levantine War-Records of Ramesses III: Changing Attitudes, Past, Present and Future](https://repositorio.uca.edu.ar/bitstream/123456789/7248/4/the-levantine-war-records.pdf#page=6) | Specialist text or site analysis | Central supporting | pp. 62–63, plates 32–34 land scene, 37–39 ships, 46 the Year 8 claim | Reliefs and inscription form a victory monument. Depiction only. Do not infer one campaign, sequence or precise site. | egypt.groups | Research only | Reviewed |
+| egypt.groups | Adams and Cohen, in Killebrew and Lehmann (2013), [The “Sea Peoples” in Primary Sources](https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/SeaPeoples/SeaPeoples-Killebrew2013.pdf#page=44) | Specialist text or site analysis | Central supporting | passage on Shekelesh under Ramesses III, Medinet Habu pl. 46 line 18, five named allies | Specialist text catalogue. Several entries index one royal text. None connects its names with the seven ships. | egypt.war | Research only | Reviewed |
+| greece.records | Thomas G. Palaima (1984), [Scribal Organization and Palatial Activity](https://sites.utexas.edu/scripts/wp-content/uploads/sites/3428/2019/10/1984-TGP-ScribalOrganizationAndPalatialActivity.pdf#page=2) | Specialist text or site analysis | Central supporting | p. 32 Date of Inscriptions and Number of Scribes, Archives Complex lists Aa/Ab/Ad and Ja/Jn | Palaeographic and find-context study. The scribal hands are estimates. No attackers identified. | greece.fire | Research only | Reviewed |
+| greece.fire | Max K. MacDonald, University of Southampton (2024), [Harbours and Hinterlands: Experiencing the Sea in Mycenaean Messenia](https://eprints.soton.ac.uk/491432/1/MacDonald_2024_harbours_and_hinterlands.pdf#page=122) | Specialist text or site analysis | Central supporting | section 3.3.1, Linear B and the Sea, discussion by fig. 3.7, Pylos tablets hardened by fire around 1200 BCE | Archaeological thesis. Do not assume every record belonged to a single year. | greece.records | Research only | Reviewed |
+| greece.writing | Willemijn Waal, Oxford University Press, [Closing the Gap: Writing in the Aegean from the Late Bronze Age to the Iron Age](https://academic.oup.com/book/58672/chapter/485387865) | Specialist text or site analysis | Central supporting | pp. 71–86, fig. 4.4 and discussion of last Linear B documents and possible perishable texts | Specialist counterargument to universal illiteracy. Bound the statement to surviving records. | greece.records | Research only | Reviewed |
 
 ## Recent-challenge audit (Stages 3A–3B)
 
@@ -116,9 +122,163 @@ Searched the 1976–2026 literature and older arguments through archaeological j
 
 - Provisional synthesis and significance: The loss of a capital changed who could give orders, offer protection and receive cargo. Rebuilding and skilled work had their own histories. This is what the second city adds.
 - Possible effect on essential question and central argument: Shift from guessing who sank a missing ship to asking what could continue when a trading partner disappeared. A firm link between the fleet and the destruction would sharpen the first case. Revised workshop phasing that moved all later activity earlier would require replacing the ending.
-- Required main-lesson highlights if approved: the news the king wanted, working ties with Cyprus, the loss of the royal capital and the contrasting work in a rebuilt town. No particular shipment is known to have failed.
-- Story Arc / Investigation depth candidates: who the Egyptian records name, the oven’s changing interpretation, the duration of dry years and the separate history of Hittite successor states.
-- Judgments or further research requested from product owner: approve the four-beat direction or flag a numbered change.
-- Packet shared: 2026-12-23 · [decision card](#owner-decision-card-stage-3b) · [draft PR #117](https://github.com/dev-vibe/chronos-learning/pull/117)
-- Product-owner response: pending. No learner draft, final claims or media decisions yet.
-- Follow-up research and disposition: if a specific tablet or workshop photograph is proposed later, establish its catalogue identity and reuse rights before use.
+- Product-owner response: 2026-12-23, Chronos next lesson thread after the first card. Carlin said yes, asked for the Sea Peoples, and emphasized the sudden scale of the loss, the mystery of its causes and how life changed. Direction approved with those changes. Prototype approval pending.
+- Follow-up audit: Checked the Year 8 coalition (plate 46, line 18) against separate land and ship scenes. The carts invite a question about families moving. They cannot establish the motives of the people portrayed. Neither those captions nor the other royal account names the crews in the letter. Checked the disappearance of palace records against Waal’s countercase for writing on lost materials. Use the last surviving Linear B records as a measure of disruption. A total end to writing is unproven. The loss of an entire government in Ugarit and a regional crisis across decades are defensible at different scales.
+- Deeper study: the transmission of writing, identification of particular crews, and the timing of the palace oven. No change to release status.
+
+## Claim ledger
+
+| Claim ID and wording | Kind | Certainty | Sources | Counterevidence/limits | Missing perspective | Learner treatment | Review |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| claim.collapse.letter The king of Ugarit reported seven hostile ships, towns burning, his own ships away and a request for news addressed to the king of Alashiya. | observation | high | ugarit.letter ugarit.texts region.raids | Report only. No sequence with the capital’s fire. | Individual testimony | Seven enemy ships, The Sea Peoples | Draft |
+| claim.collapse.fleet The danger reported at Ugarit cannot be assigned securely to a named group or the kingdom’s final day. | interpretation | high | ugarit.oven region.crisis region.raids syria.audit | A separate warning mentions a closer threat. No crew list. | Individual testimony | Seven enemy ships, The Sea Peoples, Why so many kingdoms fell, Bronze workers on Cyprus | Draft |
+| claim.collapse.ports Late Bronze Age Ugarit on the Syrian coast used ports linked to Cyprus, its chief copper supplier, and merchants traded privately and on palace business. | observation | high | ugarit.trade region.sites | Alashiya is associated with Cyprus, no specific vessel or capital identified. | Individual testimony | Seven enemy ships, A merchant in Ugarit, The fall of the palaces | Draft |
+| claim.collapse.work The region’s bronze workers used copper and tin. A bronze shovel survives from the port of Minet el-Beida. | observation | high | ugarit.trade port.shovel | Its own copper source and individual owner are unknown. | Individual testimony | A merchant in Ugarit | Draft |
+| claim.collapse.wall Ramesses III’s Egyptian monument claims victory. The ship scene includes a capsized vessel. In a separate battle on land women and children travel with ox carts. | observation | high | egypt.reliefs egypt.war | The monument gives the ruler’s version. No destination or reason for travel. | Families depicted | The Sea Peoples | Draft |
+| claim.collapse.peoples The modern name Sea Peoples covers several groups. A royal inscription lists five allies including the Peleset and Tjekker. The account belongs to the early twelfth century and omits Ugarit from its list of fallen places. | observation | high | egypt.groups egypt.war region.systems syria.audit region.dry | The coalition in this text is one list among several. | Families depicted | The Sea Peoples | Draft |
+| claim.collapse.loss Ugarit suffered violent destruction around 1200 BCE. The palace and homes burned, arrowheads lay in streets and houses, and the royal government disappeared. | observation | high | region.sites ugarit.texts syria.audit | No single day, perpetrator or population fate established. | Individual testimony | The Sea Peoples, The fall of the palaces, Why so many kingdoms fell | Draft |
+| claim.collapse.orders The loss of this court ended its role commissioning work. Losing a particular buyer could affect suppliers elsewhere. | interpretation | high | ugarit.trade region.sites | Hypothetical order, no universal trade stoppage. | Individual testimony | A merchant in Ugarit, The fall of the palaces, Bronze workers on Cyprus | Draft |
+| claim.collapse.empire The Hittites fought Egypt at Kadesh. Their imperial government in what is now Turkey collapsed around 1200 BCE. | observation | high | region.dry region.crisis | People and successor states remained. | Individual testimony | The Sea Peoples, The fall of the palaces | Draft |
+| claim.collapse.clay At Pylos in Greece, palace scribes recorded workers’ food and bronze allotments. The palace fire baked clay documents. Known Linear B texts end around 1200 BCE. | observation | high | greece.fire greece.records greece.writing | Surviving script, no universal claim about literacy. | Individual testimony | The fall of the palaces | Draft |
+| claim.collapse.dry Junipers in central Turkey record three consecutive years of unusually poor growth that suggest severe drought. | interpretation | high | region.dry | Gordion, approximate dates, not a local measurement at Ugarit. | Individual testimony | Why so many kingdoms fell | Draft |
+| claim.collapse.pressure Repeated crop failures, disrupted shipping and fighting could worsen one another. The sequence and relative causes across the region remain unresolved. | interpretation | moderate | region.dry syria.crops region.systems region.crisis | A mechanism to test, not a chain established at every site. | Individual testimony | Why so many kingdoms fell | Draft |
+| claim.collapse.town People rebuilt Enkomi on Cyprus, with houses and intersecting streets in the later town. | observation | high | cyprus.town region.sites | Local rebuilding does not identify the population. | Individual testimony | Bronze workers on Cyprus | Draft |
+| claim.collapse.metal Twelfth-century metalworking at Enkomi included likely remelting of bronze scrap, a practice already known there. | interpretation | moderate | cyprus.metal | Selected workshop residues. No direct link to a single shortage. | Individual testimony | Bronze workers on Cyprus | Draft |
+| claim.collapse.scale Over decades around 1200 BCE a system of palaces and exchange broke down across much of the eastern Mediterranean, while some towns and crafts continued. | interpretation | high | region.crisis region.sites cyprus.town region.systems | No sudden uniform end to human settlement or all exchange. | Individual testimony | Seven enemy ships, The fall of the palaces, Why so many kingdoms fell, Bronze workers on Cyprus | Draft |
+| claim.collapse.help In RS 88.2009 an official tells Ugarit’s elders to defend the town until reinforcements arrive. | observation | high | region.crisis | Neither its connection to the seven ships nor the arrival of aid is established. | Individual testimony | Seven enemy ships | Draft |
+
+## Central claim support
+
+| Claim ID | Source ID | Locator | Review |
+| --- | --- | --- | --- |
+| claim.collapse.letter | source.collapse.ugarit.letter | Passage or object in ugarit.letter — RS 20.238, lines 1–5 sender and addressee, 12–18 attacks on towns, 19–25 absent ships in Lukka, 26–36 seven ships and request for intelligence | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.letter | source.collapse.ugarit.texts | Passage or object in ugarit.texts — pp. 321–22, RS 20.238 and RS L 1, request for reports versus advice to fortify. p. 323, ash, plaster and fallen ceilings in palace | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.letter | source.collapse.region.raids | Passage or object in region.raids — p. 3 nn. 9–13, RS 20.238 versus separate RS 94.2169 describing danger close to the capital | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.fleet | source.collapse.ugarit.oven | Passage or object in ugarit.oven — p. 104, Court V discussion and n. 341. pp. 126–27 §7.2, slight later reuse at the capital and more occupation at coastal sites | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.fleet | source.collapse.region.crisis | Passage or object in region.crisis — pp. 119–20 nn. 138–46, reports about ships, oven correction and separate promise of reinforcements RS 88.2009. pp. 126–27 on Hattusa. Fig. 2 models Tell Tweini dates | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.fleet | source.collapse.region.raids | Passage or object in region.raids — p. 3 nn. 9–13, RS 20.238 versus separate RS 94.2169 describing danger close to the capital | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.fleet | source.collapse.syria.audit | Passage or object in syria.audit — Tell Tweini reappraisal, Ugarit weapons plan after Callot fig. 309, Medinet Habu discussion on Carchemish and omission of Ugarit | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.ports | source.collapse.ugarit.trade | Passage or object in ugarit.trade — Figs. 1–2 and opening for geography. Text between Figs. 3 and 4 on copper, mould, workshop and tools. Merchant households paragraph on palace and private work | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.ports | source.collapse.region.sites | Passage or object in region.sites — Ch. 2, Ugarit discussion esp. pp. 48–49, fire debris, arrowheads, end of government, slight reuse. §2.5.4 pp. 49–52 on Alashiya, Enkomi IIB and rebuilding | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.work | source.collapse.ugarit.trade | Passage or object in ugarit.trade — Figs. 1–2 and opening for geography. Text between Figs. 3 and 4 on copper, mould, workshop and tools. Merchant households paragraph on palace and private work | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.work | source.collapse.port.shovel | Passage or object in port.shovel — Description, dimensions, material and findspot. Bronze shovel, 60 cm overall, Minet el-Beida, recovered 1931, catalogued 1550–1150 BCE | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.wall | source.collapse.egypt.reliefs | Passage or object in egypt.reliefs — pp. 43–44 §§73–74, northern war, land carts and capsized ship | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.wall | source.collapse.egypt.war | Passage or object in egypt.war — pp. 62–63, plates 32–34 land scene, 37–39 ships, 46 the Year 8 claim | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.peoples | source.collapse.egypt.groups | Passage or object in egypt.groups — passage on Shekelesh under Ramesses III, Medinet Habu pl. 46 line 18, five named allies | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.peoples | source.collapse.egypt.war | Passage or object in egypt.war — pp. 62–63, plates 32–34 land scene, 37–39 ships, 46 the Year 8 claim | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.peoples | source.collapse.region.systems | Passage or object in region.systems — Opening history of Maspero’s theory, two Ugarit reports, closing discussion of interacting stresses | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.peoples | source.collapse.syria.audit | Passage or object in syria.audit — Tell Tweini reappraisal, Ugarit weapons plan after Callot fig. 309, Medinet Habu discussion on Carchemish and omission of Ugarit | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.peoples | source.collapse.region.dry | Passage or object in region.dry — Opening Hittite historical context, Fig. 1 and Gordion chronology discussion, lowest-growth runs and multiple detrendings | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.loss | source.collapse.region.sites | Passage or object in region.sites — Ch. 2, Ugarit discussion esp. pp. 48–49, fire debris, arrowheads, end of government, slight reuse. §2.5.4 pp. 49–52 on Alashiya, Enkomi IIB and rebuilding | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.loss | source.collapse.ugarit.texts | Passage or object in ugarit.texts — pp. 321–22, RS 20.238 and RS L 1, request for reports versus advice to fortify. p. 323, ash, plaster and fallen ceilings in palace | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.loss | source.collapse.syria.audit | Passage or object in syria.audit — Tell Tweini reappraisal, Ugarit weapons plan after Callot fig. 309, Medinet Habu discussion on Carchemish and omission of Ugarit | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.orders | source.collapse.ugarit.trade | Passage or object in ugarit.trade — Figs. 1–2 and opening for geography. Text between Figs. 3 and 4 on copper, mould, workshop and tools. Merchant households paragraph on palace and private work | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.orders | source.collapse.region.sites | Passage or object in region.sites — Ch. 2, Ugarit discussion esp. pp. 48–49, fire debris, arrowheads, end of government, slight reuse. §2.5.4 pp. 49–52 on Alashiya, Enkomi IIB and rebuilding | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.empire | source.collapse.region.dry | Passage or object in region.dry — Opening Hittite historical context, Fig. 1 and Gordion chronology discussion, lowest-growth runs and multiple detrendings | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.empire | source.collapse.region.crisis | Passage or object in region.crisis — pp. 119–20 nn. 138–46, reports about ships, oven correction and separate promise of reinforcements RS 88.2009. pp. 126–27 on Hattusa. Fig. 2 models Tell Tweini dates | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.clay | source.collapse.greece.fire | Passage or object in greece.fire — section 3.3.1, Linear B and the Sea, discussion by fig. 3.7, Pylos tablets hardened by fire around 1200 BCE | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.clay | source.collapse.greece.records | Passage or object in greece.records — p. 32 Date of Inscriptions and Number of Scribes, Archives Complex lists Aa/Ab/Ad and Ja/Jn | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.clay | source.collapse.greece.writing | Passage or object in greece.writing — pp. 71–86, fig. 4.4 and discussion of last Linear B documents and possible perishable texts | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.dry | source.collapse.region.dry | Passage or object in region.dry — Opening Hittite historical context, Fig. 1 and Gordion chronology discussion, lowest-growth runs and multiple detrendings | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.pressure | source.collapse.region.dry | Passage or object in region.dry — Opening Hittite historical context, Fig. 1 and Gordion chronology discussion, lowest-growth runs and multiple detrendings | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.pressure | source.collapse.syria.crops | Passage or object in syria.crops — Fig. 6A, emmer and free-threshing wheat discussion, concluding cross-period comparison including grapes. Relatively good water availability for many crops | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.pressure | source.collapse.region.systems | Passage or object in region.systems — Opening history of Maspero’s theory, two Ugarit reports, closing discussion of interacting stresses | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.pressure | source.collapse.region.crisis | Passage or object in region.crisis — pp. 119–20 nn. 138–46, reports about ships, oven correction and separate promise of reinforcements RS 88.2009. pp. 126–27 on Hattusa. Fig. 2 models Tell Tweini dates | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.town | source.collapse.cyprus.town | Passage or object in cyprus.town — pp. 664–65 rebuilt and abandoned sites, Architecture opening, fig. 4 Enkomi IIIA street plan, pp. 668–69 ceramic changes | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.town | source.collapse.region.sites | Passage or object in region.sites — Ch. 2, Ugarit discussion esp. pp. 48–49, fire debris, arrowheads, end of government, slight reuse. §2.5.4 pp. 49–52 on Alashiya, Enkomi IIB and rebuilding | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.metal | source.collapse.cyprus.metal | Passage or object in cyprus.metal — Materials and methods, Area III sampling and microscopy. Fig. 13 and surrounding discussion of tin and arsenic in prills in crucible slag, explicit Level IIIA example. Conclusions on later activity | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.scale | source.collapse.region.crisis | Passage or object in region.crisis — pp. 119–20 nn. 138–46, reports about ships, oven correction and separate promise of reinforcements RS 88.2009. pp. 126–27 on Hattusa. Fig. 2 models Tell Tweini dates | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.scale | source.collapse.region.sites | Passage or object in region.sites — Ch. 2, Ugarit discussion esp. pp. 48–49, fire debris, arrowheads, end of government, slight reuse. §2.5.4 pp. 49–52 on Alashiya, Enkomi IIB and rebuilding | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.scale | source.collapse.cyprus.town | Passage or object in cyprus.town — pp. 664–65 rebuilt and abandoned sites, Architecture opening, fig. 4 Enkomi IIIA street plan, pp. 668–69 ceramic changes | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.scale | source.collapse.region.systems | Passage or object in region.systems — Opening history of Maspero’s theory, two Ugarit reports, closing discussion of interacting stresses | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.help | source.collapse.region.crisis | Passage or object in region.crisis — pp. 119–20 nn. 138–46, reports about ships, oven correction and separate promise of reinforcements RS 88.2009. pp. 126–27 on Hattusa. Fig. 2 models Tell Tweini dates | Codex, 2026-12-23, close-reviewed |
+
+## Content triage
+
+| Candidate idea | Treatment | Why | Destination |
+| --- | --- | --- | --- |
+| Seven ships and Sea Peoples | Essential | Draw readers into a plausible explanation and complicate it with the carts | Opening and Egypt |
+| Jobs and food at risk | Essential | The fall of a royal household could change an ordinary dinner | Ugarit and Pylos |
+| Tree rings and fighting | Supporting | Show one possible interaction | Causes |
+| Old metal put back to work | Essential | Check the scope of collapse | Cyprus |
+| Epic siege and universal migration itinerary | Rejected | No secure tie to these ships | Outside this lesson |
+
+## Learning blueprint
+
+Indispensable vocabulary: Sea Peoples, palace, drought, bronze, collapse.
+
+Historical-thinking move: compare a ruler’s account with what changed on the ground.
+
+Retrieve: lesson.bronze-age.diplomacy-and-rivalry on the Hittites and lesson.bronze-age.exchange-networks on copper cargoes.
+Extend: trace the loss of a royal buyer across the sea and the loss of a food distributor into a worker’s home.
+Revisit: the planned lesson.iron-age.technology-and-states can ask how crafts outlived particular governments.
+Reasoning progression: follow one warning, weigh one proposed explanation, then test its reach in other places.
+Transfer plan: apply the trade and safety dilemma to a hypothetical grain voyage.
+Completion versus mastery: a correct selection and sincere explanation record study. Independent reasoning would distinguish a town’s fate from that of a trade network in a fresh case.
+
+Required sincere-attempt evidence: a reason for the voyage decision in the learner’s own words.
+
+Story spine: seven ships, a pharaoh’s enemies, the work lost when kings disappear, and what a sailor could still find across the sea.
+
+Memorable moments: children in ox carts, baked records, the last crossing.
+
+## Kid's question
+
+Kid's question: How did so many powerful kingdoms fall apart so fast?
+
+Kid's answer: The king of Ugarit was looking out for enemy ships. His kingdom disappeared, and other kings lost their palaces too. Fighting and hunger could make each other worse, but we still don’t know exactly how it all happened. People across the water rebuilt and kept working bronze.
+
+Big question: When people are hungry and ships are in danger, is it worth risking the crew?
+
+How we know, in one line: the fire at Pylos baked the scribes’ work into a record of who relied on the palace.
+
+## Section/component storyboard
+
+| Order | Section ID | Learner-facing heading | Point | Purpose | Claims | Module | Media/action | Transition |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | section.collapse.ships | Seven enemy ships | A king needed a warning because his ships were away. | Raise cause | letter fleet ports scale help | prose | reconstruction | The Sea Peoples |
+| 2 | section.collapse.sea-peoples | The Sea Peoples | An Egyptian king named several enemies. His artists showed children as well as fighters. | Examine attribution | wall peoples fleet letter empire loss | prose | evidence | A merchant in Ugarit |
+| 3 | section.collapse.port | A merchant in Ugarit | The palace could place an order that sent people to work across the sea. | Trace work | ports work orders | prose | map | The fall of the palaces |
+| 4 | section.collapse.collapse | The fall of the palaces | In several kingdoms the people who sent out orders for food, metal and troops lost their power. | Widen the scale | loss orders ports empire clay scale | prose | evidence | Why so many kingdoms fell |
+| 5 | section.collapse.causes | Why so many kingdoms fell | Fighting, hunger and lost shipments could make each other worse. We still have to explain why different places fared differently. | Consider interacting causes | dry pressure fleet loss scale | prose | other | Bronze workers on Cyprus |
+| 6 | section.collapse.cyprus | Bronze workers on Cyprus | A kingdom disappeared, but people across the sea rebuilt and kept making things from bronze. | Test extent | town metal scale orders fleet | prose | evidence | A decision at the harbor |
+| 7 | section.collapse.choice | A decision at the harbor | Weigh a warning against the cost of stopping ships. | Transfer | Earlier story | prompt | other | Review |
+
+## Terms
+
+See the [six authored definitions, section anchors and sources](../../content/lessons/the-late-bronze-age-transformation.ts).
+
+## Media decisions
+
+| Intention ID | Section ID | Teaching question | Form | Basis | Depiction | Accessible equivalent | Prototype | Commitment | Final review |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ships | section.collapse.ships | Seven enemy ships | reconstruction | letter fleet ports scale help | Painterly interpretation | At a port of Ugarit, a crew scans the horizon beside cargo. Keep the attackers distant and unidentified. | Text and dev annotation | Recommended | Pending |
+| sea-peoples | section.collapse.sea-peoples | The Sea Peoples | evidence | wall peoples fleet letter empire loss | evidence | Inspect the ox cart and children in the land relief and a separate overturned ship in the naval relief. | Text and dev annotation | Recommended | Pending |
+| port | section.collapse.port | A merchant in Ugarit | map | ports work orders | map | Find Ugarit on the Syrian coast, Cyprus opposite, Egypt to the south, Greece to the west and the Hittite heartland to the north. | Text and dev annotation | Recommended | Pending |
+| collapse | section.collapse.collapse | The fall of the palaces | evidence | loss orders ports empire clay scale | evidence | A palm-sized record from Pylos survives because the palace burned. Identify a real tablet and what it records. | Text and dev annotation | Recommended | Pending |
+| causes | section.collapse.causes | Why so many kingdoms fell | other | dry pressure fleet loss scale | other | The grain example is hypothetical and belongs in words. | Text and dev annotation | Text only | Pending |
+| cyprus | section.collapse.cyprus | Bronze workers on Cyprus | evidence | town metal scale orders fleet | evidence | Magnify the metal beads in workshop debris from Enkomi. Distinguish the trace from the inference about reuse. | Text and dev annotation | Optional if phase-secure | Pending |
+| choice | section.collapse.choice | A decision at the harbor | other | Story | other | Use only details already in the story. | Text and dev annotation | Text only | Pending |
+
+Use the approved painterly opening style. Preserve scale, materials and uncertainty. Use a real geographic base for the map and correctly identified evidence for the carvings and tablet. Compare the land and naval reliefs separately. No final visual assets or rights approvals at this stage.
+
+## Knowledge Card decision
+
+Decision: card
+
+Proposed card.collapse.sea-peoples, people, Enigma, awarded on a parent pass of lesson.bronze-age.transformation. The ox cart gives a memorable way back into the question of who was traveling and why. Use the documented land relief, with a verified rights basis and an accessible description. No assignment to the seven ships. Sources egypt.war and egypt.reliefs.
+
+## Prompt rationale
+
+| Prompt | Authored question | Checks | Story preparation | Misread | Review |
+| --- | --- | --- | --- | --- | --- |
+| prompt.collapse.suspects | What’s one reason people suspect the Sea Peoples attacked Ugarit? | Plausible suspicion | Letter and Egyptian accounts | Attributing the names to the wrong king or assuming Ugarit is on the list | [Kid read](#kid-read-stage-14c) |
+| prompt.collapse.sail | Enemy ships are nearby. Would you send a ship full of grain to a hungry town or wait? Give one reason from the story in a sentence or two. Start with “I’d … because …” | Choice about risk | Warning, shortage, potential help | Reason required | [Kid read](#kid-read-stage-14c) |
+
+## Ages 11–15 transformations
+
+Use the cart instead of a list of peoples, a missed share of food instead of an administrative system, and a voyage instead of an abstract chain of causes. Reader checks are proxies only.
+
+## Learner-prototype review
+
+Review in progress.

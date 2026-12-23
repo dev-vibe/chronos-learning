@@ -51,6 +51,7 @@ export const worldHistoryJourney: Journey = {
         { id: 'entry.world-history.law-and-kingship', lessonId: 'lesson.mesopotamia.law-and-kingship', position: 11, required: true, framing: 'Read a royal letter and try a case from the king’s stone.' },
         { id: 'entry.world-history.shang', lessonId: 'lesson.china.shang-bronze-and-writing', position: 12, required: true, framing: 'Follow Fu Hao’s name from bronze vessels to questions carved on bone.' },
         { id: 'entry.world-history.diplomacy', lessonId: 'lesson.bronze-age.diplomacy-and-rivalry', position: 13, required: true, framing: 'Read a murder complaint and a treaty to find out what an enemy could ask of a king he called his brother.' },
+        { id: 'entry.world-history.transformation', lessonId: 'lesson.bronze-age.transformation', position: 14, required: true, framing: 'A king reports seven enemy ships. Follow the trail to Egypt and investigate the collapse of the Bronze Age kingdoms.' },
       ],
     },
   ],
