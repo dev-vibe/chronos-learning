@@ -11,6 +11,7 @@ import { DiscoveryApp } from '../../src/app/ChronosApp';
 import { createDefaultJourneyState, openJourney } from '../../src/domains/journeys/state';
 import type { JourneyStateGateway, JourneyStateLoad } from '../../src/infrastructure/journeys/gateway';
 import type { LearnProgressGateway } from '../../src/learn/progress';
+import { setUnlockPreviewLessonsForTests } from '../../src/config/runtimeFlags';
 import type { SearchProvider, SearchResult } from '../../src/domains/search/search';
 
 const world = chronosContent.journeys.find((journey) => journey.id === 'journey.world-history')!;
@@ -95,6 +96,7 @@ afterEach(() => {
   cleanup();
   vi.restoreAllMocks();
   vi.unstubAllGlobals();
+  setUnlockPreviewLessonsForTests(undefined);
 });
 
 describe('Home, Library, preview, and search composition', () => {
@@ -126,11 +128,11 @@ describe('Home, Library, preview, and search composition', () => {
     await userEvent.click(within(dialog).getByRole('button', { name: /Add it to my collection/ }));
     expect(harness.progressGateway.acknowledgePass).toHaveBeenCalledWith('lesson.uruk.first-city');
     await waitFor(() => expect(screen.queryByRole('dialog', { name: 'Uruk: Life in an Early City' })).toBeNull());
-    expect(screen.getByRole('link', { name: /From Marks to Proto-Cuneiform was sent back/ }).getAttribute('href')).toBe('/learn/lesson.writing.early-systems#completion-title');
+    expect(screen.getByRole('link', { name: /From Marks to Proto-Cuneiform Read the note/ }).getAttribute('href')).toBe('/learn/lesson.writing.early-systems#completion-title');
     expect(screen.getByRole('link', { name: /2 lessons are waiting for your review/ }).getAttribute('href')).toBe('/review');
   });
 
-  it('renders one obvious Continue action and an honest single-journey state', async () => {
+  it('opens on a historical question with one clear Start action on a fresh profile', async () => {
     const harness = makeHarness();
     const navigate = vi.fn();
     render(<DiscoveryApp
@@ -139,9 +141,12 @@ describe('Home, Library, preview, and search composition', () => {
       progressGatewayFactory={async () => harness.progressGateway}
       navigate={navigate}
     />);
-    const continueLink = await screen.findByRole('link', { name: /Continue lesson/i });
+    const continueLink = await screen.findByRole('link', { name: /^Start lesson$/i });
     expect(continueLink.getAttribute('href')).toBe('/learn/lesson.humans.homo-sapiens-origins');
-    expect(screen.getByText(/only published journey right now/i)).toBeTruthy();
+    expect(screen.getByRole('heading', { name: 'A skull in a Moroccan mine' })).toBeTruthy();
+    expect(screen.getByText(/tested burnt flint/)).toBeTruthy();
+    expect(screen.getByRole('link', { name: 'Your cards' }).getAttribute('href')).toBe('/library#your-cards');
+    expect(screen.queryByRole('heading', { name: 'Open journeys' })).toBeNull();
     expect(screen.queryByText(/recommended for you/i)).toBeNull();
     await userEvent.click(continueLink);
     await waitFor(() => expect(navigate).toHaveBeenCalledWith('/learn/lesson.humans.homo-sapiens-origins'));
@@ -167,9 +172,9 @@ describe('Home, Library, preview, and search composition', () => {
       journeyGatewayFactory={async () => journeyGateway}
       progressGatewayFactory={async () => progressGateway}
     />);
-    const continueLink = await screen.findByRole('link', { name: /Continue lesson/i });
+    const continueLink = await screen.findByRole('link', { name: /^Start lesson$/i });
     expect(continueLink.getAttribute('href')).toBe('/learn/lesson.humans.homo-sapiens-origins');
-    expect(screen.getByRole('heading', { name: 'Our Species Begins in Africa' })).toBeTruthy();
+    expect(within(screen.getByRole('region', { name: 'A skull in a Moroccan mine' })).getByText('Our Species Begins in Africa')).toBeTruthy();
     expect(screen.queryByText(/next required lesson is not available yet/i)).toBeNull();
   });
 
@@ -181,12 +186,20 @@ describe('Home, Library, preview, and search composition', () => {
       'lesson.farming.settlements': { lessonId: 'lesson.farming.settlements', status: 'completed' },
       'lesson.uruk.first-city': { lessonId: 'lesson.uruk.first-city', status: 'completed' },
     });
+    vi.mocked(harness.progressGateway.loadInbox).mockResolvedValue({
+      passes: [],
+      returned: [],
+      waitingForMyReview: 0,
+      pending: [{ lessonId: 'lesson.humans.homo-sapiens-origins' }],
+    });
     render(<DiscoveryApp
       route={{ name: 'home' }}
       journeyGatewayFactory={async () => harness.journeyGateway}
       progressGatewayFactory={async () => harness.progressGateway}
     />);
-    expect((await screen.findByRole('link', { name: /Continue lesson/i })).getAttribute('href')).toBe('/learn/lesson.humans.sahul-crossing');
+    expect((await screen.findByRole('link', { name: /Start next lesson/i })).getAttribute('href')).toBe('/learn/lesson.humans.sahul-crossing');
+
+    expect(await screen.findByText('Sent for review')).toBeTruthy();
 
     cleanup();
     render(<DiscoveryApp
@@ -195,6 +208,22 @@ describe('Home, Library, preview, and search composition', () => {
       progressGatewayFactory={async () => harness.progressGateway}
     />);
     expect((await screen.findByRole('link', { name: /Continue journey/i })).getAttribute('href')).toBe('/learn/lesson.humans.sahul-crossing');
+  });
+
+  it('offers Continue for a lesson the learner has started', async () => {
+    const harness = makeHarness();
+    const lessonId = 'lesson.humans.homo-sapiens-origins';
+    vi.mocked(harness.progressGateway.loadJourneySummaries).mockResolvedValue({
+      [lessonId]: { lessonId, status: 'in-progress', started: true },
+    });
+    render(<DiscoveryApp
+      route={{ name: 'home' }}
+      journeyGatewayFactory={async () => harness.journeyGateway}
+      progressGatewayFactory={async () => harness.progressGateway}
+    />);
+    expect((await screen.findByRole('link', { name: 'Continue lesson' })).getAttribute('href')).toBe(`/learn/${lessonId}`);
+    expect(screen.getByRole('heading', { name: 'Our Species Begins in Africa' })).toBeTruthy();
+    expect(screen.queryByRole('link', { name: 'Start lesson' })).toBeNull();
   });
 
   it('renders an honest completed state when no published required lesson remains', async () => {
@@ -207,7 +236,8 @@ describe('Home, Library, preview, and search composition', () => {
       journeyGatewayFactory={async () => harness.journeyGateway}
       progressGatewayFactory={async () => harness.progressGateway}
     />);
-    expect(await screen.findByRole('heading', { name: 'You have explored every published lesson.' })).toBeTruthy();
+    expect(await screen.findByRole('heading', { name: 'You’ve finished this journey' })).toBeTruthy();
+    expect(screen.getByRole('link', { name: 'Revisit a discovery' }).getAttribute('href')).toBe('/learn/lesson.humans.homo-sapiens-origins');
     expect(screen.queryByRole('link', { name: /Continue lesson/i })).toBeNull();
     expect(screen.getByRole('link', { name: /View journey/i }).getAttribute('href')).toBe('/library/journey.world-history');
   });
@@ -255,26 +285,26 @@ describe('Home, Library, preview, and search composition', () => {
     expect(openHarness.snapshot().state.invitationStates[fixtureInvitation.id].action).toBe('opened');
   });
 
-  it('leads Library with published subjects and keeps unavailable paths in a collapsed plan', async () => {
+  it('leads Library with published subjects and keeps the full plan a separate action', async () => {
     const harness = makeHarness();
     render(<DiscoveryApp
       route={{ name: 'library' }}
       journeyGatewayFactory={async () => harness.journeyGateway}
       progressGatewayFactory={async () => harness.progressGateway}
     />);
-    expect(await screen.findByRole('heading', { name: 'Explore history.' })).toBeTruthy();
+    expect(await screen.findByRole('heading', { name: 'Library' })).toBeTruthy();
     const subjects = screen.getByRole('region', { name: 'People, places, and evidence' });
     const links = within(subjects).getAllByRole('link').filter((link) => link.getAttribute('href')?.startsWith('/learn/'));
     expect(links).toHaveLength(chronosContent.lessons.filter((lesson) => lesson.status === 'published').length);
     expect(within(subjects).getByRole('link', { name: 'Our Species Begins in Africa' }).getAttribute('href')).toBe('/learn/lesson.humans.homo-sapiens-origins');
-    const plans = document.querySelector('.library-plans')!;
-    expect(plans.hasAttribute('open')).toBe(false);
-    expect(plans.textContent).toContain('Civilizations and Regions');
-    expect(plans.textContent).toContain('More authored journeys are being prepared');
+    const plans = screen.getByRole('link', { name: 'View the full World History plan' });
+    expect(plans.getAttribute('href')).toBe('/library/journey.world-history');
     expect(subjects.compareDocumentPosition(plans) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(within(subjects).getAllByText('Open now').length).toBeGreaterThan(0);
+    expect(within(subjects).getAllByText(/^Preview/).length).toBeGreaterThan(0);
     expect(screen.queryByRole('link', { name: /Open lesson companions/ })).toBeNull();
     expect(within(subjects).getByRole('link', { name: 'Farming and Settlements' }).getAttribute('href')).toBe('/learn/lesson.farming.settlements');
-    const open = screen.getByRole('button', { name: 'Open World History' });
+    const open = screen.getByRole('button', { name: 'World History View path' });
     await userEvent.click(open);
     const drawer = screen.getByRole('dialog', { name: 'World History' });
     expect(within(drawer).getByRole('heading', { name: 'World History' })).toBeTruthy();
@@ -297,14 +327,14 @@ describe('Home, Library, preview, and search composition', () => {
       'lesson.humans.homo-sapiens-origins': { lessonId: 'lesson.humans.homo-sapiens-origins', status: 'completed' },
     });
     render(<DiscoveryApp route={{ name: 'home' }} journeyGatewayFactory={async () => harness.journeyGateway} progressGatewayFactory={async () => harness.progressGateway} />);
-    expect((await screen.findByRole('link', { name: /Continue lesson/ })).getAttribute('href')).toBe('/learn/lesson.humans.migrations-and-interbreeding');
+    expect((await screen.findByRole('link', { name: /Start next lesson/ })).getAttribute('href')).toBe('/learn/lesson.humans.migrations-and-interbreeding');
     expect(screen.getByRole('link', { name: 'Revisit Our Species Begins in Africa' }).getAttribute('href')).toBe('/learn/lesson.humans.homo-sapiens-origins');
     expect(screen.getByText(/Chapter 1 · Human Beginnings and Food Systems/)).toBeTruthy();
     expect(harness.journeyGateway.save).not.toHaveBeenCalled();
     cleanup();
     const fresh = makeHarness();
     render(<DiscoveryApp route={{ name: 'home' }} journeyGatewayFactory={async () => fresh.journeyGateway} progressGatewayFactory={async () => fresh.progressGateway} />);
-    await screen.findByRole('link', { name: /Continue lesson/ });
+    await screen.findByRole('link', { name: /^Start lesson$/ });
     expect(screen.queryByRole('link', { name: /^Revisit / })).toBeNull();
   });
 
@@ -352,7 +382,8 @@ describe('Home, Library, preview, and search composition', () => {
     expect(input.getAttribute('role')).toBeNull();
     expect(input.hasAttribute('aria-activedescendant')).toBe(false);
     await userEvent.type(input, 'uruk');
-    await screen.findByText('2 published results');
+    await screen.findByText('2 results');
+    expect(screen.getAllByText('Open now')).toHaveLength(2);
     expect(window.location.search).toBe('?q=uruk');
     expect(screen.getByRole('heading', { name: 'Lessons' })).toBeTruthy();
     expect(screen.getByRole('heading', { name: 'Knowledge Cards' })).toBeTruthy();
@@ -372,7 +403,7 @@ describe('Home, Library, preview, and search composition', () => {
       journeyGatewayFactory={async () => harness.journeyGateway}
       progressGatewayFactory={async () => harness.progressGateway}
     />);
-    await screen.findByRole('heading', { name: 'Welcome back.' });
+    await screen.findByRole('heading', { name: 'A skull in a Moroccan mine' });
     await userEvent.click(screen.getByRole('button', { name: 'Use dark theme' }));
     expect(document.querySelector('.discovery-app')?.getAttribute('data-theme')).toBe('dark');
     expect(localStorage.getItem('chronos.theme.v1')).toBe('dark');
@@ -393,7 +424,7 @@ describe('Home, Library, preview, and search composition', () => {
     />);
     expect(await screen.findByRole('heading', { name: /couldn.*open your journeys/i })).toBeTruthy();
     await userEvent.click(screen.getByRole('button', { name: 'Retry' }));
-    expect(await screen.findByRole('heading', { name: 'Welcome back.' })).toBeTruthy();
+    expect(await screen.findByRole('heading', { name: 'A skull in a Moroccan mine' })).toBeTruthy();
     expect(harness.journeyGateway.load).toHaveBeenCalledTimes(2);
   });
 
@@ -414,7 +445,7 @@ describe('Home, Library, preview, and search composition', () => {
       progressGatewayFactory={async () => harness.progressGateway}
       navigate={navigate}
     />);
-    const continueLink = await screen.findByRole('link', { name: /Continue lesson/i });
+    const continueLink = await screen.findByRole('link', { name: /^Start next lesson$/i });
     expect(continueLink.getAttribute('href')).toBe('/learn/lesson.humans.sahul-crossing');
     await userEvent.click(continueLink);
     expect((await screen.findByRole('alert')).textContent).toMatch(/lesson completion is safe/i);

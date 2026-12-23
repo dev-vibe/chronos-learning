@@ -1,5 +1,7 @@
 # Learning-experience rollout
 
+**Historical rollout record.** Route names and proposed checks below reflect that release. For current routes and behavior, see [learner behavior and verification](learning-experience.md).
+
 Implementation record for the September 2026 workflow and shared-shell improvements. This is an engineering and editorial handoff, not a claim of demonstrated learner outcomes.
 
 ## Scope and isolation

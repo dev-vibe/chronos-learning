@@ -16,7 +16,7 @@ export function WorldSpineOverview({ lessons, summaries, currentLessonId }: Worl
     () => createWorldSpineRoadmapView(worldSpineRoadmap, lessons, summaries, currentLessonId),
     [currentLessonId, lessons, summaries],
   );
-  const availableNow = chapters.reduce((count, chapter) => count + chapter.publishedCount, 0);
+  const availableNow = chapters.reduce((count, chapter) => count + chapter.nodes.filter(node => Boolean(node.href)).length, 0);
 
   return <section className="world-spine-overview" aria-labelledby="world-spine-title">
     <header>

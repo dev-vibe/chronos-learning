@@ -1,5 +1,7 @@
 # Chronos Ordered Implementation Tickets
 
+Implementation history and backlog. Use [learner behavior and verification](learning-experience.md) for the behavior to preserve when implementing these tickets.
+
 **Version 1.0 | July 2026**
 
 ## How to use this backlog
@@ -215,7 +217,7 @@ CHR-009 \| Run a focused usability test with target learners
 
 The [PRD](chronos-prd.md) defines the current 11–15/homeschool audience and roughly 12–13 drafting reference. This inventory retains its ticket identities; it does not require a new tiny issue per improvement or imply planned catalogue content is available.
 
-- Extend the shared Learn shell with compact reviewed time/place orientation, inspectable evidence/comparisons, deliberate answer comparison, preserved drafts, warm next-action copy and responsive text size. Reopening still starts at the top; completion remains sincere attempts, not mastery.
+- Extend the shared Learn shell with compact reviewed time/place orientation, inspectable evidence/comparisons, specific retry guidance, preserved drafts, warm next-action copy and responsive text size. Reopening still starts at the top; written and selection checks use their respective completion rules.
 - Maps must connect recognizable wider geography to lesson places at embedded size, with an inset or wider extent and a visible native orientation sentence. Follow the Nile map's illustrated subtle-terrain style through edits of real geographic source images; preserve source geometry. Catalogue retrofits need an explicit bounded scope, not an automatic claim that existing maps comply.
 - Keep Continue dominant with chapter context and optional authored retrieval. Improve completion/card connections and available-subject Library discovery without exposing the graph or unfinished journeys.
 - Parent support means a separate account type, sign-in, verified child-account linking, and authorized progress/submitted-assessment views. Track this under CHR-100; do not substitute public lesson companions.
@@ -746,7 +748,7 @@ CHR-039 \| Build checks for understanding
 
 **Outcome:** Support retrieval, multiple choice, ordering, comparison, explanation, and source interpretation for MVP.
 
-**Implementation notes:** Preserve drafts/attempts and use deliberate write → Compare your thinking → authored example/explanation → optional revision. Avoid automatic threshold feedback and personalized-evaluation claims. Optional hints direct attention to reviewed evidence; choice-specific feedback explains reasoning. Sincere attempts remain sufficient.
+**Implementation notes** — Preserve drafts and saved responses. Written checks accept a sincere attempt. The strong-answer guide belongs in parent review. A selection counts when the learner chooses the best-supported answer, with retries and specific feedback. Completion records study, without certifying mastery.
 
 **Acceptance criteria**
 

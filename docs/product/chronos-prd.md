@@ -1,5 +1,7 @@
 # Chronos Product Requirements Document
 
+For current entry, checks, family review and card behavior, use [learner behavior and verification](learning-experience.md). It supersedes older rollout examples where they differ.
+
 Guided Historical Journeys, Knowledge Cards, and Historically Grounded Visual Production
 
 Version 1.0 | Product and implementation specification | July 2026
@@ -193,7 +195,7 @@ Opening orientation uses reviewed geographic data and existing chronology. A loc
 
 Artifact images and maps support accessible enlargement, authored source-grounded “Look here” notes and useful comparisons. Relevant evidence remains conveniently available when writing an evidence explanation. Keyboard, touch, narrow-screen operation, modal focus containment/return and non-visual equivalents are required.
 
-Explanatory prompts follow **write → Compare your thinking → example/explanation → optional revision**. Feedback does not appear automatically at a character threshold. Preserve drafts and existing attempts; authored hints may direct attention to evidence, and choice-specific feedback may explain a misconception. Examples are clearly authored examples, never personalized evaluation. Sincere attempts remain sufficient for completion; completion does not demonstrate mastery.
+Preserve drafts and saved responses. Written checks accept a sincere attempt. The strong-answer guide belongs in parent review. A selection counts when the learner chooses the best-supported answer, with retries and specific feedback. Completion records study, without certifying mastery.
 
 Use warm, actionable copy. Keep terms such as “deterministic Knowledge Card,” “reviewed path,” and character-count rules out of ordinary learning instructions. Necessary validation explains a useful next action without admonishment. Editorial/provenance detail belongs in secondary inspectable surfaces.
 
@@ -628,7 +630,7 @@ The [lesson creation runbook](../content/lesson-creation-runbook.md) owns the op
 
 Discover broadly and examine challenges to inherited accounts. Research depth is proportional to instructional importance: central supporting and qualifying evidence requires close review and precise locations; discovery leads remain concise. Consequential challenges receive full analysis, peripheral proposals a reasoned deferral. Apply the same evidentiary questions to established and alternative accounts, without quotas, false balance or institutional authority replacing evidence. The owner research-direction checkpoint remains active during rollout; the possible routine path within an approved brief is explicitly inactive and cannot bypass pending gates.
 
-Every blueprint includes Retrieve, Extend and Revisit, historical reasoning progression and occasional transfer to unfamiliar reviewed evidence. Completion records studied content and sincere attempts, not demonstrated mastery. Use the [early learner-observation program](../content/lesson-production/learner-observation.md) to sample representative lessons, new interactions and uncertain age fit in independent and parent-supported use, with immediate and delayed understanding. Adult/AI proxies are useful but insufficient evidence of age suitability. Real sessions require human participation; no child test is required for every lesson and no observations may be fabricated.
+Every blueprint includes Retrieve, Extend and Revisit, historical reasoning progression and occasional transfer to unfamiliar reviewed evidence. Completion records study and satisfaction of the required checks. Use the [early learner-observation program](../content/lesson-production/learner-observation.md) to sample representative lessons, new interactions and uncertain age fit in independent and parent-supported use, with immediate and delayed understanding. Adult/AI proxies are useful but insufficient evidence of age suitability. Real sessions require human participation; no child test is required for every lesson and no observations may be fabricated.
 
 After explicit approval to publish, use only the [runbook Stage 18](../content/lesson-creation-runbook.md#stage-18--publish-then-correct-when-needed). Preserve authoritative claim/source records and automate mechanical integrity checks; do not repeat completed research or quality reviews. Historical maps use the [map guidance](../content/historical-map-production.md), with reviewed geography and honest uncertainty regardless of rendering method.
 
