@@ -80,8 +80,8 @@ it('publishes World History lessons only in authored journey order', () => {
     promptIds: ['prompt.humans.best-supported-conclusion', 'prompt.humans.face-and-braincase'],
     sectionIdsRequired: [
       'section.humans.skull-in-the-wrong-place',
-      'section.humans.what-counts-as-us',
       'section.humans.read-the-skull',
+      'section.humans.what-counts-as-us',
       'section.humans.across-a-continent',
       'section.humans.connected-not-sealed-off',
       'section.humans.what-dna-adds',

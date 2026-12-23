@@ -4,6 +4,8 @@ Part of the [lesson creation runbook](../lesson-creation-runbook.md#operational-
 
 ## Stage 12 — Author understanding prompts and feedback
 
+Read one question across its entire path. Match the people, objects, places, quantities and dates in the question with the rendered figure, choices, hint, explanation, parent guidance and card. If a conclusion needs another source, make that clear before the learner answers. A minimum date cannot establish the order of two finds by itself. In the same pass, try a wrong answer and follow the retry back to a detail the learner can actually see.
+
 The checks were drafted at Stage 6A from the kid's answer. This stage makes them clear, fair and kind. Question writing is its own job: do it as a separate pass once the lesson text exists, in the same order as Stage 6A (plain words first, then check the facts against the claim ledger, then the banned words), run `npm run lesson:check-questions -- --lesson <lesson-id>` until it has no flags you cannot justify, and test the result with the Stage 14C kid read.
 
 A learner who does not understand a question learns nothing from it, and neither does the parent reading the answer. Every rule below serves one test: **a 12-year-old reads the question once and knows exactly what to do and what kind of answer is wanted.**

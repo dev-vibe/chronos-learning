@@ -75,7 +75,9 @@ Do not create a progress-bearing “Connections” or “Follow the idea forward
 
 ## Understanding checks
 
-Use multiple choice, ordering, matching, image hotspots, comparison, concise explanation, or source interpretation. Explanations use write → “Compare your thinking” → clearly labeled authored example/explanation → optional revision. Do not reveal feedback automatically at a character threshold or present an example as personalized evaluation. Preserve drafts and progress. Optional authored hints point to evidence; choices may have specific explanatory feedback. Sincere attempts are sufficient; completion does not certify mastery. No lives, countdowns, grades, loud failure states, or perfect-score completion gate.
+Preserve drafts and saved responses. Written checks accept a sincere attempt. The strong-answer guide belongs in parent review. A selection counts when the learner chooses the best-supported answer, with retries and specific feedback. Completion records study, without certifying mastery. Use native text, optional hints and specific feedback. No lives, countdowns or grades.
+
+Keep progress and navigation separate. Show the current section on small screens. Reserve the full name “World History” for the drawer and desktop, with “History” on the bottom bar. Check each label, icon and focus ring at 320px with enlarged type. See [current learner behavior](../product/learning-experience.md).
 
 ### Guess before reading
 

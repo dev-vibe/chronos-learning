@@ -70,6 +70,8 @@ If the lesson cannot fit without rushing, split or narrow it. Do not solve scope
 
 ## Stage 6 — Create the learning blueprint
 
+Use the same proposal to name a detail someone could still retell a week later, the person facing a problem where relevant, and a tempting inference the evidence cannot settle.
+
 Refine the node proposal in place; preserve the original decision card and response. Keep the question, durable and supporting ideas, prerequisites, misconceptions, evidence encounter and journey links there. The blueprint adds only the learning decisions: essential vocabulary, one reasoning move, what a sincere attempt looks like, a person/object/problem to follow and two to four true moments worth retelling.
 
 Prefer “Explain how clay tablets helped temple officials keep track of grain, workers and animals” over “Know about proto-cuneiform.”
@@ -227,8 +229,10 @@ Do this before writing final prose or sourcing decorative images.
 
 Create a table:
 
-| Order | Stable section ID | Learner-facing heading | Point (one sentence a kid could repeat) | Authoring purpose (not shown) | Key claim(s) | Module(s) | Evidence/media | Transition |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Order | Stable section ID | Learner-facing heading | Point (one sentence a kid could repeat) | Authoring purpose (not shown) | Key claim(s) | Module(s) | Evidence/media | Learner action | Transition |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+
+“Read” is a useful action when the story carries the moment. For an inspection, say what someone could notice before the caption or prose explains it. Give learners credit for what they can see. A highlight should reveal a hard-to-spot detail that changes an interpretation. If the task amounts to pointing at a familiar body part or repeating the caption, drop the control. At Jebel Irhoud, ask what a researcher might have assumed if only the face had survived. Let the full reconstruction challenge that assumption. In the Kadesh carving, follow the wheel up to the rider and look at his hands. Then listen for the second voice in the poem. The carving alone cannot identify the driver. On a phone, check that the clue survives cropping and that a named control and equivalent description work without precise tapping.
 
 Heading rules:
 

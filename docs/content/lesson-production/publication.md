@@ -57,9 +57,11 @@ For an approved lesson after a pause, inspect the branch note and actual state. 
 2. Run `npm run validate:content` and `npm test` once on the cutover. CI covers typecheck and build.
 3. Follow [lesson releases](../../architecture/media-publishing.md#lesson-releases) for the listed IDs only. Publish all approved lesson, hero and card images to Vercel Blob. Commit the verified delivery receipt and run `npm run assets -- check` before merging. Skip uploads if there are no eligible IDs. Record provider, IDs and verification results in the research note. Keep the hosted lesson check with the owner.
 4. Commit, push and put the [direct preview link](../lesson-creation-runbook.md#preview-link-handoff-contract) in the same PR.
+   In candidate verification, also use a separate ordinary browser profile with audit off. Find the lesson from Library or Search, check a fresh deep link, then use a synthetic learner with the relevant prerequisites complete. Confirm the next action leads to an accessible lesson or an honest end. A preview must leave progress alone. If the candidate is still draft-only, check exclusion from ordinary discovery and run the published-state path in a local fixture. Record any path you could not verify in the existing handoff.
+
 5. **Owner touchpoint 3.** Use the candidate preview host with `/audit?on&next=%2Flearn%2F<lesson-id>` so unfinished prerequisites cannot lock the owner out. Include `/audit?off` on the same host for leaving audit mode. Keep the normal learner route and production prerequisites unchanged. Ask the owner to report whether the following hold.
    - the lesson opens at the top;
-   - each required prompt accepts a sincere attempt;
+   - each written check saves a sincere attempt and each selection allows retry until the best-supported choice succeeds;
    - finishing sends the answers for review, and a pass from `/review` shows the celebration with the card (or the no-card ending);
    - reopening the lesson starts at the top again;
    - the draft-only notes are gone.
