@@ -1,9 +1,12 @@
 import type { Claim, Lesson, Source, UnderstandingPrompt } from '../../src/domains/contracts';
 import type { AuthoredContentModule } from '../assemble';
 
+import { cart, collapseMedia, locator, seaPeoplesCard, ship, tablet, visualSources, watchClaim } from './collapse-media';
+
 const lessonId = 'lesson.bronze-age.transformation';
 
 const sources: Source[] = [
+  ...visualSources,
   {
     "id": "source.collapse.ugarit.letter",
     "publisher": "F. C. Woudhuizen, Erasmus University Rotterdam, 2006",
@@ -187,6 +190,7 @@ const sources: Source[] = [
 ];
 
 const claims: Claim[] = [
+  watchClaim,
   {
     "id": "claim.collapse.letter",
     "statement": "The king of Ugarit reported seven hostile ships, towns burning, his own ships away and a request for news addressed to the king of Alashiya.",
@@ -197,7 +201,7 @@ const claims: Claim[] = [
       "source.collapse.ugarit.texts",
       "source.collapse.region.raids"
     ],
-    "reviewStatus": "editorial-review-required"
+    "reviewStatus": "reviewed"
   },
   {
     "id": "claim.collapse.fleet",
@@ -210,7 +214,7 @@ const claims: Claim[] = [
       "source.collapse.region.raids",
       "source.collapse.syria.audit"
     ],
-    "reviewStatus": "editorial-review-required"
+    "reviewStatus": "reviewed"
   },
   {
     "id": "claim.collapse.ports",
@@ -221,7 +225,7 @@ const claims: Claim[] = [
       "source.collapse.ugarit.trade",
       "source.collapse.region.sites"
     ],
-    "reviewStatus": "editorial-review-required"
+    "reviewStatus": "reviewed"
   },
   {
     "id": "claim.collapse.work",
@@ -232,7 +236,7 @@ const claims: Claim[] = [
       "source.collapse.ugarit.trade",
       "source.collapse.port.shovel"
     ],
-    "reviewStatus": "editorial-review-required"
+    "reviewStatus": "reviewed"
   },
   {
     "id": "claim.collapse.wall",
@@ -243,7 +247,7 @@ const claims: Claim[] = [
       "source.collapse.egypt.reliefs",
       "source.collapse.egypt.war"
     ],
-    "reviewStatus": "editorial-review-required"
+    "reviewStatus": "reviewed"
   },
   {
     "id": "claim.collapse.peoples",
@@ -257,7 +261,7 @@ const claims: Claim[] = [
       "source.collapse.syria.audit",
       "source.collapse.region.dry"
     ],
-    "reviewStatus": "editorial-review-required"
+    "reviewStatus": "reviewed"
   },
   {
     "id": "claim.collapse.loss",
@@ -269,7 +273,7 @@ const claims: Claim[] = [
       "source.collapse.ugarit.texts",
       "source.collapse.syria.audit"
     ],
-    "reviewStatus": "editorial-review-required"
+    "reviewStatus": "reviewed"
   },
   {
     "id": "claim.collapse.orders",
@@ -280,7 +284,7 @@ const claims: Claim[] = [
       "source.collapse.ugarit.trade",
       "source.collapse.region.sites"
     ],
-    "reviewStatus": "editorial-review-required"
+    "reviewStatus": "reviewed"
   },
   {
     "id": "claim.collapse.empire",
@@ -291,7 +295,7 @@ const claims: Claim[] = [
       "source.collapse.region.dry",
       "source.collapse.region.crisis"
     ],
-    "reviewStatus": "editorial-review-required"
+    "reviewStatus": "reviewed"
   },
   {
     "id": "claim.collapse.clay",
@@ -303,7 +307,7 @@ const claims: Claim[] = [
       "source.collapse.greece.records",
       "source.collapse.greece.writing"
     ],
-    "reviewStatus": "editorial-review-required"
+    "reviewStatus": "reviewed"
   },
   {
     "id": "claim.collapse.dry",
@@ -313,7 +317,7 @@ const claims: Claim[] = [
     "sourceIds": [
       "source.collapse.region.dry"
     ],
-    "reviewStatus": "editorial-review-required"
+    "reviewStatus": "reviewed"
   },
   {
     "id": "claim.collapse.pressure",
@@ -326,7 +330,7 @@ const claims: Claim[] = [
       "source.collapse.region.systems",
       "source.collapse.region.crisis"
     ],
-    "reviewStatus": "editorial-review-required"
+    "reviewStatus": "reviewed"
   },
   {
     "id": "claim.collapse.town",
@@ -337,7 +341,7 @@ const claims: Claim[] = [
       "source.collapse.cyprus.town",
       "source.collapse.region.sites"
     ],
-    "reviewStatus": "editorial-review-required"
+    "reviewStatus": "reviewed"
   },
   {
     "id": "claim.collapse.metal",
@@ -347,7 +351,7 @@ const claims: Claim[] = [
     "sourceIds": [
       "source.collapse.cyprus.metal"
     ],
-    "reviewStatus": "editorial-review-required"
+    "reviewStatus": "reviewed"
   },
   {
     "id": "claim.collapse.scale",
@@ -360,7 +364,7 @@ const claims: Claim[] = [
       "source.collapse.cyprus.town",
       "source.collapse.region.systems"
     ],
-    "reviewStatus": "editorial-review-required"
+    "reviewStatus": "reviewed"
   },
   {
     "id": "claim.collapse.help",
@@ -370,7 +374,7 @@ const claims: Claim[] = [
     "sourceIds": [
       "source.collapse.region.crisis"
     ],
-    "reviewStatus": "editorial-review-required"
+    "reviewStatus": "reviewed"
   }
 ];
 
@@ -477,7 +481,8 @@ const sections: Lesson['sections'] = [
           "source.collapse.ugarit.texts",
           "source.collapse.region.sites"
         ]
-      }
+      },
+      ship, cart
     ]
   },
   {
@@ -499,7 +504,8 @@ const sections: Lesson['sections'] = [
           "source.collapse.region.sites",
           "source.collapse.port.shovel"
         ]
-      }
+      },
+      locator
     ]
   },
   {
@@ -532,7 +538,8 @@ const sections: Lesson['sections'] = [
           "source.collapse.cyprus.town",
           "source.collapse.region.systems"
         ]
-      }
+      },
+      tablet
     ]
   },
   {
@@ -719,7 +726,7 @@ const terms: Lesson['terms'] = [
 ];
 
 const lesson: Lesson = {
-  id: lessonId, status: 'draft', legacyAliases: [],
+  id: lessonId, status: 'published', legacyAliases: [],
   title: 'The Late Bronze Age Transformation', masthead: 'About 3,200 years ago',
   place: 'The eastern Mediterranean',
   chronology: { startYear: -1250, endYear: -1050, display: 'About 1250–1050 BCE', approximate: true },
@@ -728,7 +735,9 @@ const lesson: Lesson = {
   learningOutcome: 'You followed a warning about seven ships and saw what happened when the palaces fell.',
   sections, terms, sectionIdsRequired: sections.map(section => section.id),
   claimIds: claims.map(claim => claim.id), sourceIds: sources.map(source => source.id),
-  mediaIds: [], promptIds: prompts.map(prompt => prompt.id),
+  heroMediaId: 'media.collapse.harbor', heroLabel: 'Historical reconstruction',
+  heroCaption: 'The king reported seven enemy ships. We can only imagine who saw them first.',
+  orientationMapModuleId: locator.id, mediaIds: collapseMedia.map(item => item.id), promptIds: prompts.map(prompt => prompt.id),
 };
 
-export const transformationContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts };
+export const transformationContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media: collapseMedia, cards: [seaPeoplesCard] };

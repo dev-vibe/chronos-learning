@@ -85,6 +85,14 @@
       "fingerprint": "7e57a0ecf7ae5efbeb6e2aa8be6dc2e514e2c9da614b09897cae4a2da65e3332",
       "retired": true
     },
+    "prompt.collapse.sail": {
+      "lessonId": "lesson.bronze-age.transformation",
+      "fingerprint": "cec2dae9eb9f0d81580f22532f7325bbd453fb092c23fb12263b57445279ed20"
+    },
+    "prompt.collapse.suspects": {
+      "lessonId": "lesson.bronze-age.transformation",
+      "fingerprint": "a02c63e9de08e1f63e9893ac034f2de3a4778c6fe30d4b9bf2af3a7e34a8bd3e"
+    },
     "prompt.diplomacy.aid": {
       "lessonId": "lesson.bronze-age.diplomacy-and-rivalry",
       "fingerprint": "ba3181b08dccb8609f694764740b969706044aea2049433c7f2a5d44de76f7ff"

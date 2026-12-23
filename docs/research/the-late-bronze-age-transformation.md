@@ -122,7 +122,7 @@ Searched the 1976–2026 literature and older arguments through archaeological j
 
 - Provisional synthesis and significance: The loss of a capital changed who could give orders, offer protection and receive cargo. Rebuilding and skilled work had their own histories. This is what the second city adds.
 - Possible effect on essential question and central argument: Shift from guessing who sank a missing ship to asking what could continue when a trading partner disappeared. A firm link between the fleet and the destruction would sharpen the first case. Revised workshop phasing that moved all later activity earlier would require replacing the ending.
-- Product-owner response: 2026-12-23, Chronos next lesson thread after the first card. Carlin said yes, asked for the Sea Peoples, and emphasized the sudden scale of the loss, the mystery of its causes and how life changed. Direction approved with those changes. Prototype approval pending.
+- Product-owner response: 2026-12-23, Chronos next lesson thread after the first card. Carlin said yes, asked for the Sea Peoples, and emphasized the sudden scale of the loss, the mystery of its causes and how life changed. Direction approved with those changes. Prototype approved on 2026-12-23.
 - Follow-up audit: Checked the Year 8 coalition (plate 46, line 18) against separate land and ship scenes. The carts invite a question about families moving. They cannot establish the motives of the people portrayed. Neither those captions nor the other royal account names the crews in the letter. Checked the disappearance of palace records against Waal’s countercase for writing on lost materials. Use the last surviving Linear B records as a measure of disruption. A total end to writing is unproven. The loss of an entire government in Ugarit and a regional crisis across decades are defensible at different scales.
 - Deeper study: the transmission of writing, identification of particular crews, and the timing of the palace oven. No change to release status.
 
@@ -130,22 +130,24 @@ Searched the 1976–2026 literature and older arguments through archaeological j
 
 | Claim ID and wording | Kind | Certainty | Sources | Counterevidence/limits | Missing perspective | Learner treatment | Review |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| claim.collapse.letter The king of Ugarit reported seven hostile ships, towns burning, his own ships away and a request for news addressed to the king of Alashiya. | observation | high | ugarit.letter ugarit.texts region.raids | Report only. No sequence with the capital’s fire. | Individual testimony | Seven enemy ships, The Sea Peoples | Draft |
-| claim.collapse.fleet The danger reported at Ugarit cannot be assigned securely to a named group or the kingdom’s final day. | interpretation | high | ugarit.oven region.crisis region.raids syria.audit | A separate warning mentions a closer threat. No crew list. | Individual testimony | Seven enemy ships, The Sea Peoples, Why so many kingdoms fell, Bronze workers on Cyprus | Draft |
-| claim.collapse.ports Late Bronze Age Ugarit on the Syrian coast used ports linked to Cyprus, its chief copper supplier, and merchants traded privately and on palace business. | observation | high | ugarit.trade region.sites | Alashiya is associated with Cyprus, no specific vessel or capital identified. | Individual testimony | Seven enemy ships, A merchant in Ugarit, The fall of the palaces | Draft |
-| claim.collapse.work The region’s bronze workers used copper and tin. A bronze shovel survives from the port of Minet el-Beida. | observation | high | ugarit.trade port.shovel | Its own copper source and individual owner are unknown. | Individual testimony | A merchant in Ugarit | Draft |
-| claim.collapse.wall Ramesses III’s Egyptian monument claims victory. The ship scene includes a capsized vessel. In a separate battle on land women and children travel with ox carts. | observation | high | egypt.reliefs egypt.war | The monument gives the ruler’s version. No destination or reason for travel. | Families depicted | The Sea Peoples | Draft |
-| claim.collapse.peoples The modern name Sea Peoples covers several groups. A royal inscription lists five allies including the Peleset and Tjekker. The account belongs to the early twelfth century and omits Ugarit from its list of fallen places. | observation | high | egypt.groups egypt.war region.systems syria.audit region.dry | The coalition in this text is one list among several. | Families depicted | The Sea Peoples | Draft |
-| claim.collapse.loss Ugarit suffered violent destruction around 1200 BCE. The palace and homes burned, arrowheads lay in streets and houses, and the royal government disappeared. | observation | high | region.sites ugarit.texts syria.audit | No single day, perpetrator or population fate established. | Individual testimony | The Sea Peoples, The fall of the palaces, Why so many kingdoms fell | Draft |
-| claim.collapse.orders The loss of this court ended its role commissioning work. Losing a particular buyer could affect suppliers elsewhere. | interpretation | high | ugarit.trade region.sites | Hypothetical order, no universal trade stoppage. | Individual testimony | A merchant in Ugarit, The fall of the palaces, Bronze workers on Cyprus | Draft |
-| claim.collapse.empire The Hittites fought Egypt at Kadesh. Their imperial government in what is now Turkey collapsed around 1200 BCE. | observation | high | region.dry region.crisis | People and successor states remained. | Individual testimony | The Sea Peoples, The fall of the palaces | Draft |
-| claim.collapse.clay At Pylos in Greece, palace scribes recorded workers’ food and bronze allotments. The palace fire baked clay documents. Known Linear B texts end around 1200 BCE. | observation | high | greece.fire greece.records greece.writing | Surviving script, no universal claim about literacy. | Individual testimony | The fall of the palaces | Draft |
-| claim.collapse.dry Junipers in central Turkey record three consecutive years of unusually poor growth that suggest severe drought. | interpretation | high | region.dry | Gordion, approximate dates, not a local measurement at Ugarit. | Individual testimony | Why so many kingdoms fell | Draft |
-| claim.collapse.pressure Repeated crop failures, disrupted shipping and fighting could worsen one another. The sequence and relative causes across the region remain unresolved. | interpretation | moderate | region.dry syria.crops region.systems region.crisis | A mechanism to test, not a chain established at every site. | Individual testimony | Why so many kingdoms fell | Draft |
-| claim.collapse.town People rebuilt Enkomi on Cyprus, with houses and intersecting streets in the later town. | observation | high | cyprus.town region.sites | Local rebuilding does not identify the population. | Individual testimony | Bronze workers on Cyprus | Draft |
-| claim.collapse.metal Twelfth-century metalworking at Enkomi included likely remelting of bronze scrap, a practice already known there. | interpretation | moderate | cyprus.metal | Selected workshop residues. No direct link to a single shortage. | Individual testimony | Bronze workers on Cyprus | Draft |
-| claim.collapse.scale Over decades around 1200 BCE a system of palaces and exchange broke down across much of the eastern Mediterranean, while some towns and crafts continued. | interpretation | high | region.crisis region.sites cyprus.town region.systems | No sudden uniform end to human settlement or all exchange. | Individual testimony | Seven enemy ships, The fall of the palaces, Why so many kingdoms fell, Bronze workers on Cyprus | Draft |
-| claim.collapse.help In RS 88.2009 an official tells Ugarit’s elders to defend the town until reinforcements arrive. | observation | high | region.crisis | Neither its connection to the seven ships nor the arrival of aid is established. | Individual testimony | Seven enemy ships | Draft |
+| claim.collapse.letter The king of Ugarit reported seven hostile ships, towns burning, his own ships away and a request for news addressed to the king of Alashiya. | observation | high | ugarit.letter ugarit.texts region.raids | Report only. No sequence with the capital’s fire. | Individual testimony | Seven enemy ships, The Sea Peoples | Reviewed |
+| claim.collapse.fleet The danger reported at Ugarit cannot be assigned securely to a named group or the kingdom’s final day. | interpretation | high | ugarit.oven region.crisis region.raids syria.audit | A separate warning mentions a closer threat. No crew list. | Individual testimony | Seven enemy ships, The Sea Peoples, Why so many kingdoms fell, Bronze workers on Cyprus | Reviewed |
+| claim.collapse.ports Late Bronze Age Ugarit on the Syrian coast used ports linked to Cyprus, its chief copper supplier, and merchants traded privately and on palace business. | observation | high | ugarit.trade region.sites | Alashiya is associated with Cyprus, no specific vessel or capital identified. | Individual testimony | Seven enemy ships, A merchant in Ugarit, The fall of the palaces | Reviewed |
+| claim.collapse.work The region’s bronze workers used copper and tin. A bronze shovel survives from the port of Minet el-Beida. | observation | high | ugarit.trade port.shovel | Its own copper source and individual owner are unknown. | Individual testimony | A merchant in Ugarit | Reviewed |
+| claim.collapse.wall Ramesses III’s Egyptian monument claims victory. The ship scene includes a capsized vessel. In a separate battle on land women and children travel with ox carts. | observation | high | egypt.reliefs egypt.war | The monument gives the ruler’s version. No destination or reason for travel. | Families depicted | The Sea Peoples | Reviewed |
+| claim.collapse.peoples The modern name Sea Peoples covers several groups. A royal inscription lists five allies including the Peleset and Tjekker. The account belongs to the early twelfth century and omits Ugarit from its list of fallen places. | observation | high | egypt.groups egypt.war region.systems syria.audit region.dry | The coalition in this text is one list among several. | Families depicted | The Sea Peoples | Reviewed |
+| claim.collapse.loss Ugarit suffered violent destruction around 1200 BCE. The palace and homes burned, arrowheads lay in streets and houses, and the royal government disappeared. | observation | high | region.sites ugarit.texts syria.audit | No single day, perpetrator or population fate established. | Individual testimony | The Sea Peoples, The fall of the palaces, Why so many kingdoms fell | Reviewed |
+| claim.collapse.orders The loss of this court ended its role commissioning work. Losing a particular buyer could affect suppliers elsewhere. | interpretation | high | ugarit.trade region.sites | Hypothetical order, no universal trade stoppage. | Individual testimony | A merchant in Ugarit, The fall of the palaces, Bronze workers on Cyprus | Reviewed |
+| claim.collapse.empire The Hittites fought Egypt at Kadesh. Their imperial government in what is now Turkey collapsed around 1200 BCE. | observation | high | region.dry region.crisis | People and successor states remained. | Individual testimony | The Sea Peoples, The fall of the palaces | Reviewed |
+| claim.collapse.clay At Pylos in Greece, palace scribes recorded workers’ food and bronze allotments. The palace fire baked clay documents. Known Linear B texts end around 1200 BCE. | observation | high | greece.fire greece.records greece.writing | Surviving script, no universal claim about literacy. | Individual testimony | The fall of the palaces | Reviewed |
+| claim.collapse.dry Junipers in central Turkey record three consecutive years of unusually poor growth that suggest severe drought. | interpretation | high | region.dry | Gordion, approximate dates, not a local measurement at Ugarit. | Individual testimony | Why so many kingdoms fell | Reviewed |
+| claim.collapse.pressure Repeated crop failures, disrupted shipping and fighting could worsen one another. The sequence and relative causes across the region remain unresolved. | interpretation | moderate | region.dry syria.crops region.systems region.crisis | A mechanism to test, not a chain established at every site. | Individual testimony | Why so many kingdoms fell | Reviewed |
+| claim.collapse.town People rebuilt Enkomi on Cyprus, with houses and intersecting streets in the later town. | observation | high | cyprus.town region.sites | Local rebuilding does not identify the population. | Individual testimony | Bronze workers on Cyprus | Reviewed |
+| claim.collapse.metal Twelfth-century metalworking at Enkomi included likely remelting of bronze scrap, a practice already known there. | interpretation | moderate | cyprus.metal | Selected workshop residues. No direct link to a single shortage. | Individual testimony | Bronze workers on Cyprus | Reviewed |
+| claim.collapse.scale Over decades around 1200 BCE a system of palaces and exchange broke down across much of the eastern Mediterranean, while some towns and crafts continued. | interpretation | high | region.crisis region.sites cyprus.town region.systems | No sudden uniform end to human settlement or all exchange. | Individual testimony | Seven enemy ships, The fall of the palaces, Why so many kingdoms fell, Bronze workers on Cyprus | Reviewed |
+| claim.collapse.help In RS 88.2009 an official tells Ugarit’s elders to defend the town until reinforcements arrive. | observation | high | region.crisis | Neither its connection to the seven ships nor the arrival of aid is established. | Individual testimony | Seven enemy ships | Reviewed |
+
+| claim.collapse.watch Pylos lists groups of men, possibly watching the coast. | interpretation | moderate | catalog killen photo | No named enemy. | Tablet | The fall of the palaces | Reviewed |
 
 ## Central claim support
 
@@ -192,6 +194,9 @@ Searched the 1976–2026 literature and older arguments through archaeological j
 | claim.collapse.scale | source.collapse.cyprus.town | Passage or object in cyprus.town — pp. 664–65 rebuilt and abandoned sites, Architecture opening, fig. 4 Enkomi IIIA street plan, pp. 668–69 ceramic changes | Codex, 2026-12-23, close-reviewed |
 | claim.collapse.scale | source.collapse.region.systems | Passage or object in region.systems — Opening history of Maspero’s theory, two Ugarit reports, closing discussion of interacting stresses | Codex, 2026-12-23, close-reviewed |
 | claim.collapse.help | source.collapse.region.crisis | Passage or object in region.crisis — pp. 119–20 nn. 138–46, reports about ships, oven correction and separate promise of reinforcements RS 88.2009. pp. 126–27 on Hattusa. Fig. 2 models Tell Tweini dates | Codex, 2026-12-23, close-reviewed |
+
+| claim.collapse.watch | source.collapse.catalog | Object PY An 657, lines 1–10, blank rows and totals | Codex, 2026-12-23, close-reviewed |
+| claim.collapse.watch | source.collapse.killen | Passage An 657, line 1 and roster, coast watch reading | Codex, 2026-12-23, close-reviewed |
 
 ## Content triage
 
@@ -252,13 +257,13 @@ See the [six authored definitions, section anchors and sources](../../content/le
 
 | Intention ID | Section ID | Teaching question | Form | Basis | Depiction | Accessible equivalent | Prototype | Commitment | Final review |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ships | section.collapse.ships | Seven enemy ships | reconstruction | letter fleet ports scale help | Painterly interpretation | At a port of Ugarit, a crew scans the horizon beside cargo. Keep the attackers distant and unidentified. | Text and dev annotation | Recommended | Pending |
-| sea-peoples | section.collapse.sea-peoples | The Sea Peoples | evidence | wall peoples fleet letter empire loss | evidence | Inspect the ox cart and children in the land relief and a separate overturned ship in the naval relief. | Text and dev annotation | Recommended | Pending |
-| port | section.collapse.port | A merchant in Ugarit | map | ports work orders | map | Find Ugarit on the Syrian coast, Cyprus opposite, Egypt to the south, Greece to the west and the Hittite heartland to the north. | Text and dev annotation | Recommended | Pending |
-| collapse | section.collapse.collapse | The fall of the palaces | evidence | loss orders ports empire clay scale | evidence | A palm-sized record from Pylos survives because the palace burned. Identify a real tablet and what it records. | Text and dev annotation | Recommended | Pending |
-| causes | section.collapse.causes | Why so many kingdoms fell | other | dry pressure fleet loss scale | other | The grain example is hypothetical and belongs in words. | Text and dev annotation | Text only | Pending |
-| cyprus | section.collapse.cyprus | Bronze workers on Cyprus | evidence | town metal scale orders fleet | evidence | Magnify the metal beads in workshop debris from Enkomi. Distinguish the trace from the inference about reuse. | Text and dev annotation | Optional if phase-secure | Pending |
-| choice | section.collapse.choice | A decision at the harbor | other | Story | other | Use only details already in the story. | Text and dev annotation | Text only | Pending |
+| ships | section.collapse.ships | Seven enemy ships | reconstruction | letter fleet ports scale help | Painterly interpretation | At a port of Ugarit, a crew scans the horizon beside cargo. Keep the attackers distant and unidentified. | Text and dev annotation | Recommended | Approved |
+| sea-peoples | section.collapse.sea-peoples | The Sea Peoples | evidence | wall peoples fleet letter empire loss | evidence | Inspect the ox cart and children in the land relief and a separate overturned ship in the naval relief. | Text and dev annotation | Recommended | Approved |
+| port | section.collapse.port | A merchant in Ugarit | map | ports work orders | map | Find Ugarit on the Syrian coast, Cyprus opposite, Egypt to the south, Greece to the west and the Hittite heartland to the north. | Text and dev annotation | Recommended | Approved |
+| collapse | section.collapse.collapse | The fall of the palaces | evidence | loss orders ports empire clay scale | evidence | A palm-sized record from Pylos survives because the palace burned. Identify a real tablet and what it records. | Text and dev annotation | Recommended | Approved |
+| causes | section.collapse.causes | Why so many kingdoms fell | other | dry pressure fleet loss scale | other | The grain example is hypothetical and belongs in words. | Text and dev annotation | Text only | No image |
+| cyprus | section.collapse.cyprus | Bronze workers on Cyprus | evidence | town metal scale orders fleet | evidence | Magnify the metal beads in workshop debris from Enkomi. Distinguish the trace from the inference about reuse. | Text and dev annotation | Optional if phase-secure | Omitted |
+| choice | section.collapse.choice | A decision at the harbor | other | Story | other | Use only details already in the story. | Text and dev annotation | Text only | No image |
 
 Use the approved painterly opening style. Preserve scale, materials and uncertainty. Use a real geographic base for the map and correctly identified evidence for the carvings and tablet. Compare the land and naval reliefs separately. No final visual assets or rights approvals at this stage.
 
@@ -351,7 +356,163 @@ Checked by Codex, 2026-12-23. Local Vite Learn shell with browser-local audit mo
 ### Product/editorial review
 
 Reviewer: Carlin  
-State: pending  
+State: approved by Carlin, 2026-12-23, preview dae3e21fbdcdd3860096dfe229b7a84a8805bc61.  
 Material decisions: story and first question, illustrated harbor opening, relief comparison, map, Pylos evidence and proposed Sea Peoples Enigma card.  
-Blocking findings: no release before owner review of the prototype and resolution of the first-question flag.  
-Explicit safe deferrals: optional workshop micrograph and final asset work after approval.
+Blocking findings: none. Owner approval resolves the first question flag. Story and prompts unchanged.
+Explicit safe deferrals: omit optional workshop micrograph. Sample phase unverified.
+
+## Image lifecycle
+
+### media.collapse.harbor
+
+#### 1. Reasoning and source basis
+
+Seven ships in [RS 20.238](https://pure.eur.nl/ws/portalfiles/portal/46313102/Woudhuizen%20bw.pdf#page=50), cargo from the port research. Chronos original.
+
+#### 2. Reference image or reviewed data actually used
+
+![Kadesh](assets/collapse/ford.jpg)
+![Brushwork](assets/collapse/scene-19.jpg)
+
+Series style only. SHA-256 281441bf65222cf3cda6c025958194d25a15cc2b49d29c5592f3e1a55486bc7b and ff6c4b8a227f5cb2801eecdd1077bbbc2f82bcb561475325b7d17c64a038e99f
+
+#### 3. Generation or transformation
+
+```text
+Create a new original cinematic horizontal 2:1 panoramic historical painting for the Chronos series, matching the attached paintings' mature vigorous opaque gouache and broken oil brushwork, rich textured dabs, believable anatomy, luminous light, natural colors. Style references only. NEW scene. Seven enemy ships. c.1200 BCE on the Syrian coast near Ugarit, Late Bronze Age. Eye level, close, compressed drama. At center left in profile a wiry deeply sun-browned ancient Levantine dockworker with a strong hooked nose, dark curly hair and short black beard has suddenly turned to gaze with apprehension out to sea on the right. His thick callused hand still grasps the slack rope of a bundled load, his ochre sleeveless undyed woven linen tunic worn and salt-stained. A second younger adult with black curls, deep copper skin, muted brick-red tunic behind him has stopped hauling cargo to look in the same direction, mostly seen from the back. The two form a clear silhouette against shimmering sunlit water. In the foreground left only a few bundles of tied coarse cloth and coiled natural rope, rocks and wet sand. Bright pale breakers on a dark teal bay lead the eye toward several TINY distant indistinct silhouettes of low wooden vessels, lost in glare, hints of simple single square sails, barely resolved on the far horizon, impossible to count or identify. Beyond, hazy blue coastal headland. An ominous bank of beautiful indigo and grey cloud above a brilliant streak of sunlight low over the sea. Golden backlight picks out curls and rope fibers. Center the human action in the middle 60 percent horizontally, allow designed breathing room on right toward threat. Tension of interrupted work. Rich varied bristle strokes evident even on faces, beautifully restrained and serious like the reference plates. No chariots, animals, weapons, armor, monuments, architecture, modern equipment, hats, headbands, lettering, symbols, captions, borders, logos, or fantasy. No combat or flames.
+Runtime: sharp('harbor.png').resize(1600).jpeg({quality:95,chromaSubsampling:'4:4:4',mozjpeg:true})
+```
+
+#### 4. Accepted final image
+
+![harbor](assets/collapse/harbor.png)
+
+Master SHA-256 2855d868551a32bf2135c617e75aa8ac41e4c086146edaa88bb3dff9fc4e33e6
+
+Runtime SHA-256 833e0c7846d120f7b290bdc8404d6387605bda5ad06c8ad2388b17b3a77c0ebd
+
+Fidelity verdict — Seven small sails echo the letter. Crew, cargo, coastline, lighting and ship formation imagined. No identities assigned.
+
+Reviewer/date/status — Codex, 2026-12-23, approved.
+
+### media.collapse.ship
+
+#### 1. Reasoning and source basis
+
+[The Epigraphic Survey, OIP 8](https://isac.uchicago.edu/publications/medinet-habu-volume-i-earlier-historical-records), 1930, plate 39. Public domain in the US. Royal depiction, no identification at Ugarit.
+
+#### 2. Reference image or reviewed data actually used
+
+![Full plate](assets/collapse/107.webp)
+
+Original PDF SHA-256 e0e6447afbad85d9ef2679324c19bc2038f5a4a5858dc8042524f651f8547880. Reduced page shown for context.
+
+#### 3. Generation or transformation
+
+```text
+MuPDF JS render PDF page 107 (one-based) at width 3800 using uniform scale. Sharp 0.34.5 extract left, top, width, height = 1190,1480,1250,645. Lossless WebP. No redrawing.
+```
+
+#### 4. Accepted final image
+
+![ship](../../public/images/collapse/ship.webp)
+
+Runtime SHA-256 0390cf4e85746e8dd0a6dc6de9effba3f7ddcebb0badb85cd77a2b9fb5b35c7c
+
+Fidelity verdict — Overturned hull and figures below intact. Separate from carts.
+
+Reviewer/date/status — Codex, 2026-12-23, approved.
+
+### media.collapse.cart
+
+#### 1. Reasoning and source basis
+
+[The Epigraphic Survey, OIP 8](https://isac.uchicago.edu/publications/medinet-habu-volume-i-earlier-historical-records), 1930, plate 34. Public domain in the US. Royal depiction, no identification at Ugarit.
+
+#### 2. Reference image or reviewed data actually used
+
+![Full plate](assets/collapse/98.webp)
+
+Original PDF SHA-256 e0e6447afbad85d9ef2679324c19bc2038f5a4a5858dc8042524f651f8547880. Reduced page shown for context.
+
+#### 3. Generation or transformation
+
+```text
+MuPDF JS render PDF page 98 (one-based) at width 3800 using uniform scale. Sharp 0.34.5 extract left, top, width, height = 1340,150,1110,548. Lossless WebP. No redrawing.
+```
+
+#### 4. Accepted final image
+
+![cart](../../public/images/collapse/cart.webp)
+
+Runtime SHA-256 afb2a21b48fdf397455e34081d8ad859eea509d8e087ed73df1746464133015d
+
+Fidelity verdict — Both wheels and child above left cart retained. Reused on the card.
+
+Reviewer/date/status — Codex, 2026-12-23, approved.
+
+### media.collapse.locator
+
+#### 1. Reasoning and source basis
+
+[Natural Earth](https://www.naturalearthdata.com/downloads/50m-raster-data/50m-cross-blend-hypso/) public domain relief. No conjectural routes.
+
+#### 2. Reference image or reviewed data actually used
+
+Operation: deterministic/native/vector rendering
+
+Reviewed data/code paths and versions: scripts/media/collapse-map.mjs, docs/research/assets/exchange-networks/map/reference-lineage.json (HYP 2.0.0, polygons 5.1.2) and docs/research/assets/hammurabi/map/ne_110m_land.geojson. Base digest checked in code.
+
+![Base](assets/exchange-networks/map/exchange-networks-atlas-base.png)
+
+Approximate sites checked against [Pylos](https://vici.org/vici/17843/), [Ugarit](https://oracc.museum.upenn.edu/geonames/cbd/qpn/U.html) and [Enkomi](https://en.wikipedia.org/wiki/Enkomi_%28archaeological_site%29). Cylindrical crop about 20–41°E, 29–42°N.
+
+#### 3. Generation or transformation
+
+```text
+node scripts/media/collapse-map.mjs
+```
+
+#### 4. Accepted final image
+
+![locator](assets/collapse/locator.png)
+
+Master SHA-256 26feae90bf683b79b713a388521a7534a1fbc0b7622d12b68edcb6e3528c2442
+
+Runtime SHA-256 5d411f8e67bb72fb6b2017976d4b190321bc3df201796cf8c73cfeb114501fe8
+
+Fidelity verdict — Pylos lies west of Cyprus. Enkomi is on Cyprus, Ugarit on the opposite mainland. All dots clear. Modern shoreline.
+
+Reviewer/date/status — Codex, 2026-12-23, approved.
+
+### media.collapse.tablet
+
+#### 1. Reasoning and source basis
+
+[historia, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Linear_B_clay_tablet_from_Pylos.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Same license on resized copy. Empty rows 5 and 9, line groups, numeral positions and line count match [PY An 657](https://liber.cnr.it/tablet/view/4726), Athens 12602, and [Killen’s transcription](https://austriaca.at/0xc1aa5572%200x001445d2.pdf). The file description gives 14181, [An 1](https://liber.cnr.it/tablet/view/4694), a six-line rowers list inconsistent with the photograph.
+
+#### 2. Reference image or reviewed data actually used
+
+![historia, original](https://upload.wikimedia.org/wikipedia/commons/e/ea/Linear_B_clay_tablet_from_Pylos.jpg)
+
+Original SHA-256 6206d4fcbc8448e3af306726d92cdc0358c7c8d22e97c4fefa5b5aaad0f383fc
+
+#### 3. Generation or transformation
+
+```text
+sharp('tablet.jpg').rotate().resize(840).webp({quality:85}).toFile('tablet.webp')
+```
+
+#### 4. Accepted final image
+
+![tablet](../../public/images/collapse/tablet.webp)
+
+Runtime SHA-256 60f84b483071389ec34a78c6a31562da1bd85aa60c7faf1681cf133a7c4d7c89
+
+Fidelity verdict — Whole tablet, empty lines and incisions intact. Coast watch is an interpretation. No enemy identified.
+
+Reviewer/date/status — Codex, 2026-12-23, approved.
+
+## Final sign-off
+
+Prototype approved by Carlin, 2026-12-23. Implementation and release gates passed. Two prompt fingerprints recorded. The unregistration helper missed the quoted lessonId key. Restored the empty registry and verified removal, retaining the archived review. Local draft rendered all five images at 390 and 1366 CSS pixels. Light and dark checks, retry and saved response passed. The scoped media build verified five inputs and thirteen derivatives. Blob delivery pending. Hosted owner check pending.

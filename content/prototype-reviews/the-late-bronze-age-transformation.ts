@@ -9,25 +9,36 @@ export const transformationPrototypeReview: LessonPrototypeReview = {
       "sectionId": "section.collapse.ships",
       "kind": "reconstruction",
       "purpose": "At a port of Ugarit, a crew scans the horizon beside cargo. Keep the attackers distant and unidentified.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.collapse.harbor"
     },
     {
       "sectionId": "section.collapse.sea-peoples",
       "kind": "evidence",
-      "purpose": "Inspect the ox cart and children in the land relief and a separate overturned ship in the naval relief.",
-      "status": "planned"
+      "purpose": "Inspect the capsized ship in the naval scene.",
+      "status": "ready",
+      "mediaId": "media.collapse.ship"
+    },
+    {
+      "sectionId": "section.collapse.sea-peoples",
+      "kind": "evidence",
+      "purpose": "Look for the child riding in the cart in the land scene.",
+      "status": "ready",
+      "mediaId": "media.collapse.cart"
     },
     {
       "sectionId": "section.collapse.port",
       "kind": "map",
       "purpose": "Find Ugarit on the Syrian coast, Cyprus opposite, Egypt to the south, Greece to the west and the Hittite heartland to the north.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.collapse.locator"
     },
     {
       "sectionId": "section.collapse.collapse",
       "kind": "evidence",
       "purpose": "A palm-sized record from Pylos survives because the palace burned. Identify a real tablet and what it records.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.collapse.tablet"
     },
     {
       "sectionId": "section.collapse.causes",
@@ -38,8 +49,8 @@ export const transformationPrototypeReview: LessonPrototypeReview = {
     {
       "sectionId": "section.collapse.cyprus",
       "kind": "evidence",
-      "purpose": "Magnify the metal beads in workshop debris from Enkomi. Distinguish the trace from the inference about reuse.",
-      "status": "planned"
+      "purpose": "No secure sample photograph for this phase. The story describes the metal beads.",
+      "status": "not-needed"
     },
     {
       "sectionId": "section.collapse.choice",
@@ -49,6 +60,9 @@ export const transformationPrototypeReview: LessonPrototypeReview = {
     }
   ],
   "productReview": {
-    "state": "pending"
+    "state": "approved",
+    "reviewedBy": "Carlin",
+    "reviewedOn": "2026-12-23",
+    "notes": "Approved the hosted prototype, including the evidence question. Keep story and prompts as reviewed."
   }
 };

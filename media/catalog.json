@@ -139,6 +139,66 @@
       ]
     },
     {
+      "id": "media.collapse.cart",
+      "collection": "collapse",
+      "sourcePath": "public/images/collapse/cart.webp",
+      "fallbackPath": "/images/optimized/collapse/cart.optimized.webp",
+      "preset": "drawing",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.collapse.harbor",
+      "collection": "collapse",
+      "sourcePath": "public/images/collapse/harbor.jpg",
+      "fallbackPath": "/images/optimized/collapse/harbor.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.collapse.locator",
+      "collection": "collapse",
+      "sourcePath": "public/images/collapse/locator.jpg",
+      "fallbackPath": "/images/optimized/collapse/locator.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.collapse.ship",
+      "collection": "collapse",
+      "sourcePath": "public/images/collapse/ship.webp",
+      "fallbackPath": "/images/optimized/collapse/ship.optimized.webp",
+      "preset": "drawing",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.collapse.tablet",
+      "collection": "collapse",
+      "sourcePath": "public/images/collapse/tablet.webp",
+      "fallbackPath": "/images/optimized/collapse/tablet.optimized.webp",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
       "id": "media.diplomacy.ford",
       "collection": "diplomacy",
       "sourcePath": "public/images/diplomacy/ford.jpg",
