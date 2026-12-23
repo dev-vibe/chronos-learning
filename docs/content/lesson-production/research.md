@@ -18,6 +18,8 @@ Start the [research record](authoring-templates.md#research-and-design-record) i
 
 ## Stage 1 — Write the node proposal
 
+Look back across the previous three to five lessons if available. Note a familiar voice, repeated kind of problem or final task only when it helps you decide how to tell this story. Keep the chronological connection even when you change the viewpoint.
+
 Answer these before collecting facts:
 
 - Why does this lesson deserve to exist as its own node?

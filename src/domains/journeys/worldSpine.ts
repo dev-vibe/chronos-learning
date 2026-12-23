@@ -71,13 +71,14 @@ export function createWorldSpineRoadmapView(
       if (!lesson || !isLessonOpenable(lesson)) {
         return { ...node, status: 'preparing', completed: false, lockReason: 'Lesson in preparation' };
       }
-      if (node.id === currentLessonId) {
+      node = { ...node, title: lesson.title, dateDisplay: lesson.masthead };
+      const access = resolveWorldSpineAccess(chapters, lessons, summaries, node.id);
+      if (node.id === currentLessonId && access.accessible) {
         return { ...node, status: 'current', completed, href: '/learn/' + node.id };
       }
       if (completed) {
         return { ...node, status: 'completed', completed: true, href: '/learn/' + node.id };
       }
-      const access = resolveWorldSpineAccess(chapters, lessons, summaries, node.id);
       if (!access.accessible) {
         const blocker = access.blockerId ? chapters.flatMap((item) => item.nodes).find((item) => item.id === access.blockerId) : undefined;
         return { ...node, status: 'locked', completed: false, lockReason: blocker ? 'Complete ' + blocker.title + ' first' : 'Complete earlier lessons first' };

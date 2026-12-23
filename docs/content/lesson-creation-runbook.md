@@ -41,6 +41,8 @@ Before sending the final response, check: **Can the user open the lesson being d
 
 ## Operational path
 
+Keep the learner’s path in view. Use the [current behavior table](../product/learning-experience.md) to resolve older examples about reopening, checks, cards and preview access. Apply the checks in the relevant stage. No extra owner review is needed.
+
 | Enter when | Read and produce | Exit |
 | --- | --- | --- |
 | New claim | [Research, 0–3B](lesson-production/research.md): bound the story, test evidence and alternatives, prepare the decision card. | **Stop 1:** send the card and linked packet. Wait for explicit direction approval or changes. |

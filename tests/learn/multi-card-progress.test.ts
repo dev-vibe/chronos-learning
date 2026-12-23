@@ -70,6 +70,7 @@ describe('parent review submissions', () => {
 
   it('maps unseen passes and sent-back notes into the learner inbox', async () => {
     const rows = [
+      { lesson_id: 'lesson.farming.settlements', status: 'submitted', feedback: null, card_ids: [], pass_seen_at: null },
       { lesson_id: 'lesson.uruk.first-city', status: 'passed', feedback: 'Great!', card_ids: ['card.place.uruk'], pass_seen_at: null },
       { lesson_id: 'lesson.writing.early-systems', status: 'passed', feedback: null, card_ids: [], pass_seen_at: '2026-09-01T00:00:00Z' },
       { lesson_id: 'lesson.egypt.nile-state', status: 'returned', feedback: 'Add a detail.', card_ids: [], pass_seen_at: null },
@@ -77,6 +78,7 @@ describe('parent review submissions', () => {
     const chain = (data: unknown) => { const query: any = { select: () => query, eq: () => query, in: () => query, then: (resolve: (value: unknown) => unknown) => Promise.resolve({ data, error: null }).then(resolve) }; return query; };
     const client: any = { from: (table: string) => chain(table === 'lesson_submissions' ? rows : []) };
     expect(await new SupabaseLearnGateway('11111111-1111-4111-a111-111111111111', client).loadInbox()).toEqual({
+      pending: [{ lessonId: 'lesson.farming.settlements' }],
       passes: [{ lessonId: 'lesson.uruk.first-city', cardIds: ['card.place.uruk'], feedback: 'Great!' }],
       returned: [{ lessonId: 'lesson.egypt.nile-state', feedback: 'Add a detail.' }],
       waitingForMyReview: 0,

@@ -576,15 +576,15 @@ export const homoSapiensOriginsPrompts: UnderstandingPrompt[] = [
     id: 'prompt.humans.best-supported-conclusion', bestOptionId: 'option.humans.connected-populations',
     lessonId: 'lesson.humans.homo-sapiens-origins',
     kind: 'supported-selection',
-    hint: 'Compare the three skulls on the map. Then think about what the DNA tells us about families living far apart.',
+    hint: 'Look at Jebel Irhoud, Florisbad and Omo Kibish on the map. What does each fossil tell you about where people lived? What can DNA tell you that distance alone can’t?',
     evidenceModuleIds: ['module.humans.africa-evidence-map'],
     question: 'Fossils of early Homo sapiens have been found in Morocco from about 315,000 years ago, in South Africa from about 259,000 years ago, and in Ethiopia from at least 233,000 years ago. They are thousands of kilometres apart, and they do not all share the same mix of features. Which conclusion does this set of finds best support?',
-    explanation: 'The finds are spread across Africa, cover more than 150,000 years and mix features in different ways, which fits groups that were sometimes apart and sometimes in contact. One valley cannot explain finds that far apart. Different mixes of features do not make separate species either, because these groups kept exchanging genes. And “oldest known” is not the same as “first”: Jebel Irhoud is only the oldest evidence found so far, and it turned up by accident in a mine. The next dig could be older and somewhere else. This evidence rules out a simple one-place story without swapping in a different single place.',
+    explanation: 'A skull can put people in a place. It can’t tell us that our species began there. The three sites are far apart, and the fossils show different mixes of features. That fits a story of several populations. To ask whether groups had children together, we need another clue. The DNA models suggest that groups sometimes lived apart and sometimes met.',
     required: true,
     options: [
       {
         id: 'option.humans.one-valley',
-        label: 'Our species began in one valley in eastern Africa and spread out from there.', feedback: 'Each skull tells us where someone lived. Can any of them pin down the very first family to one valley?',
+        label: 'Our species began in one valley in eastern Africa and spread out from there.', feedback: 'Read “Whether a birthplace existed” near the end. How precisely can we locate the start of our species?',
       },
       {
         id: 'option.humans.separate-species',
@@ -592,11 +592,11 @@ export const homoSapiensOriginsPrompts: UnderstandingPrompt[] = [
       },
       {
         id: 'option.humans.connected-populations',
-        label: 'Our species took shape among populations living in many parts of Africa that were sometimes separated and sometimes in contact.', feedback: 'Yes. Finds this far apart, with different mixes of features, fit connected populations across Africa, though they do not point to one exact birthplace.',
+        label: 'Our species took shape among populations living in many parts of Africa that were sometimes separated and sometimes in contact.', feedback: 'The fossils show different mixes of features across Africa. The DNA models help explain how people living far apart could still be related.',
       },
       {
         id: 'option.humans.morocco-first',
-        label: 'The Morocco fossils are the first members of our species, so our species began in Morocco.', feedback: 'Reread “Evidence across a continent.” Does the oldest fossil found so far have to be the first member of our species?',
+        label: 'The Morocco fossils are the first members of our species, so our species began in Morocco.', feedback: 'Go back to the miners in “A skull in the wrong place.” If they had missed that cave, what would have changed about the oldest fossil we knew of?',
       },
     ],
   },
@@ -604,7 +604,7 @@ export const homoSapiensOriginsPrompts: UnderstandingPrompt[] = [
     id: 'prompt.humans.face-and-braincase',
     lessonId: 'lesson.humans.homo-sapiens-origins',
     kind: 'concise-explanation',
-    hint: 'Start at the face and move to the back of the skull. What looks familiar? Then choose a place on the map where another skull could help you test your idea.',
+    hint: 'Start at the face and move to the back of the skull. What looks familiar? What could you compare with a skull of a different age? You can look beyond the marked sites.',
     evidenceModuleIds: ['module.humans.irhoud-cranium'],
     question: 'The Jebel Irhoud fossils have a face much like ours but a long, low braincase. (1) What does that mix suggest about how our species’ features appeared? (2) What would researchers want to find next to learn more, and where would they look?',
     explanation: 'The face looks much like ours while the braincase is long and low, which suggests these features appeared at different times rather than all at once. For part 2, a strong answer asks for more fossils, from other times or other parts of Africa (for example West and Central Africa, which have barely been studied), to learn where and when the other changes happened. One site cannot settle that on its own.',
@@ -626,7 +626,7 @@ export const homoSapiensOriginsLesson: Lesson = {
     display: 'approximately 315,000–160,000 years ago',
     approximate: true,
   },
-  orientationPlacement: 'after-opening',
+  orientationPlacement: 'after-first-evidence',
   significance: 'A skull turned up in a Moroccan mine. The first estimate put it at 40,000 years old. Then a few pieces of burnt stone changed everything.',
   learningOutcome: 'You explored how fossils, tools, and DNA inform accounts of our origins, and why surviving evidence leaves important questions open.',
   orientationMapModuleId: 'module.humans.africa-evidence-map',
@@ -635,8 +635,8 @@ export const homoSapiensOriginsLesson: Lesson = {
   heroCaption: 'Jebel Irhoud, Morocco, about 315,000 years ago. Scientists used clues from the site to picture the grassland. The cave’s shape and the people on the ridge are imagined.',
   sectionIdsRequired: [
     'section.humans.skull-in-the-wrong-place',
-    'section.humans.what-counts-as-us',
     'section.humans.read-the-skull',
+    'section.humans.what-counts-as-us',
     'section.humans.across-a-continent',
     'section.humans.connected-not-sealed-off',
     'section.humans.what-dna-adds',
@@ -651,7 +651,7 @@ export const homoSapiensOriginsLesson: Lesson = {
         {
           id: 'module.humans.skull-in-the-wrong-place',
           type: 'prose',
-          body: 'The miners were after a mineral called barite. In 1961, digging into a hill at Jebel Irhoud in western Morocco, they broke into an ancient cave. Out came a human skull, then more bones. The experts who studied them decided these people were African Neanderthals, about 40,000 years old. Later work pushed the date back to roughly 160,000 years, and still the fossils fit nowhere comfortably.\n\nDecades later, a team from Morocco and Germany returned to dig a part of the site the miners had left undisturbed. Alongside new fossils they found flint tools that had been burned in a fire. Heat wipes a faint signal in flint back to zero, and the signal then builds up again, slowly, for as long as the stone lies buried. Measuring it gave an age of about 315,000 years.\n\nThat number is hard to hold in your head. People have been writing for roughly five thousand years. Jebel Irhoud is more than sixty times further back than that.\n\nThe bones once filed as fairly recent Neanderthals had become the oldest known fossils of Homo sapiens, our own species. And they lay in the far northwest of Africa, more than five thousand kilometres from the eastern valleys where almost everyone had expected the oldest finds to turn up. If miners had stopped digging a little sooner, would our species have a different birthplace? Or would we just have a different oldest find?',
+          body: 'The miners were after a mineral called barite. In 1961, digging into a hill at Jebel Irhoud in western Morocco, they broke into an ancient cave. Out came a human skull, then more bones. The experts who studied them decided these people were African Neanderthals, about 40,000 years old. Later work pushed the date back to roughly 160,000 years, and still the fossils fit nowhere comfortably.\n\nDecades later, a team from Morocco and Germany returned to dig a part of the site the miners had left undisturbed. Alongside new fossils they found flint tools that had been burned in a fire. Heat wipes a faint signal in flint back to zero, and the signal then builds up again, slowly, for as long as the stone lies buried. The signal told them when the flint was last heated, about 315,000 years ago. That gave them a date for the fossils buried alongside it.\n\nThat number is hard to hold in your head. People have been writing for roughly five thousand years. Jebel Irhoud is more than sixty times further back than that.\n\nBut how could anyone tell whose bones these were? The team saw something in the shape of the skull that led them to classify these people as Homo sapiens, our own species. That would make these the oldest known fossils of our species. They lay in the far northwest of Africa, more than five thousand kilometres from the eastern valleys where almost everyone had expected the oldest finds to turn up. If miners had stopped digging a little sooner, would our species have a different birthplace? Or would we just have a different oldest find?',
           claimIds: [
             'claim.humans.irhoud-first-reading',
             'claim.humans.irhoud-age',
@@ -663,6 +663,39 @@ export const homoSapiensOriginsLesson: Lesson = {
             'source.humans.richter-2017-irhoud-age',
             'source.humans.hublin-2017-irhoud',
             'source.humans.smithsonian-homo-sapiens',
+          ],
+        },
+      ],
+    },
+    {
+      id: 'section.humans.read-the-skull',
+      heading: 'Read the skull',
+      purpose: 'Observe the mosaic anatomy before interpreting it',
+      modules: [
+        {
+          id: 'module.humans.irhoud-cranium',
+          type: 'evidence',
+          title: 'What if only the face had survived?',
+          artifactLabel: 'Composite reconstruction · Jebel Irhoud',
+          body: 'From that small, flat face, you might picture a high, rounded skull like ours. But the blue shape, a cast of the space the brain occupied, stretches back long and low. Researchers reconstructed the skull from scans of several fossils.',
+          mediaId: 'media.humans.jebel-irhoud-cranium',
+          layout: 'stacked',
+          claimIds: ['claim.humans.irhoud-mosaic'],
+          sourceIds: [
+            'source.humans.hublin-2017-irhoud',
+            'source.humans.mpi-irhoud-presskit',
+            'source.humans.smithsonian-homo-sapiens',
+          ],
+        },
+        {
+          id: 'module.humans.mosaic-not-ladder',
+          type: 'prose',
+          body: 'Researchers call this mix of features a mosaic. The face looks much like ours, while the long, low braincase resembles those of earlier humans.\n\nWhich changed first? A single skull can’t tell you. When researchers compared skulls of different ages, they found that the rounded braincase became common later, among people who already belonged to our species.\n\nAnd if the miners had missed that cave, where else in Africa would we have looked?',
+          claimIds: ['claim.humans.braincase-later', 'claim.humans.not-a-ladder'],
+          sourceIds: [
+            'source.humans.neubauer-2018-brain-shape',
+            'source.humans.hublin-2017-irhoud',
+            'source.humans.nhm-modern-humans',
           ],
         },
       ],
@@ -713,43 +746,6 @@ export const homoSapiensOriginsLesson: Lesson = {
       ],
     },
     {
-      id: 'section.humans.read-the-skull',
-      heading: 'Read the skull',
-      purpose: 'Observe the mosaic anatomy before interpreting it',
-      modules: [
-        {
-          id: 'module.humans.irhoud-cranium',
-          type: 'evidence',
-          title: 'Look at the face, then look at the back of the head',
-          artifactLabel: 'Composite reconstruction · Jebel Irhoud',
-          body: 'No single Jebel Irhoud fossil preserves a whole skull, so researchers scanned several pieces and combined them into one reconstruction. In the right-hand view, the blue shape fills the space where the brain once sat. Look at the face first: small, flat and tucked under the brow, a face that would not stand out among people today. Then look behind it. The braincase is long and low, stretched toward the back like those of earlier humans, and nothing like the high, rounded skull of anyone alive now.',
-          mediaId: 'media.humans.jebel-irhoud-cranium',
-          layout: 'stacked',
-          lookHere: [
-            { label: 'The face', detail: 'Notice the small, flat face tucked under the brow.', sourceIds: ['source.humans.hublin-2017-irhoud'] },
-            { label: 'Behind the face', detail: 'The long, low braincase contrasts with the face. The blue shape shows the space inside it, not a surviving brain.', sourceIds: ['source.humans.mpi-irhoud-presskit'] },
-          ],
-          claimIds: ['claim.humans.irhoud-mosaic'],
-          sourceIds: [
-            'source.humans.hublin-2017-irhoud',
-            'source.humans.mpi-irhoud-presskit',
-            'source.humans.smithsonian-homo-sapiens',
-          ],
-        },
-        {
-          id: 'module.humans.mosaic-not-ladder',
-          type: 'prose',
-          body: 'A face like ours on a braincase unlike ours is what researchers call a mosaic: old and new features in the same person, rather than a whole body changing at once.\n\nWhen researchers compared the inside shape of skulls across hundreds of thousands of years, they concluded that our rounded braincase arrived later, within our species, rather than at its start. That is a reading of a limited set of fossils, not something you can see on one bone, but it fits what Jebel Irhoud shows: our species did not appear finished.\n\nOne site, however old, cannot settle where a species began. For that, you have to look across the rest of the continent.',
-          claimIds: ['claim.humans.braincase-later', 'claim.humans.not-a-ladder'],
-          sourceIds: [
-            'source.humans.neubauer-2018-brain-shape',
-            'source.humans.hublin-2017-irhoud',
-            'source.humans.nhm-modern-humans',
-          ],
-        },
-      ],
-    },
-    {
       id: 'section.humans.across-a-continent',
       heading: 'Evidence across a continent',
       purpose: 'Establish the spatial and chronological spread of the evidence',
@@ -782,7 +778,7 @@ export const homoSapiensOriginsLesson: Lesson = {
         {
           id: 'module.humans.no-centre',
           type: 'prose',
-          body: 'Line up the dates with the distances on the map, and the old story falls apart. The oldest fossils are in Morocco. The next oldest, at Florisbad in South Africa, lie more than seven thousand kilometres away. And the oldest fossil from the eastern valleys everyone used to point to has only a minimum age, and a story behind it.\n\nThat fossil is Omo I, found in southern Ethiopia in 1967 by a team led by Richard Leakey. It was first thought to be about 130,000 years old; in 2008 its layers were redated to about 195,000. Then researchers turned to the ash lying on top of it, more than two metres of fine volcanic dust. The grains were too fine to date directly, so the team matched the chemistry of its tiny glass shards to a major eruption of Shala volcano, 350 kilometres away, and dated the rock left near the volcano instead: about 233,000 years ago, give or take 22,000. Ash that settled on top must be younger than whatever lies beneath, so the fossil is at least that old. How much older, this evidence cannot say. A minimum age is still real information, a floor rather than a full measurement.\n\nTaken together, the finds do not point to one special place. Spread out, though, is not the same as cut off.',
+          body: 'Trace the distance from Jebel Irhoud in Morocco to Florisbad in South Africa. The sites are more than seven thousand kilometres apart. Now look east to Ethiopia. Why can’t we put all three in order by age? Look for the words “at least.” One of the dates is a minimum.\n\nThe fossil with a minimum age is Omo I, found in southern Ethiopia in 1967 by a team led by Richard Leakey. It was first thought to be about 130,000 years old; in 2008 its layers were redated to about 195,000. Then researchers turned to the ash lying on top of it, more than two metres of fine volcanic dust. The grains were too fine to date directly, so the team matched the chemistry of its tiny glass shards to a major eruption of Shala volcano, 350 kilometres away, and dated the rock left near the volcano instead: about 233,000 years ago, give or take 22,000. Ash that settled on top must be younger than whatever lies beneath, so the fossil is at least that old. How much older, this evidence cannot say. A minimum age is still real information, a floor rather than a full measurement.\n\nTaken together, the finds do not point to one special place. Spread out, though, is not the same as cut off.',
           claimIds: [
             'claim.humans.sites-spread',
             'claim.humans.omo-age-history',
@@ -927,6 +923,13 @@ export const homoSapiensOriginsLesson: Lesson = {
       purpose: 'Use the distribution of evidence and explain a limit of it',
       modules: [
         {
+          id: 'module.humans.check-brief',
+          type: 'prose',
+          body: 'Use both the fossil map and the DNA evidence for your first answer. Then plan a dig of your own. Several places could work. Pick one and say what you hope to uncover there.',
+          claimIds: [],
+          sourceIds: [],
+        },
+        {
           id: 'module.humans.prompt-best-supported-conclusion',
           type: 'prompt',
           promptId: 'prompt.humans.best-supported-conclusion',
@@ -974,7 +977,7 @@ export const homoSapiensOriginsCards: KnowledgeCard[] = [
     depictionLabel: 'Evidence-based reconstruction · Jebel Irhoud, about 315,000 years ago',
     facts: [
       'Oldest known fossils of our species: Jebel Irhoud, Morocco, about 315,000 years ago',
-      'Comparable finds in South Africa and Ethiopia span more than 150,000 years',
+      'About 155,000 years separate the finds at Jebel Irhoud in Morocco and Herto in Ethiopia',
       'A modern-looking face appeared before the rounded braincase did',
       'DNA of living people fits several weakly separated groups linked by long contact',
       'No single birthplace has been identified',

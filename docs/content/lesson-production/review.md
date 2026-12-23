@@ -54,6 +54,8 @@ Run this after Stage 14A and before Stage 14B. (It is lettered C so existing sta
 
 The kid read is a proxy for clarity, not evidence that the lesson suits children. Never describe it as a child test or as age-fit evidence (Stage 17). A real learner's confusion reported by the owner outranks it and is a reason to revise.
 
+For an image-led lesson, keep the blind text read intact. Separately check the rendered page before opening hints or enlarging the object. Record what is visible on a phone, what a keyboard user can inspect, and whether the caption discloses the point too soon. Label a proxy read “independent editorial read” in reports. Record observed learner behavior only when a real learner took part.
+
 ## Stage 14B — Check the prototype and request owner approval
 
 Before involving the owner, check the rendered prototype yourself against the questions below, using the Stage 14C kid read as evidence for Prompt fit, Cognitive load and Story. Record each finding in the research note as `pass`, `revise`, `blocking` or `not applicable`, with evidence from the page. Return to Stage 14A for every `blocking` finding before the handoff. Do not total points or let a strength offset a blocking weakness. This is the only quality review; it is not repeated later.

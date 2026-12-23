@@ -1,5 +1,5 @@
 import React from 'react';
-import { Compass, Home, Library, Moon, Search, Sun, UserRound } from 'lucide-react';
+import { ClipboardCheck, Compass, Home, Library, Moon, Search, Sun, UserRound } from 'lucide-react';
 import './global-navigation.css';
 import { ProfileSwitcher, useActiveLearner } from './ProfileSwitcher';
 
@@ -44,14 +44,15 @@ export function GlobalNavigation({
       <span>{label}</span>
     </a>
   ));
-  const worldHistory = onWorldHistory ? <button
+  const worldHistory = (compact = false) => onWorldHistory ? <button
     className={`world-history-nav ${worldHistoryOpen ? 'active' : ''}`}
     onClick={onWorldHistory}
+    aria-label="World History"
     aria-haspopup="dialog"
     aria-expanded={worldHistoryOpen}
   >
     <Compass />
-    <span>World History</span>
+    <span>{compact ? 'History' : 'World History'}</span>
   </button> : null;
 
   return <>
@@ -61,7 +62,7 @@ export function GlobalNavigation({
         <strong>Chronos</strong>
       </a>
       {shared && <ProfileSwitcher active={shared} variant="rail" />}
-      <nav>{links[0]}{worldHistory}{links.slice(1)}</nav>
+      <nav>{links[0]}{worldHistory()}{links.slice(1)}</nav>
       {auditMode ? <a className="audit-nav" href="/audit">Audit on</a> : null}
       <button
         className="theme-button"
@@ -71,6 +72,6 @@ export function GlobalNavigation({
         {theme === 'light' ? <Moon /> : <Sun />}
       </button>
     </aside>
-    <nav className={`mobile-nav${auditMode ? ' with-audit' : ''}`} aria-label="Chronos navigation">{links[0]}{worldHistory}{links.slice(1)}{shared && <ProfileSwitcher active={shared} variant="tab" />}{auditMode ? <a className="audit-nav" href="/audit">Audit on</a> : null}</nav>
+    <nav className={`mobile-nav${auditMode ? ' with-audit' : ''}`} aria-label="Chronos navigation">{links[0]}{worldHistory(true)}{links.slice(1)}{shared && <ProfileSwitcher active={shared} variant="tab" />}{auditMode ? <a className="audit-nav" href="/audit" aria-label="Audit on" title="Audit on"><ClipboardCheck aria-hidden="true" /></a> : null}</nav>
   </>;
 }

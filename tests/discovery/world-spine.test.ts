@@ -51,7 +51,13 @@ describe('canonical World Spine roadmap', () => {
   });
 
   it('publishes Caral as a navigable World Spine node', () => {
-    const view = createWorldSpineRoadmapView(worldSpineRoadmap, chronosContent.lessons, {}, 'lesson.caral.andean-urbanism');
+    const id = 'lesson.caral.andean-urbanism';
+    const fresh = createWorldSpineRoadmapView(worldSpineRoadmap, chronosContent.lessons, {}, id);
+    const preview = fresh.flatMap(c => c.nodes).find(node => node.id === id);
+    expect(preview?.status).toBe('locked');
+    expect(preview?.href).toBeUndefined();
+    const summaries = Object.fromEntries(chronosContent.lessons.filter(lesson => lesson.id !== id).map(l => [l.id, completed(l.id)]));
+    const view = createWorldSpineRoadmapView(worldSpineRoadmap, chronosContent.lessons, summaries, id);
     const caral = view.flatMap((chapter) => chapter.nodes).find((node) => node.id === 'lesson.caral.andean-urbanism');
     expect(caral).toMatchObject({ status: 'current', href: '/learn/lesson.caral.andean-urbanism' });
   });
