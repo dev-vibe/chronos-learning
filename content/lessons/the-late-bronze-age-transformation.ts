@@ -379,27 +379,27 @@ const prompts: UnderstandingPrompt[] = [
     "id": "prompt.collapse.suspects",
     lessonId,
     "kind": "supported-selection",
-    "question": "What’s one reason people suspect the Sea Peoples attacked Ugarit?",
+    "question": "Why does Egypt’s battle carving make people suspect the Sea Peoples attacked Ugarit?",
     "bestOptionId": "option.collapse.ships",
     "required": true,
     "options": [
       {
-        "id": "option.collapse.letter",
-        "label": "Ugarit’s king named two of their groups in his letter.",
-        "feedback": "At the end of “The Sea Peoples,” what does the king of Ugarit call the crews?"
+        "id": "option.collapse.port",
+        "label": "It shows them attacking the port of Ugarit.",
+        "feedback": "In the last paragraph of “The Sea Peoples,” what does the pharaoh’s account say about Ugarit?"
       },
       {
         "id": "option.collapse.ships",
-        "label": "Egypt’s carvings show them fighting at sea around that time.",
+        "label": "It shows them fighting at sea around that time.",
         "feedback": "The fighting at sea fits the time of the attack, even though the crews are still a mystery."
       },
       {
-        "id": "option.collapse.list",
-        "label": "Egypt’s pharaoh listed Ugarit among the cities they attacked.",
-        "feedback": "Read the last paragraph of “The Sea Peoples.” What does it say about the pharaoh’s list of places?"
+        "id": "option.collapse.seven",
+        "label": "It shows the seven ships in the king’s letter.",
+        "feedback": "In “The Sea Peoples,” compare the overturned ship with the king’s report in “Seven enemy ships.” Which details match?"
       }
     ],
-    "hint": "Go back to “The Sea Peoples.” Compare the king’s letter with the pharaoh’s account. Which details come from each one?",
+    "hint": "Look back at the overturned ship in “The Sea Peoples.” What was happening there?",
     "explanation": "Egypt’s account makes them possible suspects. The king’s letter leaves the attackers unnamed."
   },
   {
@@ -510,7 +510,7 @@ const sections: Lesson['sections'] = [
       {
         "id": "module.collapse.collapse",
         "type": "prose",
-        "body": "At Ugarit, fire brought the palace roofs down. Houses burned too. Archaeologists found arrowheads scattered in homes and streets. Whoever fought there, the kingdom was finished. The city never became a royal capital again.\n\nThe merchants who took orders from the palace had lost a customer for good.\n\nTo the north, in what’s now Turkey, the Hittites had ruled an empire powerful enough to take on Egypt. In those same decades, the government that held their empire together fell apart.\n\nFarther west, in Greece, a palace at [[Pylos]] burned. Its scribes had kept track of how much food went to women working for the palace and how much bronze went to metalworkers. They wrote on soft clay.\n\nThe fire that destroyed their workplace baked their records hard. More than a thousand clay tablets survived at Pylos. The last records we have in that kind of writing date to around the time the palaces fell.\n\nImagine your family depended on grain from that palace. What would you do when your next share of food was due?",
+        "body": "At Ugarit, fire brought the palace roofs down. Houses burned too. Archaeologists found arrowheads scattered in homes and streets. Whoever fought there, the kingdom was finished. The city never became a royal capital again.\n\nThe merchants who took orders from the palace had lost a customer for good.\n\nTo the north, in what’s now Turkey, the Hittites had ruled an empire powerful enough to take on Egypt. In those same decades, the government that held their empire together fell apart.\n\nFarther west, in Greece, a palace at [[Pylos]] burned. People called scribes kept the palace records. They wrote on soft clay how much food went to women who worked there and how much bronze went to metalworkers.\n\nThe fire that destroyed their workplace baked their records hard. More than a thousand clay tablets survived at Pylos. The last records we have in that kind of writing date to around the time the palaces fell.\n\nImagine your family depended on grain from that palace. What would you do when your next share of food was due?",
         "claimIds": [
           "claim.collapse.loss",
           "claim.collapse.orders",
@@ -625,8 +625,6 @@ const terms: Lesson['terms'] = [
     "label": "Ugarit",
     "kind": "place",
     "definition": "A trading city on the Syrian coast and the kingdom it ruled. Its king wrote about seven enemy ships.",
-    "featured": true,
-    "gloss": "The king’s city",
     "primarySectionId": "section.collapse.ships",
     "claimIds": [
       "claim.collapse.ports",
@@ -645,8 +643,6 @@ const terms: Lesson['terms'] = [
     "label": "Sea Peoples",
     "kind": "people",
     "definition": "A modern name for several groups mentioned in ancient accounts, including enemies an Egyptian pharaoh claimed to have beaten.",
-    "featured": true,
-    "gloss": "Several groups in ancient accounts",
     "primarySectionId": "section.collapse.sea-peoples",
     "claimIds": [
       "claim.collapse.peoples"
@@ -664,8 +660,6 @@ const terms: Lesson['terms'] = [
     "label": "Cyprus",
     "kind": "place",
     "definition": "An island that supplied much of the copper used in Ugarit.",
-    "featured": true,
-    "gloss": "Copper came from this island",
     "primarySectionId": "section.collapse.port",
     "claimIds": [
       "claim.collapse.ports"
@@ -680,8 +674,6 @@ const terms: Lesson['terms'] = [
     "label": "Pylos",
     "kind": "place",
     "definition": "A place in Greece where fire destroyed a palace and preserved its clay records.",
-    "featured": true,
-    "gloss": "The palace with the baked tablets",
     "primarySectionId": "section.collapse.collapse",
     "claimIds": [
       "claim.collapse.clay"
@@ -697,8 +689,6 @@ const terms: Lesson['terms'] = [
     "label": "Enkomi",
     "kind": "place",
     "definition": "A town on Cyprus where people rebuilt and worked metal as other kingdoms fell.",
-    "featured": true,
-    "gloss": "A town that rebuilt",
     "primarySectionId": "section.collapse.cyprus",
     "claimIds": [
       "claim.collapse.town",
@@ -715,8 +705,6 @@ const terms: Lesson['terms'] = [
     "label": "Bronze Age collapse",
     "kind": "word",
     "definition": "The time around 1200 BCE when several powerful kingdoms in the eastern Mediterranean fell apart.",
-    "featured": true,
-    "gloss": "The fall of several kingdoms",
     "primarySectionId": "section.collapse.cyprus",
     "claimIds": [
       "claim.collapse.scale"

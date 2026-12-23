@@ -50,7 +50,7 @@ Updated following owner direction.
 - Bridge to next lesson: 25 turns to Bantu-language dispersals in Africa on a different, overlapping clock. No causal bridge.
 - Geographic orientation: Mediterranean Sea → eastern end → Ugarit just inland from its ports on today’s Syrian coast, facing Cyprus → Enkomi on eastern Cyprus.
 - First encounter or return: First sustained visit to Ugarit. An earlier shipwreck and exchanges between courts supply context, not daily life in that city.
-- Life here: At the ports, archaeologists found bronze tools, including a shovel. Merchants could work for the palace and also trade on their own account. The shovel in beat 2 gives the work a scale. Its owner and the origin of its metal are unknown. Enkomi gets a street and a workshop, beyond the earlier mention of Cyprus as a copper source.
+- Life here: At the ports, archaeologists found bronze tools, including a shovel. Merchants could work for the palace and also trade on their own account. The draft follows a merchant’s order in place of the shovel in the pitch. Enkomi gets a street and a workshop, beyond the earlier mention of Cyprus as a copper source.
 
 ## Research questions
 
@@ -272,7 +272,7 @@ Proposed card.collapse.sea-peoples, people, Enigma, awarded on a parent pass of 
 
 | Prompt | Authored question | Checks | Story preparation | Misread | Review |
 | --- | --- | --- | --- | --- | --- |
-| prompt.collapse.suspects | What’s one reason people suspect the Sea Peoples attacked Ugarit? | Plausible suspicion | Letter and Egyptian accounts | Attributing the names to the wrong king or assuming Ugarit is on the list | [Kid read](#kid-read-stage-14c) |
+| prompt.collapse.suspects | Why does Egypt’s battle carving make people suspect the Sea Peoples attacked Ugarit? | Plausible suspicion | Letter and Egyptian accounts | Supposing the carving shows this precise port or the reported seven ships | [Kid read](#kid-read-stage-14c) |
 | prompt.collapse.sail | Enemy ships are nearby. Would you send a ship full of grain to a hungry town or wait? Give one reason from the story in a sentence or two. Start with “I’d … because …” | Choice about risk | Warning, shortage, potential help | Reason required | [Kid read](#kid-read-stage-14c) |
 
 ## Ages 11–15 transformations
