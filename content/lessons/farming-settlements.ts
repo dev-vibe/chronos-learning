@@ -313,11 +313,11 @@ export const farmingSettlementsPrompts: UnderstandingPrompt[] = [
     options: [
       {
         id: 'option.farming.ruler-central-store',
-        label: 'A ruler collected grain from the houses and kept it in one large central store.', feedback: 'Reread “Private stores and shared occasions.” Where were the bins found, and does that fit one central store?',
+        label: 'A ruler collected grain from the houses and kept it in one large central store.', feedback: 'Look at the house cutaway. Where were the bins found, and does that fit one central store?',
       },
       {
         id: 'option.farming.similar-households',
-        label: 'The households had similar amounts of food and a similar place in the community.', feedback: 'Reread “Private stores and shared occasions.” Does the position of the bins tell us how much food each household had, or how people ranked?',
+        label: 'The households had similar amounts of food and a similar place in the community.', feedback: 'Compare the size of the houses with what you know about the bins. Can you tell how full each one was?',
       },
       {
         id: 'option.farming.own-stores-shared-meals',
@@ -325,7 +325,7 @@ export const farmingSettlementsPrompts: UnderstandingPrompt[] = [
       },
       {
         id: 'option.farming.one-common-supply',
-        label: 'People kept no food of their own, because the community shared a common supply.', feedback: 'Look at the first find again. If the community shared one supply, why would there be bins deep inside separate houses?',
+        label: 'People kept no food of their own, because the community shared a common supply.', feedback: 'Look at the side room in the cutaway. If everyone used one supply, why would there be bins deep inside separate houses?',
       },
     ],
   },
@@ -377,7 +377,7 @@ export const farmingSettlementsLesson: Lesson = {
         {
           id: 'module.farming.rooftop-opening',
           type: 'prose',
-          body: 'Picture carrying a basket of grain home at Çatalhöyük, in what’s now central Turkey. There’s no street to follow. The mudbrick houses stand wall to wall. Cross the roofs, find the opening in your ceiling and climb down a wooden ladder.\n\nPeople began living here around 7100 BCE. Archaeologists can trace the walls and the openings. The people in the picture are imagined. Where would you put the grain so it would still be there when you needed it?\n\nThe answer is hidden in the rooms below. It’s one community’s solution to a problem that came with growing food.',
+          body: 'You’re carrying a basket of grain home. Under your feet are the roofs of your neighbors’ houses. To get inside your own home, you have to lower yourself through a hole in the roof and climb down a wooden ladder.\n\nThis is Çatalhöyük, in what’s now central Turkey. People began living here around 7100 BCE. The mudbrick houses stood so close together that the roofs did the work of streets.\n\nNow decide where to put that grain. Who should be able to get to it?',
           claimIds: ['claim.farming.settlement-density', 'claim.farming.roof-ladder-entry', 'claim.farming.neighbors-via-roof', 'claim.farming.case-not-global'],
           sourceIds: ['source.farming.unesco-catalhoyuk', 'source.farming.catalhoyuk-architecture', 'source.farming.bogaard-2009-pantries', 'source.farming.baird-2018-anatolia'],
         },
@@ -385,13 +385,13 @@ export const farmingSettlementsLesson: Lesson = {
     },
     {
       id: 'section.farming.slow-change',
-      heading: 'No single day changed everything',
+      heading: 'Farming on the Konya plain',
       purpose: 'Show cultivation as a gradual and uneven regional process',
       modules: [
         {
           id: 'module.farming.slow-change',
           type: 'prose',
-          body: 'Long before Çatalhöyük was crowded, foragers at a smaller settlement called Boncuklu tried something new. They began cultivating some plants and keeping a few sheep and goats, but they kept hunting and gathering too. Archaeologists found that this mixed way of getting food lasted for several centuries. It was not a quick step on the way to something bigger.\n\nNot everyone took it. At Pınarbaşı, in the same region, archaeologists found little or no sign of farming. The archaeologist Douglas Baird and his team conclude that some communities chose to disregard cultivation, so neighbors in the same landscape did not follow one timetable.\n\nBaird’s team argues that even Boncuklu’s small beginning had “significant long-term social consequences” for the people there. Their community, they think, was ancestral to the much larger settlement of Çatalhöyük East. By 7100 BCE, a modest involvement with farming had become a major commitment to mixed farming, enough to sustain a very large community that stayed in one place. Nobody flipped a switch. Centuries of small choices turned a side activity into something people depended on.',
+          body: 'How much did people depend on a basket of grain? For centuries at nearby Boncuklu, growing plants and keeping a few sheep and goats went hand in hand with hunting and gathering. At Pınarbaşı archaeologists found little sign of farming at all.\n\nResearchers think families from Boncuklu may have been ancestors of the people at Çatalhöyük. Here, by about 7100 BCE, whole neighborhoods depended on crops and herds. All that grain needed somewhere to go.',
           claimIds: ['claim.farming.gradual-uptake', 'claim.farming.boncuklu-ancestral', 'claim.farming.mixed-farming', 'claim.farming.case-not-global'],
           sourceIds: ['source.farming.baird-2018-anatolia', 'source.farming.bogaard-2017-resilience', 'source.farming.larsen-2019-bioarch'],
         },
@@ -406,12 +406,12 @@ export const farmingSettlementsLesson: Lesson = {
           id: 'module.farming.wall-to-wall',
           type: 'knowledge',
           eyebrow: 'Çatalhöyük East',
-          title: 'Roofs, rebuilding, and food in one place',
-          body: 'On the inland Konya plain, generations built new mudbrick rooms over older ones. Staying turned separate homes into a tightly connected settlement.',
+          title: 'How a neighborhood became a mound',
+          body: 'On the Konya plain, archaeologists can dig straight down through generations of homes.',
           items: [
             { label: 'Roofs became routes', detail: 'With houses touching wall to wall, people crossed the roofs and climbed down ladders into the rooms below.' },
-            { label: 'Homes piled up', detail: 'Houses were often burned or filled in and rebuilt on the same ground. The layers grew into mounds rising up to 20 meters above the plain, and archaeologists dig down through them.' },
-            { label: 'Food anchored daily life', detail: 'Crops, herded animals, and gathered foods supported a community that remained large and settled.' },
+            { label: 'Homes piled up', detail: 'People often burned or filled in an old house and built another on the same spot. Over time, the mound rose as much as 20 meters above the plain.' },
+            { label: 'Meals came from several places', detail: 'Crops, herded animals and gathered foods helped sustain the settlement.' },
           ],
           claimIds: ['claim.farming.settlement-density', 'claim.farming.roof-ladder-entry', 'claim.farming.rebuilt-mounds', 'claim.farming.mixed-farming'],
           sourceIds: [
@@ -426,7 +426,7 @@ export const farmingSettlementsLesson: Lesson = {
           type: 'historical-map',
           eyebrow: 'Place & landscape',
           title: 'Inland on the Konya plain',
-          body: 'Çatalhöyük lies on the Anatolian Plateau, inland from both the Mediterranean and Black Seas. This map locates the settlement; it does not mark a single origin point for world farming.',
+          body: 'Çatalhöyük lies on the Anatolian Plateau, inland from both the Mediterranean and Black Seas.',
           mediaId: 'media.farming.catalhoyuk-locator-map',
           periodLabel: 'c. 7100–6000 BCE',
           focusPlace: 'Çatalhöyük',
@@ -454,13 +454,13 @@ export const farmingSettlementsLesson: Lesson = {
           id: 'module.farming.house-evidence',
           type: 'scene',
           title: 'Follow the evidence from roof to pantry',
-          body: 'Start at the roof opening and work inward. This cutaway turns dug house plans into a view you can read. The room layout and bins follow the evidence. Colors, soft objects, and the exact moment are reconstructed.',
+          body: 'Follow the route from the ladder to the grain bins. Which objects would you pass first? The room layout and bins follow excavated house plans. The artist imagined the colors and soft furnishings.',
           mediaId: 'media.farming.catalhoyuk-house-diagram',
           hotspots: [
-            { label: 'Roof opening', detail: 'A wooden ladder linked the roof path to the main room below.' },
-            { label: 'Main room', detail: 'Hearths, ovens, and platforms held much of a household’s daily work and rest.' },
-            { label: 'Side-room bins', detail: 'Bins for grain, fruit, nuts and condiments stood in a side room, deep inside the house. Together with plant remains, they are the evidence for household pantries.' },
-            { label: 'Entrance-area display', detail: 'Heads and horns of aurochs, wild oxen about 1.8 meters tall at the shoulder, were displayed near the entrance. With feast remains, they support shared meals, though not every rule people followed.' },
+            { label: 'The way in', detail: 'A wooden ladder led from the roof to the main room.' },
+            { label: 'Work and rest', detail: 'The main room had hearths, ovens and platforms for daily work and rest.' },
+            { label: 'Inside the pantry', detail: 'Excavators found grain, fruit, nuts and condiments in bins deep inside the house.' },
+            { label: 'By the entrance', detail: 'The horns belonged to aurochs, wild oxen about 1.8 meters tall at the shoulder. Archaeologists also found traces of feasts near the entrance.' },
           ],
           claimIds: ['claim.farming.private-storage', 'claim.farming.bin-contents', 'claim.farming.aurochs', 'claim.farming.shared-feasting', 'claim.farming.roof-ladder-entry', 'claim.farming.settlement-density'],
           sourceIds: ['source.farming.bogaard-2009-pantries', 'source.farming.catalhoyuk-architecture', 'source.farming.britannica-aurochs'],
@@ -469,13 +469,13 @@ export const farmingSettlementsLesson: Lesson = {
     },
     {
       id: 'section.farming.private-and-shared',
-      heading: 'Private stores and shared occasions',
+      heading: 'What a visitor could see',
       purpose: 'Build a bounded interpretation from the observed house pattern',
       modules: [
         {
           id: 'module.farming.private-and-shared',
           type: 'prose',
-          body: 'The strongest clue is where things sat. Bins for grain, fruit, nuts and condiments stood in side rooms deep inside the houses, and plant remains were concentrated there. Near the entrances the excavators found something else: the heads and horns of aurochs, and remains linked to feasting. Surplus, food kept for later, is never only a pile of grain. Someone grew it, processed it, stored it, and decided when to open it.\n\nIn a settlement where neighbors were a rooftop away, a full pantry could cause trouble. A summary of the study calls this “the provocations of a full larder,” and says the horns near the entrance helped. Besides their religious meaning, they remembered feasts, “episodes of sharing” that eased the tension. Private stores could keep a household safe. Shared meals could bind neighbors together, and could also show who had more.\n\nThis is a reading of the evidence, not a record of what happened. Similar house sizes and the lack of palaces do not prove that every household was equal; pantries and feasts are signs that people had to manage their differences. Nobody can say what the family rules were, who was invited to a feast, or what was said beside a bin. The bins survive; the conversations around them do not.',
+          body: 'The grain in your basket would go deep inside the house. A visitor coming down the ladder would be much closer to the heads and horns of wild oxen.\n\nWhat could a visitor learn about the household just by coming down the ladder? What could they miss?\n\nImagine your bins are full and the family across the roof is running low. How much could you share and still have enough for later?\n\nSome researchers think the horns had religious meaning and also reminded people of meals they had shared. A feast might ease tensions over who had more food. It could also show just how much one household could afford to give away.\n\nThe houses were much the same size, but that tells us little about how full their bins were. We don’t know who got invited to dinner.',
           claimIds: ['claim.farming.private-storage', 'claim.farming.bin-contents', 'claim.farming.aurochs', 'claim.farming.shared-feasting', 'claim.farming.full-larder', 'claim.farming.neighbors-via-roof', 'claim.farming.no-palace-equality'],
           sourceIds: ['source.farming.bogaard-2009-pantries', 'source.farming.catalhoyuk-architecture', 'source.farming.unesco-catalhoyuk', 'source.farming.britannica-aurochs'],
         },
@@ -489,14 +489,14 @@ export const farmingSettlementsLesson: Lesson = {
         {
           id: 'module.farming.bargain',
           type: 'knowledge',
-          eyebrow: 'Tradeoffs',
-          title: 'Food security, repeated work, health, and household scale',
-          body: 'Staying was neither a simple upgrade nor a mistake. It joined new advantages to new work and risks, and those changed across Çatalhöyük’s long life.',
+          eyebrow: 'Living close together',
+          title: 'What would make you stay?',
+          body: 'A family could keep food for another season. Keeping the household going took work every day.',
           items: [
             { label: 'Food for later', detail: 'Farming, herding, gathering, and storage helped households plan beyond the next day or season.' },
-            { label: 'Work that repeated', detail: 'Fields, animals, fuel, plastered walls, food processing, and storage all needed steady labor.' },
-            { label: 'Bodies close together', detail: 'Crowding, animals, waste, and diets heavy in carbs raised some health pressures — but not the same way for every person or century.' },
-            { label: 'Household scale', detail: 'A large settlement could organize through homes and shared habits without becoming a city with palaces or written records.' },
+            { label: 'Work that repeated', detail: 'Animals needed care, walls needed plaster and grain had to be processed. A store of food took work to maintain.' },
+            { label: 'Crowding', detail: 'People and animals lived close together. How would you keep waste away from the places you ate and slept?' },
+            { label: 'Who ran the place?', detail: 'Many families lived close together. Archaeologists have found no palace or written records to tell us how they organized it.' },
           ],
           claimIds: ['claim.farming.tradeoffs', 'claim.farming.not-a-city', 'claim.farming.mixed-farming'],
           sourceIds: ['source.farming.larsen-2019-bioarch', 'source.farming.milner-2019-commentary', 'source.farming.bogaard-2009-pantries', 'source.farming.unesco-catalhoyuk'],
@@ -504,7 +504,7 @@ export const farmingSettlementsLesson: Lesson = {
         {
           id: 'module.farming.bargain-closing',
           type: 'prose',
-          body: 'The skeletons add detail. The study that examined them found that as Çatalhöyük grew denser, people were exposed to more disease and had more work to do, and that the population was growing partly because more babies were being born. Other scholars warn against reading this as a simple story of farming making people sicker: the pressures changed over the centuries and did not fall the same way on everyone.\n\nSo the bargain was real. A household with a full larder had food for later, and neighbors a rooftop away. Çatalhöyük had no streets, no palace and no written records, yet people stayed there for a little over a thousand years. How they managed it, house by house, is what the bins and the horns still let us see.',
+          body: 'As more babies were born and the settlement grew denser, what happened to people’s health? Their skeletons show signs of heavier work and greater exposure to disease. The risks changed over the centuries and varied from person to person.\n\nPeople kept living here for a little over a thousand years. Imagine a family considering a move to Çatalhöyük. What would you tell them about life in a house like yours?',
           claimIds: ['claim.farming.density-and-workload', 'claim.farming.tradeoffs', 'claim.farming.long-occupation', 'claim.farming.not-a-city'],
           sourceIds: ['source.farming.larsen-2019-bioarch', 'source.farming.milner-2019-commentary', 'source.farming.bogaard-2017-resilience', 'source.farming.unesco-catalhoyuk'],
         },

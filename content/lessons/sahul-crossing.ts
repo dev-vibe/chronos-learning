@@ -389,11 +389,11 @@ export const sahulCrossingLesson: Lesson = {
         {
           id: 'module.humans.sahul.opening',
           type: 'prose',
-          body: `The first clue to a sea voyage lies under the sandy floor of a rock shelter. It’s called Madjedbebe, on Mirarr Country in northern Australia. In 2012 and 2015, archaeologists dug down through its deep, sandy floor, under an agreement that gave Mirarr senior custodians final control of the dig. In the lowest layers with artefacts, they found grinding stones, ochre “crayons” for making pigment, and stone hatchet heads with ground edges. The team dated those layers to about 65,000 years ago, a date still argued over.
+          body: `What’s a stone hatchet doing in a story about boats?
 
-Whoever left those tools had ancestors who crossed the sea. During the Ice Age, lower seas joined Australia, New Guinea, and Tasmania into one landmass that researchers call Sahul. But Sahul was never joined to Asia by land.
+At Madjedbebe, a rock shelter on Mirarr Country in northern Australia, archaeologists dug through a deep floor of sand in 2012 and 2015. The senior Mirarr custodians, people responsible for looking after this Country, had the final say over the excavation. Among the oldest tools were grinding stones, ochre “crayons” for making pigment and stone hatchet heads with ground edges. The team dated the sand around them to about 65,000 years ago. Researchers still debate whether the tools are that old.
 
-Some groups of Homo sapiens moved east into the islands of Southeast Asia. From there, the only way on was across open water. How did people make that crossing, and when?`,
+One thing is certain. To get there, people had to cross the sea. During the Ice Age, lower seas joined Australia, New Guinea and Tasmania into a single landmass called Sahul. Even then, deep water separated Sahul from Asia.`,
           claimIds: [
             'claim.humans.sahul.madjedbebe-dig',
             'claim.humans.sahul.lowest-layer-finds',
@@ -414,7 +414,7 @@ Some groups of Homo sapiens moved east into the islands of Southeast Asia. From 
           type: 'knowledge',
           eyebrow: 'The geography',
           title: 'Sunda, Wallacea, and Sahul',
-          body: 'Three names help describe the region from west to east:',
+          body: 'Imagine travelling from west to east across the map.',
           items: [
             { label: 'Sunda', detail: 'The landmass formed when lower seas connected parts of Southeast Asia to the Asian mainland.' },
             { label: 'Wallacea', detail: 'The islands between Sunda and Sahul, separated by deep channels of water.' },
@@ -428,7 +428,7 @@ Some groups of Homo sapiens moved east into the islands of Southeast Asia. From 
           type: 'historical-map',
           eyebrow: 'Ice Age geography',
           title: 'The land and sea around Sahul',
-          body: 'Follow the islands between Sunda and Sahul. Even with more land exposed, stretches of sea still separated them. Cream shows land above the sea today; ochre shows additional land exposed when seas were lower.',
+          body: 'Trace a path from Sunda to Sahul. Cream shows land above water today. Add the ochre land exposed when the sea was lower. Where would you still need a boat?',
           mediaId: 'media.humans.sahul-landmass-map',
           periodLabel: 'Lower sea levels during the Ice Age',
           focusPlace: 'Sunda, Wallacea, and Sahul',
@@ -452,9 +452,11 @@ Some groups of Homo sapiens moved east into the islands of Southeast Asia. From 
         {
           id: 'module.humans.sahul.water-gap',
           type: 'prose',
-          body: `Even with the seas at their lowest, the deep channels of Wallacea never dried out. Travellers could follow a northern chain of islands, through Sulawesi toward New Guinea, or a southern chain through Timor toward northwestern Australia. Either way meant several sea crossings, and at least one stretch of open water came close to 100 kilometres: a voyage of days, not hours. That took a boat, a raft, or some other watercraft.
+          body: `Two possible routes run through the islands of Wallacea. The northern route runs through Sulawesi towards New Guinea. The southern one runs through Timor towards northwestern Australia. Neither route lets you walk the whole way. At least one crossing came close to 100 kilometres of open water. A crew might spend days at sea. How long would their fresh water last?
 
-A few people surviving a lucky crossing would not have been enough. For a community to last, enough people had to arrive. One study estimated that Sahul needed at least about 1,300 founders to avoid dying out, arriving in several voyages over a few centuries rather than all at once. The number depends on the model’s assumptions, but the pattern is clear: many people, more than one voyage.`,
+Suppose a current carried one raft all the way across by accident. Could it bring enough people to start a community that would last?
+
+One team estimated that Sahul needed at least about 1,300 people arriving over a few centuries. That figure depends on the assumptions in their model. Even spread over many lifetimes, it would mean crossing the sea again and again.`,
           claimIds: [
             'claim.humans.sahul.no-land-bridge',
             'claim.humans.sahul.routes-and-longest-crossing',
@@ -473,13 +475,13 @@ A few people surviving a lucky crossing would not have been enough. For a commun
         {
           id: 'module.humans.sahul.planning',
           type: 'prose',
-          body: `Imagine launching two rafts from the same beach. One drifts wherever the current takes it. On the other, the crew waits for a good wind and steers toward land. How big a difference could that make?
+          body: `Imagine two rafts leaving the same beach. One drifts with the current. The other crew waits for a favourable wind and steers towards land. How much difference could it make if they managed less than a kilometre an hour?
 
-Wood and plant fibre rot away. No boat or raft from these journeys has ever been found.
+Wood and plant fibre rot. Nobody has found a boat or raft from those voyages. So researchers tried the crossings on a computer, using winds, currents and the time people could survive without fresh water.
 
-Researchers can try both trips on a computer. One team fed in winds, currents, and how long people could last without fresh water, then set virtual craft adrift from island shores. In the model, it was hard to get enough people to Sahul by drifting alone to start a lasting community. But when travellers chose when to leave and headed for land, even very slowly, at less than 1 kilometre an hour, their chances of arriving rose sharply.
+Drifting alone rarely brought enough people across to establish a lasting community. Choosing when to set out and steering towards land at less than a kilometre an hour sharply improved the odds.
 
-The team concluded that by at least 50,000 years ago, people could plan and make open-sea voyages lasting several days. The model rests on assumptions about craft and weather, so it cannot show how any single voyage went. It does show that luck alone is a poor explanation.`,
+The model can’t tell us what happened on one particular raft. It helps explain why researchers think people could plan voyages of several days by at least 50,000 years ago.`,
           claimIds: ['claim.humans.sahul.planning-inferred', 'claim.humans.sahul.no-surviving-craft', 'claim.humans.sahul.drift-odds'],
           sourceIds: ['source.humans.bird-2019-not-accident', 'source.humans.bird-2018-timor-roti'],
         },
@@ -488,11 +490,11 @@ The team concluded that by at least 50,000 years ago, people could plan and make
           type: 'knowledge',
           eyebrow: 'The journey',
           title: 'Decisions that could help a crossing succeed',
-          body: 'In the models, three things made the difference:',
+          body: 'A crossing could succeed for one crew and still leave a settlement in trouble.',
           items: [
             { label: 'When to leave', detail: 'Seasonal winds and currents could make a crossing easier or harder.' },
             { label: 'Where to head', detail: 'Even slow progress toward land improved the chance of reaching it before fresh water ran out.' },
-            { label: 'Enough people arriving', detail: 'Enough people needed to arrive to establish a community, whether in one journey or several.' },
+            { label: 'Who else made it across?', detail: 'For a community to last, enough people had to reach Sahul. Several crews could arrive generations apart.' },
           ],
           claimIds: ['claim.humans.sahul.planning-inferred', 'claim.humans.sahul.no-surviving-craft', 'claim.humans.sahul.drift-odds'],
           sourceIds: ['source.humans.bird-2019-not-accident', 'source.humans.bird-2018-timor-roti'],
@@ -507,11 +509,13 @@ The team concluded that by at least 50,000 years ago, people could plan and make
         {
           id: 'module.humans.sahul.madjedbebe',
           type: 'prose',
-          body: `Back at Madjedbebe, the tools prove that people used the shelter. The harder question is when, and the shelter already had a history of argument. A small dig in 1989 suggested people had been there 60,000 to 50,000 years ago. Critics pointed at the sandy floor: trampling feet or burrowing animals, they argued, could have pushed artefacts down into older layers.
+          body: `Back at Madjedbebe, imagine stepping on a stone tool in loose sand. If it sinks, it can end up surrounded by sand much older than the tool itself.
 
-So the new team dated the sand itself. A laboratory method estimates how long ago a sand grain last saw sunlight before it was buried, and the team measured thousands of grains one by one. Sand around the deepest tools came out at about 65,000 years old.
+That possibility mattered after a small dig in 1989 suggested people had lived here 50,000 to 60,000 years ago. Critics wondered how far feet or burrowing animals might have pushed the tools down.
 
-That is the age of the sand, not the tools. If the tools were buried with it, people were in the shelter about 65,000 years ago. If they sank down from a younger layer, they could be far younger than the sand around them. The excavation team argues that the layers stayed in order, pointing to broken pieces of stone that fit back together. Other researchers still argue that movement in the sand could make the occupation look older than it was. The question is not settled.`,
+The later team measured thousands of sand grains, one by one. They could estimate when each grain last saw sunlight before it was buried. The sand around the deepest tools came out at about 65,000 years old.
+
+Were the tools buried at the same time? The excavators cite broken stone pieces they could fit back together as one reason they think the layers stayed in order. Other researchers think enough material might have moved to make the tools seem older than they are.`,
           claimIds: [
             'claim.humans.sahul.earlier-dig-dispute',
             'claim.humans.sahul.single-grain-dating',
@@ -526,7 +530,7 @@ That is the age of the sand, not the tools. If the tools were buried with it, pe
           type: 'evidence',
           title: 'Stones recovered at Madjedbebe',
           artifactLabel: 'Grinding stones · 3-D scans',
-          body: 'Look at the hollow in stone a, at the top left, and the flatter surfaces on some of the other stones. Each scale bar represents 2 centimetres. Microscope studies show stones like these were used most often to grind plants, and next most often ochre. They come from different periods of use, so they are not all the same age. Their shapes alone cannot tell us when people used them; where they were found in the dated layers matters.',
+          body: 'Compare the hollow in stone a, at the top left, with the flatter surfaces nearby. Each scale bar is 2 centimetres long. Under a microscope, researchers found signs of what people ground on stones like these, most often plants, followed by ochre. The stones pictured here come from different periods. To work out the age of any one of them, you would need to know where it lay in the sand.',
           mediaId: 'media.humans.madjedbebe-grinding-stones',
           claimIds: ['claim.humans.sahul.recovered-grinding-stones', 'claim.humans.sahul.grinding-stone-uses', 'claim.humans.sahul.osl-dates-sand', 'claim.humans.sahul.madjedbebe-window'],
           sourceIds: ['source.humans.madjedbebe-grinding-stones-2022', 'source.humans.clarkson-2017-madjedbebe'],
@@ -536,7 +540,7 @@ That is the age of the sand, not the tools. If the tools were buried with it, pe
           type: 'knowledge',
           eyebrow: 'The dates',
           title: 'When people were living in Sahul',
-          body: 'The evidence supports two different levels of confidence:',
+          body: 'The argument over the sand leaves us with two different dates.',
           items: [
             { label: 'By about 50,000 years ago', detail: 'There is strong evidence that people were already living in Sahul.' },
             { label: 'Possibly about 65,000 years ago', detail: 'The oldest finds at Madjedbebe support an earlier presence, but their age remains debated.' },
@@ -554,11 +558,11 @@ That is the age of the sand, not the tools. If the tools were buried with it, pe
         {
           id: 'module.humans.sahul.limits',
           type: 'prose',
-          body: `Madjedbebe is one shelter. DNA, as in the previous lesson, looks across whole populations: genetic patterns support a broad window for when people settled Sahul, but cannot trace the route any group took across the sea.
+          body: `DNA gives us another way to estimate when people settled Sahul. It puts the arrival within a broad span of time. It can’t tell us which stretch of water a crew crossed.
 
-Much later, the sea came back. As ice sheets melted, rising water drowned Sahul’s low coasts, and some Aboriginal Australian communities tell stories about it. Narrangga stories from Yorke Peninsula in South Australia recall a time when Spencer Gulf was not sea at all, but marshy country dotted with freshwater lagoons, until the sea came in. Researchers argue these stories may be more than 9,000 years old. They are traditions about a changing Country long after the first crossings, not accounts of the arrival.
+Thousands of years later, the sea rose again. Narrangga stories from Yorke Peninsula in South Australia recall a time when Spencer Gulf was marshy country dotted with freshwater lagoons. Then the sea came in. Researchers think these traditions about a changing Country may go back more than 9,000 years, long after the first crossings.
 
-The first travellers’ boats, routes and names are gone. But in Madjedbebe’s earliest layers lie charred scraps of meals: peelings from cooked roots and tubers, and the shells of pandanus nuts, whose kernels take hard work with stone tools to get out. Their ancestors probably planned their crossing of the open sea. In Sahul, they had worked out how to eat well in a new land, tens of thousands of years before farming. The sand those meals were buried in is still being argued over.`,
+There’s one last surprise in the sand at Madjedbebe. The earliest layers hold scraps of meals, including charred peelings from cooked roots and tubers and shells of pandanus nuts. Cracking those nuts took hard work with stone tools. We’re still debating precisely when people got there, yet we know some of what they ate.`,
           claimIds: [
             'claim.humans.sahul.present-by-50ka',
             'claim.humans.sahul.planning-inferred',

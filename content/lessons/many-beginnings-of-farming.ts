@@ -347,10 +347,10 @@ export const manyBeginningsOfFarmingPrompts: UnderstandingPrompt[] = [
     explanation: 'Wheat and barley grew wild in Southwest Asia, and bananas, taro, and yams were local to New Guinea. People in each place worked with the plants around them, in different landscapes and on different timelines. That fits several independent beginnings, not one invention copied everywhere. It does not say which beginning came first or that every community lived the same way.',
     required: true,
     options: [
-      { id: 'option.farming.multi.copied-from-one-place', label: 'Farming began in Southwest Asia, and the people of Kuk learned it from there.', feedback: 'Different plants alone can’t tell you who taught whom. Go back to the opening at Kuk. What do researchers think happened there?' },
-      { id: 'option.farming.multi.own-local-plants', label: 'Farming began separately in different places, using local plants.', feedback: 'Yes. Different regions worked with different local plants, and the lesson finds no single place that everyone copied.' },
-      { id: 'option.farming.multi.village-before-farming', label: 'People had to settle in a permanent village before they could start farming.', feedback: 'Reread “Farming was not one lifestyle.” What did the people at Xihuatoxtla do with their settlements through the year?' },
-      { id: 'option.farming.multi.only-grain', label: 'Growing taro and bananas is gardening, not farming, so Kuk does not count.', feedback: 'Find the old ditches and mounds at Kuk. How did people change the wet ground to grow food?' },
+      { id: 'option.farming.multi.copied-from-one-place', label: 'Farming began in Southwest Asia, and the people of Kuk learned it from there.', feedback: 'Different plants alone can’t tell you who taught whom. Return to “Different plants leave different clues.” What do the ditches and plant remains at Kuk suggest?' },
+      { id: 'option.farming.multi.own-local-plants', label: 'Farming began separately in different places, using local plants.', feedback: 'Researchers think people at Kuk worked out how to grow local plants independently, just as people in Southwest Asia did with wheat and barley.' },
+      { id: 'option.farming.multi.village-before-farming', label: 'People had to settle in a permanent village before they could start farming.', feedback: 'Reread “Farming was not one lifestyle.” What did the people at Xihuatoxtla do as the seasons changed?' },
+      { id: 'option.farming.multi.only-grain', label: 'Growing taro and bananas is gardening, not farming, so Kuk does not count.', feedback: 'At Kuk, what did gardeners do with mounds and ditches? How would their work help plants grow?' },
     ],
   },
   {
@@ -379,9 +379,9 @@ export const manyBeginningsOfFarmingLesson: Lesson = {
     approximate: true,
   },
   heroMediaId: 'media.early-world.scene-7', heroLabel: 'Historical reconstruction',
-  heroCaption: 'Imagine gathering wheat by hand. How many grains would you lose on the way home?',
+  heroCaption: 'A harvest in Southwest Asia, reconstructed. Ripe wild wheat can fall apart in your hand.',
   orientationPlacement: 'after-opening',
-  significance: 'Imagine trying to harvest a plant that drops its seeds the moment they’re ripe. Which seeds would make it home in your basket?',
+  significance: 'How could a plant that kept losing its seeds become a crop? And how would you spot the work of gardeners whose crops rotted away?',
   sectionIdsRequired: [
     'section.farming.multi.not-once',
     'section.farming.multi.what-domestication',
@@ -399,7 +399,7 @@ export const manyBeginningsOfFarmingLesson: Lesson = {
         {
           id: 'module.farming.multi.opening',
           type: 'prose',
-          body: 'Wheat gives us one way into the story. The surprise came high in the mountains of New Guinea, where researchers were getting ready to grow tea. In 1969, workers dug drains at Kuk Swamp, 1,500 meters above sea level. But the fresh walls of the drains showed something nobody had planned for: the outlines of many much older ditches, buried in the layers of the swamp. The archaeologist Jack Golson came to look in 1970. Years of digging showed that people had been tending plants at Kuk for thousands of years, and that by at least 7,000 years ago they were farming there.\n\nKuk did not fit the story many history books told. That story put farming\'s birthplace at a single dot on the map, in Southwest Asia, in the region often called the Fertile Crescent: people there invented farming, and everyone else copied it. The gardeners of Kuk grew bananas, taro, and yams, not wheat, and they worked it out for themselves.\n\nKuk was one of several beginnings. After about 10,000 BCE, communities in far-apart regions began changing how they gathered, tended, planted, and harvested food: wheat and barley in Southwest Asia, millet and rice in China, pearl millet and sorghum in Africa, maize and squash in the Americas. Southwest Asia was an important early beginning, but not the only one. So the real question is not who invented farming first. It is how different people, in different landscapes, each came to grow their food.',
+          body: 'In 1969, workers digging drains at Kuk Swamp in the mountains of New Guinea spotted the outlines of much older ditches in the freshly cut walls. Someone had been digging here long before the workers arrived to prepare the ground for a tea research station.\n\nWho were the earlier gardeners? By at least 7,000 years ago, people at Kuk had worked out how to farm the wetland. They grew bananas, taro and yams.\n\nThousands of kilometres away in Southwest Asia, people were growing wheat and barley. For a long time, many histories of farming began in that one region, the Fertile Crescent, and followed its crops as they spread. That story leaves out the gardeners at Kuk.\n\nPeople in several regions worked out how to grow their own local plants. Sometimes you can see how it happened in a single ear of wheat.',
           claimIds: [
             'claim.farming.multi.independent-centers',
             'claim.farming.multi.not-one-revolution',
@@ -420,13 +420,13 @@ export const manyBeginningsOfFarmingLesson: Lesson = {
         {
           id: 'module.farming.multi.words-for-change',
           type: 'knowledge',
-          eyebrow: 'Three useful words',
+          eyebrow: 'Growing food',
           title: 'Foraging, cultivation, and domestication',
-          body: 'Every one of these beginnings was slow. Three words help follow the change without pretending every region took the same path.',
+          body: 'Someone can gather food in the wild and tend a crop in the same season. The crop itself may take generations to change.',
           items: [
-            { label: 'Foraging', detail: 'Finding, gathering, hunting, and managing foods that grow or live without being planted as crops.' },
-            { label: 'Cultivation', detail: 'Deliberately tending and planting useful plants. Cultivation can happen before the plants themselves look domesticated.' },
-            { label: 'Domestication', detail: 'Inherited changes in plants that build up as people repeatedly select, protect, move, and reproduce them.' },
+            { label: 'Foraging', detail: 'Gathering wild plants, hunting and managing other sources of food in the wild.' },
+            { label: 'Cultivation', detail: 'Planting and tending useful plants, even when they still look just like their wild relatives.' },
+            { label: 'Domestication', detail: 'Over generations, the plants people grow develop inherited differences from their wild relatives.' },
           ],
           claimIds: ['claim.farming.multi.domestication-process'],
           sourceIds: ['source.farming.larson-2014-pnas', 'source.farming.fuller-2014-convergent'],
@@ -441,7 +441,7 @@ export const manyBeginningsOfFarmingLesson: Lesson = {
         {
           id: 'module.farming.multi.cereal-example',
           type: 'prose',
-          body: 'In Southwest Asia, follow a single ear of wild wheat from the hillside to someone’s basket. As an ear ripens, the stem that holds its grains together turns brittle and breaks, and the grains drop to the ground a piece at a time. The plant has scattered its seeds. Your basket is still empty.\n\nSo the grain people carried home came mostly from ears that were still holding together. When they planted some of it, the plants that clung to their seeds got another chance to grow. Nobody needed to know about genes or plan a breeding program. Harvest after harvest, those ordinary choices made the stay-attached trait more common, so slowly that in major cereals it took many generations to spread. Cultivation could be under way long before a crop crossed any neat line into "domesticated."\n\nGiven enough time, a plant could change almost beyond recognition. Maize comes from teosinte, a wild grass of Mexico\'s Balsas River valley. A teosinte ear is small and holds only 10 to 12 kernels, each sealed in a hard, inedible case. An ear of maize holds hundreds of kernels, bare and ready to eat.',
+          body: 'You reach a hillside in Southwest Asia just as the wild wheat ripens. The stems holding the grains together turn brittle. By the time you gather a handful, most of the grains have fallen. The plant has scattered its seeds. Your basket is nearly empty.\n\nWhich grains do you carry home? Mostly those from ears that held together long enough to gather. If you plant some of that grain, you give the plants that held on to their seeds another chance to grow.\n\nRepeat that harvest for generations. Even if nobody sets out to change wheat, more of the crop can end up holding on to its grain.\n\nIn Mexico’s Balsas River valley, another grass changed almost beyond recognition. An ear of wild teosinte holds just 10 to 12 kernels, each locked inside a hard case. Its descendant, maize, can carry hundreds of exposed kernels on one ear.',
           claimIds: ['claim.farming.multi.domestication-process', 'claim.farming.multi.cereal-protracted', 'claim.farming.multi.teosinte-ancestor'],
           sourceIds: [
             'source.farming.fuller-2014-convergent',
@@ -454,9 +454,9 @@ export const manyBeginningsOfFarmingLesson: Lesson = {
         {
           id: 'module.farming.multi.wheat-comparison',
           type: 'evidence',
-          title: 'Which ear is easier to gather?',
+          title: 'Which ear of wheat is easier to gather?',
           artifactLabel: 'Plant evidence model',
-          body: 'Compare the two ears of wheat. The wild ear on the right falls apart when ripe, and each piece breaks off cleanly, leaving a smooth scar. The domesticated ear on the left stays whole until people thresh it, and its pieces tear off with a rough scar. Archaeologists look for those same scars on ancient cereal remains. This is one mechanism in one crop; other crops and regions followed different pathways.',
+          body: 'Back in Southwest Asia, the wild wheat on the right breaks apart when ripe. Each grain comes away cleanly, leaving a smooth scar. On the left, people had to beat the domesticated ear apart to release the grain. The torn joints have rough scars. Archaeologists look for these tiny scars in ancient grain remains to trace how wheat changed over generations.',
           mediaId: 'media.farming.wild-domesticated-wheat',
           claimIds: ['claim.farming.multi.domestication-process', 'claim.farming.multi.cereal-protracted'],
           sourceIds: ['source.farming.fuks-marom-2021-wheat', 'source.farming.fuller-2014-convergent'],
@@ -466,11 +466,11 @@ export const manyBeginningsOfFarmingLesson: Lesson = {
           type: 'knowledge',
           eyebrow: 'A two-way change',
           title: 'People changed plants, and plants changed people',
-          body: 'Domestication was not a one-way command. New plant traits and new human routines developed together.',
+          body: 'A crop that keeps its seeds is easier to gather. Now someone has to separate the grain.',
           items: [
-            { label: 'People selected', detail: 'Where, when, and how people gathered and replanted changed which plants reproduced.' },
-            { label: 'Plants responded over generations', detail: 'Useful inherited traits became more common, although the pace differed from crop to crop.' },
-            { label: 'Work changed too', detail: 'Preparing ground, planting, weeding, watering, harvesting, processing, and storing tied communities to new seasonal tasks.' },
+            { label: 'At harvest', detail: 'How and when people gathered the crop affected which plants supplied the next season’s seed.' },
+            { label: 'Over generations', detail: 'Inherited traits became more common at different speeds in different crops.' },
+            { label: 'In the field', detail: 'Planting, weeding, watering and harvesting each made demands on people’s time.' },
           ],
           claimIds: ['claim.farming.multi.domestication-process', 'claim.farming.multi.cereal-protracted'],
           sourceIds: ['source.farming.larson-2014-pnas', 'source.farming.fuller-2014-convergent'],
@@ -485,14 +485,14 @@ export const manyBeginningsOfFarmingLesson: Lesson = {
         {
           id: 'module.farming.multi.regional-pattern',
           type: 'knowledge',
-          eyebrow: 'Approximate early zones',
+          eyebrow: 'Local crops',
           title: 'Different regions, different crops',
-          body: 'These are broad regions, not five exact invention spots. Dates continue to be refined, and more independent beginnings existed than this lesson can show.',
+          body: 'Compare what people grew with what survived for archaeologists to examine.',
           items: [
             { label: 'Southwest Asia', detail: 'Communities gradually cultivated and domesticated local cereals such as wheat and barley, together with pulses such as lentils.' },
-            { label: 'China', detail: 'Northern millet traditions and Yangtze rice traditions developed along different pathways before crops later mixed between regions.' },
+            { label: 'China', detail: 'Farmers in the north grew millet. Farmers along the Yangtze grew rice. Later, the crops spread between regions.' },
             { label: 'New Guinea', detail: 'At Kuk, people grew bananas, taro, and yams, first in planting mounds and later in wetland gardens drained by ditches dug with wooden tools.' },
-            { label: 'Africa', detail: 'People domesticated local cereals along more than one pathway: pearl millet in the western Sahel, sorghum farther east. In Mali, pearl millet chaff that potters mixed into clay left imprints: wild forms in older pots, domesticated ones by about 3000-2000 BCE.' },
+            { label: 'Africa', detail: 'People grew pearl millet in the western Sahel and sorghum farther east. In Mali, potters mixed the dry husks of pearl millet into clay. Older pots carry the imprints of wild millet. By about 3000–2000 BCE, some show domesticated millet.' },
             { label: 'Americas', detail: 'Communities domesticated local plants in several areas. At Xihuatoxtla rock shelter in Mexico\'s Balsas valley, microscopic traces of maize and squash found with stone grinding tools date to about 8,700 years ago.' },
           ],
           claimIds: [
@@ -525,7 +525,7 @@ export const manyBeginningsOfFarmingLesson: Lesson = {
           introLayout: 'dense',
           eyebrow: 'Approximate early zones',
           title: 'No single birthplace',
-          body: 'The highlighted areas show several broad regions where evidence supports independent food-production pathways. Compare their distance and their local crops. There are no arrows because this is not a story of one invention spreading everywhere.',
+          body: 'In each shaded region, people began growing local plants. The shading is approximate. Each area could contain many communities trying different ways to grow food.',
           mediaId: 'media.farming.multiple-origins-map',
           periodLabel: 'c. 10,000–3000 BCE',
           focusPlace: 'Several regions across the world',
@@ -564,11 +564,11 @@ export const manyBeginningsOfFarmingLesson: Lesson = {
           id: 'module.farming.multi.evidence-comparison',
           type: 'knowledge',
           eyebrow: 'What survives',
-          title: 'The evidence does not look the same everywhere',
-          body: 'Archaeologists combine several clues. Each can answer some questions and leave others open.',
+          title: 'What survives when the crop decays?',
+          body: 'A grain can leave a mark in a pot. A root can leave a trace on a stone.',
           items: [
             { label: 'Seeds and grain parts', detail: 'Burned grains can preserve size and shape. Cereal joints can show whether ripe seed heads shattered easily or stayed attached.' },
-            { label: 'Starch grains and phytoliths', detail: 'Microscopic traces on tools, in soil, or inside plant remains can identify foods even when soft roots, tubers, and fruits have vanished.' },
+            { label: 'Starch and other tiny plant remains', detail: 'Traces on tools and in soil can identify a soft root, tuber or fruit long after it has rotted.' },
             { label: 'Fields and water control', detail: 'Ditches, mounds, and changed wetland soils can show repeated work on a landscape even when the full crop list is uncertain.' },
             { label: 'Tools and use-wear', detail: 'Scratches, polish, and residues can show that people processed plants, but one tool rarely proves who first domesticated them.' },
           ],
@@ -578,7 +578,7 @@ export const manyBeginningsOfFarmingLesson: Lesson = {
         {
           id: 'module.farming.multi.kuk-close-read',
           type: 'prose',
-          body: 'Back at Kuk, the drains of 1969 had opened a puzzle. The old ditches and mounds showed that people had reshaped the swamp again and again. But what were they growing? Bananas, taro, and yams have no hard seeds to char and survive; they rot. So researchers turned to the microscope. Starch grains and wear on stone tools show that people at Kuk were processing taro and yams about 10,000 years ago. Plant traces from later layers point to bananas grown in larger numbers.\n\nEach clue has limits. A starch grain can show that someone processed taro, but not always whether that plant was wild or cultivated. A ditch shows that people moved water and soil; it cannot name the diggers or explain every reason for their work.\n\nIf historians looked only for the charred grain that survives so well in drier lands, Kuk would seem to have no farming story at all. Different evidence does not mean weaker history. It means the questions have to fit the plants and the landscape.',
+          body: 'Back at Kuk, the old ditches and mounds show how people reshaped a swamp. How could anyone tell what grew there? A yam rots away long before a ditch disappears.\n\nA microscope revealed grains of starch on stone tools. Together with wear on the stone, they show that people were already processing taro and yams about 10,000 years ago. That was long before the clear evidence of farming by 7,000 years ago. The earliest taro and yams might have been gathered wild. Later layers contain traces of bananas growing in larger numbers.\n\nThe tools tell us which plants people used. The mounds and drains show the work people put into growing food. Archaeologists think the gardeners at Kuk developed their own way to farm. If archaeologists had searched only for charred wheat, they would have missed the gardens entirely.',
           claimIds: [
             'claim.farming.multi.new-guinea',
             'claim.farming.multi.evidence-bias',
@@ -597,7 +597,7 @@ export const manyBeginningsOfFarmingLesson: Lesson = {
         {
           id: 'module.farming.multi.many-lifeways',
           type: 'prose',
-          body: 'A field does not prove that its growers lived beside it all year. The people who left maize at Xihuatoxtla seem to have lived in small groups that moved their settlements with the seasons. Elsewhere, some communities settled in one place before domesticated crops became central. Cultivation, village life, and domestication could arrive in different orders.\n\nFarming also brought costs, not an automatic upgrade. A dependable crop could feed more people or store well. It could also demand long hours in certain seasons, narrow diets, spread crop disease, or make a failed harvest more dangerous. Warmer conditions after the last Ice Age formed part of the background, but they cannot explain why different communities chose different plants at different times.\n\nAt Kuk, as everywhere else in this lesson, the gardeners\' names are gone. Women\'s and children\'s work was probably important, but seeds and ditches do not identify individual workers. What survives is the work itself: ditches dug with wooden tools, found again thousands of years later by the drains of a tea research station.',
+          body: 'Did the gardeners have to live beside their crops all year? In Mexico, the people who left maize at Xihuatoxtla seem to have moved with the seasons. Elsewhere, people settled in one place before domesticated crops became a major source of food.\n\nA dependable crop could feed more people. Depending on just a few plants could also narrow the foods people ate and make a failed harvest more dangerous. Warmer conditions after the last Ice Age help explain the timing of some changes. They don’t explain why people chose such different crops.\n\nAt Kuk we don’t know the gardeners’ names or how families divided the work. We do know they dug ditches with wooden tools. Thousands of years later, people digging another drain cut right across their work.',
           claimIds: [
             'claim.farming.multi.not-always-villages',
             'claim.farming.multi.independent-centers',
@@ -617,13 +617,13 @@ export const manyBeginningsOfFarmingLesson: Lesson = {
         {
           id: 'module.farming.multi.not-automatic-progress',
           type: 'knowledge',
-          eyebrow: 'What farming did - and did not - do',
-          title: 'New possibilities, no automatic future',
-          body: 'Food production changed what communities could do. It did not push every society along one staircase toward the present.',
+          eyebrow: 'Living with a crop',
+          title: 'Could you take the harvest with you?',
+          body: 'Growing food changed how people spent their time and gave some communities new reasons to stay in one place.',
           items: [
-            { label: 'It could support storage', detail: 'Some crops could be dried and kept, helping communities bridge seasons and plan ahead.' },
-            { label: 'It could increase commitments', detail: 'Fields, waterworks, harvests, and stored food tied people to schedules, places, and shared decisions.' },
-            { label: 'It did not guarantee cities', detail: 'Cities, states, kings, and writing appeared only in some places, much later, through additional changes and choices.' },
+            { label: 'Food for later', detail: 'Some crops could be dried and stored to last through another season.' },
+            { label: 'Work to return to', detail: 'Fields needed tending and ditches needed care. People had to decide who would do the work and when.' },
+            { label: 'Different futures', detail: 'Only some farming communities eventually grew into cities. In a crowded settlement, where would you keep the food you had saved?' },
           ],
           claimIds: ['claim.farming.multi.no-automatic-cities', 'claim.farming.multi.not-always-villages'],
           sourceIds: ['source.farming.larson-2014-pnas', 'source.farming.fuller-2014-convergent', 'source.farming.ranere-2009-balsas'],

@@ -628,7 +628,7 @@ export const homoSapiensOriginsLesson: Lesson = {
   },
   orientationPlacement: 'after-first-evidence',
   significance: 'A skull turned up in a Moroccan mine. The first estimate put it at 40,000 years old. Then a few pieces of burnt stone changed everything.',
-  learningOutcome: 'You explored how fossils, tools, and DNA inform accounts of our origins, and why surviving evidence leaves important questions open.',
+  learningOutcome: 'You used burnt flint to date a discovery, compared skulls and asked how people living far apart in Africa could be related.',
   orientationMapModuleId: 'module.humans.africa-evidence-map',
   heroMediaId: 'media.humans.jebel-irhoud-landscape-reconstruction',
   heroLabel: 'Reconstruction',
@@ -651,7 +651,7 @@ export const homoSapiensOriginsLesson: Lesson = {
         {
           id: 'module.humans.skull-in-the-wrong-place',
           type: 'prose',
-          body: 'The miners were after a mineral called barite. In 1961, digging into a hill at Jebel Irhoud in western Morocco, they broke into an ancient cave. Out came a human skull, then more bones. The experts who studied them decided these people were African Neanderthals, about 40,000 years old. Later work pushed the date back to roughly 160,000 years, and still the fossils fit nowhere comfortably.\n\nDecades later, a team from Morocco and Germany returned to dig a part of the site the miners had left undisturbed. Alongside new fossils they found flint tools that had been burned in a fire. Heat wipes a faint signal in flint back to zero, and the signal then builds up again, slowly, for as long as the stone lies buried. The signal told them when the flint was last heated, about 315,000 years ago. That gave them a date for the fossils buried alongside it.\n\nThat number is hard to hold in your head. People have been writing for roughly five thousand years. Jebel Irhoud is more than sixty times further back than that.\n\nBut how could anyone tell whose bones these were? The team saw something in the shape of the skull that led them to classify these people as Homo sapiens, our own species. That would make these the oldest known fossils of our species. They lay in the far northwest of Africa, more than five thousand kilometres from the eastern valleys where almost everyone had expected the oldest finds to turn up. If miners had stopped digging a little sooner, would our species have a different birthplace? Or would we just have a different oldest find?',
+          body: 'In 1961, miners digging into a Moroccan hillside broke into a cave at Jebel Irhoud. Out came a human skull. Experts thought it belonged to an African Neanderthal who lived about 40,000 years ago. A later estimate put it at 160,000.\n\nThen a team from Morocco and Germany dug where the miners had stopped. Beside more fossils lay flint tools that had been through a fire.\n\nHeating flint resets a faint signal inside the stone. As the flint lies buried, the signal slowly builds up again. Measuring it told the team when the fire had burned. About 315,000 years ago. That gave them an age for the fossils alongside the tools.\n\nThe team had another surprise. From the shape of the bones, they thought these people belonged to our own species, Homo sapiens. That would put the oldest known members of our species more than 5,000 kilometres from the valleys in eastern Africa where researchers had expected to find them.\n\nSuppose the miners had stopped just short of the cave. Where would we think our species began?',
           claimIds: [
             'claim.humans.irhoud-first-reading',
             'claim.humans.irhoud-age',
@@ -709,8 +709,8 @@ export const homoSapiensOriginsLesson: Lesson = {
           id: 'module.humans.what-counts-as-us',
           type: 'knowledge',
           eyebrow: 'Key ideas',
-          title: 'Species name, sparse fossils, and other humans',
-          body: 'Homo sapiens is the name researchers give our species. Deciding which fossils belong under that name is part of the work, not something settled before the digging starts.',
+          title: 'Who belongs to our species?',
+          body: 'If people living at the same time had different mixes of features, where would you draw the line between species?',
           items: [
             {
               label: 'Everyone alive is one species',
@@ -718,15 +718,15 @@ export const homoSapiensOriginsLesson: Lesson = {
             },
             {
               label: 'Fossils are rare survivors',
-              detail: 'Bone lasts only in the right conditions, and then someone has to find it. Researchers work from a scatter of survivors, not a record of everyone who lived.',
+              detail: 'First a bone has to survive. Then someone has to find it. Many people left no bones that anyone will ever find.',
             },
             {
               label: 'We were not the only humans',
-              detail: 'Other kinds of humans lived in Africa at the same time, including Homo naledi in South Africa. At Kabwe in Zambia, once called Broken Hill, miners dug up another kind of human skull in 1921, about 299,000 years old. Its cave has since been quarried away completely.',
+              detail: 'About 299,000 years ago, a different kind of human lived at Kabwe in Zambia. Miners found the skull. The entire cave has since been quarried away. Another group, Homo naledi, lived in South Africa.',
             },
             {
-              label: 'This is not a ladder',
-              detail: 'Early Homo sapiens fossils do not line up neatly from “old” to “modern.” Features turn up in different mixes at different times and places.',
+              label: 'Features changed at different times',
+              detail: 'Two early Homo sapiens skulls can each look more like ours in a different way.',
             },
           ],
           claimIds: [
@@ -778,7 +778,7 @@ export const homoSapiensOriginsLesson: Lesson = {
         {
           id: 'module.humans.no-centre',
           type: 'prose',
-          body: 'Trace the distance from Jebel Irhoud in Morocco to Florisbad in South Africa. The sites are more than seven thousand kilometres apart. Now look east to Ethiopia. Why can’t we put all three in order by age? Look for the words “at least.” One of the dates is a minimum.\n\nThe fossil with a minimum age is Omo I, found in southern Ethiopia in 1967 by a team led by Richard Leakey. It was first thought to be about 130,000 years old; in 2008 its layers were redated to about 195,000. Then researchers turned to the ash lying on top of it, more than two metres of fine volcanic dust. The grains were too fine to date directly, so the team matched the chemistry of its tiny glass shards to a major eruption of Shala volcano, 350 kilometres away, and dated the rock left near the volcano instead: about 233,000 years ago, give or take 22,000. Ash that settled on top must be younger than whatever lies beneath, so the fossil is at least that old. How much older, this evidence cannot say. A minimum age is still real information, a floor rather than a full measurement.\n\nTaken together, the finds do not point to one special place. Spread out, though, is not the same as cut off.',
+          body: 'From Jebel Irhoud to Florisbad in South Africa is more than 7,000 kilometres. Now look east to Omo Kibish in Ethiopia. Which came first, the fossil there or the one at Florisbad?\n\nThe words “at least” make all the difference. More than two metres of volcanic ash lay above the Ethiopian fossil, called Omo I. The ash was too fine to date directly. But tiny bits of glass in it matched an eruption of Shala volcano, 350 kilometres away.\n\nNear the volcano, researchers could date the rock from that eruption. It was about 233,000 years old, give or take 22,000 years. Omo I was already in the ground when the ash fell. How long had it been there? Long enough to be older than the Florisbad fossil? We can’t tell from the ash.\n\nWe can place people thousands of kilometres apart. Did they ever come into contact?',
           claimIds: [
             'claim.humans.sites-spread',
             'claim.humans.omo-age-history',
@@ -798,7 +798,7 @@ export const homoSapiensOriginsLesson: Lesson = {
     },
     {
       id: 'section.humans.connected-not-sealed-off',
-      heading: 'Connected, not sealed off',
+      heading: 'How far did the stone travel?',
       purpose: 'Explain the connections and conditions that make a continent-wide origin possible',
       modules: [
         {
@@ -806,7 +806,7 @@ export const homoSapiensOriginsLesson: Lesson = {
           type: 'evidence',
           title: 'Middle Stone Age tools from Jebel Irhoud',
           artifactLabel: 'Middle Stone Age tools · Jebel Irhoud',
-          body: 'These tools came from the same layers as the Moroccan fossils, and burned pieces like these are what dated the site. Most are pointed and worked along both edges. Others were struck from stone cores that had been shaped first, so the maker could plan the flake before knocking it off, thinking several steps ahead in a material that punishes mistakes.\n\nToolkits built on the same ideas show up in far-apart parts of Africa around 300,000 years ago. “Around” covers tens of thousands of years, and whole regions, especially West and Central Africa, have barely been studied. Even so, the change was not confined to one valley.',
+          body: 'Some of the flint from Jebel Irhoud helped date the fossils. These pieces tell us something else. To knock off a flake of a particular shape, a toolmaker first shaped the larger stone it would come from. The work began before the flake existed.\n\nToolmakers in distant parts of Africa used similar techniques around 300,000 years ago. That leaves tens of thousands of years of uncertainty, and we know very little about tools from much of West and Central Africa.',
           mediaId: 'media.humans.jebel-irhoud-tools',
           claimIds: ['claim.humans.msa-broadly-contemporary', 'claim.humans.record-sparse'],
           sourceIds: [
@@ -820,7 +820,7 @@ export const homoSapiensOriginsLesson: Lesson = {
           type: 'knowledge',
           eyebrow: 'Olorgesailie, southern Kenya',
           title: 'Long-distance stone and pigment',
-          body: 'For hundreds of thousands of years, people in one Kenyan basin made big, all-purpose stone handaxes. Then, in layers dated to about 320,000–305,000 years ago, the handaxes are gone. In their place are smaller, more carefully shaped tools, and signs of how far one community’s world now reached. The dig is a joint project of the Smithsonian and the National Museums of Kenya.',
+          body: 'At Olorgesailie in Kenya, people made large stone handaxes for hundreds of thousands of years. In layers dating to about 320,000–305,000 years ago, archaeologists found smaller tools. Where did the stone come from?',
           items: [
             {
               label: 'Obsidian from far off',
@@ -828,15 +828,15 @@ export const homoSapiensOriginsLesson: Lesson = {
             },
             {
               label: 'Colour, deliberately made',
-              detail: 'Black and red rocks, manganese and iron-rich ochre, were carried in and processed into colouring material.',
+              detail: 'People carried in black and red rocks and worked them into pigments.',
             },
             {
-              label: 'What the distance implies',
-              detail: 'Stone moving that far suggests trade between groups, or one group ranging much farther than before. The rock cannot tell which. Either way, their world had grown.',
+              label: 'How did the glass get there?',
+              detail: 'One group might have travelled much farther than before. Or the stone might have changed hands along the way. The glass could have made the same trip either way.',
             },
             {
               label: 'Climate kept redrawing the map',
-              detail: 'African deserts, grasslands and forests grew and shrank again and again, which could split groups apart for long stretches and later bring them back into contact. Researchers propose this as one cause of the pattern; the dates are still too rough to prove it.',
+              detail: 'As deserts, grasslands and forests shrank and grew, groups might have lost touch and then met again. The dates are still too rough to tell when that happened.',
             },
           ],
           claimIds: [
@@ -862,7 +862,7 @@ export const homoSapiensOriginsLesson: Lesson = {
         {
           id: 'module.humans.what-dna-adds',
           type: 'prose',
-          body: 'In 2023, a team of geneticists sequenced the genomes of 44 Nama people from southern Africa and set them beside genomes from groups across the continent. Then they tested which ancient family history best explains the patterns people carry today. They had to work from the living, because no DNA has ever been recovered from an African human fossil this old: heat and damp break it down long before 300,000 years pass.\n\nThe best fit was not one ancestral group splitting cleanly into branches. It was two or more groups, only slightly different from one another, exchanging people and genes back and forth for hundreds of thousands of years.\n\nThat is what a model fits, not something anyone watched happen, and the same researchers show how much the choice of model shapes the answer. The skull gives us one place to put a pin. Fossils, tools and DNA together give us a much bigger picture of groups spread across Africa who sometimes met and had children together.',
+          body: 'Heat and damp destroy DNA. So far, nobody has recovered it from African human fossils this old. But living people still carry DNA passed down from their ancestors.\n\nIn 2023, researchers compared the DNA of 44 Nama people in southern Africa with DNA from other groups across Africa. They tested different family histories. If groups split apart and stayed apart, what would we expect to see in people’s DNA today? What if their descendants kept meeting?\n\nOf the histories they tested, the closest match involved two or more groups that sometimes lived apart and sometimes had children together, over hundreds of thousands of years. Other researchers can test different histories against the same DNA.',
           claimIds: [
             'claim.humans.adna-limits',
             'claim.humans.dna-weak-structure',
@@ -878,8 +878,8 @@ export const homoSapiensOriginsLesson: Lesson = {
           id: 'module.humans.open-questions',
           type: 'knowledge',
           eyebrow: 'Limits',
-          title: 'Boundaries, blank spaces, and open models',
-          body: 'That our species came from Africa is not in doubt. Nearly every detail inside that answer is still argued over, and the arguments are of different kinds.',
+          title: 'Where would you dig next?',
+          body: 'Our species began in Africa. Pinning down a single birthplace is much harder.',
           items: [
             {
               label: 'Where the line goes',
@@ -925,7 +925,7 @@ export const homoSapiensOriginsLesson: Lesson = {
         {
           id: 'module.humans.check-brief',
           type: 'prose',
-          body: 'Use both the fossil map and the DNA evidence for your first answer. Then plan a dig of your own. Several places could work. Pick one and say what you hope to uncover there.',
+          body: 'For the first question, use the DNA study as well as the fossils. For the second, imagine you want to test when the braincase became rounder. You can propose a dig anywhere in Africa, including places with no marker on the map.',
           claimIds: [],
           sourceIds: [],
         },

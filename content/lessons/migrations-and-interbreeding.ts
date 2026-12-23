@@ -407,7 +407,7 @@ export const migrationsAncientDnaPrompts: UnderstandingPrompt[] = [
     options: [
       { id: 'option.humans.recent-neanderthal-ancestor', label: 'One of Oase 1’s recent ancestors was Neanderthal.', feedback: 'Yes. A long stretch has had few generations to be cut apart, so it points to a Neanderthal ancestor not long before Oase 1.' },
       { id: 'option.humans.oase-was-neanderthal', label: 'Oase 1 was a Neanderthal rather than Homo sapiens.', feedback: 'Look at the 6 to 9 percent figure. Is that all of Oase 1’s DNA or just part of it?' },
-      { id: 'option.humans.dna-reveals-language', label: 'The DNA tells us which language Oase 1 spoke.', feedback: 'Go back to the paragraph beginning “There the DNA stops.” Would the length of a piece of DNA tell you which words people spoke?' },
+      { id: 'option.humans.dna-reveals-language', label: 'The DNA tells us which language Oase 1 spoke.', feedback: 'Look at the two rows of inherited DNA. What changes from one row to the next? Could you use that difference to identify a language?' },
       { id: 'option.humans.all-encounters-same', label: 'Every Homo sapiens group had the same encounter at the same time.', feedback: 'Count the people represented by the jaw in the cave. How many family trees are you looking at?' },
     ],
   },
@@ -458,7 +458,7 @@ export const migrationsAncientDnaLesson: Lesson = {
           id: 'module.humans.genome-sites', type: 'historical-map',
           mediaId: 'media.humans.migrations-hero-map', title: 'Six places where ancient DNA survived',
           eyebrow: 'Evidence sites', periodLabel: 'About 50,000 to 37,000 years ago', focusPlace: 'Eurasia',
-          body: 'Find Oase. Now look east to Tianyuan. Each dot marks a place where someone’s DNA survived long enough to study.',
+          body: 'What do these six places have in common? At each one, human DNA survived for tens of thousands of years.',
           modernContext: 'From Europe across Siberia to northern China',
           accessibleSummary: 'Four sites lie in Europe, one in Siberia and one in northern China.',
           compactLabel: 'Ancient DNA sites', coordinateNote: 'Each point marks a find site.',
@@ -469,9 +469,11 @@ export const migrationsAncientDnaLesson: Lesson = {
         {
           id: 'module.humans.movement-opening',
           type: 'prose',
-          body: `In February 2002, cave explorers near Anina in southwestern Romania climbed a 30-meter shaft and dug a passage just wide enough to crawl through. Beyond it lay galleries littered with the bones of bears, goats and wolves and, on the floor among them, a complete human lower jaw. The place became known as Peștera cu Oase: the Cave with Bones.
+          body: `In February 2002, cave explorers in Romania climbed a 30-meter shaft and dug a passage barely wide enough to crawl through. Beyond it lay the bones of bears, goats and wolves. Among them, on the cave floor, was a complete human lower jaw.
 
-Like Jebel Irhoud in the last lesson, it was found by people looking for something else. The jaw, Oase 1, belonged to a Homo sapiens who lived about 40,000 years ago. Imagine trying to fill in this person’s family tree with just that jaw. You might start by asking how our species reached Europe from Africa. You’d also need to ask who was already there.`,
+Like the miners at Jebel Irhoud, the explorers had stumbled on a member of our species. This person lived about 40,000 years ago. Researchers named them Oase 1 after the cave, Peștera cu Oase, the Cave with Bones.
+
+How much of someone’s family tree could you recover from a jaw? Start with the people who left Africa. Who else was living in Europe when they arrived?`,
           claimIds: ['claim.humans.oase-cave-find', 'claim.humans.oase-neanderthal-share', 'claim.humans.dispersals-repeated', 'claim.humans.major-expansion-fifty-ka'],
           sourceIds: ['source.humans.trinkaus-zilhao-2007-oase-discovery', 'source.humans.fu-2015-oase', 'source.humans.hallett-2025-niche', 'source.humans.sumer-2024-admixture'],
         },
@@ -479,12 +481,12 @@ Like Jebel Irhoud in the last lesson, it was found by people looking for somethi
           id: 'module.humans.branches-not-ladder',
           type: 'knowledge',
           eyebrow: 'A branching story',
-          title: 'Several movements, many outcomes',
-          body: `The evidence looks less like a march toward the present than a family tree whose branches split, cross and sometimes end.`,
+          title: 'Which journeys left descendants?',
+          body: `Different groups of Homo sapiens left Africa at different times. Some of their family lines are much easier to trace than others.`,
           items: [
-            { label: 'Earlier movements', detail: 'Some groups moved beyond Africa earlier but left little known ancestry in later people.' },
-            { label: 'A major expansion', detail: 'Most ancestry of people outside Africa today traces to an expansion that began about 50,000 years ago.' },
-            { label: 'No finish line', detail: 'A branch that left few descendants was not a failure. Its people were as human as anyone alive today.' },
+            { label: 'Earlier movements', detail: 'Some early travellers left little ancestry that researchers can detect in people living today.' },
+            { label: 'A major expansion', detail: 'Most ancestry of people outside Africa today traces to an expansion that began about 50,000 years ago. That estimate tells us little about the earliest trips.' },
+            { label: 'Who gets counted?', detail: 'A family could have lived in a place for generations and still be almost invisible in the DNA of people alive today.' },
           ],
           claimIds: ['claim.humans.dispersals-repeated', 'claim.humans.major-expansion-fifty-ka'],
           sourceIds: ['source.humans.hallett-2025-niche', 'source.humans.sumer-2024-admixture'],
@@ -499,9 +501,9 @@ Like Jebel Irhoud in the last lesson, it was found by people looking for somethi
         {
           id: 'module.humans.other-populations',
           type: 'prose',
-          body: `When Oase 1’s ancestors reached Europe, Neanderthals already lived across much of western Eurasia. Farther east lived people researchers call Denisovans. Both were related human populations, not lower steps on a ladder.
+          body: `When Oase 1’s ancestors reached Europe, Neanderthals already lived across much of Europe and western Asia. Farther east lived people researchers call Denisovans. Both were relatives of ours.
 
-What survives is bone, and inside a few lucky bones, DNA. The Oase galleries had been sealed off for at least 17,000 years, and sheltered caves and cold ground keep DNA far better than hot, wet places. So the six sites on the map above mark where remains happened to survive and be studied, not a route or everywhere people lived.`,
+The cave at Oase had been sealed for at least 17,000 years. Sheltered caves and cold ground protect DNA better than hot, wet places do. Think of the six dots on the map. Where there are gaps, did nobody live there, or did the DNA disappear?`,
           claimIds: ['claim.humans.other-populations-eurasia', 'claim.humans.oase-cave-find', 'claim.humans.adna-preservation-biased', 'claim.humans.map-is-sample'],
           sourceIds: ['source.humans.green-2010-neanderthal', 'source.humans.reich-2010-denisova', 'source.humans.trinkaus-zilhao-2007-oase-discovery', 'source.humans.orlando-2021-adna', 'source.humans.sumer-2024-admixture'],
         },
@@ -509,17 +511,19 @@ What survives is bone, and inside a few lucky bones, DNA. The Oase galleries had
     },
     {
       id: 'section.humans.dna-keeps-traces',
-      heading: 'A Neanderthal ancestor in one person’s DNA',
+      heading: 'One family in Romania',
       purpose: 'Use segment length to make one ancient encounter concrete',
       modules: [
         {
           id: 'module.humans.inherited-segments',
           type: 'evidence',
-          title: 'Long pieces point to a recent ancestor',
+          title: 'How many generations back?',
           artifactLabel: 'Explanatory diagram · inherited DNA',
-          body: `Each time DNA passes from parent to child, it is reshuffled, so a stretch inherited from one ancestor tends to be cut shorter. The top row shows one long inherited segment; the lower row, that material after many generations.
+          body: `In 2015, researchers reported that about 6 to 9 percent of Oase 1’s DNA came from Neanderthals. Three stretches of it were unusually long. Why should the length matter?
 
-Read in 2015, Oase 1’s genome was about 6 to 9 percent Neanderthal, more than any modern human sequenced up to then. Three Neanderthal stretches were exceptionally long, so they had not been cut many times. The best explanation is a Neanderthal ancestor only four to six generations back: a great-great-grandparent, or a generation or two further.`,
+Each time a parent passes DNA to a child, the DNA gets reshuffled. Follow one long stretch from the top row of the diagram to the bottom. After many generations, an ancestor’s DNA tends to survive in shorter pieces.
+
+Those three long stretches had probably passed through very few generations. The team put a Neanderthal just four to six generations back in Oase 1’s family. That could be a great-great-grandparent.`,
           mediaId: 'media.humans.inherited-segments-diagram',
           claimIds: ['claim.humans.long-segments-recent', 'claim.humans.oase-neanderthal-share', 'claim.humans.oase-recent-ancestor'],
           sourceIds: ['source.humans.fu-2015-oase', 'source.humans.sumer-2024-admixture'],
@@ -527,9 +531,9 @@ Read in 2015, Oase 1’s genome was about 6 to 9 percent Neanderthal, more than 
         {
           id: 'module.humans.oase-lineage',
           type: 'prose',
-          body: `There the DNA stops. It cannot say how the two groups met, what language anyone spoke, or what they called each other. Oase 1’s population also left little ancestry in later Europeans. Yet without one jaw on a cave floor, this meeting would be almost invisible.
+          body: `We can get that close to a particular relative and still know nothing about the language this family spoke or how the two groups met.
 
-But one person cannot stand for every group. Other genomes tell a wider story.`,
+Oase 1’s group left little trace in later Europeans. So why do so many people today carry Neanderthal DNA?`,
           claimIds: ['claim.humans.oase-recent-ancestor', 'claim.humans.adna-inference-limited', 'claim.humans.early-lineages-faded', 'claim.humans.additional-encounters'],
           sourceIds: ['source.humans.fu-2015-oase', 'source.humans.sumer-2024-admixture'],
         },
@@ -552,11 +556,11 @@ But one person cannot stand for every group. Other genomes tell a wider story.`,
           type: 'knowledge',
           eyebrow: 'What many genomes share',
           title: 'The meetings did not all happen at once',
-          body: `About 45,000 years ago, a person at Zlatý kůň in Czechia and two people at Ranis in Germany, 230 kilometers apart, were distant cousins in one small, isolated group. Their genomes help separate two kinds of meeting.`,
+          body: `About 45,000 years ago, a person in what is now Czechia and two people in what is now Germany belonged to the same small group. Their remains turned up 230 kilometers apart. DNA revealed that they were distant cousins.`,
           items: [
-            { label: 'A shared event', detail: 'Their Neanderthal DNA comes from one period of interbreeding, about 45,000–49,000 years ago, shared by all non-Africans sequenced so far.' },
-            { label: 'Other encounters', detail: 'They show nothing more recent. But Oase 1 and several people from Bacho Kiro Cave in Bulgaria had extra Neanderthal ancestors much closer to their own lifetimes.' },
-            { label: 'No pure groups', detail: 'People kept moving and mixing. Later movement back into Africa carried some Neanderthal-related ancestry there too.' },
+            { label: 'An older connection', detail: 'The cousins inherited Neanderthal DNA from a period when the groups had children together, about 45,000 to 49,000 years ago. Every population studied outside Africa so far shares traces of that period.' },
+            { label: 'More recent relatives', detail: 'The cousins show no sign of a closer Neanderthal relative. Oase 1 and several people at Bacho Kiro Cave in Bulgaria each had one.' },
+            { label: 'Back into Africa', detail: 'People who later moved back into Africa carried some Neanderthal ancestry with them.' },
           ],
           claimIds: ['claim.humans.ranis-zlaty-kun-relatives', 'claim.humans.shared-neanderthal-encounter', 'claim.humans.additional-encounters', 'claim.humans.ancestry-not-purity'],
           sourceIds: ['source.humans.sumer-2024-admixture', 'source.humans.fu-2015-oase', 'source.humans.chen-2020-backmigration'],
@@ -564,7 +568,7 @@ But one person cannot stand for every group. Other genomes tell a wider story.`,
         {
           id: 'module.humans.ancestry-is-not-identity',
           type: 'prose',
-          body: `That shared encounter is the main reason many people outside Africa today carry a small share of Neanderthal DNA. The share is not a purity score, and it does not make anyone “part Neanderthal” in culture or identity. It describes stretches of a genome, compared with a few ancient reference genomes: evidence about who had children with whom, not a ranking of people.`,
+          body: `Most of the Neanderthal DNA people carry outside Africa today comes from that older period of contact. A percentage tells you how much of someone’s DNA matches particular ancient samples. It tells you nothing about the language, culture or identity of the person who carries it.`,
           claimIds: ['claim.humans.shared-neanderthal-encounter', 'claim.humans.ancestry-not-purity', 'claim.humans.adna-inference-limited'],
           sourceIds: ['source.humans.sumer-2024-admixture', 'source.humans.green-2010-neanderthal', 'source.humans.chen-2020-backmigration', 'source.humans.alpaslan-roodenberg-2021-ethics'],
         },
@@ -578,9 +582,13 @@ But one person cannot stand for every group. Other genomes tell a wider story.`,
         {
           id: 'module.humans.denisovan-discovery',
           type: 'prose',
-          body: `In 2008, excavators in Denisova Cave in Siberia found a small piece of bone from the tip of a child’s finger. Its DNA matched neither Homo sapiens nor Neanderthals. It came from another related population, now called Denisovans after the cave. Nobody knows what they called themselves.
+          body: `In 2008, excavators in Denisova Cave in Siberia found a fragment of a child’s fingertip bone. The DNA belonged to a group researchers had never identified before. They named these relatives of ours Denisovans, after the cave.
 
-For years, Denisovans were a genome with almost no body. As the story was later told, a worker building a bridge near Harbin, in northeast China, found a skull in the river mud in 1933 and hid it in an abandoned well. Before he died, he told his grandchildren, who retrieved it in 2018. In 2025, proteins and DNA from the hardened plaque on its teeth linked the skull, more than 146,000 years old, to a Denisovan population. It is the first nearly complete skull known to be Denisovan, but one skull cannot show what all Denisovans looked like.`,
+For years, researchers knew more about Denisovan DNA than about Denisovan faces. Then a skull surfaced in northeast China.
+
+According to the story told later, a bridge worker found the skull in river mud near Harbin in 1933 and hid it in an abandoned well. Near the end of his life he told his grandchildren. They retrieved the skull in 2018.
+
+A clue was still stuck to the teeth. In 2025, DNA from hardened dental plaque, together with ancient proteins, linked the skull to a Denisovan population. More than 146,000 years old, it was the first nearly complete Denisovan skull researchers had identified.`,
           claimIds: ['claim.humans.denisova-fingertip', 'claim.humans.denisovans-known-genetically', 'claim.humans.harbin-find-story', 'claim.humans.harbin-denisovan-link', 'claim.humans.adna-inference-limited'],
           sourceIds: [
             'source.humans.reich-2010-denisova',
@@ -615,11 +623,11 @@ For years, Denisovans were a genome with almost no body. As the story was later 
         {
           id: 'module.humans.dna-limits',
           type: 'prose',
-          body: `Ancient DNA can find relatives, reveal populations nobody knew existed and estimate when meetings happened. But most ancient people left no readable DNA at all. Heat, water, time and microbes destroy it. Sampling can also damage human remains, so researchers must work carefully, follow local laws, and involve the communities connected to those remains.
+          body: `A jaw gave us a relative. A fingertip bone revealed an entire population. But heat, water, time and microbes have destroyed the DNA of most ancient people. Even taking a sample can damage a bone. Researchers must follow local laws and work with the communities connected to those remains.
 
-DNA cannot give back a name, a language or an identity, or map every journey. It is one strong line of evidence beside fossils and archaeology, not the whole story. Oase 1’s genome shows a Neanderthal a few branches up one family tree. It cannot say how that family began.
+Imagine you could ask Oase 1 one question about their family. Is there anything they might have left behind, besides DNA, that could help answer it?
 
-Far to the east, people faced a different problem. Even at the lowest sea levels, the last stretch of a journey to Sahul had to be made across water. How could we tell whether they meant to make that crossing?`,
+Now travel further back in time and far to the east. Even when the sea was at its lowest, people had to cross open water to reach a land called Sahul. Did they mean to make that crossing?`,
           claimIds: ['claim.humans.oase-recent-ancestor', 'claim.humans.denisovans-known-genetically', 'claim.humans.adna-preservation-biased', 'claim.humans.adna-inference-limited', 'claim.humans.adna-ethical'],
           sourceIds: ['source.humans.fu-2015-oase', 'source.humans.reich-2010-denisova', 'source.humans.orlando-2021-adna', 'source.humans.alpaslan-roodenberg-2021-ethics'],
         },
@@ -628,7 +636,7 @@ Far to the east, people faced a different problem. Even at the lowest sea levels
           type: 'evidence',
           title: 'Protecting a fragile signal',
           artifactLabel: 'Research process · ancient-DNA clean room',
-          body: `The DNA of the people handling an ancient bone can swamp the tiny amount that survives inside it. Clean suits, gloves, filtered workspaces, sterilized tools and careful pipetting help keep modern DNA out. The illustration follows a real clean-room photograph; it does not show which sample is being handled.`,
+          body: `A researcher handling a bone can leave behind more DNA than the bone still contains from its original owner. Clean suits, gloves, sterilized tools and filtered air help keep the two apart. This illustration follows a photograph of a real laboratory.`,
           mediaId: 'media.humans.adna-clean-room',
           claimIds: ['claim.humans.adna-preservation-biased', 'claim.humans.adna-inference-limited'],
           sourceIds: ['source.humans.eurekalert-adna-clean-room', 'source.humans.orlando-2021-adna'],
