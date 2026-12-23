@@ -23,6 +23,8 @@ For generated historical maps, follow `docs/content/historical-map-production.md
 
 ## Product invariants
 
+For entry, reopening, checks, awards and normal-profile testing, see [current learner behavior](docs/product/learning-experience.md). Use the creation runbook for lesson work.
+
 - Complexity belongs in the knowledge model, not learner controls.
 - Every journey uses the same Learn shell: journey rail/drawer plus scrolling lesson.
 - World History is the default chronological spine; Story Arcs, Idea Trails, and Investigations are authored optional paths.
