@@ -1,0 +1,92 @@
+.inspection-image__canvas {
+  position: relative;
+  overflow: hidden;
+}
+
+.inspection-image .inspection-image__canvas img {
+  display: block;
+  position: static;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.inspection-image__ring {
+  display: none;
+  position: absolute;
+  border: 2px solid #ffdb86;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px #53360f;
+  pointer-events: none;
+}
+
+.inspection-image__canvas img[data-loaded] + .inspection-image__ring {
+  display: block;
+}
+
+.inspection-image__bar {
+  padding: 12px;
+  border-bottom: 1px solid var(--line, #d9cdb9);
+  background: var(--surface, Canvas);
+  color: var(--ink, CanvasText);
+}
+
+.inspection-image__actions,
+.inspection-image__details {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.inspection-image__actions {
+  justify-content: space-between;
+}
+
+.inspection-image__details button,
+.inspection-image .inspection-image__actions > .evidence-enlarge {
+  position: static;
+  min-height: 44px;
+  width: auto;
+  height: auto;
+  padding: 7px 10px;
+  border: 1px solid var(--line, #907b60);
+  border-radius: 8px;
+  background: var(--surface, Canvas);
+  color: var(--ink, CanvasText);
+  font: inherit;
+  font-size: calc(.875rem * var(--reading-scale, 1));
+  line-height: 1.25;
+  cursor: pointer;
+}
+
+.inspection-image .inspection-image__actions > .evidence-enlarge {
+  display: inline-flex;
+  align-items: center;
+}
+
+.inspection-image .inspection-image__actions > .evidence-enlarge > span {
+  display: inline;
+}
+
+.inspection-image__details button[aria-pressed="true"] {
+  border-color: var(--focus, #ab7738);
+  background: var(--surface-2, ButtonFace);
+  box-shadow: inset 0 -2px var(--focus, #ab7738);
+}
+
+.inspection-image__details button:focus-visible,
+.inspection-image .inspection-image__actions > .evidence-enlarge:focus-visible {
+  outline: 2px solid var(--focus, Highlight);
+  outline-offset: 2px;
+}
+
+.inspection-image__description {
+  margin: 0;
+  font-size: calc(.9rem * var(--reading-scale, 1));
+  line-height: 1.55;
+}
+
+.inspection-image__description:not(:empty) {
+  margin-top: 10px;
+}

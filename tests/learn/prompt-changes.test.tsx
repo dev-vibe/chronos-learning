@@ -122,7 +122,7 @@ describe('progress gateways ignore attempts for prompts the lesson no longer has
     expect(loaded.attemptedPromptIds).toEqual([choice]);
     expect(loaded.responses).toEqual({ [choice]: 'option.uruk.tablets' });
     expect(await gateway.submit(lessonId)).toMatchObject({ status: 'completed', completedAt: '2026-09-01T00:00:00.000Z' });
-    expect(await gateway.loadJourneySummaries([lessonId])).toEqual({ [lessonId]: { lessonId, status: 'completed', completedAt: '2026-09-01T00:00:00.000Z' } });
+    expect(await gateway.loadJourneySummaries([lessonId])).toEqual({ [lessonId]: { lessonId, status: 'completed', started: true, completedAt: '2026-09-01T00:00:00.000Z' } });
     const saved = await gateway.saveAttempt(lessonId, replacement, 'Rations fed specialists, but the work was shared unequally.');
     expect(saved.attemptedPromptIds).toEqual([choice, replacement]);
     expect(JSON.parse(storage.get(`chronos.learn.preview.v1:${lessonId}`)!).responses[retired]).toBeUndefined();

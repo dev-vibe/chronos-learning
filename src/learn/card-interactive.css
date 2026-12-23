@@ -58,6 +58,9 @@
   .kc-sheen{display:none}
   .kc-spin{transform:none;transform-style:flat}
   .kc-back{position:static;transform:none}
+  /* The back now determines the scene height, just like the front. */
+  .kc-back>.knowledge-card,.kc-back .card-frame{height:auto}
+  .kc-back .card-frame{aspect-ratio:63/88}
   .kc-scene:not([data-flipped]) .kc-back,.kc-scene[data-flipped] .kc-front{display:none}
 }
 
@@ -79,3 +82,45 @@ button.mini-card{width:100%;font:inherit;text-align:left;cursor:pointer;transiti
 button.mini-card:hover{transform:translateY(-2px);border-color:var(--gold,#d19a31)}
 button.mini-card:focus-visible{outline:3px solid var(--focus,#087aa8);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){button.mini-card{transition:none}button.mini-card:hover{transform:none}}
+
+.kc-viewer-backdrop {
+  overscroll-behavior: contain;
+}
+
+.kc-viewer-notes {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+  text-align: start;
+}
+
+.kc-viewer-notes h3 {
+  margin: 6px 0 0;
+  font-size: 1.23rem;
+}
+
+.kc-viewer-notes summary {
+  min-height: 44px;
+  padding-block: 12px;
+  color: var(--teal);
+  cursor: pointer;
+  font-size: .86rem;
+  font-weight: 600;
+}
+
+.kc-viewer-notes summary:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.kc-viewer-notes ul {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.kc-viewer-notes a {
+  line-height: 1.35;
+}

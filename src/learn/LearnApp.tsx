@@ -16,7 +16,9 @@ import { useChronosTheme } from '../theme/useChronosTheme';
 import { derivePromptRequirementState } from './prompt-requirements';
 import { JourneySwitcher } from '../app/JourneySwitcher';
 import { worldSpineRoadmap } from '../../content/world-spine/roadmap';
-import { resolveWorldSpineAccess } from '../domains/journeys/worldSpine';
+import { continuation, discoveryAccess, lessonPath } from '../domains/journeys/discoveryAccess';
+import { FirstTablets, tabletStudyIndex } from './FirstTablets';
+import { LessonPreview } from './LessonPreview';
 import { createJourneyDrawerState, JourneyDrawer, orderedJourneyEntries } from './JourneyDrawer';
 import { GlobalNavigation } from '../app/GlobalNavigation';
 import { PrototypeMediaIntentions } from './PrototypeMediaIntentions';
@@ -121,6 +123,7 @@ type LearnStatusShellProps = {
   title: string;
   body: string;
   actions?: React.ReactNode;
+  steps?: Lesson[];
   busy?: boolean;
   lesson?: Lesson;
   journey?: Journey;
@@ -136,6 +139,7 @@ function LearnStatusShell({
   title,
   body,
   actions,
+  steps,
   busy,
   lesson,
   journey,
@@ -178,7 +182,7 @@ function LearnStatusShell({
     />}
     {hasJourneyContext && <header className="mobile-progress">
       <span className="mobile-progress-spacer" aria-hidden="true" />
-      <div><strong>{lesson!.title}</strong><span>Locked lesson</span></div>
+      <div><strong>{lesson!.title}</strong><span>Lesson preview</span></div>
       <button className="icon-button" onClick={onTheme} aria-label={`Use ${theme === 'light' ? 'dark' : 'light'} theme`}>{theme === 'light' ? <Moon /> : <Sun />}</button>
     </header>}
     <main className={`lesson learn-status-lesson ${hasJourneyContext ? '' : 'without-journey'}`}>
@@ -187,10 +191,12 @@ function LearnStatusShell({
       </div>}
       <div className="learn-status-frame" aria-busy={busy || undefined}>
         <section className="learn-status-card">
+          {lesson && steps ? <LessonPreview lesson={lesson} steps={steps} /> : <>
           <span className="learn-status-icon" aria-hidden="true">{icon}</span>
           <p className="eyebrow">{eyebrow}</p>
           <h1>{title}</h1>
-          <p>{body}</p>
+          </>}
+          {body && <p>{body}</p>}
           {actions && <div className="learn-status-actions">{actions}</div>}
         </section>
       </div>
@@ -199,11 +205,12 @@ function LearnStatusShell({
 }
 
 export function LearnApp({ lessonId, gatewayFactory = createProgressGateway }: { lessonId: string; gatewayFactory?: () => Promise<LearnProgressGateway> }) {
+  const studyIndex = tabletStudyIndex(lessonId, window.location.search);
   const lesson = lessonById.get(lessonId);
   const journey = lesson ? findJourney(lesson.id) : undefined;
   const entries = journey ? orderedJourneyEntries(journey) : [];
   const currentIndex = entries.findIndex((item) => item.lesson.id === lessonId);
-  const next = entries.slice(currentIndex + 1).find((item) => isLessonOpenable(item.lesson));
+  const toward = new URLSearchParams(window.location.search).get("toward");
   const [currentProgress, setCurrentProgress] = useState<LearnState | null>(null);
   const [journeySummaries, setJourneySummaries] = useState<Record<string, JourneyProgressSummary>>({});
   const state = currentProgress?.lessonId === lessonId ? currentProgress : null;
@@ -214,7 +221,7 @@ export function LearnApp({ lessonId, gatewayFactory = createProgressGateway }: {
   const [loadAttempt, setLoadAttempt] = useState(0);
   const [celebrationGateway, setCelebrationGateway] = useState<LearnProgressGateway>();
   const [prototypeReview, setPrototypeReview] = useState<LessonPrototypeReview>();
-  const observed = useRef(new Set<string>());
+  const [sectionId, setSectionId] = useState<string>();
   const guessLocked = Boolean(lesson && state && guessGate(lesson, state.guesses, state.status === 'completed').locked);
   const gatewayRef = useRef<LearnProgressGateway>(new LocalPreviewGateway());
   const menuRef = useRef<HTMLElement>(null);
@@ -231,6 +238,7 @@ export function LearnApp({ lessonId, gatewayFactory = createProgressGateway }: {
   useEffect(() => {
     let active = true;
     setPrototypeReview(undefined);
+    setSectionId(undefined);
     if (!import.meta.env.DEV || !unlockPreviewLessonsEnabled()) return () => { active = false; };
     import('../../content/prototype-reviews').then(({ chronosPrototypeReviews }) => {
       if (active) setPrototypeReview(chronosPrototypeReviews.find((review) => review.lessonId === lessonId));
@@ -250,10 +258,11 @@ export function LearnApp({ lessonId, gatewayFactory = createProgressGateway }: {
     gatewayFactory().then(async (selected) => {
       gatewayRef.current = selected;
       const publishedIds = orderedJourneyEntries(journey).map((item) => item.lesson).filter((item) => isLessonOpenable(item)).map((item) => item.id);
-      const [detailed, summaries] = await Promise.all([
-        selected.load(lessonId),
-        selected.loadJourneySummaries(publishedIds),
-      ]);
+      // Loading a signed-in lesson creates progress. A preview must be read-only.
+      const summaries = await selected.loadJourneySummaries(publishedIds);
+      if (!active) return;
+      const locked = journey.kind === 'world-history' && !discoveryAccess(chronosContent, summaries, lessonId).accessible;
+      const detailed = locked || studyIndex >= 0 ? createJourneyDrawerState(lessonId) : await selected.load(lessonId);
       if (active) {
         setCurrentProgress(detailed);
         setJourneySummaries(summaries);
@@ -261,34 +270,46 @@ export function LearnApp({ lessonId, gatewayFactory = createProgressGateway }: {
       }
     }).catch(() => { if (active) setError('Progress could not be loaded. Check your connection and retry.'); });
     return () => { active = false; };
-  }, [lessonId, lesson, journey, loadAttempt, gatewayFactory]);
+  }, [lessonId, lesson, journey, loadAttempt, gatewayFactory, studyIndex]);
 
   useEffect(() => {
-    if (!state) return;
+    if (!state || studyIndex >= 0) return;
     let active = true;
-    const timers = new Set<number>();
+    const timers = new Map<string, number>();
+    const recorded = new Set(state.exploredSectionIds);
     const observer = new IntersectionObserver((items) => items.forEach((item) => {
-      if (item.isIntersecting) {
-        const id = (item.target as HTMLElement).dataset.sectionId!;
-        if (!observed.current.has(id)) {
-          observed.current.add(id);
-          const timer = window.setTimeout(() => gatewayRef.current.markSection(lessonId, id).then((nextState) => { if (active) setCurrentProgress(nextState); }).catch(() => { if (active) setError('Section progress could not be saved. Your lesson remains open.'); }), 900);
-          timers.add(timer);
-        }
+      const id = (item.target as HTMLElement).dataset.sectionId!;
+      if (!item.isIntersecting) {
+        window.clearTimeout(timers.get(id));
+        timers.delete(id);
+        return;
       }
+      setSectionId(id);
+      if (recorded.has(id) || timers.has(id)) return;
+      timers.set(id, window.setTimeout(async () => {
+        timers.delete(id);
+        recorded.add(id);
+        try {
+          const updated = await gatewayRef.current.markSection(lessonId, id);
+          // A late visibility response must never roll back newer answers or a submission.
+          if (active) setCurrentProgress(prev => prev?.lessonId === lessonId
+            ? { ...prev, exploredSectionIds: [...new Set([...prev.exploredSectionIds, ...updated.exploredSectionIds])] }
+            : prev);
+        } catch {
+          recorded.delete(id);
+          if (active) setError('Section progress could not be saved. Your lesson remains open.');
+        }
+      }, 900));
     }), { rootMargin: '-15% 0px -65% 0px', threshold: [0, .01] });
     document.querySelectorAll('[data-section-id]').forEach((node) => observer.observe(node));
-    return () => { active = false; observer.disconnect(); timers.forEach(window.clearTimeout); };
-  }, [lessonId, Boolean(state), guessLocked]);
+    return () => { active = false; observer.disconnect(); timers.forEach(timer => window.clearTimeout(timer)); };
+  }, [lessonId, Boolean(state), guessLocked, studyIndex]);
 
   const navigate = (id: string) => { const target = document.getElementById(id); if (!target) { focusGuessGate(); return; } target.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); target.focus({ preventScroll: true }); };
   const requirement = useMemo(() => derivePromptRequirementState(lesson?.promptIds ?? [], promptById, state?.responses ?? {}), [lesson, state?.responses]);
-  const worldSpineAccess = useMemo(() => journey?.kind === 'world-history'
-    ? resolveWorldSpineAccess(worldSpineRoadmap, chronosContent.lessons, journeySummaries, lessonId)
-    : { accessible: true }, [journey?.kind, journeySummaries, lessonId]);
-  const worldSpineBlocker = worldSpineAccess.blockerId
-    ? worldSpineRoadmap.flatMap((chapter) => chapter.nodes).find((node) => node.id === worldSpineAccess.blockerId)
-    : undefined;
+  const access = useMemo(() => journey?.kind === 'world-history'
+    ? discoveryAccess(chronosContent, journeySummaries, lessonId)
+    : { accessible: true, steps: [] }, [journey, journeySummaries, lessonId]);
   const worldSpineChapter = worldSpineRoadmap.find((chapter) => chapter.nodes.some((node) => node.id === lessonId));
   const breadcrumbChapter = journey?.kind === 'world-history' ? worldSpineChapter?.title : entries[currentIndex]?.chapter.title;
   if (!lesson) return <LearnStatusShell theme={theme} onTheme={toggleTheme} icon={<BookOpen />} eyebrow="Lesson not found" title="This archive entry isn’t available." body="Check the lesson address or return to the first published World History lesson." actions={<><a className="primary" href={`/learn/${firstPublishedLessonId}`}>Open World History</a><a className="secondary" href="/home">Return Home</a></>} />;
@@ -296,19 +317,30 @@ export function LearnApp({ lessonId, gatewayFactory = createProgressGateway }: {
   if (!state) return error
     ? <LearnStatusShell theme={theme} onTheme={toggleTheme} icon={<BookOpen />} eyebrow="Progress unavailable" title="We couldn’t open your progress." body={error} actions={<button className="primary" onClick={retryLoad}>Retry loading progress</button>} />
     : <LearnStatusShell theme={theme} onTheme={toggleTheme} icon={<Compass />} eyebrow="Opening lesson" title={`Opening ${lesson.title}…`} body="Gathering your journey and saved progress." busy />;
-  if (!worldSpineAccess.accessible) return <LearnStatusShell
-    theme={theme}
-    onTheme={toggleTheme}
-    icon={<Lock />}
-    eyebrow="World History"
-    title="This lesson is still locked."
-    body={worldSpineBlocker ? 'Complete ' + worldSpineBlocker.title + ' before continuing along the chronology.' : 'Complete the earlier available lessons before continuing.'}
-    lesson={lesson}
-    journey={journey}
-    state={state}
-    summaries={journeySummaries}
-    actions={<><a className="primary" href={'/learn/' + (worldSpineBlocker?.id ?? firstPublishedLessonId)}>Continue {worldSpineBlocker?.title ?? 'World History'}</a><a className="secondary" href="/home">Return Home</a></>}
-  />;
+  if (studyIndex >= 0) {
+    return <div className="learn-app" data-theme={theme}>
+      <GlobalNavigation theme={theme} onTheme={toggleTheme} onWorldHistory={openDrawer}
+        worldHistoryOpen={drawer} auditMode={unlockPreviewLessonsEnabled()} />
+      <JourneyDrawer open={drawer} onClose={() => setDrawer(false)} onNavigate={() => undefined} showCurrentSections={false}
+        lesson={lesson} journey={journey} summaries={journeySummaries} currentState={createJourneyDrawerState(lessonId, journeySummaries[lessonId])} returnFocus={menuRef} />
+      <header className="mobile-progress"><span className="mobile-progress-spacer" aria-hidden="true" /><div><strong>The first tablets</strong><span>Object {studyIndex + 1} of 2</span></div><button className="icon-button" onClick={toggleTheme} aria-label={'Use ' + (theme === 'light' ? 'dark' : 'light') + ' theme'}>{theme === 'light' ? <Moon /> : <Sun />}</button></header>
+      <main className="lesson">
+        <FirstTablets key={lesson.id} lesson={lesson} index={studyIndex} returnHref="/home" />
+      </main>
+    </div>;
+  }
+  if (!access.accessible) {
+    const first = access.steps[0];
+    return <LearnStatusShell theme={theme} onTheme={toggleTheme} icon={<Lock />}
+      eyebrow="World History" title={lesson.title}
+      body={first ? '' : 'The earlier lessons in this path are still being prepared.'}
+      lesson={lesson} journey={journey} state={state} steps={access.steps} summaries={journeySummaries}
+      actions={<>{first && <a className="primary" href={lessonPath(first.id, lesson.id)}>{journeySummaries[first.id]?.started ? 'Continue' : 'Start'} {first.title}</a>}
+        <a className="secondary" href="/library">Browse lessons</a></>}
+    />;
+  }
+  const next = continuation(journey, chronosContent, journeySummaries, lessonId, toward);
+  const currentSection = Math.max(0, lesson.sections.findIndex(section => section.id === sectionId));
 
   const attempt = async (id: string, response: string) => {
     const nextState = await gatewayRef.current.saveAttempt(lessonId, id, response);
@@ -351,7 +383,9 @@ export function LearnApp({ lessonId, gatewayFactory = createProgressGateway }: {
   // A guess before reading holds back the rest of the lesson until the learner saves one.
   const gate = guessGate(lesson, state.guesses, state.status === 'completed');
   const guessSectionIndex = gate.guess ? lesson.sections.findIndex((section) => section.modules.some((module) => module.id === gate.guess!.id)) : -1;
-  const afterOpening = lesson.orientationPlacement === 'after-opening';
+  const orientationIndex = lesson.orientationPlacement === 'after-opening' ? 0
+    : lesson.orientationPlacement === 'after-first-evidence' ? lesson.sections.findIndex(section => section.modules.some(item => item.type === 'evidence'))
+    : -1;
   const orientation = <>
     <LessonOrientation lesson={lesson} journey={journey} />
     <KeyTermsPanel lesson={lesson} />
@@ -365,17 +399,17 @@ export function LearnApp({ lessonId, gatewayFactory = createProgressGateway }: {
       worldHistoryOpen={drawer}
       auditMode={unlockPreviewLessonsEnabled()}
     />
-    <JourneyDrawer open={drawer} onClose={() => setDrawer(false)} onNavigate={navigate} lesson={lesson} journey={journey} summaries={journeySummaries} currentState={state} currentSectionId={state.resumeSectionId ?? lesson.sections[0].id} returnFocus={menuRef} />
-    <header className="mobile-progress"><span className="mobile-progress-spacer" aria-hidden="true" /><div><strong>{lesson.title}</strong><span>{state.exploredSectionIds.length} of {lesson.sections.length} sections explored</span></div><button className="icon-button" onClick={toggleTheme} aria-label={'Use ' + (theme === 'light' ? 'dark' : 'light') + ' theme'}>{theme === 'light' ? <Moon /> : <Sun />}</button></header>
+    <JourneyDrawer open={drawer} onClose={() => setDrawer(false)} onNavigate={navigate} lesson={lesson} journey={journey} summaries={journeySummaries} currentState={state} currentSectionId={lesson.sections[currentSection].id} returnFocus={menuRef} />
+    <header className="mobile-progress"><span className="mobile-progress-spacer" aria-hidden="true" /><div><strong>{lesson.title}</strong><span>{state.status === 'completed' ? 'Lesson finished' : 'Section ' + (currentSection + 1) + ' of ' + lesson.sections.length}</span></div><button className="icon-button" onClick={toggleTheme} aria-label={'Use ' + (theme === 'light' ? 'dark' : 'light') + ' theme'}>{theme === 'light' ? <Moon /> : <Sun />}</button></header>
     <main className="lesson"><div className="lesson-toolbar"><JourneySwitcher currentJourneyId={journey.id} currentLessonId={lesson.id} /><span className="lesson-breadcrumb">{breadcrumbChapter} <ChevronRight /> {lesson.title}</span>{state.review?.status === 'returned' && <a className="review-chip" href="#completion-title"><MessageSquareQuote aria-hidden="true" /> Sent back · see the note</a>}</div>
-      <GuessProvider value={{ ...gate, learnerId: state.learnerId, lessonId, onSave: saveGuess }}><LessonTermsProvider lesson={lesson}><article><header className="masthead"><div className="masthead-copy"><p className="eyebrow">{lesson.masthead} <span>·</span> {lesson.place}</p><h1>{lesson.title}</h1><p className="dek">{lesson.significance}</p></div>{hero && <figure className="hero"><div className={'hero-image hero-image-' + hero.depictionMode}><ResponsiveMedia className={`hero-media hero-${hero.depictionMode}`} media={hero} data-media-id={hero.id} alt={hero.alt} sizes="(max-width: 800px) 100vw, 60vw" loading="eager" decoding="async" /><span className="depiction-label">{lesson.heroLabel}</span></div><figcaption><span>{hero.depictionLabel}</span><span>{lesson.heroCaption}</span></figcaption></figure>}</header>
-        {!afterOpening && orientation}
+      <GuessProvider value={{ ...gate, sharedOnReview: Boolean(state.account), learnerId: state.learnerId, lessonId, onSave: saveGuess }}><LessonTermsProvider lesson={lesson}><article><header className="masthead"><div className="masthead-copy"><p className="eyebrow">{lesson.masthead} <span>·</span> {lesson.place}</p><h1>{lesson.title}</h1><p className="dek">{lesson.significance}</p></div>{hero && <figure className="hero"><div className={'hero-image hero-image-' + hero.depictionMode}><ResponsiveMedia className={`hero-media hero-${hero.depictionMode}`} media={hero} data-media-id={hero.id} alt={hero.alt} sizes="(max-width: 800px) 100vw, 60vw" loading="eager" decoding="async" /><span className="depiction-label">{lesson.heroLabel}</span></div><figcaption><span>{hero.depictionLabel}</span><span>{lesson.heroCaption}</span></figcaption></figure>}</header>
+        {orientationIndex < 0 && orientation}
         {visibleSections.map((section, index) => <React.Fragment key={section.id}>
           <Section section={section} state={state} onAttempt={attempt} openingMapId={openingMapId} />
           <PrototypeMediaIntentions lesson={lesson} review={prototypeReview} sectionId={section.id} />
-          {afterOpening && index === 0 && orientation}
+          {index === orientationIndex && orientation}
         </React.Fragment>)}
-        {!gate.locked && <LessonReviewPanel lesson={lesson} state={state} prompts={lessonPrompts} configuredCards={configuredCards} ownedCards={ownedCards} next={next?.lesson} ready={requirement.ready} answeredIds={requirement.answeredIds} busy={busy} error={error} onSubmit={submit} />}
+        {!gate.locked && <LessonReviewPanel lesson={lesson} state={state} prompts={lessonPrompts} configuredCards={configuredCards} ownedCards={ownedCards} next={next.lesson} goal={next.goal} ready={requirement.ready} answeredIds={requirement.answeredIds} busy={busy} error={error} onSubmit={submit} />}
       </article></LessonTermsProvider></GuessProvider>
     </main>
     <PassCelebration gateway={celebrationGateway} onAcknowledged={reloadAfterPass} />

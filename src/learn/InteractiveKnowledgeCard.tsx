@@ -1,8 +1,7 @@
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Eye, RotateCw } from 'lucide-react';
 import { chronosContent } from '../../content/chronos';
 import type { KnowledgeCard } from '../domains/contracts';
-import { knowledgeCardTypeLabel } from '../domains/knowledgeCards';
 import { angleForDrag, isTap, recentVelocity, settleHalfTurns, showsBack, tiltFor, type VelocitySample } from './cardMotion';
 import { KnowledgeCardFace } from './KnowledgeCardFace';
 import './card-interactive.css';
@@ -20,6 +19,10 @@ type Gesture = { pointerId: number; startX: number; startY: number; startAngle: 
  */
 export function KnowledgeCardBack({ card }: { card: KnowledgeCard }) {
   const [recalled, setRecalled] = useState(false);
+  const factsRef = useRef<HTMLUListElement>(null);
+  useEffect(() => {
+    if (recalled) factsRef.current?.focus({ preventScroll: true });
+  }, [recalled]);
   const media = mediaById.get(card.mediaId);
   const hasPrompt = Boolean(card.recallPrompt);
   const showFacts = !hasPrompt || recalled;
@@ -28,10 +31,10 @@ export function KnowledgeCardBack({ card }: { card: KnowledgeCard }) {
     <div className="card-back-body">
       {hasPrompt && !recalled && <p className="card-back-prompt">{card.recallPrompt}</p>}
       {hasPrompt && !recalled && <button type="button" className="card-back-reveal" onClick={() => setRecalled(true)}><Eye aria-hidden="true" /> Show what to remember</button>}
-      {showFacts && <ul className="card-back-facts" aria-label={`What to remember about ${card.title}`}>{card.facts.map((fact) => <li key={fact}>{fact}</li>)}</ul>}
+      {showFacts && <ul ref={factsRef} className="card-back-facts" tabIndex={-1} aria-label={`What to remember about ${card.title}`}>{card.facts.map((fact) => <li key={fact}>{fact}</li>)}</ul>}
     </div>
     <div className="card-back-picture"><p className="card-back-label">About the picture</p><p><strong>{card.depictionLabel}</strong>{media ? ` · ${media.rightsLabel}` : ''}</p></div>
-    <p className="card-type"><span className="card-class">{knowledgeCardTypeLabel(card.category)}</span><span className="card-date">{card.date.display}</span></p>
+    <p className="card-type"><span className="card-class">{card.place}</span><span className="card-date">{card.date.display}</span></p>
   </div></div></div>;
 }
 

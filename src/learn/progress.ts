@@ -15,10 +15,10 @@ export type LessonReview = { status: ReviewStatus; round: number; submittedAt: s
 /** Present only for signed-in learners; guests have no parent to review their work. */
 export type LearnAccount = { parentLinked: boolean; view?: LearnerView };
 export type LearnState = LessonProgress & { exploredSectionIds: string[]; responses: PromptResponses; guesses?: GuessResponses; cardIds?: string[]; cardId?: string; review?: LessonReview; account?: LearnAccount; version: 1 };
-export type JourneyProgressSummary = Pick<LessonProgress, 'lessonId' | 'status' | 'completedAt'>;
+export type JourneyProgressSummary = Pick<LessonProgress, 'lessonId' | 'status' | 'completedAt'> & { started?: boolean };
 export type PassNotice = { lessonId: string; cardIds: string[]; feedback?: string };
 export type ReturnedNotice = { lessonId: string; feedback: string };
-export type ReviewInbox = { passes: PassNotice[]; returned: ReturnedNotice[]; waitingForMyReview: number };
+export type ReviewInbox = { pending?: { lessonId: string }[]; passes: PassNotice[]; returned: ReturnedNotice[]; waitingForMyReview: number };
 export interface LearnProgressGateway {
   load(lessonId: string): Promise<LearnState>;
   loadJourneySummaries(lessonIds: readonly string[]): Promise<Record<string, JourneyProgressSummary>>;
@@ -86,7 +86,7 @@ export class LocalPreviewGateway implements LearnProgressGateway {
   async loadJourneySummaries(lessonIds: readonly string[]) {
     return Object.fromEntries([...new Set(lessonIds)].map((lessonId) => {
       const state = this.read(lessonId);
-      return [lessonId, { lessonId, status: state.status, completedAt: state.completedAt }];
+      return [lessonId, { lessonId, status: state.status, started: state.status === 'completed' || state.exploredSectionIds.length > 0 || state.attemptedPromptIds.length > 0 || Object.keys(state.guesses ?? {}).length > 0, completedAt: state.completedAt }];
     }));
   }
   async markSection(lessonId: string, sectionId: string) {
@@ -198,6 +198,7 @@ export class SupabaseLearnGateway implements LearnProgressGateway {
       const row = stored.get(lessonId);
       return [lessonId, {
         lessonId,
+        started: Boolean(row),
         status: row?.status === 'completed' ? 'completed' : 'in-progress',
         completedAt: row?.completed_at ?? undefined,
       }];
@@ -230,7 +231,7 @@ export class SupabaseLearnGateway implements LearnProgressGateway {
   }
   async loadInbox(): Promise<ReviewInbox> {
     const [mine, links] = await Promise.all([
-      this.client.from('lesson_submissions').select('lesson_id,status,feedback,card_ids,pass_seen_at').eq('learner_id', this.learnerId).in('status', ['passed', 'returned']),
+      this.client.from('lesson_submissions').select('lesson_id,status,feedback,card_ids,pass_seen_at').eq('learner_id', this.learnerId).in('status', ['passed', 'returned', 'submitted']),
       this.client.from('guardian_links').select('learner_id').eq('guardian_id', this.learnerId),
     ]);
     if (mine.error) throw mine.error;
@@ -246,6 +247,7 @@ export class SupabaseLearnGateway implements LearnProgressGateway {
       waitingForMyReview = waiting.count ?? 0;
     }
     return {
+      pending: rows.filter((row) => row.status === 'submitted').map((row) => ({ lessonId: String(row.lesson_id) })),
       passes: rows.filter((row) => row.status === 'passed' && !row.pass_seen_at).map((row) => ({ lessonId: String(row.lesson_id), cardIds: (row.card_ids ?? []).map(String), ...(row.feedback ? { feedback: String(row.feedback) } : {}) })),
       returned: rows.filter((row) => row.status === 'returned').map((row) => ({ lessonId: String(row.lesson_id), feedback: String(row.feedback ?? '') })),
       waitingForMyReview,

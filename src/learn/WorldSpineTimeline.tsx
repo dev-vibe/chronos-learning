@@ -38,7 +38,7 @@ export function WorldSpineTimeline({
     () => createWorldSpineRoadmapView(worldSpineRoadmap, lessons, combinedSummaries, lesson.id),
     [combinedSummaries, lesson.id, lessons],
   );
-  const availableCount = chapters.reduce((count, chapter) => count + chapter.publishedCount, 0);
+  const availableCount = chapters.reduce((count, chapter) => count + chapter.nodes.filter(node => Boolean(node.href)).length, 0);
   const explored = currentState.exploredSectionIds;
 
   return <>
@@ -75,7 +75,7 @@ export function WorldSpineTimeline({
             const current = node.id === lesson.id;
             return <li key={node.id} className={'spine-node ' + node.status}>
               {node.href && node.status !== 'locked'
-                ? <a href={node.href} aria-current={current ? 'page' : undefined} onClick={current ? (event) => {
+                ? <a href={node.href} aria-current={current ? 'page' : undefined} onClick={current && showCurrentSections ? (event) => {
                   event.preventDefault();
                   onNavigate(lesson.sections[0].id);
                   onClose();
@@ -96,6 +96,6 @@ export function WorldSpineTimeline({
         </details>
       ))}
     </section>
-    <a className="rail-roadmap-link" href="/library/journey.world-history#world-spine-title">View complete 185-lesson roadmap</a>
+    <a className="rail-roadmap-link" href="/library/journey.world-history#world-spine-title">View complete {worldSpineNodeCount}-lesson roadmap</a>
   </>;
 }
