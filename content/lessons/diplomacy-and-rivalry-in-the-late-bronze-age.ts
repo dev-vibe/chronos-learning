@@ -348,7 +348,7 @@ const prompts: UnderstandingPrompt[] = [
       {
         id: "option.diplomacy.report",
         label: "An army has invaded us. We can handle it ourselves.",
-        feedback: "Look at “Egypt’s promise”. Once Hatti is under attack, what does its king need to do?"
+        feedback: "Look at “Egypt’s promise”. Compare what happens in the message with each part of the promise. Which parts have happened?"
       },
       {
         id: "option.diplomacy.troops",
@@ -401,14 +401,14 @@ const sections: Lesson['sections'] = [
       {
         id: "module.diplomacy.withdrawal",
         type: "prose",
-        body: "Ramesses survives. Back home, he has the battle carved on temple walls as a great victory. In a poem about the battle, he keeps saying he fought alone. Then the man riding beside him in the chariot gets a speaking part.\n\n“We are standing alone…”",
-        claimIds: ["claim.diplomacy.result", "claim.diplomacy.chariot-poem"],
+        body: "Ramesses survives. Back home, he has the battle carved on temple walls as a great victory.",
+        claimIds: ["claim.diplomacy.result"],
         sourceIds: ["source.diplomacy.wilson-battle", "source.diplomacy.memphis", "source.diplomacy.bryce-2006"]
       },
       kingCarving,
       {
         id: "module.diplomacy.commander", type: "prose",
-        body: "The Egyptian army pulled back from Kadesh. The fighting went on for years. One of the commanders who led chariots against Egypt was the Hittite king’s younger brother, [[Hattusili]].\n\nFifteen years later, Ramesses would call Hattusili his brother, too. The two men weren’t related. What could you ask of a brother who once tried to beat you in battle?\n\nTo find out what kings meant by “brother,” let’s read someone else’s mail. A king of Babylon used that word in a letter about a murder, some 70 years before Kadesh.",
+        body: "In a poem about the battle, he keeps saying he fought alone. Then the man riding beside him in the chariot gets a speaking part.\n\n“We are standing alone…”\n\nWe. In the poem, two men can be alone together, cut off from the rest of the army. The carving shows just one. Neither tells us who held the reins that day.\n\nThe Egyptian army pulled back from Kadesh. The fighting went on for years. One of the commanders who led chariots against Egypt was the Hittite king’s younger brother, [[Hattusili]].\n\nFifteen years later, Ramesses would call Hattusili his brother, too. The two men weren’t related. What could you ask of a brother who once tried to beat you in battle?\n\nTo find out what kings meant by “brother,” let’s read someone else’s mail. A king of Babylon used that word in a letter about a murder, some 70 years before Kadesh.",
         claimIds: [
           "claim.diplomacy.result",
           "claim.diplomacy.command",
