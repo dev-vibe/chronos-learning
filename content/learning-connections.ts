@@ -147,4 +147,12 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'At Dreros, people put a limit on a judge’s power in writing. Would you keep their rule?',
     reasoningSkill: 'Compare a story, a public rule and an argument that anyone could check against the sky.',
   },
+  'lesson.china.han-confucian-imperial-synthesis': {
+    "retrieve": {
+      "lessonId": "lesson.china.zhou-mandate-and-order",
+      "prompt": "What did the old poem warn the Zhou that Heaven could take away?"
+    },
+    "extend": "Compare the poet's warning to the Zhou with the warning Cai Yong gave Emperor Ling after the thunder.",
+    "reasoningSkill": "Explain why two people who agree on the words of a passage might give a ruler different advice."
+  },
 };

@@ -1,5 +1,7 @@
 # Han Synthesis: Classics, Statecraft, and Empire research and editorial note
 
+> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+
 ## Owner decision card (Stage 3B)
 
 **The traffic jam was for a set of books.** A Chinese historian tells how people came to copy words carved in stone at the imperial school outside Luoyang. Their carts clogged the streets.
@@ -87,3 +89,149 @@ The inherited story makes the academy a turning point when one school of thought
 **Recommendation.** Keep the three beats above. The [ledger](#source-ledger) connects two decisions across centuries, rewarding classical study and making an approved copy available. In 177, while stonecutters worked, Ling invited advice. Cai linked storms to human failings, invoked commentary about destructive winds and urged the court to welcome frank speakers. The thunder interpretation is Cai's own argument. The [audit](#recent-challenge-audit-stages-3a-3b) leaves room for competing readings. Reserve the prince's argument with Xuan and allegations of altered archive copies for an Investigation.
 
 Owner touchpoint 1 pending on [PR #142](https://github.com/dev-vibe/chronos-learning/pull/142). Direction only. No response or follow-up recorded. Stop before Stage 4.
+
+## Direction approval
+
+Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+
+[Approved packet](https://github.com/dev-vibe/chronos-learning/blob/8a5e07db6de1c67eb513107e3f9828632685d697/docs/research/han-synthesis-classics-statecraft-and-empire.md)
+
+## Claim ledger
+
+| Claim | Reading | Support |
+| --- | --- | --- |
+| claim.wh46.story1 | A later account describes visitors crowding the roads to copy the stone texts at the imperial school near Luoyang. | source.wh46.cai, source.wh46.stone, source.wh46.dc, source.wh46.kern, source.wh46.hs |
+| claim.wh46.story2 | Wu backed study of the Classics as a path to office, while legal expertise also offered a route to high office. | source.wh46.kern, source.wh46.hs, source.wh46.ess |
+| claim.wh46.story3 | Teachers passed down competing explanations, and Cai Yong and fellow scholars gained permission to settle differences in the texts. | source.wh46.kern, source.wh46.hs, source.wh46.cai, source.wh46.dc, source.wh46.palace |
+| claim.wh46.story4 | Scholars compared texts, Cai wrote a model for artisans to carve, and a surviving Han fragment preserves columns of writing. | source.wh46.palace, source.wh46.cai, source.wh46.dc, source.wh46.stone |
+| claim.wh46.story5 | In 177 Cai drew on older teachings to warn Ling about excessive punishment, with no established outcome for those facing punishment. | source.wh46.cai, source.wh46.dc, source.wh46.kern |
+
+## Central claim support
+
+| Claim | Source | Locator | Review |
+| --- | --- | --- | --- |
+| claim.wh46.story1 | source.wh46.cai | Passage — 遷議郎 through 填塞街陌 on request, consent, artisans and crowds. 六年七月 through proposals 1–3 on thunder, punishments, Hongfan commentary, rites and frank criticism | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh46.story1 | source.wh46.stone | Passage — Object 247256, description and essay caption, first two paragraphs. Clerical script, 45 cm fragment, location, use for checking copies | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh46.story1 | source.wh46.dc | Passage — Ch. 57, Xiping 4 A n. 1, pp. 267–269 and Xiping 6 pp. 281–284 nn. 8–15. Site, 175–183 work, 177 consultation | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh46.story1 | source.wh46.kern | Passage — pp. 110–112, end of omen discussion and §XIV through academy appointments. Competing commentaries, Qin continuity, academy in 124 BCE, recommendation and family status | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh46.story1 | source.wh46.hs | Passage — 88, Gongsun Hong's petition beginning 弘為學官, assent and closing appraisal. Selected students, annual assessment, vacancies, multiple teaching lines. 9, opening banquet exchange on punishments | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh46.story2 | source.wh46.kern | Passage — pp. 110–112, end of omen discussion and §XIV through academy appointments. Competing commentaries, Qin continuity, academy in 124 BCE, recommendation and family status | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh46.story2 | source.wh46.hs | Passage — 88, Gongsun Hong's petition beginning 弘為學官, assent and closing appraisal. Selected students, annual assessment, vacancies, multiple teaching lines. 9, opening banquet exchange on punishments | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh46.story2 | source.wh46.ess | Passage — Introduction nn. 8–14 and Major Appointments under Emperor Xuan, nn. 74–87. Legal experts and mixed training | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh46.story3 | source.wh46.kern | Passage — pp. 110–112, end of omen discussion and §XIV through academy appointments. Competing commentaries, Qin continuity, academy in 124 BCE, recommendation and family status | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh46.story3 | source.wh46.hs | Passage — 88, Gongsun Hong's petition beginning 弘為學官, assent and closing appraisal. Selected students, annual assessment, vacancies, multiple teaching lines. 9, opening banquet exchange on punishments | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh46.story3 | source.wh46.cai | Passage — 遷議郎 through 填塞街陌 on request, consent, artisans and crowds. 六年七月 through proposals 1–3 on thunder, punishments, Hongfan commentary, rites and frank criticism | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh46.story3 | source.wh46.dc | Passage — Ch. 57, Xiping 4 A n. 1, pp. 267–269 and Xiping 6 pp. 281–284 nn. 8–15. Site, 175–183 work, 177 consultation | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh46.story3 | source.wh46.palace | Passage — Opening paragraph on scholars comparing versions and stonecutters following written models | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh46.story4 | source.wh46.palace | Passage — Opening paragraph on scholars comparing versions and stonecutters following written models | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh46.story4 | source.wh46.cai | Passage — 遷議郎 through 填塞街陌 on request, consent, artisans and crowds. 六年七月 through proposals 1–3 on thunder, punishments, Hongfan commentary, rites and frank criticism | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh46.story4 | source.wh46.dc | Passage — Ch. 57, Xiping 4 A n. 1, pp. 267–269 and Xiping 6 pp. 281–284 nn. 8–15. Site, 175–183 work, 177 consultation | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh46.story4 | source.wh46.stone | Passage — Object 247256, description and essay caption, first two paragraphs. Clerical script, 45 cm fragment, location, use for checking copies | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh46.story5 | source.wh46.cai | Passage — 遷議郎 through 填塞街陌 on request, consent, artisans and crowds. 六年七月 through proposals 1–3 on thunder, punishments, Hongfan commentary, rites and frank criticism | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh46.story5 | source.wh46.dc | Passage — Ch. 57, Xiping 4 A n. 1, pp. 267–269 and Xiping 6 pp. 281–284 nn. 8–15. Site, 175–183 work, 177 consultation | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh46.story5 | source.wh46.kern | Passage — pp. 110–112, end of omen discussion and §XIV through academy appointments. Competing commentaries, Qin continuity, academy in 124 BCE, recommendation and family status | Codex research pass close-reviewed 2026-12-24 |
+
+## Content triage
+
+If two copies of a book disagreed, who got to decide which words counted?
+
+Kid’s answer — Han emperors backed scholars who chose the words students would study for government jobs, and scholars could use those teachings to challenge an emperor.
+
+Keep the five turns below. Reserve the wider scholarship and challenges above for author reference.
+
+## Learning blueprint
+
+Retrieve: lesson.china.zhou-mandate-and-order — What did the old poem warn the Zhou that Heaven could take away?
+Extend: Compare the poet's warning to the Zhou with the warning Cai Yong gave Emperor Ling after the thunder.
+Revisit: Two students have different words in the same line of a Classic. How could they check which words Emperor Ling's court accepted?
+Reasoning progression: Explain why two people who agree on the words of a passage might give a ruler different advice.
+Transfer plan: Another adviser reads the same words about destructive winds as Cai Yong. Could that adviser still disagree with Cai about what the thunder meant? Explain how in one or two sentences.
+Completion versus mastery: Both attempts count. Look for the reasoning in this example, allowing other defensible readings. The advisers could agree on the words and disagree about what a ruler should do. For instance, Cai read an old teaching about winds as a warning about punishments, while another adviser might think it had little to do with the thunder.
+
+## Section/component storyboard
+
+| Section | Heading | Form | Teaching point |
+| --- | --- | --- | --- |
+| section.wh46.story1 | A traffic jam for books | prose | A later account describes visitors crowding the roads to copy the stone texts at the imperial school near Luoyang. |
+| section.wh46.story2 | A job for knowing songs | prose | Wu backed study of the Classics as a path to office, while legal expertise also offered a route to high office. |
+| section.wh46.story3 | Two copies, two readings | prose | Teachers passed down competing explanations, and Cai Yong and fellow scholars gained permission to settle differences in the texts. |
+| section.wh46.story4 | From brush to chisel | prose | Scholars compared texts, Cai wrote a model for artisans to carve, and a surviving Han fragment preserves columns of writing. |
+| section.wh46.story5 | Thunder over the court | prose | In 177 Cai drew on older teachings to warn Ling about excessive punishment, with no established outcome for those facing punishment. |
+| section.wh46.think | Your turn | prompt | Explain why two people who agree on the words of a passage might give a ruler different advice. |
+
+## Prototype review
+
+Owner decision pending. Media intentions only.
+
+Opening painting — A reconstructed street outside the imperial school at Luoyang in the late second century CE. Look past the hub of a stalled cart down a dusty lane packed with drivers and horses. Through a gap, a reader checks a line on a tall stone while a companion copies it with a brush. Keep the stones and readers sharp in a shaft of low sunlight. Base any legible writing on the surviving Han fragment.
+
+Locator — Locate northern China in East Asia. Mark Chang'an in the west and Luoyang farther east near the Yellow River. Label each capital with its emperor, Wu and Ling respectively.
+
+Evidence — In section 4 show the National Museum of China's 45-centimeter Xiping fragment, object 247256, with the broken edges visible. Follow one column of writing down to the break. Pair it with a paraphrase of the cart story from Cai Yong's later biography.
+
+Possible card — The Xiping Stone Classics. Frame the broken stone whole, with a single surviving column picked out. Readers once came to check a book one character at a time.
+
+## Learner-prototype review
+
+Prototype lesson ID: lesson.china.han-confucian-imperial-synthesis
+
+Integrated preview commit: ef7b267eff794ec199082e8057f798b98afdcf2a
+
+Preview route: https://chronos-learning-1nb03tihu-dev-vibes-projects.vercel.app/learn/lesson.china.han-confucian-imperial-synthesis
+
+Validation tier: ordinary
+
+Deterministic prototype gate: pass
+
+### Targeted passes (Stage 14D)
+
+Independent editorial reader with learner export, feedback, intended section points and takeaway. First pass before revisions.
+
+| Area | Finding |
+| --- | --- |
+| names | “Han Synthesis” and “Statecraft” obscure the central dispute. “The words on the Han school stones” is clearer. “Confucius” appears without a role. |
+| points | “A commentary about destructive winds” jumps to thunder and too many punishments. Explain the connection Cai drew or limit the claim to his belief that unusual weather could warn a ruler. |
+| words | “Follow one column down” assumes a picture is available. “The courts” means law courts in one place and “Emperor Ling’s court” means royal advisers elsewhere. Distinguish the two. |
+| questions | Q1 is answerable and retry C helps separate wording from meaning. Q2 “the same line about punishment from a stone” can sound like a real inscription. Say “Imagine” and ask how readers could interpret the same words differently. The hint about winds points to a different text. Remove “One adviser might think.” |
+
+The first reader hesitated about the link between the stone and a commentary. Replaced the imagined stone inscription with the same commentary read by two advisers. Fresh retest correctly distinguished the text from Cai’s interpretation. Retest — Q1 Yes. If our books have different words in one spot, how can we find out which version the emperor’s court picked? Q2 Yes. If I read the same thing about winds as Cai, could I still think the thunder meant something else? I need to say why in a sentence or two.
+
+### Kid read (Stage 14C)
+
+Independent editorial read. The cold reader had the story only before retelling, followed by the questions and then the options. These are proxy readers. No child participated.
+
+Unaided retelling and first reaction — People could get government jobs by knowing these old books, but some copies had different words. Scholars picked the words to carve in stone and so many people came to check that they caused a traffic jam. I got lost when the guy used something about wind to say thunder meant the emperor was punishing too many people.
+
+First restatements in the reader’s words — 1. How do the students find the official words if their books don’t match? Yes. 2. Could people read the same words and tell the emperor different things? Sort of. I get that part, but how does thunder fit the words on the stone?
+
+Answers — 1. A. Scholars picked the words with the emperor’s permission and had them carved outside the school. 2. No. Cai thought a warning about winds could mean thunder was telling the emperor to punish fewer people, but another adviser might think the passage only applied to wind. Retest — A. The students could compare their copies with the words approved by the emperor. Yes, a reader could doubt that an explanation about winds applied to thunder.
+
+Section points and picture — Traffic — readers crowded around stone books to check their copies. Words — books and explanations. Job — knowing one Classic could get you work. Copies — people disagreed over words and meanings. Brush — cutters carved the scholars’ chosen words. Thunder — Cai used an old teaching to criticize the emperor.
+
+Reader notes — I picture a cutter tracing Cai’s brush marks. I’d tap commentary. Q2 was a partial guess. I couldn’t tell if the wind explanation was even on a stone or why thunder meant too many punishments.
+
+Independent feedback read — B asks who compared copies before Cai wrote in “From brush to chisel”. C sends me to “Two copies, two readings” to find what teachers could dispute even with identical wording. Neither tells me how to check my copy.
+
+Question lint — no outstanding wording flags.
+
+### Author quality check (Stage 14B)
+
+Codex • 2026-12-24. Checked in the combined Learn preview. Final media and child feedback are still outstanding.
+
+| Area | Result | Evidence |
+| --- | --- | --- |
+| Mental model and meaning | pass | Han emperors backed scholars who chose the words students would study for government jobs, and scholars could use those teachings to challenge an emperor. |
+| Section points and headings | pass | A traffic jam for books → A job for knowing songs → Two copies, two readings → From brush to chisel → Thunder over the court |
+| Cumulative learning | pass | What did the old poem warn the Zhou that Heaven could take away? Explain why two people who agree on the words of a passage might give a ruler different advice. |
+| Momentum and story | pass | If two copies of a book disagreed, who got to decide which words counted? In 177 Cai drew on older teachings to warn Ling about excessive punishment, with no established outcome for those facing punishment. |
+| Cognitive load | pass | Five Classics, commentary have word help. The reading uses five short sections. |
+| Prompt fit | pass | 1. A. Scholars picked the words with the emperor’s permission and had them carved outside the school. 2. No. Cai thought a warning about winds could mean thunder was telling the emperor to punish fewer people, but another adviser might think the passage only applied to wind. Retest — A. The students could compare their copies with the words approved by the emperor. Yes, a reader could doubt that an explanation about winds applied to thunder. |
+| Evidence reasoning and proportionality | pass | Teachers passed down competing explanations, and Cai Yong and fellow scholars gained permission to settle differences in the texts. See the ledger and challenge audit for the limits. |
+| First encounter | pass | Traffic — readers crowded around stone books to check their copies. Words — books and explanations. Job — knowing one Classic could get you work. Copies — people disagreed over words and meanings. Brush — cutters carved the scholars’ chosen words. Thunder — Cai used an old teaching to criticize the emperor. |
+| Visual value | pass | In section 4 show the National Museum of China's 45-centimeter Xiping fragment, object 247256, with the broken edges visible. Follow one column of writing down to the break. Pair it with a paraphrase of the cart story from Cai Yong's later biography. |
+| Next action | pass | Opened via the dropdown. Both attempts unlock Finish. The saved result survives reload. |
+| Research integrity | pass | Explicit source links and locators above. Retain the scope and exceptions in the research ledger. |
+| Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
+| Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
+
+Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.

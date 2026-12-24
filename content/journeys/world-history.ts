@@ -66,5 +66,13 @@ export const worldHistoryJourney: Journey = {
         { id: 'entry.world-history.epic-law-and-public-argument', lessonId: 'lesson.greece.epic-law-and-public-argument', position: 4, required: true, framing: "Follow a rainbow from Homer’s battle scene to a traveling poet who challenged his stories about the gods." },
       ],
     },
+    {
+      id: 'chapter.world-history.continental-empires-and-belief-networks',
+      title: 'Continental Empires and Belief Networks',
+      position: 3,
+      entries: [
+        { id: 'entry.world-history.han-confucian-imperial-synthesis', lessonId: 'lesson.china.han-confucian-imperial-synthesis', position: 0, required: true, framing: "Squeeze past the carts outside a school to see why readers crowded around slabs of stone." },
+      ],
+    },
   ],
 };
