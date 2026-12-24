@@ -117,4 +117,9 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'Follow a message about a murder on the road. What could one king expect another to do about it?',
     reasoningSkill: 'Compare a request with a written promise and work out when a ruler had to act.',
   },
+  'lesson.mesoamerica.olmec-world': {
+    retrieve: { lessonId: 'lesson.farming.multiple-origins', prompt: 'Which plants did people in the Americas grow near home?' },
+    extend: 'Some of the stone buried at La Venta came from hundreds of miles away. How can we tell?',
+    reasoningSkill: 'Use mineral comparisons to trace a material while leaving its route open.',
+  },
 };
