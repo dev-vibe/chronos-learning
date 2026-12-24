@@ -24,7 +24,7 @@ The victors turned their account of the conquest into instructions for the peopl
 **What stays open**  
 We can show who made the accusation about drinking. The real reasons the Shang lost are a harder question. The warning to the winners works even if their story about the losers was unfair.
 
-[Research packet](#recent-challenge-audit-stages-3a3b) · **Decision status** — Direction approved. Prototype review pending.
+[Research packet](#recent-challenge-audit-stages-3a3b) · **Decision status** — Direction, prototype and hosted release approved on 2026-12-24.
 
 ## Work boundary
 
@@ -446,7 +446,7 @@ No generation. Direct use of the unchanged 1000 × 667 JPEG web rendition. Respo
 - Final master path, dimensions, and SHA-256: [public/images/zhou/cauldron.jpg](../../public/images/zhou/cauldron.jpg) · 1000 × 667 · 24659696203dc1b5784934f6e5f1c45034c528714b6bbed9d91e4a362001e5f5
 - Runtime and SHA-256: [public/images/zhou/cauldron.jpg](../../public/images/zhou/cauldron.jpg) · 24659696203dc1b5784934f6e5f1c45034c528714b6bbed9d91e4a362001e5f5
 - Optimized fallback and SHA-256: [public/images/optimized/zhou/cauldron.optimized.jpg](../../public/images/optimized/zhou/cauldron.optimized.jpg) · 118025 bytes · 24659696203dc1b5784934f6e5f1c45034c528714b6bbed9d91e4a362001e5f5
-- Reviewer/date/status: Chronos visual author, AI-assisted, 2026-12-24, passed source and derivative comparison. Owner review of the release candidate remains pending.
+- Reviewer/date/status: Chronos visual author, AI-assisted, 2026-12-24, passed source and derivative comparison.
 - Subject coverage verdict: yes. The cited sources cover each featured object or location.
 - Subject fidelity verdict: yes. Keep the entire foot of each leg, rim, handles, external relief and standing silhouette visible. The gallery visitors are modern.
 - Fidelity verdict: pass. No restored signs, unsupported transfer routes or inferred political boundaries.
@@ -501,7 +501,7 @@ No generation. Use the 1000 × 750 JPEG web rendition of the photograph unchange
 - Final master path, dimensions, and SHA-256: [public/images/zhou/inside.jpg](../../public/images/zhou/inside.jpg) · 1000 × 750 · 8b93fd4620db98a670df9a05308808dfe2c85f69ed904c646e9d9a0e9a199947
 - Runtime and SHA-256: [public/images/zhou/inside.jpg](../../public/images/zhou/inside.jpg) · 8b93fd4620db98a670df9a05308808dfe2c85f69ed904c646e9d9a0e9a199947
 - Optimized fallback and SHA-256: [public/images/optimized/zhou/inside.optimized.jpg](../../public/images/optimized/zhou/inside.optimized.jpg) · 305770 bytes · 8b93fd4620db98a670df9a05308808dfe2c85f69ed904c646e9d9a0e9a199947
-- Reviewer/date/status: Chronos visual author, AI-assisted, 2026-12-24, passed source and derivative comparison. Owner review of the release candidate remains pending.
+- Reviewer/date/status: Chronos visual author, AI-assisted, 2026-12-24, passed source and derivative comparison.
 - Subject coverage verdict: yes. The cited sources cover each featured object or location.
 - Subject fidelity verdict: yes. Pale vertical signs remain between the two handles above a band of decoration. The impression on paper is a later recording method, neither the original bronze surface nor a drawing made for this lesson.
 - Fidelity verdict: pass. No restored signs, unsupported transfer routes or inferred political boundaries.
@@ -556,7 +556,7 @@ No generation. Render the supplied Natural Earth 5.1.2 modern land rings at 1:50
 - Final master path, dimensions, and SHA-256: [docs/research/assets/zhou/locator.png](assets/zhou/locator.png) · 1440 × 960 · 84872193ae1b1aeca0fa9c2c1ddcaed9e6b27f100655db1537b5487488252d3f
 - Runtime and SHA-256: [public/images/zhou/locator.jpg](../../public/images/zhou/locator.jpg) · 2dc6fe3438eab03d2c1aa877b8f79383d1e9989b861376a74b388f2291c377ab
 - Optimized fallback and SHA-256: [public/images/optimized/zhou/locator.optimized.jpg](../../public/images/optimized/zhou/locator.optimized.jpg) · 621864 bytes · 2dc6fe3438eab03d2c1aa877b8f79383d1e9989b861376a74b388f2291c377ab
-- Reviewer/date/status: Chronos visual author, AI-assisted, 2026-12-24, passed source and derivative comparison. Owner review of the release candidate remains pending.
+- Reviewer/date/status: Chronos visual author, AI-assisted, 2026-12-24, passed source and derivative comparison.
 - Subject coverage verdict: yes. The cited sources cover each featured object or location.
 - Subject fidelity verdict: yes. WGS84 coverage 100–127° E, 29–43.6° N. Approximate glows centered near Zhouyuan (107.84 E, 34.49 N) and Yin Xu (114.33 E, 36.12 N). The former is in the Wei valley, in the Yellow River system. Compare [Zhouyuan report](https://ie.china-embassy.gov.cn/chn/zagx/kjjl/202508/P020250808780253502975.pdf), [Wikidata coordinates, CC0](https://www.wikidata.org/wiki/Q198067) and [UNESCO Yin Xu](https://whc.unesco.org/en/list/1114/). The report and UNESCO supplied facts only. The Met account supplies the upstream relationship. The main view labels East Asia, China, Yellow River, Zhou and Shang. Highlight locations are illustrative, not surveyed bounds or exact capitals. No troop routes or ancient channel geometry.
 - Fidelity verdict: pass. No restored signs, unsupported transfer routes or inferred political boundaries.
@@ -637,15 +637,16 @@ One original wide landscape 16:9 historical oil painting for the Chronos collect
 Research checkpoint response (owner touchpoint 1): approved 2026-12-24.  
 Prototype approval (owner touchpoint 2): approved 2026-12-24 at [this revision](https://github.com/dev-vibe/chronos-learning/commit/2ddf2b78860a38ece039c0de0f470958a6fe6dde).  
 Implementation and release gates: passed 2026-12-24. Publication preparation recorded prompt fingerprints and removed the draft review from the registry. Content validation and TypeScript passed.  
-Publication: [PR #127](https://github.com/dev-vibe/chronos-learning/pull/127), awaiting hosted check and merge  
-Owner hosted check (owner touchpoint 3): pending
+Publication: [PR #127](https://github.com/dev-vibe/chronos-learning/pull/127), approved for publication on 2026-12-24  
+Media verification passed for the revised painting and lesson images. See the delivery records below.  
+Owner hosted check (owner touchpoint 3): Carlin approved the [revised candidate](https://github.com/dev-vibe/chronos-learning/commit/8ffcf73827227467c6d6a22622dde4c7132c5395) on 2026-12-24 with “ok approved” in the six-lesson Chronos thread.
 
 ### Delivery and ordinary access before the painting revision
 
 Vercel Blob, release from [reviewed files](https://github.com/dev-vibe/chronos-learning/commit/cf8810237fad7b375a27289bf35194f1819a5730) on 2026-12-24. Scoped to `media.zhou.hero`, `media.zhou.locator`, `media.zhou.cauldron`, `media.zhou.inside`. Verified private checksums and anonymous denial for 4 inputs, public MIME and SHA-256 for 8 variants, and 12 backup checksums. The generated receipt matched `4a0f031b7b62689729bc504e9854885ba6048de23e0e40c5c5e13ae280e81dd2` and the offline delivery check passed.
 
-Fresh isolated browser, audit off, local production build. The title surfaced in Search and the direct route opened a preview without changing browser storage. No prototype annotations appeared. A separate fixture with preceding roadmap steps complete could enter and reached the end of available lessons on this branch. One card resolves on a pass. No live account activity. The hosted owner check remains pending.
+Fresh isolated browser, audit off, local production build. The title surfaced in Search and the direct route opened a preview without changing browser storage. No prototype annotations appeared. A separate fixture with preceding roadmap steps complete could enter and reached the end of available lessons on this branch. One card resolves on a pass. No live account activity.
 
 ### Revised opening delivery
 
-2026-12-24. The new hero `media.zhou.after-victory` replaces the previous opening for review. [Scoped Vercel Blob release](https://github.com/dev-vibe/chronos-learning/commit/60e80fe0a1c8643901b7865218c16d60f3a5e3c8) verified the private input, anonymous denial, public MIME and SHA-256 for 3 variants and all 4 backup checksums. Independent verification passed. The recorded receipt matched `6dae765f532b4917bb2eac14b85d2b2ba7dbc600b943d8a0c9bb00aae7a9d083` and the offline delivery check passed. The owner’s hosted check remains pending.
+2026-12-24. The new hero `media.zhou.after-victory` replaces the previous opening for review. [Scoped Vercel Blob release](https://github.com/dev-vibe/chronos-learning/commit/60e80fe0a1c8643901b7865218c16d60f3a5e3c8) verified the private input, anonymous denial, public MIME and SHA-256 for 3 variants and all 4 backup checksums. Independent verification passed. The recorded receipt matched `6dae765f532b4917bb2eac14b85d2b2ba7dbc600b943d8a0c9bb00aae7a9d083` and the offline delivery check passed.
