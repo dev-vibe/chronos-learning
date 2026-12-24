@@ -147,4 +147,12 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'At Dreros, people put a limit on a judge’s power in writing. Would you keep their rule?',
     reasoningSkill: 'Compare a story, a public rule and an argument that anyone could check against the sky.',
   },
+  'lesson.greece.aristotle-and-hellenistic-schools': {
+    "retrieve": {
+      "lessonId": "lesson.greece.epic-law-and-public-argument",
+      "prompt": "In the Iliad, what did a rainbow sent by Zeus mean for people watching the sky?"
+    },
+    "extend": "Return to Priam on his knees and try giving a Stoic’s answer to Aristotle about the king’s courage.",
+    "reasoningSkill": "Compare two teachers’ ideas by asking what each would say about the same loss."
+  },
 };

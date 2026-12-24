@@ -1,5 +1,7 @@
 # Aristotle and the Hellenistic Schools research and editorial note
 
+> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+
 ## Owner decision card (Stage 3B)
 
 **Recommended focus.** In a letter passed down under his name, Epicurus calls his last day a happy one. He also says the pain could hardly get worse.
@@ -100,3 +102,144 @@ Access date 2026-12-24. Codex reviewed the listed passages for research only. SE
 The [sources](#source-ledger) favor a comparison of what survives bad luck. The will gives the argument consequences for children. Keep the three beats above, with the memory removed in beat 3 explicitly a thought experiment. Reserve competing versions of the letter for an Investigation. If attribution becomes untenable, lead with the will and reopen direction.
 
 Packet prepared 2026-12-24 for [#138](https://github.com/dev-vibe/chronos-learning/pull/138). Carlin's response and any follow-up pending. No additional queue condition. Stop at Stage 3B.
+
+## Direction approval
+
+Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+
+[Approved packet](https://github.com/dev-vibe/chronos-learning/blob/b80a8d847572804e043630f3f174c8e846562409/docs/research/aristotle-and-the-hellenistic-schools.md)
+
+## Claim ledger
+
+| Claim | Reading | Support |
+| --- | --- | --- |
+| claim.wh42.story1 | In a letter attributed to Epicurus, memories of conversations bring him joy amid severe pain on his last day. | source.wh42.dl, source.wh42.war, source.wh42.gar, source.wh42.eth |
+| claim.wh42.story2 | Aristotle used Priam’s losses to explore how disaster can limit a life even when a person acts nobly. | source.wh42.lyc, source.wh42.eth, source.wh42.pri, source.wh42.kra, source.wh42.sym |
+| claim.wh42.story3 | Epicurus brought followers to the Garden in Athens and taught that friendship brought pleasure and security. | source.wh42.gar, source.wh42.dl |
+| claim.wh42.story4 | The will attributed to Epicurus provides conditional support for a friend’s children and gives his successor authority over the daughter’s marriage. | source.wh42.dl, source.wh42.war |
+| claim.wh42.story5 | Stoics held that virtue was sufficient for happiness while valuing health, and Academic skeptics tested arguments using their opponents’ premises. | source.wh42.sto, source.wh42.aca |
+
+## Central claim support
+
+| Claim | Source | Locator | Review |
+| --- | --- | --- | --- |
+| claim.wh42.story1 | source.wh42.dl | Passage — X.15–24, succession, will, conditional support, books, letter, Metrodorus | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh42.story1 | source.wh42.war | Passage — pp. 23–26, nn. 4–5, Cicero, On Ends II.96–99, will | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh42.story1 | source.wh42.gar | Passage — §§2, 4–5, moves, Garden, desires, friendship at VS 52, 56–57 | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh42.story1 | source.wh42.eth | Passage — I.7–10, especially 1099a31–b6, 1100a6–8, 1100b22–1101a13, goods, citizens, Priam, endurance | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh42.story2 | source.wh42.lyc | Passage — §§1, 9, return in 335, research fields, teeth and chewing | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh42.story2 | source.wh42.eth | Passage — I.7–10, especially 1099a31–b6, 1100a6–8, 1100b22–1101a13, goods, citizens, Priam, endurance | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh42.story2 | source.wh42.pri | Passage — 486–506, Priam petitions Achilles for Hector | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh42.story2 | source.wh42.kra | Passage — §§1–2, politics, activity, external goods | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh42.story2 | source.wh42.sym | Passage — Priam discussion at 1100a6–8 and 1101a6–7, competing readings | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh42.story3 | source.wh42.gar | Passage — §§2, 4–5, moves, Garden, desires, friendship at VS 52, 56–57 | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh42.story3 | source.wh42.dl | Passage — X.15–24, succession, will, conditional support, books, letter, Metrodorus | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh42.story4 | source.wh42.dl | Passage — X.15–24, succession, will, conditional support, books, letter, Metrodorus | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh42.story4 | source.wh42.war | Passage — pp. 23–26, nn. 4–5, Cicero, On Ends II.96–99, will | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh42.story5 | source.wh42.sto | Passage — §§1, 4.2–3, Zeno c. 300, succession, virtue, preferred health | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh42.story5 | source.wh42.aca | Passage — §3.1, Arcesilaus, method and chronology | Codex research pass close-reviewed 2026-12-24 |
+
+## Content triage
+
+Can terrible luck ruin a good life?
+
+Kid’s answer — In Athens, Aristotle taught that terrible losses could spoil even a brave person’s life, while the Stoics taught that living wisely and doing right was enough.
+
+Keep the five turns below. Reserve the wider scholarship and challenges above for author reference.
+
+## Learning blueprint
+
+Retrieve: lesson.greece.epic-law-and-public-argument — In the Iliad, what did a rainbow sent by Zeus mean for people watching the sky?
+Extend: Return to Priam on his knees and try giving a Stoic’s answer to Aristotle about the king’s courage.
+Revisit: An illness takes away a teacher’s pleasures. What would the Stoics say he still needs to live well?
+Reasoning progression: Compare two teachers’ ideas by asking what each would say about the same loss.
+Transfer plan: Suppose a baker gives hungry neighbors bread each morning. A flood destroys her oven. Why might Aristotle say she lost more than an oven? Use the story to explain in one or two sentences.
+Completion versus mastery: Both attempts count. Look for the reasoning in this example, allowing other defensible readings. The baker lost a way to help her neighbors. A child might explain that she could still be generous, just as Priam could still be brave, yet the flood kept her from baking bread to give away.
+
+## Section/component storyboard
+
+| Section | Heading | Form | Teaching point |
+| --- | --- | --- | --- |
+| section.wh42.story1 | A happy last day | prose | In a letter attributed to Epicurus, memories of conversations bring him joy amid severe pain on his last day. |
+| section.wh42.story2 | The king on his knees | prose | Aristotle used Priam’s losses to explore how disaster can limit a life even when a person acts nobly. |
+| section.wh42.story3 | Friends in the Garden | prose | Epicurus brought followers to the Garden in Athens and taught that friendship brought pleasure and security. |
+| section.wh42.story4 | Money for two children | prose | The will attributed to Epicurus provides conditional support for a friend’s children and gives his successor authority over the daughter’s marriage. |
+| section.wh42.story5 | Suppose the memories fade | prose | Stoics held that virtue was sufficient for happiness while valuing health, and Academic skeptics tested arguments using their opponents’ premises. |
+| section.wh42.think | Your turn | prompt | Compare two teachers’ ideas by asking what each would say about the same loss. |
+
+## Prototype review
+
+Owner decision pending. Media intentions only.
+
+Opening painting — In the story told in the Iliad, old King Priam drops to his knees before Achilles and lifts the startled warrior’s hands to his lips. Firelight catches their faces and the bronze gear hanging behind them. Beyond the open shelter, the Greek camp stretches away into the night. Keep the king’s grip and the two men’s eyes in close focus.
+
+Locator — Locate Athens on the western shore of the Aegean Sea in the eastern Mediterranean. Across the water mark Mytilene on Lesbos and Lampsacus near the narrow entrance to the Sea of Marmara, where Epicurus gathered followers before coming to Athens.
+
+Evidence — Section 4. Place the request to care for a friend’s children from the letter beside the instructions for each child in the will. Use short paraphrases labeled as such, with the son’s study and the daughter’s marriage on separate lines. Both texts come down through a later writer.
+
+Possible card — The hands Priam kissed. In the Iliad the old king kisses the hands of the warrior who killed his son. Aristotle asked how much even a brave person could lose.
+
+## Learner-prototype review
+
+Prototype lesson ID: lesson.greece.aristotle-and-hellenistic-schools
+
+Integrated preview commit: ef7b267eff794ec199082e8057f798b98afdcf2a
+
+Preview route: https://chronos-learning-1nb03tihu-dev-vibes-projects.vercel.app/learn/lesson.greece.aristotle-and-hellenistic-schools
+
+Validation tier: ordinary
+
+Deterministic prototype gate: pass
+
+### Targeted passes (Stage 14D)
+
+Independent editorial reader with learner export, feedback, intended section points and takeaway. First pass before revisions.
+
+| Area | Finding |
+| --- | --- |
+| names | “After Alexander the Great died” adds a second time marker without explaining why it matters. Introduce “skeptics” as thinkers who tested other people’s arguments. |
+| points | “Decades earlier” lacks a date for the opening scene. “The instructions Epicurus left” sounds more certain than the attribution of the will. The final challenge about health distracts from comparing responses to loss. |
+| words | “A good life meant” turns one example into a complete definition. Say helping loved ones was one part of living well. “His sister had to obey” needs the link to receiving money. |
+| questions | Q1 repeats “loses his happy memories” and the Stoics box gives “acting wisely and doing right.” Try a new case and ask which two teachers would disagree about it. Q2’s baker works well for Aristotle alone. Remove “Before the flood, the baker could.” |
+
+Attributed the will and revised the Stoics definition and prompt to leave the judgment to the reader. The last question invites testing the argument.
+
+### Kid read (Stage 14C)
+
+Independent editorial read. The cold reader had the story only before retelling, followed by the questions and then the options. These are proxy readers. No child participated.
+
+Unaided retelling and first reaction — A guy was dying in terrible pain but still called it a happy day because he remembered hanging out with his friends. Greek teachers disagreed about whether bad luck could wreck your life or doing the right thing was enough. I started wondering what happened to that argument when we got to who’d pick the girl’s husband.
+
+First restatements in the reader’s words — 1. What do the Stoics think makes life good even if nothing feels good anymore? Yes. 2. What else did the flood take away from the baker, going by Aristotle’s idea? Yes.
+
+Answers — 1. A. The Stoics say doing the right thing wisely can be enough even without pleasure. 2. The baker lost her way to feed the neighbors. Like Priam losing chances to care for his sons, she lost part of what Aristotle thought made life good.
+
+Section points and picture — Last day — memories helped even in pain. Words — schools and a will. King — Priam was brave but lost the chance to help his sons. Garden — counting on friends feels good. Money — help for two children had rules. Memories — Stoics say wisdom can be enough and skeptics question that.
+
+Reader notes — I see Priam kneeling to kiss his son’s killer’s hands. I’d tap Stoics to remember which school. The girl’s marriage rules pulled me away from the argument.
+
+Independent feedback read — B asks me to identify the school that linked friendship to pleasure in “Friends in the Garden”. C asks what the Stoics thought about losing every pleasure in “Suppose the memories fade”. Neither tells me what the teacher needs.
+
+Question lint — no outstanding wording flags.
+
+### Author quality check (Stage 14B)
+
+Codex • 2026-12-24. Checked in the combined Learn preview. Final media and child feedback are still outstanding.
+
+| Area | Result | Evidence |
+| --- | --- | --- |
+| Mental model and meaning | pass | In Athens, Aristotle taught that terrible losses could spoil even a brave person’s life, while the Stoics taught that living wisely and doing right was enough. |
+| Section points and headings | pass | A happy last day → The king on his knees → Friends in the Garden → Money for two children → Suppose the memories fade |
+| Cumulative learning | pass | In the Iliad, what did a rainbow sent by Zeus mean for people watching the sky? Compare two teachers’ ideas by asking what each would say about the same loss. |
+| Momentum and story | pass | Can terrible luck ruin a good life? Stoics held that virtue was sufficient for happiness while valuing health, and Academic skeptics tested arguments using their opponents’ premises. |
+| Cognitive load | pass | Lyceum, will, Stoics have word help. The reading uses five short sections. |
+| Prompt fit | pass | 1. A. The Stoics say doing the right thing wisely can be enough even without pleasure. 2. The baker lost her way to feed the neighbors. Like Priam losing chances to care for his sons, she lost part of what Aristotle thought made life good. |
+| Evidence reasoning and proportionality | pass | Epicurus brought followers to the Garden in Athens and taught that friendship brought pleasure and security. See the ledger and challenge audit for the limits. |
+| First encounter | pass | Last day — memories helped even in pain. Words — schools and a will. King — Priam was brave but lost the chance to help his sons. Garden — counting on friends feels good. Money — help for two children had rules. Memories — Stoics say wisdom can be enough and skeptics question that. |
+| Visual value | pass | Section 4. Place the request to care for a friend’s children from the letter beside the instructions for each child in the will. Use short paraphrases labeled as such, with the son’s study and the daughter’s marriage on separate lines. Both texts come down through a later writer. |
+| Next action | pass | Opened via the dropdown. Both attempts unlock Finish. The saved result survives reload. |
+| Research integrity | pass | Explicit source links and locators above. Retain the scope and exceptions in the research ledger. |
+| Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
+| Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
+
+Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.

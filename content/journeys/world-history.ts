@@ -66,5 +66,13 @@ export const worldHistoryJourney: Journey = {
         { id: 'entry.world-history.epic-law-and-public-argument', lessonId: 'lesson.greece.epic-law-and-public-argument', position: 4, required: true, framing: "Follow a rainbow from Homer’s battle scene to a traveling poet who challenged his stories about the gods." },
       ],
     },
+    {
+      id: 'chapter.world-history.continental-empires-and-belief-networks',
+      title: 'Continental Empires and Belief Networks',
+      position: 3,
+      entries: [
+        { id: 'entry.world-history.aristotle-and-hellenistic-schools', lessonId: 'lesson.greece.aristotle-and-hellenistic-schools', position: 0, required: true, framing: "Join an argument in Athens about what makes a good life, starting with a letter from a teacher in terrible pain." },
+      ],
+    },
   ],
 };
