@@ -21,7 +21,7 @@ The letters and carving concern **different people**. The governor proposed a sp
 
 Approve this direction or flag a change by number.
 
-[Research packet](#recent-challenge-audit-stages-3a3b) · **Decision status** — Direction approved. Prototype review pending.
+[Research packet](#recent-challenge-audit-stages-3a3b) · **Decision status** — Direction, prototype and hosted release approved on 2026-12-24.
 
 ## Work boundary
 
@@ -486,15 +486,16 @@ One original wide landscape 16:9 historical oil painting for the Chronos collect
 Research checkpoint response (owner touchpoint 1): approved 2026-12-24.  
 Prototype approval (owner touchpoint 2): approved 2026-12-24 at [this revision](https://github.com/dev-vibe/chronos-learning/commit/8d6007ef9079185211162fae1033fca59d0354f3).  
 Implementation and release gates: passed 2026-12-24. Publication preparation recorded prompt fingerprints and removed the draft review from the registry. Content validation and TypeScript passed.  
-Publication: [PR #126](https://github.com/dev-vibe/chronos-learning/pull/126), awaiting hosted check and merge  
-Owner hosted check (owner touchpoint 3): pending
+Publication: [PR #126](https://github.com/dev-vibe/chronos-learning/pull/126), approved for publication on 2026-12-24  
+Media verification passed for the revised painting and lesson images. See the delivery records below.  
+Owner hosted check (owner touchpoint 3): Carlin approved the [revised candidate](https://github.com/dev-vibe/chronos-learning/commit/c35749926d5ac92cd5c4acd49658d3d2ed337f7e) on 2026-12-24 with “ok approved” in the six-lesson Chronos thread.
 
 ### Delivery and ordinary access before the painting revision
 
 Vercel Blob, release from [reviewed files](https://github.com/dev-vibe/chronos-learning/commit/f4f6b0dde2c394eba336e50ef023c5d45f694fb1) on 2026-12-24. Scoped to `media.assyria.hero`, `media.assyria.locator`, `media.assyria.rows`. Verified private checksums and anonymous denial for 3 inputs, public MIME and SHA-256 for 7 variants, and 10 backup checksums. The generated receipt matched `f44e1eddbb95a5115a76c7c0ede0b38e3158d3f45b8de2ebd863036adf0eb567` and the offline delivery check passed.
 
-Fresh isolated browser, audit off, local production build. The title surfaced in Search and the direct route opened a preview without changing browser storage. No prototype annotations appeared. A separate fixture with preceding roadmap steps complete could enter and reached the end of available lessons on this branch. One card resolves on a pass. No live account activity. The hosted owner check remains pending.
+Fresh isolated browser, audit off, local production build. The title surfaced in Search and the direct route opened a preview without changing browser storage. No prototype annotations appeared. A separate fixture with preceding roadmap steps complete could enter and reached the end of available lessons on this branch. One card resolves on a pass. No live account activity.
 
 ### Revised opening delivery
 
-2026-12-24. The new hero `media.assyria.siege-and-exile` replaces the previous opening for review. [Scoped Vercel Blob release](https://github.com/dev-vibe/chronos-learning/commit/e615a4924c5c63dc381b4db0da94b5ab6ffed939) verified the private input, anonymous denial, public MIME and SHA-256 for 3 variants and all 4 backup checksums. Independent verification passed. The recorded receipt matched `46e4c3016c5acdd669f96d618ef1098247d42728d32e4915213c9b1465185c45` and the offline delivery check passed. The owner’s hosted check remains pending.
+2026-12-24. The new hero `media.assyria.siege-and-exile` replaces the previous opening for review. [Scoped Vercel Blob release](https://github.com/dev-vibe/chronos-learning/commit/e615a4924c5c63dc381b4db0da94b5ab6ffed939) verified the private input, anonymous denial, public MIME and SHA-256 for 3 variants and all 4 backup checksums. Independent verification passed. The recorded receipt matched `46e4c3016c5acdd669f96d618ef1098247d42728d32e4915213c9b1465185c45` and the offline delivery check passed.
