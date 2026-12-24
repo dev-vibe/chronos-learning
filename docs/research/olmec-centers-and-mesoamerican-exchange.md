@@ -370,3 +370,192 @@ Approval: 2026-12-24, Carlin’s “approved, please continue” in the six-less
 Material decisions: story, questions, visual commitments and card. Approval authorizes final media and publication work.  
 Blocking findings: none outstanding for prototype review.  
 Explicit safe deferrals: final media and rights, actual learner observation, implementation and release checks, then the owner’s hosted check.
+
+
+## Final visual decisions
+
+No licensed reverse view of Head 8 was found. The front is shown and the text describes the back. The Enigma card reuses the full museum view. The final record below supersedes the planning statuses above.
+
+## Image lifecycle
+
+### `media.olmec.locator` — Two Olmec centers and two likely jade regions
+
+#### 1. Reasoning and source basis
+
+Show the gap between the Gulf Coast settlements and the two regions whose jade gave similar results. Governing claims are claim.olmec.centers, claim.olmec.travel and claim.olmec.orientation.
+
+#### 2. Reference image or reviewed data actually used
+
+[Natural Earth 1:110m Land](https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/) · [public domain](https://www.naturalearthdata.com/about/terms-of-use/) · [repository input](assets/hammurabi/map/ne_110m_land.geojson) SHA-256 `3d34c10cebfdba17f5f97180dd7c5100c8c5e05f2f583061aa8de2e9f942a904`. Access and review 2026-12-24.
+
+The main view spans 98–86° W and 12.5–21.5° N. The inset spans 142–51° W and 6° S to 64° N. The rectangle locates the larger view in southern North America. Modern water and place names orient the 1200–400 BCE story. Regional anchors are [INAH San Lorenzo](https://datos.inah.gob.mx/taxonomy/term/1950), 17.752° N, 94.761° W, and [La Venta](https://latitude.to/articles-by-country/mx/mexico/10417/la-venta), 18.103° N, 94.040° W, checked against the [INAH guide](https://www.difusion.inah.gob.mx/images/guias/52_la-venta.pdf) and [Doyle](https://www.metmuseum.org/essays/olmec-art). [Filloy Nadal](https://arqueologiamexicana.mx/node/6587) identifies two regions. The green dashed ovals use approximate visual anchors for [Alta Verapaz](https://www.geonames.org/3599773/departamento-de-alta-verapaz.html) near 15.60° N, 90.14° W, and the [Motagua valley](https://www.mindat.org/loc-288180.html) near 14.89° N, 90.40° W. Check regional scale against [Guatemala’s departmental plan](https://portal.segeplan.gob.gt/segeplan/wp-content/uploads/2022/05/1600_PDD_ALTA_VERAPAZ.pdf) and [field survey](https://www.famsi.org/reports/03023/). Their drawn size is symbolic. They give neither geologic limits nor quarry positions. The first layout clipped San Lorenzo. The revision moves the name inward and keeps both settlement dots distinct. The picture and native text locate southern Mexico on the Gulf in North America with the jade matches to the southeast.
+
+[Visual standard](../../public/images/akkad/akkad-locator.jpg) used for contrast, blue water, gold land and terracotta points only. No borrowed relief, ancient coast reconstruction, territorial boundaries or travel lines.
+
+#### 3. Generation or transformation
+
+Operation: deterministic/native/vector rendering  
+Reviewed data/code paths and versions: [renderer and inputs](assets/olmec/render.cjs) SHA-256 `0246a87d79b9afc4c2d6a9d997e96570d5f23fa59393374785908ef53df31658`. Node.js, Sharp 0.35.3, 2026-12-24.
+
+```text
+No generation. Project the checked Natural Earth polygons and points in north-up rectangular coordinates. Add coastal bands and seeded paper grain. Quantize to 144 colors.
+```
+
+#### 4. Accepted final image
+
+![Two Olmec centers and two likely jade regions](assets/olmec/locator.png)
+
+- Master `docs/research/assets/olmec/locator.png`, 1600 × 1200, SHA-256 `d509c272807982a9bb271d2d255f146e3e55989be2b11b9cf9a76213978c62ec`.
+- Runtime `public/images/olmec/locator.png`, SHA-256 `d509c272807982a9bb271d2d255f146e3e55989be2b11b9cf9a76213978c62ec`.
+- Fallback `public/images/optimized/olmec/locator.optimized.webp`, ql-v1 SHA-256 `7a7304c0be46636424c43722b488a265e69051de1e6a7692ab22f6210f6a9b93`.
+- Reviewer/date/status: Codex visual review, 2026-12-24, accepted for the approved teaching purpose.
+- Fidelity verdict: San Lorenzo west and slightly south of La Venta, jade regions southeast in Guatemala and an inset rectangle south of the United States. Dashed ovals locate broad regions without specifying quarry or trade paths.
+- Lesson-size review: Dots, inset frame and area names remain distinct at 380 px. Native text repeats the spatial relationship.
+
+### `media.olmec.head` — A face over two meters tall
+
+#### 1. Reasoning and source basis
+
+A front view lets the reader spot the paired hooks and the crease at the brow. The back is described from the catalog. Governing claims are claim.olmec.boulder.
+
+#### 2. Reference image or reviewed data actually used
+
+![San Lorenzo Colossal Head 8 by Sergio Gonzalez](assets/olmec/sl61-gonzalez.jpg)
+
+[San Lorenzo Colossal Head 8](https://commons.wikimedia.org/wiki/File:San_Lorenzo_Colossal_Head_8.jpg), Sergio Gonzalez, 2012 · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). Creative Commons Attribution-ShareAlike permits redistribution and adaptation with attribution and share-alike. Retrieval supplied a compressed image of this file. Preserved input `docs/research/assets/olmec/sl61-gonzalez.jpg`, SHA-256 `1f1dcaffae3f441841b8f64028bfd3eaac32fc8690640e63a32bdc2796eb838b`.
+
+Accessed 2026-12-24. Check against [Cyphers, SL61](https://arqueologiamexicana.mx/mexico-antiguo/cabeza-colosal-8-san-lorenzo). These publications establish identity and physical relationships. The licensed photographs above are the only pixel inputs.
+
+#### 3. Generation or transformation
+
+Operation: direct licensed use  
+Reviewed data/code paths and versions: [renderer and inputs](assets/olmec/render.cjs) SHA-256 `0246a87d79b9afc4c2d6a9d997e96570d5f23fa59393374785908ef53df31658`. Node.js, Sharp 0.35.3, 2026-12-24.
+
+```text
+No generation. Use the entire retrieved frame for the master and runtime source. No cropping, retouching, invented detail or color edits.
+```
+
+#### 4. Accepted final image
+
+![A face over two meters tall](assets/olmec/head.jpg)
+
+- Master `docs/research/assets/olmec/head.jpg`, 590 × 774, SHA-256 `1f1dcaffae3f441841b8f64028bfd3eaac32fc8690640e63a32bdc2796eb838b`.
+- Runtime `public/images/olmec/head.jpg`, SHA-256 `1f1dcaffae3f441841b8f64028bfd3eaac32fc8690640e63a32bdc2796eb838b`.
+- Fallback `public/images/optimized/olmec/head.optimized.jpg`, ql-v1 SHA-256 `1f1dcaffae3f441841b8f64028bfd3eaac32fc8690640e63a32bdc2796eb838b`.
+- Reviewer/date/status: Codex visual review, 2026-12-24, accepted for the approved teaching purpose.
+- Fidelity verdict: SL61, San Lorenzo Colossal Head 8, frontal view. Brow, headband, four hook shapes, nose and chin all visible. No reverse view was invented.
+- Lesson-size review: The frontal photograph preserves the hooks on the band and forehead crease at portrait scale.
+
+### `media.olmec.group` — Six blades behind a gathering
+
+#### 1. Reasoning and source basis
+
+Count the upright blades before identifying the jade. Reuse the full composition for the Enigma card. Governing claims are claim.olmec.figures and claim.olmec.minerals.
+
+#### 2. Reference image or reviewed data actually used
+
+![La Venta Offering 4 by Jami Dwyer](assets/olmec/offering-dwyer.jpg)
+
+[La Venta Offering 4](https://commons.wikimedia.org/wiki/File:La_Venta_Offering_4_(Jami_Dwyer).jpg), Jami Dwyer, 2008 · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). Creative Commons Attribution-ShareAlike permits redistribution and adaptation with attribution and share-alike. Retrieval supplied a compressed image of this file. Preserved input `docs/research/assets/olmec/offering-dwyer.jpg`, SHA-256 `6a8b7a0687346e285667bed994b3c54d32ca6ae07cc87fc77fbcc7902c7f6f64`.
+
+Accessed 2026-12-24. Check against [Brittenham, plates 1 and 5](https://academic.oup.com/arthistory/article/45/4/832/7275144), [Gillespie, figures 3.2–3.4](https://people.clas.ufl.edu/sgillesp/files/gillespie_2015_journeys_end_la_venta_offering_4.pdf) and [Filloy Nadal](https://arqueologiamexicana.mx/node/6587). These publications establish identity and physical relationships. The licensed photographs above are the only pixel inputs.
+
+#### 3. Generation or transformation
+
+Operation: direct licensed use  
+Reviewed data/code paths and versions: [renderer and inputs](assets/olmec/render.cjs) SHA-256 `0246a87d79b9afc4c2d6a9d997e96570d5f23fa59393374785908ef53df31658`. Node.js, Sharp 0.35.3, 2026-12-24.
+
+```text
+No generation. Use the entire retrieved frame for the master and runtime source. No cropping, retouching, invented detail or color edits.
+```
+
+#### 4. Accepted final image
+
+![Six blades behind a gathering](assets/olmec/group.jpg)
+
+- Master `docs/research/assets/olmec/group.jpg`, 1000 × 751, SHA-256 `6a8b7a0687346e285667bed994b3c54d32ca6ae07cc87fc77fbcc7902c7f6f64`.
+- Runtime `public/images/olmec/group.jpg`, SHA-256 `6a8b7a0687346e285667bed994b3c54d32ca6ae07cc87fc77fbcc7902c7f6f64`.
+- Fallback `public/images/optimized/olmec/group.optimized.jpg`, ql-v1 SHA-256 `6a8b7a0687346e285667bed994b3c54d32ca6ae07cc87fc77fbcc7902c7f6f64`.
+- Reviewer/date/status: Codex visual review, 2026-12-24, accepted for the approved teaching purpose.
+- Fidelity verdict: Six polished stones stand behind the gathered figures, one darker than the other five. Some figures overlap. A museum reassembly cannot settle their ancient purpose or every original angle.
+- Lesson-size review: The full frame shows the six blades separately, unlike an oblique photograph where they overlapped.
+
+### `media.olmec.cuts` — An interrupted picture
+
+#### 1. Reasoning and source basis
+
+The edges and faint marks disappear in an overview. Compare two views of the same two upright blades, pieces 4 and 3, in the museum. Governing claims are claim.olmec.lines and claim.olmec.ornament.
+
+#### 2. Reference image or reviewed data actually used
+
+![La Venta Offering 4 by Jami Dwyer](assets/olmec/offering-dwyer.jpg)
+
+[La Venta Offering 4](https://commons.wikimedia.org/wiki/File:La_Venta_Offering_4_(Jami_Dwyer).jpg), Jami Dwyer, 2008 · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). Creative Commons Attribution-ShareAlike permits redistribution and adaptation with attribution and share-alike. Retrieval supplied a compressed image of this file. Preserved input `docs/research/assets/olmec/offering-dwyer.jpg`, SHA-256 `6a8b7a0687346e285667bed994b3c54d32ca6ae07cc87fc77fbcc7902c7f6f64`.
+
+![La Venta Offering 4 by Wolfgang Sauber](assets/olmec/offering-sauber.jpg)
+
+[La Venta Offering 4](https://commons.wikimedia.org/wiki/File:La_Venta_Offering_4.jpg), Wolfgang Sauber, 2008 · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Creative Commons Attribution-ShareAlike permits redistribution and adaptation with attribution and share-alike. Retrieval supplied a compressed image of this file. Preserved input `docs/research/assets/olmec/offering-sauber.jpg`, SHA-256 `1389857c7369964b24568dd479a6b40e51eddb1a29548f996b114b44d0a43439`.
+
+Accessed 2026-12-24. Check against [Brittenham, plates 1 and 5](https://academic.oup.com/arthistory/article/45/4/832/7275144), [Gillespie, figures 3.2–3.4](https://people.clas.ufl.edu/sgillesp/files/gillespie_2015_journeys_end_la_venta_offering_4.pdf) and [Filloy Nadal](https://arqueologiamexicana.mx/node/6587). These publications establish identity and physical relationships. The licensed photographs above are the only pixel inputs.
+
+#### 3. Generation or transformation
+
+Operation: crop/compression only  
+Reviewed data/code paths and versions: [renderer and inputs](assets/olmec/render.cjs) SHA-256 `0246a87d79b9afc4c2d6a9d997e96570d5f23fa59393374785908ef53df31658`. Node.js, Sharp 0.35.3, 2026-12-24.
+
+```text
+No generation. Dwyer crop x376 y55 w214 h251, resized to 642 by 753. Sauber crop x599 y26 w204 h239, resized to 642 by 753. Join with 14 px gap, keep the original colors and separation. PNG master, JPEG 96 4:4:4 runtime. No new strokes. The two-view adaptation uses CC BY-SA 3.0.
+```
+
+#### 4. Accepted final image
+
+![An interrupted picture](assets/olmec/cuts.png)
+
+- Master `docs/research/assets/olmec/cuts.png`, 1298 × 753, SHA-256 `43c087a5a9f8c90bef33d8a560ed4867951cd0079d9f3d62e2d2ca0a7641484f`.
+- Runtime `public/images/olmec/cuts.jpg`, SHA-256 `5e847ad1b8e16fb78d149a43d35e04b622a16ff6e1e889876579f765f87371f0`.
+- Fallback `public/images/optimized/olmec/cuts.optimized.webp`, ql-v1 SHA-256 `31de301c6960e2c19bc97fb52877b7b0165cf6c52818b00ac9a730dbdd9e8567`.
+- Reviewer/date/status: Codex visual review, 2026-12-24, accepted for the approved teaching purpose.
+- Fidelity verdict: In the left view the two surviving pits interrupt the left edge of piece 4. The second view makes the scratched lines easier to see. The blades retain their separation, without completing lost marks.
+- Lesson-size review: The dark edge pits and the interrupted marks can be found in the two crops. A single wide shot lost these details. Zoom helps with fine lines.
+
+### media.olmec.hero — Opening painting
+
+#### 1. Reasoning and source basis
+
+A fingertip at the foot of a miniature shows the care it could take to stand a stone figure upright.
+
+claim.olmec.figures, claim.olmec.floor. [La Venta Offering 4, size and sand setting](https://smarthistory.org/offering-4-la-venta/), Gillespie fig. 3.2 and Brittenham plate 1
+
+A fragmentary view of an imagined miniature, with no claim to identify a particular figure. The gesture, shadows and sculptural details are interpretive. The separate licensed group photo supplies the evidence.
+
+#### 2. Reference image or reviewed data actually used
+
+Text-led atmospheric reconstruction. The historical inputs are the passages and factual relationships above, reviewed 2026-12-24. No image was used as a generation input. No named object, physical specimen or measured site was reproduced. The crop below is an output check. It is not source evidence.
+
+#### 3. Generation or transformation
+
+Original Chronos artwork, OpenAI ImageGen, 2026-12-24. Public display, cropping and compression permitted. The initial generation batch could not be recovered from the tool result. The retained generation used the same brief. No scanned or photographed input.
+
+```text
+One original wide landscape 16:9 historical oil painting for the Chronos collection. A sophisticated contemporary museum painter with bold broken brushwork: visible loaded bristle marks and scumbles, lost and found edges, a few tactile impasto ridges catching low raking sunlight. Mature, dramatic, urgent and deeply human. Chiaroscuro with an earthy restrained palette, oxidized green-blue half shadows, rich umber and subtle warm golden light. A luminous focal point against large expressive, quiet shapes. Let one moment tell the whole story. No airbrushed surfaces, 3D render, photo, illustration outlines, comic book, kids' storybook colors, ornamental borders, words, signature, letters or diagrams. Full bleed, unframed. Compose for a very wide landscape crop with the key subject centered in the middle horizontal band, also working with the two ends trimmed. Extreme close-up at ground level. Humid Gulf lowlands of ancient Mexico. A brown adult fingertip presses and banks warm reddish fine sand just beside the base of a little carved greenstone human figure planted upright in sand. The intimate scale of a miniature. Crop tight, showing ONLY a pair of tiny simplified blocky legs with stubby feet of dark moss-green polished stone, barely a finger width each, parting slightly as they descend into the sand. They enter from the top edge. A few blurred slender dark-green vertical forms behind in deep shadow hint at companions. The light skims grains of sand and the pressing fingertip at the center. Use a real adult hand, the rest of the hand trailing off to one side. No heads, torso, face, clothing, tools or jewelry in frame. The sand and the gesture carry the scene. An imagined action with generic forms, no attempt at reproducing a particular sculpture or archaeological arrangement.
+```
+
+#### 4. Accepted final image
+
+| Wide lesson crop | Full master and phone composition |
+| --- | --- |
+| ![Wide composition](assets/olmec/hero-wide.jpg) | ![Opening painting](assets/olmec/hero.png) |
+
+- Master docs/research/assets/olmec/hero.png (1672 × 941), SHA-256 5b00e21f475799244f00d895fd5e3744790e36798b9436264e4da6ba573ae6e7.
+- Runtime JPEG public/images/lessons/olmec/hero.jpg (quality 95, 4:4:4), SHA-256 6b095f91d1db2f597f6fc07a072f60a2e8bd443c8266665f51cf1954c92d65c1.
+- Reviewer/date/status: Chronos editorial review, 2026-12-24, accepted for the release candidate under Carlin’s approved brief.
+- Fidelity verdict: A fragmentary view of an imagined miniature, with no claim to identify a particular figure. The gesture, shadows and sculptural details are interpretive. The separate licensed group photo supplies the evidence. The central gesture or contrast stays visible at both widths. No measured detail or historical writing asserted.
+- Optimized fallback public/images/optimized/olmec/hero.optimized.jpg, SHA-256 6b095f91d1db2f597f6fc07a072f60a2e8bd443c8266665f51cf1954c92d65c1.
+
+## Final sign-off
+
+Research checkpoint response (owner touchpoint 1): approved 2026-12-24.  
+Prototype approval (owner touchpoint 2): approved 2026-12-24 at [this revision](https://github.com/dev-vibe/chronos-learning/commit/7c84299be83ef3b2bbe8e187d3f045123c80c4c6).  
+Implementation and release gates: pending  
+Publication: [PR #123](https://github.com/dev-vibe/chronos-learning/pull/123), pending media release and merge  
+Owner hosted check (owner touchpoint 3): pending

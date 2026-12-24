@@ -8,20 +8,23 @@ export const olmecReview: LessonPrototypeReview = {
     {
       sectionId: "section.olmec.figures",
       kind: "reconstruction",
-      status: "planned",
+      status: "ready",
+      mediaId: "media.olmec.hero",
       purpose: "Why stand little figures up if you mean to bury them? Imagine a hand packing reddish sand around their feet. The pose and lighting are imagined."
     },
     {
       sectionId: "section.olmec.figures",
       kind: "map",
-      status: "planned",
+      status: "ready",
+      mediaId: "media.olmec.locator",
       purpose: "Find southern Mexico on the Gulf. San Lorenzo lies west of La Venta. Two areas with matching jade lie southeast in Guatemala. The route is unknown."
     },
     {
       sectionId: "section.olmec.head",
       kind: "evidence",
-      status: "planned",
-      purpose: "Compare a frowning face taller than a person with the rough back of the same boulder at San Lorenzo. Head 8 is 2.2 meters tall."
+      status: "ready",
+      mediaId: "media.olmec.head",
+      purpose: "Find the hooks above a frowning face taller than a person. The text describes the rough back. Head 8 is 2.2 meters tall."
     },
     {
       sectionId: "section.olmec.city",
@@ -32,13 +35,15 @@ export const olmecReview: LessonPrototypeReview = {
     {
       sectionId: "section.olmec.jade",
       kind: "evidence",
-      status: "planned",
+      status: "ready",
+      mediaId: "media.olmec.group",
       purpose: "Find six upright stones behind the little figures. The greenest of the six differs from the five pale ones. Show the whole group before moving closer."
     },
     {
       sectionId: "section.olmec.ornament",
       kind: "evidence",
-      status: "planned",
+      status: "ready",
+      mediaId: "media.olmec.cuts",
       purpose: "Trace the interrupted picture on pieces 3 and 4. On one edge of piece 4 there are still holes for hanging it."
     },
     {

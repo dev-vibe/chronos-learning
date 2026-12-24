@@ -738,6 +738,66 @@
       ]
     },
     {
+      "id": "media.olmec.cuts",
+      "collection": "olmec",
+      "sourcePath": "public/images/olmec/cuts.jpg",
+      "fallbackPath": "/images/optimized/olmec/cuts.optimized.webp",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.olmec.group",
+      "collection": "olmec",
+      "sourcePath": "public/images/olmec/group.jpg",
+      "fallbackPath": "/images/optimized/olmec/group.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.olmec.head",
+      "collection": "olmec",
+      "sourcePath": "public/images/olmec/head.jpg",
+      "fallbackPath": "/images/optimized/olmec/head.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.olmec.hero",
+      "collection": "olmec",
+      "sourcePath": "public/images/lessons/olmec/hero.jpg",
+      "fallbackPath": "/images/optimized/olmec/hero.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.olmec.locator",
+      "collection": "olmec",
+      "sourcePath": "public/images/olmec/locator.png",
+      "fallbackPath": "/images/optimized/olmec/locator.optimized.webp",
+      "preset": "drawing",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
       "id": "media.pyramids.giza-evidence-chain",
       "collection": "pyramids",
       "sourcePath": "public/images/evidence/pyramids-giza-evidence-chain.jpg",
