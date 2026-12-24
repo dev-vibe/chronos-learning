@@ -1,5 +1,7 @@
 # Hundred Schools: Competing Ways to Order Society research and editorial note
 
+> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+
 ## Owner decision card (Stage 3B)
 
 In a Mohist story, Mozi unbuckles his belt and makes it the wall of a city a king wants to attack. **How could a ruler stop people hurting others when it paid to do so?**
@@ -120,3 +122,83 @@ Searched across roughly 1976–2026 with older translations, commentaries and tr
 Packet shared: 2026-12-24 direction handoff via [draft PR #133](https://github.com/dev-vibe/chronos-learning/pull/133), [decision card](#owner-decision-card-stage-3b).  
 Product-owner response: Pending.  
 Follow-up research and disposition: None yet. Stop at Stage 3B until Carlin responds.
+
+## Direction approval
+
+Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+
+[Approved packet](https://github.com/dev-vibe/chronos-learning/blob/4c593e53b3073bec506bf9ee8744a27a52a86d3d/docs/research/hundred-schools-competing-ways-to-order-society.md)
+
+## Claim ledger
+
+| Claim | Reading | Support |
+| --- | --- | --- |
+| claim.wh37.story1 | In the Mohist account, Chu’s king accepts Mozi’s comparison with a wealthy thief and still expects his siege ladders to bring victory. | source.wh37.mo50, source.wh37.war |
+| claim.wh37.story2 | The Mohist account adds a model contest and news of defenders before the king withdraws, while a parallel account ends after the theft comparison. | source.wh37.mo50, source.wh37.zg32, source.wh37.war |
+| claim.wh37.story3 | Amid expanding armies in late Zhou China, Mohists urged care across borders and some specialized in defending cities. | source.wh37.fa, source.wh37.mo15, source.wh37.moh, source.wh37.war |
+| claim.wh37.story4 | The Analects recommends example and ritual, the Laozi warns against excessive prohibitions, and the Han Feizi urges rulers to judge officials by their assigned duties. | source.wh37.an2, source.wh37.conf, source.wh37.la57, source.wh37.lao, source.wh37.hf7, source.wh37.fa |
+| claim.wh37.story5 | Qin rewarded military achievement with rank, and the later Han emperor Wu approved possible dismissal for officials who failed to seek candidates of integrity. | source.wh37.fa, source.wh37.hs6, source.wh37.rec, source.wh37.conf |
+
+## Central claim support
+
+| Claim | Source | Locator | Review |
+| --- | --- | --- | --- |
+| claim.wh37.story1 | source.wh37.mo50 | Passage — Ch. 50, opening ladder, theft comparison, king’s first concession, 解帶爲城 to 吾請無攻宋矣, rain coda. Belt, model contest, pupils at Song, reversal | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh37.story1 | source.wh37.war | Passage — pp. 145–146, n. 33, *Gongshu* 50/8–13 and following analysis, start of §3.2. Diplomacy backed by defense | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh37.story2 | source.wh37.mo50 | Passage — Ch. 50, opening ladder, theft comparison, king’s first concession, 解帶爲城 to 吾請無攻宋矣, rain coda. Belt, model contest, pupils at Song, reversal | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh37.story2 | source.wh37.zg32 | Passage — Item 2 公輸般為楚設機, through 請無攻宋. Distinguish following 鮑本 and 補曰 notes, which discuss defense | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh37.story2 | source.wh37.war | Passage — pp. 145–146, n. 33, *Gongshu* 50/8–13 and following analysis, start of §3.2. Diplomacy backed by defense | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh37.story3 | source.wh37.fa | Passage — §§1–1.2 classification, warfare and bureaucracy, §3.2 Qin ranks and *Book of Lord Shang* 17.1–2, §4.1 promotion, §7 imperial survival and erosion | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh37.story3 | source.wh37.mo15 | Passage — Ch. 15, opening diagnosis through 視人之國若視其國 and first difficulty objection. Narrow concern encourages aggression, leaders can encourage demanding conduct | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh37.story3 | source.wh37.moh | Passage — §§1–2, early biographical limits, defensive specialists, inclusive care and aggression, §7 opening | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh37.story3 | source.wh37.war | Passage — pp. 145–146, n. 33, *Gongshu* 50/8–13 and following analysis, start of §3.2. Diplomacy backed by defense | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh37.story4 | source.wh37.an2 | Passage — 2.1, 2.3.1–2, moral example and ritual versus evading penalties without shame | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh37.story4 | source.wh37.conf | Passage — §2 Guodian and attribution, §3 ritual and respect for parents, §5 family roles, fitness for office and Han interpretations | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh37.story4 | source.wh37.la57 | Passage — Ch. 57 complete, army, prohibitions, thieves and people changing themselves | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh37.story4 | source.wh37.lao | Passage — §§1–3, Han category and Guodian M1 group A incl. material corresponding to 57, variant ch. 19, §7 nonaction and desire | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh37.story4 | source.wh37.hf7 | Passage — Ch. 7, printed pp. 30–32, ruler reserves sanctions, matches duties and results, keepers of hat and robe | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh37.story4 | source.wh37.fa | Passage — §§1–1.2 classification, warfare and bureaucracy, §3.2 Qin ranks and *Book of Lord Shang* 17.1–2, §4.1 promotion, §7 imperial survival and erosion | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh37.story5 | source.wh37.fa | Passage — §§1–1.2 classification, warfare and bureaucracy, §3.2 Qin ranks and *Book of Lord Shang* 17.1–2, §4.1 promotion, §7 imperial survival and erosion | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh37.story5 | source.wh37.hs6 | Passage — Yuanguang 1, winter month 11, call for nominations. Yuanshuo 1, winter month 11, edict and approved reply ending 不察廉，不勝任也，當免。奏可. Failure to seek out integrity could merit dismissal | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh37.story5 | source.wh37.rec | Passage — pp. 15–16, n. 33, early distinction between filial and incorrupt candidates, changes to quotas | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh37.story5 | source.wh37.conf | Passage — §2 Guodian and attribution, §3 ritual and respect for parents, §5 family roles, fitness for office and Han interpretations | Codex research pass close-reviewed 2026-12-24 |
+
+## Content triage
+
+How could a ruler stop people from hurting others when they stood to gain from it?
+
+Kid’s answer — In ancient China, thinkers debated whether rulers could teach people to do right by setting an example, making fewer rules or rewarding good work.
+
+Keep the five turns below. Reserve the wider scholarship and challenges above for author reference.
+
+## Learning blueprint
+
+Retrieve: lesson.china.zhou-mandate-and-order — Why did the Zhou think Heaven might take away their right to rule?
+Extend: Put yourself in the place of an official who must recommend an honest person. How would you decide whose name to send to Emperor Wu?
+Revisit: In the story with the belt, the king likes Mozi’s argument about the thief. What still makes an attack tempting?
+Reasoning progression: Use competing ideas about governing to advise a king faced with dishonest officials.
+Transfer plan: Suppose a king’s officials keep some grain meant for hungry families. What would you advise the king to do? Use one of the ideas in “When rules backfire” to explain your advice in one or two sentences.
+Completion versus mastery: Both attempts count. Look for the reasoning in this example, allowing other defensible readings. A child might use the Han Feizi and advise checking how much grain families actually got before rewarding an official. They might also draw on the Analects and have the king share his own grain to teach by his actions. Accept other advice that explains how a lesson idea could help the families.
+
+## Section/component storyboard
+
+| Section | Heading | Form | Teaching point |
+| --- | --- | --- | --- |
+| section.wh37.story1 | A king and a thief | prose | In the Mohist account, Chu’s king accepts Mozi’s comparison with a wealthy thief and still expects his siege ladders to bring victory. |
+| section.wh37.story2 | Mozi takes off his belt | prose | The Mohist account adds a model contest and news of defenders before the king withdraws, while a parallel account ends after the theft comparison. |
+| section.wh37.story3 | Whose families count? | prose | Amid expanding armies in late Zhou China, Mohists urged care across borders and some specialized in defending cities. |
+| section.wh37.story4 | When rules backfire | prose | The Analects recommends example and ritual, the Laozi warns against excessive prohibitions, and the Han Feizi urges rulers to judge officials by their assigned duties. |
+| section.wh37.story5 | The search for honest people | prose | Qin rewarded military achievement with rank, and the later Han emperor Wu approved possible dismissal for officials who failed to seek candidates of integrity. |
+| section.wh37.think | Your turn | prompt | Use competing ideas about governing to advise a king faced with dishonest officials. |
+
+## Prototype review
+
+Owner decision pending. Media intentions only.
+
+Opening painting — Illustrate the Mohist story at the court of Chu. From just above the belt, frame the teacher Mozi reaching inside its loop to block the ladder maker’s next move. Keep both hands and the line of the belt sharp, with the king watching beyond them. Leave the palace and the design of the tiny defenses indistinct.
+
+Locator — Locate the rival states in eastern China. Mark Ying in Chu near the middle Yangtze, Song to the northeast and Qin farther west. Use approximate areas without fixed borders.
+
+Evidence — In section 2, set two short paraphrases side by side. End Strategies of the Warring States 32.2 at the king’s reply to the theft comparison. Continue Mozi chapter 50 through the contest with the belt and the news of defenders at Song. Mark where the king calls off the attack in each telling.
+
+Possible card — Mozi’s belt. Crop the illustration around the two hands on opposite sides of the belt. In the story, the king still expects to win until Mozi shows him how hard it could be to get across that line.
