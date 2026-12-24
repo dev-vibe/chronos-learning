@@ -1,5 +1,7 @@
 # Rome's Mediterranean Empire research and editorial note
 
+> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+
 ## Owner decision card (Stage 3B)
 
 **Reburrus had served Rome for at least 25 years. Only then did the emperor grant him citizenship. How could you lead Roman soldiers without being a Roman citizen?**
@@ -86,3 +88,143 @@ Access date 2026-12-24. Codex reviewed the specified passages and object descrip
 **Source brief.** [Ledger](#source-ledger) and [audit](#recent-challenge-audit-stages-3a-3b) support a comparison of imperial service and household obligations. Egypt makes the value of citizenship concrete through one tax. Other groups also had exemptions. The edict mentions cultivation, while fiscal evidence comes separately. Reserve Kopres's 3.9 × 5.2 cm receipt for an Investigation on maintaining irrigation. No link to the 104 order is known.
 
 **Owner decision.** Retain the two provinces and later change in citizenship, or revise by number. Packet prepared 2026-12-24 for [PR #143](https://github.com/dev-vibe/chronos-learning/pull/143). Handoff and Carlin's response pending. No further research requested yet. Stop before Stage 4.
+
+## Direction approval
+
+Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+
+[Approved packet](https://github.com/dev-vibe/chronos-learning/blob/50d7665b8f1e063466c10ef9a98a22ea3be052bb/docs/research/romes-mediterranean-empire.md)
+
+## Claim ledger
+
+| Claim | Reading | Support |
+| --- | --- | --- |
+| claim.wh47.story1 | Reburrus came from Spain and was serving as a cavalry officer in Britain when he gained citizenship after at least 25 years of service. | source.wh47.rib-103, source.wh47.rib-105, source.wh47.met-rule |
+| claim.wh47.story2 | The bronze copy names Reburrus and his father and records Trajan's grant of citizenship to the soldiers and their descendants on January 19, 103 CE. | source.wh47.rib-103, source.wh47.bm-plates |
+| claim.wh47.story3 | The governor's order in 104 CE called for a return home for the census and farm work and allowed workers needed in Alexandria to apply for permission to stay. | source.wh47.order, source.wh47.london, source.wh47.met-egypt, source.wh47.mich |
+| claim.wh47.story4 | Household registration helped officials assess a tax that many boys in Egypt owed from age fourteen and Roman citizens were exempt from. | source.wh47.baker, source.wh47.mundy, source.wh47.mich |
+| claim.wh47.story5 | Around 212 CE Caracalla extended Roman citizenship to nearly all free people in the empire, excluding enslaved people. | source.wh47.giessen, source.wh47.rib-103 |
+
+## Central claim support
+
+| Claim | Source | Locator | Review |
+| --- | --- | --- | --- |
+| claim.wh47.story1 | source.wh47.rib-103 | Passage — R1 outer face 14–31, translation, note 13. Serving officer, 19 January 103, marriage recognition and descendants | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh47.story1 | source.wh47.rib-105 | Passage — R1 translations 2401.2 and 2401.10. Compare 105 with 145/146 discharge wording | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh47.story1 | source.wh47.met-rule | Passage — Julio-Claudians ¶¶1–2, Five Good Emperors ¶¶1–2. Augustus, Senate, Trajan's dates and family | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh47.story2 | source.wh47.rib-103 | Passage — R1 outer face 14–31, translation, note 13. Serving officer, 19 January 103, marriage recognition and descendants | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh47.story2 | source.wh47.bm-plates | Passage — R1 1813,1211.1, description and dimensions. Two joined plates, 15.6 × 12.7 cm | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh47.story3 | source.wh47.order | Passage — R2 both full surviving passages, return, cultivation and Festus's permits | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh47.story3 | source.wh47.london | Passage — R2 col. 2, extent and custodial history. Alexandria origin, Arsinoite provenance, summer 104 | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh47.story3 | source.wh47.met-egypt | Passage — Opening six paragraphs. Conquest, governor, grain and port | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh47.story3 | source.wh47.mich | Passage — Inv. 158a, 4171 cols. 49–50, 5760a. Household declaration, tax payments and incoming cargo | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh47.story4 | source.wh47.baker | Passage — R2–3 printed pp. 33–34. District registration, poll tax from fourteen, citizen exemptions and canal labor | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh47.story4 | source.wh47.mundy | Passage — R3 p. 103, nn. 286–292. Tax liability from fourteen, earlier counts and workers away from home | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh47.story4 | source.wh47.mich | Passage — Inv. 158a, 4171 cols. 49–50, 5760a. Household declaration, tax payments and incoming cargo | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh47.story5 | source.wh47.giessen | Passage — R3 §§I–II, pp. 1–6, fig. 2. Scope, dating and exclusions | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh47.story5 | source.wh47.rib-103 | Passage — R1 outer face 14–31, translation, note 13. Serving officer, 19 January 103, marriage recognition and descendants | Codex research pass close-reviewed 2026-12-24 |
+
+## Content triage
+
+How could Reburrus lead Roman soldiers before he was a Roman citizen?
+
+Kid’s answer — Rome depended on people across its empire to defend its borders and feed its cities, yet many who did that work spent their lives without the rights of Roman citizens.
+
+Keep the five turns below. Reserve the wider scholarship and challenges above for author reference.
+
+## Learning blueprint
+
+Retrieve: lesson.egypt.nile-state — What jobs did people do when a boat carrying grain reached a landing on the Nile?
+Extend: You unload ships carrying timber in Alexandria. What would you tell the officer if you wanted permission to stay?
+Revisit: Reburrus had served Rome for at least 25 years. What changed for him on the day of Trajan's grant?
+Reasoning progression: Use the rights listed in a soldier's grant to work out how citizenship could change what a family owed in taxes.
+Transfer plan: Picture a boy in Egypt turning fourteen in 104 CE. His father just received a grant like Reburrus's. How could that change the boy's tax bill? Use the story to answer in one or two sentences.
+Completion versus mastery: Both attempts count. Look for the reasoning in this example, allowing other defensible readings. The grant would make the boy a citizen along with his father. He would owe nothing for the tax many boys in Egypt began paying at fourteen. Other taxes could still apply.
+
+## Section/component storyboard
+
+| Section | Heading | Form | Teaching point |
+| --- | --- | --- | --- |
+| section.wh47.story1 | Orders from a horseman | prose | Reburrus came from Spain and was serving as a cavalry officer in Britain when he gained citizenship after at least 25 years of service. |
+| section.wh47.story2 | Two small bronze plates | prose | The bronze copy names Reburrus and his father and records Trajan's grant of citizenship to the soldiers and their descendants on January 19, 103 CE. |
+| section.wh47.story3 | Who could stay in Alexandria? | prose | The governor's order in 104 CE called for a return home for the census and farm work and allowed workers needed in Alexandria to apply for permission to stay. |
+| section.wh47.story4 | A tax at fourteen | prose | Household registration helped officials assess a tax that many boys in Egypt owed from age fourteen and Roman citizens were exempt from. |
+| section.wh47.story5 | Three generations at once | prose | Around 212 CE Caracalla extended Roman citizenship to nearly all free people in the empire, excluding enslaved people. |
+| section.wh47.think | Your turn | prompt | Use the rights listed in a soldier's grant to work out how citizenship could change what a family owed in taxes. |
+
+## Prototype review
+
+Owner decision pending. Media intentions only.
+
+Opening painting — Reconstruct a Roman cavalry troop turning up a muddy track in Britain around 103 CE. At the head of the column, Reburrus twists in his saddle to signal the riders behind him. Frame him between the ears of a following horse, with light catching the wet bronze of helmets against a dark bank of trees. Use early second-century cavalry equipment and saddles without stirrups. The action and likeness are imagined.
+
+Locator — Show the Mediterranean with Spain at its western end, Rome in Italy and Alexandria on the coast of Egypt beside the Nile delta. Extend north to Britain. Distinguish the home of Reburrus from the place he served without drawing a guessed route.
+
+Evidence — In section 2 show the joined bronze plates of the Malpas diploma, British Museum 1813,1211.1, at their actual scale beside a ruler. Enlarge the lines naming Reburrus and his father on the outer face. Pair the detail with a plain English reading of the grant to children and descendants.
+
+Possible card — Reburrus's bronze citizenship grant. Pick out his name among the crowded lines on the small plates and the date when an officer already leading Roman troops became a citizen.
+
+## Learner-prototype review
+
+Prototype lesson ID: lesson.rome.mediterranean-empire
+
+Integrated preview commit: ef7b267eff794ec199082e8057f798b98afdcf2a
+
+Preview route: https://chronos-learning-1nb03tihu-dev-vibes-projects.vercel.app/learn/lesson.rome.mediterranean-empire
+
+Validation tier: high-risk
+
+Deterministic prototype gate: pass
+
+### Targeted passes (Stage 14D)
+
+Independent editorial reader with learner export, feedback, intended section points and takeaway. First pass before revisions.
+
+| Area | Finding |
+| --- | --- |
+| names | “Trajan” and “Caracalla” help distinguish two grants. “Another Roman cavalry officer” needs a clear cue that the story has shifted from Britain to Egypt. |
+| points | “103 CE to around 212 CE” competes with “27 BCE-235 CE.” “Workers in Egypt had a reason to seek out” implies action beyond what the order records. Describe who could apply. |
+| words | “Who would unload them?” suggests a specific job without evidence about applicants. “The grant left enslaved people out. They remained enslaved” repeats the same idea. |
+| questions | Q1 is direct recall. Retry A “Who was giving orders … before the grant?” usefully checks sequence. Q2 combines the family grant and tax rule well. Keep “could” because only “many boys” owed the tax. Remove “The boy would.” |
+
+The date line now covers the roster period. The order sets eligibility to apply for permission. We do not know who applied. Kept the tax question as transfer.
+
+### Kid read (Stage 14C)
+
+Independent editorial read. The cold reader had the story only before retelling, followed by the questions and then the options. These are proxy readers. No child participated.
+
+Unaided retelling and first reaction — Rome needed so many soldiers that a guy from Spain could be in charge of some for Rome without even being a citizen. I wondered why we suddenly went to Egypt, but then two kids turning fourteen could owe different taxes just because one was a citizen. Later one emperor made almost every free person a citizen all at once.
+
+First restatements in the reader’s words — 1. What did the emperor give the soldier after all those years? Yes. 2. Does the dad getting the same thing change what his kid owes at fourteen, and why? Yes.
+
+Answers — 1. C. He already led riders, but Trajan’s grant gave him citizen rights. 2. A grant like that would cover the son too. As a citizen he wouldn’t owe the particular tax many boys started paying at fourteen.
+
+Section points and picture — Horseman — Rome needed soldiers from all over, even noncitizens. Words — riders, rights and counting households. Plates — the soldier’s proof covered his family too. Alexandria — workers could ask to stay during the count. Tax — citizenship changed a boy’s bill. Generations — nearly all free people got rights at once, excluding enslaved people.
+
+Reader notes — I picture the soldier holding two little metal plates with his name on them. I’d tap census. I wondered what unloading ships had to do with being a citizen until we got to taxes.
+
+Independent feedback read — A asks me to find who already commanded the riders in “Orders from a horseman”. B sends me to the same section for where Reburrus was already serving. Neither states what he gained.
+
+Question lint — no outstanding wording flags.
+
+### Author quality check (Stage 14B)
+
+Codex • 2026-12-24. Checked in the combined Learn preview. Final media and child feedback are still outstanding.
+
+| Area | Result | Evidence |
+| --- | --- | --- |
+| Mental model and meaning | pass | Rome depended on people across its empire to defend its borders and feed its cities, yet many who did that work spent their lives without the rights of Roman citizens. |
+| Section points and headings | pass | Orders from a horseman → Two small bronze plates → Who could stay in Alexandria? → A tax at fourteen → Three generations at once |
+| Cumulative learning | pass | What jobs did people do when a boat carrying grain reached a landing on the Nile? Use the rights listed in a soldier's grant to work out how citizenship could change what a family owed in taxes. |
+| Momentum and story | pass | How could Reburrus lead Roman soldiers before he was a Roman citizen? Around 212 CE Caracalla extended Roman citizenship to nearly all free people in the empire, excluding enslaved people. |
+| Cognitive load | pass | cavalry, Roman citizenship, census have word help. The reading uses five short sections. |
+| Prompt fit | pass | 1. C. He already led riders, but Trajan’s grant gave him citizen rights. 2. A grant like that would cover the son too. As a citizen he wouldn’t owe the particular tax many boys started paying at fourteen. |
+| Evidence reasoning and proportionality | pass | The governor's order in 104 CE called for a return home for the census and farm work and allowed workers needed in Alexandria to apply for permission to stay. See the ledger and challenge audit for the limits. |
+| First encounter | pass | Horseman — Rome needed soldiers from all over, even noncitizens. Words — riders, rights and counting households. Plates — the soldier’s proof covered his family too. Alexandria — workers could ask to stay during the count. Tax — citizenship changed a boy’s bill. Generations — nearly all free people got rights at once, excluding enslaved people. |
+| Visual value | pass | In section 2 show the joined bronze plates of the Malpas diploma, British Museum 1813,1211.1, at their actual scale beside a ruler. Enlarge the lines naming Reburrus and his father on the outer face. Pair the detail with a plain English reading of the grant to children and descendants. |
+| Next action | pass | Opened via the dropdown. Both attempts unlock Finish. The saved result survives reload. |
+| Research integrity | pass | Explicit source links and locators above. Retain the scope and exceptions in the research ledger. |
+| Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
+| Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
+
+Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.

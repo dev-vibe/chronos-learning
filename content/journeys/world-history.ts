@@ -66,5 +66,13 @@ export const worldHistoryJourney: Journey = {
         { id: 'entry.world-history.epic-law-and-public-argument', lessonId: 'lesson.greece.epic-law-and-public-argument', position: 4, required: true, framing: "Follow a rainbow from Homer’s battle scene to a traveling poet who challenged his stories about the gods." },
       ],
     },
+    {
+      id: 'chapter.world-history.continental-empires-and-belief-networks',
+      title: 'Continental Empires and Belief Networks',
+      position: 3,
+      entries: [
+        { id: 'entry.world-history.mediterranean-empire', lessonId: 'lesson.rome.mediterranean-empire', position: 0, required: true, framing: "Meet a horseman from Spain serving in Britain, then cross the Mediterranean to see what Roman citizenship was worth to a boy in Egypt." },
+      ],
+    },
   ],
 };
