@@ -391,7 +391,7 @@ export const wh34Content: AuthoredContentModule = {
         },
         {
           "label": "The person can keep their body alive forever.",
-          "feedback": "Revisit “Desire and another life”. What does the teacher say can happen after a person dies?",
+          "feedback": "Revisit “Desire and another life”. What does Yajnavalkya say happens after death when no desires remain?",
           "id": "option.wh34.choice3"
         }
       ],

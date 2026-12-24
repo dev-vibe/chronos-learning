@@ -439,7 +439,7 @@ export const wh37Content: AuthoredContentModule = {
       "options": [
         {
           "label": "He thinks Song has more land than his own state.",
-          "feedback": "Look again at “A king and a thief”. Which neighbor does Mozi compare to the rich man?",
+          "feedback": "Look again at “A king and a thief”. Which ruler already has more land?",
           "id": "option.wh37.choice1"
         },
         {

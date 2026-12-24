@@ -381,8 +381,8 @@ export const wh46Content: AuthoredContentModule = {
       "kind": "concise-explanation",
       "required": true,
       "minimumResponseLength": 20,
-      "question": "Imagine two advisers agree on every word they copied from the same stone. Would they have to give the emperor the same advice? Use Cai’s warning about thunder to explain your answer in one or two sentences.",
-      "hint": "Look back at “Thunder over the court”. How did Cai use a passage about winds? You could start with “One adviser might think…”",
+      "question": "Another adviser reads the same words about destructive winds as Cai Yong. Could that adviser still disagree with Cai about what the thunder meant? Explain how in one or two sentences.",
+      "hint": "Look back at “Thunder over the court”. What did the old commentary discuss? What did Cai think the emperor should worry about?",
       "explanation": "The advisers could agree on the words and disagree about what a ruler should do. For instance, Cai read an old teaching about winds as a warning about punishments, while another adviser might think it had little to do with the thunder."
     }
   ]

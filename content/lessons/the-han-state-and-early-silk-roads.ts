@@ -371,13 +371,13 @@ export const wh45Content: AuthoredContentModule = {
       "lessonId": "lesson.china.han-state-and-silk-roads",
       "kind": "supported-selection",
       "required": true,
-      "question": "Why did Emperor Wu send people to look for a way through India?",
+      "question": "What news from Bactria gave Emperor Wu a reason to look for a way through India?",
       "hint": "Look back at “Where the traders bought them”. What did Zhang ask people in Bactria?",
       "explanation": "Traders from Bactria had bought goods from southwestern China in India. Zhang thought envoys might be able to reach Bactria that way too.",
       "options": [
         {
           "label": "The Yuezhi had agreed to meet Han soldiers there.",
-          "feedback": "Read “An offer to fight together”. How much help did the Yuezhi agree to give Zhang?",
+          "feedback": "Read “An offer to fight together”. Did Zhang get a promise of help from the Yuezhi?",
           "id": "option.wh45.choice1"
         },
         {
