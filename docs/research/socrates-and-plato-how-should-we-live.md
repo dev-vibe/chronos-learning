@@ -1,5 +1,7 @@
 # Socrates and Plato: How Should We Live? research and editorial note
 
+> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+
 ## Owner decision card (Stage 3B)
 
 In Plato’s story, dawn is breaking in an Athenian prison. Crito has money and friends ready to help Socrates escape his death sentence. **Why would Socrates say no when his children still need him?**
@@ -103,3 +105,78 @@ Judgments or further research requested from product owner: Approve this directi
 Packet shared (date/link): Pending handoff via [draft PR #136](https://github.com/dev-vibe/chronos-learning/pull/136).  
 Product-owner response (date and reference): Pending.  
 Follow-up research and disposition: Await direction before Stage 4.
+
+## Direction approval
+
+Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+
+[Approved packet](https://github.com/dev-vibe/chronos-learning/blob/911f9a429f02764ce3f441207f803178b8241753/docs/research/socrates-and-plato-how-should-we-live.md)
+
+## Claim ledger
+
+| Claim | Reading | Support |
+| --- | --- | --- |
+| claim.wh40.story1 | Plato opens his account of the proposed escape with Crito visiting Socrates before dawn and later has him appeal to Socrates as a father. | source.wh40.prison, source.wh40.nails, source.wh40.lane |
+| claim.wh40.story2 | Plato describes young imitators and has Socrates use horse training to challenge his accuser’s claim about who improves the young. | source.wh40.defense, source.wh40.nails, source.wh40.lane |
+| claim.wh40.story3 | In Plato’s dialogue the friends weigh a trainer’s judgment against a crowd’s and agree that suffering a wrong cannot excuse doing one. | source.wh40.prison |
+| claim.wh40.story4 | Plato’s Socrates accepts the Laws’ case against escape yet says in his defense that he would refuse a hypothetical demand to stop questioning people. | source.wh40.prison, source.wh40.defense, source.wh40.lane |
+| claim.wh40.story5 | Xenophon also reports the refusal but tells it differently, and Aristotle later studied among the thinkers who gathered around Plato at the Academy. | source.wh40.nails, source.wh40.xen, source.wh40.prison, source.wh40.academy |
+
+## Central claim support
+
+| Claim | Source | Locator | Review |
+| --- | --- | --- | --- |
+| claim.wh40.story1 | source.wh40.prison | Passage — 43a–46a waking, money, refuge, children. 46b–49e trainer, justice, retaliation. 50a–54e Laws, agreement and refusal | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh40.story1 | source.wh40.nails | Passage — §§2.1–2.2 competing portraits, §3 entries 404–399 defeat, restoration, indictment, verdict and execution | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh40.story1 | source.wh40.lane | Passage — §§3.1–3.2 charges and civic stakes, possible political prosecution, 29c–d, rival readings of Laws | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh40.story2 | source.wh40.defense | Passage — 23c–25b imitators, indictment, Meletus and horse trainers. 29c–30b divine duty and character. 38b–c fine and sentence | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh40.story2 | source.wh40.nails | Passage — §§2.1–2.2 competing portraits, §3 entries 404–399 defeat, restoration, indictment, verdict and execution | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh40.story2 | source.wh40.lane | Passage — §§3.1–3.2 charges and civic stakes, possible political prosecution, 29c–d, rival readings of Laws | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh40.story3 | source.wh40.prison | Passage — 43a–46a waking, money, refuge, children. 46b–49e trainer, justice, retaliation. 50a–54e Laws, agreement and refusal | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh40.story4 | source.wh40.prison | Passage — 43a–46a waking, money, refuge, children. 46b–49e trainer, justice, retaliation. 50a–54e Laws, agreement and refusal | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh40.story4 | source.wh40.defense | Passage — 23c–25b imitators, indictment, Meletus and horse trainers. 29c–30b divine duty and character. 38b–c fine and sentence | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh40.story4 | source.wh40.lane | Passage — §§3.1–3.2 charges and civic stakes, possible political prosecution, 29c–d, rival readings of Laws | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh40.story5 | source.wh40.nails | Passage — §§2.1–2.2 competing portraits, §3 entries 404–399 defeat, restoration, indictment, verdict and execution | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh40.story5 | source.wh40.xen | Passage — Opening report from Hermogenes and paragraph at notes 42–43, aging, no counterproposal, joke about escaping death | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh40.story5 | source.wh40.prison | Passage — 43a–46a waking, money, refuge, children. 46b–49e trainer, justice, retaliation. 50a–54e Laws, agreement and refusal | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh40.story5 | source.wh40.academy | Passage — Introduction, §3 and §§3a–b, gathering outside walls, varied inquiry, Aristotle and gradual formation | Codex research pass close-reviewed 2026-12-24 |
+
+## Content triage
+
+Why would Socrates turn down a chance to escape when his children still needed him?
+
+Kid’s answer — In Plato’s story, Socrates thinks that escaping would hurt the city’s courts even if the jury was wrong to condemn him.
+
+Keep the five turns below. Reserve the wider scholarship and challenges above for author reference.
+
+## Learning blueprint
+
+Retrieve: lesson.greece.epic-law-and-public-argument — In the Greek town of Dreros, what happened to a judge’s decisions if he took the job again too soon?
+Extend: Socrates would keep asking questions even if a court told him to stop. How could he say that and still refuse to escape?
+Revisit: In Plato’s story, why do the Laws object to the escape?
+Reasoning progression: Weigh Crito’s worry as a father’s friend against the answer Socrates imagines the Laws giving him.
+Transfer plan: The Laws count on friends to care for the boys. Does that settle Crito’s worry for you? Give one reason from the story in a sentence or two.
+Completion versus mastery: Both attempts count. Look for the reasoning in this example, allowing other defensible readings. Accept either view with a reason. Crito offers money and his friends offer a home, so the boys may have people they can count on. A child might also say that help from friends cannot replace growing up with a father.
+
+## Section/component storyboard
+
+| Section | Heading | Form | Teaching point |
+| --- | --- | --- | --- |
+| section.wh40.story1 | A visitor before sunrise | prose | Plato opens his account of the proposed escape with Crito visiting Socrates before dawn and later has him appeal to Socrates as a father. |
+| section.wh40.story2 | Who can train a horse? | prose | Plato describes young imitators and has Socrates use horse training to challenge his accuser’s claim about who improves the young. |
+| section.wh40.story3 | A trainer or a crowd? | prose | In Plato’s dialogue the friends weigh a trainer’s judgment against a crowd’s and agree that suffering a wrong cannot excuse doing one. |
+| section.wh40.story4 | The Laws speak up | prose | Plato’s Socrates accepts the Laws’ case against escape yet says in his defense that he would refuse a hypothetical demand to stop questioning people. |
+| section.wh40.story5 | Room for another voice | prose | Xenophon also reports the refusal but tells it differently, and Aristotle later studied among the thinkers who gathered around Plato at the Academy. |
+| section.wh40.think | Your turn | prompt | Weigh Crito’s worry as a father’s friend against the answer Socrates imagines the Laws giving him. |
+
+## Prototype review
+
+Owner decision pending. Media intentions only.
+
+Opening painting — Reconstruct the moment before Socrates wakes in Plato’s account. A gray-haired Crito sits close beside his sleeping friend in the dim prison. Catch the first light on Crito’s face and keep the two men alone in the frame.
+
+Locator — Locate Greece in the eastern Mediterranean, then Athens in the region of Attica on the Greek mainland.
+
+Evidence — In section 4, set two short paraphrases from Plato side by side. In the Apology at 29c–d Socrates imagines refusing an order to stop questioning people. In the Crito at 50a–b he imagines the Laws challenging him to defend his escape. Mark both scenes as arguments Socrates imagines.
+
+Possible card — Crito waits for Socrates to wake at dawn. In Plato’s dialogue the two friends have company once Socrates gives the laws of Athens a voice.
