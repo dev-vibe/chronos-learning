@@ -48,7 +48,7 @@ export const wh34Content: AuthoredContentModule = {
             {
               "id": "module.wh34.story2",
               "type": "prose",
-              "body": "The scholars have gathered for a sacrifice, a ceremony in which priests make offerings. Janaka, king of Videha on the Ganges plain, is paying for it. His own priest has a question for Yajnavalkya. Death takes everything in this world. How can the man paying for the sacrifice escape it?\n\nYajnavalkya points to the priest who recites sacred words at the fire. Yajnavalkya says that in the ceremony the priest’s voice and the sacred fire are one. Through that priest, he says, the king can escape death.\n\nFor the next scholar who steps forward, the trouble starts when a person dies and that voice falls silent.",
+              "body": "The scholars have gathered for a sacrifice, a ceremony in which priests make offerings. Janaka, king of Videha on the Ganges plain, is paying for it. His own priest has a question for Yajnavalkya. Death takes everything in this world. How can the man paying for the sacrifice escape it?\n\nThe priest chants for the king, so the king is the one who stands to gain from the ceremony. For Yajnavalkya, the sacred words the priest speaks and the fire burning in front of him are one. That is his answer to the king’s priest. The king can overcome death through the sacrifice.\n\nAnother scholar wants to know what happens to any of us when we die.",
               "claimIds": [
                 "claim.wh34.story2"
               ],
@@ -106,12 +106,12 @@ export const wh34Content: AuthoredContentModule = {
         {
           "id": "section.wh34.story5",
           "heading": "Desire and another life",
-          "purpose": "In the royal dialogue Yajnavalkya connects desire, resolve and action, identifies the self with brahman and describes freedom from return before Janaka offers a thousand.",
+          "purpose": "In the royal dialogue Yajnavalkya connects desire, resolve and action, and describes freedom from return before Janaka offers a thousand.",
           "modules": [
             {
               "id": "module.wh34.story5",
               "type": "prose",
-              "body": "Yajnavalkya tells the king that a deed starts with a desire. What you want shapes what you decide to do. Your decision leads to action. Think of the teacher wanting the herd, deciding to take it and giving his pupil the order.\n\nThe teacher calls a person’s deepest self the atman. He says this self is one with brahman, the reality behind everything. In his teaching, someone who clings to desires can come back after death to live another life. This return is called [[rebirth]].\n\nWhat if all those desires fall away? Then, says Yajnavalkya, the person can be free from having to return at all. This time, as a pupil, Janaka offers his teacher a thousand cows. We never hear whether he takes them.",
+              "body": "Yajnavalkya tells the king that a deed starts with a desire. What you want shapes what you decide to do. Your decision leads to action. Think of the teacher wanting the herd, deciding to take it and giving his pupil the order.\n\nWhat happens to the person who dies still wanting something? Yajnavalkya says that a person’s deepest self, the atman, can return to live another life. This return is called [[rebirth]].\n\nWhat if all those desires fall away? Then, says Yajnavalkya, the person can be free from having to return at all. This time, as a pupil, Janaka offers his teacher a thousand cows. We never hear whether he takes them.",
               "claimIds": [
                 "claim.wh34.story5"
               ],
@@ -291,7 +291,7 @@ export const wh34Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh34.story5",
-      "statement": "In the royal dialogue Yajnavalkya connects desire, resolve and action, identifies the self with brahman and describes freedom from return before Janaka offers a thousand.",
+      "statement": "In the royal dialogue Yajnavalkya connects desire, resolve and action, and describes freedom from return before Janaka offers a thousand.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -391,7 +391,7 @@ export const wh34Content: AuthoredContentModule = {
         },
         {
           "label": "The person can keep their body alive forever.",
-          "feedback": "Revisit “Desire and another life”. What does the teacher say can happen after a person dies?",
+          "feedback": "Revisit “Desire and another life”. What does Yajnavalkya say happens after death when no desires remain?",
           "id": "option.wh34.choice3"
         }
       ],

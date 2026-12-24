@@ -146,7 +146,7 @@ Carlin approved the research direction on 2026-12-24. The playable prototype awa
 | claim.wh34.story2 | At Janaka’s sacrifice the first challenger asks about overcoming death, and Yajnavalkya links the reciting priest, speech and fire in his answer. | source.wh34.olivelle, source.wh34.iit, source.wh34.hume |
 | claim.wh34.story3 | After discussing hands and action, the speakers withdraw to discuss a person’s fate, and the narrator reports their teaching about karma and becoming. | source.wh34.olivelle, source.wh34.hume, source.wh34.iit, source.wh34.black, source.wh34.medhananda |
 | claim.wh34.story4 | Vedic teachers passed on the early Upanishads orally, and the Brihadaranyaka Upanishad also portrays Janaka receiving instruction from Yajnavalkya. | source.wh34.black, source.wh34.olivelle, source.wh34.appleton, source.wh34.wynne |
-| claim.wh34.story5 | In the royal dialogue Yajnavalkya connects desire, resolve and action, identifies the self with brahman and describes freedom from return before Janaka offers a thousand. | source.wh34.olivelle, source.wh34.hume, source.wh34.iit, source.wh34.black, source.wh34.medhananda |
+| claim.wh34.story5 | In the royal dialogue Yajnavalkya connects desire, resolve and action, and describes freedom from return before Janaka offers a thousand. | source.wh34.olivelle, source.wh34.hume, source.wh34.iit, source.wh34.black, source.wh34.medhananda |
 
 ## Central claim support
 
@@ -199,7 +199,7 @@ Completion versus mastery: Both attempts count. Look for the reasoning in this e
 | section.wh34.story2 | The king’s priest challenges Yajnavalkya | prose | At Janaka’s sacrifice the first challenger asks about overcoming death, and Yajnavalkya links the reciting priest, speech and fire in his answer. |
 | section.wh34.story3 | Two scholars step away | prose | After discussing hands and action, the speakers withdraw to discuss a person’s fate, and the narrator reports their teaching about karma and becoming. |
 | section.wh34.story4 | The king becomes a pupil | prose | Vedic teachers passed on the early Upanishads orally, and the Brihadaranyaka Upanishad also portrays Janaka receiving instruction from Yajnavalkya. |
-| section.wh34.story5 | Desire and another life | prose | In the royal dialogue Yajnavalkya connects desire, resolve and action, identifies the self with brahman and describes freedom from return before Janaka offers a thousand. |
+| section.wh34.story5 | Desire and another life | prose | In the royal dialogue Yajnavalkya connects desire, resolve and action, and describes freedom from return before Janaka offers a thousand. |
 | section.wh34.think | Your turn | prompt | Trace a decision back to the desire that set it in motion. |
 
 ## Prototype review
@@ -213,3 +213,68 @@ Locator — Locate the Ganges plain in northern South Asia. Shade Kuru and Panch
 Evidence — In section 3, pair the hands that grasp in Brihadaranyaka Upanishad 3.2.7–8 with the hand the teacher asks for in 3.2.13. Show the two men stepping away from the gathering, leaving their private words unheard.
 
 Possible card — A thousand cows for the wisest scholar, then a thousand cows for a lesson on letting go of desire.
+
+## Learner-prototype review
+
+Prototype lesson ID: lesson.india.vedic-upanishadic-inquiry
+
+Integrated preview commit: ef7b267eff794ec199082e8057f798b98afdcf2a
+
+Preview route: https://chronos-learning-1nb03tihu-dev-vibes-projects.vercel.app/learn/lesson.india.vedic-upanishadic-inquiry
+
+Validation tier: high-risk
+
+Deterministic prototype gate: pass
+
+### Targeted passes (Stage 14D)
+
+Independent editorial reader with learner export, feedback, intended section points and takeaway. First pass before revisions.
+
+| Area | Finding |
+| --- | --- |
+| names | “King Janaka” and “Yajnavalkya” carry the story. “Videha” adds a place used once. The source stays unnamed despite “the same Upanishad”. Name the Brihadaranyaka once when identifying the text. |
+| points | The prize, priest, private talk, oral teaching and desire sequence are all present. “Janaka offers him a thousand cows” can sound like the opening prize again. Mark this as a separate offer and check whether the passage specifies cows. |
+| words | “The priest’s voice and the fire are one” needs a cue that the teacher links speech to fire in the ceremony. “Has a grip on us” leaves the link to deeds shaping people implicit. “Their talk” fits better than “the two scholars’ argument”. |
+| questions | Q1 is clear and its retries point to the passage. Q2’s “to win the king’s praise” names the desire learners should infer. Ask them to explain how refusing the herd could still come from desire, with an example of their own. |
+
+Distinguished the king’s second offer and clarified the priest’s claim within the ceremony. Kept the named desire in the imagined refusal because applying the teaching to a refusal is the reasoning task. The full text title is in the source record. Two revisions clarified that the priest chants on the king’s behalf and reduced abstract terms. Even the third reader found speech and fire puzzling. Keep this open for Carlin. All three retold the central reversal correctly. Final retelling — This teacher sent his pupil off with a thousand cows with gold on their horns before anyone even asked him a question to see if he deserved them! Then he taught the king that what you want shapes what you do, and if you die still wanting stuff, you might have to live another life. I bet he took the cows when the king offered them again, but I couldn’t figure out how the priest talking into a fire could stop the king from dying. I’d tap Upanishads because I didn’t know what the Vedas were yet. I didn’t need hints for either question. The part about the priest’s words and the fire being one lost me. Does beating death mean the king’s body stays alive forever? That made C look possible for a second, but the last part is about coming back for another life. I guessed the teacher took the cows again, even though it never says. The terminal showed replacement characters. Verified the UTF-8 export uses centered dots.
+
+### Kid read (Stage 14C)
+
+Independent editorial read. The cold reader had the story only before retelling, followed by the questions and then the options. These are proxy readers. No child participated.
+
+Unaided retelling and first reaction — A teacher grabbed a king’s prize of a thousand cows before anyone even asked him a question. He later told the king that wanting things shapes what you do and can keep you coming back to live again after you die. I got lost when the priest’s voice was supposed to be fire, but I still want to know if the teacher took the cows the second time.
+
+First restatements in the reader’s words — 1. What could happen if you stop wanting anything, according to the teacher? Yes. 2. Does turning down cows count as giving up all wants if you want praise instead? Explain. Yes.
+
+Answers — 1. B. If you let go of every desire, you can stop coming back after death. 2. No. Wanting the king to praise him still makes the scholar decide what to do.
+
+Section points and picture — Prize — a pupil drives away cows with gold on their horns before the contest. Words — what deeds and coming back mean. Priest — a man chants at the fire to help the king escape death. Scholars — they walk off holding hands to talk about how deeds shape you. King — pupils repeat old teachings and the king becomes a learner too. Desire — wanting leads to doing and hanging on to wants can mean another life.
+
+Reader notes — I’d tap karma. I still don’t see how the priest’s voice can be fire or how that saves the king. Atman and brahman came too close together. No answer guesses.
+
+Independent feedback read — A asks me to check the need for another life in “Desire and another life”. C sends me there for what can happen after death. Neither gives the answer, though C leaves two outcomes to sort through. Revised retry wording passed a new independent read of both wrong responses.
+
+Question lint — no outstanding wording flags.
+
+### Author quality check (Stage 14B)
+
+Codex • 2026-12-24. Checked in the combined Learn preview. Final media and child feedback are still outstanding.
+
+| Area | Result | Evidence |
+| --- | --- | --- |
+| Mental model and meaning | pass | The teacher who wanted the cows taught that what we want shapes what we do and that letting go of desire could end rebirth. |
+| Section points and headings | pass | The pupil takes the prize → The king’s priest challenges Yajnavalkya → Two scholars step away → The king becomes a pupil → Desire and another life |
+| Cumulative learning | pass | Why did the herders at Ganj Dareh keep so many female goats alive? Trace a decision back to the desire that set it in motion. |
+| Momentum and story | pass | Can a teacher who wants a thousand cows teach a king to be free of desire? In the royal dialogue Yajnavalkya connects desire, resolve and action, and describes freedom from return before Janaka offers a thousand. |
+| Cognitive load | revise | karma, Upanishads, rebirth have word help. The priest’s answer still puzzles readers. The reading uses five short sections. |
+| Prompt fit | pass | 1. B. If you let go of every desire, you can stop coming back after death. 2. No. Wanting the king to praise him still makes the scholar decide what to do. |
+| Evidence reasoning and proportionality | pass | After discussing hands and action, the speakers withdraw to discuss a person’s fate, and the narrator reports their teaching about karma and becoming. See the ledger and challenge audit for the limits. |
+| First encounter | pass | Prize — a pupil drives away cows with gold on their horns before the contest. Words — what deeds and coming back mean. Priest — a man chants at the fire to help the king escape death. Scholars — they walk off holding hands to talk about how deeds shape you. King — pupils repeat old teachings and the king becomes a learner too. Desire — wanting leads to doing and hanging on to wants can mean another life. |
+| Visual value | pass | In section 3, pair the hands that grasp in Brihadaranyaka Upanishad 3.2.7–8 with the hand the teacher asks for in 3.2.13. Show the two men stepping away from the gathering, leaving their private words unheard. |
+| Next action | pass | Opened via the dropdown. Both attempts unlock Finish. The saved result survives reload. |
+| Research integrity | pass | Explicit source links and locators above. Retain the scope and exceptions in the research ledger. |
+| Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
+| Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
+
+Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.
