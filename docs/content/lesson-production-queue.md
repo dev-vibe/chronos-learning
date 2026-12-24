@@ -109,7 +109,7 @@ Carlin authorized a readiness review across the existing World History roster on
 | 400 | `lesson.china.han-state-and-silk-roads` — The Han State and Early Silk Roads | 45 | Connect a frontier decision to the movement of people, goods and ideas. | — | `Ready` | — |
 | 410 | `lesson.china.han-confucian-imperial-synthesis` — Han Synthesis: Classics, Statecraft, and Empire | 46 | Show how rulers and scholars chose texts that shaped education and government. | — | `Ready` | — |
 | 420 | `lesson.rome.mediterranean-empire` — Rome's Mediterranean Empire | 47 | Compare the obligations and opportunities of people living in two parts of the empire. | — | `Ready` | — |
-| 430 | `lesson.mesoamerica.teotihuacan-metropolis` — Teotihuacan: A Mesoamerican Metropolis | 48 | Use apartment compounds and trade goods to infer how a city worked and where the evidence runs out. | — | `Ready` | — |
+| 430 | `lesson.mesoamerica.teotihuacan-metropolis` — Teotihuacan: A Mesoamerican Metropolis | 48 | Use apartment compounds and trade goods to infer how a city worked and where the evidence runs out. | — | `Active` | — |
 | 440 | `lesson.christianity.jesus-and-early-movement` — Jesus and the Early Christian Movement | 49 | Distinguish the setting of Roman Judea, the testimony of early texts and the beliefs of different communities. | — | `Ready` | — |
 | 450 | `lesson.judaism.rabbinic-argument-and-diaspora` — Rabbinic Argument and Life After the Temple | 50 | Trace a disagreement through the institutions that sustained Jewish life after the Temple. | After lesson 30 merges. | `Ready` | — |
 | 460 | `lesson.africa.aksum-red-sea` — Aksum and the Red Sea World | 51 | Use coins and port connections to explain how Aksum exercised power across the Red Sea. | — | `Ready` | — |
