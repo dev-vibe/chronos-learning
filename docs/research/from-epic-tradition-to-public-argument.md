@@ -25,7 +25,7 @@ Greek communities were finding ways to limit who could make a decision and to qu
 **Decision-changing caveat**  
 The poems never record a face-to-face debate. The cloud idea challenges an old way of reading the sky. Xenophanes also urged people to honor the gods. That combination is the heart of the story.
 
-[Research packet](#recent-challenge-audit-stages-3a3b) · **Decision status** — Awaiting Carlin. Approve the direction or flag a change by number.
+[Research packet](#recent-challenge-audit-stages-3a3b) · **Decision status** — Direction approved. Prototype review pending.
 
 ## Work boundary
 
@@ -121,6 +121,6 @@ Searched the 1976–2026 debate and foundational older work through Perseus, Sta
 
 **Packet shared (date/link)** — 2026-12-23 via [draft PR #128](https://github.com/dev-vibe/chronos-learning/pull/128) and the parallel review.
 
-**Product-owner response (date and reference)** — Pending.
+**Product-owner response (date and reference)** — On 2026-12-24 Carlin replied “approved, all six” to the six direction packets, including [this version](https://github.com/dev-vibe/chronos-learning/blob/cb0309e3358190c4e370123c1df6c9be55e63361/docs/research/from-epic-tradition-to-public-argument.md).  
 
-**Follow-up research and disposition** — None requested. Stop at direction review.
+**Follow-up research and disposition** — No changes requested. Proceed to the unpublished prototype.
