@@ -117,4 +117,9 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'Follow a message about a murder on the road. What could one king expect another to do about it?',
     reasoningSkill: 'Compare a request with a written promise and work out when a ruler had to act.',
   },
+  'lesson.china.zhou-mandate-and-order': {
+    retrieve: { lessonId: 'lesson.china.shang-bronze-and-writing', prompt: 'Whose name was hidden inside a pair of bronze owls?' },
+    extend: 'A message inside another bronze tells an official why the winners of a war should worry.',
+    reasoningSkill: 'Read a royal account of victory as an argument about how to govern.',
+  },
 };
