@@ -24,7 +24,7 @@ The victors turned their account of the conquest into instructions for the peopl
 **What stays open**  
 We can show who made the accusation about drinking. The real reasons the Shang lost are a harder question. The warning to the winners works even if their story about the losers was unfair.
 
-[Research packet](#recent-challenge-audit-stages-3a3b) · Decision status: Pending Carlin’s direction. Approve this focus or flag a change by number.
+[Research packet](#recent-challenge-audit-stages-3a3b) · **Decision status** — Direction approved. Prototype review pending.
 
 ## Work boundary
 
@@ -138,6 +138,6 @@ Searched the 1976–2026 literature and older leads using “Da Yu ding,” “�
 
 **Packet shared (date/link)** — 2026-12-23 via [draft PR #127](https://github.com/dev-vibe/chronos-learning/pull/127) and the parallel lesson review.
 
-**Product-owner response (date and reference)** — Pending.
+**Product-owner response (date and reference)** — On 2026-12-24 Carlin replied “approved, all six” to the six direction packets, including [this version](https://github.com/dev-vibe/chronos-learning/blob/6781d5ea71fd7d93abe2fc94f338fd2593825cc3/docs/research/zhou-rule-and-the-mandate-of-heaven.md).  
 
-**Follow-up research and disposition** — None requested. Stage 3B is the current stop.
+**Follow-up research and disposition** — No changes requested. Proceed to the unpublished prototype.
