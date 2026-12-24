@@ -1,5 +1,7 @@
 # The Achaemenid Persian Empire research and editorial note
 
+> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+
 ## Owner decision card (Stage 3B)
 
 **Fourteen people were heading for Egypt. The governor ordered officials along the way to feed them. If they stayed a second day in one place, no more rations there.** How could a Persian king get people to follow orders so far from home?
@@ -110,3 +112,81 @@ For approximately 1976–2026 and earlier live proposals, searched Iranica and t
 **Owner decision requested.** Approve the [three beats](#owner-decision-card-stage-3b) or change one by number. If the scope shifts to a public travel entitlement or detailed itinerary, reopen the accounting and geography evidence before proceeding.
 
 Packet prepared 2026-12-24 for [draft PR #134](https://github.com/dev-vibe/chronos-learning/pull/134). Product-owner response and follow-up pending. Stopped at Stage 3B.
+
+## Direction approval
+
+Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+
+[Approved packet](https://github.com/dev-vibe/chronos-learning/blob/25f0fa7da11e308a1d1573b81127f8377a311c41/docs/research/the-achaemenid-persian-empire.md)
+
+## Claim ledger
+
+| Claim | Reading | Support |
+| --- | --- | --- |
+| claim.wh38.story1 | Egypt’s governor Arshama directed officials to supply a party of fourteen for up to one day at any one stop. | source.wh38.per-order, source.wh38.per-intro, source.wh38.per-comment, source.wh38.per-met |
+| claim.wh38.story2 | After a Persian victory in battle, Cyrus’s forces entered Babylon without fighting there, temple rites continued and his officer appointed local officials. | source.wh38.per-met, source.wh38.per-abc |
+| claim.wh38.story3 | Darius depicted peoples under his rule as throne bearers and claimed tribute and obedience, while provincial governors collected revenue and directed soldiers and officials. | source.wh38.per-dna, source.wh38.per-sat, source.wh38.per-met, source.wh38.per-roads |
+| claim.wh38.story4 | Two records name Karma as supplier, one for Dakizidda’s ten camels and another for a different man’s 33 royal camels headed to Susa. | source.wh38.per-pf, source.wh38.per-king, source.wh38.per-roads |
+| claim.wh38.story5 | Arshama specified unequal daily rations against his estate and a limit at each stop, while payment at every stage and arrival remain uncertain. | source.wh38.per-order, source.wh38.per-intro, source.wh38.per-comment, source.wh38.per-roads |
+
+## Central claim support
+
+| Claim | Source | Locator | Review |
+| --- | --- | --- | --- |
+| claim.wh38.story1 | source.wh38.per-order | Passage — Q2, Q4–5. Printed pp. 21–23, TAD A6.8:1–4 complaint, A6.9:1–2 addressees and estate, 3–5 differential rations, horses and destination, 6 restriction and scribe, A6.10:6–10 threatened punishment and branding order | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh38.story1 | source.wh38.per-intro | Passage — Q2, Q4. Opening two paragraphs, “Sarsamas and Arxanes, satraps of Egypt,” “Arshama the satrap,” “Borchardt and the dealer with no name.” Aramaic parchment dossier, fifth-century satrap, uncertain find history | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh38.story1 | source.wh38.per-comment | Passage — Q4–5. A6.9 pp. 53–54, “The nature of A6.9” pp. 58–63, notes on lines 3, 3–4, 5 and 6. Fourteen people, daily allowance, gaps beyond Damascus, no demonstrated reimbursement | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh38.story1 | source.wh38.per-met | Passage — Q1–2, opening through Darius I’s building program, final paragraph on Darius III. Media, Opis and Babylon, Cambyses in Egypt in 525, expansion east, visual harmony, end in 330 | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh38.story2 | source.wh38.per-met | Passage — Q1–2, opening through Darius I’s building program, final paragraph on Darius III. Media, Opis and Babylon, Cambyses in Egypt in 525, expansion east, visual harmony, end in 330 | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh38.story2 | source.wh38.per-abc | Passage — Q1, ii.1–4 and iii.12–20. Astyages defeated, battle at Opis, entry of Cyrus’s forces into Babylon without battle, uninterrupted rites, Cyrus enters later, district appointments | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh38.story3 | source.wh38.per-dna | Passage — Q1–2, §§2–4, lines 8–47, especially 15–30 and 38–47. Divine favor, tribute, obedience, lands including Egypt and Hinduš, direction to inspect throne bearers and remember Persian warfare | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh38.story3 | source.wh38.per-sat | Passage — Q2, opening through “Sources” (1), first three paragraphs of list discussion. Revenue, military duties and control of local administrations, predecessor structures, problems aligning lists | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh38.story3 | source.wh38.per-met | Passage — Q1–2, opening through Darius I’s building program, final paragraph on Darius III. Media, Opis and Babylon, Cambyses in Egypt in 525, expansion east, visual harmony, end in 330 | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh38.story3 | source.wh38.per-roads | Passage — Q2–4. “Development and Extension” and “The Network of Royal Roads” pp. 720–724, “The Institutional Perspective” pp. 726–27, “Archeological Evidence” pp. 727–28. Inherited routes, Susa connections, Arbela and Damascus, receipts, authorizations and route uncertainty | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh38.story4 | source.wh38.per-pf | Passage — Q3, Q5. Opening archive discussion, §3 PF 1787 and n.12, §6 opening, §8 PF 1711, figs. 4a–b descriptions and PF 1786. Fortification find, regional scope, Karma and PFS 21, ten and 33 camels, PFS 1532s repeated three times | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh38.story4 | source.wh38.per-king | Passage — Q3, opening translation of PF 1787 after Hallock p. 486, “Camels in the Persepolis Fortification Archive” ending on PF 1786–87 and n.1, “Camels of the King in Bactria” on A1. Authorization, likely return, inferred point of departure and disputed status | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh38.story4 | source.wh38.per-roads | Passage — Q2–4. “Development and Extension” and “The Network of Royal Roads” pp. 720–724, “The Institutional Perspective” pp. 726–27, “Archeological Evidence” pp. 727–28. Inherited routes, Susa connections, Arbela and Damascus, receipts, authorizations and route uncertainty | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh38.story5 | source.wh38.per-order | Passage — Q2, Q4–5. Printed pp. 21–23, TAD A6.8:1–4 complaint, A6.9:1–2 addressees and estate, 3–5 differential rations, horses and destination, 6 restriction and scribe, A6.10:6–10 threatened punishment and branding order | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh38.story5 | source.wh38.per-intro | Passage — Q2, Q4. Opening two paragraphs, “Sarsamas and Arxanes, satraps of Egypt,” “Arshama the satrap,” “Borchardt and the dealer with no name.” Aramaic parchment dossier, fifth-century satrap, uncertain find history | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh38.story5 | source.wh38.per-comment | Passage — Q4–5. A6.9 pp. 53–54, “The nature of A6.9” pp. 58–63, notes on lines 3, 3–4, 5 and 6. Fourteen people, daily allowance, gaps beyond Damascus, no demonstrated reimbursement | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh38.story5 | source.wh38.per-roads | Passage — Q2–4. “Development and Extension” and “The Network of Royal Roads” pp. 720–724, “The Institutional Perspective” pp. 726–27, “Archeological Evidence” pp. 727–28. Inherited routes, Susa connections, Arbela and Damascus, receipts, authorizations and route uncertainty | Codex research pass close-reviewed 2026-12-24 |
+
+## Content triage
+
+How could a Persian king get people to follow orders so far from home?
+
+Kid’s answer — Persian kings gave governors the power to collect payments and give orders, and people along the roads supplied travelers on the king’s business.
+
+Keep the five turns below. Reserve the wider scholarship and challenges above for author reference.
+
+## Learning blueprint
+
+Retrieve: lesson.assyria.empire-and-deportation — Why did an Assyrian governor ask for help when 6,000 prisoners arrived?
+Extend: Put the governor’s letter beside Karma’s clay records. Which would you use to check that someone actually handed out flour?
+Revisit: Fourteen people faced a long trip to Egypt. How did the governor plan to feed them along the way?
+Reasoning progression: Turn an order into a record of what happened and a decision for tomorrow.
+Transfer plan: You gave the fourteen travelers their flour today. Tomorrow a new clerk takes over at this same stop. What note would you leave telling the clerk what to do if they come back, and why? Write one or two sentences.
+Completion versus mastery: Both attempts count. Look for the reasoning in this example, allowing other defensible readings. A useful note says that this group has already received its flour here, so the next person should refuse a second day’s supply if they return. Accept any clear wording that applies the governor’s limit to this stop.
+
+## Section/component storyboard
+
+| Section | Heading | Form | Teaching point |
+| --- | --- | --- | --- |
+| section.wh38.story1 | Fourteen people bound for Egypt | prose | Egypt’s governor Arshama directed officials to supply a party of fourteen for up to one day at any one stop. |
+| section.wh38.story2 | New rulers in Babylon | prose | After a Persian victory in battle, Cyrus’s forces entered Babylon without fighting there, temple rites continued and his officer appointed local officials. |
+| section.wh38.story3 | Who held up the throne? | prose | Darius depicted peoples under his rule as throne bearers and claimed tribute and obedience, while provincial governors collected revenue and directed soldiers and officials. |
+| section.wh38.story4 | Flour for the camels | prose | Two records name Karma as supplier, one for Dakizidda’s ten camels and another for a different man’s 33 royal camels headed to Susa. |
+| section.wh38.story5 | One day at each stop | prose | Arshama specified unequal daily rations against his estate and a limit at each stop, while payment at every stage and arrival remain uncertain. |
+| section.wh38.think | Your turn | prompt | Turn an order into a record of what happened and a decision for tomorrow. |
+
+## Prototype review
+
+Owner decision pending. Media intentions only.
+
+Opening painting — Paint the animals bunching and wheeling in the dust as Dakizidda steadies a lead rope and turns toward a supplier with the flour. Let a camel’s great head loom against the pale sky, the others streaming away into the distance. Reconstruct the delivery without assigning the caravan a destination.
+
+Locator — Locate Persia in southwestern Iran, Persepolis and Susa, Babylon in Iraq, Egypt to the west and the Indus River to the east. Mark Arbel and Damascus as places named in the governor’s letter. Leave the travelers’ route open.
+
+Evidence — In section 4, pair a photograph of the back of tablet PF 1711 with a short account of the flour for ten camels. Let readers count the three impressions of the same seal, then pick out Karma’s name in accounts of both deliveries.
+
+Possible card — An empty flour measure on the second day. Even the official who got five measures yesterday could get none here today.

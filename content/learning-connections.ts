@@ -147,4 +147,12 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'At Dreros, people put a limit on a judge’s power in writing. Would you keep their rule?',
     reasoningSkill: 'Compare a story, a public rule and an argument that anyone could check against the sky.',
   },
+  'lesson.persia.achaemenid-empire': {
+    "retrieve": {
+      "lessonId": "lesson.assyria.empire-and-deportation",
+      "prompt": "Why did an Assyrian governor ask for help when 6,000 prisoners arrived?"
+    },
+    "extend": "Put the governor’s letter beside Karma’s clay records. Which would you use to check that someone actually handed out flour?",
+    "reasoningSkill": "Turn an order into a record of what happened and a decision for tomorrow."
+  },
 };
