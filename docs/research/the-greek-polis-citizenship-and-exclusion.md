@@ -1,5 +1,7 @@
 # The Greek Polis: Citizenship and Exclusion research and editorial note
 
+> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+
 ## Owner decision card (Stage 3B)
 
 **The commander had already read the order to kill Mytilene’s adult men and enslave its women and children.** A second ship was racing to stop him. **Who got to vote on whether a whole city lived or died?**
@@ -122,3 +124,82 @@ Across roughly 1976–2026 and the older evidence above, web searches combined �
 **Packet shared (date/link).** Prepared 2026-12-24 for [draft PR #131](https://github.com/dev-vibe/chronos-learning/pull/131), [decision card](#owner-decision-card-stage-3b).  
 **Product-owner response (date and reference).** Pending.  
 **Follow-up research and disposition.** No direction assumed. Reopen the audit if the response changes the explanation or evidence needed. Stop at Stage 3B.
+
+## Direction approval
+
+Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+
+[Approved packet](https://github.com/dev-vibe/chronos-learning/blob/004c2e58faca2defb16a1af80a70ac7ab278f6d6/docs/research/the-greek-polis-citizenship-and-exclusion.md)
+
+## Claim ledger
+
+| Claim | Reading | Support |
+| --- | --- | --- |
+| claim.wh35.story1 | Thucydides describes Mytilene's surrender and the Athenian commander's receipt of an order to kill the adult men and enslave the women and children. | source.wh35.mytilene, source.wh35.strategy |
+| claim.wh35.story2 | Mytilene's envoys helped secure a second assembly vote that narrowly reversed the order, and the second ship arrived in time to prevent the massacre. | source.wh35.polis, source.wh35.athens, source.wh35.mytilene, source.wh35.speeches, source.wh35.strategy |
+| claim.wh35.story3 | A later crew list identifies Amynandros as a shipwright and free foreign resident, a status that carried no Athenian assembly vote. | source.wh35.crew, source.wh35.crews-debate, source.wh35.athens, source.wh35.nike |
+| claim.wh35.story4 | Helots farmed Spartan estates under compulsion, and Aristotle later described meal contributions as a condition of full citizenship. | source.wh35.comparison, source.wh35.politics, source.wh35.land, source.wh35.assembly |
+| claim.wh35.story5 | Thucydides reports that after a shouted vote Spartan citizens divided publicly over the treaty and a large majority judged Athens in breach. | source.wh35.sparta, source.wh35.assembly, source.wh35.debate |
+
+## Central claim support
+
+| Claim | Source | Locator | Review |
+| --- | --- | --- | --- |
+| claim.wh35.story1 | source.wh35.mytilene | Passage — 3.16.1 mixed mobilization, 3.27–28 food crisis and terms, 3.35–36 prisoners, decree and envoys, 3.46–48 strategic case, 3.49–50.1 close vote, meals, arrival after Paches read the order, executions and losses | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh35.story1 | source.wh35.strategy | Passage — pp. 161–163, esp. nn. 1–2, 428 revolt, surrender the next year, execution figure disputed, rhetoric of persuasion | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh35.story2 | source.wh35.polis | Passage — §3-3 opening and §3-3a first five paragraphs, gradual Archaic development, community, center and countryside | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh35.story2 | source.wh35.athens | Passage — pp. 3–5, deme enrollment, assembly powers after Ephialtes, male citizen eligibility including tradesmen, women’s status | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh35.story2 | source.wh35.mytilene | Passage — 3.16.1 mixed mobilization, 3.27–28 food crisis and terms, 3.35–36 prisoners, decree and envoys, 3.46–48 strategic case, 3.49–50.1 close vote, meals, arrival after Paches read the order, executions and losses | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh35.story2 | source.wh35.speeches | Passage — 1.22.1 reporting the sense of speeches | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh35.story2 | source.wh35.strategy | Passage — pp. 161–163, esp. nn. 1–2, 428 revolt, surrender the next year, execution figure disputed, rhetoric of persuasion | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh35.story3 | source.wh35.crew | Passage — Lines 50–100, 125–140, 163–172, notes 1–4 and 8–9. Amynandros, shipwright and metic, l. 165. Citizen sailors nearby. Probable enslaved personnel identified by naming patterns | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh35.story3 | source.wh35.crews-debate | Passage — Introduction, “Slaves” first four paragraphs, “Nature of the Catalogue” and conclusion. Names, capacity and staffing, argument for typicality | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh35.story3 | source.wh35.athens | Passage — pp. 3–5, deme enrollment, assembly powers after Ephialtes, male citizen eligibility including tradesmen, women’s status | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh35.story3 | source.wh35.nike | Passage — AIO 314 lines 1–11 and note 2, IG I³ 1330 lines 1–15 and notes 1–2. Women’s civic religious work and selection by lot | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh35.story4 | source.wh35.comparison | Passage — pp. 9–10, regime types, internal hierarchy among Spartan peers, common dining, shouting and helots | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh35.story4 | source.wh35.politics | Passage — II.9 kings, ephors, elders and meal contributions (esp. 1271a26–37), II.10 helot farming and dues, III.1 residence, office and different constitutions | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh35.story4 | source.wh35.land | Passage — §1, “Introduction,” account of Sparta c. 550–370, helot labor on estates, free surrounding communities, citizen dues and status. “Private property-holding and female inheritance,” opening discussion of unequal holdings | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh35.story4 | source.wh35.assembly | Passage — 9, helots working plots and free perioikoi. 10, opening discussion of male assembly membership, voting and ephors | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh35.story5 | source.wh35.sparta | Passage — 1.79.1–2 majority and king’s dissent, 1.87.1–5 ephor Sthenelaidas, shouts, public division over treaty violation, further allied decision | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh35.story5 | source.wh35.assembly | Passage — 9, helots working plots and free perioikoi. 10, opening discussion of male assembly membership, voting and ephors | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh35.story5 | source.wh35.debate | Passage — “Background,” pp. 6–7, assembly discussion at nn. 18–20. 432 debate and possible unnamed speakers | Codex research pass close-reviewed 2026-12-24 |
+
+## Content triage
+
+Who got to vote on whether a whole city lived or died?
+
+Kid’s answer — In Athens and Sparta, male citizens could vote on matters of war while many people who fed the cities or served on their ships had no vote.
+
+Keep the five turns below. Reserve the wider scholarship and challenges above for author reference.
+
+## Learning blueprint
+
+Retrieve: lesson.greece.epic-law-and-public-argument — In the town on Achilles' shield, people shouted for both sides. Who got to judge the case?
+Extend: Compare the crowd on Achilles' shield with the men shouting in Sparta. Whose shouts counted as votes?
+Revisit: Men from Mytilene helped get a second meeting in Athens. Who could cast a vote to change the order?
+Reasoning progression: Tell the difference between helping to change a decision and having the right to vote on it.
+Transfer plan: Suppose Sparta let everyone who grew food for the citizens’ meals vote. Who would gain a vote under that rule? Use the story to explain why in one or two sentences.
+Completion versus mastery: Both attempts count. Look for the reasoning in this example, allowing other defensible readings. A strong answer names the helots or describes the people forced to farm for Spartan landowners. They grew food for the citizens' meals, so the new rule would give them a vote they lacked.
+
+## Section/component storyboard
+
+| Section | Heading | Form | Teaching point |
+| --- | --- | --- | --- |
+| section.wh35.story1 | The first ship arrives | prose | Thucydides describes Mytilene's surrender and the Athenian commander's receipt of an order to kill the adult men and enslave the women and children. |
+| section.wh35.story2 | Athens votes again | prose | Mytilene's envoys helped secure a second assembly vote that narrowly reversed the order, and the second ship arrived in time to prevent the massacre. |
+| section.wh35.story3 | A shipbuilder without a vote | prose | A later crew list identifies Amynandros as a shipwright and free foreign resident, a status that carried no Athenian assembly vote. |
+| section.wh35.story4 | The price of a vote | prose | Helots farmed Spartan estates under compulsion, and Aristotle later described meal contributions as a condition of full citizenship. |
+| section.wh35.story5 | Sparta votes by shouting | prose | Thucydides reports that after a shouted vote Spartan citizens divided publicly over the treaty and a large majority judged Athens in breach. |
+| section.wh35.think | Your turn | prompt | Tell the difference between helping to change a decision and having the right to vote on it. |
+
+## Prototype review
+
+Owner decision pending. Media intentions only.
+
+Opening painting — Reconstruct the second ship closing on Mytilene in 427 BCE. Look along a crowded row of wooden oars from the height of a seated rower. One man takes a bite of barley dough while the next pulls hard. Beyond the gunwale the coastline of Lesbos fills the horizon.
+
+Locator — Locate Athens in Attica and Sparta in the southern Peloponnese. Across the Aegean from Athens, mark Mytilene on the east coast of Lesbos near modern Türkiye.
+
+Evidence — In section 3, use a typeset reading of line 165 of crew list IG I³ 1032 beside a nearby entry for a citizen sailor. Pick out Amynandros, his work and his standing as a free foreign resident. Date the list separately from the voyage.
+
+Possible card — The second ship to Mytilene. Crop the hero around a rower eating at his oar. The crew could arrive second and still save the city.
