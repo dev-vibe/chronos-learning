@@ -454,6 +454,42 @@
       ]
     },
     {
+      "id": "media.greek.hero",
+      "collection": "greek",
+      "sourcePath": "public/images/lessons/greek/hero.jpg",
+      "fallbackPath": "/images/optimized/greek/hero.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.greek.law",
+      "collection": "greek",
+      "sourcePath": "public/images/greek/law.png",
+      "fallbackPath": "/images/optimized/greek/law.optimized.webp",
+      "preset": "drawing",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.greek.locator",
+      "collection": "greek",
+      "sourcePath": "public/images/greek/locator.jpg",
+      "fallbackPath": "/images/optimized/greek/locator.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
       "id": "media.hammurabi.babylon-hero",
       "collection": "hammurabi",
       "sourcePath": "public/images/hammurabi/babylon-reconstruction.jpg",

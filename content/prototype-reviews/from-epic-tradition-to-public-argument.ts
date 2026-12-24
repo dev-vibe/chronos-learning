@@ -8,26 +8,29 @@ export const greekReview: LessonPrototypeReview = {
     {
       sectionId: "section.greek.sky",
       kind: "reconstruction",
-      status: "planned",
+      status: "ready",
+      mediaId: "media.greek.hero",
       purpose: "In the world of the poem, a storm threatens a flock under a rainbow. The painter imagines the comparison away from the battle."
     },
     {
       sectionId: "section.greek.shield",
       kind: "reconstruction",
-      status: "planned",
-      purpose: "An imagined detail of Achilles’ shield shows an elder getting up with a staff while the crowd takes sides. A scene from the poem."
+      status: "not-needed",
+      purpose: "The poem describes the crowded hearing. No separate painting of the shield is needed."
     },
     {
       sectionId: "section.greek.law",
       kind: "map",
-      status: "planned",
+      status: "ready",
+      mediaId: "media.greek.locator",
       purpose: "Find Crete south of mainland Greece and Dreros on the island, in the eastern Mediterranean. No travel route."
     },
     {
       sectionId: "section.greek.law",
       kind: "evidence",
-      status: "planned",
-      purpose: "Follow one line and come back along the next on the broken limestone from Dreros. Give the ten-year rule in plain words beside the stone."
+      status: "ready",
+      mediaId: "media.greek.law",
+      purpose: "The four main lines in modern type show the change of direction, with an enlarged detail for ten years. Link to the published photograph of the stone."
     },
     {
       sectionId: "section.greek.poet",
@@ -37,9 +40,9 @@ export const greekReview: LessonPrototypeReview = {
     },
     {
       sectionId: "section.greek.cloud",
-      kind: "diagram",
-      status: "planned",
-      purpose: "Show where the two lines survived. A note quoting the cloud verse sits beside the comparison with snakes on armor. This is a reading guide, with no claim to reproduce a manuscript."
+      kind: "other",
+      status: "not-needed",
+      purpose: "The two entries in module.greek.readers compare the armor passage and the note on it in native text. No image is needed."
     },
     {
       sectionId: "section.greek.choices",

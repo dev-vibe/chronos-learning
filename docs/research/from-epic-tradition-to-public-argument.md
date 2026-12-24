@@ -349,3 +349,110 @@ Approval: 2026-12-24, Carlin’s “approved, please continue” in the six-less
 Material decisions: story, questions, visual commitments and card. Approval authorizes final media and publication work.  
 Blocking findings: none outstanding for prototype review.  
 Explicit safe deferrals: final media and rights, actual learner observation, implementation and release checks, then the owner’s hosted check.
+
+## Image lifecycle
+
+### media.greek.locator — geographic orientation
+
+#### 1. Reasoning and source basis
+
+Dreros lies in eastern Crete south of mainland Greece. This scale places the town relative to the Mediterranean and both sides of the sea. Governing claims: claim.greek.square. The visible markers let readers compare locations directly. The map shows modern water and general relief only. No empire, border or travel route is reconstructed.
+
+#### 2. Reference image or reviewed data actually used
+
+[Map brief, coordinates, independent checks and rights](greek-visuals/map.md) · [Natural Earth 5.1.2](https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2/geojson) · [public domain](https://www.naturalearthdata.com/about/terms-of-use/). Site coordinates from GeoNames, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Checked December 24, 2026.
+
+![Data preview with the same projected points](greek-visuals/locator-reference.png)
+
+#### 3. Generation or transformation
+
+Operation: deterministic/native/vector rendering  
+Reviewed data/code paths and versions: [greek-visuals/render.mjs](greek-visuals/render.mjs) and [selected data](greek-visuals/locator-data.json), Natural Earth v5.1.2, sharp 0.35.3, December 24, 2026.  
+SHA-256 renderer c4dd43fee3e758787b962703e3b41608f291b9e8b66145e59fb2058db622e917, extract 27f25f71a6df0b2c0f514fd364ddcd21f8701ccf0134f17a9121692dff5a931b, reference render 6e0995ba40e07215bfd9bcb3f16cfcaa1d4fec0fe905ab7d9a782520582c12e0, [terrain](references/many-beginnings-farming/natural-earth-ii-shaded-relief-water.jpg) 2bf3f7cbefc9bceb338a78060d541d03bda2f4af4596c0c5a4680d87739538e0.
+
+```text
+No generation. Clip the reviewed exterior rings and render the main view plus linked inset. Sample coarse relief, shade the land and water, then label the selected points. Export the source as 4:4:4 JPEG at quality 95.
+```
+
+#### 4. Accepted final image
+
+![Atlas locator](greek-visuals/locator.png)
+
+Final master path, dimensions and SHA-256: greek-visuals/locator.png · 1600 × 1024 · 18757c98225436eeb4b3ef829518c4c348f05081705b9be3527a00676d8ee989.  
+Runtime/fallback path and SHA-256: public/images/greek/locator.jpg · 060c2ef0841ae6581cb1fb7c068eb101fcbda19a1aa8779c7c3a7aa2e1ca298c · public/images/optimized/greek/locator.optimized.jpg · 060c2ef0841ae6581cb1fb7c068eb101fcbda19a1aa8779c7c3a7aa2e1ca298c.
+
+Reviewer/date/status: Chronos production agent, 2026-12-24, accepted. Fidelity verdict: projected sites, modern coastline and geographic frame match the data preview. The enlarged point symbols are intentionally wider than the settlements. Direct text gives the relationship even if small labels are hard to read.
+
+### media.greek.law — reading the inscription
+
+#### 1. Reasoning and source basis
+
+The alternating lines and highlighted words let the reader try following the actual law. Claims claim.greek.square, claim.greek.limit and claim.greek.oath. A reading diagram gives the words in inspectable modern type while linking to the reserved photograph. Whitley (p. 6, §17) says local limestone. De Rossi (p. 7, Supporto) says gray schist. The release claim and learner text use stone, superseding the material specified in the prototype. The first two lines explicitly establish the direction change. No conjectural stone texture, fracture or newly drawn ancient signs.
+
+#### 2. Reference image or reviewed data actually used
+
+[Maria Ilaria De Rossi, Legge di Drero](https://edizionicafoscari.unive.it/media/pdf/article/axon/2017/2/art-10.14277-2532-6848-Axon-1-2-17-01.pdf#page=2), Axon 1.2 (2017), pp. 7–8, Neapoli inv. 239, line directions and Testo. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), confirmed in the [publisher metadata](https://edizionicafoscari.unive.it/riviste/axon/2017/2/legge-di-drero/) and on page 7. [Whitley, fig. 2](https://orca.cardiff.ac.uk/id/eprint/170242/1/gaia-4620.pdf#page=7) is linked in the lesson for inspecting the physical evidence. The photograph is reserved and no pixels or traced shapes were used. Accessed December 24, 2026.
+
+The first three lines run right to left, left to right and right to left. Line four runs right to left too. The additional ten-letter phrase between lines 1 and 2 is omitted because its reading is disputed. The diagram covers all four main lines. The enlarged line-one extract repeats the words in modern reading order.
+
+#### 3. Generation or transformation
+
+Operation: deterministic/native/vector rendering  
+Reviewed data/code paths and versions: [letter sequences and renderer](greek-visuals/law.mjs), De Rossi 2017 pp. 7–8, sharp 0.35.3. Input SHA-256 05151b4671e6bf225d991ff46cafa346bf38e7e5c56ee635df8666c0cd56d249.
+
+```text
+No generation. Set the four lines in modern capital letters with spacing, without accents or dividers. Omit the editorial parenthesis and mark restorations in brackets. Use arrows for direction. Enlarge the two words for ten years below. Use the drawing preset.
+```
+
+#### 4. Accepted final image
+
+![Four lines and ten-year detail](greek-visuals/law.png)
+
+Final master path, dimensions and SHA-256: greek-visuals/law.png · 1600 × 950 · 19d6ec4635e2e280d4d5622cf13859e01723f52520a369184b1c05274debe612.  
+Runtime/fallback path and SHA-256: public/images/greek/law.png · 19d6ec4635e2e280d4d5622cf13859e01723f52520a369184b1c05274debe612 · public/images/optimized/greek/law.optimized.webp · 67af4619393c70a1a9e6644a59e424242e2af219d4efe73509b48bdbda916508.
+
+Reviewer/date/status: Chronos production agent, 2026-12-24, accepted. Fidelity verdict: the first line reads from the right, the second from the left, and both last lines from the right as in the scholarly edition. Enlarging the key words and providing modern letter forms are intentional. The notes identify how to inspect the physical block. No facsimile claimed.
+
+The linked passages in module.greek.readers use responsive native text from the armor and cloud claims. No reproduction of a manuscript is implied. The optional shield painting is omitted. The opening painting of the storm supplies card.greek.rainbow.
+
+### media.greek.hero — Opening painting
+
+#### 1. Reasoning and source basis
+
+A lit flock under a dark sky puts the attractive rainbow and the threatening weather in the same field of view.
+
+claim.greek.warning. [Homer, Iliad 17.543–555, A. T. Murray translation](https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0012.tlg001.perseus-eng3:17.543/).
+
+The flock and storm illustrate a poetic comparison. No Trojan landscape, battle, deity or observed weather event is reconstructed.
+
+#### 2. Reference image or reviewed data actually used
+
+Text-led atmospheric reconstruction. The historical inputs are the passages and factual relationships above, reviewed 2026-12-24. No image was used as a generation input. No named object, physical specimen or measured site was reproduced. The crop below is an output check. It is not source evidence.
+
+#### 3. Generation or transformation
+
+Original Chronos artwork, OpenAI ImageGen, 2026-12-24. Public display, cropping and compression permitted. The initial generation batch could not be recovered from the tool result. The retained generation used the same brief. No scanned or photographed input.
+
+```text
+One original wide landscape 16:9 historical oil painting for the Chronos collection. A sophisticated contemporary museum painter with bold broken brushwork: visible loaded bristle marks and scumbles, lost and found edges, a few tactile impasto ridges catching low raking sunlight. Mature, dramatic, urgent and deeply human. Chiaroscuro with an earthy restrained palette, oxidized green-blue half shadows, rich umber and subtle warm golden light. A luminous focal point against large expressive, quiet shapes. Let one moment tell the whole story. No airbrushed surfaces, 3D render, photo, illustration outlines, comic book, kids' storybook colors, ornamental borders, words, signature, letters or diagrams. Full bleed, unframed. Compose for a very wide landscape crop with the key subject centered in the middle horizontal band, also working with the two ends trimmed. The threatening rainbow of an ancient Greek epic, as a shepherd might imagine it. A sweep of a luminous but subtle translucent, optically convincing single natural rainbow (outer red, inner violet) descends from the upper left toward a band of sunlight on a steep dark Mediterranean hillside, crossing an enormous slate-blue billowing storm with pale veils of rain. In the middle distance near the center, a small huddled flock of cream and brown sheep in profile jolts and turns across the wind-raked olive and ochre hillside. One white ewe looks up. Dramatic patches of late sun break through to catch the fleeces. Strong diagonals, tactile motion in the grass and sky, deeply ominous atmosphere. Frame both animals and the rainbow's foot at mid-height so a wide horizontal crop keeps the two. No buildings, fences, people, gods, battle, lightning or fantasy motifs.
+```
+
+#### 4. Accepted final image
+
+| Wide lesson crop | Full master and phone composition |
+| --- | --- |
+| ![Wide composition](assets/greek/hero-wide.jpg) | ![Opening painting](assets/greek/hero.png) |
+
+- Master docs/research/assets/greek/hero.png (1672 × 941), SHA-256 2996061db5eff99b77a52c1c33f2f52989874f63c7825ac95fc7524b6b158ae2.
+- Runtime JPEG public/images/lessons/greek/hero.jpg (quality 95, 4:4:4), SHA-256 420d5a8118142503d1f1b5b3f5bdbd312fc55ab407ae8b593edb4ec609a57125.
+- Reviewer/date/status: Chronos editorial review, 2026-12-24, accepted for the release candidate under Carlin’s approved brief.
+- Fidelity verdict: The flock and storm illustrate a poetic comparison. No Trojan landscape, battle, deity or observed weather event is reconstructed. The central gesture or contrast stays visible at both widths. No measured detail or historical writing asserted.
+- Optimized fallback public/images/optimized/greek/hero.optimized.jpg, SHA-256 420d5a8118142503d1f1b5b3f5bdbd312fc55ab407ae8b593edb4ec609a57125.
+
+## Final sign-off
+
+Research checkpoint response (owner touchpoint 1): approved 2026-12-24.  
+Prototype approval (owner touchpoint 2): approved 2026-12-24 at [this revision](https://github.com/dev-vibe/chronos-learning/commit/771b8b7e93621b295c7b3fb236c2ada96ec6bde3).  
+Implementation and release gates: pending  
+Publication: [PR #128](https://github.com/dev-vibe/chronos-learning/pull/128), pending media release and merge  
+Owner hosted check (owner touchpoint 3): pending

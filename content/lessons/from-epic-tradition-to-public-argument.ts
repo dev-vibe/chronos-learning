@@ -1,9 +1,37 @@
-import type { Claim, Lesson, Source, UnderstandingPrompt } from '../../src/domains/contracts';
+import { mediaLocator } from '../shared/media-locator';
+import type { Claim, KnowledgeCard, MediaAsset, Lesson, Source, UnderstandingPrompt } from '../../src/domains/contracts';
 import type { AuthoredContentModule } from '../assemble';
 
 const lessonId = 'lesson.greece.epic-law-and-public-argument';
 
 const sources: Source[] = [
+  {
+    id: "source.greek.atlas",
+    title: "Natural Earth physical vectors, edition 5.1.2",
+    publisher: "Natural Earth contributors",
+    url: "https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2/geojson",
+    licenseOrUse: "Public domain. Modern coastline at 1:50m, inset at 1:110m and generalized shading from Natural Earth II.",
+    accessedOn: "2026-12-24",
+    reviewStatus: "reviewed"
+  },
+  {
+    id: "source.greek.dreros",
+    title: "Archaeological site of Dreros, 13132237",
+    publisher: "GeoNames",
+    url: "https://www.geonames.org/13132237/archaeological-site-of-dreros.html",
+    licenseOrUse: "Site point from GeoNames, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Compared with Wikidata Q5306985.",
+    accessedOn: "2026-12-24",
+    reviewStatus: "reviewed"
+  },
+  {
+    id: "source.greek.reading",
+    title: "Dreros law, inventory 239, text and line directions",
+    publisher: "Maria Ilaria De Rossi · Axon 1.2",
+    url: "https://edizionicafoscari.unive.it/media/pdf/article/axon/2017/2/art-10.14277-2532-6848-Axon-1-2-17-01.pdf#page=2",
+    licenseOrUse: "Legge di Drero (2017), pp. 7–8. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Four main lines in simplified modern capitals with directional arrows. Interlinear phrase omitted, supplied letters bracketed.",
+    accessedOn: "2026-12-24",
+    reviewStatus: "reviewed"
+  },
   {
     id: "source.greek.voice",
     title: "Oral poetry, in Literacy and Orality in Ancient Greece",
@@ -60,9 +88,9 @@ const sources: Source[] = [
   },
   {
     id: "source.greek.stone",
-    title: "Archaic Cretan Inscriptions. Texts or Things?",
+    title: "Photo of the law of Dreros · Figure 2, page 6",
     publisher: "James Whitley · Gaia 27, 2024",
-    url: "https://orca.cardiff.ac.uk/id/eprint/170242/1/gaia-4620.pdf",
+    url: "https://orca.cardiff.ac.uk/id/eprint/170242/1/gaia-4620.pdf#page=7",
     licenseOrUse: "Research and paraphrase only. Section 2, pp. 5–6, paragraphs 14–17 and fig. 2. Oath, stone, public space and disputed function. No image rights assumed.",
     accessedOn: "2026-12-24",
     reviewStatus: "reviewed"
@@ -142,10 +170,11 @@ const claims: Claim[] = [
   },
   {
     id: "claim.greek.square",
-    statement: "Dreros on Crete had a small gathering space near a temple. A broken piece of local limestone bears a law from roughly 650 BCE in lines that change reading direction.",
+    statement: "Dreros on Crete had a small gathering space near a temple. A cracked block of stone bears a law from roughly 650 BCE. Its first three lines alternate direction and the fourth runs right to left.",
     kind: "observation",
     certainty: "high",
     sourceIds: [
+      "source.greek.reading",
       "source.greek.stone",
       "source.greek.law"
     ],
@@ -372,12 +401,57 @@ const sections: Lesson['sections'] = [
       {
         id: "module.greek.lines",
         type: "prose",
-        body: "Around 650 BCE, the town of [[Dreros]] set a limit on one of its most powerful men. He was an official who could decide cases.\n\nDreros stood on Crete, an island south of mainland Greece. People gathered in a small square near a temple. One of the town’s laws survives on a cracked block of limestone. Follow the Greek letters to the end of one line and the next line runs back the other way.",
+        body: "Around 650 BCE, the town of [[Dreros]] set a limit on one of its most powerful men. He was an official who could decide cases.\n\nDreros stood on Crete, an island south of mainland Greece. People gathered in a small square near a temple. One of the town’s laws survives on a cracked block of stone. Follow the Greek letters to the end of the first line and the next line runs back the other way.",
         claimIds: [
           "claim.greek.square",
           "claim.greek.limit"
         ],
         sourceIds: [
+          "source.greek.stone",
+          "source.greek.law"
+        ]
+      },
+      {
+        id: "module.greek.locator",
+        type: "historical-map",
+        eyebrow: "Eastern Mediterranean",
+        title: "Dreros on Crete",
+        body: "South of mainland Greece, the long island of Crete stretches across the bottom of the Aegean Sea. The town of Dreros stood toward its eastern end.",
+        mediaId: "media.greek.locator",
+        periodLabel: "About 650 BCE",
+        focusPlace: "Dreros, Crete",
+        modernContext: "Greece, in southern Europe",
+        accessibleSummary: "Dreros is on the eastern half of Crete. The island sits south of mainland Greece, between Europe and Africa, with the Aegean Sea to its north.",
+        compactLabel: "Modern coast · the dot marks the town",
+        coordinateNote: "Site point from GeoNames. Shores from Natural Earth. The box in the corner shows the area of the larger map.",
+        uncertaintyNote: "The shoreline has changed over time. The dot shows roughly where the town was.",
+        depictionStatus: "illustrative-reconstruction",
+        claimIds: [
+          "claim.greek.square"
+        ],
+        sourceIds: [
+          "source.greek.atlas",
+          "source.greek.dreros",
+          "source.greek.stone",
+          "source.greek.law"
+        ]
+      },
+      {
+        id: "module.greek.reading",
+        type: "evidence",
+        title: "The words for “ten years”",
+        artifactLabel: "Law of Dreros · Neapoli 239",
+        body: "Start at the right of line 1. Follow the arrow past the red letters. At the end, come back along line 2. The red words mean “ten years.” Line 4 names the people who took the oath.",
+        mediaId: "media.greek.law",
+        layout: "stacked",
+        scaleNote: "This guide uses modern type for the four main lines. The big letters below repeat the red words from left to right. Open Source and image details for a photo of the stone.",
+        claimIds: [
+          "claim.greek.square",
+          "claim.greek.limit",
+          "claim.greek.oath"
+        ],
+        sourceIds: [
+          "source.greek.reading",
           "source.greek.stone",
           "source.greek.law"
         ]
@@ -472,7 +546,7 @@ const sections: Lesson['sections'] = [
       {
         id: "module.greek.margin",
         type: "prose",
-        body: "Xenophanes put his idea into two lines of poetry. We still have them thanks to someone who was reading the [[Iliad]].\n\nIn another part of the story, there are snakes decorating a warrior’s armor. Homer compares their curves to rainbows. Someone explaining that passage quoted the two lines about the cloud in a note.\n\nA town could decide whose judgment counted in a court. No rule like that could settle what a rainbow meant. Anyone who heard the two poems could look up at the same sky and weigh the poets’ words.\n\nAnd the very poem Xenophanes dared to argue with helped save his words.",
+        body: "Xenophanes put his idea into two lines of poetry. We still have them thanks to someone who was reading the [[Iliad]].",
         claimIds: [
           "claim.greek.note",
           "claim.greek.limit",
@@ -486,6 +560,52 @@ const sections: Lesson['sections'] = [
           "source.greek.law",
           "source.greek.stone",
           "source.greek.poet"
+        ]
+      },
+      {
+        id: "module.greek.readers",
+        type: "knowledge",
+        title: "How two lines survived",
+        eyebrow: "A reader’s note",
+        body: "A reader linked two passages that both mention rainbows.",
+        items: [
+          {
+            label: "In the Iliad",
+            detail: "Snakes curve across a warrior’s armor like rainbows in the sky."
+          },
+          {
+            label: "In the note on those snakes",
+            detail: "The writer quotes the two lines where Xenophanes calls the rainbow a cloud and names its colors."
+          }
+        ],
+        claimIds: [
+          "claim.greek.snakes",
+          "claim.greek.note",
+          "claim.greek.cloud"
+        ],
+        sourceIds: [
+          "source.greek.words",
+          "source.greek.armor",
+          "source.greek.poet"
+        ]
+      },
+      {
+        id: "module.greek.sky-again",
+        type: "prose",
+        body: "A town could decide whose judgment counted in a court. No rule like that could settle what a rainbow meant. Anyone who heard the two poems could look up at the same sky and weigh the poets’ words.\n\nAnd the very poem Xenophanes dared to argue with helped save his words.",
+        claimIds: [
+          "claim.greek.note",
+          "claim.greek.limit",
+          "claim.greek.career",
+          "claim.greek.cloud",
+          "claim.greek.compare"
+        ],
+        sourceIds: [
+          "source.greek.words",
+          "source.greek.law",
+          "source.greek.stone",
+          "source.greek.poet",
+          "source.greek.sky"
         ]
       }
     ]
@@ -587,6 +707,85 @@ const terms: Lesson['terms'] = [
   }
 ];
 
+const media: MediaAsset[] = [
+  {
+    locator: mediaLocator("media.greek.hero"),
+    id: "media.greek.hero",
+    alt: "A rainbow spans a darkening sky above a flock as a storm approaches.",
+    depictionMode: "evidence-based-reconstruction",
+    depictionLabel: "The rainbow in the Iliad · imagined scene",
+    rightsLabel: "Chronos · AI-assisted historical illustration",
+    sourceIds: [
+      "source.greek.sky"
+    ],
+    reviewStatus: "approved",
+    visualBriefRef: "docs/research/from-epic-tradition-to-public-argument.md#image-lifecycle"
+  },
+  {
+    locator: mediaLocator("media.greek.locator"),
+    id: "media.greek.locator",
+    alt: "Dreros is on the eastern half of Crete. The island sits south of mainland Greece, between Europe and Africa, with the Aegean Sea to its north.",
+    depictionMode: "map",
+    depictionLabel: "Locator · modern geography",
+    rightsLabel: "Chronos · Natural Earth, public domain · GeoNames point, CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    sourceIds: [
+      "source.greek.atlas",
+      "source.greek.dreros"
+    ],
+    reviewStatus: "approved",
+    visualBriefRef: "docs/research/from-epic-tradition-to-public-argument.md#image-lifecycle"
+  },
+  {
+    locator: mediaLocator("media.greek.law"),
+    id: "media.greek.law",
+    alt: "Arrows show how to follow the law of Dreros. The first line runs right to left, the second left to right, the third and fourth right to left. The words for ten years are enlarged below.",
+    depictionMode: "diagram",
+    depictionLabel: "Law of Dreros · four lines in modern type",
+    rightsLabel: "Chronos · adapted from M. I. De Rossi, Legge di Drero (2017) · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+    sourceIds: [
+      "source.greek.reading",
+      "source.greek.stone",
+      "source.greek.law"
+    ],
+    reviewStatus: "approved",
+    visualBriefRef: "docs/research/from-epic-tradition-to-public-argument.md#image-lifecycle"
+  },
+];
+
+const card: KnowledgeCard = {
+  id: "card.greek.rainbow",
+  title: "Two Poets and a Rainbow",
+  category: "idea",
+  cardClass: "legacy",
+  date: {
+    startYear: -800,
+    endYear: -500,
+    display: "c. 800–500 BCE",
+    approximate: true
+  },
+  place: "Greek world",
+  significance: "You could love a story enough to pass it on and still argue about what it said.",
+  revealTitle: "Two views of the sky",
+  revealBody: "You followed a rainbow from a warning in a war story to two lines someone saved in a note.",
+  depictionLabel: "Imagined scene from the Iliad",
+  facts: [
+    "In the Iliad, Zeus sends a rainbow as a warning.",
+    "Xenophanes describes a cloud and names its colors.",
+    "He criticized Homer and still asked guests to praise a god.",
+    "A note on Homer’s poem preserves the two lines about the cloud."
+  ],
+  sourceIds: [
+    "source.greek.sky",
+    "source.greek.words",
+    "source.greek.armor",
+    "source.greek.poet"
+  ],
+  mediaId: "media.greek.hero",
+  recallPrompt: "How did a poem Xenophanes challenged help keep his words alive?",
+  lessonIds: [lessonId],
+  unlockLessonId: lessonId,
+};
+
 const lesson: Lesson = {
   id: lessonId, status: 'draft', legacyAliases: [],
   title: 'From Epic Tradition to Public Argument',
@@ -595,10 +794,13 @@ const lesson: Lesson = {
   chronology: { startYear: -800, endYear: -500, display: 'About 800–500 BCE', approximate: true },
   significance: 'One Greek poet said everyone learned from Homer. So why did he think Homer got the gods wrong?',
   learningOutcome: 'You heard a poet challenge Homer and saw how a Greek town could take away a judge’s power.',
+  heroMediaId: 'media.greek.hero', heroLabel: 'Imagined scene from the Iliad',
+  heroCaption: "The poet asks listeners to picture a rainbow that warns of a storm.",
+  orientationMapModuleId: 'module.greek.locator',
   orientationPlacement: 'after-opening',
   sections, terms, sectionIdsRequired: sections.map(section => section.id),
   claimIds: claims.map(claim => claim.id), sourceIds: sources.map(source => source.id),
-  mediaIds: [], promptIds: prompts.map(prompt => prompt.id),
+  mediaIds: media.map(asset => asset.id), promptIds: prompts.map(prompt => prompt.id),
 };
 
-export const greekContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts };
+export const greekContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media, cards: [card] };

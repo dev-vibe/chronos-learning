@@ -2206,6 +2206,200 @@
       }
     },
     {
+      "id": "media.greek.hero",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/greek/hero.optimized.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        "variants": [
+          {
+            "objectKey": "greek/media.greek.hero/420d5a8118142503/optimized/ql-v1/480w-webp-lossless-e8d7cdd41f6d3aad.webp",
+            "mimeType": "image/webp",
+            "bytes": 178406,
+            "sha256": "e8d7cdd41f6d3aad4c2588cd50132a715fa6d3ec17dde9119a7255fb7f3d9c60",
+            "width": 480,
+            "height": 270,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "greek/media.greek.hero/420d5a8118142503/optimized/ql-v1/960w-webp-lossless-d536dab7f683b91e.webp",
+            "mimeType": "image/webp",
+            "bytes": 715268,
+            "sha256": "d536dab7f683b91e870e64334b1c8a33cfb228355d88c02863242616be40844a",
+            "width": 960,
+            "height": 540,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "greek/media.greek.hero/420d5a8118142503/optimized/ql-v1/1600w-source-jpeg-420d5a8118142503.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 750559,
+            "sha256": "420d5a8118142503d1f1b5b3f5bdbd312fc55ab407ae8b593edb4ec609a57125",
+            "width": 1600,
+            "height": 900,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "media.greek.law",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/greek/law.optimized.webp",
+          "width": 1600,
+          "height": 950
+        },
+        "variants": [
+          {
+            "objectKey": "greek/media.greek.law/19d6ec4635e2e280/optimized/ql-v1/480w-webp-lossless-3be2214f2c89e6ef.webp",
+            "mimeType": "image/webp",
+            "bytes": 33034,
+            "sha256": "3be2214f2c89e6efd8153511e462c0fd889219e7de30ea26556cca180b303198",
+            "width": 480,
+            "height": 285,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "greek/media.greek.law/19d6ec4635e2e280/optimized/ql-v1/1600w-webp-lossless-67af4619393c70a1.webp",
+            "mimeType": "image/webp",
+            "bytes": 41140,
+            "sha256": "67af4619393c70a1a9e6644a59e424242e2af219d4efe73509b48bdbda916508",
+            "width": 1600,
+            "height": 950,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "media.greek.locator",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/greek/locator.optimized.jpg",
+          "width": 1600,
+          "height": 1024
+        },
+        "variants": [
+          {
+            "objectKey": "greek/media.greek.locator/060c2ef0841ae658/optimized/ql-v1/480w-webp-lossless-a125b55404744d91.webp",
+            "mimeType": "image/webp",
+            "bytes": 116386,
+            "sha256": "a125b55404744d91bdcad198509a5c00ed323423c5ad4299c76fc920d2604694",
+            "width": 480,
+            "height": 307,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "greek/media.greek.locator/060c2ef0841ae658/optimized/ql-v1/960w-webp-lossless-6b8102c3942896ef.webp",
+            "mimeType": "image/webp",
+            "bytes": 449736,
+            "sha256": "6b8102c3942896ef547d5b727e96ce633ef818012f35b658f3bb0af1d95404a2",
+            "width": 960,
+            "height": 614,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "greek/media.greek.locator/060c2ef0841ae658/optimized/ql-v1/1600w-source-jpeg-060c2ef0841ae658.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 757094,
+            "sha256": "060c2ef0841ae6581cb1fb7c068eb101fcbda19a1aa8779c7c3a7aa2e1ca298c",
+            "width": 1600,
+            "height": 1024,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "media.hammurabi.babylon-hero",
       "locator": {
         "provider": "object-storage",
