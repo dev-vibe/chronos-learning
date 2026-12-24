@@ -1,5 +1,7 @@
 # The Roman Republic and Mediterranean Expansion research and editorial note
 
+> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+
 ## Owner decision card (Stage 3B)
 
 **Roman voters passed a land law. Later that year, a group led by a senator killed the man who proposed it. Why was there still a fight if the vote was over?**
@@ -89,3 +91,82 @@ Baseline account that would otherwise be inherited: Rome's wars ruined citizen f
 Packet shared (date/link): Pending handoff via [draft PR #135](https://github.com/dev-vibe/chronos-learning/pull/135).  
 Product-owner response (date and reference): Pending Carlin's direction.  
 Follow-up research and disposition: No separate queue condition. Stop before Stage 4.
+
+## Direction approval
+
+Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+
+[Approved packet](https://github.com/dev-vibe/chronos-learning/blob/57f24067af7774a5b2d0ab10a753edcd6d45cf28/docs/research/the-roman-republic-and-mediterranean-expansion.md)
+
+## Claim ledger
+
+| Claim | Reading | Support |
+| --- | --- | --- |
+| claim.wh39.story1 | Later Roman tradition dates the republic to 509 BCE, and a coin from 113 or 112 BCE depicts citizens voting. | source.wh39.span, source.wh39.vote, source.wh39.lives, source.wh39.summary |
+| claim.wh39.story2 | Roman armies enslaved people overseas, and Cato advised Italian farm owners on seasonal bread rations for enslaved workers in chains. | source.wh39.span, source.wh39.lives, source.wh39.bread |
+| claim.wh39.story3 | The assembly removed Octavius after he blocked the proposal to divide public land and then passed the law. | source.wh39.gracchi, source.wh39.lives, source.wh39.summary, source.wh39.land, source.wh39.procedure |
+| claim.wh39.story4 | A senator led the attack during the later election, and a replacement took Tiberius’s place on the land commission. | source.wh39.gracchi, source.wh39.lives, source.wh39.summary, source.wh39.land |
+| claim.wh39.story5 | Caesar brought troops into Italy in 49 BCE during a dispute over command and was killed in 44 BCE after becoming dictator for life. | source.wh39.span, source.wh39.summary |
+
+## Central claim support
+
+| Claim | Source | Locator | Review |
+| --- | --- | --- | --- |
+| claim.wh39.story1 | source.wh39.span | Passage — §6.4 from Tarquin tradition through assembly powers, Roman Conquest of the Mediterranean through Corinth and Carthage (146 BCE), A Republic of Troubles through Tiberius. §6.5 First Triumvirate around fig. 6.35, Gallic command, civil war and assassination. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh39.story1 | source.wh39.vote | Passage — 1975.21, reverse and commentary, Rome 113–112 BCE. Toga-clad voters, platform and ballot box. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh39.story1 | source.wh39.lives | Passage — Tib. 8–13, 15–21, from conquered lands and Gaius's Tuscan story through veto, removal, ratification, Capitol attack and replacement commissioner. Aem. 29, departure for Epirus after Macedonian victory, coordinated plunder and enslavement. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh39.story1 | source.wh39.summary | Passage — 58.1–3, 7, contested public title, removal, commission, reelection and chair fragment. 109.1–4, rival demands to disarm and armed entry in 49. 116.2–4, permanent dictatorship and murder in 44. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh39.story2 | source.wh39.span | Passage — §6.4 from Tarquin tradition through assembly powers, Roman Conquest of the Mediterranean through Corinth and Carthage (146 BCE), A Republic of Troubles through Tiberius. §6.5 First Triumvirate around fig. 6.35, Gallic command, civil war and assassination. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh39.story2 | source.wh39.lives | Passage — Tib. 8–13, 15–21, from conquered lands and Gaius's Tuscan story through veto, removal, ratification, Capitol attack and replacement commissioner. Aem. 29, departure for Epirus after Macedonian victory, coordinated plunder and enslavement. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh39.story2 | source.wh39.bread | Passage — §§56–59, opening grain and bread instructions distinguish workers in chains and seasons of vine work. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh39.story3 | source.wh39.gracchi | Passage — Introduction ¶¶1–2 and closing source discussion. Public ownership, perceived recruiting problem, senatorial interests, removal and reelection. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh39.story3 | source.wh39.lives | Passage — Tib. 8–13, 15–21, from conquered lands and Gaius's Tuscan story through veto, removal, ratification, Capitol attack and replacement commissioner. Aem. 29, departure for Epirus after Macedonian victory, coordinated plunder and enslavement. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh39.story3 | source.wh39.summary | Passage — 58.1–3, 7, contested public title, removal, commission, reelection and chair fragment. 109.1–4, rival demands to disarm and armed entry in 49. 116.2–4, permanent dictatorship and murder in 44. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh39.story3 | source.wh39.land | Passage — §4.5 pp. 218–220, demand and private land. Ch. 5 fig. 5.1 discussion, notes 96–98, boundary stones and existing holders. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh39.story3 | source.wh39.procedure | Passage — First example after n. 6 and passages 7–10 through n. 38. Two motions, timing and interrupted counts. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh39.story4 | source.wh39.gracchi | Passage — Introduction ¶¶1–2 and closing source discussion. Public ownership, perceived recruiting problem, senatorial interests, removal and reelection. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh39.story4 | source.wh39.lives | Passage — Tib. 8–13, 15–21, from conquered lands and Gaius's Tuscan story through veto, removal, ratification, Capitol attack and replacement commissioner. Aem. 29, departure for Epirus after Macedonian victory, coordinated plunder and enslavement. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh39.story4 | source.wh39.summary | Passage — 58.1–3, 7, contested public title, removal, commission, reelection and chair fragment. 109.1–4, rival demands to disarm and armed entry in 49. 116.2–4, permanent dictatorship and murder in 44. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh39.story4 | source.wh39.land | Passage — §4.5 pp. 218–220, demand and private land. Ch. 5 fig. 5.1 discussion, notes 96–98, boundary stones and existing holders. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh39.story5 | source.wh39.span | Passage — §6.4 from Tarquin tradition through assembly powers, Roman Conquest of the Mediterranean through Corinth and Carthage (146 BCE), A Republic of Troubles through Tiberius. §6.5 First Triumvirate around fig. 6.35, Gallic command, civil war and assassination. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh39.story5 | source.wh39.summary | Passage — 58.1–3, 7, contested public title, removal, commission, reelection and chair fragment. 109.1–4, rival demands to disarm and armed entry in 49. 116.2–4, permanent dictatorship and murder in 44. | Codex research pass close-reviewed 2026-12-24 |
+
+## Content triage
+
+Why did the fight over land go on after the Romans voted?
+
+Kid’s answer — Some senators stood to lose land, and voters had opened a new fight over power by throwing out the official who blocked the law.
+
+Keep the five turns below. Reserve the wider scholarship and challenges above for author reference.
+
+## Learning blueprint
+
+Retrieve: lesson.mesopotamia.law-and-kingship — What did Hammurabi order his official to do about the shepherd’s field?
+Extend: Compare Hammurabi’s letter with the vote on the Roman land law. Who had the power to give someone a field in each story?
+Revisit: Octavius blocked the land law. How did Tiberius get past him?
+Reasoning progression: Use the order of the two votes to explain how one elected official got past another.
+Transfer plan: Would you have voted to let Octavius keep his job? Give one reason from the story in a sentence or two.
+Completion versus mastery: Both attempts count. Look for the reasoning in this example, allowing other defensible readings. Accept either vote with a reason. Keeping Octavius would protect a tribune’s power to stop a proposal even when other people liked it. Removing him would give poorer citizens a chance to farm land that belonged to the Roman people.
+
+## Section/component storyboard
+
+| Section | Heading | Form | Teaching point |
+| --- | --- | --- | --- |
+| section.wh39.story1 | A vote in Rome | prose | Later Roman tradition dates the republic to 509 BCE, and a coin from 113 or 112 BCE depicts citizens voting. |
+| section.wh39.story2 | Bread for the vineyard | prose | Roman armies enslaved people overseas, and Cato advised Italian farm owners on seasonal bread rations for enslaved workers in chains. |
+| section.wh39.story3 | Two votes for one law | prose | The assembly removed Octavius after he blocked the proposal to divide public land and then passed the law. |
+| section.wh39.story4 | An election on the Capitol | prose | A senator led the attack during the later election, and a replacement took Tiberius’s place on the land commission. |
+| section.wh39.story5 | An army comes home | prose | Caesar brought troops into Italy in 49 BCE during a dispute over command and was killed in 44 BCE after becoming dictator for life. |
+| section.wh39.think | Your turn | prompt | Use the order of the two votes to explain how one elected official got past another. |
+
+## Prototype review
+
+Owner decision pending. Media intentions only.
+
+Opening painting — On Rome’s Capitol, a crowd at an election splits in two as a group surges toward Tiberius. Paint the faces nearest the break, startled mid-shout, with Tiberius briefly visible in a gap between shoulders. Hard Mediterranean light, wool folds and crosscurrents of motion. Stop before the blows. Reconstruct the confrontation without inventing weapons or the later imperial skyline.
+
+Locator — Locate Rome on the west side of Italy, Carthage across the Mediterranean in North Africa and Epirus across the water east of Italy.
+
+Evidence — In section 1, enlarge the back of the silver coin of P. Licinius Nerva, ANU 1975.21. Trace the platform to the ballot box on the right. Date the coin to 113 or 112 BCE, about twenty years after the land vote.
+
+Possible card — A stone marking the boundary of public land in Italy. The men dividing the land went back to work after the killing on the Capitol.

@@ -147,4 +147,12 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'At Dreros, people put a limit on a judge’s power in writing. Would you keep their rule?',
     reasoningSkill: 'Compare a story, a public rule and an argument that anyone could check against the sky.',
   },
+  'lesson.rome.republic-and-expansion': {
+    "retrieve": {
+      "lessonId": "lesson.mesopotamia.law-and-kingship",
+      "prompt": "What did Hammurabi order his official to do about the shepherd’s field?"
+    },
+    "extend": "Compare Hammurabi’s letter with the vote on the Roman land law. Who had the power to give someone a field in each story?",
+    "reasoningSkill": "Use the order of the two votes to explain how one elected official got past another."
+  },
 };
