@@ -53,5 +53,13 @@ export const worldHistoryJourney: Journey = {
         { id: 'entry.world-history.diplomacy', lessonId: 'lesson.bronze-age.diplomacy-and-rivalry', position: 13, required: true, framing: 'Read a murder complaint and a treaty to find out what an enemy could ask of a king he called his brother.' },
       ],
     },
+    {
+      id: 'chapter.world-history.iron-age-and-classical-foundations',
+      title: 'Iron Age Societies and Classical Foundations',
+      position: 2,
+      entries: [
+        { id: 'entry.world-history.mediterranean-transmission', lessonId: 'lesson.alphabets.mediterranean-transmission', position: 0, required: true, framing: "Follow a letter across the Mediterranean and sound out a word about a dancer on a Greek jug." },
+      ],
+    },
   ],
 };

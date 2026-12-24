@@ -129,3 +129,220 @@ Searches spanned the 1976–2026 debate, including explicit 2025–26 searches, 
 **Product-owner response (date and reference)** — On 2026-12-24 Carlin replied “approved, all six” to the six direction packets, including [this version](https://github.com/dev-vibe/chronos-learning/blob/1c5a592a032e6fce1d958cee0ba959ce57581cae/docs/research/alphabets-across-the-mediterranean.md).  
 
 **Follow-up research and disposition** — No changes requested. Proceed to the unpublished prototype.
+
+## Claim ledger
+
+Claim IDs below are the keys in [the lesson](../../content/lessons/alphabets-across-the-mediterranean.ts). Short source names in this table expand to `source.alpha.*`. The source ledger and audit above distinguish readings of one object from independent objects. Reviewed means a close comparison by the authoring agent. Human editorial and rights decisions remain with Carlin.
+
+| Claim ID and wording | Kind | Certainty | Sources | Counterevidence/limits | Missing perspective | Learner treatment | Review |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| claim.alpha.jug — A clay jug found in Athens dates to about 740–730 BCE. Someone scratched a line of Greek verse into its shoulder after firing, writing from right to left. | observation | high | jug, reading, drawing | The vessel gives a period. The scratch has no exact year. | The writer and potter are unidentified. | Locate and date the jug. Describe the act. | Reviewed |
+| claim.alpha.verse — The readable verse praises the most graceful dancer. The remaining signs are difficult to interpret. | observation | high | jug, reading, drawing | Editions differ on the rest. All describe one jug. | No winner’s account. | Give a fresh, incomplete English rendering of the opening. | Reviewed |
+| claim.alpha.prize — The jug itself may have been a prize. | interpretation | moderate | reading, jug, drawing | The continuation could even include a practice sequence. | No account of a handover. | Leave it open. | Reviewed |
+| claim.alpha.coast — Phoenician ports including Tyre lay along the eastern Mediterranean around modern Lebanon. Seafaring traders linked communities whose crafts included making purple dye from sea snails. Coastal cities imported grain and oil. | interpretation | high | coast, contact | General regional picture. No claim about the cargo of any particular ship. | Individual workers go unnamed. | Picture the port through its work. | Reviewed |
+| claim.alpha.bowl — A bronze bowl from a grave at Knossos on Crete has Phoenician writing below the rim between two decorated bands. The script was present on Crete by about 900 BCE. | observation | high | bowl, contact | Burial context dates presence. The place and date of manufacture are separate questions. | We cannot identify who carried the bowl. | Show contact through a portable object. | Reviewed |
+| claim.alpha.owner — The words probably named the owner of the bowl. | interpretation | moderate | bowl, contact | A dedication is another reading of these worn letters. | Ownership and the identity of the buried people are separate. | Use probably, no restored name. | Reviewed |
+| claim.alpha.borrowing — Greek speakers adapted writing from the Phoenician tradition. Letter shapes, names and order match across the two alphabets. Contact offered opportunities to learn. The first teacher and port are unknown. | interpretation | high | contact, compare, script | No single direct route follows from the shared features. | No surviving account from an adapter. | Identify the relationship through several matches. | Reviewed |
+| claim.alpha.aleph — Phoenician writers wrote consonants and normally left vowels unmarked. The first letter, aleph, stood for the first sound in its name, a glottal stop like the catch in English uh-oh. | interpretation | high | script, sound, compare | The comparison demonstrates a sound category only. | No ancient voice recording. English pronunciations vary. | Let a reader hear or imagine the two sounds in sequence. | Reviewed |
+| claim.alpha.alpha — Greek speakers had no need to distinguish words by that catch. The corresponding first letter, alpha, represented the following vowel /a/. Writers also used other borrowed signs for vowels. | interpretation | high | script, compare | This describes a change of use and leaves motives open. | Different communities could have learned in different ways. | Explain both sound values in the body. | Reviewed |
+| claim.alpha.hearing — A Greek listener may have heard the vowel as the first significant sound of the name and assigned it to the letter. | interpretation | moderate | compare, script | Deliberate assignment is possible. The same proposal need not explain every vowel. | No record of the exchange. | Introduce one possible explanation. | Reviewed |
+| claim.alpha.word — The jug’s word for most gracefully, conventionally rendered atalōtata, has four sidelong alphas. In reading order they come first, third, seventh and ninth. | observation | high | drawing, reading, jug | The spelling in familiar type is an editorial aid. Other editions normalize it differently. | No recoverable performance. | Sound out the word and check the four vowels. | Reviewed |
+
+## Central claim support
+
+| Claim ID | Source ID | Locator | Review |
+| --- | --- | --- | --- |
+| claim.alpha.jug | source.alpha.jug | Object A 192, Dipylon. Findspot, period and verse. Opening fragment freely rendered. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.jug | source.alpha.reading | p. 499, right column. Scratching after firing, sideways alpha and vowel transcription. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.jug | source.alpha.drawing | p. 32, fig. 2 and transcription. Check the repeated alpha and uncertain continuation. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.verse | source.alpha.jug | Object A 192, Dipylon. Findspot, period and verse. Opening fragment freely rendered. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.verse | source.alpha.reading | p. 499, right column. Scratching after firing, sideways alpha and vowel transcription. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.verse | source.alpha.drawing | p. 32, fig. 2 and transcription. Check the repeated alpha and uncertain continuation. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.prize | source.alpha.reading | p. 499, right column. Scratching after firing, sideways alpha and vowel transcription. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.prize | source.alpha.jug | Object A 192, Dipylon. Findspot, period and verse. Opening fragment freely rendered. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.prize | source.alpha.drawing | p. 32, fig. 2 and transcription. Check the repeated alpha and uncertain continuation. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.coast | source.alpha.coast | Passage opening the text. Coastal cities, murex dye, grain and oil. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.coast | source.alpha.contact | Chapter 9, pp. 152–156. Letter sequences, contact and the disputed bowl reading. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.bowl | source.alpha.bowl | Object 137, Herakleion Χ 4346. Rim detail and proposed ownership. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.bowl | source.alpha.contact | Chapter 9, pp. 152–156. Letter sequences, contact and the disputed bowl reading. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.owner | source.alpha.bowl | Object 137, Herakleion Χ 4346. Rim detail and proposed ownership. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.owner | source.alpha.contact | Chapter 9, pp. 152–156. Letter sequences, contact and the disputed bowl reading. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.borrowing | source.alpha.contact | Chapter 9, pp. 152–156. Letter sequences, contact and the disputed bowl reading. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.borrowing | source.alpha.compare | pp. 167–169. A possible explanation for the sound change in the first letter. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.borrowing | source.alpha.script | pp. 44–45. Phoenician spelling, the first sign and the Greek use of vowels. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.aleph | source.alpha.script | pp. 44–45. Phoenician spelling, the first sign and the Greek use of vowels. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.aleph | source.alpha.sound | Passage opening the text on glottal stops. English pronunciation as a modern comparison. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.aleph | source.alpha.compare | pp. 167–169. A possible explanation for the sound change in the first letter. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.alpha | source.alpha.script | pp. 44–45. Phoenician spelling, the first sign and the Greek use of vowels. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.alpha | source.alpha.compare | pp. 167–169. A possible explanation for the sound change in the first letter. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.hearing | source.alpha.compare | pp. 167–169. A possible explanation for the sound change in the first letter. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.hearing | source.alpha.script | pp. 44–45. Phoenician spelling, the first sign and the Greek use of vowels. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.word | source.alpha.drawing | p. 32, fig. 2 and transcription. Check the repeated alpha and uncertain continuation. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.word | source.alpha.reading | p. 499, right column. Scratching after firing, sideways alpha and vowel transcription. | Codex, 2026-12-24, close-reviewed |
+| claim.alpha.word | source.alpha.jug | Object A 192, Dipylon. Findspot, period and verse. Opening fragment freely rendered. | Codex, 2026-12-24, close-reviewed |
+
+The 24 December pass checked the bilingual catalogue entry against the alternative reading, the printed jug transcription against the rendered drawing, and the proposed hearing of the name against the exceptions in Salomon. No teaching scene, winner, exchange route or letter-by-letter drawing is inferred. The jug comparison uses a free English rendering and the spelling in Filos, without stress accents, beside the letter count in Powell. Neither a reproduction of Powell’s drawing nor a claim that the ancient writer marked the long vowel is intended.
+
+## Content triage
+
+| Candidate idea | Essential/supporting/enrichment/deferred/rejected | Why | Destination |
+| --- | --- | --- | --- |
+| Interrupted dance verse, repeated alpha | Essential | The reader gets the meaning of one surviving word back | Opening and return |
+| Coastal livelihoods and the bowl | Essential | A specific community in contact with other people and a dated object | Ports |
+| Aleph and alpha, written and spoken vowels | Essential | Shows what the adapters actually changed | Sound comparison |
+| Shared names, order and forms | Essential | Explains why the two systems belong together | Ports |
+| The jug as prize, possible owner and possible hearing | Supporting | Keep the three distinctions between reading and inference | Mark each as a possibility |
+| Refitting other letters | Supporting | Shows the reach of the change in one sentence | Alpha |
+| Earlier Greek scripts, disputed dating and particular intermediaries | Deferred | The story concerns alphabetic borrowing. No claim that this is the beginning of writing in Greek | Later writing trail |
+| One inventor, game rules, named prizewinner or alphabet taught on Crete | Rejected | None follows from these finds | Omit |
+
+## Learning blueprint
+
+Indispensable vocabulary: Aleph and alpha. Explain consonant and vowel with the reader’s own voice.  
+Historical-thinking move: Track one feature that persists and one that changes when people take up another community’s practice.  
+Retrieve: In `lesson.writing.early-systems` a writer chose which parts of a transaction to mark. Bring that choice down to the scale of a word.  
+Extend: People can use familiar letter shapes and names to record different sounds when adapting writing to another language.  
+Revisit: Planned `lesson.greece.epic-law-and-public-argument` considers what people could do with verse and written laws. A Greek alphabet on its own cannot explain the political changes.  
+Reasoning progression: Find a recurring mark → compare names and sounds → weigh what counts as borrowing or invention in an object label.  
+Transfer plan: The museum label requires independent weighing of two descriptions of one change. Leave unfamiliar inscriptions to a later writing trail, since reading a second language would add an unrelated hurdle here.  
+Completion versus mastery: Record study on a correct choice and a sincere attempt followed by explicit completion in the normal published flow. A later explanation of an unfamiliar adaptation could demonstrate independent use.  
+Required sincere-attempt evidence: One supported selection and a judgment about alpha tied to a specific observation.  
+Story spine: A dancer on a jug, a letter the reader can hear and the recovery of one word from that same verse.  
+Memorable moments: The line turns obscure just before a possible prize. Purple dye came from sea snails. The catch in “uh-oh” had a letter. Four alphas survive in one word.  
+Life here: Picture the people who turned snails into costly dye and the traders who had to bring food to these coastal cities. In the Greek world, someone took a sharp point to a finished jug to celebrate a dancer.
+
+## Kid's question
+
+Kid's question: How did a letter for a catch in your throat come to stand for “ah”?  
+Kid's answer: Greek writers borrowed letters from people across the sea. They had no use for a letter for that catch, so they gave it a new job. You can hear it four times in one word about a dancer.  
+Big question: If a letter keeps its family resemblance but gets a different sound, does it deserve to be called new? Anchor the choice in the museum label for this jug.  
+How we know, in one line: Compare a whole row of letter names, shapes and positions, then check how one Greek writer used the first letter in a particular word.
+
+## Section/component storyboard
+
+Claims and sources use suffixes after `claim.alpha.` and `source.alpha.` respectively. The published check and card path will only become available after approval and implementation.
+
+| Order | Section ID | Learner-facing heading | Point | Authoring purpose | Claims/sources | Module | Media/action | Transition |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | section.alpha.jug | The dancers on a Greek jug | A word on an ancient jug has four sideways A’s. | Open with the unfinished reward and the repeated letter in the line we can read. | jug verse prize word alpha aleph / jug, reading, drawing, script, compare, sound | prose, module.alpha.jug | Dancers, read the incomplete line | Where the sign came from |
+| 2 | section.alpha.ports | Phoenician traders and their writing | Phoenician writing reached Crete as people around the sea came into contact. | Place the inscribed bowl among the people and goods moving across the Mediterranean. | coast bowl owner borrowing jug / coast, contact, bowl, compare, script, jug, reading, drawing | prose, module.alpha.ports | First encounter, picture the port workers and inspect the bowl | The first sound |
+| 3 | section.alpha.catch | The first Phoenician letter | Aleph wrote the tiny catch before the vowel. | Let a reader distinguish the consonant at the beginning of aleph from the vowel that immediately follows. | aleph / script, sound, compare | prose, module.alpha.catch | Try “uh-oh” or picture the pause | The next sound |
+| 4 | section.alpha.change | From aleph to alpha | Alpha wrote the vowel after the catch. | Explain the new sound, then give the possible explanation for choosing it. | alpha hearing aleph borrowing / script, compare, sound, contact | prose, module.alpha.change | Imagine hearing the name | Back to Athens |
+| 5 | section.alpha.word | The word on the jug | You can sound out four alphas in the word that praises the dancer. | Use the four marked vowels to recover the sense of the dancer’s word. | jug verse word alpha / jug, reading, drawing, script, compare | prose, module.alpha.word | Read the five parts beside the jug | Describe the change |
+| 6 | section.alpha.questions | The letter on the jug | A letter can keep a place and name while changing sound. | Check the vowel value and invite a reasoned label for a borrowed and adapted sign. | borrowing alpha word / contact, compare, script, drawing, reading, jug | two prompt modules | Decide what to call the letter | Explicit completion after publication |
+
+World History entry 28, chapter 3, required at release. Follow a letter across the Mediterranean and sound out a word about a dancer on a Greek jug. A fresh geographic start after Mesoamerica, with the idea of things traveling available to a returning reader. Next, a Zhou bronze uses writing to carry a royal message. The two vessels make a comparison available without claiming contact.
+
+## Terms
+
+| Term ID | Label | Kind | Definition | Gloss | Featured | Primary section | Claims/sources | Marked in sections |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| term.alpha.people | Phoenicians | people | People of Mediterranean coastal cities including Tyre. Their merchants traded by sea and their writing reached the island of Crete. | Seafaring people of the eastern Mediterranean | Yes | section.alpha.ports | coast bowl / coast, contact, bowl | ports |
+| term.alpha.aleph | aleph | word | The first Phoenician letter. It stood for the little catch you can feel between the two parts of “uh-oh.” | First letter of the Phoenician alphabet | Yes | section.alpha.catch | aleph / script, sound, compare | catch |
+| term.alpha.alpha | alpha | word | The first Greek letter. It has a name and shape related to Phoenician aleph. | First letter of the Greek alphabet | Yes | section.alpha.change | alpha word / script, compare, drawing, reading, jug | change |
+
+## Media decisions
+
+| Intention ID | Section ID | Teaching question | Form | Evidence/claim basis | Depiction label | Accessible equivalent | Stage 14A treatment | Commitment / deferral | Final review |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| alpha.dance | section.alpha.jug | What movement might have inspired a verse? | Painterly hero, close view of dancers in motion | verse and prize, A 192 | Historical reconstruction | A verse praises a graceful dancer. People and choreography are imagined. | Opening in text | Required | Pending |
+| alpha.places | section.alpha.ports | Where did the two kinds of writing turn up? | Locator in Time and place after the opening | coast, jug and bowl | Map | Crete lies west of the Phoenician coast and south of Athens. | Text names both regions and the island | Recommended | Pending |
+| alpha.rim | section.alpha.ports | Where is the writing on this bowl? | Clearable object photograph with visible bands | bowl and owner, Χ 4346 | Surviving evidence | A line between two bands under the rim probably names the owner. | Description in prose | Preferred / optional if clearance permits | Pending |
+| alpha.letters | section.alpha.word | How did the writer mark the repeated vowel? | Whole jug and detail with reviewed letter positions | jug, verse, word, object A 192 | Surviving evidence | Four sidelong alphas, at positions one, three, seven and nine reading from the right. | A plain spelling and five parts in text | Required | Pending |
+
+The hero needs dated parallels for dress and stance before generation. Keep the view close enough to avoid reconstructing a venue or presenting any particular dance, trophy, official or award as known. No lettering in the painting. Keep the movement legible in phone and wide crops. Use an authoritative geographic base for the locator. Mark places separately, with no route arrow or dot for an inventor. For the jug, seek a permitted museum photograph and a separate high-resolution detail. Verify every marked position against the underlying object, the drawing and the reading. No invented strokes, mirrored writing, traced copyrighted diagram or accent copied onto the ancient surface. If the rights or legibility of this evidence cannot be resolved, return that decision to Carlin. All media await the rights, fidelity and hosting process. The bowl inscription is distinct from the four alphas. Pronunciation can be explored through live words or the silent description, with no audio, motion or taps needed.
+
+## Knowledge Card decision
+
+Decision: card  
+Rationale: This surviving jug carries the line a reader can sound out. Its inscription gives a single artifact an enduring story and distinguishes it from other writing cards.  
+Stable card ID, category, class, and unlock lesson: `card.alpha.dipylon`, artifact, witness, `lesson.alphabets.mediterranean-transmission`.  
+Understanding anchored: A borrowed letter can come to represent a new sound.  
+Title, date and place: The Dancer’s Jug · about 740–730 BCE · Athens, Greece.  
+Facts to retain: Someone cut the verse after the pot was fired. It runs right to left. One word contains four sideways alphas. The rest of the writing leaves the prize uncertain.  
+Reveal: “Four alphas” — “You sounded out a word scratched into clay over 2,700 years ago. It tells us how the dancer moved.”  
+Sources and visual brief: source.alpha.jug, source.alpha.reading, source.alpha.drawing and source.alpha.script. Reuse the strongest cleared whole-jug photograph with its handle, lip and foot visible in the landscape crop, labeled surviving evidence. No award object in this draft.
+
+## Prompt rationale
+
+| Prompt ID | Draft question and authored wording | Sentence it checks or big question | What the lesson must show first | Misconception a wrong choice exposes | Link to kid read |
+| --- | --- | --- | --- | --- | --- |
+| prompt.alpha.sound | [What does each repeated letter tell you to say?](../../content/lessons/alphabets-across-the-mediterranean.ts) | A letter can change sounds. | The consonant, the next vowel and the five-part reading | A quick read may transfer the old sound or pronounce the whole letter name | [Reader record](#kid-read) |
+| prompt.alpha.label | [What would you call alpha in a museum?](../../content/lessons/alphabets-across-the-mediterranean.ts) | Judge whether this is a new letter or a borrowed one. | An inherited name and place, a changed value | The label needs one reason. Both descriptions can work together | [Reader record](#kid-read) |
+
+No opening guess. The historical question needs a distinction between the two sounds of the letter name that the opening has yet to teach. A guessing task about the prize would promise an answer the record lacks.
+
+## Ages 11–15 transformations
+
+- Describe the glottal stop as a physical catch, then give it a place inside a familiar word. No phonetic symbols or ability to produce it required.
+- Explain the convention of omitting vowels in writing after the reader has heard a spoken vowel.
+- Give the line in English, the word in familiar letters and a way to take it in five parts. The long o is a reading aid. Do not score ancient pronunciation.
+- Preserve the possible reinterpretation of the name while stating the eventual sound directly. A museum label lets the learner defend a view about continuity or change.
+- Age fit remains to be observed with learners.
+
+## Learner-prototype review
+
+Prototype lesson ID: `lesson.alphabets.mediterranean-transmission`  
+Research-note identity/version: alphabets-across-the-mediterranean · direction approved, unpublished prototype · 2026-12-24  
+Preview route: [Lesson source](../../content/lessons/alphabets-across-the-mediterranean.ts) via `/audit?on&next=%2Flearn%2Flesson.alphabets.mediterranean-transmission`  
+Prototype commit: the commit introducing this block in [draft PR #125](https://github.com/dev-vibe/chronos-learning/pull/125). The PR links the immutable lesson and preview.  
+Validation tier: ordinary  
+Deterministic prototype gate: pass
+
+### Media intentions
+
+[Section annotations](../../content/prototype-reviews/alphabets-across-the-mediterranean.ts) · [Authored prompts and feedback](../../content/lessons/alphabets-across-the-mediterranean.ts)
+
+Dancing scene, the actual jug and inscription, locator and optional bowl. The Dancer’s Jug Witness card. The development view includes section annotations. The hosted audit build shows the story and checks without those development labels. Media and card work awaits approval.
+
+### Targeted passes (Stage 14D)
+
+Independent combined editor, 2026-12-24. The reader saw only the feedback export, section points and intended retelling. Export instructions and separators were checked against the live shell and are not lesson copy.
+
+| Pass | Findings and changes |
+| --- | --- |
+| Names | Kept Tyre for a concrete port and moved orientation below the opening story. |
+| Points and details | Shortened the trade list. Kept sea-snail dye as a detail of life on this coast. Avoided suggesting a single classroom handoff. |
+| Plain words | A second reader found a forced stop hard to perform. Kept the natural uh-oh experiment and made the initial catch an explanation instead of a performance requirement. |
+| Questions | Test the last syllable and allow a mixed verdict for the label. The first syllable in retry B isolates the sound from the full letter name. |
+
+### Kid read (Stage 14C)
+
+Independent editorial reads by fresh agents. No child participated. The first reader saw the story alone, then the question export, then the choices, hints and definitions. No answer key. A separate reader got the feedback export. New readers tested edits.  
+Unaided retelling and first point of confusion: The reader felt a throat catch and explained how a consonant sign became a vowel sign, picturing right-to-left writing on a jug. They could not always feel a catch at the beginning of aleph.  
+Story points in order: Dancing verse, maritime contact, catch, reassignment, sounding out the praise.  
+Feedback: Both wrong options sent the reader to a named section and detail. The successful choice explains the result.  
+lesson:check-questions: no flags on the final module.
+
+First round’s task restatements, verbatim
+
+- Selection — “What sound do I make after the last T in the word on the jug?” (yes)
+- Written — “Would I tell museum visitors that the Greeks copied alpha, invented it, or did some of each? Why?” (yes)
+
+The next independent reader restated every task with a yes and answered on target. C. Final ta ends in ah. The Greeks kept a related sign and changed its job.
+
+A final isolated story read after the sound edit recovered the transfer and the four vowels, and kept the first port uncertain.
+
+### Author quality check (Stage 14B)
+
+Integration review, 2026-12-24. Tested the real Learn route in Chrome using local Vite bundles. Browser loopback was unavailable, so the test fulfilled same-origin requests from the built files. Development flags exercised annotations. A separate build used the audit redirect without those flags.
+
+| Area | Result | Evidence and disposition |
+| --- | --- | --- |
+| Mental model and section points | pass | The independent retellings and points above recover the main historical link. |
+| Cumulative learning | pass | The earlier idea is restated in the story. Future connections in the blueprint are plans, not extra progress steps. |
+| Momentum, meaning and story | pass | A scratched verse, a catch in the throat and four vowels. Decide how to describe the letter in a museum. |
+| Headings and cognitive load | pass | All story headings matched the retold points. Names and wording changes are recorded above. |
+| Prompt fit | pass | Correct choice and a reasoned judgment were both possible from the reading. The hint supplies a starter. |
+| Evidence reasoning, research and proportion | pass | The transfer is supported by a group of correspondences. The first teachers and the jug’s use as a prize remain unknown. See the central claim table for locators. |
+| First encounter | pass | The reader pictured scratching the hardened clay and recognized that turning the jug was their own guess. |
+| Visual value, rights and access | pass for prototype | Story remains readable without assets. At 390 and 1366 CSS pixels, both themes fit the viewport with the planned annotations. Final image rights, detail, keyboard inspection and contrast must be checked on the real assets. |
+| Next action and technical integrity | pass | Draft only. Checked drawer, hint, selection, written save, explicit finish and reopening at the top on a fresh local guest profile. No production submission, card award or change to stored learner data. |
+
+### Product/editorial review
+
+Reviewer: Carlin Aylsworth  
+State: pending  
+Material decisions: story, questions, visual commitments and card. Approval authorizes final media and publication work.  
+Blocking findings: none outstanding for prototype review.  
+Explicit safe deferrals: final media and rights, actual learner observation, implementation and release checks, then the owner’s hosted check.
