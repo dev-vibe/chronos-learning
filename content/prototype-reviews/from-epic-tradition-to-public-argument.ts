@@ -48,5 +48,5 @@ export const greekReview: LessonPrototypeReview = {
       purpose: "The checks use the story and the text of the rule."
     }
   ],
-  productReview: { state: 'pending' },
+  productReview: { state: "approved", reviewedBy: "Carlin Aylsworth", reviewedOn: "2026-12-24" },
 };
