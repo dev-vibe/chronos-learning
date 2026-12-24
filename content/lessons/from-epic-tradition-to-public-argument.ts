@@ -709,17 +709,15 @@ const terms: Lesson['terms'] = [
 
 const media: MediaAsset[] = [
   {
-    locator: mediaLocator("media.greek.hero"),
-    id: "media.greek.hero",
-    alt: "A rainbow spans a darkening sky above a flock as a storm approaches.",
-    depictionMode: "evidence-based-reconstruction",
-    depictionLabel: "The rainbow in the Iliad · imagined scene",
-    rightsLabel: "Chronos · AI-assisted historical illustration",
-    sourceIds: [
-      "source.greek.sky"
-    ],
-    reviewStatus: "approved",
-    visualBriefRef: "docs/research/from-epic-tradition-to-public-argument.md#image-lifecycle"
+    id: 'media.greek.athena',
+    locator: mediaLocator('media.greek.athena'),
+    alt: 'Athena emerges from a bright cloud among warriors with raised spears and bronze helmets. One looks up from behind his shield.',
+    depictionMode: 'evidence-based-reconstruction',
+    depictionLabel: 'Athena enters the battle',
+    rightsLabel: 'Chronos · AI-assisted illustration',
+    sourceIds: ['source.greek.sky', 'source.greek.voice'],
+    reviewStatus: 'approved',
+    visualBriefRef: 'docs/research/from-epic-tradition-to-public-argument.md#image-lifecycle'
   },
   {
     locator: mediaLocator("media.greek.locator"),
@@ -780,7 +778,7 @@ const card: KnowledgeCard = {
     "source.greek.armor",
     "source.greek.poet"
   ],
-  mediaId: "media.greek.hero",
+  mediaId: "media.greek.athena",
   recallPrompt: "How did a poem Xenophanes challenged help keep his words alive?",
   lessonIds: [lessonId],
   unlockLessonId: lessonId,
@@ -794,8 +792,8 @@ const lesson: Lesson = {
   chronology: { startYear: -800, endYear: -500, display: 'About 800–500 BCE', approximate: true },
   significance: 'One Greek poet said everyone learned from Homer. So why did he think Homer got the gods wrong?',
   learningOutcome: 'You heard a poet challenge Homer and saw how a Greek town could take away a judge’s power.',
-  heroMediaId: 'media.greek.hero', heroLabel: 'Imagined scene from the Iliad',
-  heroCaption: "The poet asks listeners to picture a rainbow that warns of a storm.",
+  heroMediaId: 'media.greek.athena', heroLabel: 'Imagined scene from the Iliad',
+  heroCaption: 'In the Iliad, Athena wraps herself in a cloud and enters the fight. The poet compares her arrival to a rainbow.',
   orientationMapModuleId: 'module.greek.locator',
   orientationPlacement: 'after-opening',
   sections, terms, sectionIdsRequired: sections.map(section => section.id),
@@ -803,14 +801,4 @@ const lesson: Lesson = {
   mediaIds: media.map(asset => asset.id), promptIds: prompts.map(prompt => prompt.id),
 };
 
-export const greekContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media: [...media, {
-    id: 'media.greek.athena',
-    locator: mediaLocator('media.greek.athena'),
-    alt: 'Athena emerges from a bright cloud among warriors with raised spears and bronze helmets. One looks up from behind his shield.',
-    depictionMode: 'evidence-based-reconstruction',
-    depictionLabel: 'Athena enters the battle',
-    rightsLabel: 'Chronos · AI-assisted illustration',
-    sourceIds: ['source.greek.sky', 'source.greek.voice'],
-    reviewStatus: 'approved',
-    visualBriefRef: 'docs/research/from-epic-tradition-to-public-argument.md#image-lifecycle'
-  }], cards: [card] };
+export const greekContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media, cards: [card] };

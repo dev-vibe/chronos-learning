@@ -9,8 +9,8 @@ export const greekReview: LessonPrototypeReview = {
       sectionId: "section.greek.sky",
       kind: "reconstruction",
       status: "ready",
-      mediaId: "media.greek.hero",
-      purpose: "In the world of the poem, a storm threatens a flock under a rainbow. The painter imagines the comparison away from the battle."
+      mediaId: "media.greek.athena",
+      purpose: "Start inside the poem at the moment the goddess arrives. Leave the rainbow to the poet’s comparison.",
     },
     {
       sectionId: "section.greek.shield",

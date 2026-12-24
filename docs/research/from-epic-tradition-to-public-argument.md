@@ -496,3 +496,7 @@ Owner hosted check (owner touchpoint 3): pending
 Vercel Blob, release from [reviewed files](https://github.com/dev-vibe/chronos-learning/commit/860f716792c81b4ca9149c8ea5848d36cd4573bb) on 2026-12-24. Scoped to `media.greek.hero`, `media.greek.locator`, `media.greek.law`. Verified private checksums and anonymous denial for 3 inputs, public MIME and SHA-256 for 8 variants, and 11 backup checksums. The generated receipt matched `4e999c4d6d1a27f96b226131a2b565e7086a39afc2b888988ab9b75c3585e6ca` and the offline delivery check passed.
 
 Fresh isolated browser, audit off, local production build. The title surfaced in Search and the direct route opened a preview without changing browser storage. No prototype annotations appeared. A separate fixture with preceding roadmap steps complete could enter and reached the end of available lessons on this branch. One card resolves on a pass. No live account activity. The hosted owner check remains pending.
+
+### Revised opening delivery
+
+2026-12-24. The new hero `media.greek.athena` replaces the previous opening for review. [Scoped Vercel Blob release](https://github.com/dev-vibe/chronos-learning/commit/41f585223c608d857eef1b4e896904d0fd9942cc) verified the private input, anonymous denial, public MIME and SHA-256 for 2 variants and all 3 backup checksums. Independent verification passed. The recorded receipt matched `b91d89101d33b441f0a6c5f16b30e4880b3123469bbb24ac7f6247ecb74db321` and the offline delivery check passed. The owner’s hosted check remains pending.
