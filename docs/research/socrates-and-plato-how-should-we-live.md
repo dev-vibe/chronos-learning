@@ -180,3 +180,68 @@ Locator — Locate Greece in the eastern Mediterranean, then Athens in the regio
 Evidence — In section 4, set two short paraphrases from Plato side by side. In the Apology at 29c–d Socrates imagines refusing an order to stop questioning people. In the Crito at 50a–b he imagines the Laws challenging him to defend his escape. Mark both scenes as arguments Socrates imagines.
 
 Possible card — Crito waits for Socrates to wake at dawn. In Plato’s dialogue the two friends have company once Socrates gives the laws of Athens a voice.
+
+## Learner-prototype review
+
+Prototype lesson ID: lesson.greece.socrates-plato-and-good-life
+
+Integrated preview commit: ef7b267eff794ec199082e8057f798b98afdcf2a
+
+Preview route: https://chronos-learning-1nb03tihu-dev-vibes-projects.vercel.app/learn/lesson.greece.socrates-plato-and-good-life
+
+Validation tier: ordinary
+
+Deterministic prototype gate: pass
+
+### Targeted passes (Stage 14D)
+
+Independent editorial reader with learner export, feedback, intended section points and takeaway. First pass before revisions.
+
+| Area | Finding |
+| --- | --- |
+| names | “Crito”, “Plato” and “Xenophon” have distinct roles. “Aristotle” arrives without a link to the debate. Keep the Academy detail brief and make clear that Aristotle studied with Plato later. |
+| points | The visit, trial, trainer, Laws and second account are present. “Athens had recently lost a war” may suggest an unproven motive for the charges. Mark the return to the earlier trial before the hypothetical offer. Make explicit why ignoring verdicts could weaken courts. |
+| words | “Practically everyone in Athens makes young people better apart from Socrates” has an awkward exception. Say the accuser thinks only Socrates makes them worse. “Leading young people astray” needs a plain equivalent such as teaching them to do wrong. |
+| questions | Q1 is answerable, but “the next person who loses a case” echoes C. Point to the Laws’ worry about courts. Q2’s “Does that settle Crito’s worry” invites repeating the promise of care. Ask whether Socrates would obey any order using the prison decision and what he says he would do at trial. Keep the trial offer hypothetical. |
+
+Simplified the trial charge and the accuser’s exception. Removed a clue to the right answer. Retained the question about the boys because it tests an ethical judgment. The extension takes up obedience.
+
+### Kid read (Stage 14C)
+
+Independent editorial read. The cold reader had the story only before retelling, followed by the questions and then the options. These are proxy readers. No child participated.
+
+Unaided retelling and first reaction — Socrates’ friend could get him out of prison alive so he could raise his sons, but Socrates stayed and Athens put him to death. In Plato’s story the laws actually talk and ask what good courts would be if you could just ignore a decision you didn’t like. I got confused when he said he’d keep asking questions even if the jury told him to stop, because I thought he’d agreed to do what they said.
+
+First restatements in the reader’s words — 1. What do the talking laws think is wrong with escaping? Yes. 2. Do I think friends looking after the boys takes care of Crito’s problem, and why? Yes.
+
+Answers — 1. C. If everyone who lost ignored the verdict, courts couldn’t do their job. 2. No. Crito says Socrates could still raise his sons himself, and having his friends help won’t give the boys their dad back.
+
+Section points and picture — Visitor — Crito waits for his friend to wake up and offers a way to stay alive for his sons. Words — court decisions and stories told as conversations. Horse — Socrates asks if everyone could really be a good teacher. Trainer — an athlete listens to someone who knows, so why follow a crowd about escaping? Laws — imaginary laws stop him at the door and argue that walking out hurts the courts. Voice — writers tell his refusal differently and Plato leaves room to argue back.
+
+Reader notes — I’d tap dialogue. I’m unsure why he’d disobey a command to stop asking questions but accept death. No answer guesses. The suggested opening about his friends feels easier for a yes answer.
+
+Independent feedback read — A asks me to check when young men began imitating Socrates in “Who can train a horse?”. B asks who would care for his sons in “The Laws speak up”. Neither states the Laws’ objection.
+
+Question lint — no outstanding wording flags.
+
+### Author quality check (Stage 14B)
+
+Codex • 2026-12-24. Checked in the combined Learn preview. Final media and child feedback are still outstanding.
+
+| Area | Result | Evidence |
+| --- | --- | --- |
+| Mental model and meaning | pass | In Plato’s story, Socrates thinks that escaping would hurt the city’s courts even if the jury was wrong to condemn him. |
+| Section points and headings | pass | A visitor before sunrise → Who can train a horse? → A trainer or a crowd? → The Laws speak up → Room for another voice |
+| Cumulative learning | pass | In the Greek town of Dreros, what happened to a judge’s decisions if he took the job again too soon? Weigh Crito’s worry as a father’s friend against the answer Socrates imagines the Laws giving him. |
+| Momentum and story | pass | Why would Socrates turn down a chance to escape when his children still needed him? Xenophon also reports the refusal but tells it differently, and Aristotle later studied among the thinkers who gathered around Plato at the Academy. |
+| Cognitive load | pass | jury, verdict, dialogue have word help. The reading uses five short sections. |
+| Prompt fit | pass | 1. C. If everyone who lost ignored the verdict, courts couldn’t do their job. 2. No. Crito says Socrates could still raise his sons himself, and having his friends help won’t give the boys their dad back. |
+| Evidence reasoning and proportionality | pass | In Plato’s dialogue the friends weigh a trainer’s judgment against a crowd’s and agree that suffering a wrong cannot excuse doing one. See the ledger and challenge audit for the limits. |
+| First encounter | pass | Visitor — Crito waits for his friend to wake up and offers a way to stay alive for his sons. Words — court decisions and stories told as conversations. Horse — Socrates asks if everyone could really be a good teacher. Trainer — an athlete listens to someone who knows, so why follow a crowd about escaping? Laws — imaginary laws stop him at the door and argue that walking out hurts the courts. Voice — writers tell his refusal differently and Plato leaves room to argue back. |
+| Visual value | pass | In section 4, set two short paraphrases from Plato side by side. In the Apology at 29c–d Socrates imagines refusing an order to stop questioning people. In the Crito at 50a–b he imagines the Laws challenging him to defend his escape. Mark both scenes as arguments Socrates imagines. |
+| Next action | pass | Opened via the dropdown. Both attempts unlock Finish. The saved result survives reload. |
+| Research integrity | pass | Explicit source links and locators above. Retain the scope and exceptions in the research ledger. |
+| Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
+| Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
+
+Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.
