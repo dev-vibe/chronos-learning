@@ -190,3 +190,68 @@ Locator — Locate Persia in southwestern Iran, Persepolis and Susa, Babylon in 
 Evidence — In section 4, pair a photograph of the back of tablet PF 1711 with a short account of the flour for ten camels. Let readers count the three impressions of the same seal, then pick out Karma’s name in accounts of both deliveries.
 
 Possible card — An empty flour measure on the second day. Even the official who got five measures yesterday could get none here today.
+
+## Learner-prototype review
+
+Prototype lesson ID: lesson.persia.achaemenid-empire
+
+Integrated preview commit: ef7b267eff794ec199082e8057f798b98afdcf2a
+
+Preview route: https://chronos-learning-1nb03tihu-dev-vibes-projects.vercel.app/learn/lesson.persia.achaemenid-empire
+
+Validation tier: high-risk
+
+Deterministic prototype gate: pass
+
+### Targeted passes (Stage 14D)
+
+Independent editorial reader with learner export, feedback, intended section points and takeaway. First pass before revisions.
+
+| Area | Finding |
+| --- | --- |
+| names | “Karma” is a supplier here, easily confused with the religious term in earlier lessons. Keep “the supplier” beside the name. “Dakizidda” can be “one camel driver” if the name is unnecessary. |
+| points | The sequence from Cyrus to Darius to the letter is signposted. “How could a Persian king get people to follow orders” promises proof of compliance. The letter shows instructions, while the tablets record supplies. Make that distinction explicit. “Three marks” distracts unless the seal helps interpret the evidence. |
+| words | “Charge the supplies to his estate” still needs explaining after “the property he owned”. Say whose resources were supposed to cover the food. “We still don’t know who paid” needs to distinguish intended payment from what actually happened. |
+| questions | Q1 is clear. “What note would you leave” allows a list of rations without applying the limit. Say the group received food here today and ask what to do if they return tomorrow. For the evidence skill, ask which record proves someone received flour and why. The Q1 hint practically names the recipients of the order. |
+
+Separated instructions from transactions, clarified the estate, specified delivery today and asked for tomorrow’s decision and reason. The supplier’s repeated name connects the records. The seal supports the proposed visual.
+
+### Kid read (Stage 14C)
+
+Independent editorial read. The cold reader had the story only before retelling, followed by the questions and then the options. These are proxy readers. No child participated.
+
+Unaided retelling and first reaction — Persian kings put governors in charge of different places so they could collect payments and get orders all the way down the road. Even camels got flour, but a governor said travelers who stayed an extra day got nothing, even the boss. At first I thought those camels were going to Egypt with the fourteen people, but that was my guess.
+
+First restatements in the reader’s words — 1. How were the travelers supposed to get food on the trip? Yes. 2. Tell tomorrow’s clerk whether to give them more flour here and explain the rule. Yes.
+
+Answers — 1. B. He wrote to officials at stops along the road to give out food. 2. I gave all fourteen their flour today, so don’t give them any tomorrow. The governor allows just one day’s food at this stop.
+
+Section points and picture — Travelers — the governor writes down a food limit. Words — payments, stamps and food shares. Babylon — temple ceremonies carry on but Cyrus’s man picks officials. Throne — people carved under a throne show who supports the king, and governors collect payments. Camels — three stamps on clay mark a record of flour given out. Stop — even the leader gets no second helping the next day, though the letter only tells us the plan.
+
+Reader notes — I’d tap seal. I first guessed the camels went with the travelers, so A caught my eye. The different dates and letter cleared it up. Karma as a name surprised me.
+
+Independent feedback read — A sends me to “Flour for the camels” for the royal camels’ destination. C asks me to check whose property paid for food in “One day at each stop”. Neither tells me how the travelers got supplies.
+
+Question lint — no outstanding wording flags.
+
+### Author quality check (Stage 14B)
+
+Codex • 2026-12-24. Checked in the combined Learn preview. Final media and child feedback are still outstanding.
+
+| Area | Result | Evidence |
+| --- | --- | --- |
+| Mental model and meaning | pass | Persian kings gave governors the power to collect payments and give orders, and people along the roads supplied travelers on the king’s business. |
+| Section points and headings | pass | Fourteen people bound for Egypt → New rulers in Babylon → Who held up the throne? → Flour for the camels → One day at each stop |
+| Cumulative learning | pass | Why did an Assyrian governor ask for help when 6,000 prisoners arrived? Turn an order into a record of what happened and a decision for tomorrow. |
+| Momentum and story | pass | How could a Persian king get people to follow orders so far from home? Arshama specified unequal daily rations against his estate and a limit at each stop, while payment at every stage and arrival remain uncertain. |
+| Cognitive load | pass | tribute, seal, rations have word help. The reading uses five short sections. |
+| Prompt fit | pass | 1. B. He wrote to officials at stops along the road to give out food. 2. I gave all fourteen their flour today, so don’t give them any tomorrow. The governor allows just one day’s food at this stop. |
+| Evidence reasoning and proportionality | pass | Darius depicted peoples under his rule as throne bearers and claimed tribute and obedience, while provincial governors collected revenue and directed soldiers and officials. See the ledger and challenge audit for the limits. |
+| First encounter | pass | Travelers — the governor writes down a food limit. Words — payments, stamps and food shares. Babylon — temple ceremonies carry on but Cyrus’s man picks officials. Throne — people carved under a throne show who supports the king, and governors collect payments. Camels — three stamps on clay mark a record of flour given out. Stop — even the leader gets no second helping the next day, though the letter only tells us the plan. |
+| Visual value | pass | In section 4, pair a photograph of the back of tablet PF 1711 with a short account of the flour for ten camels. Let readers count the three impressions of the same seal, then pick out Karma’s name in accounts of both deliveries. |
+| Next action | pass | Opened via the dropdown. Both attempts unlock Finish. The saved result survives reload. |
+| Research integrity | pass | Explicit source links and locators above. Retain the scope and exceptions in the research ledger. |
+| Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
+| Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
+
+Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.
