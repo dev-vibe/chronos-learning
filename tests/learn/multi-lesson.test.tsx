@@ -91,6 +91,7 @@ describe('multi-lesson Learn runtime', () => {
       '/learn/lesson.humans.homo-sapiens-origins',
       '/learn/lesson.humans.migrations-and-interbreeding',
       '/learn/lesson.humans.sahul-crossing',
+      '/learn/lesson.humans.ice-age-lifeways',
       '/learn/lesson.farming.multiple-origins',
       '/learn/lesson.farming.settlements',
       '/learn/lesson.animals.domestication-and-pastoralism',
@@ -107,6 +108,7 @@ describe('multi-lesson Learn runtime', () => {
       'lesson.humans.homo-sapiens-origins',
       'lesson.humans.migrations-and-interbreeding',
       'lesson.humans.sahul-crossing',
+      'lesson.humans.ice-age-lifeways',
       'lesson.farming.multiple-origins',
       'lesson.farming.settlements',
       'lesson.animals.domestication-and-pastoralism',
@@ -124,6 +126,11 @@ describe('multi-lesson Learn runtime', () => {
       'lesson.mesopotamia.law-and-kingship',
       'lesson.china.shang-bronze-and-writing',
       'lesson.bronze-age.diplomacy-and-rivalry',
+      'lesson.mesoamerica.olmec-world',
+      'lesson.alphabets.mediterranean-transmission',
+      'lesson.china.zhou-mandate-and-order',
+      'lesson.assyria.empire-and-deportation',
+      'lesson.greece.epic-law-and-public-argument',
     ]);
   });
 

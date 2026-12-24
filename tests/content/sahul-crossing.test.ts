@@ -22,7 +22,7 @@ describe('Crossing to Sahul published lesson', () => {
     expect(isLessonOpenable(lesson!)).toBe(true);
   });
 
-  it('sits after Migrations and before Many Beginnings without implying Ice Age exists', () => {
+  it('sits after Migrations and before Living Through the Ice Age', () => {
     const entries = world.chapters[0].entries
       .slice()
       .sort((left, right) => left.position - right.position)
@@ -31,11 +31,12 @@ describe('Crossing to Sahul published lesson', () => {
       'lesson.humans.homo-sapiens-origins',
       'lesson.humans.migrations-and-interbreeding',
       LESSON_ID,
+      'lesson.humans.ice-age-lifeways',
       'lesson.farming.multiple-origins',
       'lesson.farming.settlements',
       'lesson.animals.domestication-and-pastoralism',
     ]);
-    expect(entries).not.toContain('lesson.humans.ice-age-lifeways');
+    expect(entries).not.toContain('lesson.humans.peopling-americas');
   });
 
   it('offers Sahul after Migrations in production and preview', () => {

@@ -349,7 +349,8 @@ describe('Learn route and interactions', () => {
     expect(within(timeline).getByText('New Evidence Changes How We Know the Past')).toBeTruthy();
     expect(within(timeline).queryByText(/more planned lessons/i)).toBeNull();
     expect(within(timeline).getAllByText('Lesson in preparation').length).toBeGreaterThan(0);
-    expect(within(timeline).getByText('Living Through the Ice Age').closest('a')).toBeNull();
+    expect(within(timeline).getByText('Living Through the Ice Age').closest('a')?.getAttribute('href')).toBe('/learn/lesson.humans.ice-age-lifeways');
+    expect(within(timeline).getByText('Peopling the Americas').closest('a')).toBeNull();
     expect(screen.getByRole('link', { name: 'View complete 185-lesson roadmap' }).getAttribute('href')).toBe('/library/journey.world-history#world-spine-title');
   });
 });

@@ -362,14 +362,13 @@ Media must either provide evidence, explain a relationship, orient the learner, 
 
 **Read the first screen as a newcomer.** Pair the hero with a short opening that gives the reader something to wonder about. Scroll once. Does the story deliver on what the image promised? If a map and a list of names interrupt the action, use `orientationPlacement: 'after-opening'` to put them after the first section. Keep the default when the reader needs the map to follow that section. Introduce names as people act and feature only the few a reader needs to keep straight. Check the transition back to the story, especially after a jump in time.
 
-For each new lesson or visual revision, ask **What would you see people doing here that helps you understand this story?** Start with a concrete action that the reader will recognize again in the lesson. Consider an immersive historical reconstruction first. Choose the scale by the evidence for this particular scene, even within a well-documented period.
+**Pitch the opening like the cover of a historical adventure.** Before settling on an image, ask what a curious twelve-year-old would want to step into. Look across the whole lesson for a moment of discovery, danger, movement, argument or surprise. Name the person or group at the center, what is happening and what is at stake. The opening paragraph may start with a tiny piece of evidence while the painting shows the world that produced it. A child meeting a letter about a grain shortage might first see a family looking back at the besieged city they have to leave.
 
-| Evidence for the scene | Opening to consider |
-| --- | --- |
-| Archaeology and contemporary records support an activity and its setting | A detailed scene with people engaged in that activity |
-| Material remains show how people lived or worked | A closer view of a task, with the surroundings kept simple |
-| Place is clearer than the details of dress, buildings or tools | A landscape with only the human activity the evidence supports |
-| A scene would invite a misleading guess | A surviving object, site photograph, map or another evidence-led opening |
+- Compare two plausible scenes at different scales. Favor the one that raises a real question the story pays off. A quiet encounter can carry as much tension as a battle.
+- Put the viewer somewhere specific. Choose a point of view, action, light and surrounding landscape or community that make the place and period recognizable. Continue the painterly approach with visible brushwork, convincing local features and a clear silhouette.
+- Save isolated hands, tools and artifact details for the part of the lesson where readers inspect them. Give a close-up the cover only when that view carries the central drama on its own.
+- When working in batches, look at the openings side by side before accepting them. Vary distance, gesture, perspective, color and atmosphere. Check each wide, phone and reused card crop. A face, an approaching threat or the movement that explains the scene should survive the crop.
+- Anchor visible details in evidence. Use the caption to distinguish a reconstruction, a scene from a story, or moments combined for the painting. If a specific scene would mislead, change the viewpoint or choose another episode. Keep the actual evidence available to inspect separately.
 
 Plan a hero for every new lesson and reconsider it on revision. A locator in Time and place does not fill the masthead. If the strongest opening needs no image, show the owner that opening and explain the tradeoff before omitting the hero. Record the choice and its limits in the media plan. The [media method and fidelity policy](#media-method-and-fidelity-policy) applies to every hero. Preserve the evidence images learners will inspect later.
 

@@ -117,4 +117,34 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'Follow a message about a murder on the road. What could one king expect another to do about it?',
     reasoningSkill: 'Compare a request with a written promise and work out when a ruler had to act.',
   },
+  'lesson.humans.ice-age-lifeways': {
+    retrieve: { lessonId: 'lesson.humans.sahul-crossing', prompt: 'What supplies might you need when setting off across open water?' },
+    extend: 'Picture the walk home with a broken hunting tool. What could you use again?',
+    reasoningSkill: 'Infer a possible repair from broken parts and the chips left by making new ones.',
+  },
+  'lesson.mesoamerica.olmec-world': {
+    retrieve: { lessonId: 'lesson.farming.multiple-origins', prompt: 'Which plants did people in the Americas grow near home?' },
+    extend: 'Some of the stone buried at La Venta came from hundreds of miles away. How can we tell?',
+    reasoningSkill: 'Use mineral comparisons to trace a material while leaving its route open.',
+  },
+  'lesson.alphabets.mediterranean-transmission': {
+    retrieve: { lessonId: 'lesson.writing.early-systems', prompt: 'What did a writer choose to record on a clay tablet?' },
+    extend: 'Listen for the sounds a writer chose to mark on a Greek jug.',
+    reasoningSkill: 'Compare a borrowed shape with the sound it records in a different language.',
+  },
+  'lesson.china.zhou-mandate-and-order': {
+    retrieve: { lessonId: 'lesson.china.shang-bronze-and-writing', prompt: 'Whose name was hidden inside a pair of bronze owls?' },
+    extend: 'A message inside another bronze tells an official why the winners of a war should worry.',
+    reasoningSkill: 'Read a royal account of victory as an argument about how to govern.',
+  },
+  'lesson.assyria.empire-and-deportation': {
+    retrieve: { lessonId: 'lesson.egypt.pyramids-and-state-labor', prompt: 'What supplies did the people working at Giza need each day?' },
+    extend: 'An Assyrian governor has thousands of people to feed. Who made them leave home?',
+    reasoningSkill: 'Compare an official’s supply problem with a palace image of the families forced to move.',
+  },
+  'lesson.greece.epic-law-and-public-argument': {
+    retrieve: { lessonId: 'lesson.writing.early-systems', prompt: 'What could someone learn from marks left on clay long after the writer was gone?' },
+    extend: 'At Dreros, people put a limit on a judge’s power in writing. Would you keep their rule?',
+    reasoningSkill: 'Compare a story, a public rule and an argument that anyone could check against the sky.',
+  },
 };

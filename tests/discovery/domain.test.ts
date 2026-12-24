@@ -143,6 +143,22 @@ describe('learner journey state', () => {
     const completed: Record<string, { lessonId: string; status: 'completed' }> = {};
     for (const [index, lessonId] of ids.entries()) {
       completed[lessonId] = { lessonId, status: 'completed' };
+      if (ids[index + 1] === 'lesson.assyria.empire-and-deportation' &&
+          !ids.includes('lesson.iron-age.technology-and-states')) {
+        const blockerId = 'lesson.iron-age.technology-and-states';
+        // A locked lesson must not hide later work that is already accessible.
+        const greece = 'lesson.greece.epic-law-and-public-argument';
+        expect(selectJourneyNextAction(world, chronosContent.lessons, completed, lessonId))
+          .toEqual({ kind: 'lesson', lessonId: greece, source: 'next' });
+        const onlyAssyriaLeft = { ...completed };
+        for (const later of ids.slice(index + 2)) {
+          onlyAssyriaLeft[later] = { lessonId: later, status: 'completed' };
+        }
+        expect(selectJourneyNextAction(world, chronosContent.lessons, onlyAssyriaLeft, greece))
+          .toEqual({ kind: 'blocked', blockerId });
+        // Exercise the normal next action with the canonical prerequisite satisfied.
+        completed[blockerId] = { lessonId: blockerId, status: 'completed' };
+      }
       if (index < ids.length - 1) {
         expect(selectJourneyNextAction(world, chronosContent.lessons, completed, lessonId)).toEqual({
           kind: 'lesson', lessonId: ids[index + 1], source: 'next',
