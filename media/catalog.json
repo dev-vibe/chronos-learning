@@ -1049,6 +1049,52 @@
         1280
       ],
       "preset": "photo"
+    },
+    {
+      "id": "media.zhou.cauldron",
+      "collection": "zhou",
+      "sourcePath": "public/images/zhou/cauldron.jpg",
+      "fallbackPath": "/images/optimized/zhou/cauldron.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        1000
+      ]
+    },
+    {
+      "id": "media.zhou.hero",
+      "collection": "zhou",
+      "sourcePath": "public/images/lessons/zhou/hero.jpg",
+      "fallbackPath": "/images/optimized/zhou/hero.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.zhou.inside",
+      "collection": "zhou",
+      "sourcePath": "public/images/zhou/inside.jpg",
+      "fallbackPath": "/images/optimized/zhou/inside.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        1000
+      ]
+    },
+    {
+      "id": "media.zhou.locator",
+      "collection": "zhou",
+      "sourcePath": "public/images/zhou/locator.jpg",
+      "fallbackPath": "/images/optimized/zhou/locator.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1440
+      ]
     }
   ]
 }

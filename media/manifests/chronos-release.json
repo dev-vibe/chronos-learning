@@ -5821,6 +5821,251 @@
         "width": 1280,
         "height": 512
       }
+    },
+    {
+      "id": "media.zhou.cauldron",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/zhou/cauldron.optimized.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        "variants": [
+          {
+            "objectKey": "zhou/media.zhou.cauldron/24659696203dc1b5/optimized/ql-v1/1000w-source-jpeg-24659696203dc1b5.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 118025,
+            "sha256": "24659696203dc1b5784934f6e5f1c45034c528714b6bbed9d91e4a362001e5f5",
+            "width": 1000,
+            "height": 667,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "zhou/media.zhou.cauldron/24659696203dc1b5784934f6e5f1c45034c528714b6bbed9d91e4a362001e5f5/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 118025,
+        "sha256": "24659696203dc1b5784934f6e5f1c45034c528714b6bbed9d91e4a362001e5f5",
+        "width": 1000,
+        "height": 667
+      }
+    },
+    {
+      "id": "media.zhou.hero",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/zhou/hero.optimized.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        "variants": [
+          {
+            "objectKey": "zhou/media.zhou.hero/e231a0fddec4388b/optimized/ql-v1/480w-webp-lossless-e3862f5ca42ccae2.webp",
+            "mimeType": "image/webp",
+            "bytes": 140524,
+            "sha256": "e3862f5ca42ccae2c6d910d0573ebace58db702aaa026dd59724b29ba4ce4f89",
+            "width": 480,
+            "height": 270,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "zhou/media.zhou.hero/e231a0fddec4388b/optimized/ql-v1/1600w-source-jpeg-e231a0fddec4388b.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 539418,
+            "sha256": "e231a0fddec4388bb59cf5598f9aa4c5660eb05bb9b3c7f0aa712eb6a3eb235f",
+            "width": 1600,
+            "height": 900,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "zhou/media.zhou.hero/e231a0fddec4388bb59cf5598f9aa4c5660eb05bb9b3c7f0aa712eb6a3eb235f/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 539418,
+        "sha256": "e231a0fddec4388bb59cf5598f9aa4c5660eb05bb9b3c7f0aa712eb6a3eb235f",
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "id": "media.zhou.inside",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/zhou/inside.optimized.jpg",
+          "width": 1000,
+          "height": 750
+        },
+        "variants": [
+          {
+            "objectKey": "zhou/media.zhou.inside/8b93fd4620db98a6/optimized/ql-v1/480w-webp-q96-031f55cbb3ece7aa.webp",
+            "mimeType": "image/webp",
+            "bytes": 99708,
+            "sha256": "031f55cbb3ece7aaefd65c727af3efb3201f2be6d6b2e4460feb1698e0bc4116",
+            "width": 480,
+            "height": 360,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossy",
+              "quality": 96
+            },
+            "fidelity": {
+              "mode": "measured-quasi-lossless",
+              "psnrDb": 45.13,
+              "meanAbsoluteError": 0.916,
+              "maximumChannelDelta": 12
+            }
+          },
+          {
+            "objectKey": "zhou/media.zhou.inside/8b93fd4620db98a6/optimized/ql-v1/1000w-source-jpeg-8b93fd4620db98a6.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 305770,
+            "sha256": "8b93fd4620db98a670df9a05308808dfe2c85f69ed904c646e9d9a0e9a199947",
+            "width": 1000,
+            "height": 750,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "zhou/media.zhou.inside/8b93fd4620db98a670df9a05308808dfe2c85f69ed904c646e9d9a0e9a199947/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 305770,
+        "sha256": "8b93fd4620db98a670df9a05308808dfe2c85f69ed904c646e9d9a0e9a199947",
+        "width": 1000,
+        "height": 750
+      }
+    },
+    {
+      "id": "media.zhou.locator",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/zhou/locator.optimized.jpg",
+          "width": 1440,
+          "height": 960
+        },
+        "variants": [
+          {
+            "objectKey": "zhou/media.zhou.locator/2dc6fe3438eab03d/optimized/ql-v1/480w-webp-lossless-26d24d4fbaf72e80.webp",
+            "mimeType": "image/webp",
+            "bytes": 138164,
+            "sha256": "26d24d4fbaf72e80ab258bc3ac6b50d2d348579315328d6904a9ba08f426140b",
+            "width": 480,
+            "height": 320,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "zhou/media.zhou.locator/2dc6fe3438eab03d/optimized/ql-v1/960w-webp-lossless-233987810a1bf299.webp",
+            "mimeType": "image/webp",
+            "bytes": 566362,
+            "sha256": "233987810a1bf2999900ff4a5750e7a18b044c5d473c1516df63cb50234c021a",
+            "width": 960,
+            "height": 640,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "zhou/media.zhou.locator/2dc6fe3438eab03d/optimized/ql-v1/1440w-source-jpeg-2dc6fe3438eab03d.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 621864,
+            "sha256": "2dc6fe3438eab03d2c1aa877b8f79383d1e9989b861376a74b388f2291c377ab",
+            "width": 1440,
+            "height": 960,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "zhou/media.zhou.locator/2dc6fe3438eab03d2c1aa877b8f79383d1e9989b861376a74b388f2291c377ab/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 621864,
+        "sha256": "2dc6fe3438eab03d2c1aa877b8f79383d1e9989b861376a74b388f2291c377ab",
+        "width": 1440,
+        "height": 960
+      }
     }
   ]
 }

@@ -394,3 +394,214 @@ Approval: 2026-12-24, Carlin’s “approved, please continue” in the six-less
 Material decisions: story, questions, visual commitments and card. Approval authorizes final media and publication work.  
 Blocking findings: none outstanding for prototype review.  
 Explicit safe deferrals: final media and rights, actual learner observation, implementation and release checks, then the owner’s hosted check.
+
+## Image lifecycle
+
+The licensed photograph of the cauldron also supplies the card. A photograph of a much later paper rubbing shows the interior writing, explicitly labeled as an indirect witness. This preserves the view between the handles without claiming a modern photograph taken inside the pot or generating the characters. The optional Li bowl is left to the complete four-line comparison in prose.
+
+### `media.zhou.cauldron` — The Da Yu ding, JC2837
+
+#### 1. Reasoning and source basis
+
+- Teaching job and historical limits: Show the three supports and where a reader would look for the message. The decoration outside is distinct from the message within.
+- Governing claim IDs: claim.zhou.pot
+- Factual and image sources: source.zhou.vessel, source.zhou.yu, source.zhou.photo
+- Depiction boundary and comparison: Keep the entire foot of each leg, rim, handles, external relief and standing silhouette visible. The gallery visitors are modern.
+
+#### 2. Reference image or reviewed data actually used
+
+| Reference preview or data | Origin and permitted use, accessed 2026-12-24 |
+| --- | --- |
+| ![Reference for media.zhou.cauldron](assets/zhou/y0.jpg) | [y0.jpg](https://commons.wikimedia.org/wiki/File:20251026_%22Yu%22_Bronze_Ding_02.jpg) · Windmemories · National Museum of China, 26 October 2025 · CC BY-SA 4.0 |
+
+- Repository research copies and SHA-256: [docs/research/assets/zhou/y0.jpg](assets/zhou/y0.jpg) · SHA-256 24659696203dc1b5784934f6e5f1c45034c528714b6bbed9d91e4a362001e5f5
+- Edit mode: direct licensed use. Released derivative terms are [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- Visual relationship to preserve: Keep the entire foot of each leg, rim, handles, external relief and standing silhouette visible. The gallery visitors are modern.
+- Style/layout-only inputs: None. Modern museum cases and background objects are incidental.
+
+| Subject | Actual subject reference or data | Details to preserve | Verdict |
+| --- | --- | --- | --- |
+| The Da Yu ding, JC2837 | assets/zhou/y0.jpg with SHA-256 above | Keep the entire foot of each leg, rim, handles, external relief and standing silhouette visible. The gallery visitors are modern. | Pass |
+
+#### 3. Generation or transformation
+
+- Operation: direct licensed use
+- Reviewed data/code paths and versions: Direct source photographs above, no generated geometry.
+- Every actual input path and SHA-256: [docs/research/assets/zhou/y0.jpg](assets/zhou/y0.jpg) · SHA-256 24659696203dc1b5784934f6e5f1c45034c528714b6bbed9d91e4a362001e5f5
+- Tool/model/date: Node.js and Sharp, 2026-12-24. No generative model.
+- Exact transformation
+
+```text
+No generation. Direct use of the unchanged 1000 × 667 JPEG web rendition. Responsive derivatives may resize and compress under CC BY-SA 4.0.
+```
+
+- Candidate review: Alternative views obscured the feet, cropped the handles or focused on decoration. This photograph retains the entire outline in the card’s contain frame.
+
+#### 4. Accepted final image
+
+| Reference used | Accepted final |
+| --- | --- |
+| ![Reference for media.zhou.cauldron](assets/zhou/y0.jpg) | ![Accepted final for media.zhou.cauldron](../../public/images/zhou/cauldron.jpg) |
+
+- Final master path, dimensions, and SHA-256: [public/images/zhou/cauldron.jpg](../../public/images/zhou/cauldron.jpg) · 1000 × 667 · 24659696203dc1b5784934f6e5f1c45034c528714b6bbed9d91e4a362001e5f5
+- Runtime and SHA-256: [public/images/zhou/cauldron.jpg](../../public/images/zhou/cauldron.jpg) · 24659696203dc1b5784934f6e5f1c45034c528714b6bbed9d91e4a362001e5f5
+- Optimized fallback and SHA-256: [public/images/optimized/zhou/cauldron.optimized.jpg](../../public/images/optimized/zhou/cauldron.optimized.jpg) · 118025 bytes · 24659696203dc1b5784934f6e5f1c45034c528714b6bbed9d91e4a362001e5f5
+- Reviewer/date/status: Chronos visual author, AI-assisted, 2026-12-24, passed source and derivative comparison. Owner review of the release candidate remains pending.
+- Subject coverage verdict: yes. The cited sources cover each featured object or location.
+- Subject fidelity verdict: yes. Keep the entire foot of each leg, rim, handles, external relief and standing silhouette visible. The gallery visitors are modern.
+- Fidelity verdict: pass. No restored signs, unsupported transfer routes or inferred political boundaries.
+- Lesson-size verdict: pass for visual comparison of the delivered full image and the 330-pixel fitted derivative. The target features remain distinct. Fine writing can be inspected in the larger view and its meaning stays in native prose. This comparison does not substitute for the owner’s hosted review.
+- Comparison verdict — intentional changes: Direct use of the unchanged 1000 × 667 JPEG web rendition. Responsive derivatives may resize and compress under CC BY-SA 4.0.
+- Comparison verdict — unsupported details checked: Alternative views obscured the feet, cropped the handles or focused on decoration. This photograph retains the entire outline in the card’s contain frame.
+
+### `media.zhou.inside` — Looking between the handles of JC2837
+
+#### 1. Reasoning and source basis
+
+- Teaching job and historical limits: The paper impression makes the vertical writing visible in a view that also preserves the rim. The museum’s nineteen-line account governs the lesson. The visible portion alone does not support a full translation.
+- Governing claim IDs: claim.zhou.pot, claim.zhou.charge, claim.zhou.gift
+- Factual and image sources: source.zhou.rubbing, source.zhou.vessel, source.zhou.yu, source.zhou.order
+- Depiction boundary and comparison: Pale vertical signs remain between the two handles above a band of decoration. The impression on paper is a later recording method, neither the original bronze surface nor a drawing made for this lesson.
+
+#### 2. Reference image or reviewed data actually used
+
+| Reference preview or data | Origin and permitted use, accessed 2026-12-24 |
+| --- | --- |
+| ![Reference for media.zhou.inside](assets/zhou/rubbing.jpg) | [rubbing.jpg](https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%9B%82%E9%BC%8E_1.png) · 陳寅恪 · Qing full-form rubbing of the Da Yu ding, Shanghai Museum exhibition, 2023 · CC BY-SA 4.0 |
+
+- Repository research copies and SHA-256: [docs/research/assets/zhou/rubbing.jpg](assets/zhou/rubbing.jpg) · SHA-256 8b93fd4620db98a670df9a05308808dfe2c85f69ed904c646e9d9a0e9a199947
+- Edit mode: direct licensed use. Released derivative terms are [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- Visual relationship to preserve: Pale vertical signs remain between the two handles above a band of decoration. The impression on paper is a later recording method, neither the original bronze surface nor a drawing made for this lesson.
+- Style/layout-only inputs: None. Modern museum cases and background objects are incidental.
+
+| Subject | Actual subject reference or data | Details to preserve | Verdict |
+| --- | --- | --- | --- |
+| Looking between the handles of JC2837 | assets/zhou/rubbing.jpg with SHA-256 above | Pale vertical signs remain between the two handles above a band of decoration. The impression on paper is a later recording method, neither the original bronze surface nor a drawing made for this lesson. | Pass |
+
+#### 3. Generation or transformation
+
+- Operation: direct licensed use
+- Reviewed data/code paths and versions: Direct source photographs above, no generated geometry.
+- Every actual input path and SHA-256: [docs/research/assets/zhou/rubbing.jpg](assets/zhou/rubbing.jpg) · SHA-256 8b93fd4620db98a670df9a05308808dfe2c85f69ed904c646e9d9a0e9a199947
+- Tool/model/date: Node.js and Sharp, 2026-12-24. No generative model.
+- Exact transformation
+
+```text
+No generation. Use the 1000 × 750 JPEG web rendition of the photograph unchanged. No new strokes, tiling or tracing. Resize and compress derivatives under CC BY-SA 4.0.
+```
+
+- Candidate review: The front views do not expose the inscription. The chosen photograph shows a clearly identified historical rubbing in context. A separate 1959 printed plate was excluded because its reuse status was unclear. At 960 pixels wide the first derivative exceeded ql-v1. Retained the unchanged original 1000-pixel rendition and a 480-pixel derivative.
+
+#### 4. Accepted final image
+
+| Reference used | Accepted final |
+| --- | --- |
+| ![Reference for media.zhou.inside](assets/zhou/rubbing.jpg) | ![Accepted final for media.zhou.inside](../../public/images/zhou/inside.jpg) |
+
+- Final master path, dimensions, and SHA-256: [public/images/zhou/inside.jpg](../../public/images/zhou/inside.jpg) · 1000 × 750 · 8b93fd4620db98a670df9a05308808dfe2c85f69ed904c646e9d9a0e9a199947
+- Runtime and SHA-256: [public/images/zhou/inside.jpg](../../public/images/zhou/inside.jpg) · 8b93fd4620db98a670df9a05308808dfe2c85f69ed904c646e9d9a0e9a199947
+- Optimized fallback and SHA-256: [public/images/optimized/zhou/inside.optimized.jpg](../../public/images/optimized/zhou/inside.optimized.jpg) · 305770 bytes · 8b93fd4620db98a670df9a05308808dfe2c85f69ed904c646e9d9a0e9a199947
+- Reviewer/date/status: Chronos visual author, AI-assisted, 2026-12-24, passed source and derivative comparison. Owner review of the release candidate remains pending.
+- Subject coverage verdict: yes. The cited sources cover each featured object or location.
+- Subject fidelity verdict: yes. Pale vertical signs remain between the two handles above a band of decoration. The impression on paper is a later recording method, neither the original bronze surface nor a drawing made for this lesson.
+- Fidelity verdict: pass. No restored signs, unsupported transfer routes or inferred political boundaries.
+- Lesson-size verdict: pass for visual comparison of the delivered full image and the 330-pixel fitted derivative. The target features remain distinct. Fine writing can be inspected in the larger view and its meaning stays in native prose. This comparison does not substitute for the owner’s hosted review.
+- Comparison verdict — intentional changes: Use the 1000 × 750 JPEG web rendition of the photograph unchanged. No new strokes, tiling or tracing. Resize and compress derivatives under CC BY-SA 4.0.
+- Comparison verdict — unsupported details checked: The front views do not expose the inscription. The chosen photograph shows a clearly identified historical rubbing in context. A separate 1959 printed plate was excluded because its reuse status was unclear. At 960 pixels wide the first derivative exceeded ql-v1. Retained the unchanged original 1000-pixel rendition and a 480-pixel derivative.
+
+### `media.zhou.locator` — The Yellow River basin
+
+#### 1. Reasoning and source basis
+
+- Teaching job and historical limits: The upstream Zhou homeland lies west of the center of late Shang rule. Show two broad areas within the same river system without equating either with a political border.
+- Governing claim IDs: claim.zhou.war
+- Factual and image sources: source.zhou.earth, source.zhou.region, source.zhou.plain, source.zhou.center, source.zhou.yinxu
+- Depiction boundary and comparison: WGS84 coverage 100–127° E, 29–43.6° N. Approximate glows centered near Zhouyuan (107.84 E, 34.49 N) and Yin Xu (114.33 E, 36.12 N). The former is in the Wei valley, in the Yellow River system. Compare [Zhouyuan report](https://ie.china-embassy.gov.cn/chn/zagx/kjjl/202508/P020250808780253502975.pdf), [Wikidata coordinates, CC0](https://www.wikidata.org/wiki/Q198067) and [UNESCO Yin Xu](https://whc.unesco.org/en/list/1114/). The report and UNESCO supplied facts only. The Met account supplies the upstream relationship. The main view labels East Asia, China, Yellow River, Zhou and Shang. Highlight locations are illustrative, not surveyed bounds or exact capitals. No troop routes or ancient channel geometry.
+
+#### 2. Reference image or reviewed data actually used
+
+| Reference preview or data | Origin and permitted use, accessed 2026-12-24 |
+| --- | --- |
+| [Clipped geographic data](assets/zhou/geography.json) · [Versioned renderer](../../scripts/media/zhou-locator.mjs) | [Natural Earth v5.1.2](https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2/geojson) · [public domain](https://www.naturalearthdata.com/about/terms-of-use/) |
+
+- Repository research copies and SHA-256: [docs/research/assets/zhou/geography.json](assets/zhou/geography.json) · SHA-256 92798909a9c9710a99f0173ce8cef30a60ffdb17574b87cef15674978488cbb3<br>[scripts/media/zhou-locator.mjs](../../scripts/media/zhou-locator.mjs) · SHA-256 addd7f78ccaafe80ce8d2133cbe651bced78f3a36671fc264f2c084f326f612f
+- Edit mode: deterministic/native/vector rendering. 
+- Visual relationship to preserve: WGS84 coverage 100–127° E, 29–43.6° N. Approximate glows centered near Zhouyuan (107.84 E, 34.49 N) and Yin Xu (114.33 E, 36.12 N). The former is in the Wei valley, in the Yellow River system. Compare [Zhouyuan report](https://ie.china-embassy.gov.cn/chn/zagx/kjjl/202508/P020250808780253502975.pdf), [Wikidata coordinates, CC0](https://www.wikidata.org/wiki/Q198067) and [UNESCO Yin Xu](https://whc.unesco.org/en/list/1114/). The report and UNESCO supplied facts only. The Met account supplies the upstream relationship. The main view labels East Asia, China, Yellow River, Zhou and Shang. Highlight locations are illustrative, not surveyed bounds or exact capitals. No troop routes or ancient channel geometry.
+- Style/layout-only inputs: Akkad locator palette as a guide. Geographic shape and positions come from the data above.
+
+| Subject | Actual subject reference or data | Details to preserve | Verdict |
+| --- | --- | --- | --- |
+| The Yellow River basin | assets/zhou/geography.json, ../../scripts/media/zhou-locator.mjs with SHA-256 above | WGS84 coverage 100–127° E, 29–43.6° N. Approximate glows centered near Zhouyuan (107.84 E, 34.49 N) and Yin Xu (114.33 E, 36.12 N). The former is in the Wei valley, in the Yellow River system. Compare [Zhouyuan report](https://ie.china-embassy.gov.cn/chn/zagx/kjjl/202508/P020250808780253502975.pdf), [Wikidata coordinates, CC0](https://www.wikidata.org/wiki/Q198067) and [UNESCO Yin Xu](https://whc.unesco.org/en/list/1114/). The report and UNESCO supplied facts only. The Met account supplies the upstream relationship. The main view labels East Asia, China, Yellow River, Zhou and Shang. Highlight locations are illustrative, not surveyed bounds or exact capitals. No troop routes or ancient channel geometry. | Pass |
+
+#### 3. Generation or transformation
+
+- Operation: deterministic/native/vector rendering
+- Reviewed data/code paths and versions: [docs/research/assets/zhou/geography.json](assets/zhou/geography.json) · SHA-256 92798909a9c9710a99f0173ce8cef30a60ffdb17574b87cef15674978488cbb3<br>[scripts/media/zhou-locator.mjs](../../scripts/media/zhou-locator.mjs) · SHA-256 addd7f78ccaafe80ce8d2133cbe651bced78f3a36671fc264f2c084f326f612f
+- Every actual input path and SHA-256: [docs/research/assets/zhou/geography.json](assets/zhou/geography.json) · SHA-256 92798909a9c9710a99f0173ce8cef30a60ffdb17574b87cef15674978488cbb3<br>[scripts/media/zhou-locator.mjs](../../scripts/media/zhou-locator.mjs) · SHA-256 addd7f78ccaafe80ce8d2133cbe651bced78f3a36671fc264f2c084f326f612f
+- Tool/model/date: Node.js and Sharp, 2026-12-24. No generative model.
+- Exact transformation
+
+```text
+No generation. Render the supplied Natural Earth 5.1.2 modern land rings at 1:50m scale and an inset at 1:110m. Clip to the documented geographic extents, preserve four decimal places and project linearly within each view. Use the three Huang features from ne_50m_rivers_lake_centerlines. Frame the enlargement in the inset using exactly the same bounds. Color the sea blue and land ochre, add restrained paper grain, draw only the reviewed labels, and export the 1440 × 960 master to PNG and a quality 95 runtime JPEG. Run node scripts/media/zhou-locator.mjs.
+```
+
+- Candidate review: Rejected an upper left inset that covered part of the broad northward loop of the Yellow River. The lower right inset leaves the modern course clear.
+
+#### 4. Accepted final image
+
+| Reference used | Accepted final |
+| --- | --- |
+| [Clipped geographic data](assets/zhou/geography.json) · [Versioned renderer](../../scripts/media/zhou-locator.mjs) | ![Accepted final for media.zhou.locator](assets/zhou/locator.png) |
+
+- Final master path, dimensions, and SHA-256: [docs/research/assets/zhou/locator.png](assets/zhou/locator.png) · 1440 × 960 · 84872193ae1b1aeca0fa9c2c1ddcaed9e6b27f100655db1537b5487488252d3f
+- Runtime and SHA-256: [public/images/zhou/locator.jpg](../../public/images/zhou/locator.jpg) · 2dc6fe3438eab03d2c1aa877b8f79383d1e9989b861376a74b388f2291c377ab
+- Optimized fallback and SHA-256: [public/images/optimized/zhou/locator.optimized.jpg](../../public/images/optimized/zhou/locator.optimized.jpg) · 621864 bytes · 2dc6fe3438eab03d2c1aa877b8f79383d1e9989b861376a74b388f2291c377ab
+- Reviewer/date/status: Chronos visual author, AI-assisted, 2026-12-24, passed source and derivative comparison. Owner review of the release candidate remains pending.
+- Subject coverage verdict: yes. The cited sources cover each featured object or location.
+- Subject fidelity verdict: yes. WGS84 coverage 100–127° E, 29–43.6° N. Approximate glows centered near Zhouyuan (107.84 E, 34.49 N) and Yin Xu (114.33 E, 36.12 N). The former is in the Wei valley, in the Yellow River system. Compare [Zhouyuan report](https://ie.china-embassy.gov.cn/chn/zagx/kjjl/202508/P020250808780253502975.pdf), [Wikidata coordinates, CC0](https://www.wikidata.org/wiki/Q198067) and [UNESCO Yin Xu](https://whc.unesco.org/en/list/1114/). The report and UNESCO supplied facts only. The Met account supplies the upstream relationship. The main view labels East Asia, China, Yellow River, Zhou and Shang. Highlight locations are illustrative, not surveyed bounds or exact capitals. No troop routes or ancient channel geometry.
+- Fidelity verdict: pass. No restored signs, unsupported transfer routes or inferred political boundaries.
+- Lesson-size verdict: pass for visual comparison of the delivered full image and the 330-pixel fitted derivative. The inset, site labels and named geographic anchors remain separate and readable. Text carries the spatial comparison in both themes. This comparison does not substitute for the owner’s hosted review.
+- Comparison verdict — intentional changes: Render the supplied Natural Earth 5.1.2 modern land rings at 1:50m scale and an inset at 1:110m. Clip to the documented geographic extents, preserve four decimal places and project linearly within each view. Use the three Huang features from ne_50m_rivers_lake_centerlines. Frame the enlargement in the inset using exactly the same bounds. Color the sea blue and land ochre, add restrained paper grain, draw only the reviewed labels, and export the 1440 × 960 master to PNG and a quality 95 runtime JPEG. Run node scripts/media/zhou-locator.mjs.
+- Comparison verdict — unsupported details checked: Rejected an upper left inset that covered part of the broad northward loop of the Yellow River. The lower right inset leaves the modern course clear.
+
+### media.zhou.hero — Opening painting
+
+#### 1. Reasoning and source basis
+
+A lowered gaze and a separate covered gift jar let the order and the gift sit in one scene.
+
+claim.zhou.gift, claim.zhou.work. [National Museum of China, JC2837](https://www.chnmuseum.cn/portals/0/web/zt/202106dayuding/), [Asian Art Museum, investiture and bow](https://education.asianart.org/wp-content/uploads/sites/6/2019/09/Ancient-China-Color-PDF.pdf#page=45), [Color in Ancient and Medieval East Asia, dark robes in bronze inscriptions](https://kuscholarworks.ku.edu/server/api/core/bitstreams/22c35252-01d9-4357-b438-e0854f9fcad4/content#page=34), [early covered you form, lot 5719790](https://www.christies.com.cn/en/lot/lot-5719790).
+
+The official listens. No one drinks. The small jar is imagined, distinct from Yu’s later cauldron. The color, dress, faces, setting and exact gesture are conjectural.
+
+#### 2. Reference image or reviewed data actually used
+
+Text-led atmospheric reconstruction. The historical inputs are the passages and factual relationships above, reviewed 2026-12-24. No image was used as a generation input. No named object, physical specimen or measured site was reproduced. The crop below is an output check. It is not source evidence.
+
+#### 3. Generation or transformation
+
+Original Chronos artwork, OpenAI ImageGen, 2026-12-24. Public display, cropping and compression permitted. The initial generation batch could not be recovered from the tool result. The retained generation used the same brief. No scanned or photographed input.
+
+```text
+One original wide landscape 16:9 historical oil painting for the Chronos collection. A sophisticated contemporary museum painter with bold broken brushwork: visible loaded bristle marks and scumbles, lost and found edges, a few tactile impasto ridges catching low raking sunlight. Mature, dramatic, urgent and deeply human. Chiaroscuro with an earthy restrained palette, oxidized green-blue half shadows, rich umber and subtle warm golden light. A luminous focal point against large expressive, quiet shapes. No airbrushed surfaces, 3D render, photo, illustration outlines, comic book, kids' storybook colors, ornamental borders, words, signature, letters or diagrams. Full bleed, unframed. Compose for a very wide landscape crop with the key subject centered in the middle horizontal band, also working with the two ends trimmed. Ancient China, early Western Zhou, about the tenth century BCE. A quiet tense command. Tight medium close view of two adult men of the northern Chinese Central Plains with East Asian features, straight black hair bound up, in plain very dark woven robes, garments largely in shadow. At left the older king seen in partial back profile in shadow, addressing the younger official slightly bowing his head in grave concentration, eyes lowered. Across the small gap, soft warm sunlight catches the listening face near the center of the frame. Off to one side in the middle distance, very small and separate, the soft silhouette of a single covered round shouldered bronze gift wine jar with a small lid and an arched handle, barely picked out of the shadows, not a drinking cup. Background almost abstract in umber. No drinking, no pots on legs, no cauldron, scrolls, characters, script, architecture, imperial iconography, ornate collars, hats, crown or armor. This is a generalized imaginative rendering, no specific bronze or portrait.
+```
+
+#### 4. Accepted final image
+
+| Wide lesson crop | Full master and phone composition |
+| --- | --- |
+| ![Wide composition](assets/zhou/hero-wide.jpg) | ![Opening painting](assets/zhou/hero.png) |
+
+- Master docs/research/assets/zhou/hero.png (1672 × 941), SHA-256 f193e604b3b42e6477a6f1bdc9cf4431e3ae0e200bfc818260fad29b129f3308.
+- Runtime JPEG public/images/lessons/zhou/hero.jpg (quality 95, 4:4:4), SHA-256 e231a0fddec4388bb59cf5598f9aa4c5660eb05bb9b3c7f0aa712eb6a3eb235f.
+- Reviewer/date/status: Chronos editorial review, 2026-12-24, accepted for the release candidate under Carlin’s approved brief.
+- Fidelity verdict: The official listens. No one drinks. The small jar is imagined, distinct from Yu’s later cauldron. The color, dress, faces, setting and exact gesture are conjectural. The central gesture or contrast stays visible at both widths. No measured detail or historical writing asserted.
+- Optimized fallback public/images/optimized/zhou/hero.optimized.jpg, SHA-256 e231a0fddec4388bb59cf5598f9aa4c5660eb05bb9b3c7f0aa712eb6a3eb235f.
+
+## Final sign-off
+
+Research checkpoint response (owner touchpoint 1): approved 2026-12-24.  
+Prototype approval (owner touchpoint 2): approved 2026-12-24 at [this revision](https://github.com/dev-vibe/chronos-learning/commit/2ddf2b78860a38ece039c0de0f470958a6fe6dde).  
+Implementation and release gates: pending  
+Publication: [PR #127](https://github.com/dev-vibe/chronos-learning/pull/127), pending media release and merge  
+Owner hosted check (owner touchpoint 3): pending

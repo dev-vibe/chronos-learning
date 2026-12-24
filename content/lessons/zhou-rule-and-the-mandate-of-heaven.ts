@@ -1,5 +1,7 @@
-import type { Claim, Lesson, Source, UnderstandingPrompt } from '../../src/domains/contracts';
+import type { Claim, KnowledgeCard, Lesson, LessonModule, MediaAsset, Source, UnderstandingPrompt } from '../../src/domains/contracts';
 import type { AuthoredContentModule } from '../assemble';
+
+import { mediaLocator } from '../shared/media-locator';
 
 const lessonId = 'lesson.china.zhou-mandate-and-order';
 
@@ -278,6 +280,78 @@ const prompts: UnderstandingPrompt[] = [
   }
 ];
 
+const reviewed = { accessedOn: '2026-12-24', reviewStatus: 'reviewed' } as const;
+const mapSources = ['source.zhou.earth','source.zhou.region','source.zhou.plain','source.zhou.center','source.zhou.yinxu'];
+const potSources = ['source.zhou.photo','source.zhou.vessel','source.zhou.yu'];
+const writingSources = ['source.zhou.rubbing','source.zhou.yu','source.zhou.vessel','source.zhou.order'];
+sources.push(
+  { ...reviewed, id: 'source.zhou.earth', title: 'Land polygons and river centerlines', publisher: 'Natural Earth · v5.1.2',
+    url: 'https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2/geojson', licenseOrUse: 'Public domain. 1:50m land and modern Huang river segments with 1:110m land for the inset.' },
+  { ...reviewed, id: 'source.zhou.plain', title: 'Zhouyuan, origin of China’s ritual and music civilization', publisher: 'Science and Technology Daily, July 2025',
+    url: 'https://ie.china-embassy.gov.cn/chn/zagx/kjjl/202508/P020250808780253502975.pdf', licenseOrUse: 'Research only. Zhouyuan near Fufeng and Qishan as a regional anchor for early Zhou settlements.' },
+  { ...reviewed, id: 'source.zhou.center', title: 'Zhouyuan Site · Q198067', publisher: 'Wikidata',
+    url: 'https://www.wikidata.org/wiki/Q198067', licenseOrUse: 'CC0 coordinates for the center of a diffuse regional marker. Cross-checked against the area in the Zhouyuan report.' },
+  { ...reviewed, id: 'source.zhou.yinxu', title: 'Yin Xu', publisher: 'UNESCO World Heritage Centre',
+    url: 'https://whc.unesco.org/en/list/1114/', licenseOrUse: 'Location of the late Shang capital near Anyang as a regional anchor. No UNESCO map reproduced.' },
+  { ...reviewed, id: 'source.zhou.photo', title: '“Yu” Bronze Ding 02, National Museum of China', publisher: 'Windmemories · Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:20251026_%22Yu%22_Bronze_Ding_02.jpg', licenseOrUse: 'Windmemories, 26 October 2025. Resized and compressed under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/.' },
+  { ...reviewed, id: 'source.zhou.rubbing', title: '大盂鼎全形拓 · full-form rubbing of the Da Yu ding, Qing dynasty', publisher: '陳寅恪 · Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%9B%82%E9%BC%8E_1.png', licenseOrUse: 'Photograph of a rubbing shown at Shanghai Museum, 2023. Resized and compressed under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/.' },
+);
+const credit = { visualBriefRef: 'docs/research/zhou-rule-and-the-mandate-of-heaven.md#image-lifecycle', reviewStatus: 'approved' } as const;
+const potLabel = 'Yu’s cauldron · museum photograph';
+const media: MediaAsset[] = [
+  { ...credit, id: 'media.zhou.hero', locator: mediaLocator('media.zhou.hero'),
+    alt: 'A king addresses Yu. A covered jar stands nearby.',
+    depictionMode: 'evidence-based-reconstruction', depictionLabel: 'Imagined audience with the Zhou king',
+    rightsLabel: 'Chronos · AI-generated historical reconstruction', sourceIds: ['source.zhou.yu','source.zhou.order','source.zhou.vessel'] },
+  { ...credit, id: 'media.zhou.locator', locator: mediaLocator('media.zhou.locator'),
+    alt: 'Two soft marks on a map of northern China show the Zhou homeland in the west and the late Shang center farther east in the Yellow River basin.',
+    depictionMode: 'map', depictionLabel: 'Modern river and coast', sourceIds: mapSources,
+    rightsLabel: 'Chronos · Natural Earth public domain · Wikidata CC0' },
+  { ...credit, id: 'media.zhou.cauldron', locator: mediaLocator('media.zhou.cauldron'),
+    alt: 'A bronze pot towers on three thick legs. Two tall handles rise above its rim and a band of patterned bronze runs around the top.',
+    depictionMode: 'evidence', depictionLabel: potLabel, sourceIds: potSources, rightsLabel: 'Windmemories · CC BY-SA 4.0 · resized' },
+  { ...credit, id: 'media.zhou.inside', locator: mediaLocator('media.zhou.inside'),
+    alt: 'A paper rubbing shows rows of pale signs running down the inside of the bronze pot between its two handles.',
+    depictionMode: 'evidence', depictionLabel: 'Photograph of a later rubbing', sourceIds: writingSources,
+    rightsLabel: '陳寅恪 · CC BY-SA 4.0 · resized' },
+];
+const locator: LessonModule = {
+  id: 'module.zhou.locator', type: 'historical-map', mediaId: 'media.zhou.locator',
+  eyebrow: 'Northern China', title: 'Two homes in the Yellow River valley',
+  body: 'Find the Shang center in the east. The Zhou homeland lay farther west, upstream in the same river system.',
+  periodLabel: 'Around 1046 BCE', focusPlace: 'Zhou and Shang centers',
+  modernContext: 'Both places are in northern China, in East Asia. The Yellow River flows east to the sea.',
+  accessibleSummary: 'In northern China, early Zhou settlements lay in the west. The last Shang capital lay farther east, closer to the coast.',
+  compactLabel: 'Modern river and coast', coordinateNote: 'The box shows the area enlarged on the map. The shaded spots show broad areas.',
+  uncertaintyNote: 'The river line shows the modern course. Its ancient bends are uncertain.',
+  depictionStatus: 'illustrative-reconstruction', claimIds: ['claim.zhou.war'], sourceIds: mapSources,
+};
+const cauldron: LessonModule = {
+  id: 'module.zhou.pot-photo', type: 'evidence', mediaId: 'media.zhou.cauldron', layout: 'side-by-side',
+  title: 'Where did all those words fit?', artifactLabel: 'Yu’s cauldron · National Museum of China',
+  body: 'Look just below the handles. You can see a band of decoration all the way across the front. To read the king’s words you’d have to lean over the rim.',
+  claimIds: ['claim.zhou.pot'], sourceIds: potSources,
+};
+const inscription: LessonModule = {
+  id: 'module.zhou.writing', type: 'evidence', mediaId: 'media.zhou.inside', layout: 'stacked',
+  title: 'Looking inside the pot', artifactLabel: 'Paper rubbing · Shanghai Museum exhibition',
+  body: 'Find the same two handles here. Between them you can see part of the king’s message. Follow one column of pale signs from top to bottom.',
+  scaleNote: 'This is a rubbing, a copy made on paper long after Yu lived. The writing on the bronze itself is much older.',
+  claimIds: ['claim.zhou.pot','claim.zhou.charge','claim.zhou.gift'], sourceIds: writingSources,
+};
+const card: KnowledgeCard = {
+  id: 'card.zhou.cauldron', title: 'Yu’s Bronze Cauldron', category: 'artifact', cardClass: 'witness',
+  date: {startYear: -1046, endYear: -771, approximate: true, display: 'About 1046–771 BCE'}, place: 'Northern China',
+  mediaId: 'media.zhou.cauldron', depictionLabel: potLabel,
+  significance: 'A king used the fall of the Shang to warn one official how much depended on his work.',
+  revealTitle: 'Yu’s bronze cauldron', revealBody: 'You followed a king’s warning from the people who lost a kingdom to the family that won it.',
+  facts: ['The pot stands over three feet tall on three legs.', 'Nineteen lines of writing run down the inside.', 'The king blamed drunken officials, then gave Yu wine for an offering.', 'Yu had to help lead troops and settle disputes.'],
+  recallPrompt: 'Why might the Zhou fear losing Heaven’s trust too?',
+  lessonIds: [lessonId], unlockLessonId: lessonId, sourceIds: [...potSources, 'source.zhou.order','source.zhou.memory','source.zhou.ode'],
+};
+
 const sections: Lesson['sections'] = [
   {
     id: "section.zhou.pot",
@@ -318,6 +392,8 @@ const sections: Lesson['sections'] = [
           "source.zhou.memory"
         ]
       },
+      cauldron,
+      inscription,
       {
         id: "guess.zhou.job",
         type: "guess",
@@ -371,7 +447,8 @@ const sections: Lesson['sections'] = [
           "source.zhou.li",
           "source.zhou.memory"
         ]
-      }
+      },
+      locator,
     ]
   },
   {
@@ -605,7 +682,9 @@ const lesson: Lesson = {
   learningOutcome: 'You worked out why a king’s warning to one official could come back to haunt the king himself.',
   sections, terms, sectionIdsRequired: sections.map(section => section.id),
   claimIds: claims.map(claim => claim.id), sourceIds: sources.map(source => source.id),
-  mediaIds: [], promptIds: prompts.map(prompt => prompt.id),
+  heroMediaId: 'media.zhou.hero', heroLabel: 'Reconstruction',
+  heroCaption: 'The king gave Yu wine. The people, the room and the shape of the jar are imagined.',
+  mediaIds: media.map(item => item.id), orientationMapModuleId: locator.id, promptIds: prompts.map(prompt => prompt.id),
 };
 
-export const zhouContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media: [], cards: [] };
+export const zhouContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media, cards: [card] };
