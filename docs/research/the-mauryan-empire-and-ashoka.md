@@ -1,5 +1,7 @@
 # The Mauryan Empire and Ashoka research and editorial note
 
+> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+
 ## Owner decision card (Stage 3B)
 
 **Recommended focus** — Ashoka won a war and had his regret carved in stone. **What did he have carved in the land he conquered?**
@@ -104,3 +106,144 @@ Searched across roughly 1976–2026 plus earlier editions for Kalinga conversion
 **Direction requested** — Keep the three beats above. Reserve forest communities, competing translations and the spread of Buddhist institutions for deeper journeys. A securely documented local case could shift the question toward results. No additional queue condition remains.
 
 **Owner checkpoint** — Prepared 2026-12-24 for [PR #140](https://github.com/dev-vibe/chronos-learning/pull/140). Carlin’s response and any follow-up pending. Stop before Stage 4.
+
+## Direction approval
+
+Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+
+[Approved packet](https://github.com/dev-vibe/chronos-learning/blob/378ea69115dbc4b96aec761a48d4aaff89f470e4/docs/research/the-mauryan-empire-and-ashoka.md)
+
+## Claim ledger
+
+| Claim | Reading | Support |
+| --- | --- | --- |
+| claim.wh43.story1 | Ashoka's account of Kalinga describes his regret and the suffering of people whose friends or relatives were taken away. | source.wh43.royal, source.wh43.patra |
+| claim.wh43.story2 | Ashoka inherited a large empire, conquered Kalinga and urged people of different faiths to listen to one another. | source.wh43.maurya-uw, source.wh43.olivelle, source.wh43.royal |
+| claim.wh43.story3 | Two Kalinga sets omit the passage on remorse, and the Dhauli order warns judges about fatigue and unjust imprisonment. | source.wh43.salomon, source.wh43.patra, source.wh43.royal, source.wh43.dhauli, source.wh43.plate |
+| claim.wh43.story4 | The Dhauli order calls for repeated hearings, permits a single listener between readings and promises checks by gentle inspectors. | source.wh43.dhauli, source.wh43.royal, source.wh43.maurya-uw |
+| claim.wh43.story5 | A later pillar order allows death sentences while granting three days for relatives to plead for a prisoner's life. | source.wh43.royal, source.wh43.dhauli |
+
+## Central claim support
+
+| Claim | Source | Locator | Review |
+| --- | --- | --- | --- |
+| claim.wh43.story1 | source.wh43.royal | Passage — Major XI–XIV, conduct, war eight years after coronation, separations, forest warning, variant texts. Kalinga I, judges. Minor I, III, faith. Pillar IV, final paragraphs, three days | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh43.story1 | source.wh43.patra | Passage — pp. 44–45, Shahbazgarhi XIII, Jaugada panels and officers at Samapa | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh43.story2 | source.wh43.maurya-uw | Passage — ¶¶1–5, 7 and penultimate paragraph, Chandragupta, Pataliputra, expansion before Ashoka, reign c. 268–232 BCE, dynasty’s end | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh43.story2 | source.wh43.olivelle | Passage — pp. 25–28, 34–35, dynasty, multiple languages, Buddhist allegiance and a wider public ethic | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh43.story2 | source.wh43.royal | Passage — Major XI–XIV, conduct, war eight years after coronation, separations, forest warning, variant texts. Kalinga I, judges. Minor I, III, faith. Pillar IV, final paragraphs, three days | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh43.story3 | source.wh43.salomon | Passage — §4.3.1.1.1, pp. 136–137, scripts and sites 7–9, missing XI–XIII, separate texts at Jaugada, Dhauli and fragments at Sannati | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh43.story3 | source.wh43.patra | Passage — pp. 44–45, Shahbazgarhi XIII, Jaugada panels and officers at Samapa | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh43.story3 | source.wh43.royal | Passage — Major XI–XIV, conduct, war eight years after coronation, separations, forest warning, variant texts. Kalinga I, judges. Minor I, III, faith. Pillar IV, final paragraphs, three days | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh43.story3 | source.wh43.dhauli | Passage — Separate I, A, J–O, V–CC, Tosali officers, fatigue, listening and inspections. Pillar IV J–N, sentencing and respite | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh43.story3 | source.wh43.plate | Passage — Numbered rows of the inscribers’ work, third-century BCE Odisha | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh43.story4 | source.wh43.dhauli | Passage — Separate I, A, J–O, V–CC, Tosali officers, fatigue, listening and inspections. Pillar IV J–N, sentencing and respite | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh43.story4 | source.wh43.royal | Passage — Major XI–XIV, conduct, war eight years after coronation, separations, forest warning, variant texts. Kalinga I, judges. Minor I, III, faith. Pillar IV, final paragraphs, three days | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh43.story4 | source.wh43.maurya-uw | Passage — ¶¶1–5, 7 and penultimate paragraph, Chandragupta, Pataliputra, expansion before Ashoka, reign c. 268–232 BCE, dynasty’s end | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh43.story5 | source.wh43.royal | Passage — Major XI–XIV, conduct, war eight years after coronation, separations, forest warning, variant texts. Kalinga I, judges. Minor I, III, faith. Pillar IV, final paragraphs, three days | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh43.story5 | source.wh43.dhauli | Passage — Separate I, A, J–O, V–CC, Tosali officers, fatigue, listening and inspections. Pillar IV J–N, sentencing and respite | Codex research pass close-reviewed 2026-12-24 |
+
+## Content triage
+
+What did Ashoka have carved in the land he conquered?
+
+Kid’s answer — In Kalinga, Ashoka had workers carve a warning to his own judges about how easily they could put someone in chains unfairly.
+
+Keep the five turns below. Reserve the wider scholarship and challenges above for author reference.
+
+## Learning blueprint
+
+Retrieve: lesson.assyria.empire-and-deportation — What happened to families the Assyrian army forced to leave a captured city?
+Extend: Go back to the judges at Dhauli. Think of one question a visiting inspector could ask a prisoner's family about the judge's work.
+Revisit: At Dhauli, Ashoka told judges to watch out for anger and tiredness. What mistake did he fear they might make?
+Reasoning progression: Compare the king's account of the war with the orders he gave his judges in the land he conquered.
+Transfer plan: Both siblings hear of a prisoner’s death sentence immediately. His sister lives four days’ walk from the officials, his brother next door. Why could Ashoka’s rule help one more? Explain in one or two sentences.
+Completion versus mastery: Both attempts count. Look for the reasoning in this example, allowing other defensible readings. The brother might reach the officials in time to ask them to spare the prisoner. Even if the sister set out at once, her four-day trip would take longer than the three days Ashoka allowed.
+
+## Section/component storyboard
+
+| Section | Heading | Form | Teaching point |
+| --- | --- | --- | --- |
+| section.wh43.story1 | The people left behind | prose | Ashoka's account of Kalinga describes his regret and the suffering of people whose friends or relatives were taken away. |
+| section.wh43.story2 | An empire of many faiths | prose | Ashoka inherited a large empire, conquered Kalinga and urged people of different faiths to listen to one another. |
+| section.wh43.story3 | A tired judge | prose | Two Kalinga sets omit the passage on remorse, and the Dhauli order warns judges about fatigue and unjust imprisonment. |
+| section.wh43.story4 | Even for one listener | prose | The Dhauli order calls for repeated hearings, permits a single listener between readings and promises checks by gentle inspectors. |
+| section.wh43.story5 | Three days to plead | prose | A later pillar order allows death sentences while granting three days for relatives to plead for a prisoner's life. |
+| section.wh43.think | Your turn | prompt | Compare the king's account of the war with the orders he gave his judges in the land he conquered. |
+
+## Prototype review
+
+Owner decision pending. Media intentions only.
+
+Opening painting — Kalinga after the battle. A line of captives bends around a ridge toward the coast, escorted by Mauryan soldiers. One person looks back and catches the eye of a friend left behind. Let the widening space between them carry the scene. A reconstruction of the loss Ashoka describes, with no portraits of named individuals.
+
+Locator — Locate South Asia and mark Pataliputra on the Ganges. Follow the eastern coast of India along the Bay of Bengal to Kalinga. Mark Dhauli and Jaugada in present-day Odisha without drawing exact borders.
+
+Evidence — Section 3. Enlarge several rows from the 1925 printed impression of the first separate order at Dhauli. Pair the marks with a plain paraphrase of the warning about tiredness. Label the impression as a copy made from the carved rock.
+
+Possible card — An audience of one. Ashoka said a single official could have the order about fair treatment read aloud between the regular readings.
+
+## Learner-prototype review
+
+Prototype lesson ID: lesson.india.maurya-and-ashoka
+
+Integrated preview commit: ef7b267eff794ec199082e8057f798b98afdcf2a
+
+Preview route: https://chronos-learning-1nb03tihu-dev-vibes-projects.vercel.app/learn/lesson.india.maurya-and-ashoka
+
+Validation tier: high-risk
+
+Deterministic prototype gate: pass
+
+### Targeted passes (Stage 14D)
+
+Independent editorial reader with learner export, feedback, intended section points and takeaway. First pass before revisions.
+
+| Area | Finding |
+| --- | --- |
+| names | “Ganges River” and “Bay of Bengal” add geography after “India’s east coast” already locates Kalinga. Keep Dhauli to distinguish the local order. |
+| points | “The king who had taken people away” draws the comparison for the reader. Let readers compare the harm he described with the danger he warned judges about. |
+| words | “Watch themselves” is vague. Name the decision a tired judge could get wrong. “A way to live well” is less precise than the text’s “duties people owed each other.” |
+| questions | Q1 repeats “put someone in chains” and “unfairly.” Retry A asks what officials heard, missing the distinction between reading and judging. Q2 needs both relatives to hear at sentencing and “four days away” to mean travel to the officials. Neither asks about the war account. Drop “The brother could.” |
+
+Specified simultaneous notice and distance to officials and shortened the prompt. Contrast between remorse and local orders stays explicit because they occur in different places.
+
+### Kid read (Stage 14C)
+
+Independent editorial read. The cold reader had the story only before retelling, followed by the questions and then the options. These are proxy readers. No child participated.
+
+Unaided retelling and first reaction — Ashoka won a war and put how sorry he felt on rocks, except where he actually fought it. There he warned judges that even being tired could make them lock up the wrong person, and later he gave families three days to try to save a prisoner’s life. I followed it all, but I’m still wondering why he left the sorry part out there.
+
+First restatements in the reader’s words — 1. What could a tired or mad judge get wrong? Yes. 2. Explain why living closer could give one of the prisoner’s relatives a better chance to help. Yes.
+
+Answers — 1. C. A judge could put someone in chains unfairly when tired or angry. 2. His brother could ask the officials to spare him right away. The sister’s four-day walk takes longer than the three days the king allowed.
+
+Section points and picture — Left behind — war hurt friends too. Words — the empire, duties and orders. Faiths — respect other beliefs. Judge — in Kalinga the king warned about unfair decisions and left out his regret. Listener — read orders aloud and check the judges. Plead — families had three days to ask for mercy.
+
+Reader notes — I picture someone reading the warning to a single judge. I’d tap dhamma. I could follow this one. The missing regret is a mystery, so I wouldn’t guess why.
+
+Independent feedback read — A asks me to find what officials had to hear in “Even for one listener”. B asks whom Ashoka addressed about religion in “An empire of many faiths”. Neither tells me which mistake the judges might make.
+
+Question lint — no outstanding wording flags.
+
+### Author quality check (Stage 14B)
+
+Codex • 2026-12-24. Checked in the combined Learn preview. Final media and child feedback are still outstanding.
+
+| Area | Result | Evidence |
+| --- | --- | --- |
+| Mental model and meaning | pass | In Kalinga, Ashoka had workers carve a warning to his own judges about how easily they could put someone in chains unfairly. |
+| Section points and headings | pass | The people left behind → An empire of many faiths → A tired judge → Even for one listener → Three days to plead |
+| Cumulative learning | pass | What happened to families the Assyrian army forced to leave a captured city? Compare the king's account of the war with the orders he gave his judges in the land he conquered. |
+| Momentum and story | pass | What did Ashoka have carved in the land he conquered? A later pillar order allows death sentences while granting three days for relatives to plead for a prisoner's life. |
+| Cognitive load | pass | Mauryan Empire, dhamma, edicts have word help. The reading uses five short sections. |
+| Prompt fit | pass | 1. C. A judge could put someone in chains unfairly when tired or angry. 2. His brother could ask the officials to spare him right away. The sister’s four-day walk takes longer than the three days the king allowed. |
+| Evidence reasoning and proportionality | pass | Two Kalinga sets omit the passage on remorse, and the Dhauli order warns judges about fatigue and unjust imprisonment. See the ledger and challenge audit for the limits. |
+| First encounter | pass | Left behind — war hurt friends too. Words — the empire, duties and orders. Faiths — respect other beliefs. Judge — in Kalinga the king warned about unfair decisions and left out his regret. Listener — read orders aloud and check the judges. Plead — families had three days to ask for mercy. |
+| Visual value | pass | Section 3. Enlarge several rows from the 1925 printed impression of the first separate order at Dhauli. Pair the marks with a plain paraphrase of the warning about tiredness. Label the impression as a copy made from the carved rock. |
+| Next action | pass | Opened via the dropdown. Both attempts unlock Finish. The saved result survives reload. |
+| Research integrity | pass | Explicit source links and locators above. Retain the scope and exceptions in the research ledger. |
+| Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
+| Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
+
+Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.
