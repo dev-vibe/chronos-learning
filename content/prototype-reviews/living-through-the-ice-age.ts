@@ -49,6 +49,6 @@ export const iceReview: LessonPrototypeReview = {
     }
   ],
   productReview: {
-    state: "pending"
+    state: "approved", reviewedBy: "Carlin Aylsworth", reviewedOn: "2026-12-24"
   }
 };
