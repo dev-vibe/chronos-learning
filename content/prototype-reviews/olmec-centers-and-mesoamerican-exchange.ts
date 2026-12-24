@@ -48,5 +48,5 @@ export const olmecReview: LessonPrototypeReview = {
       purpose: "Both questions use the text above. No new image is needed."
     }
   ],
-  productReview: { state: 'pending' },
+  productReview: { state: "approved", reviewedBy: "Carlin Aylsworth", reviewedOn: "2026-12-24" },
 };
