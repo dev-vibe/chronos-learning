@@ -53,5 +53,13 @@ export const worldHistoryJourney: Journey = {
         { id: 'entry.world-history.diplomacy', lessonId: 'lesson.bronze-age.diplomacy-and-rivalry', position: 13, required: true, framing: 'Read a murder complaint and a treaty to find out what an enemy could ask of a king he called his brother.' },
       ],
     },
+    {
+      id: 'chapter.world-history.iron-age-and-classical-foundations',
+      title: 'Iron Age Societies and Classical Foundations',
+      position: 2,
+      entries: [
+        { id: 'entry.world-history.zhou-mandate-and-order', lessonId: 'lesson.china.zhou-mandate-and-order', position: 0, required: true, framing: "Read a king’s orders inside a bronze pot and find the danger in his family’s story of victory." },
+      ],
+    },
   ],
 };

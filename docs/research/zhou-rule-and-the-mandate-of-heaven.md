@@ -141,3 +141,255 @@ Searched the 1976–2026 literature and older leads using “Da Yu ding,” “�
 **Product-owner response (date and reference)** — On 2026-12-24 Carlin replied “approved, all six” to the six direction packets, including [this version](https://github.com/dev-vibe/chronos-learning/blob/6781d5ea71fd7d93abe2fc94f338fd2593825cc3/docs/research/zhou-rule-and-the-mandate-of-heaven.md).  
 
 **Follow-up research and disposition** — No changes requested. Proceed to the unpublished prototype.
+
+## Claim ledger
+
+**Settled brief, 2026-12-24** — The approved direction now governs this draft. The initial boundary above describes research. The draft adds a lesson and review metadata for preview only. Follow a warning from a king to Yu, then from a poet to the king’s own house. The Zhou used their account of the conquest to justify their authority and to make the conduct of officials a matter of survival for the royal family. Keep the conquest distinct from the later speech. The two written bronzes and the poem let a reader follow what each speaker needed to explain.
+
+**Source ledger additions and review** — On 2026-12-24 the Zhou author read the linked passages below, including two National Museum of China catalogue additions. [source.zhou.owl](https://www.chnmuseum.cn/zp/zpml/kgfjp/202107/t20210728_250872.shtml) supports the return to the bronze from Fu Hao’s tomb. [source.zhou.vessel](https://en.chnmuseum.cn/collections_577/collection_highlights_608/artifacts_handed___down_from_ancient_times_612/201911/t20191121_172610.html) supplies the height, legs, interior and line-by-line summary of Yu’s pot. The latter and the Chinese rereading of the grant list describe the same bronze. The two groups in that list include a count written 六百又五十又九夫. Show only this one count, 659. Avoid a combined total or translating all ranks as one legal status. Both catalogues are research references only. Sterckx was inaccessible on this pass and is unnecessary for the claim about the gift. The museum, Leung’s translation and Khayutina’s comparison of the ritual vessels support it. The modern-language accounts of a single bronze are different readings, not independent witnesses.
+
+Short names in the design tables resolve to the registered claim.zhou and source.zhou IDs below. For comparison with the initial ledger, the main Chinese transcription is registered as source.zhou.yu and the English catalogue as source.zhou.vessel. The article and museum disagree on the dating of the later command. Leave the ruler unnamed.
+
+| Claim ID and wording | Kind | Certainty | Sources | Counterevidence/limits | Missing perspective | Learner treatment | Review |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| claim.zhou.pot — Yu commissioned a three-legged bronze cauldron just over a meter tall in honor of an ancestor. Nineteen lines of writing inside record royal orders and gifts. | observation | high | zhou.vessel, zhou.yu, zhou.order | The record commemorates a royal occasion. It is not a verbatim transcript. | Yu’s household and bronze workers | Show the scale and writing. | Checked against cited passages. Owner review pending. |
+| claim.zhou.charge — A Zhou king told Yu that Shang officials had lost their dynasty its mandate through excessive drinking. He described this as something he had heard. | observation | high | zhou.yu, zhou.order, zhou.memory | This accusation cannot establish a military cause. The readings draw on the same object. | Shang officials | Frame as the victor’s accusation. | Checked against cited passages. Owner review pending. |
+| claim.zhou.gift — One gift recorded on the cauldron is a separate jar of aromatic wine for a ritual offering. | observation | high | zhou.order, zhou.vessel, zhou.yu | The text distinguishes the gift from the cauldron. No use by Yu is reported. | Participants in a specific rite | Separate the two containers. | Checked against cited passages. Owner review pending. |
+| claim.zhou.owl — A bronze owl from the tomb of Fu Hao bears her name inside. Two owl vessels came from this Shang tomb. | observation | high | zhou.owl | The museum description concerns one of the pair. | Other Shang households | Recall one familiar owl. | Checked against cited passages. Owner review pending. |
+| claim.zhou.war — About 1046 BCE, King Wu of Zhou defeated Shang in northern China. The Zhou came from farther up the Yellow River. The Western Zhou period lasted until about 771 BCE. | interpretation | high | zhou.region, zhou.memory, zhou.li | The conventional year is approximate. The bowl supplies victory, not the modern year. | People outside the courts | Show conquest in its wider setting. | Checked against cited passages. Owner review pending. |
+| claim.zhou.bowl — Four lines inside Li’s square-based bronze food bowl commemorate King Wu’s victory against Shang. | observation | high | zhou.li, zhou.memory | Its four lines are a selective record. | Losing side | Read the victory in a different object. | Checked against cited passages. Owner review pending. |
+| claim.zhou.li — Li took part in King Wu’s campaign and was rewarded by the king. | interpretation | high | zhou.memory | The participant’s exact job is uncertain. | Rank and file | Leave occupation unstated. | Checked against cited passages. Owner review pending. |
+| claim.zhou.revolt — A surviving account describes rebellion and renewed fighting after King Wu died. | later-tradition | moderate | zhou.memory | A transmitted account is distinct from Li’s record. | Rebels | Attribute the account. | Checked against cited passages. Owner review pending. |
+| claim.zhou.mandate — In the speech recorded for Yu, the king says Heaven granted the right to rule to King Wen, whose successor King Wu established Zhou power. The king invokes Wen as his model. | observation | high | zhou.order, zhou.memory, zhou.yu | Commemoration by a later generation. Khayutina challenges the reign attribution and the idea of a standard speech. | Listeners beyond the royal court | Credit the claim to a later Zhou king. | Checked against cited passages. Owner review pending. |
+| claim.zhou.work — The king instructed Yu, a leader from a prominent family, to advise the court, help command troops and help decide disputes and punishments. | interpretation | high | zhou.memory, zhou.order | An order establishes responsibility, not actual decisions. | Those who came before Yu | Put decisions in everyday words. | Checked against cited passages. Owner review pending. |
+| claim.zhou.people — The grant list includes a chariot, horses and groups of people, including one group of 659. | observation | high | zhou.yu, zhou.vessel | Legal categories vary by reading and are not needed here. | People counted rather than named | Use one count, with no claim about consent. | Checked against cited passages. Owner review pending. |
+| claim.zhou.offering — Ritual wine was compatible with a royal warning against officials getting drunk. | interpretation | high | zhou.order, zhou.memory, zhou.vessel | No blanket prohibition follows. The mix of surviving vessels gives an independent check on the practice. | People outside the elite | Resolve the gift puzzle without reconstructing the ceremony. | Checked against cited passages. Owner review pending. |
+| claim.zhou.song — A poem about King Wen celebrates the new mandate, recalls Shang descendants bowing to Zhou and warns that the mandate could end with the people addressed. | later-tradition | high | zhou.ode | The collection is later. Neither the poem’s exact date nor its first audience is fixed. | Audience responses | Retell the poem from praise to warning. | Checked against cited passages. Owner review pending. |
+| claim.zhou.risk — The royal story justified Zhou rule and made conduct a condition of keeping it. Its warning applied to the winners too. | interpretation | high | zhou.ode, zhou.order, zhou.memory | Two different media share a political tradition. No fixed cycle or test of Heaven’s will follows. | People who disputed this claim | Explain why the warning could reach the rulers. | Checked against cited passages. Owner review pending. |
+
+## Central claim support
+
+| Claim ID | Source ID | Locator | Review |
+| --- | --- | --- | --- |
+| claim.zhou.pot | source.zhou.vessel | Object JC2837, height and legs, then description of lines 1–7, 7–13, 13–18 and 18–19 | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.pot | source.zhou.yu | Object JC2837, 铭文释读, text of the charge through the gift list and closing dedication | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.pot | source.zhou.order | Passage in the Western Zhou section translating the ninth-month orders through note 14, then the final command and gifts after the models of conduct discussion | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.charge | source.zhou.yu | Object JC2837, 铭文释读, text of the charge through the gift list and closing dedication | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.charge | source.zhou.order | Passage in the Western Zhou section translating the ninth-month orders through note 14, then the final command and gifts after the models of conduct discussion | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.charge | source.zhou.memory | Passage on the two tripods of Yu, nn. 102–119, especially the private audience, high office, and JC2837 on the two founders and the charge | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.gift | source.zhou.order | Passage in the Western Zhou section translating the ninth-month orders through note 14, then the final command and gifts after the models of conduct discussion | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.gift | source.zhou.vessel | Object JC2837, height and legs, then description of lines 1–7, 7–13, 13–18 and 18–19 | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.gift | source.zhou.yu | Object JC2837, 铭文释读, text of the charge through the gift list and closing dedication | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.owl | source.zhou.owl | Object Fu Hao owl, first two catalogue paragraphs on the two finds and the interior name | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.war | source.zhou.region | Passage beginning with the Yellow River region in Henan and the following paragraph on conquest and Western Zhou dates | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.war | source.zhou.memory | Section on the conquest, opening account and n. 2, then JC4131 under inscriptions of contemporaries | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.war | source.zhou.li | Object JC4131, paragraphs on the grain vessel’s form and four lines at the bottom | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.bowl | source.zhou.li | Object JC4131, paragraphs on the grain vessel’s form and four lines at the bottom | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.bowl | source.zhou.memory | Section on the conquest, opening account and n. 2, then JC4131 under inscriptions of contemporaries | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.li | source.zhou.memory | Section on the conquest, opening account and n. 2, then JC4131 under inscriptions of contemporaries | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.revolt | source.zhou.memory | Section on the conquest, opening account and n. 2, then JC4131 under inscriptions of contemporaries | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.mandate | source.zhou.order | Passage in the Western Zhou section translating the ninth-month orders through note 14, then the final command and gifts after the models of conduct discussion | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.mandate | source.zhou.memory | Passage on the two tripods of Yu, nn. 102–119, especially the private audience, high office, and JC2837 on the two founders and the charge | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.mandate | source.zhou.yu | Object JC2837, 铭文释读, text of the charge through the gift list and closing dedication | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.work | source.zhou.memory | Passage on the two tripods of Yu, nn. 102–119, especially the private audience, high office, and JC2837 on the two founders and the charge | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.work | source.zhou.order | Passage in the Western Zhou section translating the ninth-month orders through note 14, then the final command and gifts after the models of conduct discussion | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.people | source.zhou.yu | Object JC2837, 铭文释读, text of the charge through the gift list and closing dedication | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.people | source.zhou.vessel | Object JC2837, height and legs, then description of lines 1–7, 7–13, 13–18 and 18–19 | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.offering | source.zhou.order | Passage in the Western Zhou section translating the ninth-month orders through note 14, then the final command and gifts after the models of conduct discussion | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.offering | source.zhou.memory | Passage on the two tripods of Yu, nn. 102–119, especially the private audience, high office, and JC2837 on the two founders and the charge | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.offering | source.zhou.vessel | Object JC2837, height and legs, then description of lines 1–7, 7–13, 13–18 and 18–19 | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.song | source.zhou.ode | pp. 1–2, introduction and stanzas 1, 4 and 7, especially the warning to those addressed | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.risk | source.zhou.ode | pp. 1–2, introduction and stanzas 1, 4 and 7, especially the warning to those addressed | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.risk | source.zhou.order | Passage in the Western Zhou section translating the ninth-month orders through note 14, then the final command and gifts after the models of conduct discussion | Codex Zhou author, 2026-12-24, close-reviewed |
+| claim.zhou.risk | source.zhou.memory | Passage on the two tripods of Yu, nn. 102–119, especially the private audience, high office, and JC2837 on the two founders and the charge | Codex Zhou author, 2026-12-24, close-reviewed |
+
+## Content triage
+
+| Candidate idea | Weight | Why | Destination |
+| --- | --- | --- | --- |
+| Warning and gift in one pot | Essential | A real puzzle leads into how the king expected Yu to act. | Opening and ceremony |
+| Victory bowl, renewed fighting | Essential | Winning and holding a kingdom are separate achievements. | Battle |
+| Owl and rice | Supporting | The owl recalls a real Shang object. Covering the words with rice is a thought experiment based on the use of this kind of bowl. | Battle |
+| The mandate and the choices entrusted to Yu | Essential | Power reached other people through the king’s officials. | Power |
+| One count from the grants | Supporting | Connect responsibility to the people it affected. | Power |
+| Poem’s change of audience | Essential | Turn the risk back on those who won. | Song |
+| Exact year, astronomical argument, competing reigns, later rebellion theories | Deferred | Interesting debates would obscure the difference between the two records. | Investigation |
+| A single cause of defeat, a universal cycle, an eyewitness drinking scene | Rejected | Neither inscription supports these. | Omit |
+
+## Learning blueprint
+
+Indispensable vocabulary: the Zhou, the Shang, Yu, the Mandate of Heaven. Explain a cauldron as a large pot and an offering as a ceremonial gift.
+
+Historical-thinking move: distinguish reporting a victory from explaining it, then ask what the explanation required of the people using it.
+
+Retrieve: lesson.china.shang-bronze-and-writing placed Fu Hao’s name inside a bronze owl. A familiar habit of looking inside a bronze pays off again.
+
+Extend: a food bowl names a conquest, a later pot gives the victors’ reasons for rule and their expectations for someone helping them govern.
+
+Revisit: the planned Hundred Schools lesson at 37 can ask what good government would demand of rulers. Position 30 gives a nearer return to comparing a remembered story with a different record.
+
+Reasoning progression: notice two details together, separate who records what, explain a warning and weigh responsibility for a new decision.
+
+Transfer plan: ask about a hypothetical unfair punishment. The reader must judge where responsibility lies when an official acts for a king. No account of an actual judgment by Yu is implied.
+
+Completion versus mastery: the best selection and a sincere saved response permit explicit completion. An independent explanation of why a new royal family might still fear losing Heaven’s support would show deeper understanding.
+
+Required sincere-attempt evidence: both checks, with the written reason grounded in the king’s orders or the conduct of the official. The opening guess is separate and ungraded.
+
+Story spine: a warning and an unexpected gift on Yu’s pot lead to a warning for the people giving the orders.
+
+Memorable moments: the jar of wine, the bowl whose words a serving of rice could cover, one name alongside a count of 659 people, and a victory poem that turns on its audience.
+
+First visit to this court: picture a leader receiving advice-giving and military duties, a chariot and power over people whose names this list leaves out. Return to the grant when weighing responsibility. Do not invent the clothing or daily obligations of the 659.
+
+## Kid's question
+
+Kid's question: If Heaven could take the kingdom from the Shang, what kept it from doing the same to the Zhou?
+
+Kid's answer: The Zhou beat the Shang and said Heaven had picked their family to rule. A king warned Yu that the last rulers had lost Heaven’s trust because of what their officials did. That meant the new rulers could lose it too.
+
+Big question: If Yu punished someone unfairly, who should take more of the blame, Yu or the king who gave him that power?
+
+How we know, in one line: A warning about the losers comes before Yu’s orders inside the pot, and a poem tells the winners to watch out for the same danger.
+
+## Section/component storyboard
+
+| Order | Section ID | Learner-facing heading | Point (one sentence a kid could repeat) | Authoring purpose | Claims/sources | Module | Media/action | Transition |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | section.zhou.pot | The king’s gift to Yu | A king warned Yu about too much wine, then gave him wine. | Introduce the power of a royal appointment through the gift paradox. | pot, charge, gift, work, mandate, risk / vessel, yu, order, memory, ode | prose, prose, guess | audience, cauldron | The gift and the warning refer back to a lost kingdom. |
+| 2 | section.zhou.battle | The Zhou victory over the Shang | The Zhou won a great victory but still faced a fight to stay in charge. | Separate the witnessed victory from the longer struggle for control. | owl, war, bowl, li, revolt / owl, region, memory, li | prose, prose | locator, bowl | Why should the new rulers get to give the orders? |
+| 3 | section.zhou.power | Yu’s new powers | The king said Heaven had picked his family to rule and gave Yu power over other people. | Explain how the mandate shaped an appointment and whose lives it affected. | mandate, risk, war, work, people / order, memory, yu, ode, region, li, vessel | prose, prose | order | The list of people and gifts leads back to the jar. |
+| 4 | section.zhou.wine | Wine at a ceremony | The gift was for an offering. The king accused Shang officials of getting drunk. | Resolve the apparent contradiction and attribute the warning. | pot, charge, gift, offering, mandate, risk / vessel, yu, order, memory, ode | prose, prose | jar | If officials can cost a family its kingdom, who else is at risk? |
+| 5 | section.zhou.song | A warning for the Zhou | By the Zhou’s own account, Heaven could take their right to rule away too. | Let a song turn the victory claim back on the victors. | song, mandate, risk, work, charge / ode, order, memory, yu | prose, prose | ode | Return to Yu to weigh responsibility. |
+| 6 | section.zhou.checks | The king and his officials | One choice about punishment could matter to both Yu and his king. | Check the meaning of the warning and ask for a reasoned judgment. | work, risk, song / order, ode | prompt, prompt | choice | Save both answers and finish. |
+
+## Terms
+
+| Term ID | Label | Kind | Definition | Gloss | Featured | Primary section | Claims/sources | Marked in sections |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| term.zhou.yu | Yu | person | A Zhou official who helped the king govern. His bronze pot records the king’s warning and gifts. | Official who received the wine | Yes | section.zhou.pot | work, gift, pot / memory, order, vessel, yu | section.zhou.pot |
+| term.zhou.pot | cauldron | thing | A large pot. Yu’s bronze cauldron has three legs and nineteen lines of writing inside it. | — | No | section.zhou.pot | pot / vessel, yu, order | section.zhou.pot |
+| term.zhou.zhou | Zhou | people | The people from farther up the Yellow River whose king defeated the Shang. Their rulers said Heaven had chosen them. | People whose king defeated the Shang | Yes | section.zhou.battle | war, mandate / region, memory, li, order, yu | section.zhou.battle |
+| term.zhou.mandate | Mandate of Heaven | word | The right to rule that the Zhou said Heaven gave their family. They believed a ruling family could lose it. | The right to rule that Heaven could take away | Yes | section.zhou.power | mandate, risk / order, memory, yu, ode | section.zhou.power |
+
+## Media decisions
+
+| Intention ID | Section ID | Teaching question | Form | Evidence/claim basis | Depiction label | Accessible equivalent | Stage 14A treatment | Commitment / deferral | Final review |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| audience | section.zhou.pot | What was Yu receiving? | Painterly reconstruction | work, gift, mandate | Illustrative reconstruction | A Zhou king gives Yu his orders. Picture two people in a private audience with a small covered wine jar set apart. The great inscribed pot came later. | Planned annotation and prose | Required | Pending |
+| cauldron | section.zhou.pot | Where do both parts of the story survive? | Whole object and interior photograph | pot, charge, gift | Surviving object | Yu’s bronze cauldron stands just over three feet tall on three legs. Compare the whole pot with a close view of the writing inside. | Planned annotation and prose | Required | Pending |
+| locator | section.zhou.battle | Where did the new rulers come from? | Grounded locator | war | Modern locator | Follow the Yellow River from the Zhou homeland upstream to the Shang heartland farther east in northern China. Show the two regions without battle routes or borders. | Planned annotation and prose | Recommended | Pending |
+| bowl | section.zhou.battle | Where did a participant record the victory? | Object photograph with detail | bowl, li | Surviving object | The food bowl has a square base. Four lines inside it record King Wu’s victory. Compare that short record with the nineteen lines inside Yu’s pot. | Planned annotation and prose | Preferred / optional | Pending |
+| order | section.zhou.power | Who was affected by the order? | Native prose | people, work | No picture | Read Yu’s duties and the count of 659 people in the prose. | Text only | No asset | N/A |
+| jar | section.zhou.wine | Why give wine? | Native prose | offering, gift | No picture | The story distinguishes the offering from getting drunk. The separate jar’s exact shape is unknown. | Text only | No asset | N/A |
+| ode | section.zhou.song | Who else could lose Heaven’s trust? | Native prose | song, risk | No picture | Hear the change from praise to warning in a paraphrase of the poem. | Text only | No asset | N/A |
+| choice | section.zhou.checks | Who was responsible? | Native checks | work, risk | No picture | Answer both checks from the story. | Text only | No asset | N/A |
+
+**Visual interest and fidelity** — Start in the audience with a tight painterly scene of the official receiving the king’s order. The small jar is a gift. Do not depict anyone drinking, a battlefield, the later commissioned cauldron at that encounter or a modern inscription on the gift. Commission only after verifying Western Zhou clothing, vessel form and gesture references. Limit the view if details cannot be secured. The separate primary object needs its whole silhouette, three legs and real writing in a licensed interior detail. Prefer the holding collection. Never generate characters or trace them from a reconstruction. Verify legibility of the whole at card scale and permit close inspection of the writing. A photo does not substitute for translating the text, so retain the prose.
+
+Orient the learner in East Asia and northern China using a small reviewed locator with the Yellow River, the upstream Zhou area and the Shang center farther east. Match the historical-map runbook with an authoritative geographic base at production. Avoid modern political borders, battle arrows and unverified ancient river geometry. A second real food bowl is optional because the text gives the entire comparison. No new video or audio would reveal more about the inscription than a still and a close view. No final images, rights, visual verdicts or uploads are assumed.
+
+## Knowledge Card decision
+
+Decision: card, proposed for publication after owner approval.
+
+Rationale: one artifact carries both halves of the mystery and returns the learner to a decision made by a person.
+
+Stable card ID, category, class, and unlock lesson: `card.zhou.cauldron` · artifact · Witness · `lesson.china.zhou-mandate-and-order`. Deterministic after a parent pass.
+
+Understanding anchored: Yu’s bronze cauldron, northern China, Western Zhou, c. 1046–771 BCE. A king used the fall of the Shang to teach one official how much depended on his work.
+
+Facts to keep: three legs and over three feet tall. Nineteen lines inside. An accusation of drunkenness alongside a gift of wine for an offering. Orders about troops and disputes.
+
+Proposed reveal: **Yu’s bronze cauldron**. You followed a king’s warning from the people who lost a kingdom to the family that won it.
+
+Sources and visual brief: source.zhou.vessel, source.zhou.yu, source.zhou.order, source.zhou.memory and source.zhou.ode. Use the whole actual cauldron, labeled surviving object. Keep the rim, handles and legs in frame against a quiet background.
+
+## Prompt rationale
+
+See [the two checks and their feedback](../../content/lessons/zhou-rule-and-the-mandate-of-heaven.ts) and [independent read](#kid-read-stage-14c).
+
+| Prompt ID | Draft question and final wording link | Sentence it checks or big question | What the lesson must show first | Misconception a wrong choice exposes | Read |
+| --- | --- | --- | --- | --- | --- |
+| prompt.zhou.warning | Why remember the Shang after winning? [Module](../../content/lessons/zhou-rule-and-the-mandate-of-heaven.ts) | The risk extends to the winners. | Order of praise and warning in the song, prior revolt in a different account. | Mistaking the warning for a military alert or treating the grant as still to come. | [14C](#kid-read-stage-14c) |
+| prompt.zhou.blame | Who is responsible for an unfair punishment? [Module](../../content/lessons/zhou-rule-and-the-mandate-of-heaven.ts) | Big question about delegated power. | The king chose Yu. Yu could help decide punishments. | A sincere answer can give either party more weight or share blame. | [14C](#kid-read-stage-14c) |
+
+Guess before reading: `guess.zhou.job` asks why a ruler might recall earlier mistakes when giving someone power. The starter invites an ordinary guess about giving advice. The payoff in `module.zhou.stakes` connects the warning to the whole family. [Reader restatement](#kid-read-stage-14c).
+
+## Ages 11–15 transformations
+
+- Conditional political authority becomes a question about what a family could lose.
+- The king’s charge against Shang officials stays in his voice. It never becomes a diagnosis of military defeat.
+- One scene and two pots carry the story. The name of the king who spoke to Yu remains open. The poem is paraphrased in plain words.
+- People counted in a grant show the scale of Yu’s power without guessing what they thought or treating them as one legal class.
+- A specific, hypothetical punishment invites a reasoned judgment and cannot be answered by copying the royal order.
+
+**Journey framing** — Return to northern China after tracing a borrowed sign in the Mediterranean. A familiar kind of object carries a changed political message. The next planned lesson returns to comparing records. Position 29 belongs in Chapter 3 and remains in draft until its own release. No invented cross-regional cause.
+
+## Learner-prototype review
+
+Prototype lesson ID: `lesson.china.zhou-mandate-and-order`  
+Research-note identity/version: zhou-rule-and-the-mandate-of-heaven · direction approved, unpublished prototype · 2026-12-24  
+Preview route: [Lesson source](../../content/lessons/zhou-rule-and-the-mandate-of-heaven.ts) via `/audit?on&next=%2Flearn%2Flesson.china.zhou-mandate-and-order`  
+Prototype commit: the commit introducing this block in [draft PR #127](https://github.com/dev-vibe/chronos-learning/pull/127). The PR links the immutable lesson and preview.  
+Validation tier: ordinary  
+Deterministic prototype gate: pass
+
+### Media intentions
+
+[Section annotations](../../content/prototype-reviews/zhou-rule-and-the-mandate-of-heaven.ts) · [Authored prompts and feedback](../../content/lessons/zhou-rule-and-the-mandate-of-heaven.ts)
+
+Royal audience and separate ritual wine, the cauldron and its interior inscription, locator and optional bowl. Yu’s bronze cauldron Witness card. The development view includes section annotations. The hosted audit build shows the story and checks without those development labels. Media and card work awaits approval.
+
+### Targeted passes (Stage 14D)
+
+Independent combined editor, 2026-12-24. The reader saw only the feedback export, section points and intended retelling. Export instructions and separators were checked against the live shell and are not lesson copy.
+
+| Pass | Findings and changes |
+| --- | --- |
+| Names | Two readers expected Fu Hao to play a larger role. Kept the familiar owl and dropped the extra name in the story. |
+| Points and details | Removed a confusing second good king. Tied Yu’s decisions to the danger of holding rulers responsible for officials. |
+| Plain words | Made the source of the accusation explicit. Define the cauldron, offering and mandate in the story. |
+| Questions | Rephrased the correct choice and sent the written hint to both passages. Replaced the flagged Find instruction with a specific reading cue. |
+
+### Kid read (Stage 14C)
+
+Independent editorial reads by fresh agents. No child participated. The first reader saw the story alone, then the question export, then the choices, hints and definitions. No answer key. A separate reader got the feedback export. New readers tested edits.  
+Unaided retelling and first point of confusion: The reader remembered the surprising wine gift, the king’s accusation and the risk to his own dynasty. They pictured a jar and the 659 people listed inside the pot. The owl initially sounded like a new storyline.  
+Story points in order: Gift, contested victory, delegated authority, ceremony, conditional rule.  
+Feedback: Both wrong options sent the reader to a named section and detail. The successful choice explains the result.  
+lesson:check-questions: no flags on the final module.
+
+First round’s task restatements, verbatim
+
+- Opening guess — “Why warn Yu about past mistakes just as he gets a big job?” (yes)
+- Selection — “Why remind the Zhou about the losers when they’re celebrating winning?” (yes)
+- Written — “Who’s more responsible for an unfair punishment, Yu or the king who picked him? Use a story detail to explain.” (yes)
+
+The next independent reader restated every task with a yes and answered on target. B. Heaven could choose another family. Blame Yu because he decides punishments.
+
+A final isolated story read after trimming the owl reference recovered the ritual use, the 659 people and the conditional warning. The later king is distinct from Wu.
+
+### Author quality check (Stage 14B)
+
+Integration review, 2026-12-24. Tested the real Learn route in Chrome using local Vite bundles. Browser loopback was unavailable, so the test fulfilled same-origin requests from the built files. Development flags exercised annotations. A separate build used the audit redirect without those flags.
+
+| Area | Result | Evidence and disposition |
+| --- | --- | --- |
+| Mental model and section points | pass | The independent retellings and points above recover the main historical link. |
+| Cumulative learning | pass | The earlier idea is restated in the story. Future connections in the blueprint are plans, not extra progress steps. |
+| Momentum, meaning and story | pass | The jar and the warning are on the same bronze. Who bears responsibility if Yu punishes someone unfairly? |
+| Headings and cognitive load | pass | All story headings matched the retold points. Names and wording changes are recorded above. |
+| Prompt fit | pass | Correct choice and a reasoned judgment were both possible from the reading. The hint supplies a starter. |
+| Evidence reasoning, research and proportion | pass | This is the victors’ accusation. The cauldron does not explain who actually won a battle through drink. The speaker’s precise identity is left open. See the central claim table for locators. |
+| First encounter | return visit | Return to the Shang bronze tradition. An independent reader could picture grain covering the writing in the bowl. |
+| Visual value, rights and access | pass for prototype | Story remains readable without assets. At 390 and 1366 CSS pixels, both themes fit the viewport with the planned annotations. Final image rights, detail, keyboard inspection and contrast must be checked on the real assets. |
+| Next action and technical integrity | pass | Draft only. Checked drawer, guess save and recall, hint, selection, written save, explicit finish and reopening at the top on a fresh local guest profile. No production submission, card award or change to stored learner data. |
+
+### Product/editorial review
+
+Reviewer: Carlin Aylsworth  
+State: pending  
+Material decisions: story, questions, visual commitments and card. Approval authorizes final media and publication work.  
+Blocking findings: none outstanding for prototype review.  
+Explicit safe deferrals: final media and rights, actual learner observation, implementation and release checks, then the owner’s hosted check.
