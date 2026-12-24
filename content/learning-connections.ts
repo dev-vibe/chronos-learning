@@ -147,4 +147,12 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'At Dreros, people put a limit on a judge’s power in writing. Would you keep their rule?',
     reasoningSkill: 'Compare a story, a public rule and an argument that anyone could check against the sky.',
   },
+  'lesson.hellenistic.connected-world': {
+    "retrieve": {
+      "lessonId": "lesson.egypt.nile-state",
+      "prompt": "What does Narmer wear on his head on the two sides of his carved stone?"
+    },
+    "extend": "Put Narmer’s crowns beside the gold wreath in Alexandria. How would you explain the difference to someone who thought both men were kings?",
+    "reasoningSkill": "Compare what two people could decide for each other to work out who held power."
+  },
 };
