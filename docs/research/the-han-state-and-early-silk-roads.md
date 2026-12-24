@@ -1,5 +1,7 @@
 # The Han State and Early Silk Roads research and editorial note
 
+> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+
 ## Owner decision card (Stage 3B)
 
 **After more than ten years in captivity, Zhang Qian escaped and kept going west. In distant Bactria he spotted familiar cloth and bamboo canes. How had they beaten him there?**
@@ -88,3 +90,145 @@ Decision requested: Retain the failed shortcut and reciprocal visit even if that
 
 Packet shared: Prepared 2026-12-24 for [PR #141](https://github.com/dev-vibe/chronos-learning/pull/141).
 Product-owner response: Pending. Stop at Stage 3B. No drafting or follow-up authorized by this note.
+
+## Direction approval
+
+Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+
+[Approved packet](https://github.com/dev-vibe/chronos-learning/blob/e570bf133c47b8fc4728f403705ee069d658ab94/docs/research/the-han-state-and-early-silk-roads.md)
+
+## Claim ledger
+
+| Claim | Reading | Support |
+| --- | --- | --- |
+| claim.wh45.story1 | After more than a decade in captivity, Zhang continued west and reported seeing goods from southwestern China in Bactria. | source.wh45.shi, source.wh45.south, source.wh45.west |
+| claim.wh45.story2 | The Han account links Zhang’s failed bid for Yuezhi help against the Xiongnu to the security and fertile land the Yuezhi had found in the west. | source.wh45.shi, source.wh45.west, source.wh45.state |
+| claim.wh45.story3 | Zhang took reports of purchases in India as a reason to propose a southern route, though the goods’ full itinerary is unknown. | source.wh45.shi, source.wh45.south, source.wh45.elias, source.wh45.he |
+| claim.wh45.story4 | After Zhang returned, the Han sent parties to seek a southern passage, but local resistance stopped the search despite help from the king of Dian. | source.wh45.shi, source.wh45.south |
+| claim.wh45.story5 | Wusun leaders sent envoys east, and later Han station records document support for travelers including visitors from the Yuezhi. | source.wh45.shi, source.wh45.west, source.wh45.kim, source.wh45.slips |
+
+## Central claim support
+
+| Claim | Source | Locator | Review |
+| --- | --- | --- | --- |
+| claim.wh45.story1 | source.wh45.shi | Passage — 張騫 opening through 唯二人得還, 大夏 and 臣在大夏時, then 烏孫 through 於是西北國始通於漢矣. Captures, escapes, food, guides, Yuezhi motives, city market, purchases, four searches, reciprocal visit | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh45.story1 | source.wh45.south | Passage — Source 4 pp. 8–9. Shu cloth, Qiong canes, Shendu, Dian king’s scouts, Kunming blocking passage, returned report | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh45.story1 | source.wh45.west | Passage — Opening geography and “Relations with China,” first six paragraphs. Multiple passages, 138–126 BCE mission, failed alliance, garrisons, offices, silk | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh45.story2 | source.wh45.shi | Passage — 張騫 opening through 唯二人得還, 大夏 and 臣在大夏時, then 烏孫 through 於是西北國始通於漢矣. Captures, escapes, food, guides, Yuezhi motives, city market, purchases, four searches, reciprocal visit | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh45.story2 | source.wh45.west | Passage — Opening geography and “Relations with China,” first six paragraphs. Multiple passages, 138–126 BCE mission, failed alliance, garrisons, offices, silk | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh45.story2 | source.wh45.state | Passage — “The Han Dynasty” first three paragraphs and “One Nation, Many Cultures” opening. Qin inheritance, central administration, armies and embassies, cultural exchange | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh45.story3 | source.wh45.shi | Passage — 張騫 opening through 唯二人得還, 大夏 and 臣在大夏時, then 烏孫 through 於是西北國始通於漢矣. Captures, escapes, food, guides, Yuezhi motives, city market, purchases, four searches, reciprocal visit | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh45.story3 | source.wh45.south | Passage — Source 4 pp. 8–9. Shu cloth, Qiong canes, Shendu, Dian king’s scouts, Kunming blocking passage, returned report | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh45.story3 | source.wh45.elias | Passage — pp. 321–23, nn. 4–7. Established links, plural paths, uncertain silk trade, Hanshu parallel | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh45.story3 | source.wh45.he | Passage — pp. 74–75, nn. 253–57. Merchant initiative, imperial agenda, missing direct material match | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh45.story4 | source.wh45.shi | Passage — 張騫 opening through 唯二人得還, 大夏 and 臣在大夏時, then 烏孫 through 於是西北國始通於漢矣. Captures, escapes, food, guides, Yuezhi motives, city market, purchases, four searches, reciprocal visit | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh45.story4 | source.wh45.south | Passage — Source 4 pp. 8–9. Shu cloth, Qiong canes, Shendu, Dian king’s scouts, Kunming blocking passage, returned report | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh45.story5 | source.wh45.shi | Passage — 張騫 opening through 唯二人得還, 大夏 and 臣在大夏時, then 烏孫 through 於是西北國始通於漢矣. Captures, escapes, food, guides, Yuezhi motives, city market, purchases, four searches, reciprocal visit | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh45.story5 | source.wh45.west | Passage — Opening geography and “Relations with China,” first six paragraphs. Multiple passages, 138–126 BCE mission, failed alliance, garrisons, offices, silk | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh45.story5 | source.wh45.kim | Passage — Introduction p. 1 and §2(a) pp. 11–13, examples a–j, nn. 31–47. Lodging, food, escorts, travelers including Yuezhi | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh45.story5 | source.wh45.slips | Passage — Restoration section, Edsen-gol edict of 61 BCE and post register 495.2/505.6. Frontier clerks wrote on strips tied together | Codex research pass close-reviewed 2026-12-24 |
+
+## Content triage
+
+What did a bamboo walking stick tell Zhang Qian about another way west?
+
+Kid’s answer — Zhang came home without allies, but news that traders had bought the sticks in India gave the Han emperor a reason to look for a southern route.
+
+Keep the five turns below. Reserve the wider scholarship and challenges above for author reference.
+
+## Learning blueprint
+
+Retrieve: lesson.bronze-age.exchange-networks — How could tin get from a mine to a distant city if each trader traveled only part of the way?
+Extend: Follow the Wusun envoys east. What could they learn by visiting Han lands that they might miss by listening to Zhang?
+Revisit: What news from Bactria gave Emperor Wu a reason to look for a way through India?
+Reasoning progression: Separate what a traveler saw from what people told him and what he guessed about a new way west.
+Transfer plan: Suppose a trader offers to guide Han envoys to India. What would you ask to check if the trader could get you all the way there? Explain your choice in one or two sentences using a detail from the story.
+Completion versus mastery: Both attempts count. Look for the reasoning in this example, allowing other defensible readings. A reader might ask who would let the envoys cross their land, since local people stopped a party even after a king helped. Asking how much of the way the trader had traveled also works, since the sticks could have changed hands many times.
+
+## Section/component storyboard
+
+| Section | Heading | Form | Teaching point |
+| --- | --- | --- | --- |
+| section.wh45.story1 | The walking sticks got there first | prose | After more than a decade in captivity, Zhang continued west and reported seeing goods from southwestern China in Bactria. |
+| section.wh45.story2 | An offer to fight together | prose | The Han account links Zhang’s failed bid for Yuezhi help against the Xiongnu to the security and fertile land the Yuezhi had found in the west. |
+| section.wh45.story3 | Where the traders bought them | prose | Zhang took reports of purchases in India as a reason to propose a southern route, though the goods’ full itinerary is unknown. |
+| section.wh45.story4 | Four ways south | prose | After Zhang returned, the Han sent parties to seek a southern passage, but local resistance stopped the search despite help from the king of Dian. |
+| section.wh45.story5 | Visitors from the west | prose | Wusun leaders sent envoys east, and later Han station records document support for travelers including visitors from the Yuezhi. |
+| section.wh45.think | Your turn | prompt | Separate what a traveler saw from what people told him and what he guessed about a new way west. |
+
+## Prototype review
+
+Owner decision pending. Media intentions only.
+
+Opening painting — Reconstruct a busy city market in Bactria at shoulder height. A seller shakes out a length of russet cloth, briefly framing Zhang Qian’s face against the sunlit fabric. Jointed bamboo walking sticks stand out sharply in the foreground as buyers squeeze past.
+
+Locator — Locate Han China in the east, Xiongnu territory to its north and northwest, and Bactria far to the west in Central Asia. Mark southwestern China and India south of the mountains. Leave the paths of the goods open.
+
+Evidence — In section 5, show a later Han frontier post register on narrow wooden strips from Edsen-gol. Beside it, describe a separate record of visitors at Xuanquan. Label both places and dates.
+
+Possible card — A close view of the raised joints on bamboo walking sticks against a fold of cloth, the two things Zhang recognized so far from home.
+
+## Learner-prototype review
+
+Prototype lesson ID: lesson.china.han-state-and-silk-roads
+
+Integrated preview commit: ef7b267eff794ec199082e8057f798b98afdcf2a
+
+Preview route: https://chronos-learning-1nb03tihu-dev-vibes-projects.vercel.app/learn/lesson.china.han-state-and-silk-roads
+
+Validation tier: ordinary
+
+Deterministic prototype gate: pass
+
+### Targeted passes (Stage 14D)
+
+Independent editorial reader with learner export, feedback, intended section points and takeaway. First pass before revisions.
+
+| Area | Finding |
+| --- | --- |
+| names | “Ganfu, whose hunting had helped feed the travelers” interrupts the route search. “One local king” loses the intended link to Dian. Use “the king of Dian” here instead. |
+| points | “How did … sticks … beat Zhang” promises a full route that nobody traced. Ask what the sticks suggested about another route. “Why risk another war?” assigns a motive more confidently than the Han account warrants. |
+| words | “A struggle over who would rule” leaves the people involved unclear. “On another trip west” needs a clearer indication the Wusun visit came after the failed search. |
+| questions | Q1 retry B asks “When” without a date. Ask whether the Wusun journey preceded the search. Q2 “What would you ask the trader” accepts generic travel concerns. Ask how to check which part of the route the trader saw personally. Remove “I’d ask about . because .” |
+
+Asked about the clue to a route west and access along the way. Removed the presumed reason for refusing the alliance. The retest distinguished the new information from the emperor’s goal. Retest — 1. What did Zhang find out in Bactria that made the emperor want to try going through India? Yes, I know what to look for. 2. What would I ask the trader to make sure they know the whole way to India? I need to say why I'd ask that using something that happened in the story. Yes, I know what to write.
+
+### Kid read (Stage 14C)
+
+Independent editorial read. The cold reader had the story only before retelling, followed by the questions and then the options. These are proxy readers. No child participated.
+
+Unaided retelling and first reaction — Zhang got stuck as a prisoner for ten years trying to find people to help his emperor fight, and they didn’t even say yes. He spotted Chinese walking sticks way out west that traders bought in India, so he guessed there might be a way around the enemies. I had to guess which group was which as soon as the two names came up together.
+
+First restatements in the reader’s words — 1. What did the emperor hope to do by finding a path through India? Yes. 2. Ask the trader something to find out if they know the whole trip and say why it matters. Yes.
+
+Answers — 1. C. Chinese goods sold in India made Zhang think he could go that way to avoid enemy land. 2. I’d ask, ‘Have you made it past the people who blocked the emperor’s travelers and gone all the way to India yourself?’ Even help from a king only got them partway there. Retest — 1. C. Traders bought the Chinese walking sticks and cloth in India, so Zhang thought there might be a way from China to Bactria through India. 2. I'd ask, "Have you been all the way to India yourself, and how did you get past the people who blocked the road?" Even with scouts from a king, the emperor's men got stopped farther along.
+
+Section points and picture — Sticks — Chinese goods beat Zhang to Bactria. Words — a place, a messenger and trading paths. Offer — he got captured and never got a promise of help. Traders — buying the sticks in India suggested another route. Four ways — all the searches fell short. Visitors — journeys became regular and even the Yuezhi came east.
+
+Reader notes — I see Zhang picking out a familiar stick at the market. I’d tap Bactria. I mixed up Xiongnu and Yuezhi and wanted a map. I expected Q1 to say ‘avoid enemy land’ and C gave the clue instead.
+
+Independent feedback read — A asks me to check the Yuezhi’s promised help in “An offer to fight together”, though the wording suggests they agreed to something. B asks when the Wusun sent envoys in “Visitors from the west”. Neither gives Wu’s reason. Revised retry wording passed a new independent read of both wrong responses.
+
+Question lint — no outstanding wording flags.
+
+### Author quality check (Stage 14B)
+
+Codex • 2026-12-24. Checked in the combined Learn preview. Final media and child feedback are still outstanding.
+
+| Area | Result | Evidence |
+| --- | --- | --- |
+| Mental model and meaning | pass | Zhang came home without allies, but news that traders had bought the sticks in India gave the Han emperor a reason to look for a southern route. |
+| Section points and headings | pass | The walking sticks got there first → An offer to fight together → Where the traders bought them → Four ways south → Visitors from the west |
+| Cumulative learning | pass | How could tin get from a mine to a distant city if each trader traveled only part of the way? Separate what a traveler saw from what people told him and what he guessed about a new way west. |
+| Momentum and story | pass | What did a bamboo walking stick tell Zhang Qian about another way west? Wusun leaders sent envoys east, and later Han station records document support for travelers including visitors from the Yuezhi. |
+| Cognitive load | pass | Bactria, envoy, Silk Roads have word help. The reading uses five short sections. |
+| Prompt fit | pass | 1. C. Chinese goods sold in India made Zhang think he could go that way to avoid enemy land. 2. I’d ask, ‘Have you made it past the people who blocked the emperor’s travelers and gone all the way to India yourself?’ Even help from a king only got them partway there. Retest — 1. C. Traders bought the Chinese walking sticks and cloth in India, so Zhang thought there might be a way from China to Bactria through India. 2. I'd ask, "Have you been all the way to India yourself, and how did you get past the people who blocked the road?" Even with scouts from a king, the emperor's men got stopped farther along. |
+| Evidence reasoning and proportionality | pass | Zhang took reports of purchases in India as a reason to propose a southern route, though the goods’ full itinerary is unknown. See the ledger and challenge audit for the limits. |
+| First encounter | pass | Sticks — Chinese goods beat Zhang to Bactria. Words — a place, a messenger and trading paths. Offer — he got captured and never got a promise of help. Traders — buying the sticks in India suggested another route. Four ways — all the searches fell short. Visitors — journeys became regular and even the Yuezhi came east. |
+| Visual value | pass | In section 5, show a later Han frontier post register on narrow wooden strips from Edsen-gol. Beside it, describe a separate record of visitors at Xuanquan. Label both places and dates. |
+| Next action | pass | Opened via the dropdown. Both attempts unlock Finish. The saved result survives reload. |
+| Research integrity | pass | Explicit source links and locators above. Retain the scope and exceptions in the research ledger. |
+| Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
+| Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
+
+Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.

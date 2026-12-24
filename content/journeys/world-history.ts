@@ -66,5 +66,13 @@ export const worldHistoryJourney: Journey = {
         { id: 'entry.world-history.epic-law-and-public-argument', lessonId: 'lesson.greece.epic-law-and-public-argument', position: 4, required: true, framing: "Follow a rainbow from Homer’s battle scene to a traveling poet who challenged his stories about the gods." },
       ],
     },
+    {
+      id: 'chapter.world-history.continental-empires-and-belief-networks',
+      title: 'Continental Empires and Belief Networks',
+      position: 3,
+      entries: [
+        { id: 'entry.world-history.han-state-and-silk-roads', lessonId: 'lesson.china.han-state-and-silk-roads', position: 0, required: true, framing: "Travel west with a Han envoy who escaped after more than ten years in captivity and kept going." },
+      ],
+    },
   ],
 };

@@ -147,4 +147,12 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'At Dreros, people put a limit on a judge’s power in writing. Would you keep their rule?',
     reasoningSkill: 'Compare a story, a public rule and an argument that anyone could check against the sky.',
   },
+  'lesson.china.han-state-and-silk-roads': {
+    "retrieve": {
+      "lessonId": "lesson.bronze-age.exchange-networks",
+      "prompt": "How could tin get from a mine to a distant city if each trader traveled only part of the way?"
+    },
+    "extend": "Follow the Wusun envoys east. What could they learn by visiting Han lands that they might miss by listening to Zhang?",
+    "reasoningSkill": "Separate what a traveler saw from what people told him and what he guessed about a new way west."
+  },
 };
