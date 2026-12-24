@@ -203,3 +203,68 @@ Locator — Locate Athens in Attica and Sparta in the southern Peloponnese. Acro
 Evidence — In section 3, use a typeset reading of line 165 of crew list IG I³ 1032 beside a nearby entry for a citizen sailor. Pick out Amynandros, his work and his standing as a free foreign resident. Date the list separately from the voyage.
 
 Possible card — The second ship to Mytilene. Crop the hero around a rower eating at his oar. The crew could arrive second and still save the city.
+
+## Learner-prototype review
+
+Prototype lesson ID: lesson.greece.polis-citizenship-exclusion
+
+Integrated preview commit: ef7b267eff794ec199082e8057f798b98afdcf2a
+
+Preview route: https://chronos-learning-1nb03tihu-dev-vibes-projects.vercel.app/learn/lesson.greece.polis-citizenship-exclusion
+
+Validation tier: high-risk
+
+Deterministic prototype gate: pass
+
+### Targeted passes (Stage 14D)
+
+Independent editorial reader with learner export, feedback, intended section points and takeaway. First pass before revisions.
+
+| Area | Finding |
+| --- | --- |
+| names | “Amynandros” anchors the crew list. “A woman named Myrrhine” introduces another person for one sentence. Keep the priestess example without requiring another name. |
+| points | The surrender, second vote, later crew list and Spartan division are clear. “Writing in the 300s BCE” followed by “in 432 BCE” risks implying the later meal rule decided who was present in 432. Keep the two pieces of evidence distinct. |
+| words | “Mytilene’s men” could mean all the men under sentence. Say “the visitors from Mytilene”. “Keeping that right could depend on what a man brought to dinner” sounds like a single meal. Say he owed a regular share. |
+| questions | Q1 separates influence from voting, but “raise a hand” could mean asking to speak. Say “cast a vote”. Q2 invites applying a changed rule, though “Who did the work on the farms?” points straight to the group. Ask learners to compare the old and new rules. |
+
+Clarified the regular meal contribution, visitors and earlier Spartan vote. Changed the question to ask about casting a vote. Kept Myrrhine as a person who held a civic role. No name recall required.
+
+### Kid read (Stage 14C)
+
+Independent editorial read. The cold reader had the story only before retelling, followed by the questions and then the options. These are proxy readers. No child participated.
+
+Unaided retelling and first reaction — Athens voted to kill the men of a city that rebelled, changed its mind and sent a crew that ate while rowing to stop it just in time. Only grown men who were citizens got a vote, so even somebody who built the ships could be left out. I got mixed up at the crew list because I thought we’d find out who won the race, but it was from years later.
+
+First restatements in the reader’s words — 1. Who got to change the decision in Athens by voting? Yes. 2. Who couldn’t vote before but could if growing dinner counted, and why? Yes.
+
+Answers — 1. B. The visitors got another meeting, but only adult male Athenian citizens could vote. 2. The helots would gain a vote because they had to grow the citizens’ food but had no vote.
+
+Section points and picture — Ship — a commander reads a terrible order as another crew races to stop him. Words — city, voters’ meeting and farm workers. Vote — raised hands change the order just in time. Shipbuilder — a name carved in stone shows you could help the fleet without a vote. Price — a Spartan had to bring his share of dinner to stay a full citizen. Shouting — men pick sides by walking apart when shouts are too hard to judge.
+
+Reader notes — I’d tap helots. At first I expected names from the rescue ship on that stone. The earlier war vote took a moment to place. No answer guesses.
+
+Independent feedback read — A asks me to find what the visitors did before the vote in “Athens votes again”. C sends me to “A shipbuilder without a vote” to check whether fleet service gave a foreigner a vote. Neither names the voters.
+
+Question lint — no outstanding wording flags.
+
+### Author quality check (Stage 14B)
+
+Codex • 2026-12-24. Checked in the combined Learn preview. Final media and child feedback are still outstanding.
+
+| Area | Result | Evidence |
+| --- | --- | --- |
+| Mental model and meaning | pass | In Athens and Sparta, male citizens could vote on matters of war while many people who fed the cities or served on their ships had no vote. |
+| Section points and headings | pass | The first ship arrives → Athens votes again → A shipbuilder without a vote → The price of a vote → Sparta votes by shouting |
+| Cumulative learning | pass | In the town on Achilles' shield, people shouted for both sides. Who got to judge the case? Tell the difference between helping to change a decision and having the right to vote on it. |
+| Momentum and story | pass | Who got to vote on whether a whole city lived or died? Thucydides reports that after a shouted vote Spartan citizens divided publicly over the treaty and a large majority judged Athens in breach. |
+| Cognitive load | pass | polis, assembly, helots have word help. The reading uses five short sections. |
+| Prompt fit | pass | 1. B. The visitors got another meeting, but only adult male Athenian citizens could vote. 2. The helots would gain a vote because they had to grow the citizens’ food but had no vote. |
+| Evidence reasoning and proportionality | pass | A later crew list identifies Amynandros as a shipwright and free foreign resident, a status that carried no Athenian assembly vote. See the ledger and challenge audit for the limits. |
+| First encounter | pass | Ship — a commander reads a terrible order as another crew races to stop him. Words — city, voters’ meeting and farm workers. Vote — raised hands change the order just in time. Shipbuilder — a name carved in stone shows you could help the fleet without a vote. Price — a Spartan had to bring his share of dinner to stay a full citizen. Shouting — men pick sides by walking apart when shouts are too hard to judge. |
+| Visual value | pass | In section 3, use a typeset reading of line 165 of crew list IG I³ 1032 beside a nearby entry for a citizen sailor. Pick out Amynandros, his work and his standing as a free foreign resident. Date the list separately from the voyage. |
+| Next action | pass | Opened via the dropdown. Both attempts unlock Finish. The saved result survives reload. |
+| Research integrity | pass | Explicit source links and locators above. Retain the scope and exceptions in the research ledger. |
+| Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
+| Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
+
+Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.

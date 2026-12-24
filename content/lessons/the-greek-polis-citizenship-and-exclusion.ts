@@ -89,7 +89,7 @@ export const wh35Content: AuthoredContentModule = {
             {
               "id": "module.wh35.story4",
               "type": "prose",
-              "body": "Southwest of Athens, the Greek city-state of Sparta had two kings at once. It also had an assembly where men who held full citizenship could vote. Keeping that right could depend on keeping up his share of the food for shared meals.\n\nSpartan citizens ate together in groups. Each man owed his group a share of the food. Writing in the 300s BCE, the Greek thinker Aristotle described what happened if a man grew too poor to pay his share. He lost his place among the full citizens.\n\nMuch of the food came from farms where people called [[helots]] had to work for Spartan landowners. The helots helped feed the assembly's voters and had no vote themselves.",
+              "body": "Southwest of Athens, the Greek city-state of Sparta had two kings at once. It also had an assembly where men who held full citizenship could vote. A man could lose that right if he couldn’t pay for dinner.\n\nSpartan citizens ate together in groups. Each man owed his group a share of the food. Writing in the 300s BCE, the Greek thinker Aristotle described what happened if a man grew too poor to pay his share. He lost his place among the full citizens.\n\nMuch of the food came from farms where people called [[helots]] had to work for Spartan landowners. The helots helped feed the assembly's voters and had no vote themselves.",
               "claimIds": [
                 "claim.wh35.story4"
               ],
