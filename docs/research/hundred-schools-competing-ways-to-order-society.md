@@ -202,3 +202,68 @@ Locator — Locate the rival states in eastern China. Mark Ying in Chu near the 
 Evidence — In section 2, set two short paraphrases side by side. End Strategies of the Warring States 32.2 at the king’s reply to the theft comparison. Continue Mozi chapter 50 through the contest with the belt and the news of defenders at Song. Mark where the king calls off the attack in each telling.
 
 Possible card — Mozi’s belt. Crop the illustration around the two hands on opposite sides of the belt. In the story, the king still expects to win until Mozi shows him how hard it could be to get across that line.
+
+## Learner-prototype review
+
+Prototype lesson ID: lesson.china.confucian-daoist-legalist-debates
+
+Integrated preview commit: ef7b267eff794ec199082e8057f798b98afdcf2a
+
+Preview route: https://chronos-learning-1nb03tihu-dev-vibes-projects.vercel.app/learn/lesson.china.confucian-daoist-legalist-debates
+
+Validation tier: ordinary
+
+Deterministic prototype gate: pass
+
+### Targeted passes (Stage 14D)
+
+Independent editorial reader with learner export, feedback, intended section points and takeaway. First pass before revisions.
+
+| Area | Finding |
+| --- | --- |
+| names | “The Analects”, “the Laozi” and “the Han Feizi” arrive in rapid succession. Keep each beside its advice. “Daoist” and “Legalist” in the word boxes add unexplained labels that learners do not use. |
+| points | The two endings and competing ideas are clear. “Getting across could mean a better place in society” makes scaling a wall sound like a documented route to rank. Stick to reward for military success. Mark Emperor Wu as a later example outside the heading’s dates. |
+| words | “Mozi blocks every move” can sound like a physical fight. Show how the belt stands for a wall in a pretend siege. “When rules backfire” shifts abruptly from war to theft. Link them by asking how a ruler could prevent harm at home. |
+| questions | Q1 and retries work. “Use one idea from the story” in Q2 could refer to the belt tale, while the hint selects only punishment. Ask what happens just before the king gives up in each telling and what the difference suggests. Hint by locating the two endings. |
+
+Marked the model siege, cut the unsupported reward for a wall crossing and pointed the advice task to the specific section. Kept the two endings in the story. Students choose between rival approaches in a fresh case. Updated the book glosses with each work’s advice after the read.
+
+### Kid read (Stage 14C)
+
+Independent editorial read. The cold reader had the story only before retelling, followed by the questions and then the options. These are proxy readers. No child participated.
+
+Unaided retelling and first reaction — In one story Mozi used his belt as a pretend city wall and beat every plan to get over it, so a king gave up attacking for real. Telling the king stealing was wrong hadn’t worked, and people had different ideas about how rulers could get anyone to do the right thing. I started losing track of which book said what by the one about checking officials’ work.
+
+First restatements in the reader’s words — 1. Why would the king still think attacking was worth it? Yes. 2. Pick a book’s idea to advise the king about officials taking food, and say how it would work. Yes.
+
+Answers — 1. C. He has ladders to get over Song’s wall so he thinks he can win. 2. I’d have the king ask the families how much grain arrived and compare it with what he sent. That follows the Han Feizi idea of checking what officials actually did before deciding their punishment.
+
+Section points and picture — Thief — the king taking Song is like a rich man stealing a beat-up cart. Words — Mozi’s followers and two advice books. Belt — Mozi lays out a pretend wall and beats every attack, making the king doubt he can win. Families — count the farmers on both sides who might get hurt. Rules — set an example, give people space or check their work. Search — officials could lose their jobs for skipping the search for honest people.
+
+Reader notes — I’d tap Han Feizi to remember which book said to check. Its box gives another label, Legalist, without reminding me of the advice. The Qin soldier line felt disconnected. The hint about hiding theft points elsewhere, but I knew what to write.
+
+Independent feedback read — A asks me to identify the rich man’s counterpart in “A king and a thief”. Calling him a neighbor could point me to Song. B asks whose wall the pupils defended in “Mozi takes off his belt”. Neither gives the king’s reason. Revised retry wording passed a new independent read of both wrong responses.
+
+Question lint — no outstanding wording flags.
+
+### Author quality check (Stage 14B)
+
+Codex • 2026-12-24. Checked in the combined Learn preview. Final media and child feedback are still outstanding.
+
+| Area | Result | Evidence |
+| --- | --- | --- |
+| Mental model and meaning | pass | In ancient China, thinkers debated whether rulers could teach people to do right by setting an example, making fewer rules or rewarding good work. |
+| Section points and headings | pass | A king and a thief → Mozi takes off his belt → Whose families count? → When rules backfire → The search for honest people |
+| Cumulative learning | pass | Why did the Zhou think Heaven might take away their right to rule? Use competing ideas about governing to advise a king faced with dishonest officials. |
+| Momentum and story | pass | How could a ruler stop people from hurting others when they stood to gain from it? Qin rewarded military achievement with rank, and the later Han emperor Wu approved possible dismissal for officials who failed to seek candidates of integrity. |
+| Cognitive load | pass | Mohists, Laozi, Han Feizi have word help. The reading uses five short sections. |
+| Prompt fit | pass | 1. C. He has ladders to get over Song’s wall so he thinks he can win. 2. I’d have the king ask the families how much grain arrived and compare it with what he sent. That follows the Han Feizi idea of checking what officials actually did before deciding their punishment. |
+| Evidence reasoning and proportionality | pass | Amid expanding armies in late Zhou China, Mohists urged care across borders and some specialized in defending cities. See the ledger and challenge audit for the limits. |
+| First encounter | pass | Thief — the king taking Song is like a rich man stealing a beat-up cart. Words — Mozi’s followers and two advice books. Belt — Mozi lays out a pretend wall and beats every attack, making the king doubt he can win. Families — count the farmers on both sides who might get hurt. Rules — set an example, give people space or check their work. Search — officials could lose their jobs for skipping the search for honest people. |
+| Visual value | pass | In section 2, set two short paraphrases side by side. End Strategies of the Warring States 32.2 at the king’s reply to the theft comparison. Continue Mozi chapter 50 through the contest with the belt and the news of defenders at Song. Mark where the king calls off the attack in each telling. |
+| Next action | pass | Opened via the dropdown. Both attempts unlock Finish. The saved result survives reload. |
+| Research integrity | pass | Explicit source links and locators above. Retain the scope and exceptions in the research ledger. |
+| Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
+| Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
+
+Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.

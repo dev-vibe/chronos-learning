@@ -169,7 +169,7 @@ export const wh37Content: AuthoredContentModule = {
           "label": "Laozi",
           "kind": "word",
           "primarySectionId": "section.wh37.story4",
-          "definition": "Later readers grouped this book with other Daoist writings. It urges rulers to do less so people can manage more for themselves.",
+          "definition": "This book urges rulers to do less so people can manage more for themselves. Its warning about thieves asks whether more rules can make things worse.",
           "gloss": "a book about living and ruling",
           "featured": true,
           "claimIds": [
@@ -189,7 +189,7 @@ export const wh37Content: AuthoredContentModule = {
           "label": "Han Feizi",
           "kind": "word",
           "primarySectionId": "section.wh37.story4",
-          "definition": "Named for the thinker Han Fei, this book belongs to a group of writings often called Legalist. Han Fei lived before the Han dynasty.",
+          "definition": "This book advises rulers to compare the job they gave an official with the work the official actually did. It takes its name from Han Fei.",
           "gloss": "a book of advice for rulers",
           "featured": true,
           "claimIds": [
@@ -439,7 +439,7 @@ export const wh37Content: AuthoredContentModule = {
       "options": [
         {
           "label": "He thinks Song has more land than his own state.",
-          "feedback": "Look again at “A king and a thief”. Which neighbor does Mozi compare to the rich man?",
+          "feedback": "Look again at “A king and a thief”. Which ruler already has more land?",
           "id": "option.wh37.choice1"
         },
         {
