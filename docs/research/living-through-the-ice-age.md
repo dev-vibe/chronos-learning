@@ -125,3 +125,212 @@ Searched the approximately 1976–2026 record through web-indexed specialist jou
 **Product-owner response (date and reference)** — On 2026-12-24 Carlin replied “approved, all six” to the six direction packets, including [this version](https://github.com/dev-vibe/chronos-learning/blob/5715f6c47edefcf574b69aa7e03f41518413fd47/docs/research/living-through-the-ice-age.md).  
 
 **Follow-up research and disposition** — No changes requested. Proceed to the unpublished prototype.
+
+## Claim ledger
+
+This proposal is now the working design. Use the later tools to follow one plausible repair, then widen the time frame to the camp's seasons and earlier building activity. An inland shell sharpens the question of what counts as worth carrying. Original specimen illustrations and independent human judgments remain open.
+
+The IDs in the [lesson](../../content/lessons/living-through-the-ice-age.ts) add `source.` to the short IDs in the source ledger. The method comparison in ice.method stays in research only. Additional orientation source, accessed 2026-12-24 by Codex: University of Michigan Museum of Zoology, [Gazella subgutturosa](https://animaldiversity.org/accounts/Gazella_subgutturosa/), source.ice.animal. Its Physical Description and Economic Importance for Humans sections give build and running ability. Modern species comparison only, no transfer of a modern hunting practice or image rights.
+
+| Claim ID and wording | Kind | Certainty | Sources | Counterevidence/limits | Missing perspective | Learner treatment | Review |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| claim.ice.camp — Kharaneh IV in eastern Jordan preserves repeated hunter-gatherer occupations around 19,000 years ago. Excavators recovered millions of stone pieces. | observation | high | ice.place | Accumulated over many lives | Length of individual stays | Name the camp and use a rounded date. | Text checked |
+| claim.ice.marks — Two pieces of the same trapezoid form differ under magnification. One has impact damage, angled polish and two scratches. A second has polish on its cutting edge. | observation | high | ice.wear | No common find moment or association | Individual users | Compare two different working surfaces. | Text checked |
+| claim.ice.jobs — The marks on the first piece fit a hunting impact. Those on the second fit cutting meat and touching something hard. | interpretation | moderate | ice.wear | Wear can be obscured. No specific prey or launcher. | Lost handles and shafts | Use probable jobs. | Text checked |
+| claim.ice.stone — Toolmakers chipped chert at camp. Good stone lay nearby, including in streambeds. A small share came from farther away, including pink and purple stone. | observation | high | ice.place, ice.work | The earlier local survey in work misses rarer imports identified in place. | Routes and personal preferences | Set local supply against the surprise of imported stone. | Text checked |
+| claim.ice.repair — Used stone parts of hunting weapons at camp alongside stoneworking debris fit a return to replace worn or broken parts. | interpretation | moderate | ice.work, ice.wear | One piece could arrive in an animal. Both sources use the same wear study. | Individual decisions | Explain the repair proposal and an alternative. | Text checked |
+| claim.ice.shaft — A hunter could have replaced a damaged stone on a usable shaft, keeping the rest of the weapon. | reconstruction | moderate | ice.work | No complete weapon for either specimen | Exact mounting | Offer one possible repair without naming the weapon. | Text checked |
+| claim.ice.game — Over 90% of animal remains in Area A are attributed to locally hunted gazelles. Tooth wear points to grass in some animals and leafy growth in others. | interpretation | high | ice.teeth, ice.place | Wear records weeks. Diet also reflects feeding preferences. | Other foods in the diet | Show pits and scratches on the animals’ teeth. | Text checked |
+| claim.ice.seasons — The varied diets support hunting in more than one season, including times when grass had dried up. | interpretation | moderate | ice.teeth | Multiple visits can give the same result as a long stay. | Who returned when | Link changing food to the value of coming back. | Text checked |
+| claim.ice.hut — An earlier hut had three hard layers interpreted as successive floors. | interpretation | moderate | ice.floor | The floors predate the tool pair. We lack the household’s history. | Who made each floor | Make the time change explicit. | Text checked |
+| claim.ice.seas — Shells at this inland camp came from both the Mediterranean and the Red Sea. People made beads by cutting tubular shells into rings. | interpretation | high | ice.shell, ice.place | The ring segments do not identify a particular coast. | Individual travelers | Distinguish the paths of shells from those of their owners. | Text checked |
+| claim.ice.art — Pierced shells show traces of color and stringing. The camp also yielded a small stone incised with a ladder-like design. | observation | high | ice.place | Meaning and original arrangement unknown | Makers’ explanations | Ask what was worth carrying. | Text checked |
+| claim.ice.animal — The gazelles hunted here were lightly built and could run fast. | observation | high | ice.teeth, ice.animal | Modern traits supply orientation, never a reconstructed hunt. | Individual animal and hunter | Give the animal a silhouette. | Text checked |
+
+## Central claim support
+
+| Claim ID | Source ID | Locator | Review |
+| --- | --- | --- | --- |
+| claim.ice.camp | source.ice.place | Passage immediately before fig. 1 on location and 19,830–18,600 cal BP, excavation history and opening paragraphs on lithics after fig. 2. | Codex Ice Age author, 2026-12-24, close-reviewed |
+| claim.ice.marks | source.ice.wear | Section 7.7.3 after Table 47 and section 7.7.4 after Table 48, individual unbacked trapezes, PDF pp. 188–190. | Codex Ice Age author, 2026-12-24, close-reviewed |
+| claim.ice.jobs | source.ice.wear | Section 7.7.3 after Table 47 and section 7.7.4 after Table 48, fracture and polish readings. Compare experimental wear and Table 30. | Codex Ice Age author, 2026-12-24, close-reviewed |
+| claim.ice.stone | source.ice.place | Passage on local chert after fig. 2, three formations, secondary nodules, less than 4% from beyond 15 km, pink and purple outcrops. | Codex Ice Age author, 2026-12-24, close-reviewed |
+| claim.ice.stone | source.ice.work | Passage around fig. 11b on core trimming and the making of small blades. | Codex Ice Age author, 2026-12-24, close-reviewed |
+| claim.ice.repair | source.ice.work | Passage following fig. 11b, paragraph on discarded projectile inserts and retooling, PDF p. 11. | Codex Ice Age author, 2026-12-24, close-reviewed |
+| claim.ice.repair | source.ice.wear | Section 7.7.3, Table 47 and surrounding text on impact damage and possible orientation. | Codex Ice Age author, 2026-12-24, close-reviewed |
+| claim.ice.shaft | source.ice.work | Passage after fig. 11b describing types of inset and the proposed retooling of weapons. | Codex Ice Age author, 2026-12-24, close-reviewed |
+| claim.ice.game | source.ice.teeth | Passage on Area A, PDF p. 3, lines 36–37. Section on dental microwear, PDF p. 9, lines 30–39 and fig. 8 with The weeks before death, PDF p. 17, lines 14–21. | Codex Ice Age author, 2026-12-24, close-reviewed |
+| claim.ice.game | source.ice.place | Passage on the predominance of gazelle bones in the later faunal assemblage. | Codex Ice Age author, 2026-12-24, close-reviewed |
+| claim.ice.seasons | source.ice.teeth | Figure 8 and passage The weeks before death, PDF p. 17, lines 14–30. Compare conclusion, PDF p. 18. | Codex Ice Age author, 2026-12-24, close-reviewed |
+| claim.ice.hut | source.ice.floor | pp. 578–579, Structure 1 in Area B, compact deposits at the base. | Codex Ice Age author, 2026-12-24, close-reviewed |
+| claim.ice.seas | source.ice.shell | pp. 103–104, discussion leading into Table 4 on Nerita sanguinolenta, Mitrella scripta and Antalis segments. | Codex Ice Age author, 2026-12-24, close-reviewed |
+| claim.ice.seas | source.ice.place | Passage immediately preceding fig. 5 on sea origins, travel and possible exchange. | Codex Ice Age author, 2026-12-24, close-reviewed |
+| claim.ice.art | source.ice.place | Figure 5 and text under Other middle Epipalaeolithic material culture, shell staining, stringing and incised plaquette. | Codex Ice Age author, 2026-12-24, close-reviewed |
+| claim.ice.animal | source.ice.teeth | Passage on the local goitered gazelle in the introduction, PDF pp. 2–3. | Codex Ice Age author, 2026-12-24, close-reviewed |
+| claim.ice.animal | source.ice.animal | Section Physical Description on build, passage on hunting in Economic Importance for Humans on speed. | Codex Ice Age author, 2026-12-24, close-reviewed |
+
+The survey, excavation summary and wear study overlap. The same fractures cannot confirm the same interpretation twice. Local supplies and chipped waste independently make repair feasible. Animal diet and archaeological floors support different parts of the argument for using this place repeatedly. Species ranges and modification marks answer different questions about the shells. The claim about rich local supplies is compatible with rare nonlocal material documented in the later survey.
+
+## Content triage
+
+| Candidate idea | Selection | Why | Destination |
+| --- | --- | --- | --- |
+| Two similar stones with different marks | Essential | A child can compare jobs without identifying a stone type from its outline. | marks |
+| Replacing part of a tool | Essential | Explains why the hunter might carry back something broken. | repair |
+| Gazelle diets | Essential | Makes changing seasons matter to decisions about returning. | seasons |
+| Older hut | Supporting | Three floors make the work of keeping a place tangible. | hut |
+| Colored chert and distant shells | Essential | A second kind of value makes the final choice debatable. | shells, packing |
+| Engraving | Supporting | A specific piece of art by someone at camp. | shells |
+| Full itinerary, invention of the bow, claim that shells were money | Rejected | None follows from the material. | No learner claim |
+| Changing wetlands and the departure from camp | Deferred | Need a separate dated explanation. | Possible investigation |
+
+## Learning blueprint
+
+Indispensable vocabulary: Chert is stone that breaks into sharp pieces. The text explains the shape and names the gazelle on first use. Kharaneh IV is the archaeological name of the camp.  
+Historical-thinking move: Distinguish the break we can see from the repair we can picture, and use two kinds of wear to reason about different questions.  
+Retrieve: In `lesson.humans.migrations-and-interbreeding`, people moved and met other groups. In `lesson.humans.sahul-crossing`, reaching a new place took planning. The entry asks what a much shorter trip might involve.  
+Extend: Knowing a way back to useful supplies changes what a person needs to take away. Investment in a camp could coexist with travel.  
+Revisit: In the planned `lesson.humans.peopling-americas`, marks of human feet offer a different way to study a journey whose whole route is missing.  
+Reasoning progression: Compare marks on two objects, infer a possible repair, use animal wear to reason about timing, then weigh practical use against difficulty of replacement.  
+Transfer plan: The new packing situation supplies the direction of travel and space limit. Learners must choose between two things that have different advantages before and after reaching camp.  
+Completion versus mastery: One correct selection and a sincere written attempt record study on submission after publication. Explaining how a different destination changes the choice would show independent transfer. Parent review determines a pass.  
+Required sincere-attempt evidence: Both checks are required. The written check asks for a reason grounded in the story. A saved opening guess is ungraded.  
+Story spine: Follow a broken stone back to a recurring camp, then consider what else was worth carrying there.  
+Memorable moments: Two scratches and a broken edge, a floor beneath a floor beneath a floor, pink and purple stones, beads cut from a tube of shell.
+
+## Kid's question
+
+Kid's question: Why would you bring a broken hunting weapon back to camp?  
+Kid's answer: The sharp bit could break while the stick was still good. Hunters knew where to get more stone and could fix the weapon there. They could also get food near that camp in different seasons.  
+Big question: With room for just one more thing on the trip back, would you carry a spare stone tip or a seashell bead?  
+How we know, in one line: Archaeologists found stone parts damaged by hard hits in the same camp where people chipped fresh pieces from local rock.
+
+## Section/component storyboard
+
+| Order | Section ID | Learner-facing heading | Point | Authoring purpose | Claims/sources | Module | Media/action | Transition |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | section.ice.marks | Two stone tools | Two almost identical shapes can do different jobs. | Use traces on real tools to raise the question of repair. | camp, marks, jobs / place, wear | pair, wear, guess | Read the scratches and make a guess. | How did a broken bit of a weapon get back here? |
+| 2 | section.ice.repair | Repairing a hunting weapon | Hunters could keep a shaft and replace a small sharp part. | Explain the usefulness of returning to local stone. | stone, repair, shaft / place, work, wear | local, replace | Picture one repair and compare the broken parts with the chips. | Could people get food here too? |
+| 3 | section.ice.seasons | Hunting in different seasons | The hunters found gazelles here when the grass was green and after it dried up. | Use the animals’ last meals to explain the value of a familiar place. | game, seasons, animal / teeth, place, animal | diet, meals | Compare scratches and pits. | How much work went into camp? |
+| 4 | section.ice.hut | Layers under a hut | People put work into the same spot long before these hunters came back. | Distinguish the earlier hut from later tools and give a physical sense of repeated use. | camp, hut / place, floor | floors | Follow each floor down. | What else did people bring here? |
+| 5 | section.ice.shells | Seashells far from the sea | People brought ornaments as well as tools and raw stone to this inland place. | Complicate the idea that the easiest material to replace is all that matters. | seas, art, stone, repair, seasons / shell, place, work, wear, teeth | travel, stone | Follow a shell from each sea and picture cutting a bead. | Think about what merits a place in a pack. |
+| 6 | section.ice.packing | What to carry | A useful spare and a hard-to-replace ornament can each earn space. | Test replacement and invite a new choice. | stone, shaft, repair, seas, art / place, work, wear, shell | Two prompts | Select a repair, then defend one packing decision. | Explicit finish in the regular learning flow after publication. |
+
+The short names above use claim.ice, source.ice and module.ice respectively. The question section is the final required section. No onward link contributes to progress. The [journey](../../content/journeys/world-history.ts) makes this the fourth required entry in the first chapter in preview. After publication, continue within that journey using its next available entry.
+
+## Terms
+
+| Term ID | Label | Kind | Definition | Gloss | Featured | Primary section | Claims/sources | Marked in sections |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| term.ice.camp | Kharaneh IV | place | An Ice Age camp in eastern Jordan where people hunted for generations. IV means four. | Ice Age camp in eastern Jordan | Yes | section.ice.repair | camp / place | repair |
+| term.ice.chert | chert | word | A rock people could chip into sharp pieces. They used it to make parts for hunting weapons and blades for cutting meat. | Stone that breaks into sharp pieces | Yes | section.ice.repair | stone, jobs, repair / place, work, wear | repair |
+
+## Media decisions
+
+| Intention ID | Section ID | Teaching question | Form | Evidence/claim basis | Depiction label | Accessible equivalent | Stage 14A treatment | Commitment / deferral | Final review |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ice.hero | section.ice.marks | How small a part is worth working on? | Painterly close view of a toolmaker turning a tiny stone above the chips from the work | stone, marks, ice.place figs. 2–3 | Historical reconstruction | A toolmaker holds up a sharp piece of stone above a scatter of chips. | Annotation, first paragraph | Recommend. Use supported working scale, no identification of either studied specimen. | Open |
+| ice.locator | section.ice.marks | Where was this camp in relation to the two seas? | Historical atlas locator after the opening, Southwest Asia to eastern Jordan | camp, seas, ice.place figs. 1–2 | Locator with modern reference coastline | Camp inland, east of the Mediterranean and north of the Red Sea | Annotation and live geography | Recommend. Anchor on authoritative geographic data. No itinerary or invented ancient shoreline. | Open |
+| ice.replace | section.ice.repair | How much of a weapon could be kept? | Native schematic with the shaft in place, showing the damaged and replacement tips | shaft, repair, ice.work fig. 11b discussion | One possible repair | The hunter keeps the stick and changes the small sharp part. | Annotation and prose | Recommend. No precise attachment, invented fracture, propulsion method or scale claim. | Open |
+| ice.objects | section.ice.shells | What did people do with small pieces of shell and stone? | Actual evidence detail from ice.place fig. 5a–b | art, seas | Surviving objects | Pierced shell and separate stone scratched with a ladder-like design | Annotation and text | Optional if a licensed, legible detail is available. Keep objects distinct, no reconstructed necklace. | Rights open |
+
+Use the media and map runbooks after approval. The season comparison depends on repeated microscopic measurements. A single tooth photograph could wrongly imply one scratch sets the season. The floor story works in words without borrowing a later building. No animation, audio or video adds a necessary observation here. The final check needs no media. Earlier huts should stay out of the later repair scene.
+
+## Knowledge Card decision
+
+Decision: card  
+Rationale: A particular camp holds the surprises together, from the broken tips to the beads.  
+Stable card ID, category, class, and unlock lesson: `card.ice.kharaneh`, place, Foundation, `lesson.humans.ice-age-lifeways` on parent pass.  
+Understanding anchored: Kharaneh IV, eastern Jordan, about 19,000 years ago. Knowing a place well made it easier to travel.  
+Facts: Good stone lay in nearby streambeds. A hunter could replace a broken stone part. People hunted gazelles in more than one season. Shells from two seas reached the camp.  
+Reveal title: Kharaneh IV  
+Reveal body: You followed a broken piece of stone back to a place where people could make a fresh one.  
+Sources and visual brief: ice.place, ice.work, ice.teeth and ice.shell. Reuse the historical reconstruction hero, with the working hand and sharp piece visible at landscape card size.
+
+## Prompt rationale
+
+| Prompt ID | Draft question and authored wording | Sentence it checks or big question | What the lesson must show first | Misconception a wrong choice exposes | Link to kid read |
+| --- | --- | --- | --- | --- | --- |
+| prompt.ice.repair | [Which part did the hunters replace?](../../content/lessons/living-through-the-ice-age.ts) | A broken tip need not cost the entire weapon. | Worn pieces, chips, shaft and local supply. | Replace the intact part, or confuse two similar stones with one tool used twice. | [Reader report](#kid-read) |
+| prompt.ice.pack | [Spare tip or shell bead for the trip back?](../../content/lessons/living-through-the-ice-age.ts) | What deserves the last space in the pack? | A broken weapon on the way, plentiful stone at camp, beads that came from far away. | Either judgment can work. The reason should use the history. | [Reader report](#kid-read) |
+
+| Guess ID | Question | Sentence starter | Payoff module | Kid reader's restatement |
+| --- | --- | --- | --- | --- |
+| guess.ice.return | Why might a hunter carry a broken weapon all the way back to camp? | A hunter might bring it back because | module.ice.replace | [Reader report](#kid-read) |
+
+## Ages 11–15 transformations
+
+Initial drafting reference is about age 12–13. The independent review is a proxy. Observed age fit remains open.
+
+- Use the break, shiny patch and scratches before asking a learner to picture the lost weapon.
+- Explain seasonal wear by comparing actual foods. Keep the technical diet labels in the research ledger.
+- Give the hut its own earlier time cue. Use three successive surfaces to convey investment in the place.
+- Keep the traveler anonymous and the packing decision explicitly imagined. Do not assign an ancient purpose to the ladder-like design.
+
+## Learner-prototype review
+
+Prototype lesson ID: `lesson.humans.ice-age-lifeways`  
+Research-note identity/version: living-through-the-ice-age · direction approved, unpublished prototype · 2026-12-24  
+Preview route: [Lesson source](../../content/lessons/living-through-the-ice-age.ts) via `/audit?on&next=%2Flearn%2Flesson.humans.ice-age-lifeways`  
+Prototype commit: the commit introducing this block in [draft PR #124](https://github.com/dev-vibe/chronos-learning/pull/124). The PR links the immutable lesson and preview.  
+Validation tier: ordinary  
+Deterministic prototype gate: pass
+
+### Media intentions
+
+[Section annotations](../../content/prototype-reviews/living-through-the-ice-age.ts) · [Authored prompts and feedback](../../content/lessons/living-through-the-ice-age.ts)
+
+Toolmaker painting, regional locator and possible repair diagram. Use actual ornaments if cleared. Kharaneh IV place card. The development view includes section annotations. The hosted audit build shows the story and checks without those development labels. Media and card work awaits approval.
+
+### Targeted passes (Stage 14D)
+
+Independent combined editor, 2026-12-24. The reader saw only the feedback export, section points and intended retelling. Export instructions and separators were checked against the live shell and are not lesson copy.
+
+| Pass | Findings and changes |
+| --- | --- |
+| Names | Kharaneh IV and chert stayed. Explain IV in the word box. |
+| Points and details | Distinguish successive floors from storeys. The hut and beads show investment in a place to which people returned. The second reader followed both, though the mystery felt resolved before the shells. |
+| Plain words | Explained the shape through parallel edges and clarified what people laid down in the hut. |
+| Questions | Made it a long walk so a spare still has value. Retry cues point to the broken part and the two different wear patterns. |
+
+### Kid read (Stage 14C)
+
+Independent editorial reads by fresh agents. No child participated. The first reader saw the story alone, then the question export, then the choices, hints and definitions. No answer key. A separate reader got the feedback export. New readers tested edits.  
+Unaided retelling and first point of confusion: The reader linked the broken tip to local repairs and used tooth marks to tell seasons apart. They pictured a hunter replacing the point. The first transition to the hut felt abrupt.  
+Story points in order: Different marks, repair, seasons, renewed floors, traveling ornaments.  
+Feedback: Both wrong options sent the reader to a named section and detail. The successful choice explains the result.  
+lesson:check-questions: no flags on the final module.
+
+First round’s task restatements, verbatim
+
+- Opening guess — “Why bother taking a broken weapon home?” (yes)
+- Selection — “What did hunters fix, and how?” (yes)
+- Written — “Which would I carry, a spare tip or a bead, and what from the story explains my choice?” (yes)
+
+The next independent reader restated every task with a yes and answered on target. B. Reuse the shaft. The bead is harder to replace than local stone.
+
+The second reader recalled how the camp made a return worthwhile. Kept the short ornaments passage for the final packing decision, even though the repair mystery was already solved.
+
+### Author quality check (Stage 14B)
+
+Integration review, 2026-12-24. Tested the real Learn route in Chrome using local Vite bundles. Browser loopback was unavailable, so the test fulfilled same-origin requests from the built files. Development flags exercised annotations. A separate build used the audit redirect without those flags.
+
+| Area | Result | Evidence and disposition |
+| --- | --- | --- |
+| Mental model and section points | pass | The independent retellings and points above recover the main historical link. |
+| Cumulative learning | pass | The earlier idea is restated in the story. Future connections in the blueprint are plans, not extra progress steps. |
+| Momentum, meaning and story | pass | Small stones, replaceable tip, distant bead. The learner chooses what deserves scarce room. |
+| Headings and cognitive load | pass | All story headings matched the retold points. Names and wording changes are recorded above. |
+| Prompt fit | pass | Correct choice and a reasoned judgment were both possible from the reading. The hint supplies a starter. |
+| Evidence reasoning, research and proportion | pass | Repair is a proposal. A stone might also have returned inside prey. The earlier hut and seasonal teeth do not establish one family’s travel calendar. See the central claim table for locators. |
+| First encounter | pass | The camp and its workers are new. The reader pictured making a repair and the successive floors. |
+| Visual value, rights and access | pass for prototype | Story remains readable without assets. At 390 and 1366 CSS pixels, both themes fit the viewport with the planned annotations. Final image rights, detail, keyboard inspection and contrast must be checked on the real assets. |
+| Next action and technical integrity | pass | Draft only. Checked drawer, guess save and recall, hint, selection, written save, explicit finish and reopening at the top on a fresh local guest profile. An early 390px measurement returned 68px during startup. With annotations, fonts and two paint frames settled the retest returned zero. No production submission, card award or change to stored learner data. |
+
+### Product/editorial review
+
+Reviewer: Carlin Aylsworth  
+State: pending  
+Material decisions: story, questions, visual commitments and card. Approval authorizes final media and publication work.  
+Blocking findings: none outstanding for prototype review.  
+Explicit safe deferrals: final media and rights, actual learner observation, implementation and release checks, then the owner’s hosted check.
