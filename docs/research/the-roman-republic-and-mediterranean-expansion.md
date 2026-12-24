@@ -1,0 +1,91 @@
+# The Roman Republic and Mediterranean Expansion research and editorial note
+
+## Owner decision card (Stage 3B)
+
+**Roman voters passed a land law. Later that year, a group led by a senator killed the man who proposed it. Why was there still a fight if the vote was over?**
+
+Rome conquered much of the Mediterranean while citizens still voted on laws. Back home, arguments over who got the gains became fights over who could make the rules.
+
+| # | Provisional teaching beat | Possible visual |
+| --- | --- | --- |
+| 1 | Rome took land in Italy and enslaved people in wars overseas. On some farms, owners even decided how much bread workers in chains could eat. | A farm owner's ration list |
+| 2 | Tiberius Gracchus wanted poorer citizens to get plots of public land. When another elected official blocked him, Tiberius asked voters to throw that official out. They did. | A Roman coin showing a vote |
+| 3 | When Tiberius tried to win another term in 133 BCE, opponents killed him on the Capitol. The work of dividing the land went on. Generations later, Caesar took an army into Italy to fight Roman rivals. | Land markers, then a short timeline |
+
+We can show who held power without assuming enslaved workers replaced small farmers everywhere.
+
+[Research packet](#recent-challenge-audit-stages-3a-3b) · Direction open. Approve with a yes or flag a change by number.
+
+## Work boundary
+
+Lesson ID: `lesson.rome.republic-and-expansion`  
+Branch / draft PR: `lesson/lesson.rome.republic-and-expansion` from `0ff6b49`, [#135](https://github.com/dev-vibe/chronos-learning/pull/135)  
+Production order, dependency evidence and any owner constraint: [Queue](../content/lesson-production-queue.md) 340 Active. No production dependency. Carlin authorized parallel work. [Roster](../content/data/world-spine-canonical-roster.csv) prerequisite 35 remains in research. No implemented duplicate identified. No alias migration.  
+Research-note identity/version: World 39, initial research, draft and non-completable. No implementation or platform work.  
+Production record version: 2
+Journey/chapter/position: World History Spine / 03 / 39  
+Required or optional: Required  
+Accountable reviewer: Carlin  
+Validation tier: high-risk
+
+## Node proposal
+
+**Essential question and provisional understanding.** Who could decide what happened to the gains from Rome's wars? Follow one dispute over conquered land to see how voters, officeholders and senators could check one another and what happened when some used force. Test this against a later struggle over military command. Rome already ruled others while it was still a republic. Reserve settlement of the durable understanding for authoring.
+
+**Scope and placement.** Traditional 509 BCE opening to Caesar's death in 44 BCE, concentrated on the middle and late Republic. Mediterranean → Italy → Rome, with Carthage across the sea in North Africa. From Persian imperial rule (38) turn to expansion by a city with elected officials. Bring back citizenship and exclusion from the Greek polis (35). Next, return to earlier Athens for Socrates and Plato (40) and the question of justice. Imperial government belongs to 47. Defer full campaigns, constitutional catalogues and biographies.
+
+**First sustained Rome visit.** In beats 1 and 2 picture whose hands worked an estate and how a citizen voted. Look for a material trace of voting to compare with the accounts of political violence. Guard against assuming everyone voted, or that conquest benefited every citizen equally.
+
+## Research questions
+
+- Which Italian lands could be redistributed? How did that differ from taking captives overseas? Can we trace the people affected without inventing a journey?
+- What powers did each tribune have? What happened between the land vote and the killing on the Capitol? Can a coin show the practice without claiming it depicts this vote?
+- Could field surveys contradict a general collapse of small farms? Could rival claims about lawful authority explain the violence better than a shortage of land alone? Test against later histories, contemporary evidence and regional studies.
+- Where did a later commander actually turn troops against Romans? Keep slavery explicit, violence non-graphic, legal terms plain and any image reuse subject to rights review.
+
+## Source ledger
+
+Access date (ISO), reviewer and exceptions: 2026-12-24, Codex. Reviewed the specified passages and catalogue description. All entries research-only, no reproduction clearance or human approval. Short IDs cross-reference the audit.
+
+| Source ID | Citation/link | Type/expertise | Role | Claims supported and exact location | Limits/bias | Corroboration | Rights | Review |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| gracchi | Saskia T. Roselaar, Oxford Bibliographies, [The Gracchi Brothers](https://academic.oup.com/reference/62365/reference-article-abstract/554614944) (2015) | Roman land historian | Central supporting | Introduction ¶¶1–2 and closing source discussion. Public ownership, perceived recruiting problem, senatorial interests, removal and reelection. | Introduction only. Warns of shared lost accounts. | lives, summary | Research | Read |
+| span | Ann Kordas et al., OpenStax, World History I, [The Roman Republic](https://openstax.org/books/world-history-volume-1/pages/6-4-the-roman-republic) and [The Age of Augustus](https://openstax.org/books/world-history-volume-1/pages/6-5-the-age-of-augustus) | Teaching synthesis | Central supporting | §6.4 from Tarquin tradition through assembly powers, Roman Conquest of the Mediterranean through Corinth and Carthage (146 BCE), A Republic of Troubles through Tiberius. §6.5 First Triumvirate around fig. 6.35, Gallic command, civil war and assassination. | Broad survey compresses land change and political alignments. Use only broad sequence and institutions. | summary, lives, vote | Research | Read |
+| lives | Plutarch, [Tiberius Gracchus](https://classics.mit.edu/Plutarch/tiberius.html) and [Aemilius Paulus](https://classics.mit.edu/Plutarch/paulus.html), MIT Internet Classics Archive, Dryden translation | Ancient biography | Central supporting | Tib. 8–13, 15–21, from conquered lands and Gaius's Tuscan story through veto, removal, ratification, Capitol attack and replacement commissioner. Aem. 29, departure for Epirus after Macedonian victory, coordinated plunder and enslavement. | Centuries later, dramatic portraits. Omit reconstructed speech, exact numbers and alleged inner motives. | summary overlaps. bread independently attests labor, cannot trace captives. | Research | Read |
+| summary | Livy, Periochae, Livius.org, [58](https://www.livius.org/sources/content/livy?level=12.3), [109](https://www.livius.org/sources/content/livy?level=22.4), [116](https://www.livius.org/sources/content/livy?level=24.1) | Ancient historical epitome | Central supporting | 58.1–3, 7, contested public title, removal, commission, reelection and chair fragment. 109.1–4, rival demands to disarm and armed entry in 49. 116.2–4, permanent dictatorship and murder in 44. | Condensed, hostile to Tiberius, unclear source overlap with Plutarch. | lives, land, span | Research | Read |
+| bread | Cato, Agriculture, in Fordham [Slavery in the Roman Republic](https://sourcebooks.web.fordham.edu/ancient/slavery-romrep1.asp) | Second-century BCE estate owner's manual | Central supporting | §§56–59, opening grain and bread instructions distinguish workers in chains and seasons of vine work. | Prescription. Ignore Davis's editorial generalizations. | lives on forced farm work only | Research | Read |
+| vote | Beryl Rawson, ANU Classics Museum, [Denarius of P. Licinius Nerva](https://slll.cass.anu.edu.au/classics-museum/catalogue/objects/denarius-p-licinius-nerva-197521) | Primary object and specialist catalogue | Central supporting | 1975.21, reverse and commentary, Rome 113–112 BCE. Toga-clad voters, platform and ballot box. | Later image. Object exchanged at left disputed. No event identification. | procedure on voting | Image unresolved | Record read |
+| land | Roselaar, [Public Land in the Roman Republic](https://ndl.ethernet.edu.et/bitstream/123456789/54752/1/99.pdf#page=230), Oxford UP (2010) | Historical geography and tenure | Qualifying | §4.5 pp. 218–220, demand and private land. Ch. 5 fig. 5.1 discussion, notes 96–98, boundary stones and existing holders. | Regional reconstruction. Surveyed acreage cannot count beneficiaries. | press independently complicates estate model | Research | Read |
+| press | E. Vaccaro et al., [Excavating the Roman Peasant II, Excavations at Case Nuove, Cinigiano](https://bpb-us-w2.wpmucdn.com/web.sas.upenn.edu/dist/6/445/files/2018/04/pbsr_vaccaro_et_al-1i78xu4.pdf#page=44), PBSR 81 (2013) | Excavation team | Qualifying | pp. 170–172, small olive and grape processing installations and possible shared use. | One later Republican locality, tenure unknown. | land, compatible only | Research | Read |
+| procedure | Christopher Erdman, [Voting Procedure at Late Republican Legislative Assemblies](https://www.degruyterbrill.com/document/doi/10.1515/klio-2025-0018/html), Klio 108 (2026) | Political history | Qualifying | First example after n. 6 and passages 7–10 through n. 38. Two motions, timing and interrupted counts. | Reconstructed throughput, same literary evidence. | vote on platform only | Research | Read |
+
+## Recent-challenge audit (Stages 3A-3B)
+
+Baseline account that would otherwise be inherited: Rome's wars ruined citizen farms, slave estates took their place and the resulting land crisis brought down the Republic. Separate each inference.
+
+| Revision/upset and consequence | Origin/current form | Evidence/provenance | Method and inferential link | Independent corroboration | Strongest countercase | Discriminating test | Status | Lesson consequence |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Widespread displacement explains reform | Gaius via Plutarch, echoed in span | Tuscan journey, Tib. 8 | Generalizes a reported impression to Italy and infers lost holdings from labor | Cato confirms coercion only | Public and private plots differ. A roadside view misses small producers. | Matched pre/post-war farms, ownership and labor records across regions unavailable | Local displacement plausible, national chain unproven | Keep slavery and contested access. Drop national collapse. |
+| Public land offered a remedy even where competition centered on private farms | Roselaar 2010 | §4.5, commission stones, Case Nuove | Compare regions of demand with land available for distribution. Distinguish surveying from resettling. | Modest presses allow small producers | Presses could serve estates. Population growth and private sales inferred. | Excavation tests scale locally. No household series ties sales to land pressure. | Regional variation supported, precise mechanism unresolved | Essential distinction between public property and private farms |
+| Political authority mattered alongside wealth | Ancient narratives, Roselaar 2015 | Tib. 10–13, 18–21 and epitome 58 | Compare veto, removal, passage, later election and continued commission | Stones confirm activity, not motives | Holders had something to lose. Delay alone cannot exclude self-interest. | Repeal would favor simple law-blocking. Replacement commissioner reported, no decisive motive test. | Sequence supported, mixed motives plausible | Keep two occasions separate. No collective Senate order or inevitable path to Caesar. |
+
+| Proposal / evidence lead | Why peripheral or deferred | Reconsider if |
+| --- | --- | --- |
+| Erdman's possible simultaneous groups of voters | Interrupted results fit several voting arrangements. Coin shows one platform. | Reconstructing crowd size or voting order |
+| Broken chair as weapon, summary 58.7 and lives | Memorable agreement, potentially shared tradition. Omit attacker and blow-by-blow. | Owner wants a closer ancient account comparison |
+
+### Coverage statement
+
+1976–2026 discovery window plus ancient testimony and older translations. Web searches for Gracchan farm decline, public land, peasant surveys, Octavius removal, voting procedure, Roman slavery, Epirus and Caesar led to Oxford, Penn fieldwork, Klio, ANU, MIT, Livius and Fordham. Strongest challenge is the mismatch between the proposed public remedy and possible private land loss. Modern collective presses suggest a possible use, without establishing ancient ownership. Direct LacusCurtius text access failed. Alternate editions recovered core passages. No testimony here from the enslaved workers themselves, independent confirmation of the Epirus total or individual farm histories.
+
+### Research-direction packet and product-owner response
+
+**Provisional synthesis.** Rome relied on Italian allies and won wars against Carthage and in the Greek world. In Epirus soldiers took people's freedom. In Italy some owners controlled even workers' food. Keep those lives distinct. Those deciding the land question were citizens. The plebeian assembly could make laws and elect tribunes who could block action. Removing a tribune challenged the very protection his office offered. Some senators stood to lose land and could also fear what a popular officeholder could do. The surviving accounts cannot sort each person's reasons.
+
+**Historical significance.** Rome governed conquered territories before emperors ruled Rome. A later clash over who could command troops shows how a general could use military power acquired abroad in a civil war at home. Caesar's murder left the struggle unresolved. Even if future surveys change the farm picture, the question about power survives.
+
+**Direction requested.** Keep the land vote and its aftermath central, Caesar brief. Reserve Hannibal's campaign and rival farm models for deeper journeys. [Ledger](#source-ledger) · [Audit](#recent-challenge-audit-stages-3a-3b).
+
+Packet shared (date/link): Pending handoff via [draft PR #135](https://github.com/dev-vibe/chronos-learning/pull/135).  
+Product-owner response (date and reference): Pending Carlin's direction.  
+Follow-up research and disposition: No separate queue condition. Stop before Stage 4.
