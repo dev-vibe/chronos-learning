@@ -74,5 +74,20 @@ export const worldHistoryJourney: Journey = {
         { id: 'entry.world-history.socrates-plato-and-good-life', lessonId: 'lesson.greece.socrates-plato-and-good-life', position: 11, required: true, framing: "Step back in time from Rome to a prison in Athens, where two friends are still arguing long after the vote." },
       ],
     },
+    {
+      id: 'chapter.world-history.continental-empires-and-belief-networks',
+      title: 'Continental Empires and Belief Networks',
+      position: 3,
+      entries: [
+        { id: 'entry.world-history.connected-world', lessonId: 'lesson.hellenistic.connected-world', position: 0, required: true, framing: "Watch a burning ship race toward Alexander’s army, then follow a young Egyptian priest to a pharaoh’s crowning." },
+        { id: 'entry.world-history.aristotle-and-hellenistic-schools', lessonId: 'lesson.greece.aristotle-and-hellenistic-schools', position: 1, required: true, framing: "Join an argument in Athens about what makes a good life, starting with a letter from a teacher in terrible pain." },
+        { id: 'entry.world-history.maurya-and-ashoka', lessonId: 'lesson.india.maurya-and-ashoka', position: 2, required: true, framing: "Follow a king's words from the story of a war he regretted to a warning for a tired judge." },
+        { id: 'entry.world-history.qin-unification', lessonId: 'lesson.china.qin-unification', position: 3, required: true, framing: "Step between the ranks of clay soldiers, then read what a real soldier asked his mother to send him." },
+        { id: 'entry.world-history.han-state-and-silk-roads', lessonId: 'lesson.china.han-state-and-silk-roads', position: 4, required: true, framing: "Travel west with a Han envoy who escaped after more than ten years in captivity and kept going." },
+        { id: 'entry.world-history.han-confucian-imperial-synthesis', lessonId: 'lesson.china.han-confucian-imperial-synthesis', position: 5, required: true, framing: "Squeeze past the carts outside a school to see why readers crowded around slabs of stone." },
+        { id: 'entry.world-history.mediterranean-empire', lessonId: 'lesson.rome.mediterranean-empire', position: 6, required: true, framing: "Meet a horseman from Spain serving in Britain, then cross the Mediterranean to see what Roman citizenship was worth to a boy in Egypt." },
+        { id: 'entry.world-history.teotihuacan-metropolis', lessonId: 'lesson.mesoamerica.teotihuacan-metropolis', position: 7, required: true, framing: "While emperors ruled Rome, people across the Atlantic were building Teotihuacan. Walk its great avenue from the pyramids to a blade maker’s home." },
+      ],
+    },
   ],
 };

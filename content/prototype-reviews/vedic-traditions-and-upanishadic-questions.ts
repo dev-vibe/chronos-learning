@@ -39,7 +39,7 @@ export const wh34Review: LessonPrototypeReview = {
       "sectionId": "section.wh34.story5",
       "kind": "other",
       "status": "not-needed",
-      "purpose": "In the royal dialogue Yajnavalkya connects desire, resolve and action, identifies the self with brahman and describes freedom from return before Janaka offers a thousand."
+      "purpose": "In the royal dialogue Yajnavalkya connects desire, resolve and action, and describes freedom from return before Janaka offers a thousand."
     },
     {
       "sectionId": "section.wh34.think",

@@ -211,4 +211,68 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     "extend": "Socrates would keep asking questions even if a court told him to stop. How could he say that and still refuse to escape?",
     "reasoningSkill": "Weigh Crito’s worry as a father’s friend against the answer Socrates imagines the Laws giving him."
   },
+  'lesson.hellenistic.connected-world': {
+    "retrieve": {
+      "lessonId": "lesson.egypt.nile-state",
+      "prompt": "What does Narmer wear on his head on the two sides of his carved stone?"
+    },
+    "extend": "Put Narmer’s crowns beside the gold wreath in Alexandria. How would you explain the difference to someone who thought both men were kings?",
+    "reasoningSkill": "Compare what two people could decide for each other to work out who held power."
+  },
+  'lesson.greece.aristotle-and-hellenistic-schools': {
+    "retrieve": {
+      "lessonId": "lesson.greece.epic-law-and-public-argument",
+      "prompt": "In the Iliad, what did a rainbow sent by Zeus mean for people watching the sky?"
+    },
+    "extend": "Return to Priam on his knees and try giving a Stoic’s answer to Aristotle about the king’s courage.",
+    "reasoningSkill": "Compare two teachers’ ideas by asking what each would say about the same loss."
+  },
+  'lesson.india.maurya-and-ashoka': {
+    "retrieve": {
+      "lessonId": "lesson.assyria.empire-and-deportation",
+      "prompt": "What happened to families the Assyrian army forced to leave a captured city?"
+    },
+    "extend": "Go back to the judges at Dhauli. Think of one question a visiting inspector could ask a prisoner's family about the judge's work.",
+    "reasoningSkill": "Compare the king's account of the war with the orders he gave his judges in the land he conquered."
+  },
+  'lesson.china.qin-unification': {
+    "retrieve": {
+      "lessonId": "lesson.china.zhou-mandate-and-order",
+      "prompt": "What warning from a Zhou king did Yu have cast inside his bronze pot?"
+    },
+    "extend": "Look for the county offices when the Han take over. Which jobs would a new ruler still need someone to do?",
+    "reasoningSkill": "Explain how the same order could help a ruler finish a project and make life harder for a family."
+  },
+  'lesson.china.han-state-and-silk-roads': {
+    "retrieve": {
+      "lessonId": "lesson.bronze-age.exchange-networks",
+      "prompt": "How could tin get from a mine to a distant city if each trader traveled only part of the way?"
+    },
+    "extend": "Follow the Wusun envoys east. What could they learn by visiting Han lands that they might miss by listening to Zhang?",
+    "reasoningSkill": "Separate what a traveler saw from what people told him and what he guessed about a new way west."
+  },
+  'lesson.china.han-confucian-imperial-synthesis': {
+    "retrieve": {
+      "lessonId": "lesson.china.zhou-mandate-and-order",
+      "prompt": "What did the old poem warn the Zhou that Heaven could take away?"
+    },
+    "extend": "Compare the poet's warning to the Zhou with the warning Cai Yong gave Emperor Ling after the thunder.",
+    "reasoningSkill": "Explain why two people who agree on the words of a passage might give a ruler different advice."
+  },
+  'lesson.rome.mediterranean-empire': {
+    "retrieve": {
+      "lessonId": "lesson.egypt.nile-state",
+      "prompt": "What jobs did people do when a boat carrying grain reached a landing on the Nile?"
+    },
+    "extend": "You unload ships carrying timber in Alexandria. What would you tell the officer if you wanted permission to stay?",
+    "reasoningSkill": "Use the rights listed in a soldier's grant to work out how citizenship could change what a family owed in taxes."
+  },
+  'lesson.mesoamerica.teotihuacan-metropolis': {
+    "retrieve": {
+      "lessonId": "lesson.mesoamerica.olmec-world",
+      "prompt": "Where did the jade buried at La Venta probably come from?"
+    },
+    "extend": "Trace the shells from two coasts to one home and compare their journey with the trip the jade made to La Venta.",
+    "reasoningSkill": "Use what people left in a floor and what they buried below a drain to tell where they worked and how far goods traveled."
+  },
 };
