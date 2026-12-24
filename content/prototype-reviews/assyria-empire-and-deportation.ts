@@ -54,5 +54,5 @@ export const assyriaReview: LessonPrototypeReview = {
       purpose: "Both questions work from the written story."
     }
   ],
-  productReview: { state: 'pending' }
+  productReview: { state: "approved", reviewedBy: "Carlin Aylsworth", reviewedOn: "2026-12-24" }
 };
