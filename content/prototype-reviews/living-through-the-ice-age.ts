@@ -8,19 +8,22 @@ export const iceReview: LessonPrototypeReview = {
     {
       sectionId: "section.ice.marks",
       kind: "reconstruction",
-      status: "planned",
+      status: "ready",
+      mediaId: "media.ice.hero",
       purpose: "At the Ice Age camp, a toolmaker turns a tiny sharp piece of stone between their fingers. A close reconstruction of the work, with no claim to show the two studied pieces."
     },
     {
       sectionId: "section.ice.marks",
       kind: "map",
-      status: "planned",
+      status: "ready",
+      mediaId: "media.ice.locator",
       purpose: "Locate eastern Jordan in Southwest Asia. Kharaneh IV stands well inland, east of the Mediterranean and north of the Red Sea. Show no travel route."
     },
     {
       sectionId: "section.ice.repair",
       kind: "diagram",
-      status: "planned",
+      status: "ready",
+      mediaId: "media.ice.replace",
       purpose: "How much of the weapon could a hunter keep? A possible repair shows a broken stone tip coming off and a fresh piece going on the same shaft."
     },
     {
@@ -38,8 +41,8 @@ export const iceReview: LessonPrototypeReview = {
     {
       sectionId: "section.ice.shells",
       kind: "evidence",
-      status: "planned",
-      purpose: "Look at the holes in the shells and the ladder-like marks on the stone from Kharaneh IV. Keep both separate and leave their arrangement and meaning open."
+      status: "not-needed",
+      purpose: "The text distinguishes the pierced shells and engraved stone. Redistribution rights for the optional photograph remain unconfirmed."
     },
     {
       sectionId: "section.ice.packing",

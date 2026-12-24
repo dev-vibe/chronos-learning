@@ -1,9 +1,38 @@
-import type { Claim, Lesson, Source, UnderstandingPrompt } from '../../src/domains/contracts';
+import type { Claim, KnowledgeCard, Lesson, MediaAsset, Source, UnderstandingPrompt } from '../../src/domains/contracts';
 import type { AuthoredContentModule } from '../assemble';
+
+import { mediaLocator } from '../shared/media-locator';
 
 const lessonId = 'lesson.humans.ice-age-lifeways';
 
 const sources: Source[] = [
+  {
+    "id": "source.ice.location",
+    "title": "Kharaneh IV archaeological site",
+    "publisher": "Mapcarta · OpenStreetMap",
+    "url": "https://mapcarta.com/N8855294244",
+    "accessedOn": "2026-12-24",
+    "licenseOrUse": "Approximate regional point only, independently cross-checked with Macdonald and Maher figures 1 and 2. No map tiles reused.",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "id": "source.ice.excavation",
+    "title": "Le gisement de Kharaneh IV. Note sommaire sur la phase D",
+    "publisher": "Paléorient · Persée",
+    "url": "https://www.persee.fr/doc/paleo_0153-9345_1988_num_14_2_4473",
+    "accessedOn": "2026-12-24",
+    "licenseOrUse": "Excavation coordinates in opening paragraph. Regional cross-check only.",
+    "reviewStatus": "reviewed"
+  },
+  {
+    "id": "source.ice.earth",
+    "title": "Natural Earth · 1:110m Land",
+    "publisher": "Natural Earth",
+    "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+    "accessedOn": "2026-12-24",
+    "licenseOrUse": "Public domain. Coastline and land polygons in the main and inset maps. https://www.naturalearthdata.com/about/terms-of-use/",
+    "reviewStatus": "reviewed"
+  },
   {
     id: "source.ice.place",
     title: "Leaving home: Technological and landscape knowledge as resilience at pre-Holocene Kharaneh IV, Azraq Basin, Jordan",
@@ -70,6 +99,20 @@ const sources: Source[] = [
 ];
 
 const claims: Claim[] = [
+  {
+    "id": "claim.ice.orientation",
+    "statement": "Kharaneh IV in Southwest Asia lies east of the Mediterranean Sea and north of the Red Sea.",
+    "kind": "observation",
+    "certainty": "high",
+    "sourceIds": [
+      "source.ice.place",
+      "source.ice.shell",
+      "source.ice.earth",
+      "source.ice.location",
+      "source.ice.excavation"
+    ],
+    "reviewStatus": "reviewed"
+  },
   {
     id: "claim.ice.camp",
     statement: "Kharaneh IV in eastern Jordan preserves repeated hunter-gatherer occupations around 19,000 years ago. Excavators recovered millions of stone pieces.",
@@ -208,6 +251,89 @@ const prompts: UnderstandingPrompt[] = [
   }
 ];
 
+const media: MediaAsset[] = [
+  {
+    "id": "media.ice.hero",
+    locator: mediaLocator('media.ice.hero'),
+    "alt": "A toolmaker holds a tiny piece of sharp stone between two fingertips.",
+    "depictionMode": "evidence-based-reconstruction",
+    "depictionLabel": "A toolmaker at camp",
+    "rightsLabel": "Chronos · AI-assisted reconstruction",
+    "sourceIds": [
+      "source.ice.place",
+      "source.ice.wear",
+      "source.ice.work"
+    ],
+    "visualBriefRef": "docs/research/living-through-the-ice-age.md#image-lifecycle",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "media.ice.locator",
+    locator: mediaLocator('media.ice.locator'),
+    "alt": "The camp lies in eastern Jordan, east of the Mediterranean and north of the Red Sea. The inset places Southwest Asia beside Africa.",
+    "depictionMode": "map",
+    "depictionLabel": "Southwest Asia today",
+    "rightsLabel": "Chronos · Natural Earth public domain · site position checked against excavation reports and OpenStreetMap",
+    "sourceIds": [
+      "source.ice.place",
+      "source.ice.shell",
+      "source.ice.earth",
+      "source.ice.location",
+      "source.ice.excavation"
+    ],
+    "visualBriefRef": "docs/research/living-through-the-ice-age.md#image-lifecycle",
+    "reviewStatus": "approved"
+  },
+  {
+    "id": "media.ice.replace",
+    locator: mediaLocator('media.ice.replace'),
+    "alt": "Two pictures show the same long stick. A short, blunt piece of stone lies beside the first. A sharp new piece is ready for the second.",
+    "depictionMode": "diagram",
+    "depictionLabel": "One possible repair",
+    "rightsLabel": "Chronos · Schematic based on work by Maher and Macdonald",
+    "sourceIds": [
+      "source.ice.work",
+      "source.ice.wear"
+    ],
+    "visualBriefRef": "docs/research/living-through-the-ice-age.md#image-lifecycle",
+    "reviewStatus": "approved"
+  }
+];
+
+const card: KnowledgeCard = {
+  "id": "card.ice.kharaneh",
+  "title": "Kharaneh IV",
+  "category": "place",
+  "cardClass": "foundation",
+  "date": {
+    "startYear": -17880,
+    "endYear": -16650,
+    "display": "About 19,000 years ago",
+    "approximate": true
+  },
+  "place": "Eastern Jordan",
+  "mediaId": "media.ice.hero",
+  "depictionLabel": "Historical reconstruction",
+  "significance": "Knowing where to find fresh stone made it easier to travel.",
+  "revealTitle": "Kharaneh IV",
+  "revealBody": "You followed a broken piece of stone back to a place where people could make a fresh one.",
+  "facts": [
+    "Good stone lay in nearby streambeds.",
+    "Hunters could keep a wooden stick and replace its broken tip.",
+    "People hunted gazelles here in more than one season.",
+    "Shells reached the camp from two seas."
+  ],
+  "recallPrompt": "Why might a hunter carry a broken weapon all the way back to camp?",
+  "sourceIds": [
+    "source.ice.place",
+    "source.ice.work",
+    "source.ice.teeth",
+    "source.ice.shell",
+    "source.ice.wear"
+  ],
+  lessonIds: [lessonId], unlockLessonId: lessonId,
+};
+
 const sections: Lesson['sections'] = [
   {
     id: "section.ice.marks",
@@ -220,6 +346,34 @@ const sections: Lesson['sections'] = [
         body: "At an Ice Age camp in what’s now eastern Jordan, archaeologists have dug up millions of pieces of stone. Pick out just two.\n\nBoth are tiny. Both look like tiny trapezoids. A short edge runs parallel to a longer one across from it. Yet about 19,000 years ago, people used them for two very different jobs.",
         claimIds: ["claim.ice.camp", "claim.ice.marks", "claim.ice.jobs"],
         sourceIds: ["source.ice.place", "source.ice.wear"]
+      },
+      {
+        "id": "module.ice.locator",
+        "type": "historical-map",
+        "eyebrow": "Southwest Asia",
+        "title": "The camp between two seas",
+        "body": "Find the camp in eastern Jordan. The Mediterranean Sea lies to its west and the Red Sea to its south.",
+        "periodLabel": "About 19,000 years ago",
+        "focusPlace": "Kharaneh IV",
+        "modernContext": "Jordan is in Southwest Asia, close to Africa. The small map shows where the two regions meet.",
+        "compactLabel": "Modern coastline · The dot marks the camp",
+        "coordinateNote": "The dot gives the approximate position of Kharaneh IV. The rectangle shows the part of the world enlarged here.",
+        "uncertaintyNote": "The shorelines have moved since the Ice Age. We don’t know the paths people took to camp.",
+        "mediaId": "media.ice.locator",
+        "accessibleSummary": "The camp lies in eastern Jordan, east of the Mediterranean and north of the Red Sea. The inset places Southwest Asia beside Africa.",
+        "depictionStatus": "illustrative-reconstruction",
+        "claimIds": [
+          "claim.ice.orientation",
+          "claim.ice.camp",
+          "claim.ice.seas"
+        ],
+        "sourceIds": [
+          "source.ice.place",
+          "source.ice.shell",
+          "source.ice.earth",
+          "source.ice.location",
+          "source.ice.excavation"
+        ]
       },
       {
         id: "module.ice.wear",
@@ -257,6 +411,25 @@ const sections: Lesson['sections'] = [
         body: "Picture a long stick with a sharp bit of stone fixed to the end. The tip snaps on impact. You’ve still got a perfectly good stick. Back at camp you could take off the broken bit, fit a fresh one and go hunting again.\n\nThat’s how the team that dug here thinks hunters repaired their weapons. A broken stone could also have come back stuck in the animal itself.",
         claimIds: ["claim.ice.shaft", "claim.ice.repair"],
         sourceIds: ["source.ice.work", "source.ice.wear"]
+      },
+      {
+        "id": "module.ice.view-replace",
+        "type": "evidence",
+        "mediaId": "media.ice.replace",
+        "title": "One part changes",
+        "artifactLabel": "One possible repair",
+        "body": "Follow the lines in the wood from one picture to the next. The hunter gets to keep the whole stick.",
+        "scaleNote": "We don’t know just how the tip was fastened. The parts are shown apart so you can see what changes.",
+        "layout": "stacked",
+        "claimIds": [
+          "claim.ice.repair",
+          "claim.ice.shaft",
+          "claim.ice.marks"
+        ],
+        "sourceIds": [
+          "source.ice.work",
+          "source.ice.wear"
+        ]
       }
     ]
   },
@@ -372,9 +545,12 @@ const lesson: Lesson = {
   significance: 'A tiny stone seems to have broken during a hunt. Why did it turn up back at camp?',
   learningOutcome: 'You worked out why hunters might bring a broken weapon back to a camp they knew.',
   orientationPlacement: 'after-opening',
+  orientationMapModuleId: 'module.ice.locator',
+  heroMediaId: 'media.ice.hero', heroLabel: 'Reconstruction',
+  heroCaption: 'Archaeologists found the tiny stone pieces. The artist imagined the toolmaker at work.',
   sections, terms, sectionIdsRequired: sections.map(section => section.id),
   claimIds: claims.map(claim => claim.id), sourceIds: sources.map(source => source.id),
-  mediaIds: [], promptIds: prompts.map(prompt => prompt.id),
+  mediaIds: media.map(item => item.id), promptIds: prompts.map(prompt => prompt.id),
 };
 
-export const iceContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts };
+export const iceContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media, cards: [card] };

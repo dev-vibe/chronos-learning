@@ -3092,6 +3092,200 @@
       }
     },
     {
+      "id": "media.ice.hero",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/ice/hero.optimized.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        "variants": [
+          {
+            "objectKey": "ice/media.ice.hero/dd8af79ee310ea8a/optimized/ql-v1/480w-webp-lossless-31421fdc2b572384.webp",
+            "mimeType": "image/webp",
+            "bytes": 171408,
+            "sha256": "31421fdc2b5723843cf56bdff017c745b4345543c62454f7ce61f73657baee5c",
+            "width": 480,
+            "height": 270,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "ice/media.ice.hero/dd8af79ee310ea8a/optimized/ql-v1/960w-webp-lossless-ad2ef3228fccb4ab.webp",
+            "mimeType": "image/webp",
+            "bytes": 691046,
+            "sha256": "ad2ef3228fccb4ab5ee1d06716cc60d697e487c1c0e1b1e08687452c4ed287c2",
+            "width": 960,
+            "height": 540,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "ice/media.ice.hero/dd8af79ee310ea8a/optimized/ql-v1/1600w-source-jpeg-dd8af79ee310ea8a.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 719994,
+            "sha256": "dd8af79ee310ea8a809b97e10dc8711ba43fea09f5e3f3426b905ef2dfc5e8f3",
+            "width": 1600,
+            "height": 900,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "media.ice.locator",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/ice/locator.optimized.webp",
+          "width": 1600,
+          "height": 1200
+        },
+        "variants": [
+          {
+            "objectKey": "ice/media.ice.locator/315527af3b5ae678/optimized/ql-v1/480w-webp-lossless-3d82a3ee69e0b6ba.webp",
+            "mimeType": "image/webp",
+            "bytes": 115288,
+            "sha256": "3d82a3ee69e0b6baded182a9b4b828b6aeb6ecdfd96ed86091e0d5aaaf754cb5",
+            "width": 480,
+            "height": 360,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "ice/media.ice.locator/315527af3b5ae678/optimized/ql-v1/960w-webp-lossless-592c2f59805ae5ea.webp",
+            "mimeType": "image/webp",
+            "bytes": 343590,
+            "sha256": "592c2f59805ae5ea086362fc721b0532930237cfe5b3b1cb6a44dff2c98dcafd",
+            "width": 960,
+            "height": 720,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "ice/media.ice.locator/315527af3b5ae678/optimized/ql-v1/1600w-webp-lossless-5d7ad03c5fbaabe0.webp",
+            "mimeType": "image/webp",
+            "bytes": 594498,
+            "sha256": "5d7ad03c5fbaabe0e0df22ee951a4f4ca0c3557bf2edbdd0df006dc1688e91dc",
+            "width": 1600,
+            "height": 1200,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "media.ice.replace",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/ice/replace.optimized.webp",
+          "width": 1600,
+          "height": 788
+        },
+        "variants": [
+          {
+            "objectKey": "ice/media.ice.replace/a2908ee677629cbe/optimized/ql-v1/480w-webp-lossless-e4ed3e2d7337c6bf.webp",
+            "mimeType": "image/webp",
+            "bytes": 22826,
+            "sha256": "e4ed3e2d7337c6bf226e5aaa81be16ff333f783758840efd009f3643410cc9bc",
+            "width": 480,
+            "height": 236,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "ice/media.ice.replace/a2908ee677629cbe/optimized/ql-v1/1600w-webp-lossless-5a4f2cd074204fda.webp",
+            "mimeType": "image/webp",
+            "bytes": 48012,
+            "sha256": "5a4f2cd074204fda2be15d5dae49157714596f1019915f89e977c7084b050973",
+            "width": 1600,
+            "height": 788,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "media.indus.cities-locator-map",
       "locator": {
         "provider": "object-storage",

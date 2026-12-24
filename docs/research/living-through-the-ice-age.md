@@ -335,3 +335,116 @@ Approval: 2026-12-24, Carlin’s “approved, please continue” in the six-less
 Material decisions: story, questions, visual commitments and card. Approval authorizes final media and publication work.  
 Blocking findings: none outstanding for prototype review.  
 Explicit safe deferrals: final media and rights, actual learner observation, implementation and release checks, then the owner’s hosted check.
+
+
+## Final visual decisions
+
+No redistribution rights were established for both optional finds in Macdonald and Maher figure 5. The text distinguishes the shells from the engraved slab. The Kharaneh IV Foundation card reuses the toolmaker scene. The final record below supersedes the planning statuses above.
+
+## Image lifecycle
+
+### `media.ice.locator` — Kharaneh IV between two seas
+
+#### 1. Reasoning and source basis
+
+Which sea lay west and which lay south of the camp? A route would pretend we know how the beads moved. Governing claims are claim.ice.camp, claim.ice.seas and claim.ice.orientation.
+
+#### 2. Reference image or reviewed data actually used
+
+[Natural Earth 1:110m Land](https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/) · [public domain](https://www.naturalearthdata.com/about/terms-of-use/) · [repository input](assets/hammurabi/map/ne_110m_land.geojson) SHA-256 `3d34c10cebfdba17f5f97180dd7c5100c8c5e05f2f583061aa8de2e9f942a904`. Access and review 2026-12-24.
+
+The main view spans 24–46° E and 24–39° N. The inset spans 26° W to 109° E and 38° S to 65° N. Modern geography orients readers to Southwest Asia beside Africa about 19,000 years after the camp. The rectangle only indexes the larger view. Check the camp position (31.724° N, 36.454° E) against [the current locator](https://mapcarta.com/N8855294244), the [published excavation location](https://www.persee.fr/doc/paleo_0153-9345_1988_num_14_2_4473) and Macdonald and Maher, [figures 1–2](https://journals.sagepub.com/doi/10.1177/09596836221121784). These sources agree at regional scale. They do not locate the work surface. The earlier layout put the Red Sea label west of its water. The revised version centers it over the water and keeps labels off the camp point. The Southwest Asia label also clears the upper-right enlargement button at a 265 px image width. The picture and adjacent native text place Jordan east of the Mediterranean, in Southwest Asia, with the Red Sea to the south.
+
+[Visual standard](../../public/images/akkad/akkad-locator.jpg) used for contrast, blue water, gold land and terracotta points only. No borrowed relief, ancient coast reconstruction, territorial boundaries or travel lines.
+
+#### 3. Generation or transformation
+
+Operation: deterministic/native/vector rendering  
+Reviewed data/code paths and versions: [renderer and inputs](assets/ice/render.cjs) SHA-256 `b059ee8206133494ec3d350d41a6a1a3e1f1922b47a52d3ef5c23bb5ec668bc3`. Node.js, Sharp 0.35.3, 2026-12-24.
+
+```text
+No generation. Project the checked Natural Earth polygons and points in north-up rectangular coordinates. Add coastal bands and seeded paper grain. Quantize to 144 colors.
+```
+
+#### 4. Accepted final image
+
+![Kharaneh IV between two seas](assets/ice/locator.png)
+
+- Master `docs/research/assets/ice/locator.png`, 1600 × 1200, SHA-256 `315527af3b5ae67803fa46a2caf819756e191b9417708532a976598024959c27`.
+- Runtime `public/images/ice/locator.png`, SHA-256 `315527af3b5ae67803fa46a2caf819756e191b9417708532a976598024959c27`.
+- Fallback `public/images/optimized/ice/locator.optimized.webp`, ql-v1 SHA-256 `5d7ad03c5fbaabe0e0df22ee951a4f4ca0c3557bf2edbdd0df006dc1688e91dc`.
+- Reviewer/date/status: Codex visual review, 2026-12-24, accepted for the approved teaching purpose.
+- Fidelity verdict: The modern coast, the point in Jordan east of the Mediterranean and north of the Red Sea, and the framing rectangle beside northeast Africa.
+- Lesson-size review: Dots, inset frame and area names remain distinct at 380 px. Native text repeats the spatial relationship.
+
+### `media.ice.replace` — Keeping a weapon in use
+
+#### 1. Reasoning and source basis
+
+Showing a possible swap with the shaft held constant helps readers distinguish a replaceable part from a whole weapon. Governing claims are claim.ice.repair, claim.ice.shaft and claim.ice.marks.
+
+#### 2. Reference image or reviewed data actually used
+
+[Maher et al., figure 11b and following passage](https://escholarship.org/content/qt7td8t04t/qt7td8t04t.pdf) and [Macdonald §7.7](https://kharaneh.com/wp-content/uploads/2014/07/macdonald_danielle_a_201306_phd_thesis.pdf). The conceptual data consist of one retained stick, one spent insert and a fresh insert. Colors and the blunt end are symbols. Neither piece represents an individual find. Chronos created the shapes from the functional description. No copyrighted figure used. Sources reviewed 2026-12-24.
+
+#### 3. Generation or transformation
+
+Operation: deterministic/native/vector rendering  
+Reviewed data/code paths and versions: [renderer and inputs](assets/ice/render.cjs) SHA-256 `b059ee8206133494ec3d350d41a6a1a3e1f1922b47a52d3ef5c23bb5ec668bc3`. Node.js, Sharp 0.35.3, 2026-12-24.
+
+```text
+No generation. Repeat one shaft path. Pair it with an abstract shortened insert, then a fresh trapezoid, both detached. Render to PNG.
+```
+
+#### 4. Accepted final image
+
+![Keeping a weapon in use](assets/ice/replace.png)
+
+- Master `docs/research/assets/ice/replace.png`, 1600 × 788, SHA-256 `a2908ee677629cbe1c58a668bbf469d3262a3b5b4f94272f3e1715a8fd1b42ed`.
+- Runtime `public/images/ice/replace.png`, SHA-256 `a2908ee677629cbe1c58a668bbf469d3262a3b5b4f94272f3e1715a8fd1b42ed`.
+- Fallback `public/images/optimized/ice/replace.optimized.webp`, ql-v1 SHA-256 `5a4f2cd074204fda2be15d5dae49157714596f1019915f89e977c7084b050973`.
+- Reviewer/date/status: Codex visual review, 2026-12-24, accepted for the approved teaching purpose.
+- Fidelity verdict: The same shaft appears twice with a shorter blunt shape above and a new trapezoid below. Gaps distinguish the parts. No exact break surface, fastener, proportions or mode of throwing is asserted.
+- Lesson-size review: The sharp replacement and identical shaft read separately at 380 px.
+
+### media.ice.hero — Opening painting
+
+#### 1. Reasoning and source basis
+
+A tiny worked edge held between finger and thumb makes the scale of a replaceable part intuitive.
+
+claim.ice.stone, claim.ice.marks. [Macdonald and Maher, figs. 2–3](https://journals.sagepub.com/doi/10.1177/09596836221121784) and the individual trapezes in ice.wear
+
+A sharp flake, chips and a hand. Neither studied specimen, its precise edge wear, nor a particular hunter is depicted.
+
+#### 2. Reference image or reviewed data actually used
+
+Text-led atmospheric reconstruction. The historical inputs are the passages and factual relationships above, reviewed 2026-12-24. No image was used as a generation input. No named object, physical specimen or measured site was reproduced. The crop below is an output check. It is not source evidence.
+
+#### 3. Generation or transformation
+
+Original Chronos artwork, OpenAI ImageGen, 2026-12-24. Public display, cropping and compression permitted. The initial generation batch could not be recovered from the tool result. The retained generation used the same brief. No scanned or photographed input.
+
+```text
+One original wide landscape 16:9 historical oil painting for the Chronos collection. A sophisticated contemporary museum painter with bold broken brushwork: visible loaded bristle marks and scumbles, lost and found edges, a few tactile impasto ridges catching low raking sunlight. Mature, dramatic, urgent and deeply human. Chiaroscuro with an earthy restrained palette, oxidized green-blue half shadows, rich umber and subtle warm golden light. A luminous focal point against large expressive, quiet shapes. Let one moment tell the whole story. No airbrushed surfaces, 3D render, photo, illustration outlines, comic book, kids' storybook colors, ornamental borders, words, signature, letters or diagrams. Full bleed, unframed. Compose for a very wide landscape crop with the key subject centered in the middle horizontal band, also working with the two ends trimmed. A hunter's workshop in the open steppe of the Levant about nineteen thousand years ago. Intimate low oblique closeup of just ONE anatomically convincing brown, weathered adult hand coming from the right. Between the tips of thumb and index finger turns a very tiny flat razor-sharp flint, muted smoky brown translucent stone with just a few chipped facets, an irregular narrow trapezoid scarcely the width of a fingernail. Catch its tiny cutting edge in a fierce glint of light. Below, several minute stone flakes like small chips scattered on pale dusty earth, a nodule of flint in shadow. A distant smudge of steppe grasses in silver afternoon haze. Almost a portrait of the hand. No metal, jewelry, sleeves, other people, handles, mounted tools, snow, or architecture. This is an invented ordinary moment, never a literal replica of any find.
+```
+
+#### 4. Accepted final image
+
+| Wide lesson crop | Full master and phone composition |
+| --- | --- |
+| ![Wide composition](assets/ice/hero-wide.jpg) | ![Opening painting](assets/ice/hero.png) |
+
+- Master docs/research/assets/ice/hero.png (1672 × 941), SHA-256 4d06a1c61991508bdb7bf2e252fd17d8166f83d8f7924b4d12bc99efa928c56a.
+- Runtime JPEG public/images/lessons/ice/hero.jpg (quality 95, 4:4:4), SHA-256 dd8af79ee310ea8a809b97e10dc8711ba43fea09f5e3f3426b905ef2dfc5e8f3.
+- Reviewer/date/status: Chronos editorial review, 2026-12-24, accepted for the release candidate under Carlin’s approved brief.
+- Fidelity verdict: A sharp flake, chips and a hand. Neither studied specimen, its precise edge wear, nor a particular hunter is depicted. The central gesture or contrast stays visible at both widths. No measured detail or historical writing asserted.
+- Optimized fallback public/images/optimized/ice/hero.optimized.jpg, SHA-256 dd8af79ee310ea8a809b97e10dc8711ba43fea09f5e3f3426b905ef2dfc5e8f3.
+
+## Final sign-off
+
+Research checkpoint response (owner touchpoint 1): approved 2026-12-24.  
+Prototype approval (owner touchpoint 2): approved 2026-12-24 at [this revision](https://github.com/dev-vibe/chronos-learning/commit/7ad30535bba0623135ee3757ca6c79e3703a3af5).  
+Implementation and release gates: pending  
+Publication: [PR #124](https://github.com/dev-vibe/chronos-learning/pull/124), pending media release and merge  
+Owner hosted check (owner touchpoint 3): pending

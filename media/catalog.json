@@ -624,6 +624,42 @@
       ]
     },
     {
+      "id": "media.ice.hero",
+      "collection": "ice",
+      "sourcePath": "public/images/lessons/ice/hero.jpg",
+      "fallbackPath": "/images/optimized/ice/hero.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.ice.locator",
+      "collection": "ice",
+      "sourcePath": "public/images/ice/locator.png",
+      "fallbackPath": "/images/optimized/ice/locator.optimized.webp",
+      "preset": "drawing",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.ice.replace",
+      "collection": "ice",
+      "sourcePath": "public/images/ice/replace.png",
+      "fallbackPath": "/images/optimized/ice/replace.optimized.webp",
+      "preset": "drawing",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
       "id": "media.indus.cities-locator-map",
       "collection": "indus",
       "sourcePath": "public/images/maps/indus-cities-locator.jpg",
