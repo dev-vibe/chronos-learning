@@ -415,7 +415,41 @@ Reviewer/date/status: Chronos production agent, 2026-12-24, accepted. Fidelity v
 
 The linked passages in module.greek.readers use responsive native text from the armor and cloud claims. No reproduction of a manuscript is implied. The optional shield painting is omitted. The opening painting of the storm supplies card.greek.rainbow.
 
-### media.greek.hero — Opening painting
+### media.greek.athena — Athena enters the battle
+
+#### 1. Reasoning and source basis
+
+Start inside the poem at the moment the goddess arrives. Leave the rainbow to the poet’s comparison.
+
+The scene puts the reader inside the poem just before the lesson asks what a rainbow could mean. For `claim.greek.warning`, [Homer, *Iliad* 17.543–555, translated by A. T. Murray](https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0012.tlg001.perseus-eng3:17.543/) (`source.greek.sky`) describes Athena coming down from heaven, wrapping herself in a cloud and entering the Greek ranks during the struggle over Patroclus. Lines 547–552 compare her arrival to a warning rainbow. The poem never says a rainbow appeared over the battlefield. [Lines 353–355](https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0012.tlg001.perseus-eng3:17.354/) describe the shields and spears around Patroclus.
+
+This is a literary illustration. The artist imagines what the cloud and the goddess might look like to the audience. The warriors’ equipment, light and landscape offer no evidence for a particular historical battle. For the oral tradition behind `claim.greek.epic`, see [Rosalind Thomas, chapter 3, opening discussion of repeated phrases and performance](https://www.cambridge.org/core/books/abs/literacy-and-orality-in-ancient-greece/oral-poetry/2C7473BF19F86F5A9EBCD32EACF82A24) (`source.greek.voice`).
+
+#### 2. Reference image or reviewed data actually used
+
+The cited material above informed the text brief. No visual input or reproduction of a specific find. Original Chronos illustration, approved for redistribution, cropping and compression.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-24. Original text-to-image composition. Carlin rejected the previous opening and approved this change in subject in the six-lesson review. This replaces `media.greek.hero` in the opening and on the card. The first new composition was selected after comparison at both aspect ratios. The earlier proposal and decision record below are retained for context.
+
+```text
+Paint a single breathtaking panoramic historical adventure painting for the opening of Chronos. WIDE LANDSCAPE 16:9, full bleed. The middle 60 percent vertically must read as a complete 2.85:1 book-cover panorama when top and bottom are cropped: keep the essential action, heads and expressions in that middle band. A museum-scale painter's oil on rough linen, vigorous broad bristle marks, dragged dry paint, bright impasto flecks where the light cuts through. Sophisticated, natural, region-specific features and believable anatomy, atmospheric distance, a distinctive silhouette, a decisive instant caught in motion. Let some edges dissolve into shadow. No lettering, symbols, watermark, decorative borders or collage. No plastic digital rendering, no photography, no animation aesthetic, no children's-book sweetness, no brown wash. Never a close-up of an object or a hand. The thunderous entry of Athena in Homer's Iliad, book 17. Myth made visible for an instant. Look across a chaotic press of opposing Aegean warriors locked shield to shield in a windstorm, combatants in bronze helmets with simple horsehair crests and large round shields with worn bronze rims, dark olive skin, linen tunics, wood spears crossing in great diagonals. The back of a nearby warrior anchors the left foreground, while one battle-worn face at right turns in startled recognition. At the very center a striking powerful adult woman, Athena, in flowing storm-grey woven robes and a simple crested bronze helm, arrives low in a descending swirl of luminous silvery blue cloud that already envelops her lower body. Her face and upper torso emerge clearly in profile amid the living warriors, with piercing cold light on the edge of her cheek and helmet. Her scale is just larger than the men, not a colossal floating head. The soldiers have opened a momentary gap. Bronze glints like fire against the cold tempest, wind whips the fabric into long broken strokes. The story is supernatural, the soldiers human and exhausted. No glowing magical effects, no wings, no rainbow, sheep, lightning bolts, superhero armor, Roman legionaries, decorative shield emblems, nudity, gore, or wounds. An epic imagined scene, no archaeological replica.
+```
+
+#### 4. Accepted final image
+
+| Wide lesson crop | Full painting |
+| --- | --- |
+| ![Wide preview](assets/greek/athena-wide.jpg) | ![Athena emerges from a bright cloud among warriors with raised spears and bronze helmets. One looks up from behind his shield.](assets/greek/athena.png) |
+
+- Master `docs/research/assets/greek/athena.png`, 1672 × 941. SHA-256 `48983f4cd77561fe099377955c996a28f2d807ed5f411df237477607a15f4f41`.
+- Runtime `public/images/lessons/greek/athena.jpg`, 1600 × 900, JPEG quality 94, 4:4:4. SHA-256 `d1a0eb23a3ce9bd105e7eb0d2370cde578c77c848f366951fc464e1ac54eb049`.
+- Fallback `public/images/optimized/greek/athena.optimized.jpg`, SHA-256 `d1a0eb23a3ce9bd105e7eb0d2370cde578c77c848f366951fc464e1ac54eb049`.
+- Fidelity verdict: Athena emerges from a bright cloud among warriors with raised spears and bronze helmets. One looks up from behind his shield. In the Iliad, Athena wraps herself in a cloud and enters the fight. The poet compares her arrival to a rainbow. Wide crop anchored at 6% vertically. The phone view keeps the whole painting.
+- Reviewer/date/status: Chronos editorial pass, 2026-12-24. Ready for the owner's hosted review.
+
+### media.greek.hero — Superseded opening, archived
 
 #### 1. Reasoning and source basis
 
@@ -457,7 +491,7 @@ Implementation and release gates: passed 2026-12-24. Publication preparation rec
 Publication: [PR #128](https://github.com/dev-vibe/chronos-learning/pull/128), awaiting hosted check and merge  
 Owner hosted check (owner touchpoint 3): pending
 
-### Delivery and ordinary access
+### Delivery and ordinary access before the painting revision
 
 Vercel Blob, release from [reviewed files](https://github.com/dev-vibe/chronos-learning/commit/860f716792c81b4ca9149c8ea5848d36cd4573bb) on 2026-12-24. Scoped to `media.greek.hero`, `media.greek.locator`, `media.greek.law`. Verified private checksums and anonymous denial for 3 inputs, public MIME and SHA-256 for 8 variants, and 11 backup checksums. The generated receipt matched `4e999c4d6d1a27f96b226131a2b565e7086a39afc2b888988ab9b75c3585e6ca` and the offline delivery check passed.
 

@@ -2206,6 +2206,58 @@
       }
     },
     {
+      "id": "media.greek.athena",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/greek/athena.optimized.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        "variants": [
+          {
+            "objectKey": "greek/media.greek.athena/d1a0eb23a3ce9bd1/optimized/ql-v1/480w-webp-lossless-2655fe721130b3c0.webp",
+            "mimeType": "image/webp",
+            "bytes": 187924,
+            "sha256": "2655fe721130b3c0b6e3519fc3c5d43f41bab6f65cac65f3538023b16b92e8ac",
+            "width": 480,
+            "height": 270,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "greek/media.greek.athena/d1a0eb23a3ce9bd1/optimized/ql-v1/1600w-source-jpeg-d1a0eb23a3ce9bd1.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 706429,
+            "sha256": "d1a0eb23a3ce9bd105e7eb0d2370cde578c77c848f366951fc464e1ac54eb049",
+            "width": 1600,
+            "height": 900,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "media.greek.hero",
       "locator": {
         "provider": "object-storage",

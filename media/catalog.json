@@ -454,6 +454,18 @@
       ]
     },
     {
+      "id": "media.greek.athena",
+      "collection": "greek",
+      "sourcePath": "public/images/lessons/greek/athena.jpg",
+      "fallbackPath": "/images/optimized/greek/athena.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
       "id": "media.greek.hero",
       "collection": "greek",
       "sourcePath": "public/images/lessons/greek/hero.jpg",

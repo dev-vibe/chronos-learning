@@ -803,4 +803,14 @@ const lesson: Lesson = {
   mediaIds: media.map(asset => asset.id), promptIds: prompts.map(prompt => prompt.id),
 };
 
-export const greekContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media, cards: [card] };
+export const greekContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media: [...media, {
+    id: 'media.greek.athena',
+    locator: mediaLocator('media.greek.athena'),
+    alt: 'Athena emerges from a bright cloud among warriors with raised spears and bronze helmets. One looks up from behind his shield.',
+    depictionMode: 'evidence-based-reconstruction',
+    depictionLabel: 'Athena enters the battle',
+    rightsLabel: 'Chronos · AI-assisted illustration',
+    sourceIds: ['source.greek.sky', 'source.greek.voice'],
+    reviewStatus: 'approved',
+    visualBriefRef: 'docs/research/from-epic-tradition-to-public-argument.md#image-lifecycle'
+  }], cards: [card] };
