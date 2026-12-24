@@ -564,7 +564,41 @@ No generation. Render the supplied Natural Earth 5.1.2 modern land rings at 1:50
 - Comparison verdict — intentional changes: Render the supplied Natural Earth 5.1.2 modern land rings at 1:50m scale and an inset at 1:110m. Clip to the documented geographic extents, preserve four decimal places and project linearly within each view. Use the three Huang features from ne_50m_rivers_lake_centerlines. Frame the enlargement in the inset using exactly the same bounds. Color the sea blue and land ochre, add restrained paper grain, draw only the reviewed labels, and export the 1440 × 960 master to PNG and a quality 95 runtime JPEG. Run node scripts/media/zhou-locator.mjs.
 - Comparison verdict — unsupported details checked: Rejected an upper left inset that covered part of the broad northward loop of the Yellow River. The lower right inset leaves the modern course clear.
 
-### media.zhou.hero — Opening painting
+### media.zhou.after-victory — After the Zhou victory
+
+#### 1. Reasoning and source basis
+
+Give a soldier a view of the land the Zhou have won and now have to govern.
+
+`claim.zhou.war` and `claim.zhou.bowl` draw on `source.zhou.region` ([The Met, opening paragraphs](https://www.metmuseum.org/essays/shang-and-zhou-dynasties-the-bronze-age-of-china)), `source.zhou.li` ([National Museum of China, Li gui, final paragraph on the four lines inside the base](https://en.chnmuseum.cn/collections_577/collection_highlights_608/201911/t20191121_172589.html)) and `source.zhou.memory` ([Khayutina, discussion of JC4131](https://doi.org/10.1017/eac.2021.10)). The bronze commemorates King Wu’s campaign against Shang around 1046 BCE.
+
+For period equipment, compare [Barbieri-Low, “Wheels,” notes 51–53 and the Guojiazhuang M52 pit entry](https://sino-platonic.org/complete/spp099_wheeled_vehicles_china.pdf) on paired horses and spoked wooden wheels, and The Met’s bronze [chariot linchpin 1985.214.35](https://www.metmuseum.org/art/collection/search/49402) and [dagger-axe 1985.214.25](https://www.metmuseum.org/art/collection/search/49405). These are parallels. The soldiers, banners, distant settlement and moment after victory are imagined.
+
+#### 2. Reference image or reviewed data actually used
+
+The cited material above informed the text brief. No visual input or reproduction of a specific find. Original Chronos illustration, approved for redistribution, cropping and compression.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-24. Original text-to-image composition. Carlin rejected the previous opening and approved this change in subject in the six-lesson review. This replaces `media.zhou.hero` in the opening. The first new composition was selected after comparison at both aspect ratios. The earlier proposal and decision record below are retained for context.
+
+```text
+Paint a single breathtaking panoramic historical adventure painting for the opening of Chronos. WIDE LANDSCAPE 16:9, full bleed. The middle 60 percent vertically must read as a complete 2.85:1 book-cover panorama when top and bottom are cropped: keep the essential action, heads and expressions in that middle band. A museum-scale painter's oil on rough linen, vigorous broad bristle marks, dragged dry paint, bright impasto flecks where the light cuts through. Sophisticated, natural, region-specific features and believable anatomy, atmospheric distance, a distinctive silhouette, a decisive instant caught in motion. Let some edges dissolve into shadow. No lettering, symbols, watermark, decorative borders or collage. No plastic digital rendering, no photography, no animation aesthetic, no children's-book sweetness, no brown wash. Never a close-up of an object or a hand. The uneasy victory of the Zhou over the Shang on the plains of northern China, around 1046 BCE. From behind an exhausted young foot soldier with northern Chinese features on the right looking over a ridge, our eye follows a victorious chariot team turning left across the middle of the composition into a flood of light. At the very center one low wooden two-wheeled chariot, a square wicker-sided box, large MANY-spoked wooden wheels and bronze fittings, TWO horses harnessed abreast, two standing men, driver holding reins. One great plain frayed madder-red standard whips almost horizontally over them as the wind drives a cloud of pale loess dust through ranks of infantry beyond. The nearby soldier wears a plain rounded bronze helmet, simple short dark woven tunic and worn hide armor, carries a slender wooden shaft tipped by a small transverse bronze dagger-axe. His expression is exhausted awe. Beyond the ridge, the defeated heartland opens up. A far, hazy line of low rammed-earth walls and indistinct thatched roofs of a large settlement in a river plain. Early sunlight breaks beneath a purple-grey storm front. Cinnabar, luminous dusty ivory, dark iron blue. The weight of a kingdom won, an immense land now to govern. No giant swords, flags with writing, dragon symbols, riders, later Chinese palaces, curving tiled roofs, terracotta warriors, Great Wall, medieval armor or fighting. Imagined atmosphere, not a specific city reconstruction.
+```
+
+#### 4. Accepted final image
+
+| Wide lesson crop | Full painting |
+| --- | --- |
+| ![Wide preview](assets/zhou/after-victory-wide.jpg) | ![A soldier watches a two-horse chariot cross a dusty plain beneath a long red banner. A settlement lies in the distance.](assets/zhou/after-victory.png) |
+
+- Master `docs/research/assets/zhou/after-victory.png`, 1672 × 941. SHA-256 `47b6b3ea332faabd97cb5481321226400e38e5c340c00b3f7c33b00ea5ea7b17`.
+- Runtime `public/images/lessons/zhou/after-victory.jpg`, 1600 × 900, JPEG quality 93, 4:4:4. SHA-256 `93d5188cf7fd74578034239ee89f4cdc3afdc2b4a8c2757ee2c8a6405c1b8e31`.
+- Fallback `public/images/optimized/zhou/after-victory.optimized.jpg`, SHA-256 `93d5188cf7fd74578034239ee89f4cdc3afdc2b4a8c2757ee2c8a6405c1b8e31`.
+- Fidelity verdict: A soldier watches a two-horse chariot cross a dusty plain beneath a long red banner. A settlement lies in the distance. A bronze bowl records the Zhou victory. The artist imagined what a soldier might have seen afterward. Wide crop anchored at 33% vertically. The phone view keeps the whole painting.
+- Reviewer/date/status: Chronos editorial pass, 2026-12-24. Ready for the owner's hosted review.
+
+### media.zhou.hero — Superseded opening, archived
 
 #### 1. Reasoning and source basis
 
@@ -606,7 +640,7 @@ Implementation and release gates: passed 2026-12-24. Publication preparation rec
 Publication: [PR #127](https://github.com/dev-vibe/chronos-learning/pull/127), awaiting hosted check and merge  
 Owner hosted check (owner touchpoint 3): pending
 
-### Delivery and ordinary access
+### Delivery and ordinary access before the painting revision
 
 Vercel Blob, release from [reviewed files](https://github.com/dev-vibe/chronos-learning/commit/cf8810237fad7b375a27289bf35194f1819a5730) on 2026-12-24. Scoped to `media.zhou.hero`, `media.zhou.locator`, `media.zhou.cauldron`, `media.zhou.inside`. Verified private checksums and anonymous denial for 4 inputs, public MIME and SHA-256 for 8 variants, and 12 backup checksums. The generated receipt matched `4a0f031b7b62689729bc504e9854885ba6048de23e0e40c5c5e13ae280e81dd2` and the offline delivery check passed.
 

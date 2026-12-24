@@ -687,4 +687,14 @@ const lesson: Lesson = {
   mediaIds: media.map(item => item.id), orientationMapModuleId: locator.id, promptIds: prompts.map(prompt => prompt.id),
 };
 
-export const zhouContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media, cards: [card] };
+export const zhouContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media: [...media, {
+    id: 'media.zhou.after-victory',
+    locator: mediaLocator('media.zhou.after-victory'),
+    alt: 'A soldier watches a two-horse chariot cross a dusty plain beneath a long red banner. A settlement lies in the distance.',
+    depictionMode: 'evidence-based-reconstruction',
+    depictionLabel: 'After the Zhou victory',
+    rightsLabel: 'Chronos · AI-assisted illustration',
+    sourceIds: ['source.zhou.region', 'source.zhou.li', 'source.zhou.memory'],
+    reviewStatus: 'approved',
+    visualBriefRef: 'docs/research/zhou-rule-and-the-mandate-of-heaven.md#image-lifecycle'
+  }], cards: [card] };

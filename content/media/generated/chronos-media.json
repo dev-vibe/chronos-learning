@@ -4995,6 +4995,77 @@
       }
     },
     {
+      "id": "media.zhou.after-victory",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/zhou/after-victory.optimized.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        "variants": [
+          {
+            "objectKey": "zhou/media.zhou.after-victory/93d5188cf7fd7457/optimized/ql-v1/480w-webp-lossless-5345ee9acc03ec14.webp",
+            "mimeType": "image/webp",
+            "bytes": 196788,
+            "sha256": "5345ee9acc03ec14a3038a6e286ecd6c7c20b50f2c28253a9a1554c6c07c31cf",
+            "width": 480,
+            "height": 270,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "zhou/media.zhou.after-victory/93d5188cf7fd7457/optimized/ql-v1/800w-webp-lossless-715af9b09eb5cc63.webp",
+            "mimeType": "image/webp",
+            "bytes": 557044,
+            "sha256": "715af9b09eb5cc63014727b8d52bf88852d8795adec64d048d607b0ce36b5d6a",
+            "width": 800,
+            "height": 450,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "zhou/media.zhou.after-victory/93d5188cf7fd7457/optimized/ql-v1/1600w-source-jpeg-93d5188cf7fd7457.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 717390,
+            "sha256": "93d5188cf7fd74578034239ee89f4cdc3afdc2b4a8c2757ee2c8a6405c1b8e31",
+            "width": 1600,
+            "height": 900,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "media.zhou.cauldron",
       "locator": {
         "provider": "object-storage",

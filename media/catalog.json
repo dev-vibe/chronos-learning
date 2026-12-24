@@ -1051,6 +1051,18 @@
       "preset": "photo"
     },
     {
+      "id": "media.zhou.after-victory",
+      "collection": "zhou",
+      "sourcePath": "public/images/lessons/zhou/after-victory.jpg",
+      "fallbackPath": "/images/optimized/zhou/after-victory.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        800,
+        1600
+      ]
+    },
+    {
       "id": "media.zhou.cauldron",
       "collection": "zhou",
       "sourcePath": "public/images/zhou/cauldron.jpg",
