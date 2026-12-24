@@ -1,5 +1,4 @@
 import type { LessonPrototypeReview } from '../src/infrastructure/content/prototypeReview';
-import { alphaReview } from './prototype-reviews/alphabets-across-the-mediterranean';
 
 /**
  * Development and authoring-only review metadata.
@@ -8,4 +7,4 @@ import { alphaReview } from './prototype-reviews/alphabets-across-the-mediterran
  * imports it only in Vite development preview mode, while lesson gate scripts
  * import it directly for deterministic validation.
  */
-export const chronosPrototypeReviews: readonly LessonPrototypeReview[] = [alphaReview];
+export const chronosPrototypeReviews: readonly LessonPrototypeReview[] = [];

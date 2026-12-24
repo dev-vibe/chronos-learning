@@ -55,6 +55,14 @@
       "lessonId": "lesson.mesopotamia.akkadian-empire",
       "fingerprint": "4eee8858a0b915a7c86d94ce52031dd843fd57fbef32d6efb272443d4eacf626"
     },
+    "prompt.alpha.label": {
+      "lessonId": "lesson.alphabets.mediterranean-transmission",
+      "fingerprint": "09ace82b61e34b3f5f8965a6fd24320c08e70f7604abec01a8c3b48c4d4a6f4e"
+    },
+    "prompt.alpha.sound": {
+      "lessonId": "lesson.alphabets.mediterranean-transmission",
+      "fingerprint": "4adef225536abebf1f3ca4dffddefe24e7cc32f64d3a2135cacf6bc24581b11e"
+    },
     "prompt.animals.ganj-dareh-bones": {
       "lessonId": "lesson.animals.domestication-and-pastoralism",
       "fingerprint": "1c0e39e9345b665826ddfc841aa40c9ce94dd038ea7d682746ce259fba2f95b9"

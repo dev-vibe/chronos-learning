@@ -428,7 +428,7 @@ const terms: Lesson['terms'] = [
 
 const lesson: Lesson = {
   id: lessonId,
-  status: 'draft',
+  status: 'published',
   legacyAliases: [],
   title: 'Alphabets Across the Mediterranean',
   orientationPlacement: 'after-opening',
