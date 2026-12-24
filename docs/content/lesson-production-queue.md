@@ -93,7 +93,7 @@ Carlin authorized a readiness review across the existing World History roster on
 | 290 | `lesson.india.vedic-upanishadic-inquiry` — Vedic Traditions and Upanishadic Questions | 34 | Follow a question about ritual, action and selfhood into the Upanishads. | — | `Ready` | — |
 | 300 | `lesson.greece.polis-citizenship-exclusion` — The Greek Polis: Citizenship and Exclusion | 35 | Compare who could participate in two cities, including the people whose labor made participation possible. | — | `Ready` | — |
 | 310 | `lesson.india.buddhist-jain-challenges` — Buddhist and Jain Challenges | 36 | Compare answers to suffering and liberation that challenged earlier sources of authority. | — | `Ready` | — |
-| 320 | `lesson.china.confucian-daoist-legalist-debates` — Hundred Schools: Competing Ways to Order Society | 37 | Compare rival answers to one problem of government and trace their later use. | — | `Ready` | — |
+| 320 | `lesson.china.confucian-daoist-legalist-debates` — Hundred Schools: Competing Ways to Order Society | 37 | Compare rival answers to one problem of government and trace their later use. | — | `Active` | — |
 | 330 | `lesson.persia.achaemenid-empire` — The Achaemenid Persian Empire | 38 | Follow a provincial obligation along imperial roads to see how local authority worked. | — | `Ready` | — |
 | 340 | `lesson.rome.republic-and-expansion` — The Roman Republic and Mediterranean Expansion | 39 | Connect Mediterranean conquest and slavery to conflict over power within the Republic. | — | `Ready` | — |
 | 350 | `lesson.greece.socrates-plato-and-good-life` — Socrates and Plato: How Should We Live? | 40 | Use the trial of Socrates to ask who could judge the good life and how Plato kept the argument alive. | — | `Ready` | — |
