@@ -457,18 +457,15 @@ const terms: Lesson['terms'] = [
 
 const media: MediaAsset[] = [
   {
-    locator: mediaLocator("media.assyria.hero"),
-    id: "media.assyria.hero",
-    alt: "A pair of hands measures barley from a store of grain.",
-    depictionMode: "evidence-based-reconstruction",
-    depictionLabel: "Measuring grain · imagined scene",
-    rightsLabel: "Chronos · AI-assisted historical illustration",
-    sourceIds: [
-      "source.assyria.barley",
-      "source.assyria.luukko"
-    ],
-    reviewStatus: "approved",
-    visualBriefRef: "docs/research/assyria-empire-and-deportation.md#image-lifecycle"
+    id: 'media.assyria.siege-and-exile',
+    locator: mediaLocator('media.assyria.siege-and-exile'),
+    alt: 'A woman carrying a bundle looks back at a city under attack. Archers cover a siege engine as soldiers lead families away.',
+    depictionMode: 'evidence-based-reconstruction',
+    depictionLabel: 'Forced from home',
+    rightsLabel: 'Chronos · Adapted from Zunkir, CC BY-SA 4.0',
+    sourceIds: ['source.assyria.ramp', 'source.assyria.museum', 'source.assyria.photograph'],
+    reviewStatus: 'approved',
+    visualBriefRef: 'docs/research/assyria-empire-and-deportation.md#image-lifecycle'
   },
   {
     locator: mediaLocator("media.assyria.locator"),
@@ -544,8 +541,8 @@ const lesson: Lesson = {
   chronology: { startYear: -900, endYear: -609, display: 'c. 900–609 BCE', approximate: true },
   significance: 'An Assyrian governor had to find food for 6,000 prisoners. He wanted someone else to feed half of them.',
   learningOutcome: 'You traced what it took to force people from their homes and why Assyrian kings did it.',
-  heroMediaId: 'media.assyria.hero', heroLabel: 'Historical reconstruction',
-  heroCaption: "The letter tells us grain was scarce. The hands and the measure are imagined.",
+  heroMediaId: 'media.assyria.siege-and-exile', heroLabel: 'Historical reconstruction',
+  heroCaption: 'The artist imagined the siege of Lachish and the forced march together. The letter about 6,000 prisoners came decades earlier.',
   orientationMapModuleId: 'module.assyria.locator',
   orientationPlacement: 'after-opening',
   sections, terms, sectionIdsRequired: sections.map(section => section.id),
@@ -553,14 +550,4 @@ const lesson: Lesson = {
   mediaIds: media.map(asset => asset.id), promptIds: prompts.map(prompt => prompt.id),
 };
 
-export const assyriaContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media: [...media, {
-    id: 'media.assyria.siege-and-exile',
-    locator: mediaLocator('media.assyria.siege-and-exile'),
-    alt: 'A woman carrying a bundle looks back at a city under attack. Archers cover a siege engine as soldiers lead families away.',
-    depictionMode: 'evidence-based-reconstruction',
-    depictionLabel: 'Forced from home',
-    rightsLabel: 'Chronos · Adapted from Zunkir, CC BY-SA 4.0',
-    sourceIds: ['source.assyria.ramp', 'source.assyria.museum', 'source.assyria.photograph'],
-    reviewStatus: 'approved',
-    visualBriefRef: 'docs/research/assyria-empire-and-deportation.md#image-lifecycle'
-  }], cards: [card] };
+export const assyriaContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media, cards: [card] };

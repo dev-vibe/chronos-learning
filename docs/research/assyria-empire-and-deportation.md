@@ -494,3 +494,7 @@ Owner hosted check (owner touchpoint 3): pending
 Vercel Blob, release from [reviewed files](https://github.com/dev-vibe/chronos-learning/commit/f4f6b0dde2c394eba336e50ef023c5d45f694fb1) on 2026-12-24. Scoped to `media.assyria.hero`, `media.assyria.locator`, `media.assyria.rows`. Verified private checksums and anonymous denial for 3 inputs, public MIME and SHA-256 for 7 variants, and 10 backup checksums. The generated receipt matched `f44e1eddbb95a5115a76c7c0ede0b38e3158d3f45b8de2ebd863036adf0eb567` and the offline delivery check passed.
 
 Fresh isolated browser, audit off, local production build. The title surfaced in Search and the direct route opened a preview without changing browser storage. No prototype annotations appeared. A separate fixture with preceding roadmap steps complete could enter and reached the end of available lessons on this branch. One card resolves on a pass. No live account activity. The hosted owner check remains pending.
+
+### Revised opening delivery
+
+2026-12-24. The new hero `media.assyria.siege-and-exile` replaces the previous opening for review. [Scoped Vercel Blob release](https://github.com/dev-vibe/chronos-learning/commit/e615a4924c5c63dc381b4db0da94b5ab6ffed939) verified the private input, anonymous denial, public MIME and SHA-256 for 3 variants and all 4 backup checksums. Independent verification passed. The recorded receipt matched `46e4c3016c5acdd669f96d618ef1098247d42728d32e4915213c9b1465185c45` and the offline delivery check passed. The owner’s hosted check remains pending.

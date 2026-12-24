@@ -9,8 +9,8 @@ export const assyriaReview: LessonPrototypeReview = {
       sectionId: "section.assyria.barley",
       kind: "reconstruction",
       status: "ready",
-      mediaId: "media.assyria.hero",
-      purpose: "A close view of hands measuring out barley from a supply of grain. Reconstruct the job behind the order, leaving the exact amount and the governor’s own stores unknown."
+      mediaId: "media.assyria.siege-and-exile",
+      purpose: "Follow the gaze of someone losing her home from the forced march to the assault behind her.",
     },
     {
       sectionId: "section.assyria.barley",
