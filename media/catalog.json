@@ -37,6 +37,54 @@
       ]
     },
     {
+      "id": "media.alpha.hero",
+      "collection": "alpha",
+      "sourcePath": "public/images/lessons/alpha/hero.jpg",
+      "fallbackPath": "/images/optimized/alpha/hero.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.alpha.jug",
+      "collection": "alpha",
+      "sourcePath": "public/images/alpha/jug.jpg",
+      "fallbackPath": "/images/optimized/alpha/jug.optimized.webp",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1440
+      ]
+    },
+    {
+      "id": "media.alpha.locator",
+      "collection": "alpha",
+      "sourcePath": "public/images/alpha/locator.jpg",
+      "fallbackPath": "/images/optimized/alpha/locator.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1440
+      ]
+    },
+    {
+      "id": "media.alpha.word",
+      "collection": "alpha",
+      "sourcePath": "public/images/alpha/word.jpg",
+      "fallbackPath": "/images/optimized/alpha/word.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1440
+      ]
+    },
+    {
       "id": "media.animals.ganj-dareh-hoofprints",
       "collection": "animals",
       "sourcePath": "public/images/animals/ganj-dareh-hoofprints.jpg",

@@ -1,5 +1,7 @@
-import type { Claim, Lesson, Source, UnderstandingPrompt } from '../../src/domains/contracts';
+import type { Claim, KnowledgeCard, Lesson, LessonModule, MediaAsset, Source, UnderstandingPrompt } from '../../src/domains/contracts';
 import type { AuthoredContentModule } from '../assemble';
+
+import { mediaLocator } from '../shared/media-locator';
 
 const lessonId = 'lesson.alphabets.mediterranean-transmission';
 
@@ -218,6 +220,79 @@ const prompts: UnderstandingPrompt[] = [
   },
 ];
 
+const reviewed = { accessedOn: '2026-12-24', reviewStatus: 'reviewed' } as const;
+const mapSources = ['source.alpha.earth','source.alpha.athens','source.alpha.tyre','source.alpha.coast','source.alpha.bowl','source.alpha.jug'];
+const jugSources = ['source.alpha.jug-photo','source.alpha.jug','source.alpha.reading'];
+const detailSources = ['source.alpha.angle','source.alpha.side','source.alpha.drawing','source.alpha.reading','source.alpha.jug'];
+sources.push(
+  { ...reviewed, id: 'source.alpha.earth', title: 'Land polygons, 1:50m and 1:110m', publisher: 'Natural Earth · v5.1.2',
+    url: 'https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2/geojson', licenseOrUse: 'Public domain. Contemporary coastlines cropped to the eastern Mediterranean and a wider context inset.' },
+  { ...reviewed, id: 'source.alpha.athens', title: 'Acropolis, Athens · maps', publisher: 'UNESCO World Heritage Centre',
+    url: 'https://whc.unesco.org/en/list/404/maps/', licenseOrUse: 'Coordinates used to locate the city at regional scale. No UNESCO map reproduced.' },
+  { ...reviewed, id: 'source.alpha.tyre', title: 'Tyre, Lebanon', publisher: 'GeoNames',
+    url: 'https://www.geonames.org/267008/tyre.html', licenseOrUse: 'City coordinates rounded to two decimals. GeoNames, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/.' },
+  { ...reviewed, id: 'source.alpha.jug-photo', title: 'NAMA Dipylon Oinochoe', publisher: 'Dorieo · Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:NAMA_Dipylon_Oinochoe.JPG', licenseOrUse: 'Author release into the public domain. Commons crop by Ptyx, further cropped and compressed here.' },
+  { ...reviewed, id: 'source.alpha.angle', title: 'Dipylon Inscription', publisher: 'Durutomo · Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Dipylon_Inscription.JPG', licenseOrUse: 'Top view in the pair. Cropped, paired and compressed under CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/.' },
+  { ...reviewed, id: 'source.alpha.side', title: 'Dipylon Oinochoe', publisher: 'Durutomo · Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Dipylon_Oinochoe.JPG', licenseOrUse: 'Bottom view in the pair. Author release into the public domain. Cropped, paired and compressed. Combined plate CC BY-SA 4.0.' },
+);
+const credit = { visualBriefRef: 'docs/research/alphabets-across-the-mediterranean.md#image-lifecycle', reviewStatus: 'approved' } as const;
+const jugLabel = 'Dipylon jug · museum photograph';
+const media: MediaAsset[] = [
+  { ...credit, id: 'media.alpha.hero', locator: mediaLocator('media.alpha.hero'),
+    alt: 'Dancers move together at an outdoor gathering in ancient Greece.',
+    depictionMode: 'evidence-based-reconstruction', depictionLabel: 'Imagined dance in ancient Greece',
+    rightsLabel: 'Chronos · AI-generated historical reconstruction', sourceIds: ['source.alpha.jug', 'source.alpha.reading'] },
+  { ...credit, id: 'media.alpha.locator', locator: mediaLocator('media.alpha.locator'),
+    alt: 'The Mediterranean lies between Africa and Europe. Athens is north of the island of Crete. Tyre lies far to its east on the coast of Asia.',
+    depictionMode: 'map', depictionLabel: 'Modern coastline', sourceIds: mapSources,
+    rightsLabel: 'Chronos · Natural Earth public domain · Tyre location from GeoNames, CC BY 4.0' },
+  { ...credit, id: 'media.alpha.jug', locator: mediaLocator('media.alpha.jug'),
+    alt: 'A tall, narrow neck rises from a round clay jug. Pale scratch marks run along the dark band above the stripes.',
+    depictionMode: 'evidence', depictionLabel: jugLabel, sourceIds: jugSources, rightsLabel: 'Dorieo · public domain · cropped' },
+  { ...credit, id: 'media.alpha.word', locator: mediaLocator('media.alpha.word'),
+    alt: 'Two close views of the same curving shoulder. Some letters look like sideways A’s. Ancient scratches are mixed with cracks and worn patches.',
+    depictionMode: 'evidence', depictionLabel: 'Dipylon jug · two views of the writing', sourceIds: detailSources,
+    rightsLabel: 'Durutomo · cropped and paired · CC BY-SA 4.0' },
+];
+const locator: LessonModule = {
+  id: 'module.alpha.locator', type: 'historical-map', mediaId: 'media.alpha.locator',
+  eyebrow: 'Across the Mediterranean', title: 'A jug in Athens, a bowl on Crete',
+  body: 'Start at Tyre, on the coast of Asia. Look west across the sea for the long island of Crete. Athens is north of the island.',
+  periodLabel: 'About 1100–600 BCE', focusPlace: 'Tyre, Crete and Athens',
+  modernContext: 'The Mediterranean separates southern Europe from northern Africa. Tyre is in Lebanon. Crete and Athens are in Greece.',
+  accessibleSummary: 'Crete lies west of the Phoenician coast and south of Athens. A bowl found on Crete bears Phoenician writing. The jug found in Athens bears Greek writing.',
+  compactLabel: 'Modern coastline', coordinateNote: 'The dots mark cities. The box shows the area enlarged on the map.',
+  uncertaintyNote: 'We don’t know where Greek speakers first learned the letters.',
+  depictionStatus: 'illustrative-reconstruction', claimIds: ['claim.alpha.jug','claim.alpha.bowl','claim.alpha.coast','claim.alpha.borrowing'], sourceIds: mapSources,
+};
+const jug: LessonModule = {
+  id: 'module.alpha.vessel', type: 'evidence', mediaId: 'media.alpha.jug', layout: 'side-by-side',
+  title: 'The dancer’s jug', artifactLabel: 'National Archaeological Museum, Athens · A 192',
+  body: 'Look above the stripes, where the jug begins to narrow. The writer scratched through the dark surface to the lighter clay underneath.',
+  scaleNote: 'The handle is hidden behind the neck in this view.',
+  claimIds: ['claim.alpha.jug','claim.alpha.verse'], sourceIds: jugSources,
+};
+const word: LessonModule = {
+  id: 'module.alpha.angles', type: 'evidence', mediaId: 'media.alpha.word', layout: 'side-by-side',
+  title: 'The writing curves out of sight', artifactLabel: 'Two views of the same jug',
+  body: 'Imagine turning the jug as you read from right to left. Find the little round O near the right side of each picture. That’s the middle of our word.',
+  scaleNote: 'In reading order the alphas come first, third, seventh and ninth. Wear and glare make some of them hard to see.',
+  claimIds: ['claim.alpha.jug','claim.alpha.word'], sourceIds: detailSources,
+};
+const card: KnowledgeCard = {
+  id: 'card.alpha.dipylon', title: 'The Dancer’s Jug', category: 'artifact', cardClass: 'witness',
+  date: {startYear: -740, endYear: -730, approximate: true, display: 'About 740–730 BCE'}, place: 'Athens, Greece',
+  mediaId: 'media.alpha.jug', depictionLabel: jugLabel,
+  significance: 'A Greek writer used a borrowed letter to spell the sound “ah” four times in a single word.',
+  revealTitle: 'Four alphas', revealBody: 'You sounded out a word scratched into clay over 2,700 years ago. It tells us how the dancer moved.',
+  facts: ['Someone scratched the verse after the jug was fired.', 'The writing runs from right to left.', 'Four sideways alphas spell “ah” in atalōtata.', 'The jug itself might have been the prize.'],
+  recallPrompt: 'What new job did Greek writers give the first Phoenician letter?',
+  lessonIds: [lessonId], unlockLessonId: lessonId, sourceIds: [...jugSources, 'source.alpha.drawing','source.alpha.script','source.alpha.compare'],
+};
+
 const sections: Lesson['sections'] = [
   {
     id: "section.alpha.jug",
@@ -245,6 +320,7 @@ const sections: Lesson['sections'] = [
         claimIds: ["claim.alpha.coast", "claim.alpha.bowl", "claim.alpha.owner", "claim.alpha.borrowing", "claim.alpha.jug"],
         sourceIds: ["source.alpha.jug", "source.alpha.reading", "source.alpha.drawing", "source.alpha.coast", "source.alpha.contact", "source.alpha.bowl", "source.alpha.compare", "source.alpha.script"],
       },
+      locator,
     ],
   },
   {
@@ -287,6 +363,8 @@ const sections: Lesson['sections'] = [
         claimIds: ["claim.alpha.jug", "claim.alpha.verse", "claim.alpha.word", "claim.alpha.alpha"],
         sourceIds: ["source.alpha.jug", "source.alpha.reading", "source.alpha.drawing", "source.alpha.script", "source.alpha.compare"],
       },
+      jug,
+      word,
     ],
   },
   {
@@ -364,10 +442,12 @@ const lesson: Lesson = {
   sectionIdsRequired: sections.map(section => section.id),
   claimIds: claims.map(claim => claim.id),
   sourceIds: sources.map(source => source.id),
-  mediaIds: [],
+  heroMediaId: 'media.alpha.hero', heroLabel: 'Reconstruction',
+  heroCaption: 'The verse praises a dancer. The artist imagined the gathering and how the dancers moved.',
+  mediaIds: media.map(item => item.id), orientationMapModuleId: locator.id,
   promptIds: prompts.map(prompt => prompt.id),
 };
 
 export const alphaContent: AuthoredContentModule = {
-  sources, claims, lessons: [lesson], prompts, media: [], cards: [],
+  sources, claims, lessons: [lesson], prompts, media, cards: [card],
 };

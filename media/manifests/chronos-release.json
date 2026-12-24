@@ -197,6 +197,251 @@
       }
     },
     {
+      "id": "media.alpha.hero",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/alpha/hero.optimized.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        "variants": [
+          {
+            "objectKey": "alpha/media.alpha.hero/614cb4a5cdcb6b60/optimized/ql-v1/480w-webp-lossless-83f4a225a8c80ea2.webp",
+            "mimeType": "image/webp",
+            "bytes": 163160,
+            "sha256": "83f4a225a8c80ea253a9d396aead12db79c2e0ef6b389a36bece7c4a85006ff1",
+            "width": 480,
+            "height": 270,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "alpha/media.alpha.hero/614cb4a5cdcb6b60/optimized/ql-v1/960w-webp-lossless-cf26f75653fcf829.webp",
+            "mimeType": "image/webp",
+            "bytes": 658522,
+            "sha256": "cf26f75653fcf829f8345853f8a1a944278fd5ef3f94b07485784d4992a9941d",
+            "width": 960,
+            "height": 540,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "alpha/media.alpha.hero/614cb4a5cdcb6b60/optimized/ql-v1/1600w-source-jpeg-614cb4a5cdcb6b60.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 658840,
+            "sha256": "614cb4a5cdcb6b60d2474543c59f6516e0625c3ae59605f900d04e905764398a",
+            "width": 1600,
+            "height": 900,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "alpha/media.alpha.hero/614cb4a5cdcb6b60d2474543c59f6516e0625c3ae59605f900d04e905764398a/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 658840,
+        "sha256": "614cb4a5cdcb6b60d2474543c59f6516e0625c3ae59605f900d04e905764398a",
+        "width": 1600,
+        "height": 900
+      }
+    },
+    {
+      "id": "media.alpha.jug",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/alpha/jug.optimized.webp",
+          "width": 444,
+          "height": 640
+        },
+        "variants": [
+          {
+            "objectKey": "alpha/media.alpha.jug/34713752976ff29c/optimized/ql-v1/444w-webp-q96-3b4c427ca3c97ac1.webp",
+            "mimeType": "image/webp",
+            "bytes": 116450,
+            "sha256": "3b4c427ca3c97ac16b2a52f5afbc7ff9a85f40db14b46acd810b788be3bb6ed3",
+            "width": 444,
+            "height": 640,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossy",
+              "quality": 96
+            },
+            "fidelity": {
+              "mode": "measured-quasi-lossless",
+              "psnrDb": 45.42,
+              "meanAbsoluteError": 0.884,
+              "maximumChannelDelta": 12
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "alpha/media.alpha.jug/34713752976ff29c151c187437904c89efc384914b2839873752802ba5526b63/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 141598,
+        "sha256": "34713752976ff29c151c187437904c89efc384914b2839873752802ba5526b63",
+        "width": 444,
+        "height": 640
+      }
+    },
+    {
+      "id": "media.alpha.locator",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/alpha/locator.optimized.jpg",
+          "width": 1440,
+          "height": 960
+        },
+        "variants": [
+          {
+            "objectKey": "alpha/media.alpha.locator/b3850477fff48de2/optimized/ql-v1/480w-webp-lossless-96dd8661cb985fc6.webp",
+            "mimeType": "image/webp",
+            "bytes": 145392,
+            "sha256": "96dd8661cb985fc64fbcf9a4d6af35a8fdf5609413a1c0a09830f5713fdc1baf",
+            "width": 480,
+            "height": 320,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "alpha/media.alpha.locator/b3850477fff48de2/optimized/ql-v1/960w-webp-lossless-cd6267dcb8d6d410.webp",
+            "mimeType": "image/webp",
+            "bytes": 585944,
+            "sha256": "cd6267dcb8d6d410e93e1863a754bd5aeac488151925a719a634cb26927f36eb",
+            "width": 960,
+            "height": 640,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "alpha/media.alpha.locator/b3850477fff48de2/optimized/ql-v1/1440w-source-jpeg-b3850477fff48de2.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 649022,
+            "sha256": "b3850477fff48de2cb9bb59a654e932dacde0ef491822b8efe1cf78b1994781d",
+            "width": 1440,
+            "height": 960,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "alpha/media.alpha.locator/b3850477fff48de2cb9bb59a654e932dacde0ef491822b8efe1cf78b1994781d/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 649022,
+        "sha256": "b3850477fff48de2cb9bb59a654e932dacde0ef491822b8efe1cf78b1994781d",
+        "width": 1440,
+        "height": 960
+      }
+    },
+    {
+      "id": "media.alpha.word",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/alpha/word.optimized.jpg",
+          "width": 390,
+          "height": 336
+        },
+        "variants": [
+          {
+            "objectKey": "alpha/media.alpha.word/03faa6f9be50e93d/optimized/ql-v1/390w-source-jpeg-03faa6f9be50e93d.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 83759,
+            "sha256": "03faa6f9be50e93d596a09de28d44c61c238164932eba56d1f5c1cbd6796045e",
+            "width": 390,
+            "height": 336,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      },
+      "source": {
+        "bucket": "media-source",
+        "objectKey": "alpha/media.alpha.word/03faa6f9be50e93d596a09de28d44c61c238164932eba56d1f5c1cbd6796045e/original.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 83759,
+        "sha256": "03faa6f9be50e93d596a09de28d44c61c238164932eba56d1f5c1cbd6796045e",
+        "width": 390,
+        "height": 336
+      }
+    },
+    {
       "id": "media.animals.ganj-dareh-hoofprints",
       "locator": {
         "provider": "object-storage",

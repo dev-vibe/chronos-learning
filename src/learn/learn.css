@@ -259,3 +259,6 @@ h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500}
   .hero-media[data-media-id="media.hammurabi.babylon-hero"]{object-position:34% center}
   .hero-media[data-media-id="media.shang.sunrise"]{object-position:32% center}
 }
+
+/* Keep the dancers’ faces in the wide opening crop. */
+.hero-media[data-media-id="media.alpha.hero"]{object-position:center 4%}

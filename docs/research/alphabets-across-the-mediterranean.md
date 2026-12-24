@@ -347,3 +347,214 @@ Approval: 2026-12-24, Carlin’s “approved, please continue” in the six-less
 Material decisions: story, questions, visual commitments and card. Approval authorizes final media and publication work.  
 Blocking findings: none outstanding for prototype review.  
 Explicit safe deferrals: final media and rights, actual learner observation, implementation and release checks, then the owner’s hosted check.
+
+## Image lifecycle
+
+The jug and its shoulder pair carry the required evidence. No separate bowl photograph was registered. The optional Knossos view would need both permission and legible signs on Χ 4346, and the prose already locates those signs. The card uses the photograph of A 192 with the lip, body and foot visible. Its handle sits behind the neck in this view. The untrimmed Durutomo reference for the upper panel shows the handle on the right. The side view crops omit the foot and lip by design.
+
+### `media.alpha.jug` — A 192, the dancer’s jug
+
+#### 1. Reasoning and source basis
+
+- Teaching job and historical limits: A learner can find the narrow shoulder that had to take the whole line of writing. The object does not settle what the winner took home.
+- Governing claim IDs: claim.alpha.jug, claim.alpha.verse, claim.alpha.prize
+- Factual and image sources: source.alpha.jug, source.alpha.reading, source.alpha.jug-photo
+- Depiction boundary and comparison: The intact profile from lip to foot, the band above the stripes and the scratches on the shoulder. No fill behind the neck or reconstruction of the handle.
+
+#### 2. Reference image or reviewed data actually used
+
+| Reference preview or data | Origin and permitted use, accessed 2026-12-24 |
+| --- | --- |
+| ![Reference for media.alpha.jug](assets/alpha/d1.jpg) | [d1.jpg](https://commons.wikimedia.org/wiki/File:NAMA_Dipylon_Oinochoe.JPG) · Dorieo, cropped by Ptyx · public domain by explicit author release |
+
+- Repository research copies and SHA-256: [docs/research/assets/alpha/d1.jpg](assets/alpha/d1.jpg) · SHA-256 ed0d50cc58012fb1d979104a60f8c38d0e2f35b61dd1a8ad6e58c7a4497be2f1
+- Edit mode: crop/compression only. 
+- Visual relationship to preserve: The intact profile from lip to foot, the band above the stripes and the scratches on the shoulder. No fill behind the neck or reconstruction of the handle.
+- Style/layout-only inputs: None. Modern museum cases and background objects are incidental.
+
+| Subject | Actual subject reference or data | Details to preserve | Verdict |
+| --- | --- | --- | --- |
+| A 192, the dancer’s jug | assets/alpha/d1.jpg with SHA-256 above | The intact profile from lip to foot, the band above the stripes and the scratches on the shoulder. No fill behind the neck or reconstruction of the handle. | Pass |
+
+#### 3. Generation or transformation
+
+- Operation: crop/compression only
+- Reviewed data/code paths and versions: Direct source photographs above, no generated geometry.
+- Every actual input path and SHA-256: [docs/research/assets/alpha/d1.jpg](assets/alpha/d1.jpg) · SHA-256 ed0d50cc58012fb1d979104a60f8c38d0e2f35b61dd1a8ad6e58c7a4497be2f1
+- Tool/model/date: Node.js and Sharp, 2026-12-24. No generative model.
+- Exact transformation
+
+```text
+No generation. Crop the 835 × 1000 web rendition to x 6, y 14, width 444, height 640, preserving the displayed orientation. Encode JPEG 95 with 4:4:4 chroma.
+```
+
+- Candidate review: Two other licensed close photos cut off the mouth. A wider view by Gary Todd makes the jug very small. The Dorieo crop keeps this object central without extending its silhouette.
+
+#### 4. Accepted final image
+
+| Reference used | Accepted final |
+| --- | --- |
+| ![Reference for media.alpha.jug](assets/alpha/d1.jpg) | ![Accepted final for media.alpha.jug](../../public/images/alpha/jug.jpg) |
+
+- Final master path, dimensions, and SHA-256: [public/images/alpha/jug.jpg](../../public/images/alpha/jug.jpg) · 444 × 640 · 34713752976ff29c151c187437904c89efc384914b2839873752802ba5526b63
+- Runtime and SHA-256: [public/images/alpha/jug.jpg](../../public/images/alpha/jug.jpg) · 34713752976ff29c151c187437904c89efc384914b2839873752802ba5526b63
+- Optimized fallback and SHA-256: [public/images/optimized/alpha/jug.optimized.webp](../../public/images/optimized/alpha/jug.optimized.webp) · 116450 bytes · 3b4c427ca3c97ac16b2a52f5afbc7ff9a85f40db14b46acd810b788be3bb6ed3
+- Reviewer/date/status: Chronos visual author, AI-assisted, 2026-12-24, passed source and derivative comparison. Owner review of the release candidate remains pending.
+- Subject coverage verdict: yes. The cited sources cover each featured object or location.
+- Subject fidelity verdict: yes. The intact profile from lip to foot, the band above the stripes and the scratches on the shoulder. No fill behind the neck or reconstruction of the handle.
+- Fidelity verdict: pass. No restored signs, unsupported transfer routes or inferred political boundaries.
+- Lesson-size verdict: pass for visual comparison of the delivered full image and the 330-pixel fitted derivative. The target features remain distinct. Fine writing can be inspected in the larger view and its meaning stays in native prose. This comparison does not substitute for the owner’s hosted review.
+- Comparison verdict — intentional changes: Crop the 835 × 1000 web rendition to x 6, y 14, width 444, height 640, preserving the displayed orientation. Encode JPEG 95 with 4:4:4 chroma.
+- Comparison verdict — unsupported details checked: Two other licensed close photos cut off the mouth. A wider view by Gary Todd makes the jug very small. The Dorieo crop keeps this object central without extending its silhouette.
+
+### `media.alpha.word` — Two views of the verse on A 192
+
+#### 1. Reasoning and source basis
+
+- Teaching job and historical limits: The line winds around the shoulder. The same round omicron appears toward the right in both panels. The paired photographs are evidence of the curved line and letter forms. Reading every faint sign from these photographs alone is not required.
+- Governing claim IDs: claim.alpha.jug, claim.alpha.word
+- Factual and image sources: source.alpha.jug, source.alpha.drawing, source.alpha.reading, source.alpha.angle, source.alpha.side
+- Depiction boundary and comparison: The right-to-left sequence, the sideways signs, the overlap around O, the irregular gaps and the wear. Powell, page 32, figure 2 and transcription, checked against both photos, gives ΑΤΑΛΟΤΑΤΑ. In reading order, Α occupies 1, 3, 7, 9 and Ο occupies 5. Position guidance is in native text only. The drawing was neither traced nor reproduced.
+
+#### 2. Reference image or reviewed data actually used
+
+| Reference preview or data | Origin and permitted use, accessed 2026-12-24 |
+| --- | --- |
+| ![Reference for media.alpha.word](assets/alpha/dipDet.jpg)<br>![Reference for media.alpha.word](assets/alpha/d0.jpg) | [dipDet.jpg](https://commons.wikimedia.org/wiki/File:Dipylon_Inscription.JPG) · Durutomo · upper panel · CC BY-SA 4.0 selected<br>[d0.jpg](https://commons.wikimedia.org/wiki/File:Dipylon_Oinochoe.JPG) · Durutomo · lower panel · public domain by explicit author release |
+
+- Repository research copies and SHA-256: [docs/research/assets/alpha/dipDet.jpg](assets/alpha/dipDet.jpg) · SHA-256 f7f76f08e1af5cd57a0cf16ba70e5f8fa6fc10ddb3a19f7f38b60a42490d7a49<br>[docs/research/assets/alpha/d0.jpg](assets/alpha/d0.jpg) · SHA-256 18039fbf33ec9c699b6e8f7cae1d9e20933bd7de6726e4b612401fc884b6412f
+- Edit mode: crop/compression only. Released derivative terms are [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- Visual relationship to preserve: The right-to-left sequence, the sideways signs, the overlap around O, the irregular gaps and the wear. Powell, page 32, figure 2 and transcription, checked against both photos, gives ΑΤΑΛΟΤΑΤΑ. In reading order, Α occupies 1, 3, 7, 9 and Ο occupies 5. Position guidance is in native text only. The drawing was neither traced nor reproduced.
+- Style/layout-only inputs: None. Modern museum cases and background objects are incidental.
+
+| Subject | Actual subject reference or data | Details to preserve | Verdict |
+| --- | --- | --- | --- |
+| Two views of the verse on A 192 | assets/alpha/dipDet.jpg, assets/alpha/d0.jpg with SHA-256 above | The right-to-left sequence, the sideways signs, the overlap around O, the irregular gaps and the wear. Powell, page 32, figure 2 and transcription, checked against both photos, gives ΑΤΑΛΟΤΑΤΑ. In reading order, Α occupies 1, 3, 7, 9 and Ο occupies 5. Position guidance is in native text only. The drawing was neither traced nor reproduced. | Pass |
+
+#### 3. Generation or transformation
+
+- Operation: crop/compression only
+- Reviewed data/code paths and versions: Direct source photographs above, no generated geometry.
+- Every actual input path and SHA-256: [docs/research/assets/alpha/dipDet.jpg](assets/alpha/dipDet.jpg) · SHA-256 f7f76f08e1af5cd57a0cf16ba70e5f8fa6fc10ddb3a19f7f38b60a42490d7a49<br>[docs/research/assets/alpha/d0.jpg](assets/alpha/d0.jpg) · SHA-256 18039fbf33ec9c699b6e8f7cae1d9e20933bd7de6726e4b612401fc884b6412f
+- Tool/model/date: Node.js and Sharp, 2026-12-24. No generative model.
+- Exact transformation
+
+```text
+No generation. Crop the original web renditions without mirroring. Use x 218 y 210 and x 359 y 230 respectively, each 390 × 165. Stack in that order with a six-pixel cream separator. JPEG 97, 4:4:4. Release the plate under CC BY-SA 4.0.
+```
+
+- Candidate review: The glare crosses different letters in each view. A single frame would overstate legibility. The plate keeps both angles, without restoring scratches, painting annotations over the letters or joining the two photographs into an invented continuous inscription.
+
+#### 4. Accepted final image
+
+| Reference used | Accepted final |
+| --- | --- |
+| ![Reference for media.alpha.word](assets/alpha/dipDet.jpg)<br>![Reference for media.alpha.word](assets/alpha/d0.jpg) | ![Accepted final for media.alpha.word](../../public/images/alpha/word.jpg) |
+
+- Final master path, dimensions, and SHA-256: [public/images/alpha/word.jpg](../../public/images/alpha/word.jpg) · 390 × 336 · 03faa6f9be50e93d596a09de28d44c61c238164932eba56d1f5c1cbd6796045e
+- Runtime and SHA-256: [public/images/alpha/word.jpg](../../public/images/alpha/word.jpg) · 03faa6f9be50e93d596a09de28d44c61c238164932eba56d1f5c1cbd6796045e
+- Optimized fallback and SHA-256: [public/images/optimized/alpha/word.optimized.jpg](../../public/images/optimized/alpha/word.optimized.jpg) · 83759 bytes · 03faa6f9be50e93d596a09de28d44c61c238164932eba56d1f5c1cbd6796045e
+- Reviewer/date/status: Chronos visual author, AI-assisted, 2026-12-24, passed source and derivative comparison. Owner review of the release candidate remains pending.
+- Subject coverage verdict: yes. The cited sources cover each featured object or location.
+- Subject fidelity verdict: yes. The right-to-left sequence, the sideways signs, the overlap around O, the irregular gaps and the wear. Powell, page 32, figure 2 and transcription, checked against both photos, gives ΑΤΑΛΟΤΑΤΑ. In reading order, Α occupies 1, 3, 7, 9 and Ο occupies 5. Position guidance is in native text only. The drawing was neither traced nor reproduced.
+- Fidelity verdict: pass. No restored signs, unsupported transfer routes or inferred political boundaries.
+- Lesson-size verdict: pass for visual comparison of the delivered full image and the 330-pixel fitted derivative. The target features remain distinct. Fine writing can be inspected in the larger view and its meaning stays in native prose. This comparison does not substitute for the owner’s hosted review.
+- Comparison verdict — intentional changes: Crop the original web renditions without mirroring. Use x 218 y 210 and x 359 y 230 respectively, each 390 × 165. Stack in that order with a six-pixel cream separator. JPEG 97, 4:4:4. Release the plate under CC BY-SA 4.0.
+- Comparison verdict — unsupported details checked: The glare crosses different letters in each view. A single frame would overstate legibility. The plate keeps both angles, without restoring scratches, painting annotations over the letters or joining the two photographs into an invented continuous inscription.
+
+### `media.alpha.locator` — Athens, Crete and Tyre
+
+#### 1. Reasoning and source basis
+
+- Teaching job and historical limits: Locate the written objects relative to the Phoenician coast. The mainland shoreline, Crete and northern Africa place the eastern Mediterranean between continents. Modern geography only.
+- Governing claim IDs: claim.alpha.jug, claim.alpha.coast, claim.alpha.bowl, claim.alpha.borrowing
+- Factual and image sources: source.alpha.earth, source.alpha.athens, source.alpha.tyre, source.alpha.jug, source.alpha.bowl, source.alpha.coast
+- Depiction boundary and comparison: WGS84 coverage 16–40° E, 28–41° N. Athens near 23.73 E, 37.97 N and Tyre near 35.19 E, 33.27 N are city-level points. The long island south of Athens is Crete. Permitted labels are Athens, Crete, Tyre, Mediterranean Sea, Africa and Asia. UNESCO [Athens](https://whc.unesco.org/en/list/404/maps/) and [Tyre](https://whc.unesco.org/en/list/299/), and the [GeoNames city record](https://www.geonames.org/267008/tyre.html) cross-check the urban locations. UNESCO supplied facts only. The rounded Tyre location credits GeoNames under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). No proposed route, point of origin, ancient coastline or territorial boundary.
+
+#### 2. Reference image or reviewed data actually used
+
+| Reference preview or data | Origin and permitted use, accessed 2026-12-24 |
+| --- | --- |
+| [Clipped geographic data](assets/alpha/geography.json) · [Versioned renderer](../../scripts/media/alpha-locator.mjs) | [Natural Earth v5.1.2](https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2/geojson) · [public domain](https://www.naturalearthdata.com/about/terms-of-use/) |
+
+- Repository research copies and SHA-256: [docs/research/assets/alpha/geography.json](assets/alpha/geography.json) · SHA-256 e168454f517cec9ff53ed6a9d9159a01c7927c923547c8032c89f368f18571a8<br>[scripts/media/alpha-locator.mjs](../../scripts/media/alpha-locator.mjs) · SHA-256 00267244170140a583d244368f0fb28429302ff391901c6b86c86870564f6272
+- Edit mode: deterministic/native/vector rendering. 
+- Visual relationship to preserve: WGS84 coverage 16–40° E, 28–41° N. Athens near 23.73 E, 37.97 N and Tyre near 35.19 E, 33.27 N are city-level points. The long island south of Athens is Crete. Permitted labels are Athens, Crete, Tyre, Mediterranean Sea, Africa and Asia. UNESCO [Athens](https://whc.unesco.org/en/list/404/maps/) and [Tyre](https://whc.unesco.org/en/list/299/), and the [GeoNames city record](https://www.geonames.org/267008/tyre.html) cross-check the urban locations. UNESCO supplied facts only. The rounded Tyre location credits GeoNames under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). No proposed route, point of origin, ancient coastline or territorial boundary.
+- Style/layout-only inputs: Akkad locator palette as a guide. Geographic shape and positions come from the data above.
+
+| Subject | Actual subject reference or data | Details to preserve | Verdict |
+| --- | --- | --- | --- |
+| Athens, Crete and Tyre | assets/alpha/geography.json, ../../scripts/media/alpha-locator.mjs with SHA-256 above | WGS84 coverage 16–40° E, 28–41° N. Athens near 23.73 E, 37.97 N and Tyre near 35.19 E, 33.27 N are city-level points. The long island south of Athens is Crete. Permitted labels are Athens, Crete, Tyre, Mediterranean Sea, Africa and Asia. UNESCO [Athens](https://whc.unesco.org/en/list/404/maps/) and [Tyre](https://whc.unesco.org/en/list/299/), and the [GeoNames city record](https://www.geonames.org/267008/tyre.html) cross-check the urban locations. UNESCO supplied facts only. The rounded Tyre location credits GeoNames under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). No proposed route, point of origin, ancient coastline or territorial boundary. | Pass |
+
+#### 3. Generation or transformation
+
+- Operation: deterministic/native/vector rendering
+- Reviewed data/code paths and versions: [docs/research/assets/alpha/geography.json](assets/alpha/geography.json) · SHA-256 e168454f517cec9ff53ed6a9d9159a01c7927c923547c8032c89f368f18571a8<br>[scripts/media/alpha-locator.mjs](../../scripts/media/alpha-locator.mjs) · SHA-256 00267244170140a583d244368f0fb28429302ff391901c6b86c86870564f6272
+- Every actual input path and SHA-256: [docs/research/assets/alpha/geography.json](assets/alpha/geography.json) · SHA-256 e168454f517cec9ff53ed6a9d9159a01c7927c923547c8032c89f368f18571a8<br>[scripts/media/alpha-locator.mjs](../../scripts/media/alpha-locator.mjs) · SHA-256 00267244170140a583d244368f0fb28429302ff391901c6b86c86870564f6272
+- Tool/model/date: Node.js and Sharp, 2026-12-24. No generative model.
+- Exact transformation
+
+```text
+No generation. Render the supplied Natural Earth 5.1.2 modern land rings at 1:50m scale and an inset at 1:110m. Clip to the documented geographic extents, preserve four decimal places and project linearly within each view. Frame the enlargement in the inset using exactly the same bounds. Color the sea blue and land ochre, add restrained paper grain, draw only the reviewed labels, and export the 1440 × 960 master to PNG and a quality 95 runtime JPEG. Run node scripts/media/alpha-locator.mjs.
+```
+
+- Candidate review: The inset at lower left keeps the Mediterranean shore at Tyre, the Crete label and both city marks fully visible. No route arrow was added.
+
+#### 4. Accepted final image
+
+| Reference used | Accepted final |
+| --- | --- |
+| [Clipped geographic data](assets/alpha/geography.json) · [Versioned renderer](../../scripts/media/alpha-locator.mjs) | ![Accepted final for media.alpha.locator](assets/alpha/locator.png) |
+
+- Final master path, dimensions, and SHA-256: [docs/research/assets/alpha/locator.png](assets/alpha/locator.png) · 1440 × 960 · 0fb97aff5e63d6c6c2249cf05592c65ea3a248f1f7fa9e2deef2ecf3836513f7
+- Runtime and SHA-256: [public/images/alpha/locator.jpg](../../public/images/alpha/locator.jpg) · b3850477fff48de2cb9bb59a654e932dacde0ef491822b8efe1cf78b1994781d
+- Optimized fallback and SHA-256: [public/images/optimized/alpha/locator.optimized.jpg](../../public/images/optimized/alpha/locator.optimized.jpg) · 649022 bytes · b3850477fff48de2cb9bb59a654e932dacde0ef491822b8efe1cf78b1994781d
+- Reviewer/date/status: Chronos visual author, AI-assisted, 2026-12-24, passed source and derivative comparison. Owner review of the release candidate remains pending.
+- Subject coverage verdict: yes. The cited sources cover each featured object or location.
+- Subject fidelity verdict: yes. WGS84 coverage 16–40° E, 28–41° N. Athens near 23.73 E, 37.97 N and Tyre near 35.19 E, 33.27 N are city-level points. The long island south of Athens is Crete. Permitted labels are Athens, Crete, Tyre, Mediterranean Sea, Africa and Asia. UNESCO [Athens](https://whc.unesco.org/en/list/404/maps/) and [Tyre](https://whc.unesco.org/en/list/299/), and the [GeoNames city record](https://www.geonames.org/267008/tyre.html) cross-check the urban locations. UNESCO supplied facts only. The rounded Tyre location credits GeoNames under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). No proposed route, point of origin, ancient coastline or territorial boundary.
+- Fidelity verdict: pass. No restored signs, unsupported transfer routes or inferred political boundaries.
+- Lesson-size verdict: pass for visual comparison of the delivered full image and the 330-pixel fitted derivative. The inset, site labels and named geographic anchors remain separate and readable. Text carries the spatial comparison in both themes. This comparison does not substitute for the owner’s hosted review.
+- Comparison verdict — intentional changes: Render the supplied Natural Earth 5.1.2 modern land rings at 1:50m scale and an inset at 1:110m. Clip to the documented geographic extents, preserve four decimal places and project linearly within each view. Frame the enlargement in the inset using exactly the same bounds. Color the sea blue and land ochre, add restrained paper grain, draw only the reviewed labels, and export the 1440 × 960 master to PNG and a quality 95 runtime JPEG. Run node scripts/media/alpha-locator.mjs.
+- Comparison verdict — unsupported details checked: The inset at lower left keeps the Mediterranean shore at Tyre, the Crete label and both city marks fully visible. No route arrow was added.
+
+### media.alpha.hero — Opening painting
+
+#### 1. Reasoning and source basis
+
+The rush of a turn gives a reason to care which dancer the scratched verse honors.
+
+claim.alpha.verse, claim.alpha.prize. [National Archaeological Museum, A 192](https://olympicgames.culture.gov.gr/en/epathla/4_EAM_A192.html) and J. N. Coldstream, Geometric Greece, fig. 36d and discussion of linked dancers with skirts and long hair. See also [Metropolitan Museum Journal 41, discussion of linked dance and the Dipylon inscription](https://resources.metmuseum.org/resources/metpublications/pdf/Hoplites_Horses_and_a_Comic_Chorus_The_Metropolitan_Museum_Journal_v_41_2006.pdf#page=4).
+
+Two imagined dancers moving together. No claim that either won, that the prize was awarded, or that this dance, dress color or gathering is recorded. The inscription appears separately.
+
+#### 2. Reference image or reviewed data actually used
+
+Text-led atmospheric reconstruction. The historical inputs are the passages and factual relationships above, reviewed 2026-12-24. No image was used as a generation input. No named object, physical specimen or measured site was reproduced. The crop below is an output check. It is not source evidence.
+
+#### 3. Generation or transformation
+
+Original Chronos artwork, OpenAI ImageGen, 2026-12-24. Public display, cropping and compression permitted. The initial generation batch could not be recovered from the tool result. The retained generation used the same brief. No scanned or photographed input.
+
+```text
+One original wide landscape 16:9 historical oil painting for the Chronos collection. A sophisticated contemporary museum painter with bold broken brushwork: visible loaded bristle marks and scumbles, lost and found edges, a few tactile impasto ridges catching low raking sunlight. Mature, dramatic, urgent and deeply human. Chiaroscuro with an earthy restrained palette, oxidized green-blue half shadows, rich umber and subtle warm golden light. A luminous focal point against large expressive, quiet shapes. No airbrushed surfaces, 3D render, photo, illustration outlines, comic book, kids' storybook colors, ornamental borders, words, signature, letters or diagrams. Full bleed, unframed. Compose for a very wide landscape crop with the key subject centered in the middle horizontal band, also working with the two ends trimmed. A dance in Greece, late eighth century BCE. Close, kinetic, breathing space, a dance line taking a quick lateral step through golden dust at twilight. Two young adult Aegean women with brown olive skin, expressive strong Mediterranean features and dark loose hair streaming behind, in long simple belted woven dresses in muted terracotta and faded indigo. Their adjacent hands linked at waist level. One sharply lit face almost in profile, intent on the approaching turn, a flicker of joy, another framed behind her. Crop at the hips, arms lead diagonally, spectators barely a blur of shadows, no architecture, trophy, jug, written characters, classical marble, jewelry, florid drapery or other identifiable artefacts. This is an imagined moment, no specific named dancer or dance.
+```
+
+#### 4. Accepted final image
+
+| Wide lesson crop | Full master and phone composition |
+| --- | --- |
+| ![Wide composition](assets/alpha/hero-wide.jpg) | ![Opening painting](assets/alpha/hero.png) |
+
+- Master docs/research/assets/alpha/hero.png (1672 × 941), SHA-256 a9a136aaa3e0678a182c8e317c5fda9dee6d5f7974432a44ccc20e94579835a3.
+- Runtime JPEG public/images/lessons/alpha/hero.jpg (quality 95, 4:4:4), SHA-256 614cb4a5cdcb6b60d2474543c59f6516e0625c3ae59605f900d04e905764398a.
+- Reviewer/date/status: Chronos editorial review, 2026-12-24, accepted for the release candidate under Carlin’s approved brief.
+- Fidelity verdict: Two imagined dancers moving together. No claim that either won, that the prize was awarded, or that this dance, dress color or gathering is recorded. The inscription appears separately. A high desktop crop retains both faces in motion. No measured detail or historical writing asserted.
+- Optimized fallback public/images/optimized/alpha/hero.optimized.jpg, SHA-256 614cb4a5cdcb6b60d2474543c59f6516e0625c3ae59605f900d04e905764398a.
+
+## Final sign-off
+
+Research checkpoint response (owner touchpoint 1): approved 2026-12-24.  
+Prototype approval (owner touchpoint 2): approved 2026-12-24 at [this revision](https://github.com/dev-vibe/chronos-learning/commit/8c83416d8ed64e1e3f28bb7a64ac1414361d8db6).  
+Implementation and release gates: pending  
+Publication: [PR #125](https://github.com/dev-vibe/chronos-learning/pull/125), pending media release and merge  
+Owner hosted check (owner touchpoint 3): pending
