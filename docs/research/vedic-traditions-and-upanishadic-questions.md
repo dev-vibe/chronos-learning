@@ -1,5 +1,7 @@
 # Vedic Traditions and Upanishadic Questions research and editorial note
 
+> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+
 ## Owner decision card (Stage 3B)
 
 **In an early Upanishad, a pupil is driving away a thousand cows with gold tied to their horns. His teacher has claimed the prize before anyone has asked him a question.**
@@ -129,3 +131,85 @@ Web searches across approximately 1976–2026 included “Janaka cows gold”, �
 **Packet shared** · Prepared 2026-12-24 for [draft PR #130](https://github.com/dev-vibe/chronos-learning/pull/130). This note is the packet.
 **Product-owner response** · Pending.
 **Follow-up research and disposition** · None requested. Stop at Stage 3B.
+
+## Direction approval
+
+Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+
+[Approved packet](https://github.com/dev-vibe/chronos-learning/blob/2854d5e634c9160c1824a0a3ab4709f1faaac42d/docs/research/vedic-traditions-and-upanishadic-questions.md)
+
+## Claim ledger
+
+| Claim | Reading | Support |
+| --- | --- | --- |
+| claim.wh34.story1 | In the Brihadaranyaka Upanishad, Yajnavalkya sends his pupil away with Janaka’s prize herd and admits that he wants the cows. | source.wh34.olivelle, source.wh34.hume, source.wh34.iit, source.wh34.black |
+| claim.wh34.story2 | At Janaka’s sacrifice the first challenger asks about overcoming death, and Yajnavalkya links the reciting priest, speech and fire in his answer. | source.wh34.olivelle, source.wh34.iit, source.wh34.hume |
+| claim.wh34.story3 | After discussing hands and action, the speakers withdraw to discuss a person’s fate, and the narrator reports their teaching about karma and becoming. | source.wh34.olivelle, source.wh34.hume, source.wh34.iit, source.wh34.black, source.wh34.medhananda |
+| claim.wh34.story4 | Vedic teachers passed on the early Upanishads orally, and the Brihadaranyaka Upanishad also portrays Janaka receiving instruction from Yajnavalkya. | source.wh34.black, source.wh34.olivelle, source.wh34.appleton, source.wh34.wynne |
+| claim.wh34.story5 | In the royal dialogue Yajnavalkya connects desire, resolve and action, identifies the self with brahman and describes freedom from return before Janaka offers a thousand. | source.wh34.olivelle, source.wh34.hume, source.wh34.iit, source.wh34.black, source.wh34.medhananda |
+
+## Central claim support
+
+| Claim | Source | Locator | Review |
+| --- | --- | --- | --- |
+| claim.wh34.story1 | source.wh34.olivelle | Passage — Q1–6. Introduction pp. 10–15, especially Chronology, geography and Fig. 2. BU 3.1.1–6, 3.2.7–13, 4.1.1, 4.3.1, 4.4.3–7. Oral transmission, regional setting, rank, prize, challenge, action, self, return and offer | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh34.story1 | source.wh34.hume | Passage — Q2–6. BU 3.1.1–3, 3.2.7–8, 13, 4.4.1–7. Brackets around gold at the outset and cattle in the final gift. Preface opening for inherited reading | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh34.story1 | source.wh34.iit | Passage — Q2–3, Q6. Number, *pāda*, pupil, priest, hand, action formula in both settings | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh34.story1 | source.wh34.black | Passage — Q1–5. Introduction, §§1a, 2, 3–6, especially BU 4.4.5 in the self discussion, karma in 3.2.13 and the distinction between immortality and later liberation | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh34.story2 | source.wh34.olivelle | Passage — Q1–6. Introduction pp. 10–15, especially Chronology, geography and Fig. 2. BU 3.1.1–6, 3.2.7–13, 4.1.1, 4.3.1, 4.4.3–7. Oral transmission, regional setting, rank, prize, challenge, action, self, return and offer | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh34.story2 | source.wh34.iit | Passage — Q2–3, Q6. Number, *pāda*, pupil, priest, hand, action formula in both settings | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh34.story2 | source.wh34.hume | Passage — Q2–6. BU 3.1.1–3, 3.2.7–8, 13, 4.4.1–7. Brackets around gold at the outset and cattle in the final gift. Preface opening for inherited reading | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh34.story3 | source.wh34.olivelle | Passage — Q1–6. Introduction pp. 10–15, especially Chronology, geography and Fig. 2. BU 3.1.1–6, 3.2.7–13, 4.1.1, 4.3.1, 4.4.3–7. Oral transmission, regional setting, rank, prize, challenge, action, self, return and offer | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh34.story3 | source.wh34.hume | Passage — Q2–6. BU 3.1.1–3, 3.2.7–8, 13, 4.4.1–7. Brackets around gold at the outset and cattle in the final gift. Preface opening for inherited reading | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh34.story3 | source.wh34.iit | Passage — Q2–3, Q6. Number, *pāda*, pupil, priest, hand, action formula in both settings | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh34.story3 | source.wh34.black | Passage — Q1–5. Introduction, §§1a, 2, 3–6, especially BU 4.4.5 in the self discussion, karma in 3.2.13 and the distinction between immortality and later liberation | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh34.story3 | source.wh34.medhananda | Passage — Q3–5. pp. 2–5, §1.1, nn. 4–5. Character formation and future consequences both possible. Return distinguished from freedom. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh34.story4 | source.wh34.black | Passage — Q1–5. Introduction, §§1a, 2, 3–6, especially BU 4.4.5 in the self discussion, karma in 3.2.13 and the distinction between immortality and later liberation | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh34.story4 | source.wh34.olivelle | Passage — Q1–6. Introduction pp. 10–15, especially Chronology, geography and Fig. 2. BU 3.1.1–6, 3.2.7–13, 4.1.1, 4.3.1, 4.4.3–7. Oral transmission, regional setting, rank, prize, challenge, action, self, return and offer | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh34.story4 | source.wh34.appleton | Passage — Q2, Q5. Manuscript pp. 27–28, nn. 54–56. Janaka, gift-giving and dialogue as marks of kingship | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh34.story4 | source.wh34.wynne | Passage — Q1, Q5. Discussion of Kātyāyana and Patañjali through BU 3.2.13 and ritual purity. Circulation and composition can differ | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh34.story5 | source.wh34.olivelle | Passage — Q1–6. Introduction pp. 10–15, especially Chronology, geography and Fig. 2. BU 3.1.1–6, 3.2.7–13, 4.1.1, 4.3.1, 4.4.3–7. Oral transmission, regional setting, rank, prize, challenge, action, self, return and offer | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh34.story5 | source.wh34.hume | Passage — Q2–6. BU 3.1.1–3, 3.2.7–8, 13, 4.4.1–7. Brackets around gold at the outset and cattle in the final gift. Preface opening for inherited reading | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh34.story5 | source.wh34.iit | Passage — Q2–3, Q6. Number, *pāda*, pupil, priest, hand, action formula in both settings | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh34.story5 | source.wh34.black | Passage — Q1–5. Introduction, §§1a, 2, 3–6, especially BU 4.4.5 in the self discussion, karma in 3.2.13 and the distinction between immortality and later liberation | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh34.story5 | source.wh34.medhananda | Passage — Q3–5. pp. 2–5, §1.1, nn. 4–5. Character formation and future consequences both possible. Return distinguished from freedom. | Codex research pass close-reviewed 2026-12-24 |
+
+## Content triage
+
+Can a teacher who wants a thousand cows teach a king to be free of desire?
+
+Kid’s answer — The teacher who wanted the cows taught that what we want shapes what we do and that letting go of desire could end rebirth.
+
+Keep the five turns below. Reserve the wider scholarship and challenges above for author reference.
+
+## Learning blueprint
+
+Retrieve: lesson.animals.domestication-and-pastoralism — Why did the herders at Ganj Dareh keep so many female goats alive?
+Extend: Tell the cattle story from the pupil’s point of view. Where would you have to stop because the pupil was away with the herd?
+Revisit: According to Yajnavalkya, what can happen when a person lets go of every desire?
+Reasoning progression: Trace a decision back to the desire that set it in motion.
+Transfer plan: Imagine a scholar turns down the cows to win the king’s praise. Would Yajnavalkya say the scholar is free of desire? Use his teaching to explain why in one or two sentences.
+Completion versus mastery: Both attempts count. Look for the reasoning in this example, allowing other defensible readings. The scholar still wants the king’s praise. A strong answer connects that wish to the decision to turn down the cows, just as wanting the herd led Yajnavalkya to send his pupil after it.
+
+## Section/component storyboard
+
+| Section | Heading | Form | Teaching point |
+| --- | --- | --- | --- |
+| section.wh34.story1 | The pupil takes the prize | prose | In the Brihadaranyaka Upanishad, Yajnavalkya sends his pupil away with Janaka’s prize herd and admits that he wants the cows. |
+| section.wh34.story2 | The king’s priest challenges Yajnavalkya | prose | At Janaka’s sacrifice the first challenger asks about overcoming death, and Yajnavalkya links the reciting priest, speech and fire in his answer. |
+| section.wh34.story3 | Two scholars step away | prose | After discussing hands and action, the speakers withdraw to discuss a person’s fate, and the narrator reports their teaching about karma and becoming. |
+| section.wh34.story4 | The king becomes a pupil | prose | Vedic teachers passed on the early Upanishads orally, and the Brihadaranyaka Upanishad also portrays Janaka receiving instruction from Yajnavalkya. |
+| section.wh34.story5 | Desire and another life | prose | In the royal dialogue Yajnavalkya connects desire, resolve and action, identifies the self with brahman and describes freedom from return before Janaka offers a thousand. |
+| section.wh34.think | Your turn | prompt | Trace a decision back to the desire that set it in motion. |
+
+## Prototype review
+
+Owner decision pending. Media intentions only.
+
+Opening painting — From just behind a pupil’s shoulder, a herd streams away across the plain. Gold catches the light on the nearest horns. Beyond the moving cattle, scholars turn on the one teacher who has stayed put. Reconstruct the action without inventing coins or a palace.
+
+Locator — Locate the Ganges plain in northern South Asia. Shade Kuru and Panchala to the west and Videha farther east, leaving the meeting place open.
+
+Evidence — In section 3, pair the hands that grasp in Brihadaranyaka Upanishad 3.2.7–8 with the hand the teacher asks for in 3.2.13. Show the two men stepping away from the gathering, leaving their private words unheard.
+
+Possible card — A thousand cows for the wisest scholar, then a thousand cows for a lesson on letting go of desire.
