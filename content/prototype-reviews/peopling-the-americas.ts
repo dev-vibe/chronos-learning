@@ -8,7 +8,7 @@ export const wh5Review: LessonPrototypeReview = {
     {
       "sectionId": "section.wh5.story1",
       "kind": "reconstruction",
-      "purpose": "A low view across wet lakeshore mud at White Sands. Light from one side catches a large paw print pressed into part of a human footprint. Beyond it, shallow water meets the distant mountains. Keep both walkers out of view and check the overlap against the original TH3 photograph before painting.",
+      "purpose": "Sweep across the Ice Age lake at White Sands from the level of a large canid just lifting a wet paw out of a human track. The animal fills one side of the painting in profile, wind in its coat. Beyond it the lake shines under storm clouds and the distant mountains catch the last sun. Show no humans or chase. Check the overlap against TH3, and label the animal’s appearance as imagined.",
       "status": "planned"
     },
     {

@@ -8,7 +8,7 @@ describe('lesson publication plan', () => {
     expect(plan).toMatchObject({
       journeyId: 'journey.world-history',
       entryId: 'entry.world-history.multiple-origins',
-      journeyPosition: 4,
+      journeyPosition: 5,
       required: true,
       requiredPromptIds: ['prompt.farming.multi.what-regions-show', 'prompt.farming.multi.one-region-evidence'],
       cardIds: [],

@@ -208,10 +208,75 @@ Completion versus mastery: Both attempts count. Look for the reasoning in this e
 
 Owner decision pending. Media intentions only.
 
-Opening painting — A low view across wet lakeshore mud at White Sands. Light from one side catches a large paw print pressed into part of a human footprint. Beyond it, shallow water meets the distant mountains. Keep both walkers out of view and check the overlap against the original TH3 photograph before painting.
+Opening painting — Sweep across the Ice Age lake at White Sands from the level of a large canid just lifting a wet paw out of a human track. The animal fills one side of the painting in profile, wind in its coat. Beyond it the lake shines under storm clouds and the distant mountains catch the last sun. Show no humans or chase. Check the overlap against TH3, and label the animal’s appearance as imagined.
 
 Locator — Locate Siberia, Alaska, western Canada and White Sands on two views of North America. Compare the broad land of Beringia and the joined ice sheets around 23,000 years ago with the inland gap around 13,000 years ago. Leave the Pacific coast visible without drawing a known trail.
 
 Evidence — In section 2, use the USGS trench photograph by Pigati and Springer to locate the layers with footprints and the seeds collected nearby. Pair a water plant seed with a grain of tree pollen at separate scales.
 
 Possible card — A paw pressed into a footprint tells us which step came first. Seeds and pollen in the mud put the walks thousands of years before the gap in Canada reopened.
+
+## Learner-prototype review
+
+Prototype lesson ID: lesson.humans.peopling-americas
+
+Integrated preview commit: ef7b267eff794ec199082e8057f798b98afdcf2a
+
+Preview route: https://chronos-learning-1nb03tihu-dev-vibes-projects.vercel.app/learn/lesson.humans.peopling-americas
+
+Validation tier: high-risk
+
+Deterministic prototype gate: pass
+
+### Targeted passes (Stage 14D)
+
+Independent editorial reader with learner export, feedback, intended section points and takeaway. First pass before revisions.
+
+| Area | Finding |
+| --- | --- |
+| names | “Beringia” appears once. Use “land bridge” throughout. Keep Kim Pasqual-Charlie’s name to credit her account. |
+| points | “Some left prints so small” leaves out the range of sizes across layers. “One promising way south ran” sounds settled. Say the coast may have offered a way past the ice. |
+| words | “The team in 2026” needs a clear distinction between the year of the estimate and the age of the tracks. “Before c. 13,000 BCE” introduces a third date in a different system. |
+| questions | Q1 repeats “already thousands of years old.” Retry A asks “How old were the footprints when …” and assumes they already existed. Ask learners to compare both dates. Q2 requires a useful new comparison. Drop the broken starter “That path would have opened .” |
+
+Made the coastal route conditional. A date for ice closure is not a date for people crossing. The hint includes an ellipsis rendered correctly in the app.
+
+### Kid read (Stage 14C)
+
+Independent editorial read. The cold reader had the story only before retelling, followed by the questions and then the options. These are proxy readers. No child participated.
+
+Unaided retelling and first reaction — There’s a paw print right inside somebody’s footprint in New Mexico, and even little kids walked there over 20,000 years ago. That’s way before a path opened in the ice up north, so maybe people went along the coast, but that’s a guess. I got mixed up when they switched to the gap closing even longer ago.
+
+First restatements in the reader’s words — 1. Which happened first, the footprints or the gap opening back up? Yes. 2. Use the ages to tell if that made-up coast path opened early enough for those people. Yes.
+
+Answers — 1. C. Even the newest prints were about 21,700 years old and the gap only reopened 13,800 years ago. 2. No. The path would have opened 18,000 years ago, at least 3,700 years too late.
+
+Section points and picture — Paw — an animal stepped where someone had walked. Words — pollen, land and ice clues. Seeds — tree pollen helped check ages because lake plants took in old carbon. Land — you could walk to Alaska, though Acoma history differs. Gap — it opened too late, with a possible earlier chance. Coast — families might cross frozen water and fish in summer.
+
+Reader notes — I can see the paw squishing into the print. I’d tap land bridge. Going back to 26,000 years ago after the reopening threw me. The actual route is a guess.
+
+Independent feedback read — A asks me to check the prints’ age when the passage cleared in “The gap in the ice”. B sends me to “The trouble with seeds” for the team’s dates for the walks. I have to compare the dates myself.
+
+Question lint — no outstanding wording flags.
+
+### Author quality check (Stage 14B)
+
+Codex • 2026-12-24. Checked in the combined Learn preview. Final media and child feedback are still outstanding.
+
+| Area | Result | Evidence |
+| --- | --- | --- |
+| Mental model and meaning | pass | People may have followed the Pacific coast or crossed inland before the ice closed the gap, because they were already in New Mexico thousands of years before it reopened. |
+| Section points and headings | pass | A paw in a footprint → The trouble with seeds → Land between two continents → The gap in the ice → Along the Pacific coast |
+| Cumulative learning | pass | When the sea was lower, what still stood between the island travellers and Sahul? Compare the age of a footprint with the date a path opened to see whether people could have used it in time. |
+| Momentum and story | pass | How did people get as far south as New Mexico when ice blocked the way? Winter sea ice and summer access to marine food may have helped early coastal travel, though some former shores are submerged and the route remains unconfirmed. |
+| Cognitive load | pass | pollen, land bridge, ice sheets have word help. The reading uses five short sections. |
+| Prompt fit | pass | 1. C. Even the newest prints were about 21,700 years old and the gap only reopened 13,800 years ago. 2. No. The path would have opened 18,000 years ago, at least 3,700 years too late. |
+| Evidence reasoning and proportionality | pass | Low seas exposed land between Siberia and Alaska, and Kim Pasqual-Charlie distinguished an account of movement from the north in Acoma history from the Bering land bridge account. See the ledger and challenge audit for the limits. |
+| First encounter | pass | Paw — an animal stepped where someone had walked. Words — pollen, land and ice clues. Seeds — tree pollen helped check ages because lake plants took in old carbon. Land — you could walk to Alaska, though Acoma history differs. Gap — it opened too late, with a possible earlier chance. Coast — families might cross frozen water and fish in summer. |
+| Visual value | pass | In section 2, use the USGS trench photograph by Pigati and Springer to locate the layers with footprints and the seeds collected nearby. Pair a water plant seed with a grain of tree pollen at separate scales. |
+| Next action | pass | Opened via the dropdown. Both attempts unlock Finish. The saved result survives reload. |
+| Research integrity | pass | Explicit source links and locators above. Retain the scope and exceptions in the research ledger. |
+| Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
+| Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
+
+Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.
