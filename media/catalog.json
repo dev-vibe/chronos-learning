@@ -73,6 +73,18 @@
       ]
     },
     {
+      "id": "media.alpha.merchant-ship",
+      "collection": "alpha",
+      "sourcePath": "public/images/lessons/alpha/merchant-ship.jpg",
+      "fallbackPath": "/images/optimized/alpha/merchant-ship.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        800,
+        1600
+      ]
+    },
+    {
       "id": "media.alpha.word",
       "collection": "alpha",
       "sourcePath": "public/images/alpha/word.jpg",

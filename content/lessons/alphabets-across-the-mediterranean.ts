@@ -449,5 +449,15 @@ const lesson: Lesson = {
 };
 
 export const alphaContent: AuthoredContentModule = {
-  sources, claims, lessons: [lesson], prompts, media, cards: [card],
+  sources, claims, lessons: [lesson], prompts, media: [...media, {
+    id: 'media.alpha.merchant-ship',
+    locator: mediaLocator('media.alpha.merchant-ship'),
+    alt: 'A sailor tosses a rope from a ship loaded with clay jars to a man reaching up from a small boat.',
+    depictionMode: 'evidence-based-reconstruction',
+    depictionLabel: 'A Phoenician ship comes in',
+    rightsLabel: 'Chronos · AI-assisted illustration',
+    sourceIds: ['source.alpha.coast', 'source.alpha.contact'],
+    reviewStatus: 'approved',
+    visualBriefRef: 'docs/research/alphabets-across-the-mediterranean.md#image-lifecycle'
+  }], cards: [card],
 };

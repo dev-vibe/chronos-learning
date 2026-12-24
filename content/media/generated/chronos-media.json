@@ -346,6 +346,77 @@
       }
     },
     {
+      "id": "media.alpha.merchant-ship",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/alpha/merchant-ship.optimized.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        "variants": [
+          {
+            "objectKey": "alpha/media.alpha.merchant-ship/3251c06e7749c9c3/optimized/ql-v1/480w-webp-lossless-89846401948658c9.webp",
+            "mimeType": "image/webp",
+            "bytes": 237360,
+            "sha256": "89846401948658c9eba4ea9dda3ef6fecebf61faca013ac1721c5d61a99c29ef",
+            "width": 480,
+            "height": 270,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "alpha/media.alpha.merchant-ship/3251c06e7749c9c3/optimized/ql-v1/800w-webp-lossless-cf188e9fb81a634d.webp",
+            "mimeType": "image/webp",
+            "bytes": 662186,
+            "sha256": "cf188e9fb81a634d7935c0ec87ca570155d6628767ec287f6722394e95db6998",
+            "width": 800,
+            "height": 450,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "alpha/media.alpha.merchant-ship/3251c06e7749c9c3/optimized/ql-v1/1600w-source-jpeg-3251c06e7749c9c3.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 731416,
+            "sha256": "3251c06e7749c9c320a662273142016ab8095d2f80a97c2b3d026561eb116257",
+            "width": 1600,
+            "height": 900,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "media.alpha.word",
       "locator": {
         "provider": "object-storage",

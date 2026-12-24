@@ -517,7 +517,41 @@ No generation. Render the supplied Natural Earth 5.1.2 modern land rings at 1:50
 - Comparison verdict — intentional changes: Render the supplied Natural Earth 5.1.2 modern land rings at 1:50m scale and an inset at 1:110m. Clip to the documented geographic extents, preserve four decimal places and project linearly within each view. Frame the enlargement in the inset using exactly the same bounds. Color the sea blue and land ochre, add restrained paper grain, draw only the reviewed labels, and export the 1440 × 960 master to PNG and a quality 95 runtime JPEG. Run node scripts/media/alpha-locator.mjs.
 - Comparison verdict — unsupported details checked: The inset at lower left keeps the Mediterranean shore at Tyre, the Crete label and both city marks fully visible. No route arrow was added.
 
-### media.alpha.hero — Opening painting
+### media.alpha.merchant-ship — A Phoenician ship comes in
+
+#### 1. Reasoning and source basis
+
+Give the exchange of sounds and letters a human setting without inventing a first teacher or a specific port.
+
+The harbor gives the reader a place to imagine how people who spoke different languages met. For `claim.alpha.coast` and `claim.alpha.borrowing`, see [Ira Spar, opening two paragraphs](https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/phoenicia-and-the-bible) (`source.alpha.coast`) and [Giorgos Bourogiannis, chapter 9, pp. 152–156](https://api.repository.cam.ac.uk/server/api/core/bitstreams/8f15416f-0e94-4e5f-a75c-a31103f90a12/content#page=163) (`source.alpha.contact`). The place, crew and arrival are imagined. No surviving account identifies the first teacher or the port where Greek speakers learned these letters.
+
+[Neil Puckett, discussion of figs. 29–31](https://oaktrust.library.tamu.edu/server/api/core/bitstreams/e52ee887-bafc-4969-ae26-137bfee2a5c0/content#page=90) describes high, curved ends on the round transports in a relief of the flight of Luli in 701 BCE. The relief shows furled sails on the warships only. [Ballard and colleagues, fig. 9 and the discussions of transport jars and stone anchors](https://web.mit.edu/deeparch/www/publications/papers/BallardEtAl2002.pdf) document the jar cargoes of two eighth-century wrecks off Ashkelon and suggest a mast and yard from the anchor positions. The precise sail, rigging and hull profile are artistic choices. The painting reproduces neither wreck.
+
+#### 2. Reference image or reviewed data actually used
+
+The cited material above informed the text brief. No visual input or reproduction of a specific find. Original Chronos illustration, approved for redistribution, cropping and compression.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-24. Original text-to-image composition. Carlin rejected the previous opening and approved this change in subject in the six-lesson review. This replaces `media.alpha.hero` in the opening. The first new composition was selected after comparison at both aspect ratios. The earlier proposal and decision record below are retained for context.
+
+```text
+Paint a single breathtaking panoramic historical adventure painting for the opening of Chronos. WIDE LANDSCAPE 16:9, full bleed. The middle 60 percent vertically must read as a complete 2.85:1 book-cover panorama when top and bottom are cropped: keep the essential action, heads and expressions in that middle band. A museum-scale painter's oil on rough linen, vigorous broad bristle marks, dragged dry paint, bright impasto flecks where the light cuts through. Sophisticated, natural, region-specific features and believable anatomy, atmospheric distance, a distinctive silhouette, a decisive instant caught in motion. Let some edges dissolve into shadow. No lettering, symbols, watermark, decorative borders or collage. No plastic digital rendering, no photography, no animation aesthetic, no children's-book sweetness, no brown wash. Never a close-up of an object or a hand. An exhilarating arrival by sea in an unnamed eastern Mediterranean harbor around 730 BCE. From just above water beside a little cargo boat we look up at the dark swelling wooden hull of a big Phoenician merchant ship gliding in very close, three-quarter view, its bow just left of center. High upcurving ends, one central mast, one huge rectangular off-white flax sail being gathered and billowing from a single transverse yard, sunlight glowing through folds, honest simple rigging. Make the hull feel massive, the bright sail entering from above the frame. At right animated dark-haired Levantine and Aegean sailors on two levels reaching to catch a thrown rope as the boats come alongside, faces intent, brown and olive skin, simple short belted linen tunics in off white, muted madder, dull indigo. Tapered terracotta transport jars with two small loop handles secured amidships. Beyond them, a busy sheltered bay with other small boats, pale low buildings on a rocky shore and blue distant hills in salt haze. Windblown sea spray in flecks of titanium white, ultramarine shadows and lucid viridian water with brilliant reflected ripples, vermilion accents in the fabrics. No marble temples, pirate ship, lateen sail, war ram, steering wheel, modern docks, flags or writing. Generic ship and town, no named monument. Every inch alive.
+```
+
+#### 4. Accepted final image
+
+| Wide lesson crop | Full painting |
+| --- | --- |
+| ![Wide preview](assets/alpha/merchant-ship-wide.jpg) | ![A sailor tosses a rope from a ship loaded with clay jars to a man reaching up from a small boat.](assets/alpha/merchant-ship.png) |
+
+- Master `docs/research/assets/alpha/merchant-ship.png`, 1672 × 941. SHA-256 `85c19f96a342306fd107d22bddfc963f11e4b4384926f0f7e08d3b6ef3bfbd77`.
+- Runtime `public/images/lessons/alpha/merchant-ship.jpg`, 1600 × 900, JPEG quality 89, 4:4:4. SHA-256 `3251c06e7749c9c320a662273142016ab8095d2f80a97c2b3d026561eb116257`.
+- Fallback `public/images/optimized/alpha/merchant-ship.optimized.jpg`, SHA-256 `3251c06e7749c9c320a662273142016ab8095d2f80a97c2b3d026561eb116257`.
+- Fidelity verdict: A sailor tosses a rope from a ship loaded with clay jars to a man reaching up from a small boat. Phoenician traders sailed between ports. We can imagine people swapping words here as well as goods. Wide crop anchored at 20% vertically. The phone view keeps the whole painting.
+- Reviewer/date/status: Chronos editorial pass, 2026-12-24. Ready for the owner's hosted review.
+
+### media.alpha.hero — Superseded opening, archived
 
 #### 1. Reasoning and source basis
 
@@ -559,7 +593,7 @@ Implementation and release gates: passed 2026-12-24. Publication preparation rec
 Publication: [PR #125](https://github.com/dev-vibe/chronos-learning/pull/125), awaiting hosted check and merge  
 Owner hosted check (owner touchpoint 3): pending
 
-### Delivery and ordinary access
+### Delivery and ordinary access before the painting revision
 
 Vercel Blob, release from [reviewed files](https://github.com/dev-vibe/chronos-learning/commit/d611935c44acfb25c78528ad19c9d5d3a985e220) on 2026-12-24. Scoped to `media.alpha.hero`, `media.alpha.locator`, `media.alpha.jug`, `media.alpha.word`. Verified private checksums and anonymous denial for 4 inputs, public MIME and SHA-256 for 8 variants, and 12 backup checksums. The generated receipt matched `b36926bac61c0c18d8f9dd2b4a03e897e69e9ef532d1261cc6b7cb215a262eba` and the offline delivery check passed.
 
