@@ -26,7 +26,7 @@ Long before farming, people who traveled invested in places they kept coming bac
 **Decision-changing caveat**  
 The broken pieces and the waste from making new ones make a good case for repair. We can follow that possibility without inventing a family, its route or its packing list.
 
-[Research packet](#recent-challenge-audit-stages-3a3b) · **Decision status** — awaiting Carlin’s direction. Approve as a whole or flag a change by number.
+[Research packet](#recent-challenge-audit-stages-3a3b) · **Decision status** — Direction approved. Prototype review pending.
 
 ## Work boundary
 
@@ -34,7 +34,7 @@ Lesson ID: `lesson.humans.ice-age-lifeways`
 Branch / draft PR: `lesson/lesson.humans.ice-age-lifeways` · [#124](https://github.com/dev-vibe/chronos-learning/pull/124)  
 Production order, dependency evidence and any owner constraint: [Queue](../content/lesson-production-queue.md) 170, Active on this head. No production dependency. Carlin requested parallel independent lessons on 2026-12-23. The main [registry](../../content/chronos.ts) contains Origins, Migrations and Sahul, with no existing Ice Age lifeways module. The [roster](../content/data/world-spine-canonical-roster.csv) supplies the canonical slot, no alias.  
 Research-note identity/version: living-through-the-ice-age · initial direction · 2026-12-23  
-Production record version: 2  
+Production record version: 2
 Journey/chapter/position: World History · chapter 01 · 4  
 Required or optional: Required when published. Draft only, no completion or registration in this increment.  
 Accountable reviewer: Carlin Aylsworth  
@@ -122,6 +122,6 @@ Searched the approximately 1976–2026 record through web-indexed specialist jou
 
 **Packet shared (date/link)** — 2026-12-23 · [draft PR #124](https://github.com/dev-vibe/chronos-learning/pull/124), which links the review revision.
 
-**Product-owner response (date and reference)** — Pending.
+**Product-owner response (date and reference)** — On 2026-12-24 Carlin replied “approved, all six” to the six direction packets, including [this version](https://github.com/dev-vibe/chronos-learning/blob/5715f6c47edefcf574b69aa7e03f41518413fd47/docs/research/living-through-the-ice-age.md).  
 
-**Follow-up research and disposition** — Awaiting direction. No learner prose, final visual choices or implementation.
+**Follow-up research and disposition** — No changes requested. Proceed to the unpublished prototype.
