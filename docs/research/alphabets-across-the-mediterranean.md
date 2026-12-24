@@ -24,7 +24,7 @@ People who met across the Mediterranean could take home a way of writing and cha
 **Decision-changing caveat**  
 The jug itself may have been the prize. We can read the dancer’s praise much better than the ending. We can also trace the letters more confidently than we can name the first person or port where the change took place.
 
-[Research packet](#recent-challenge-audit-stages-3a3b) · **Decision status** — Direction approved. Prototype review pending.
+[Research packet](#recent-challenge-audit-stages-3a3b) · **Decision status** — Direction, prototype and hosted release approved on 2026-12-24.
 
 ## Work boundary
 
@@ -399,7 +399,7 @@ No generation. Crop the 835 × 1000 web rendition to x 6, y 14, width 444, heigh
 - Final master path, dimensions, and SHA-256: [public/images/alpha/jug.jpg](../../public/images/alpha/jug.jpg) · 444 × 640 · 34713752976ff29c151c187437904c89efc384914b2839873752802ba5526b63
 - Runtime and SHA-256: [public/images/alpha/jug.jpg](../../public/images/alpha/jug.jpg) · 34713752976ff29c151c187437904c89efc384914b2839873752802ba5526b63
 - Optimized fallback and SHA-256: [public/images/optimized/alpha/jug.optimized.webp](../../public/images/optimized/alpha/jug.optimized.webp) · 116450 bytes · 3b4c427ca3c97ac16b2a52f5afbc7ff9a85f40db14b46acd810b788be3bb6ed3
-- Reviewer/date/status: Chronos visual author, AI-assisted, 2026-12-24, passed source and derivative comparison. Owner review of the release candidate remains pending.
+- Reviewer/date/status: Chronos visual author, AI-assisted, 2026-12-24, passed source and derivative comparison.
 - Subject coverage verdict: yes. The cited sources cover each featured object or location.
 - Subject fidelity verdict: yes. The intact profile from lip to foot, the band above the stripes and the scratches on the shoulder. No fill behind the neck or reconstruction of the handle.
 - Fidelity verdict: pass. No restored signs, unsupported transfer routes or inferred political boundaries.
@@ -454,7 +454,7 @@ No generation. Crop the original web renditions without mirroring. Use x 218 y 2
 - Final master path, dimensions, and SHA-256: [public/images/alpha/word.jpg](../../public/images/alpha/word.jpg) · 390 × 336 · 03faa6f9be50e93d596a09de28d44c61c238164932eba56d1f5c1cbd6796045e
 - Runtime and SHA-256: [public/images/alpha/word.jpg](../../public/images/alpha/word.jpg) · 03faa6f9be50e93d596a09de28d44c61c238164932eba56d1f5c1cbd6796045e
 - Optimized fallback and SHA-256: [public/images/optimized/alpha/word.optimized.jpg](../../public/images/optimized/alpha/word.optimized.jpg) · 83759 bytes · 03faa6f9be50e93d596a09de28d44c61c238164932eba56d1f5c1cbd6796045e
-- Reviewer/date/status: Chronos visual author, AI-assisted, 2026-12-24, passed source and derivative comparison. Owner review of the release candidate remains pending.
+- Reviewer/date/status: Chronos visual author, AI-assisted, 2026-12-24, passed source and derivative comparison.
 - Subject coverage verdict: yes. The cited sources cover each featured object or location.
 - Subject fidelity verdict: yes. The right-to-left sequence, the sideways signs, the overlap around O, the irregular gaps and the wear. Powell, page 32, figure 2 and transcription, checked against both photos, gives ΑΤΑΛΟΤΑΤΑ. In reading order, Α occupies 1, 3, 7, 9 and Ο occupies 5. Position guidance is in native text only. The drawing was neither traced nor reproduced.
 - Fidelity verdict: pass. No restored signs, unsupported transfer routes or inferred political boundaries.
@@ -509,7 +509,7 @@ No generation. Render the supplied Natural Earth 5.1.2 modern land rings at 1:50
 - Final master path, dimensions, and SHA-256: [docs/research/assets/alpha/locator.png](assets/alpha/locator.png) · 1440 × 960 · 0fb97aff5e63d6c6c2249cf05592c65ea3a248f1f7fa9e2deef2ecf3836513f7
 - Runtime and SHA-256: [public/images/alpha/locator.jpg](../../public/images/alpha/locator.jpg) · b3850477fff48de2cb9bb59a654e932dacde0ef491822b8efe1cf78b1994781d
 - Optimized fallback and SHA-256: [public/images/optimized/alpha/locator.optimized.jpg](../../public/images/optimized/alpha/locator.optimized.jpg) · 649022 bytes · b3850477fff48de2cb9bb59a654e932dacde0ef491822b8efe1cf78b1994781d
-- Reviewer/date/status: Chronos visual author, AI-assisted, 2026-12-24, passed source and derivative comparison. Owner review of the release candidate remains pending.
+- Reviewer/date/status: Chronos visual author, AI-assisted, 2026-12-24, passed source and derivative comparison.
 - Subject coverage verdict: yes. The cited sources cover each featured object or location.
 - Subject fidelity verdict: yes. WGS84 coverage 16–40° E, 28–41° N. Athens near 23.73 E, 37.97 N and Tyre near 35.19 E, 33.27 N are city-level points. The long island south of Athens is Crete. Permitted labels are Athens, Crete, Tyre, Mediterranean Sea, Africa and Asia. UNESCO [Athens](https://whc.unesco.org/en/list/404/maps/) and [Tyre](https://whc.unesco.org/en/list/299/), and the [GeoNames city record](https://www.geonames.org/267008/tyre.html) cross-check the urban locations. UNESCO supplied facts only. The rounded Tyre location credits GeoNames under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). No proposed route, point of origin, ancient coastline or territorial boundary.
 - Fidelity verdict: pass. No restored signs, unsupported transfer routes or inferred political boundaries.
@@ -590,15 +590,16 @@ One original wide landscape 16:9 historical oil painting for the Chronos collect
 Research checkpoint response (owner touchpoint 1): approved 2026-12-24.  
 Prototype approval (owner touchpoint 2): approved 2026-12-24 at [this revision](https://github.com/dev-vibe/chronos-learning/commit/8c83416d8ed64e1e3f28bb7a64ac1414361d8db6).  
 Implementation and release gates: passed 2026-12-24. Publication preparation recorded prompt fingerprints and removed the draft review from the registry. Content validation and TypeScript passed.  
-Publication: [PR #125](https://github.com/dev-vibe/chronos-learning/pull/125), awaiting hosted check and merge  
-Owner hosted check (owner touchpoint 3): pending
+Publication: [PR #125](https://github.com/dev-vibe/chronos-learning/pull/125), approved for publication on 2026-12-24  
+Media verification passed for the revised painting and lesson images. See the delivery records below.  
+Owner hosted check (owner touchpoint 3): Carlin approved the [revised candidate](https://github.com/dev-vibe/chronos-learning/commit/d3738aa8fc5eb79ac11c5a2ae022cbe5496d4f41) on 2026-12-24 with “ok approved” in the six-lesson Chronos thread.
 
 ### Delivery and ordinary access before the painting revision
 
 Vercel Blob, release from [reviewed files](https://github.com/dev-vibe/chronos-learning/commit/d611935c44acfb25c78528ad19c9d5d3a985e220) on 2026-12-24. Scoped to `media.alpha.hero`, `media.alpha.locator`, `media.alpha.jug`, `media.alpha.word`. Verified private checksums and anonymous denial for 4 inputs, public MIME and SHA-256 for 8 variants, and 12 backup checksums. The generated receipt matched `b36926bac61c0c18d8f9dd2b4a03e897e69e9ef532d1261cc6b7cb215a262eba` and the offline delivery check passed.
 
-Fresh isolated browser, audit off, local production build. The title surfaced in Search and the direct route opened a preview without changing browser storage. No prototype annotations appeared. A separate fixture with preceding roadmap steps complete could enter and reached the end of available lessons on this branch. One card resolves on a pass. No live account activity. The hosted owner check remains pending.
+Fresh isolated browser, audit off, local production build. The title surfaced in Search and the direct route opened a preview without changing browser storage. No prototype annotations appeared. A separate fixture with preceding roadmap steps complete could enter and reached the end of available lessons on this branch. One card resolves on a pass. No live account activity.
 
 ### Revised opening delivery
 
-2026-12-24. The new hero `media.alpha.merchant-ship` replaces the previous opening for review. [Scoped Vercel Blob release](https://github.com/dev-vibe/chronos-learning/commit/c51fc17c2973e917fff99ea5899b503b7b8af563) verified the private input, anonymous denial, public MIME and SHA-256 for 3 variants and all 4 backup checksums. Independent verification passed. The recorded receipt matched `03ebdad9e63f486e2b351471f766f408e18f608867e99966cd7148e40e6d20ad` and the offline delivery check passed. The owner’s hosted check remains pending.
+2026-12-24. The new hero `media.alpha.merchant-ship` replaces the previous opening for review. [Scoped Vercel Blob release](https://github.com/dev-vibe/chronos-learning/commit/c51fc17c2973e917fff99ea5899b503b7b8af563) verified the private input, anonymous denial, public MIME and SHA-256 for 3 variants and all 4 backup checksums. Independent verification passed. The recorded receipt matched `03ebdad9e63f486e2b351471f766f408e18f608867e99966cd7148e40e6d20ad` and the offline delivery check passed.
