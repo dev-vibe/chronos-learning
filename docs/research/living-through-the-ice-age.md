@@ -26,7 +26,7 @@ Long before farming, people who traveled invested in places they kept coming bac
 **Decision-changing caveat**  
 The broken pieces and the waste from making new ones make a good case for repair. We can follow that possibility without inventing a family, its route or its packing list.
 
-[Research packet](#recent-challenge-audit-stages-3a3b) · **Decision status** — Direction approved. Prototype review pending.
+[Research packet](#recent-challenge-audit-stages-3a3b) · **Decision status** — Direction, prototype and hosted release approved on 2026-12-24.
 
 ## Work boundary
 
@@ -480,15 +480,16 @@ One original wide landscape 16:9 historical oil painting for the Chronos collect
 Research checkpoint response (owner touchpoint 1): approved 2026-12-24.  
 Prototype approval (owner touchpoint 2): approved 2026-12-24 at [this revision](https://github.com/dev-vibe/chronos-learning/commit/7ad30535bba0623135ee3757ca6c79e3703a3af5).  
 Implementation and release gates: passed 2026-12-24. Publication preparation recorded prompt fingerprints and removed the draft review from the registry. Content validation and TypeScript passed.  
-Publication: [PR #124](https://github.com/dev-vibe/chronos-learning/pull/124), awaiting hosted check and merge  
-Owner hosted check (owner touchpoint 3): pending
+Publication: [PR #124](https://github.com/dev-vibe/chronos-learning/pull/124), approved for publication on 2026-12-24  
+Media verification passed for the revised painting and lesson images. See the delivery records below.  
+Owner hosted check (owner touchpoint 3): Carlin approved the [revised candidate](https://github.com/dev-vibe/chronos-learning/commit/c9bdef62bf9d548302d5d67ee657eab1a53748ad) on 2026-12-24 with “ok approved” in the six-lesson Chronos thread.
 
 ### Delivery and ordinary access before the painting revision
 
 Vercel Blob, release from [reviewed files](https://github.com/dev-vibe/chronos-learning/commit/ca7c54658e0a244d86363dc36558821c06784e0d) on 2026-12-24. Scoped to `media.ice.hero`, `media.ice.locator`, `media.ice.replace`. Verified private checksums and anonymous denial for 3 inputs, public MIME and SHA-256 for 8 variants, and 11 backup checksums. The generated receipt matched `f4e14ade1df045d7fdd622b76a35e092eaad17f89ea726473b719407ecc627e0` and the offline delivery check passed.
 
-Fresh isolated browser, audit off, local production build. The title surfaced in Search and the direct route opened the full lesson under the early access rule. No prototype annotations appeared. A separate fixture with preceding roadmap steps complete could enter and continue to Many Beginnings of Farming. One card resolves on a pass. No live account activity. The hosted owner check remains pending.
+Fresh isolated browser, audit off, local production build. The title surfaced in Search and the direct route opened the full lesson under the early access rule. No prototype annotations appeared. A separate fixture with preceding roadmap steps complete could enter and continue to Many Beginnings of Farming. One card resolves on a pass. No live account activity.
 
 ### Revised opening delivery
 
-2026-12-24. The new hero `media.ice.gazelle-hunt` replaces the previous opening for review. [Scoped Vercel Blob release](https://github.com/dev-vibe/chronos-learning/commit/1209e5942a89c5536e038700bdf8b2e5ab59d832) verified the private input, anonymous denial, public MIME and SHA-256 for 3 variants and all 4 backup checksums. Independent verification passed. The recorded receipt matched `5723cb93d3c46a857a66178410cd546d35d6f843c2ebf11f0e0570eb35616d7a` and the offline delivery check passed. The owner’s hosted check remains pending.
+2026-12-24. The new hero `media.ice.gazelle-hunt` replaces the previous opening for review. [Scoped Vercel Blob release](https://github.com/dev-vibe/chronos-learning/commit/1209e5942a89c5536e038700bdf8b2e5ab59d832) verified the private input, anonymous denial, public MIME and SHA-256 for 3 variants and all 4 backup checksums. Independent verification passed. The recorded receipt matched `5723cb93d3c46a857a66178410cd546d35d6f843c2ebf11f0e0570eb35616d7a` and the offline delivery check passed.

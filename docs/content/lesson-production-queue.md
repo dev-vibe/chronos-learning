@@ -73,7 +73,7 @@ Carlin authorized a readiness review across the existing World History roster on
 
 | Production order | Lesson | Spine position | Teaching focus | Production dependencies or review needed | Status | PR / optional references |
 | ---: | --- | ---: | --- | --- | --- | --- |
-| 170 | `lesson.humans.ice-age-lifeways` — Living Through the Ice Age | 4 | Ask which tools were worth carrying between seasonal camps. Leave the question of routes to the Americas for 5. | — | `Active` | — |
+| 170 | `lesson.humans.ice-age-lifeways` — Living Through the Ice Age | 4 | Ask which tools were worth carrying between seasonal camps. Leave the question of routes to the Americas for 5. | — | `Complete` | [PR #124](https://github.com/dev-vibe/chronos-learning/pull/124) |
 | 180 | `lesson.humans.peopling-americas` — Peopling the Americas | 5 | Compare what a dated footprint can establish with what it leaves open about routes past the ice. Keep competing routes visible. | After lesson 4 merges. | `Ready` | — |
 | 190 | `lesson.climate.holocene-transition` — Climate Change at the Start of the Holocene | 6 | Follow changes in food and movement before turning to the farming cases in 7. | Reconcile the numeric start and displayed BCE range. Compare two regional records across the Younger Dryas and the transition that followed. Separate evidence for changing food choices from claims about the origin of farming. | `Blocked` | — |
 
