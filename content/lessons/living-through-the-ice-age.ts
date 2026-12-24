@@ -253,19 +253,15 @@ const prompts: UnderstandingPrompt[] = [
 
 const media: MediaAsset[] = [
   {
-    "id": "media.ice.hero",
-    locator: mediaLocator('media.ice.hero'),
-    "alt": "A toolmaker holds a tiny piece of sharp stone between two fingertips.",
-    "depictionMode": "evidence-based-reconstruction",
-    "depictionLabel": "A toolmaker at camp",
-    "rightsLabel": "Chronos · AI-assisted reconstruction",
-    "sourceIds": [
-      "source.ice.place",
-      "source.ice.wear",
-      "source.ice.work"
-    ],
-    "visualBriefRef": "docs/research/living-through-the-ice-age.md#image-lifecycle",
-    "reviewStatus": "approved"
+    id: 'media.ice.gazelle-hunt',
+    locator: mediaLocator('media.ice.gazelle-hunt'),
+    alt: 'A hunter raises a spear as gazelles spring across a sunlit ridge ahead of him.',
+    depictionMode: 'evidence-based-reconstruction',
+    depictionLabel: 'The hunt on the steppe',
+    rightsLabel: 'Chronos · AI-assisted illustration',
+    sourceIds: ['source.ice.teeth', 'source.ice.animal', 'source.ice.work'],
+    reviewStatus: 'approved',
+    visualBriefRef: 'docs/research/living-through-the-ice-age.md#image-lifecycle'
   },
   {
     "id": "media.ice.locator",
@@ -312,7 +308,7 @@ const card: KnowledgeCard = {
     "approximate": true
   },
   "place": "Eastern Jordan",
-  "mediaId": "media.ice.hero",
+  "mediaId": "media.ice.gazelle-hunt",
   "depictionLabel": "Historical reconstruction",
   "significance": "Knowing where to find fresh stone made it easier to travel.",
   "revealTitle": "Kharaneh IV",
@@ -546,21 +542,11 @@ const lesson: Lesson = {
   learningOutcome: 'You worked out why hunters might bring a broken weapon back to a camp they knew.',
   orientationPlacement: 'after-opening',
   orientationMapModuleId: 'module.ice.locator',
-  heroMediaId: 'media.ice.hero', heroLabel: 'Reconstruction',
-  heroCaption: 'Archaeologists found the tiny stone pieces. The artist imagined the toolmaker at work.',
+  heroMediaId: 'media.ice.gazelle-hunt', heroLabel: 'Reconstruction',
+  heroCaption: 'People here hunted gazelles. The chase and the weapons are imagined.',
   sections, terms, sectionIdsRequired: sections.map(section => section.id),
   claimIds: claims.map(claim => claim.id), sourceIds: sources.map(source => source.id),
   mediaIds: media.map(item => item.id), promptIds: prompts.map(prompt => prompt.id),
 };
 
-export const iceContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media: [...media, {
-    id: 'media.ice.gazelle-hunt',
-    locator: mediaLocator('media.ice.gazelle-hunt'),
-    alt: 'A hunter raises a spear as gazelles spring across a sunlit ridge ahead of him.',
-    depictionMode: 'evidence-based-reconstruction',
-    depictionLabel: 'The hunt on the steppe',
-    rightsLabel: 'Chronos · AI-assisted illustration',
-    sourceIds: ['source.ice.teeth', 'source.ice.animal', 'source.ice.work'],
-    reviewStatus: 'approved',
-    visualBriefRef: 'docs/research/living-through-the-ice-age.md#image-lifecycle'
-  }], cards: [card] };
+export const iceContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media, cards: [card] };

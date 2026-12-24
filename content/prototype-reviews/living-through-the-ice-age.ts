@@ -9,8 +9,8 @@ export const iceReview: LessonPrototypeReview = {
       sectionId: "section.ice.marks",
       kind: "reconstruction",
       status: "ready",
-      mediaId: "media.ice.hero",
-      purpose: "At the Ice Age camp, a toolmaker turns a tiny sharp piece of stone between their fingers. A close reconstruction of the work, with no claim to show the two studied pieces."
+      mediaId: "media.ice.gazelle-hunt",
+      purpose: "Put the reader in the chase before asking why a broken stone came back to camp.",
     },
     {
       sectionId: "section.ice.marks",

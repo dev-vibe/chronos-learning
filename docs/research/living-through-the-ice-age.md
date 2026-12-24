@@ -488,3 +488,7 @@ Owner hosted check (owner touchpoint 3): pending
 Vercel Blob, release from [reviewed files](https://github.com/dev-vibe/chronos-learning/commit/ca7c54658e0a244d86363dc36558821c06784e0d) on 2026-12-24. Scoped to `media.ice.hero`, `media.ice.locator`, `media.ice.replace`. Verified private checksums and anonymous denial for 3 inputs, public MIME and SHA-256 for 8 variants, and 11 backup checksums. The generated receipt matched `f4e14ade1df045d7fdd622b76a35e092eaad17f89ea726473b719407ecc627e0` and the offline delivery check passed.
 
 Fresh isolated browser, audit off, local production build. The title surfaced in Search and the direct route opened the full lesson under the early access rule. No prototype annotations appeared. A separate fixture with preceding roadmap steps complete could enter and continue to Many Beginnings of Farming. One card resolves on a pass. No live account activity. The hosted owner check remains pending.
+
+### Revised opening delivery
+
+2026-12-24. The new hero `media.ice.gazelle-hunt` replaces the previous opening for review. [Scoped Vercel Blob release](https://github.com/dev-vibe/chronos-learning/commit/1209e5942a89c5536e038700bdf8b2e5ab59d832) verified the private input, anonymous denial, public MIME and SHA-256 for 3 variants and all 4 backup checksums. Independent verification passed. The recorded receipt matched `5723cb93d3c46a857a66178410cd546d35d6f843c2ebf11f0e0570eb35616d7a` and the offline delivery check passed. The owner’s hosted check remains pending.
