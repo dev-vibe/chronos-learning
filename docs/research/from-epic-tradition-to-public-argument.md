@@ -453,6 +453,12 @@ One original wide landscape 16:9 historical oil painting for the Chronos collect
 
 Research checkpoint response (owner touchpoint 1): approved 2026-12-24.  
 Prototype approval (owner touchpoint 2): approved 2026-12-24 at [this revision](https://github.com/dev-vibe/chronos-learning/commit/771b8b7e93621b295c7b3fb236c2ada96ec6bde3).  
-Implementation and release gates: pending  
-Publication: [PR #128](https://github.com/dev-vibe/chronos-learning/pull/128), pending media release and merge  
+Implementation and release gates: passed 2026-12-24. Publication preparation recorded prompt fingerprints and removed the draft review from the registry. Content validation and TypeScript passed.  
+Publication: [PR #128](https://github.com/dev-vibe/chronos-learning/pull/128), awaiting hosted check and merge  
 Owner hosted check (owner touchpoint 3): pending
+
+### Delivery and ordinary access
+
+Vercel Blob, release from [reviewed files](https://github.com/dev-vibe/chronos-learning/commit/860f716792c81b4ca9149c8ea5848d36cd4573bb) on 2026-12-24. Scoped to `media.greek.hero`, `media.greek.locator`, `media.greek.law`. Verified private checksums and anonymous denial for 3 inputs, public MIME and SHA-256 for 8 variants, and 11 backup checksums. The generated receipt matched `4e999c4d6d1a27f96b226131a2b565e7086a39afc2b888988ab9b75c3585e6ca` and the offline delivery check passed.
+
+Fresh isolated browser, audit off, local production build. The title surfaced in Search and the direct route opened a preview without changing browser storage. No prototype annotations appeared. A separate fixture with preceding roadmap steps complete could enter and reached the end of available lessons on this branch. One card resolves on a pass. No live account activity. The hosted owner check remains pending.

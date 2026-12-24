@@ -787,7 +787,7 @@ const card: KnowledgeCard = {
 };
 
 const lesson: Lesson = {
-  id: lessonId, status: 'draft', legacyAliases: [],
+  id: lessonId, status: 'published', legacyAliases: [],
   title: 'From Epic Tradition to Public Argument',
   masthead: 'About 800–500 BCE',
   place: 'The Greek world around the Aegean Sea',

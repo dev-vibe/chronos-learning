@@ -150,6 +150,14 @@
       "lessonId": "lesson.farming.settlements",
       "fingerprint": "d99247607ad722ea87125a77e8781202cbf43f9f0007da785bde4fc724e276ab"
     },
+    "prompt.greek.return": {
+      "lessonId": "lesson.greece.epic-law-and-public-argument",
+      "fingerprint": "c7a72c99c7864821c6f3f600d32879386491a2d148fd5d85d4abbdde3f3c140a"
+    },
+    "prompt.greek.stories": {
+      "lessonId": "lesson.greece.epic-law-and-public-argument",
+      "fingerprint": "e4b7aefc33063aceffaa94c698238d36c946d138b59b1c21161de034daa64796"
+    },
     "prompt.hammurabi.careless-boatman": {
       "lessonId": "lesson.mesopotamia.law-and-kingship",
       "fingerprint": "6c749e1fded1c07075f86db73166c8e17c6859eb98d77540e97b4155b24d83de"

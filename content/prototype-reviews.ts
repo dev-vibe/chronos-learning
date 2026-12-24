@@ -1,5 +1,4 @@
 import type { LessonPrototypeReview } from '../src/infrastructure/content/prototypeReview';
-import { greekReview } from './prototype-reviews/from-epic-tradition-to-public-argument';
 
 /**
  * Development and authoring-only review metadata.
@@ -8,4 +7,4 @@ import { greekReview } from './prototype-reviews/from-epic-tradition-to-public-a
  * imports it only in Vite development preview mode, while lesson gate scripts
  * import it directly for deterministic validation.
  */
-export const chronosPrototypeReviews: readonly LessonPrototypeReview[] = [greekReview];
+export const chronosPrototypeReviews: readonly LessonPrototypeReview[] = [];
