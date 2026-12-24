@@ -598,3 +598,7 @@ Owner hosted check (owner touchpoint 3): pending
 Vercel Blob, release from [reviewed files](https://github.com/dev-vibe/chronos-learning/commit/d611935c44acfb25c78528ad19c9d5d3a985e220) on 2026-12-24. Scoped to `media.alpha.hero`, `media.alpha.locator`, `media.alpha.jug`, `media.alpha.word`. Verified private checksums and anonymous denial for 4 inputs, public MIME and SHA-256 for 8 variants, and 12 backup checksums. The generated receipt matched `b36926bac61c0c18d8f9dd2b4a03e897e69e9ef532d1261cc6b7cb215a262eba` and the offline delivery check passed.
 
 Fresh isolated browser, audit off, local production build. The title surfaced in Search and the direct route opened a preview without changing browser storage. No prototype annotations appeared. A separate fixture with preceding roadmap steps complete could enter and reached the end of available lessons on this branch. One card resolves on a pass. No live account activity. The hosted owner check remains pending.
+
+### Revised opening delivery
+
+2026-12-24. The new hero `media.alpha.merchant-ship` replaces the previous opening for review. [Scoped Vercel Blob release](https://github.com/dev-vibe/chronos-learning/commit/c51fc17c2973e917fff99ea5899b503b7b8af563) verified the private input, anonymous denial, public MIME and SHA-256 for 3 variants and all 4 backup checksums. Independent verification passed. The recorded receipt matched `03ebdad9e63f486e2b351471f766f408e18f608867e99966cd7148e40e6d20ad` and the offline delivery check passed. The owner’s hosted check remains pending.

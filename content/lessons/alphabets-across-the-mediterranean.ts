@@ -241,10 +241,17 @@ sources.push(
 const credit = { visualBriefRef: 'docs/research/alphabets-across-the-mediterranean.md#image-lifecycle', reviewStatus: 'approved' } as const;
 const jugLabel = 'Dipylon jug · museum photograph';
 const media: MediaAsset[] = [
-  { ...credit, id: 'media.alpha.hero', locator: mediaLocator('media.alpha.hero'),
-    alt: 'Dancers move together at an outdoor gathering in ancient Greece.',
-    depictionMode: 'evidence-based-reconstruction', depictionLabel: 'Imagined dance in ancient Greece',
-    rightsLabel: 'Chronos · AI-generated historical reconstruction', sourceIds: ['source.alpha.jug', 'source.alpha.reading'] },
+  {
+    id: 'media.alpha.merchant-ship',
+    locator: mediaLocator('media.alpha.merchant-ship'),
+    alt: 'A sailor tosses a rope from a ship loaded with clay jars to a man reaching up from a small boat.',
+    depictionMode: 'evidence-based-reconstruction',
+    depictionLabel: 'A Phoenician ship comes in',
+    rightsLabel: 'Chronos · AI-assisted illustration',
+    sourceIds: ['source.alpha.coast', 'source.alpha.contact'],
+    reviewStatus: 'approved',
+    visualBriefRef: 'docs/research/alphabets-across-the-mediterranean.md#image-lifecycle'
+  },
   { ...credit, id: 'media.alpha.locator', locator: mediaLocator('media.alpha.locator'),
     alt: 'The Mediterranean lies between Africa and Europe. Athens is north of the island of Crete. Tyre lies far to its east on the coast of Asia.',
     depictionMode: 'map', depictionLabel: 'Modern coastline', sourceIds: mapSources,
@@ -442,22 +449,12 @@ const lesson: Lesson = {
   sectionIdsRequired: sections.map(section => section.id),
   claimIds: claims.map(claim => claim.id),
   sourceIds: sources.map(source => source.id),
-  heroMediaId: 'media.alpha.hero', heroLabel: 'Reconstruction',
-  heroCaption: 'The verse praises a dancer. The artist imagined the gathering and how the dancers moved.',
+  heroMediaId: 'media.alpha.merchant-ship', heroLabel: 'Reconstruction',
+  heroCaption: 'Phoenician traders sailed between ports. We can imagine people swapping words here as well as goods.',
   mediaIds: media.map(item => item.id), orientationMapModuleId: locator.id,
   promptIds: prompts.map(prompt => prompt.id),
 };
 
 export const alphaContent: AuthoredContentModule = {
-  sources, claims, lessons: [lesson], prompts, media: [...media, {
-    id: 'media.alpha.merchant-ship',
-    locator: mediaLocator('media.alpha.merchant-ship'),
-    alt: 'A sailor tosses a rope from a ship loaded with clay jars to a man reaching up from a small boat.',
-    depictionMode: 'evidence-based-reconstruction',
-    depictionLabel: 'A Phoenician ship comes in',
-    rightsLabel: 'Chronos · AI-assisted illustration',
-    sourceIds: ['source.alpha.coast', 'source.alpha.contact'],
-    reviewStatus: 'approved',
-    visualBriefRef: 'docs/research/alphabets-across-the-mediterranean.md#image-lifecycle'
-  }], cards: [card],
+  sources, claims, lessons: [lesson], prompts, media, cards: [card],
 };

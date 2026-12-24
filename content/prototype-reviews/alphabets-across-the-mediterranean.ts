@@ -7,8 +7,8 @@ export const alphaReview: LessonPrototypeReview = {
   mediaIntentions: [
     { sectionId: 'section.alpha.word', kind: 'evidence', status: 'ready', mediaId: 'media.alpha.word', purpose: 'Compare two views of the same curved line around A 192 and locate the round O in the middle of the word.' },
     {
-      sectionId: 'section.alpha.jug', kind: 'reconstruction', status: 'ready', mediaId: 'media.alpha.hero',
-      purpose: 'Enter a Greek gathering through the movement of dancers in a painterly reconstruction. The jug might have been a prize. Leave the winner and any award out of the scene.',
+      sectionId: 'section.alpha.jug', kind: 'reconstruction', status: 'ready', mediaId: 'media.alpha.merchant-ship',
+      purpose: "Give the exchange of sounds and letters a human setting without inventing a first teacher or a specific port.",
     },
     {
       sectionId: 'section.alpha.ports', kind: 'map', status: 'ready', mediaId: 'media.alpha.locator',
