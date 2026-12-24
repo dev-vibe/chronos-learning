@@ -72,6 +72,42 @@
       ]
     },
     {
+      "id": "media.assyria.hero",
+      "collection": "assyria",
+      "sourcePath": "public/images/lessons/assyria/hero.jpg",
+      "fallbackPath": "/images/optimized/assyria/hero.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.assyria.locator",
+      "collection": "assyria",
+      "sourcePath": "public/images/assyria/locator.jpg",
+      "fallbackPath": "/images/optimized/assyria/locator.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.assyria.rows",
+      "collection": "assyria",
+      "sourcePath": "public/images/assyria/rows.jpg",
+      "fallbackPath": "/images/optimized/assyria/rows.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        760,
+        1000
+      ]
+    },
+    {
       "id": "media.caral.excavated-shicra",
       "collection": "caral",
       "sourcePath": "public/images/evidence/caral-excavated-shicra.jpg",

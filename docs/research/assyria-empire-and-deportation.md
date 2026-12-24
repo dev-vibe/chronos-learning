@@ -344,3 +344,109 @@ Approval: 2026-12-24, Carlin’s “approved, please continue” in the six-less
 Material decisions: story, questions, visual commitments and card. Approval authorizes final media and publication work.  
 Blocking findings: none outstanding for prototype review.  
 Explicit safe deferrals: final media and rights, actual learner observation, implementation and release checks, then the owner’s hosted check.
+
+## Image lifecycle
+
+### media.assyria.locator — geographic orientation
+
+#### 1. Reasoning and source basis
+
+Nineveh is northeast of Lachish. This comparison distinguishes the place attacked from the palace that displayed the attack. Governing claims: claim.assyria.rule, claim.assyria.siege, claim.assyria.wall. The visible markers let readers compare locations directly. The map shows modern water and general relief only. No empire, border or travel route is reconstructed.
+
+#### 2. Reference image or reviewed data actually used
+
+[Map brief, coordinates, independent checks and rights](assyria-visuals/map.md) · [Natural Earth 5.1.2](https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2/geojson) · [public domain](https://www.naturalearthdata.com/about/terms-of-use/). Site coordinates from Oracc / Pleiades and Getty TGN. Checked December 24, 2026.
+
+![Data preview with the same projected points](assyria-visuals/locator-reference.png)
+
+#### 3. Generation or transformation
+
+Operation: deterministic/native/vector rendering  
+Reviewed data/code paths and versions: [assyria-visuals/render.mjs](assyria-visuals/render.mjs) and [selected data](assyria-visuals/locator-data.json), Natural Earth v5.1.2, sharp 0.35.3, December 24, 2026.  
+SHA-256 renderer e90a79d02ad00e0b9950aac345fb1985acd52d49067df75051b27b950a41afa2, extract fbfebb0009c821b5aa57a7fb92bbc3190e016a78989bb60f282a355281d16a85, reference render 0f11ae4bf772f04928ed5c5371c479946a2e47b61f0663e7486e64062b80ef67, [terrain](references/many-beginnings-farming/natural-earth-ii-shaded-relief-water.jpg) 2bf3f7cbefc9bceb338a78060d541d03bda2f4af4596c0c5a4680d87739538e0.
+
+```text
+No generation. Clip the reviewed exterior rings and render the main view plus linked inset. Sample coarse relief, shade the land and water, then label the selected points. Export the source as 4:4:4 JPEG at quality 95.
+```
+
+#### 4. Accepted final image
+
+![Atlas locator](assyria-visuals/locator.png)
+
+Final master path, dimensions and SHA-256: assyria-visuals/locator.png · 1600 × 1024 · deee625e540930f44d1028e696cd1e48bb6255352fba3834efbf3531443ba1b4.  
+Runtime/fallback path and SHA-256: public/images/assyria/locator.jpg · cf9d52e2edec1ed94fd3362412c9bd60290aef2c12904f7e98a9d58bebd6a0d9 · public/images/optimized/assyria/locator.optimized.jpg · cf9d52e2edec1ed94fd3362412c9bd60290aef2c12904f7e98a9d58bebd6a0d9.
+
+Reviewer/date/status: Chronos production agent, 2026-12-24, accepted. Fidelity verdict: projected sites, modern coastline and geographic frame match the data preview. The enlarged point symbols are intentionally wider than the settlements. Direct text gives the relationship even if small labels are hard to read.
+
+### media.assyria.rows — carved evidence and Witness card
+
+#### 1. Reasoning and source basis
+
+The two registers make claim.assyria.wall and claim.assyria.choice visible in one view. Inspect what the conqueror chose to show. No inference links these people to either food letter. The optional ramp picture would not help compare the rows. The same full frame anchors card.assyria.lachish-relief.
+
+#### 2. Reference image or reviewed data actually used
+
+[Zunkir, Capture of Lachish – booty and exiles](https://commons.wikimedia.org/wiki/File:Capture_of_Lachish_-_booty_and_exiles.jpg), March 9, 2020, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), resized and compressed, shared alike. [Source file](https://upload.wikimedia.org/wikipedia/commons/c/cb/Capture_of_Lachish_-_booty_and_exiles.jpg). British Museum, Southwest Palace at Nineveh, Room XXXVI, panels 8–9, c. 700–692 BCE. The museum teaching guide and the panel label quoted by Gentz describe this scene. Accessed December 24, 2026.
+
+![Direct reference, full frame](assyria-visuals/rows.jpg)
+
+#### 3. Generation or transformation
+
+Operation: direct licensed use. The source URL supplied a 1000 × 634 JPEG rendition. Preserved it byte-for-byte as both master and catalog source. No staged family, mirrored detail, invented extension or graphic adjacent punishment. SHA-256 99ce06c07f1a9314287dc2a4d09307c138deca055856c6b7a4c337130bce4a33.
+
+```text
+No generation. Preserve the received full frame, top and bottom registers, left-to-right movement and panel joins. Produce smaller web variants with the repository photo preset.
+```
+
+#### 4. Accepted final image
+
+![Soldiers above, families below](assyria-visuals/rows.jpg)
+
+Final master path, dimensions and SHA-256: assyria-visuals/rows.jpg · 1000 × 634 · 99ce06c07f1a9314287dc2a4d09307c138deca055856c6b7a4c337130bce4a33.  
+Runtime/fallback path and SHA-256: public/images/assyria/rows.jpg · 99ce06c07f1a9314287dc2a4d09307c138deca055856c6b7a4c337130bce4a33 · public/images/optimized/assyria/rows.optimized.jpg · 99ce06c07f1a9314287dc2a4d09307c138deca055856c6b7a4c337130bce4a33.
+
+Reviewer/date/status: Chronos production agent, 2026-12-24, accepted. Fidelity verdict: both original rows preserved in order. The upper wheel and lower cart distinguish the registers. The photograph supplies the only real subject. All generated sizes retain the same orientation and framing.
+
+The new supporting object record is source.assyria.photograph. Its linked Commons page supplies creator, license, date and subject.
+
+### media.assyria.hero — Opening painting
+
+#### 1. Reasoning and source basis
+
+Hands portioning barley make the order to feed thousands a physical problem.
+
+claim.assyria.order, claim.assyria.move. [Dezső §II.1.1.2.5 and letters cited there](https://www.eltereader.hu/media/2017/04/AssyrianArmy_II_READER.pdf#page=79) and [Metropolitan Museum, Neo-Assyrian ceramic bowl, 8th–7th century BCE](https://www.metmuseum.org/art/collection/search/324212).
+
+A plain bowl and a handful of grain. No specific vessel, official unit, recipient, distribution site or successful delivery is claimed.
+
+#### 2. Reference image or reviewed data actually used
+
+Text-led atmospheric reconstruction. The historical inputs are the passages and factual relationships above, reviewed 2026-12-24. No image was used as a generation input. No named object, physical specimen or measured site was reproduced. The crop below is an output check. It is not source evidence.
+
+#### 3. Generation or transformation
+
+Original Chronos artwork, OpenAI ImageGen, 2026-12-24. Public display, cropping and compression permitted. The initial generation batch could not be recovered from the tool result. The retained generation used the same brief. No scanned or photographed input.
+
+```text
+One original wide landscape 16:9 historical oil painting for the Chronos collection. A sophisticated contemporary museum painter with bold broken brushwork: visible loaded bristle marks and scumbles, lost and found edges, a few tactile impasto ridges catching low raking sunlight. Mature, dramatic, urgent and deeply human. Chiaroscuro with an earthy restrained palette, oxidized green-blue half shadows, rich umber and subtle warm golden light. A luminous focal point against large expressive, quiet shapes. No airbrushed surfaces, 3D render, photo, illustration outlines, comic book, kids' storybook colors, ornamental borders, words, signature, letters or diagrams. Full bleed, unframed. Compose for a very wide landscape crop with the key subject centered in the middle horizontal band, also working with the two ends trimmed. The nearly impossible logistics of feeding thousands. Ancient Assyrian countryside, eighth century BCE. A close view of a single adult worker's weathered warm brown hands alone, one tipping a small handful of hulled barley into a shallow, plain, thin-rimmed, round ochre pottery bowl, the other supporting the bowl from below. A narrow stream of realistic tawny barley kernels flashes like sparks in a shaft of strong warm light at center. A great heap of grain behind, dissolving into cool black shadow and rising dust. Anatomically natural hands. No faces, no symbols, no lettering, no markers, no formal units, no clothing details, no scales, no building. Imagine an ordinary act of portioning grain, not a specific find or formal measure.
+```
+
+#### 4. Accepted final image
+
+| Wide lesson crop | Full master and phone composition |
+| --- | --- |
+| ![Wide composition](assets/assyria/hero-wide.jpg) | ![Opening painting](assets/assyria/hero.png) |
+
+- Master docs/research/assets/assyria/hero.png (1672 × 941), SHA-256 b63fc443a76a2faef11b11a1e53e4ef3ebf00bac18cd21660f10e36e5dfef1f7.
+- Runtime JPEG public/images/lessons/assyria/hero.jpg (quality 95, 4:4:4), SHA-256 18a198b6602d79c36a17e3456562286ac2b6f46eafda21664c1c793f68e41834.
+- Reviewer/date/status: Chronos editorial review, 2026-12-24, accepted for the release candidate under Carlin’s approved brief.
+- Fidelity verdict: A plain bowl and a handful of grain. No specific vessel, official unit, recipient, distribution site or successful delivery is claimed. The central gesture or contrast stays visible at both widths. No measured detail or historical writing asserted.
+- Optimized fallback public/images/optimized/assyria/hero.optimized.jpg, SHA-256 18a198b6602d79c36a17e3456562286ac2b6f46eafda21664c1c793f68e41834.
+
+## Final sign-off
+
+Research checkpoint response (owner touchpoint 1): approved 2026-12-24.  
+Prototype approval (owner touchpoint 2): approved 2026-12-24 at [this revision](https://github.com/dev-vibe/chronos-learning/commit/8d6007ef9079185211162fae1033fca59d0354f3).  
+Implementation and release gates: pending  
+Publication: [PR #126](https://github.com/dev-vibe/chronos-learning/pull/126), pending media release and merge  
+Owner hosted check (owner touchpoint 3): pending

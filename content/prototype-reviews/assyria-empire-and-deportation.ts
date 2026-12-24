@@ -8,13 +8,15 @@ export const assyriaReview: LessonPrototypeReview = {
     {
       sectionId: "section.assyria.barley",
       kind: "reconstruction",
-      status: "planned",
+      status: "ready",
+      mediaId: "media.assyria.hero",
       purpose: "A close view of hands measuring out barley from a supply of grain. Reconstruct the job behind the order, leaving the exact amount and the governor’s own stores unknown."
     },
     {
       sectionId: "section.assyria.barley",
       kind: "map",
-      status: "planned",
+      status: "ready",
+      mediaId: "media.assyria.locator",
       purpose: "Find Assyria’s homeland in northern Iraq, including Nineveh. Look west for Lachish near the eastern Mediterranean. Keep the groups in the two letters separate from the people of Lachish."
     },
     {
@@ -32,13 +34,14 @@ export const assyriaReview: LessonPrototypeReview = {
     {
       sectionId: "section.assyria.lachish",
       kind: "evidence",
-      status: "planned",
-      purpose: "A view of the surviving stone ramp below the city shows the slope the attackers faced. Mark the surviving portion separately from any reconstruction."
+      status: "not-needed",
+      purpose: "The slope is explained in the text. Keep the visual focus on the two rows of the palace carving."
     },
     {
       sectionId: "section.assyria.families",
       kind: "evidence",
-      status: "planned",
+      status: "ready",
+      mediaId: "media.assyria.rows",
       purpose: "Inspect two rows of the palace carving in their original positions. Above, soldiers carry shields and a throne. Below, captive families leave with belongings and animals."
     },
     {

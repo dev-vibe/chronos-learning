@@ -1,9 +1,46 @@
-import type { Claim, Lesson, Source, UnderstandingPrompt } from '../../src/domains/contracts';
+import { mediaLocator } from '../shared/media-locator';
+import type { Claim, KnowledgeCard, MediaAsset, Lesson, Source, UnderstandingPrompt } from '../../src/domains/contracts';
 import type { AuthoredContentModule } from '../assemble';
 
 const lessonId = 'lesson.assyria.empire-and-deportation';
 
 const sources: Source[] = [
+  {
+    id: "source.assyria.atlas",
+    title: "Natural Earth physical vectors, edition 5.1.2",
+    publisher: "Natural Earth contributors",
+    url: "https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2/geojson",
+    licenseOrUse: "Public domain. Modern coastline at 1:50m, inset at 1:110m and generalized shading from Natural Earth II. Selected modern river centerlines at 1:50m.",
+    accessedOn: "2026-12-24",
+    reviewStatus: "reviewed"
+  },
+  {
+    id: "source.assyria.nineveh",
+    title: "Nineveh, Pleiades 874621",
+    publisher: "Oracc / Pleiades",
+    url: "https://oracc.museum.upenn.edu/geonames/cbd/qpn/x000002140.html",
+    licenseOrUse: "Representative site coordinate. Cross-checked against CDLI 279.",
+    accessedOn: "2026-12-24",
+    reviewStatus: "reviewed"
+  },
+  {
+    id: "source.assyria.lachish",
+    title: "Tel Lakhish, TGN 1099923",
+    publisher: "Getty Research Institute",
+    url: "https://www.getty.edu/vow/TGNFullDisplay?english=Y&find=indian&nation=&place=ocean&subjectid=1099923",
+    licenseOrUse: "Representative site coordinate, corroborated by the Tell ed-Duweir geographic record.",
+    accessedOn: "2026-12-24",
+    reviewStatus: "reviewed"
+  },
+  {
+    id: "source.assyria.photograph",
+    title: "Capture of Lachish – booty and exiles, panels 8–9",
+    publisher: "Zunkir · Wikimedia Commons",
+    url: "https://commons.wikimedia.org/wiki/File:Capture_of_Lachish_-_booty_and_exiles.jpg",
+    licenseOrUse: "Photograph from March 9, 2020. CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/. Full frame resized and compressed. Derivatives under the same license.",
+    accessedOn: "2026-12-24",
+    reviewStatus: "reviewed"
+  },
   {
     id: "source.assyria.barley",
     title: "The Assyrian Army II. Recruitment and Logistics",
@@ -123,7 +160,7 @@ const claims: Claim[] = [
     statement: "Carvers recorded the victory in the king’s palace at Nineveh in northern Iraq. On panels 8–9, troops carry off a throne, shields and other goods above captive families taking possessions and animals into exile.",
     kind: "observation",
     certainty: "high",
-    sourceIds: ["source.assyria.palace", "source.assyria.museum"],
+    sourceIds: ["source.assyria.palace", "source.assyria.museum", "source.assyria.photograph"],
     reviewStatus: "reviewed"
   },
   {
@@ -213,6 +250,35 @@ const sections: Lesson['sections'] = [
         sourceIds: ["source.assyria.museum", "source.assyria.luukko", "source.assyria.barley", "source.assyria.valk"]
       },
       {
+        id: "module.assyria.locator",
+        type: "historical-map",
+        eyebrow: "Southwest Asia",
+        title: "The captured city and the palace",
+        body: "Lachish was the city Assyria captured. The palace where a king showed off that victory was far to the northeast, at Nineveh in what’s now Iraq.",
+        mediaId: "media.assyria.locator",
+        periodLabel: "701 BCE",
+        focusPlace: "Lachish and Nineveh",
+        modernContext: "Near the Mediterranean coast and in northern Iraq",
+        accessibleSummary: "Nineveh lies in northern Iraq near the Tigris. Lachish is far to the southwest, inland from the eastern Mediterranean shore and northeast of Egypt. The inset puts both cities in Southwest Asia.",
+        compactLabel: "Modern rivers and coast · the dots mark cities",
+        coordinateNote: "Site points from Getty and Oracc. Rivers and shores from Natural Earth. The box in the corner shows the area of the larger map.",
+        uncertaintyNote: "The water has shifted over time. We don’t know the routes taken by the people in the letters.",
+        depictionStatus: "illustrative-reconstruction",
+        claimIds: [
+          "claim.assyria.rule",
+          "claim.assyria.siege",
+          "claim.assyria.wall"
+        ],
+        sourceIds: [
+          "source.assyria.atlas",
+          "source.assyria.nineveh",
+          "source.assyria.lachish",
+          "source.assyria.museum",
+          "source.assyria.ramp",
+          "source.assyria.palace"
+        ]
+      },
+      {
         id: "guess.assyria.move",
         type: "guess",
         question: "What do you think the king hoped to gain by forcing people to leave home?",
@@ -276,6 +342,25 @@ const sections: Lesson['sections'] = [
         body: "In one part of the carving, two groups leave Lachish, one above the other.\n\nUp above, Assyrian soldiers carry away round shields and even a throne from the governor’s palace in Lachish.\n\nBelow them, families are leaving with their animals and the belongings they’ve managed to take along. These people are prisoners. They can take some of what they own. They can’t choose to stay.",
         claimIds: ["claim.assyria.wall", "claim.assyria.choice"],
         sourceIds: ["source.assyria.palace", "source.assyria.museum", "source.assyria.barley", "source.assyria.settle", "source.assyria.valk"]
+      },
+      {
+        id: "module.assyria.procession",
+        type: "evidence",
+        title: "Two rows of people leaving Lachish",
+        artifactLabel: "Southwest Palace at Nineveh · Room 36, panels 8–9",
+        body: "Find the big wheel in the upper row. Now find the wheel in the lower row. Who is riding in that cart?",
+        mediaId: "media.assyria.rows",
+        layout: "stacked",
+        scaleNote: "A detail from the king’s palace wall, now in the British Museum. The people of Lachish appear in a scene designed for their conqueror.",
+        claimIds: [
+          "claim.assyria.wall",
+          "claim.assyria.choice"
+        ],
+        sourceIds: [
+          "source.assyria.photograph",
+          "source.assyria.museum",
+          "source.assyria.palace"
+        ]
       }
     ]
   },
@@ -370,6 +455,87 @@ const terms: Lesson['terms'] = [
   }
 ];
 
+const media: MediaAsset[] = [
+  {
+    locator: mediaLocator("media.assyria.hero"),
+    id: "media.assyria.hero",
+    alt: "A pair of hands measures barley from a store of grain.",
+    depictionMode: "evidence-based-reconstruction",
+    depictionLabel: "Measuring grain · imagined scene",
+    rightsLabel: "Chronos · AI-assisted historical illustration",
+    sourceIds: [
+      "source.assyria.barley",
+      "source.assyria.luukko"
+    ],
+    reviewStatus: "approved",
+    visualBriefRef: "docs/research/assyria-empire-and-deportation.md#image-lifecycle"
+  },
+  {
+    locator: mediaLocator("media.assyria.locator"),
+    id: "media.assyria.locator",
+    alt: "Nineveh lies in northern Iraq near the Tigris. Lachish is far to the southwest, inland from the eastern Mediterranean shore and northeast of Egypt. The inset puts both cities in Southwest Asia.",
+    depictionMode: "map",
+    depictionLabel: "Locator · modern geography",
+    rightsLabel: "Chronos · Natural Earth, public domain · Oracc/Pleiades and Getty site points",
+    sourceIds: [
+      "source.assyria.atlas",
+      "source.assyria.nineveh",
+      "source.assyria.lachish"
+    ],
+    reviewStatus: "approved",
+    visualBriefRef: "docs/research/assyria-empire-and-deportation.md#image-lifecycle"
+  },
+  {
+    locator: mediaLocator("media.assyria.rows"),
+    id: "media.assyria.rows",
+    alt: "Above, soldiers take shields and a throne from Lachish. Below, adults and children leave with bundles and a cart drawn by animals.",
+    depictionMode: "evidence",
+    depictionLabel: "Lachish relief · surviving carving in the British Museum",
+    rightsLabel: "Zunkir · Capture of Lachish – booty and exiles (2020) · resized and compressed · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceIds: [
+      "source.assyria.photograph",
+      "source.assyria.museum",
+      "source.assyria.palace"
+    ],
+    reviewStatus: "approved",
+    visualBriefRef: "docs/research/assyria-empire-and-deportation.md#image-lifecycle"
+  },
+];
+
+const card: KnowledgeCard = {
+  id: "card.assyria.lachish-relief",
+  title: "The Lachish Relief",
+  category: "artifact",
+  cardClass: "witness",
+  date: {
+    startYear: -700,
+    endYear: -692,
+    display: "c. 700–692 BCE",
+    approximate: true
+  },
+  place: "Nineveh, Assyria",
+  significance: "A king’s picture of victory also shows what it cost the families he forced from home.",
+  revealTitle: "The Lachish Relief",
+  revealBody: "You followed both rows of a king’s victory scene, all the way down to the families leaving home.",
+  depictionLabel: "Surviving palace relief · detail",
+  facts: [
+    "Assyria captured Lachish in 701 BCE.",
+    "In the upper row, soldiers carry away the governor’s throne.",
+    "Below them, families take animals and belongings into exile.",
+    "The carving covered part of a palace wall in faraway Nineveh."
+  ],
+  sourceIds: [
+    "source.assyria.photograph",
+    "source.assyria.museum",
+    "source.assyria.palace",
+    "source.assyria.ramp"
+  ],
+  mediaId: "media.assyria.rows",
+  recallPrompt: "What can you learn from the lower row that the upper one leaves out?",
+  lessonIds: [lessonId],
+  unlockLessonId: lessonId,
+};
+
 const lesson: Lesson = {
   id: lessonId, status: 'draft', legacyAliases: [],
   title: 'Assyria: Empire, Administration, and Deportation',
@@ -378,10 +544,13 @@ const lesson: Lesson = {
   chronology: { startYear: -900, endYear: -609, display: 'c. 900–609 BCE', approximate: true },
   significance: 'An Assyrian governor had to find food for 6,000 prisoners. He wanted someone else to feed half of them.',
   learningOutcome: 'You traced what it took to force people from their homes and why Assyrian kings did it.',
+  heroMediaId: 'media.assyria.hero', heroLabel: 'Historical reconstruction',
+  heroCaption: "The letter tells us grain was scarce. The hands and the measure are imagined.",
+  orientationMapModuleId: 'module.assyria.locator',
   orientationPlacement: 'after-opening',
   sections, terms, sectionIdsRequired: sections.map(section => section.id),
   claimIds: claims.map(claim => claim.id), sourceIds: sources.map(source => source.id),
-  mediaIds: [], promptIds: prompts.map(prompt => prompt.id),
+  mediaIds: media.map(asset => asset.id), promptIds: prompts.map(prompt => prompt.id),
 };
 
-export const assyriaContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media: [], cards: [] };
+export const assyriaContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media, cards: [card] };

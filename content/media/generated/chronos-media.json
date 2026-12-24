@@ -329,6 +329,181 @@
       }
     },
     {
+      "id": "media.assyria.hero",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/assyria/hero.optimized.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        "variants": [
+          {
+            "objectKey": "assyria/media.assyria.hero/18a198b6602d79c3/optimized/ql-v1/480w-webp-lossless-5a48bcdd680c9641.webp",
+            "mimeType": "image/webp",
+            "bytes": 164542,
+            "sha256": "5a48bcdd680c9641e524c855f79eeb0eb608655e5822c7c3ae4813fc01c35c17",
+            "width": 480,
+            "height": 270,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "assyria/media.assyria.hero/18a198b6602d79c3/optimized/ql-v1/1600w-source-jpeg-18a198b6602d79c3.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 620294,
+            "sha256": "18a198b6602d79c36a17e3456562286ac2b6f46eafda21664c1c793f68e41834",
+            "width": 1600,
+            "height": 900,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "media.assyria.locator",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/assyria/locator.optimized.jpg",
+          "width": 1600,
+          "height": 1024
+        },
+        "variants": [
+          {
+            "objectKey": "assyria/media.assyria.locator/cf9d52e2edec1ed9/optimized/ql-v1/480w-webp-lossless-34ce272bdaf8e904.webp",
+            "mimeType": "image/webp",
+            "bytes": 135438,
+            "sha256": "34ce272bdaf8e90435731dfa1478acdbb17ee565314feca206ea6e92d15fffce",
+            "width": 480,
+            "height": 307,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "assyria/media.assyria.locator/cf9d52e2edec1ed9/optimized/ql-v1/960w-webp-lossless-0e888269bed8cb19.webp",
+            "mimeType": "image/webp",
+            "bytes": 566150,
+            "sha256": "0e888269bed8cb199ce7469eba0a8754ef7200ed66bb140d9bceae298715fd75",
+            "width": 960,
+            "height": 614,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "assyria/media.assyria.locator/cf9d52e2edec1ed9/optimized/ql-v1/1600w-source-jpeg-cf9d52e2edec1ed9.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 756189,
+            "sha256": "cf9d52e2edec1ed94fd3362412c9bd60290aef2c12904f7e98a9d58bebd6a0d9",
+            "width": 1600,
+            "height": 1024,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "media.assyria.rows",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/assyria/rows.optimized.jpg",
+          "width": 1000,
+          "height": 634
+        },
+        "variants": [
+          {
+            "objectKey": "assyria/media.assyria.rows/99ce06c07f1a9314/optimized/ql-v1/480w-webp-lossless-161b39ecafcb153c.webp",
+            "mimeType": "image/webp",
+            "bytes": 219430,
+            "sha256": "161b39ecafcb153c174939b50ce8b43b9a0a2967e1b68218e18bc0ee7d9acf3c",
+            "width": 480,
+            "height": 304,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "assyria/media.assyria.rows/99ce06c07f1a9314/optimized/ql-v1/1000w-source-jpeg-99ce06c07f1a9314.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 292497,
+            "sha256": "99ce06c07f1a9314287dc2a4d09307c138deca055856c6b7a4c337130bce4a33",
+            "width": 1000,
+            "height": 634,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "media.caral.excavated-shicra",
       "locator": {
         "provider": "object-storage",
