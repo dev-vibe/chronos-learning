@@ -707,7 +707,7 @@ const terms: Lesson['terms'] = [
 ];
 
 const lesson: Lesson = {
-  id: lessonId, status: 'draft', legacyAliases: [],
+  id: lessonId, status: 'published', legacyAliases: [],
   title: 'Olmec Centers and Mesoamerican Exchange',
   masthead: 'About 3,200 to 2,400 years ago',
   place: 'Southern Mexico, along the Gulf of Mexico',

@@ -243,6 +243,14 @@
       "fingerprint": "75b078a9c581cf0f239bc19c8dbb4400ccfd1b1aa3f449e272568dc344156d29",
       "retired": true
     },
+    "prompt.olmec.journey": {
+      "lessonId": "lesson.mesoamerica.olmec-world",
+      "fingerprint": "5b09f099af0070776bac31f10cea9254854ea85e855e2d6322fffcb702a4bfab"
+    },
+    "prompt.olmec.keep": {
+      "lessonId": "lesson.mesoamerica.olmec-world",
+      "fingerprint": "e4362a607a385f6dbeab3a2f9fd2f51f6ab5bac61b5a57b08c16f49b5bb1c212"
+    },
     "prompt.pyramids.build-evidence-chain": {
       "lessonId": "lesson.egypt.pyramids-and-state-labor",
       "fingerprint": "7d0df31b86c5f627400042d8a6cfb7a39f6623a0e16b50131ae0ed6de08595dd"
