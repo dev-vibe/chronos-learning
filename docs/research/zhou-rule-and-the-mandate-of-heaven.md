@@ -602,6 +602,12 @@ One original wide landscape 16:9 historical oil painting for the Chronos collect
 
 Research checkpoint response (owner touchpoint 1): approved 2026-12-24.  
 Prototype approval (owner touchpoint 2): approved 2026-12-24 at [this revision](https://github.com/dev-vibe/chronos-learning/commit/2ddf2b78860a38ece039c0de0f470958a6fe6dde).  
-Implementation and release gates: pending  
-Publication: [PR #127](https://github.com/dev-vibe/chronos-learning/pull/127), pending media release and merge  
+Implementation and release gates: passed 2026-12-24. Publication preparation recorded prompt fingerprints and removed the draft review from the registry. Content validation and TypeScript passed.  
+Publication: [PR #127](https://github.com/dev-vibe/chronos-learning/pull/127), awaiting hosted check and merge  
 Owner hosted check (owner touchpoint 3): pending
+
+### Delivery and ordinary access
+
+Vercel Blob, release from [reviewed files](https://github.com/dev-vibe/chronos-learning/commit/cf8810237fad7b375a27289bf35194f1819a5730) on 2026-12-24. Scoped to `media.zhou.hero`, `media.zhou.locator`, `media.zhou.cauldron`, `media.zhou.inside`. Verified private checksums and anonymous denial for 4 inputs, public MIME and SHA-256 for 8 variants, and 12 backup checksums. The generated receipt matched `4a0f031b7b62689729bc504e9854885ba6048de23e0e40c5c5e13ae280e81dd2` and the offline delivery check passed.
+
+Fresh isolated browser, audit off, local production build. The title surfaced in Search and the direct route opened a preview without changing browser storage. No prototype annotations appeared. A separate fixture with preceding roadmap steps complete could enter and reached the end of available lessons on this branch. One card resolves on a pass. No live account activity. The hosted owner check remains pending.

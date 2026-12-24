@@ -673,7 +673,7 @@ const terms: Lesson['terms'] = [
 ];
 
 const lesson: Lesson = {
-  id: lessonId, status: 'draft', legacyAliases: [],
+  id: lessonId, status: 'published', legacyAliases: [],
   title: 'Zhou Rule and the Mandate of Heaven',
   masthead: 'About 1046–771 BCE', place: 'Northern China',
   chronology: { startYear: -1046, endYear: -771, display: 'About 1046–771 BCE', approximate: true },

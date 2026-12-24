@@ -22,6 +22,10 @@
       "lessonId": "lesson.technology.wheels-metals-and-work",
       "fingerprint": "95c7a5932dd3731c188ed1da7a0edf36732e08b2f547ce51fab1c6c368f04253"
     },
+    "guess.zhou.job": {
+      "lessonId": "lesson.china.zhou-mandate-and-order",
+      "fingerprint": "7f141c30a2ee6d1a0cf8795c05504fb29a2d81b261f442fea19dff4037532d30"
+    },
     "prompt.akkad.evidence-of-rule": {
       "lessonId": "lesson.mesopotamia.akkadian-empire",
       "fingerprint": "b21ae067d56c1f3efb6019d5a5b3311af7edc96c88d36ec965f5f09a628e5145",
@@ -320,6 +324,14 @@
     "prompt.writing.what-tablet-shows": {
       "lessonId": "lesson.writing.early-systems",
       "fingerprint": "87ef6c3651d277be6aff0231f09db1e1e3bf1e69688a2997774817dcb871f9e4"
+    },
+    "prompt.zhou.blame": {
+      "lessonId": "lesson.china.zhou-mandate-and-order",
+      "fingerprint": "86c554e0c73a6af58b259b172ead86f8084917b4c5143240761aa5b93323c5a9"
+    },
+    "prompt.zhou.warning": {
+      "lessonId": "lesson.china.zhou-mandate-and-order",
+      "fingerprint": "2aadb5c72095df841379ebc892453f14b2dfb5cf4e38dc8a91651b346707145a"
     }
   }
 }

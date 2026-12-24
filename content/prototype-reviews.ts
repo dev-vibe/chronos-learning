@@ -1,5 +1,4 @@
 import type { LessonPrototypeReview } from '../src/infrastructure/content/prototypeReview';
-import { zhouReview } from './prototype-reviews/zhou-rule-and-the-mandate-of-heaven';
 
 /**
  * Development and authoring-only review metadata.
@@ -8,4 +7,4 @@ import { zhouReview } from './prototype-reviews/zhou-rule-and-the-mandate-of-hea
  * imports it only in Vite development preview mode, while lesson gate scripts
  * import it directly for deterministic validation.
  */
-export const chronosPrototypeReviews: readonly LessonPrototypeReview[] = [zhouReview];
+export const chronosPrototypeReviews: readonly LessonPrototypeReview[] = [];
