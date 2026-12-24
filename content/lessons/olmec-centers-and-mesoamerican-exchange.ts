@@ -319,18 +319,15 @@ const prompts: UnderstandingPrompt[] = [
 
 const media: MediaAsset[] = [
   {
-    "id": "media.olmec.hero",
-    locator: mediaLocator('media.olmec.hero'),
-    "alt": "A fingertip presses sand around the feet of a little stone figure.",
-    "depictionMode": "evidence-based-reconstruction",
-    "depictionLabel": "Setting a figure in place",
-    "rightsLabel": "Chronos · AI-assisted reconstruction",
-    "sourceIds": [
-      "source.olmec.field",
-      "source.olmec.art"
-    ],
-    "visualBriefRef": "docs/research/olmec-centers-and-mesoamerican-exchange.md#image-lifecycle",
-    "reviewStatus": "approved"
+    id: 'media.olmec.san-lorenzo',
+    locator: mediaLocator('media.olmec.san-lorenzo'),
+    alt: 'A porter looks up at a colossal stone face as people carry baskets across a terrace overlooking a river.',
+    depictionMode: 'evidence-based-reconstruction',
+    depictionLabel: 'Above the river at San Lorenzo',
+    rightsLabel: 'Chronos · Adapted from Sergio Gonzalez, CC BY-SA 2.0',
+    sourceIds: ['source.olmec.head', 'source.olmec.doyle', 'source.olmec.lorenzo', 'source.olmec.sl61'],
+    reviewStatus: 'approved',
+    visualBriefRef: 'docs/research/olmec-centers-and-mesoamerican-exchange.md#image-lifecycle'
   },
   {
     "id": "media.olmec.locator",
@@ -715,22 +712,12 @@ const lesson: Lesson = {
   significance: 'A hole in a clay floor led straight to the heads of sixteen tiny stone people. Had someone come back to look for them?',
   orientationPlacement: 'after-opening',
   orientationMapModuleId: 'module.olmec.locator',
-  heroMediaId: 'media.olmec.hero', heroLabel: 'Reconstruction',
-  heroCaption: 'The figures stood in sand when archaeologists found them. The artist imagined how someone might have set one in place.',
+  heroMediaId: 'media.olmec.san-lorenzo', heroLabel: 'Reconstruction',
+  heroCaption: 'This stone head stood taller than a person at San Lorenzo. The artist imagined the scene around it.',
   learningOutcome: 'You followed stone from distant hills to a tiny gathering under a floor at La Venta.',
   sections, terms, sectionIdsRequired: sections.map(section => section.id),
   claimIds: claims.map(claim => claim.id), sourceIds: sources.map(source => source.id),
   mediaIds: media.map(item => item.id), promptIds: prompts.map(prompt => prompt.id),
 };
 
-export const olmecContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media: [...media, {
-    id: 'media.olmec.san-lorenzo',
-    locator: mediaLocator('media.olmec.san-lorenzo'),
-    alt: 'A porter looks up at a colossal stone face as people carry baskets across a terrace overlooking a river.',
-    depictionMode: 'evidence-based-reconstruction',
-    depictionLabel: 'Above the river at San Lorenzo',
-    rightsLabel: 'Chronos · Adapted from Sergio Gonzalez, CC BY-SA 2.0',
-    sourceIds: ['source.olmec.head', 'source.olmec.doyle', 'source.olmec.lorenzo', 'source.olmec.sl61'],
-    reviewStatus: 'approved',
-    visualBriefRef: 'docs/research/olmec-centers-and-mesoamerican-exchange.md#image-lifecycle'
-  }], cards: [card] };
+export const olmecContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media, cards: [card] };

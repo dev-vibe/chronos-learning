@@ -9,8 +9,8 @@ export const olmecReview: LessonPrototypeReview = {
       sectionId: "section.olmec.figures",
       kind: "reconstruction",
       status: "ready",
-      mediaId: "media.olmec.hero",
-      purpose: "Why stand little figures up if you mean to bury them? Imagine a hand packing reddish sand around their feet. The pose and lighting are imagined."
+      mediaId: "media.olmec.san-lorenzo",
+      purpose: "Let a porter and a carved face establish human scale before the story moves to the small group at La Venta.",
     },
     {
       sectionId: "section.olmec.figures",

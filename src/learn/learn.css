@@ -259,3 +259,11 @@ h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500}
   .hero-media[data-media-id="media.hammurabi.babylon-hero"]{object-position:34% center}
   .hero-media[data-media-id="media.shang.sunrise"]{object-position:32% center}
 }
+
+/* Keep the action in view in wide opening crops. */
+.hero-media[data-media-id="media.ice.gazelle-hunt"]{object-position:center 24%}
+.hero-media[data-media-id="media.olmec.san-lorenzo"]{object-position:center 30%}
+.hero-media[data-media-id="media.alpha.merchant-ship"]{object-position:center 20%}
+.hero-media[data-media-id="media.zhou.after-victory"]{object-position:center 33%}
+.hero-media[data-media-id="media.assyria.siege-and-exile"]{object-position:center 15%}
+.hero-media[data-media-id="media.greek.athena"]{object-position:center 6%}

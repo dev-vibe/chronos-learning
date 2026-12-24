@@ -603,3 +603,7 @@ Owner hosted check (owner touchpoint 3): pending
 Vercel Blob, release from [reviewed files](https://github.com/dev-vibe/chronos-learning/commit/4277c17c08f509f3b6c0ec759b8ebcc18930e62d) on 2026-12-24. Scoped to `media.olmec.hero`, `media.olmec.locator`, `media.olmec.head`, `media.olmec.group`, `media.olmec.cuts`. Verified private checksums and anonymous denial for 5 inputs, public MIME and SHA-256 for 8 variants, and 13 backup checksums. The generated receipt matched `04291bdb0d1072b0ac7bea2dff021901ab4a965895568b45eaf0a29b33c24bd8` and the offline delivery check passed.
 
 Fresh isolated browser, audit off, local production build. The title surfaced in Search and the direct route opened a preview without changing browser storage. No prototype annotations appeared. A separate fixture with preceding roadmap steps complete could enter and reached the end of available lessons on this branch. One card resolves on a pass. No live account activity. The hosted owner check remains pending.
+
+### Revised opening delivery
+
+2026-12-24. The new hero `media.olmec.san-lorenzo` replaces the previous opening for review. [Scoped Vercel Blob release](https://github.com/dev-vibe/chronos-learning/commit/cfa52b231298f1bc19d3c9815cadad9e438b4141) verified the private input, anonymous denial, public MIME and SHA-256 for 3 variants and all 4 backup checksums. Independent verification passed. The recorded receipt matched `16928f11a1f6e49bac0542b99226da21355be148a3607f2fcaea14435147cba1` and the offline delivery check passed. The owner’s hosted check remains pending.
