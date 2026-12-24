@@ -19,7 +19,7 @@ Why this matters historically: Making places like La Venta took both local skill
 
 Decision-changing caveat: The excavators made a strong case for a return visit. Some researchers think the pit could have been dug to put the figures there in the first place. Even if people came back, what they wanted remains a mystery.
 
-[Research packet](#recent-challenge-audit-stages-3a3b) · **Decision status** — Direction approved. Prototype review pending.
+[Research packet](#recent-challenge-audit-stages-3a3b) · **Decision status** — Direction, prototype and hosted release approved on 2026-12-24.
 
 ## Work boundary
 
@@ -595,15 +595,16 @@ One original wide landscape 16:9 historical oil painting for the Chronos collect
 Research checkpoint response (owner touchpoint 1): approved 2026-12-24.  
 Prototype approval (owner touchpoint 2): approved 2026-12-24 at [this revision](https://github.com/dev-vibe/chronos-learning/commit/7c84299be83ef3b2bbe8e187d3f045123c80c4c6).  
 Implementation and release gates: passed 2026-12-24. Publication preparation recorded prompt fingerprints and removed the draft review from the registry. Content validation and TypeScript passed.  
-Publication: [PR #123](https://github.com/dev-vibe/chronos-learning/pull/123), awaiting hosted check and merge  
-Owner hosted check (owner touchpoint 3): pending
+Publication: [PR #123](https://github.com/dev-vibe/chronos-learning/pull/123), approved for publication on 2026-12-24  
+Media verification passed for the revised painting and lesson images. See the delivery records below.  
+Owner hosted check (owner touchpoint 3): Carlin approved the [revised candidate](https://github.com/dev-vibe/chronos-learning/commit/d78e177798a65698f8d3532cb84613f06ac218a5) on 2026-12-24 with “ok approved” in the six-lesson Chronos thread.
 
 ### Delivery and ordinary access before the painting revision
 
 Vercel Blob, release from [reviewed files](https://github.com/dev-vibe/chronos-learning/commit/4277c17c08f509f3b6c0ec759b8ebcc18930e62d) on 2026-12-24. Scoped to `media.olmec.hero`, `media.olmec.locator`, `media.olmec.head`, `media.olmec.group`, `media.olmec.cuts`. Verified private checksums and anonymous denial for 5 inputs, public MIME and SHA-256 for 8 variants, and 13 backup checksums. The generated receipt matched `04291bdb0d1072b0ac7bea2dff021901ab4a965895568b45eaf0a29b33c24bd8` and the offline delivery check passed.
 
-Fresh isolated browser, audit off, local production build. The title surfaced in Search and the direct route opened a preview without changing browser storage. No prototype annotations appeared. A separate fixture with preceding roadmap steps complete could enter and reached the end of available lessons on this branch. One card resolves on a pass. No live account activity. The hosted owner check remains pending.
+Fresh isolated browser, audit off, local production build. The title surfaced in Search and the direct route opened a preview without changing browser storage. No prototype annotations appeared. A separate fixture with preceding roadmap steps complete could enter and reached the end of available lessons on this branch. One card resolves on a pass. No live account activity.
 
 ### Revised opening delivery
 
-2026-12-24. The new hero `media.olmec.san-lorenzo` replaces the previous opening for review. [Scoped Vercel Blob release](https://github.com/dev-vibe/chronos-learning/commit/cfa52b231298f1bc19d3c9815cadad9e438b4141) verified the private input, anonymous denial, public MIME and SHA-256 for 3 variants and all 4 backup checksums. Independent verification passed. The recorded receipt matched `16928f11a1f6e49bac0542b99226da21355be148a3607f2fcaea14435147cba1` and the offline delivery check passed. The owner’s hosted check remains pending.
+2026-12-24. The new hero `media.olmec.san-lorenzo` replaces the previous opening for review. [Scoped Vercel Blob release](https://github.com/dev-vibe/chronos-learning/commit/cfa52b231298f1bc19d3c9815cadad9e438b4141) verified the private input, anonymous denial, public MIME and SHA-256 for 3 variants and all 4 backup checksums. Independent verification passed. The recorded receipt matched `16928f11a1f6e49bac0542b99226da21355be148a3607f2fcaea14435147cba1` and the offline delivery check passed.
