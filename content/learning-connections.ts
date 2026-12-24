@@ -117,4 +117,9 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'Follow a message about a murder on the road. What could one king expect another to do about it?',
     reasoningSkill: 'Compare a request with a written promise and work out when a ruler had to act.',
   },
+  'lesson.alphabets.mediterranean-transmission': {
+    retrieve: { lessonId: 'lesson.writing.early-systems', prompt: 'What did a writer choose to record on a clay tablet?' },
+    extend: 'Listen for the sounds a writer chose to mark on a Greek jug.',
+    reasoningSkill: 'Compare a borrowed shape with the sound it records in a different language.',
+  },
 };
