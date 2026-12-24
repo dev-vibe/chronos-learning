@@ -34,5 +34,5 @@ export const alphaReview: LessonPrototypeReview = {
       purpose: 'The museum label is the learner’s own judgment. Show no sample label.',
     },
   ],
-  productReview: { state: 'pending' },
+  productReview: { state: "approved", reviewedBy: "Carlin Aylsworth", reviewedOn: "2026-12-24" },
 };
