@@ -624,6 +624,18 @@
       ]
     },
     {
+      "id": "media.ice.gazelle-hunt",
+      "collection": "ice",
+      "sourcePath": "public/images/lessons/ice/gazelle-hunt.jpg",
+      "fallbackPath": "/images/optimized/ice/gazelle-hunt.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        800,
+        1600
+      ]
+    },
+    {
       "id": "media.ice.hero",
       "collection": "ice",
       "sourcePath": "public/images/lessons/ice/hero.jpg",

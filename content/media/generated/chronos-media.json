@@ -3092,6 +3092,77 @@
       }
     },
     {
+      "id": "media.ice.gazelle-hunt",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/ice/gazelle-hunt.optimized.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        "variants": [
+          {
+            "objectKey": "ice/media.ice.gazelle-hunt/6ab4d7b3c35ee44e/optimized/ql-v1/480w-webp-lossless-f37b745605b1a69f.webp",
+            "mimeType": "image/webp",
+            "bytes": 199522,
+            "sha256": "f37b745605b1a69f21ea8e35d3d8311f520ffc72ca528b72f77360953b458343",
+            "width": 480,
+            "height": 270,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "ice/media.ice.gazelle-hunt/6ab4d7b3c35ee44e/optimized/ql-v1/800w-webp-lossless-97574cc3111b843b.webp",
+            "mimeType": "image/webp",
+            "bytes": 560152,
+            "sha256": "97574cc3111b843bc0014b158eaf3fc10f7d4c54120988eaad4cededa475c2fb",
+            "width": 800,
+            "height": 450,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "ice/media.ice.gazelle-hunt/6ab4d7b3c35ee44e/optimized/ql-v1/1600w-source-jpeg-6ab4d7b3c35ee44e.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 721408,
+            "sha256": "6ab4d7b3c35ee44e2f1606f280e1848493c16cddbd15b45eda03ee365ed1d7b4",
+            "width": 1600,
+            "height": 900,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "media.ice.hero",
       "locator": {
         "provider": "object-storage",

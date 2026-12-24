@@ -553,4 +553,14 @@ const lesson: Lesson = {
   mediaIds: media.map(item => item.id), promptIds: prompts.map(prompt => prompt.id),
 };
 
-export const iceContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media, cards: [card] };
+export const iceContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media: [...media, {
+    id: 'media.ice.gazelle-hunt',
+    locator: mediaLocator('media.ice.gazelle-hunt'),
+    alt: 'A hunter raises a spear as gazelles spring across a sunlit ridge ahead of him.',
+    depictionMode: 'evidence-based-reconstruction',
+    depictionLabel: 'The hunt on the steppe',
+    rightsLabel: 'Chronos · AI-assisted illustration',
+    sourceIds: ['source.ice.teeth', 'source.ice.animal', 'source.ice.work'],
+    reviewStatus: 'approved',
+    visualBriefRef: 'docs/research/living-through-the-ice-age.md#image-lifecycle'
+  }], cards: [card] };

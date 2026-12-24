@@ -407,7 +407,41 @@ No generation. Repeat one shaft path. Pair it with an abstract shortened insert,
 - Fidelity verdict: The same shaft appears twice with a shorter blunt shape above and a new trapezoid below. Gaps distinguish the parts. No exact break surface, fastener, proportions or mode of throwing is asserted.
 - Lesson-size review: The sharp replacement and identical shaft read separately at 380 px.
 
-### media.ice.hero — Opening painting
+### media.ice.gazelle-hunt — The hunt on the steppe
+
+#### 1. Reasoning and source basis
+
+Put the reader in the chase before asking why a broken stone came back to camp.
+
+At Kharaneh IV, gazelle teeth place the animals on the limestone steppe and point to hunting in more than one season. See [Henton et al., abstract and “The weeks before death”](https://discovery.ucl.ac.uk/id/eprint/1530671/1/Martin_Henton%20et%20al%202017%20JASR%20-%20final%20draft.pdf) (`source.ice.teeth`, `claim.ice.game`, `claim.ice.seasons`). [Animal Diversity Web, “Physical Description”](https://animaldiversity.org/accounts/Gazella_subgutturosa/) informs the gazelles’ slight build, dark tails and curved male horns (`source.ice.animal`, `claim.ice.animal`).
+
+The chase gives the broken stone a possible history. [Maher et al., PDF p. 11, paragraph following the discussion of Fig. 11b](https://escholarship.org/content/qt7td8t04t/qt7td8t04t.pdf#page=11) describe tiny stone inserts used as barbs or cutting tips and suggest hunters returned to camp for repairs (`source.ice.work`, `claim.ice.shaft`, `claim.ice.repair`). Hunters on foot with spears are one possibility. The finds leave the weapon type, hunting tactics, weather and the animal struck by this particular stone open.
+
+#### 2. Reference image or reviewed data actually used
+
+The cited material above informed the text brief. No visual input or reproduction of a specific find. Original Chronos illustration, approved for redistribution, cropping and compression.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-24. Original text-to-image composition. Carlin rejected the previous opening and approved this change in subject in the six-lesson review. This replaces `media.ice.hero` in the opening and on the card. The first new composition was selected after comparison at both aspect ratios. The earlier proposal and decision record below are retained for context.
+
+```text
+Paint a single breathtaking panoramic historical adventure painting for the opening of Chronos. WIDE LANDSCAPE 16:9, full bleed. The middle 60 percent vertically must read as a complete 2.85:1 book-cover panorama when top and bottom are cropped: keep the essential action, heads and expressions in that middle band. A museum-scale painter's oil on rough linen, vigorous broad bristle marks, dragged dry paint, bright impasto flecks where the light cuts through. Sophisticated, natural, region-specific features and believable anatomy, atmospheric distance, a distinctive silhouette, a decisive instant caught in motion. Let some edges dissolve into shadow. No lettering, symbols, watermark, decorative borders or collage. No plastic digital rendering, no photography, no animation aesthetic, no children's-book sweetness, no brown wash. Never a close-up of an object or a hand. Get down in the blowing grass of late Ice Age eastern Jordan and feel the gazelles breaking away at speed. A powerfully built dark-haired, sun-browned Levantine hunter in a rough hide wrap is sprinting to the right on a high broken limestone ridge in the left third, in three-quarter back view, dark against the light, long slim wooden throwing spear poised over his shoulder. Behind him two more hunters on foot burst through the grass. A dozen living, swift goitered gazelles, tan flanks, white bellies and short black tails, leap and scatter across the center and right in a long diagonal across open rolling steppe. One arresting animal in mid-leap in profile, swept slender lyre horns on one male, hornless females. Thin airborne dust catches the sun. Beyond them immense undulating grassland, a far glint of seasonal water and blue rain squalls. A rent in towering slate storm clouds casts a blade of molten gold onto the fleeing herd, silver-green scrub rippling in gusts. No death, no wounds, no antlers, no horses, no metal, no settlement, glaciers or snow. A plausible imagined hunt, not a surveyed site or a replica tool.
+```
+
+#### 4. Accepted final image
+
+| Wide lesson crop | Full painting |
+| --- | --- |
+| ![Wide preview](assets/ice/gazelle-hunt-wide.jpg) | ![A hunter raises a spear as gazelles spring across a sunlit ridge ahead of him.](assets/ice/gazelle-hunt.png) |
+
+- Master `docs/research/assets/ice/gazelle-hunt.png`, 1672 × 941. SHA-256 `37cbb10d6adf5fe71a50d4c603161a7feec8929a4a5ed984afb0efe03dca068d`.
+- Runtime `public/images/lessons/ice/gazelle-hunt.jpg`, 1600 × 900, JPEG quality 93, 4:4:4. SHA-256 `6ab4d7b3c35ee44e2f1606f280e1848493c16cddbd15b45eda03ee365ed1d7b4`.
+- Fallback `public/images/optimized/ice/gazelle-hunt.optimized.jpg`, SHA-256 `6ab4d7b3c35ee44e2f1606f280e1848493c16cddbd15b45eda03ee365ed1d7b4`.
+- Fidelity verdict: A hunter raises a spear as gazelles spring across a sunlit ridge ahead of him. People here hunted gazelles. The chase and the weapons are imagined. Wide crop anchored at 24% vertically. The phone view keeps the whole painting.
+- Reviewer/date/status: Chronos editorial pass, 2026-12-24. Ready for the owner's hosted review.
+
+### media.ice.hero — Superseded opening, archived
 
 #### 1. Reasoning and source basis
 
@@ -449,7 +483,7 @@ Implementation and release gates: passed 2026-12-24. Publication preparation rec
 Publication: [PR #124](https://github.com/dev-vibe/chronos-learning/pull/124), awaiting hosted check and merge  
 Owner hosted check (owner touchpoint 3): pending
 
-### Delivery and ordinary access
+### Delivery and ordinary access before the painting revision
 
 Vercel Blob, release from [reviewed files](https://github.com/dev-vibe/chronos-learning/commit/ca7c54658e0a244d86363dc36558821c06784e0d) on 2026-12-24. Scoped to `media.ice.hero`, `media.ice.locator`, `media.ice.replace`. Verified private checksums and anonymous denial for 3 inputs, public MIME and SHA-256 for 8 variants, and 11 backup checksums. The generated receipt matched `f4e14ade1df045d7fdd622b76a35e092eaad17f89ea726473b719407ecc627e0` and the offline delivery check passed.
 
