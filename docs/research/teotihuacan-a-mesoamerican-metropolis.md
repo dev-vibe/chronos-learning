@@ -1,5 +1,7 @@
 # Teotihuacan: A Mesoamerican Metropolis research and editorial note
 
+> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+
 ## Owner decision card (Stage 3B)
 
 **A hundred whole seashells and four pieces of volcanic glass lay buried below an apartment drain, far inland. How did shells from two coasts reach the people who lived here?**
@@ -92,3 +94,149 @@ Searched c. 1976–2026 plus earlier survey hypotheses, using “Teotihuacan pop
 
 **Packet shared:** [Stage 3B packet](#owner-decision-card-stage-3b), prepared 2026-12-24 for handoff through PR #144.  
 **Product-owner response and follow-up:** Pending Carlin’s direction. No additional queue condition. Stop before Stage 4.
+
+## Direction approval
+
+Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+
+[Approved packet](https://github.com/dev-vibe/chronos-learning/blob/62c737ca0d4431bce258c3fdc000fe45a24ea4e1/docs/research/teotihuacan-a-mesoamerican-metropolis.md)
+
+## Claim ledger
+
+| Claim | Reading | Support |
+| --- | --- | --- |
+| claim.wh48.story1 | At a home in inland Teotihuacan, excavators found a hundred whole marine shells and four obsidian cores together below a drain. | source.wh48.district, source.wh48.patt, source.wh48.blades, source.wh48.met |
+| claim.wh48.story2 | People built a monumental avenue and pyramids for ceremonies with unequal access, while the division of power among leaders remains debated. | source.wh48.met, source.wh48.power, source.wh48.rule, source.wh48.smith |
+| claim.wh48.story3 | Courtyard compounds housed several households, and estimates based on the city’s housing put its population near 100,000. | source.wh48.met, source.wh48.smith, source.wh48.space, source.wh48.district |
+| claim.wh48.story4 | Concentrations of obsidian chips embedded in successive exterior floors indicate repeated blade making on a scale beyond household needs. | source.wh48.blades, source.wh48.patt, source.wh48.economy |
+| claim.wh48.story5 | Shells from both coasts reached Tlajinga, though the exchange and purpose of the group remain unknown. Burning in the center around 550 CE did not immediately empty the city. | source.wh48.patt, source.wh48.district, source.wh48.blades, source.wh48.economy, source.wh48.met |
+
+## Central claim support
+
+| Claim | Source | Locator | Review |
+| --- | --- | --- | --- |
+| claim.wh48.story1 | source.wh48.district | Passage — B/C, [pp. 98–99](https://www.academia.edu/38817548/New_Research_at_Teotihuacan_s_Tlajinga_District_2012_2015), Features and Materials, fig. 3, deposit 40 cm below drain line | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh48.story1 | source.wh48.patt | Passage — B/C, pp. 188–190, p. 192 fig. 4, table 1 p. 203, waste, two coasts, exterior dates | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh48.story1 | source.wh48.blades | Passage — B/C, [exterior floors 1–3, figs. 3, 6 and Cache Feature 14](https://www.academia.edu/69431652/Excavation_of_an_Obsidian_Craft_Workshop_at_Teotihuacan_Mexico) | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh48.story1 | source.wh48.met | Passage — A, opening and City Layout through Residential Architecture, chronology, ritual access, grid and courts | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh48.story2 | source.wh48.met | Passage — A, opening and City Layout through Residential Architecture, chronology, ritual access, grid and courts | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh48.story2 | source.wh48.power | Passage — D, Evidence for Centralized Government, items 1–3 and Feathered Serpent burials | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh48.story2 | source.wh48.rule | Passage — D, discussion before fig. 5, hierarchy and co-rule | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh48.story2 | source.wh48.smith | Passage — A, Extrapolating From Excavated Residences, scenario D and discussion | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh48.story3 | source.wh48.met | Passage — A, opening and City Layout through Residential Architecture, chronology, ritual access, grid and courts | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh48.story3 | source.wh48.smith | Passage — A, Extrapolating From Excavated Residences, scenario D and discussion | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh48.story3 | source.wh48.space | Passage — B, p. 4 and fig. 5, grinding tools | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh48.story3 | source.wh48.district | Passage — B/C, [pp. 98–99](https://www.academia.edu/38817548/New_Research_at_Teotihuacan_s_Tlajinga_District_2012_2015), Features and Materials, fig. 3, deposit 40 cm below drain line | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh48.story4 | source.wh48.blades | Passage — B/C, [exterior floors 1–3, figs. 3, 6 and Cache Feature 14](https://www.academia.edu/69431652/Excavation_of_an_Obsidian_Craft_Workshop_at_Teotihuacan_Mexico) | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh48.story4 | source.wh48.patt | Passage — B/C, pp. 188–190, p. 192 fig. 4, table 1 p. 203, waste, two coasts, exterior dates | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh48.story4 | source.wh48.economy | Passage — B, paragraphs 1–3, byproducts and markets | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh48.story5 | source.wh48.patt | Passage — B/C, pp. 188–190, p. 192 fig. 4, table 1 p. 203, waste, two coasts, exterior dates | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh48.story5 | source.wh48.district | Passage — B/C, [pp. 98–99](https://www.academia.edu/38817548/New_Research_at_Teotihuacan_s_Tlajinga_District_2012_2015), Features and Materials, fig. 3, deposit 40 cm below drain line | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh48.story5 | source.wh48.blades | Passage — B/C, [exterior floors 1–3, figs. 3, 6 and Cache Feature 14](https://www.academia.edu/69431652/Excavation_of_an_Obsidian_Craft_Workshop_at_Teotihuacan_Mexico) | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh48.story5 | source.wh48.economy | Passage — B, paragraphs 1–3, byproducts and markets | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh48.story5 | source.wh48.met | Passage — A, opening and City Layout through Residential Architecture, chronology, ritual access, grid and courts | Codex research pass close-reviewed 2026-12-24 |
+
+## Content triage
+
+How did a hundred seashells reach a home in the highlands of central Mexico?
+
+Kid’s answer — Families on the edge of Teotihuacan made blades for other people and took part in trade that brought goods all the way from two coasts.
+
+Keep the five turns below. Reserve the wider scholarship and challenges above for author reference.
+
+## Learning blueprint
+
+Retrieve: lesson.mesoamerica.olmec-world — Where did the jade buried at La Venta probably come from?
+Extend: Trace the shells from two coasts to one home and compare their journey with the trip the jade made to La Venta.
+Revisit: Workers made blades outdoors in Tlajinga. Why do archaeologists think they kept coming back to the same spot?
+Reasoning progression: Use what people left in a floor and what they buried below a drain to tell where they worked and how far goods traveled.
+Transfer plan: Imagine a museum has room for either the shells or the glass chips. Which would you display to show how far goods traveled to Tlajinga? Use the story to explain in one or two sentences.
+Completion versus mastery: Both attempts count. Look for the reasoning in this example, allowing other defensible readings. The shells would let visitors trace goods from the Gulf of Mexico and the Pacific Ocean to a home far inland. The glass chips tell visitors where people worked, while the shells tell them about distance.
+
+## Section/component storyboard
+
+| Section | Heading | Form | Teaching point |
+| --- | --- | --- | --- |
+| section.wh48.story1 | Under the drain | prose | At a home in inland Teotihuacan, excavators found a hundred whole marine shells and four obsidian cores together below a drain. |
+| section.wh48.story2 | Along the great avenue | prose | People built a monumental avenue and pyramids for ceremonies with unequal access, while the division of power among leaders remains debated. |
+| section.wh48.story3 | Behind the courtyard walls | prose | Courtyard compounds housed several households, and estimates based on the city’s housing put its population near 100,000. |
+| section.wh48.story4 | Chips in the floor | prose | Concentrations of obsidian chips embedded in successive exterior floors indicate repeated blade making on a scale beyond household needs. |
+| section.wh48.story5 | Shells from two seas | prose | Shells from both coasts reached Tlajinga, though the exchange and purpose of the group remain unknown. Burning in the center around 550 CE did not immediately empty the city. |
+| section.wh48.think | Your turn | prompt | Use what people left in a floor and what they buried below a drain to tell where they worked and how far goods traveled. |
+
+## Prototype review
+
+Owner decision pending. Media intentions only.
+
+Opening painting — Reconstruct a view north along the main avenue from a raised platform on a clear morning. In the foreground a carrier shifts a load on their back as companions step down into the sunlight. Beyond them the crowds dwindle to specks beside the Pyramid of the Sun on the right. The Pyramid of the Moon rises straight ahead against the mountain. Let the low roofs stretching away on both sides show how far the city spreads.
+
+Locator — Locate Mexico in North America, then mark Teotihuacan in the highlands northeast of modern Mexico City between the Pacific Ocean and the Gulf of Mexico. In a city inset follow the main avenue south from the pyramids to Tlajinga. Leave the paths the shells took open.
+
+Evidence — In section 5 pair a labeled drawing of the four dark cores among the pale shells in the Tlajinga field report, figure 4 on page 192, with a side view marking the group 40 centimeters below the drain. Distinguish what a viewer can see from the excavators’ count and identification of the shells.
+
+Possible card — A hundred shells under a drain. Frame the dark glass cores among the pale shells. People carried the shells inland from opposite sides of Mexico to the same home.
+
+## Learner-prototype review
+
+Prototype lesson ID: lesson.mesoamerica.teotihuacan-metropolis
+
+Integrated preview commit: ef7b267eff794ec199082e8057f798b98afdcf2a
+
+Preview route: https://chronos-learning-1nb03tihu-dev-vibes-projects.vercel.app/learn/lesson.mesoamerica.teotihuacan-metropolis
+
+Validation tier: ordinary
+
+Deterministic prototype gate: pass
+
+### Targeted passes (Stage 14D)
+
+Independent editorial reader with learner export, feedback, intended section points and takeaway. First pass before revisions.
+
+| Area | Finding |
+| --- | --- |
+| names | “Pyramid of the Feathered Serpent” and the sacrifice detail distract from the avenue, access and household evidence. Keep Tlajinga and both coasts. |
+| points | “Far more blades” needs evidence about how many chips accumulated. Three floors show repeated work alone. “Goods traveled the other way” could imply a direct swap. Separate the two finds. “Around 550 CE” needs a cue for when the household activity occurred if known. |
+| words | “A Mesoamerican Metropolis” is harder than “A city in central Mexico.” “Just outside” and “floor” may sound contradictory. Say “outdoor work surface.” |
+| questions | Q1 tests repeated work well. Retry C “from another building” supplies the alternative explanation. Ask what a loose heap could show about location. Q2’s hint “Shells from two seas” gives away the exhibit. Ask which object has a known origin without naming the section. Remove “I’d display the . because .” |
+
+Linked the estimate to the number of chips and separated the movement of goods from the unknown exchange. The hint now compares origins without naming the section that gives away the answer.
+
+### Kid read (Stage 14C)
+
+Independent editorial read. The cold reader had the story only before retelling, followed by the questions and then the options. These are proxy readers. No child participated.
+
+Unaided retelling and first reaction — Somebody buried a hundred seashells under a drain way up in Mexico, and they came from two different coasts! People nearby made tons of glass blades, so I guessed they traded those for shells, but all we know is trade reached their neighborhood. I started losing interest around the list of pyramids because I wanted to know about the shells.
+
+First restatements in the reader’s words — 1. What shows the blade makers worked there more than once? Yes. 2. Pick the better museum clue for how far stuff came and explain why. Yes.
+
+Answers — 1. B. Chips were stuck in three floors one under another, so people worked there again and again. 2. I’d show the shells because some came from the Pacific and others from the Gulf, both hundreds of kilometers away. The chips show where blades were made but don’t tell us how far the glass came.
+
+Section points and picture — Drain — a hundred shells turned up far inland. Words — shared housing and glass for blades. Avenue — building giant temples took organization. Courtyards — families shared compounds and rooms help estimate population. Chips — the same workshop made lots of blades over time. Seas — trade reached the neighborhood from both coasts.
+
+Reader notes — I see someone pressing a thin blade off a chunk of glass. I’d tap core. The pyramid names slowed me down. I guessed blades bought the shells, but the story says we can’t tell.
+
+Independent feedback read — A asks why someone might put glass cores away in “Shells from two seas”. C asks how a heap might have moved from another building in “Chips in the floor”. Neither tells me what proves repeated work.
+
+Question lint — no outstanding wording flags.
+
+### Author quality check (Stage 14B)
+
+Codex • 2026-12-24. Checked in the combined Learn preview. Final media and child feedback are still outstanding.
+
+| Area | Result | Evidence |
+| --- | --- | --- |
+| Mental model and meaning | pass | Families on the edge of Teotihuacan made blades for other people and took part in trade that brought goods all the way from two coasts. |
+| Section points and headings | pass | Under the drain → Along the great avenue → Behind the courtyard walls → Chips in the floor → Shells from two seas |
+| Cumulative learning | pass | Where did the jade buried at La Venta probably come from? Use what people left in a floor and what they buried below a drain to tell where they worked and how far goods traveled. |
+| Momentum and story | pass | How did a hundred seashells reach a home in the highlands of central Mexico? Shells from both coasts reached Tlajinga, though the exchange and purpose of the group remain unknown. Burning in the center around 550 CE did not immediately empty the city. |
+| Cognitive load | pass | apartment compound, obsidian, core have word help. The reading uses five short sections. |
+| Prompt fit | pass | 1. B. Chips were stuck in three floors one under another, so people worked there again and again. 2. I’d show the shells because some came from the Pacific and others from the Gulf, both hundreds of kilometers away. The chips show where blades were made but don’t tell us how far the glass came. |
+| Evidence reasoning and proportionality | pass | Courtyard compounds housed several households, and estimates based on the city’s housing put its population near 100,000. See the ledger and challenge audit for the limits. |
+| First encounter | pass | Drain — a hundred shells turned up far inland. Words — shared housing and glass for blades. Avenue — building giant temples took organization. Courtyards — families shared compounds and rooms help estimate population. Chips — the same workshop made lots of blades over time. Seas — trade reached the neighborhood from both coasts. |
+| Visual value | pass | In section 5 pair a labeled drawing of the four dark cores among the pale shells in the Tlajinga field report, figure 4 on page 192, with a side view marking the group 40 centimeters below the drain. Distinguish what a viewer can see from the excavators’ count and identification of the shells. |
+| Next action | pass | Opened via the dropdown. Both attempts unlock Finish. The saved result survives reload. |
+| Research integrity | pass | Explicit source links and locators above. Retain the scope and exceptions in the research ledger. |
+| Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
+| Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
+
+Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.

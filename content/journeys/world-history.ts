@@ -66,5 +66,13 @@ export const worldHistoryJourney: Journey = {
         { id: 'entry.world-history.epic-law-and-public-argument', lessonId: 'lesson.greece.epic-law-and-public-argument', position: 4, required: true, framing: "Follow a rainbow from Homer’s battle scene to a traveling poet who challenged his stories about the gods." },
       ],
     },
+    {
+      id: 'chapter.world-history.continental-empires-and-belief-networks',
+      title: 'Continental Empires and Belief Networks',
+      position: 3,
+      entries: [
+        { id: 'entry.world-history.teotihuacan-metropolis', lessonId: 'lesson.mesoamerica.teotihuacan-metropolis', position: 0, required: true, framing: "While emperors ruled Rome, people across the Atlantic were building Teotihuacan. Walk its great avenue from the pyramids to a blade maker’s home." },
+      ],
+    },
   ],
 };
