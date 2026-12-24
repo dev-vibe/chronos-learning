@@ -19,7 +19,7 @@ Why this matters historically: Making places like La Venta took both local skill
 
 Decision-changing caveat: The excavators made a strong case for a return visit. Some researchers think the pit could have been dug to put the figures there in the first place. Even if people came back, what they wanted remains a mystery.
 
-[Research packet](#recent-challenge-audit-stages-3a3b) · Decision status: Pending. Approve this direction or flag a change by number.
+[Research packet](#recent-challenge-audit-stages-3a3b) · **Decision status** — Direction approved. Prototype review pending.
 
 ## Work boundary
 
@@ -124,5 +124,5 @@ English and Spanish searches across the 1976–2026 window and foundational publ
 - **Story Arc / Investigation depth candidates:** Test conflicting excavation profiles or compare sherd sampling. Neither needs to take over the introduction.
 - **Judgments or further research requested from product owner:** Approve the direction or identify a numbered beat to change.
 - **Packet shared (date/link):** 2026-12-23 via [draft PR #123](https://github.com/dev-vibe/chronos-learning/pull/123), [decision card](#owner-decision-card-stage-3b).
-- **Product-owner response (date and reference):** Pending.
-- **Follow-up research and disposition:** No production condition outstanding before direction review. No learner draft, implementation or publication authorized at this checkpoint.
+- **Product-owner response (date and reference)** — On 2026-12-24 Carlin replied “approved, all six” to the six direction packets, including [this version](https://github.com/dev-vibe/chronos-learning/blob/fd4144dce736ea62b3c5deca468262d47dcfbe87/docs/research/olmec-centers-and-mesoamerican-exchange.md).  
+- **Follow-up research and disposition** — No changes requested. Proceed to the unpublished prototype.
