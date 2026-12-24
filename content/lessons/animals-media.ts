@@ -98,7 +98,7 @@ export const animalsSurvivalChartVisual: LessonModule = {
   type: 'evidence',
   title: 'Which goats lived longer?',
   artifactLabel: 'Ganj Dareh goats, all building levels',
-  body: 'Follow the two lines from left to right. Both start high. The male line drops sharply after the first year, while the female line stays high much longer. That gap is the herders’ choice: eat most young males, keep the females.',
+  body: 'Each line shows the share of goats still alive at a given age. After the first year, the lines pull apart. If you wanted meat for tonight and a bigger herd next spring, how would you explain that gap?',
   mediaId: 'media.animals.ganj-dareh-survival-chart',
   layout: 'stacked',
   scaleNote: 'Redrawn from the researchers’ published chart, so each value is approximate.',

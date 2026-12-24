@@ -11,14 +11,14 @@ import { LocalPreviewGateway, SupabaseLearnGateway, type JourneyProgressSummary,
 // Uruk's current required prompts are these two; "the new one" below is the
 // written answer, which the learner has not answered yet.
 const lessonId = 'lesson.uruk.first-city';
-const choice = 'prompt.uruk.administration-evidence';
-const replacement = 'prompt.uruk.opportunity-and-cost';
+const choice = 'prompt.uruk.grain-dispute';
+const replacement = 'prompt.uruk.brickmakers-bargain';
 const retired = 'prompt.uruk.retired-question';
 const learnerId = '11111111-1111-4111-a111-111111111111';
 
 const afterChange = (overrides: Partial<LearnState> = {}): LearnState => ({
   learnerId: 'test', lessonId, status: 'completed', completedAt: '2026-09-01T00:00:00.000Z',
-  attemptedPromptIds: [choice], responses: { [choice]: 'option.uruk.tablets' },
+  attemptedPromptIds: [choice], responses: { [choice]: 'option.uruk.clay-account' },
   exploredSectionIds: [], account: { parentLinked: true }, version: 1, ...overrides,
 });
 
@@ -113,14 +113,14 @@ describe('progress gateways ignore attempts for prompts the lesson no longer has
   it('guest progress: keeps a finished lesson finished and drops the retired answer', async () => {
     storage.set(`chronos.learn.preview.v1:${lessonId}`, JSON.stringify({
       learnerId: 'anonymous-preview', lessonId, status: 'completed', completedAt: '2026-09-01T00:00:00.000Z',
-      attemptedPromptIds: [retired, choice], responses: { [retired]: 'An older answer', [choice]: 'option.uruk.tablets' },
+      attemptedPromptIds: [retired, choice], responses: { [retired]: 'An older answer', [choice]: 'option.uruk.clay-account' },
       exploredSectionIds: [], version: 1,
     }));
     const gateway = new LocalPreviewGateway();
     const loaded = await gateway.load(lessonId);
     expect(loaded.status).toBe('completed');
     expect(loaded.attemptedPromptIds).toEqual([choice]);
-    expect(loaded.responses).toEqual({ [choice]: 'option.uruk.tablets' });
+    expect(loaded.responses).toEqual({ [choice]: 'option.uruk.clay-account' });
     expect(await gateway.submit(lessonId)).toMatchObject({ status: 'completed', completedAt: '2026-09-01T00:00:00.000Z' });
     expect(await gateway.loadJourneySummaries([lessonId])).toEqual({ [lessonId]: { lessonId, status: 'completed', started: true, completedAt: '2026-09-01T00:00:00.000Z' } });
     const saved = await gateway.saveAttempt(lessonId, replacement, 'Rations fed specialists, but the work was shared unequally.');
@@ -145,18 +145,18 @@ describe('progress gateways ignore attempts for prompts the lesson no longer has
   it('signed-in progress: load drops retired attempts but keeps the lesson finished', async () => {
     const { client } = fakeClient([
       { prompt_id: retired, response: { answer: 'An older answer' } },
-      { prompt_id: choice, response: { answer: 'option.uruk.tablets' } },
+      { prompt_id: choice, response: { answer: 'option.uruk.clay-account' } },
     ]);
     const loaded = await new SupabaseLearnGateway(learnerId, client).load(lessonId);
     expect(loaded.status).toBe('completed');
     expect(loaded.attemptedPromptIds).toEqual([choice]);
-    expect(loaded.responses).toEqual({ [choice]: 'option.uruk.tablets' });
+    expect(loaded.responses).toEqual({ [choice]: 'option.uruk.clay-account' });
   });
 
   it('signed-in submit: sends only the current written answers, with their questions', async () => {
     const { client, rpc } = fakeClient([
       { prompt_id: retired, response: { answer: 'An older answer' } },
-      { prompt_id: choice, response: { answer: 'option.uruk.tablets' } },
+      { prompt_id: choice, response: { answer: 'option.uruk.clay-account' } },
       { prompt_id: replacement, response: { answer: 'Rations fed specialists, but the work was shared unequally.' } },
     ]);
     await new SupabaseLearnGateway(learnerId, client).submit(lessonId);

@@ -11,8 +11,8 @@ import {
 
 const committed = (): PromptFingerprintFile => JSON.parse(readFileSync(PROMPT_FINGERPRINTS_PATH, 'utf8'));
 const content = () => structuredClone(chronosContent);
-const choiceId = 'prompt.uruk.administration-evidence';
-const essayId = 'prompt.uruk.opportunity-and-cost';
+const choiceId = 'prompt.uruk.grain-dispute';
+const essayId = 'prompt.uruk.brickmakers-bargain';
 type Content = ReturnType<typeof content>;
 const edit = (bundle: Content, id: string, change: (prompt: any) => void) => { change(bundle.prompts.find((prompt) => prompt.id === id)!); return bundle; };
 const errorsFor = (bundle: Content, file = committed()) => checkPromptFingerprints(bundle.prompts, bundle.lessons, file);
@@ -40,7 +40,7 @@ describe('published prompt fingerprints', () => {
     ['an option label', choiceId, (prompt: any) => { prompt.options[0].label = 'A different option'; }],
     ['an option id', choiceId, (prompt: any) => { prompt.options[0].id = 'option.uruk.renamed'; }],
     ['an added option', choiceId, (prompt: any) => { prompt.options.push({ id: 'option.uruk.extra', label: 'Another choice' }); }],
-    ['the best option', choiceId, (prompt: any) => { prompt.bestOptionId = 'option.uruk.reconstruction'; }],
+    ['the best option', choiceId, (prompt: any) => { prompt.bestOptionId = 'option.uruk.empty-bowls'; }],
     ['the required flag', essayId, (prompt: any) => { prompt.required = false; }],
     ['the minimum answer length', essayId, (prompt: any) => { prompt.minimumResponseLength = 40; }],
   ])('fails when %s changes under the same ID, and tells the author to use a new ID', (_label, id, change) => {
@@ -92,7 +92,7 @@ describe('published prompt fingerprints', () => {
   });
 
   it('refuses to regenerate over a changed question instead of recording the new hash', () => {
-    const bundle = edit(content(), choiceId, (prompt) => { prompt.bestOptionId = 'option.uruk.later-story'; });
+    const bundle = edit(content(), choiceId, (prompt) => { prompt.bestOptionId = 'option.uruk.job-list'; });
     const { file, errors } = regeneratePromptFingerprints(bundle.prompts, bundle.lessons, committed());
     expect(errors[0]).toContain(`prompt ${choiceId} changed`);
     expect(file.prompts[choiceId]).toEqual(committed().prompts[choiceId]);
