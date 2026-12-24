@@ -193,3 +193,68 @@ Locator — Locate South Asia, trace the Ganges across northern India and mark N
 Evidence — In section 3, place the imagined accident in the Buddhist story beside the Jain walking instructions in Uttaradhyayana 24.4–8. Show a short stretch of path in daylight and ask where the monk should look before his next step.
 
 Possible card — A visitor at Upali’s gate could be turned away from the house and still be offered a meal.
+
+## Learner-prototype review
+
+Prototype lesson ID: lesson.india.buddhist-jain-challenges
+
+Integrated preview commit: ef7b267eff794ec199082e8057f798b98afdcf2a
+
+Preview route: https://chronos-learning-1nb03tihu-dev-vibes-projects.vercel.app/learn/lesson.india.buddhist-jain-challenges
+
+Validation tier: high-risk
+
+Deterministic prototype gate: pass
+
+### Targeted passes (Stage 14D)
+
+Independent editorial reader with learner export, feedback, intended section points and takeaway. First pass before revisions.
+
+| Area | Finding |
+| --- | --- |
+| names | “A teacher named Ajita” vanishes after one sentence. Remove the name or the detour into fate. Identify the Buddha as a teacher when he first appears. |
+| points | The debate, walking rules, intention and return to the gate are there. “Why shut the door” promises a reason for keeping visitors outside that the account never supplies. Ask why Upali still offers food after changing teachers. Avoid inventing a motive for the refusal. |
+| words | “The Vedic tradition of sacred ceremonies” needs a short explanation or a cut. “He could change what he did next” follows the young follower, but “he” could mean the Buddha. Name the follower by role. |
+| questions | Q1 is answerable and retries redirect well. Q2’s “while it’s still dark” can be answered by copying “Travel by daylight”. Ask what the Jain walking instructions add to the Buddhist story about accidentally stepping on creatures. Hint by pointing to what happens before a step. |
+
+Removed a one-off name, clarified who should stop and asked about the continuing gift of food. The extension compares accounts. The written check applies the walking rule to a new risk.
+
+### Kid read (Stage 14C)
+
+Independent editorial read. The cold reader had the story only before retelling, followed by the questions and then the options. These are proxy readers. No child participated.
+
+Unaided retelling and first reaction — Upali went to prove the Buddha wrong and came home a Buddhist after they argued about stuff like stepping on bugs by accident. The Buddha asked him to keep feeding his old teachers because they still needed him, and then one actually turned down the food. I got stuck on how you can be born again if there’s no part of you that stays the same.
+
+First restatements in the reader’s words — 1. Why feed the monks after switching teachers? Yes. 2. Which walking rule means a monk should wait to go for food, and why does it matter? Yes.
+
+Answers — 1. A. The Buddha reminded him the monks counted on his family to eat. 2. Wait for daylight like the walking rule says. In the dark you might step on tiny creatures you can’t see.
+
+Section points and picture — Orders — Upali switches teachers but offers the old monks food outside. Words — who switched and what can follow a deed. Foot — would squashing a bug by accident be as bad as doing it on purpose? Step — Jain monks watch the path to save tiny lives and avoid karma. Wanting — the Buddha says stop when you notice harm and let go of craving to end rebirth. Visitor — a monk walks away from food Upali still offers because monks depend on families.
+
+Reader notes — I’d tap rebirth. I still wonder what comes back if you keep changing. I’d only be guessing why the monk refused. Both answers clear.
+
+Independent feedback read — B asks me to check whom Upali chose to follow in “A visitor at the gate”. C asks me to locate the meal in “Two orders for the gatekeeper”. Neither explains his motive for giving food.
+
+Question lint — no outstanding wording flags.
+
+### Author quality check (Stage 14B)
+
+Codex • 2026-12-24. Checked in the combined Learn preview. Final media and child feedback are still outstanding.
+
+| Area | Result | Evidence |
+| --- | --- | --- |
+| Mental model and meaning | pass | Upali chose the Buddha as his teacher and could still help Jain monks who depended on families like his for meals. |
+| Section points and headings | pass | Two orders for the gatekeeper → A foot on the path → Before the next step → The pull of wanting more → A visitor at the gate |
+| Cumulative learning | pass | What bothered the Greek poet Xenophanes about the way Homer’s gods behaved? Use a Jain walking rule to explain how a monk could prevent the accident in a Buddhist story. |
+| Momentum and story | pass | Why keep feeding your old teachers after you’ve chosen a new one? In the Buddhist story the Buddha encourages continued giving to Jain monks, and the first Jain visitor declines the gatekeeper’s offer. |
+| Cognitive load | pass | Upali, karma, rebirth have word help. The reading uses five short sections. |
+| Prompt fit | pass | 1. A. The Buddha reminded him the monks counted on his family to eat. 2. Wait for daylight like the walking rule says. In the dark you might step on tiny creatures you can’t see. |
+| Evidence reasoning and proportionality | pass | Jain instructions call for sustained attention while walking, and Jain teaching connects care for living beings with preventing karma from binding the soul. See the ledger and challenge audit for the limits. |
+| First encounter | pass | Orders — Upali switches teachers but offers the old monks food outside. Words — who switched and what can follow a deed. Foot — would squashing a bug by accident be as bad as doing it on purpose? Step — Jain monks watch the path to save tiny lives and avoid karma. Wanting — the Buddha says stop when you notice harm and let go of craving to end rebirth. Visitor — a monk walks away from food Upali still offers because monks depend on families. |
+| Visual value | pass | In section 3, place the imagined accident in the Buddhist story beside the Jain walking instructions in Uttaradhyayana 24.4–8. Show a short stretch of path in daylight and ask where the monk should look before his next step. |
+| Next action | pass | Opened via the dropdown. Both attempts unlock Finish. The saved result survives reload. |
+| Research integrity | pass | Explicit source links and locators above. Retain the scope and exceptions in the research ledger. |
+| Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
+| Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
+
+Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.
