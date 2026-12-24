@@ -170,3 +170,68 @@ Locator — Locate Rome on the west side of Italy, Carthage across the Mediterra
 Evidence — In section 1, enlarge the back of the silver coin of P. Licinius Nerva, ANU 1975.21. Trace the platform to the ballot box on the right. Date the coin to 113 or 112 BCE, about twenty years after the land vote.
 
 Possible card — A stone marking the boundary of public land in Italy. The men dividing the land went back to work after the killing on the Capitol.
+
+## Learner-prototype review
+
+Prototype lesson ID: lesson.rome.republic-and-expansion
+
+Integrated preview commit: ef7b267eff794ec199082e8057f798b98afdcf2a
+
+Preview route: https://chronos-learning-1nb03tihu-dev-vibes-projects.vercel.app/learn/lesson.rome.republic-and-expansion
+
+Validation tier: high-risk
+
+Deterministic prototype gate: pass
+
+### Targeted passes (Stage 14D)
+
+Independent editorial reader with learner export, feedback, intended section points and takeaway. First pass before revisions.
+
+| Area | Finding |
+| --- | --- |
+| names | Keep “Octavius” and “Tiberius” distinct by repeating their roles during the two votes. “Carthage” and “Epirus” in one paragraph add geography where one concrete example of conquest would do. |
+| points | “Rome kept some of the fields it took” connects conquest to land. The bread advice needs a time unit for the quantities. “Once again” risks suggesting a direct link from Tiberius’s death to Caesar’s. State the separate dispute and name Caesar’s office of dictator for life. |
+| words | “The extra bread was to last until the figs ripened” sounds like a single loaf had to last months. Say the larger ration continued until then. “Stood to lose land” could mean ownership. Explain that some senators farmed public land they might lose the use of. |
+| questions | Q1 and retries make the order of votes clear. Q2 allows either view, but “Who stood to gain” steers toward removing Octavius. Also ask what a tribune could do if voters could dismiss him for saying no. Require a link between the vote and its consequence. |
+
+Clarified that wealthy families could lose use of land. Kept the seasonal ration change without unsupported daily totals. Balanced the hint so either view has a starting point. The bread is about the control owners had over people enslaved through conquest. It does not explain the vote. The transition is worth an owner read.
+
+### Kid read (Stage 14C)
+
+Independent editorial read. The cold reader had the story only before retelling, followed by the questions and then the options. These are proxy readers. No child participated.
+
+Unaided retelling and first reaction — Tiberius got Romans to vote the guy blocking his plan out of office so poorer people could get some public land rich families had been using. A senator led a group that killed Tiberius, but somebody else took over and they kept dividing the land. I first lost the thread when it switched to how much bread to give people in chains, because I was waiting to hear why he got killed.
+
+First restatements in the reader’s words — 1. How did Tiberius get around the other guy’s no? Yes. 2. Would I let Octavius stay in office, and what from the story makes me think that? Yes.
+
+Answers — 1. A. Voters removed Octavius so he couldn’t block the next vote. 2. Yes, I’d let him stay. If tribunes can lose their jobs for saying no, the next one might be too scared to stop a law that hurts people.
+
+Section points and picture — Vote — a man reaches over a ballot box, but passing a law didn’t end the fight. Words — who protects citizens and who owns the land. Bread — Rome took captives and owners rationed bread to workers in chains. Two votes — remove the blocker, then give poorer citizens farms. Election — a crowd kills Tiberius but someone takes over dividing the land. Army — Caesar marches his soldiers against other Romans and even killing him leaves a fight over power.
+
+Reader notes — I’d tap public land and tribune. I couldn’t tell how the extra bread tied in with the vote. I had to keep straight that I was voting on the job, not the law. No guesses.
+
+Independent feedback read — B asks me to find who voted twice in “Two votes for one law”. C sends me to “An election on the Capitol” to see how the next campaign ended. Neither tells me what the first vote did.
+
+Question lint — no outstanding wording flags.
+
+### Author quality check (Stage 14B)
+
+Codex • 2026-12-24. Checked in the combined Learn preview. Final media and child feedback are still outstanding.
+
+| Area | Result | Evidence |
+| --- | --- | --- |
+| Mental model and meaning | pass | Some senators stood to lose land, and voters had opened a new fight over power by throwing out the official who blocked the law. |
+| Section points and headings | pass | A vote in Rome → Bread for the vineyard → Two votes for one law → An election on the Capitol → An army comes home |
+| Cumulative learning | pass | What did Hammurabi order his official to do about the shepherd’s field? Use the order of the two votes to explain how one elected official got past another. |
+| Momentum and story | revise | Why did the fight over land go on after the Romans voted? Caesar brought troops into Italy in 49 BCE during a dispute over command and was killed in 44 BCE after becoming dictator for life. |
+| Cognitive load | pass | republic, public land, tribune have word help. The reading uses five short sections. |
+| Prompt fit | pass | 1. A. Voters removed Octavius so he couldn’t block the next vote. 2. Yes, I’d let him stay. If tribunes can lose their jobs for saying no, the next one might be too scared to stop a law that hurts people. |
+| Evidence reasoning and proportionality | pass | The assembly removed Octavius after he blocked the proposal to divide public land and then passed the law. See the ledger and challenge audit for the limits. |
+| First encounter | pass | Vote — a man reaches over a ballot box, but passing a law didn’t end the fight. Words — who protects citizens and who owns the land. Bread — Rome took captives and owners rationed bread to workers in chains. Two votes — remove the blocker, then give poorer citizens farms. Election — a crowd kills Tiberius but someone takes over dividing the land. Army — Caesar marches his soldiers against other Romans and even killing him leaves a fight over power. |
+| Visual value | pass | In section 1, enlarge the back of the silver coin of P. Licinius Nerva, ANU 1975.21. Trace the platform to the ballot box on the right. Date the coin to 113 or 112 BCE, about twenty years after the land vote. |
+| Next action | pass | Opened via the dropdown. Both attempts unlock Finish. The saved result survives reload. |
+| Research integrity | pass | Explicit source links and locators above. Retain the scope and exceptions in the research ledger. |
+| Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
+| Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
+
+Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.
