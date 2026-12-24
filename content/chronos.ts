@@ -20,11 +20,16 @@ import { exchangeContent } from './lessons/bronze-age-exchange-networks';
 import { shangContent } from './lessons/shang-power-bronze-and-oracle-bones';
 import { diplomacyContent } from './lessons/diplomacy-and-rivalry-in-the-late-bronze-age';
 import { iceContent } from './lessons/living-through-the-ice-age';
+import { olmecContent } from './lessons/olmec-centers-and-mesoamerican-exchange';
+import { alphaContent } from './lessons/alphabets-across-the-mediterranean';
+import { zhouContent } from './lessons/zhou-rule-and-the-mandate-of-heaven';
+import { assyriaContent } from './lessons/assyria-empire-and-deportation';
+import { greekContent } from './lessons/from-epic-tradition-to-public-argument';
 import { worldHistoryJourney } from './journeys/world-history';
 import { journeyInvitations } from './journeys/invitations';
 
 export const chronosContent = assembleContent(
-  [homoSapiensOriginsContent, migrationsAncientDnaContent, sahulCrossingContent, iceContent, manyBeginningsOfFarmingContent, farmingSettlementsContent, animalsHerdingContent, wheelsMetalsContent, urukContent, earlyWritingSystemsContent, egyptNileStateContent, caralAndeanUrbanismContent, pyramidsPowerStateLaborContent, indusContent, kermaContent, akkadContent, exchangeContent, steppeContent, hammurabiContent, shangContent, diplomacyContent],
+  [homoSapiensOriginsContent, migrationsAncientDnaContent, sahulCrossingContent, iceContent, manyBeginningsOfFarmingContent, farmingSettlementsContent, animalsHerdingContent, wheelsMetalsContent, urukContent, earlyWritingSystemsContent, egyptNileStateContent, caralAndeanUrbanismContent, pyramidsPowerStateLaborContent, indusContent, kermaContent, akkadContent, exchangeContent, steppeContent, hammurabiContent, shangContent, diplomacyContent, olmecContent, alphaContent, zhouContent, assyriaContent, greekContent],
   [worldHistoryJourney],
   journeyInvitations,
 );

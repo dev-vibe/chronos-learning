@@ -54,5 +54,17 @@ export const worldHistoryJourney: Journey = {
         { id: 'entry.world-history.diplomacy', lessonId: 'lesson.bronze-age.diplomacy-and-rivalry', position: 13, required: true, framing: 'Read a murder complaint and a treaty to find out what an enemy could ask of a king he called his brother.' },
       ],
     },
+    {
+      id: 'chapter.world-history.iron-age-and-classical-foundations',
+      title: 'Iron Age Societies and Classical Foundations',
+      position: 2,
+      entries: [
+        { id: 'entry.world-history.olmec-world', lessonId: 'lesson.mesoamerica.olmec-world', position: 0, required: true, framing: "Follow a trail of jade to a gathering of stone people hidden under a floor in southern Mexico." },
+        { id: 'entry.world-history.mediterranean-transmission', lessonId: 'lesson.alphabets.mediterranean-transmission', position: 1, required: true, framing: "Follow a letter across the Mediterranean and sound out a word about a dancer on a Greek jug." },
+        { id: 'entry.world-history.zhou-mandate-and-order', lessonId: 'lesson.china.zhou-mandate-and-order', position: 2, required: true, framing: "Read a king’s orders inside a bronze pot and find the danger in his family’s story of victory." },
+        { id: 'entry.world-history.empire-and-deportation', lessonId: 'lesson.assyria.empire-and-deportation', position: 3, required: true, framing: "Read a governor’s plea for help feeding 6,000 prisoners, then follow a family out of a captured city." },
+        { id: 'entry.world-history.epic-law-and-public-argument', lessonId: 'lesson.greece.epic-law-and-public-argument', position: 4, required: true, framing: "Follow a rainbow from Homer’s battle scene to a traveling poet who challenged his stories about the gods." },
+      ],
+    },
   ],
 };

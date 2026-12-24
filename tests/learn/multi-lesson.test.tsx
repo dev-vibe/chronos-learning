@@ -126,6 +126,11 @@ describe('multi-lesson Learn runtime', () => {
       'lesson.mesopotamia.law-and-kingship',
       'lesson.china.shang-bronze-and-writing',
       'lesson.bronze-age.diplomacy-and-rivalry',
+      'lesson.mesoamerica.olmec-world',
+      'lesson.alphabets.mediterranean-transmission',
+      'lesson.china.zhou-mandate-and-order',
+      'lesson.assyria.empire-and-deportation',
+      'lesson.greece.epic-law-and-public-argument',
     ]);
   });
 

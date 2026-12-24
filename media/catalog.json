@@ -37,6 +37,66 @@
       ]
     },
     {
+      "id": "media.alpha.hero",
+      "collection": "alpha",
+      "sourcePath": "public/images/lessons/alpha/hero.jpg",
+      "fallbackPath": "/images/optimized/alpha/hero.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.alpha.jug",
+      "collection": "alpha",
+      "sourcePath": "public/images/alpha/jug.jpg",
+      "fallbackPath": "/images/optimized/alpha/jug.optimized.webp",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1440
+      ]
+    },
+    {
+      "id": "media.alpha.locator",
+      "collection": "alpha",
+      "sourcePath": "public/images/alpha/locator.jpg",
+      "fallbackPath": "/images/optimized/alpha/locator.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1440
+      ]
+    },
+    {
+      "id": "media.alpha.merchant-ship",
+      "collection": "alpha",
+      "sourcePath": "public/images/lessons/alpha/merchant-ship.jpg",
+      "fallbackPath": "/images/optimized/alpha/merchant-ship.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        800,
+        1600
+      ]
+    },
+    {
+      "id": "media.alpha.word",
+      "collection": "alpha",
+      "sourcePath": "public/images/alpha/word.jpg",
+      "fallbackPath": "/images/optimized/alpha/word.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1440
+      ]
+    },
+    {
       "id": "media.animals.ganj-dareh-hoofprints",
       "collection": "animals",
       "sourcePath": "public/images/animals/ganj-dareh-hoofprints.jpg",
@@ -68,6 +128,54 @@
       "widths": [
         480,
         960,
+        1600
+      ]
+    },
+    {
+      "id": "media.assyria.hero",
+      "collection": "assyria",
+      "sourcePath": "public/images/lessons/assyria/hero.jpg",
+      "fallbackPath": "/images/optimized/assyria/hero.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.assyria.locator",
+      "collection": "assyria",
+      "sourcePath": "public/images/assyria/locator.jpg",
+      "fallbackPath": "/images/optimized/assyria/locator.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.assyria.rows",
+      "collection": "assyria",
+      "sourcePath": "public/images/assyria/rows.jpg",
+      "fallbackPath": "/images/optimized/assyria/rows.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        760,
+        1000
+      ]
+    },
+    {
+      "id": "media.assyria.siege-and-exile",
+      "collection": "assyria",
+      "sourcePath": "public/images/lessons/assyria/siege-and-exile.jpg",
+      "fallbackPath": "/images/optimized/assyria/siege-and-exile.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        800,
         1600
       ]
     },
@@ -454,6 +562,54 @@
       ]
     },
     {
+      "id": "media.greek.athena",
+      "collection": "greek",
+      "sourcePath": "public/images/lessons/greek/athena.jpg",
+      "fallbackPath": "/images/optimized/greek/athena.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.greek.hero",
+      "collection": "greek",
+      "sourcePath": "public/images/lessons/greek/hero.jpg",
+      "fallbackPath": "/images/optimized/greek/hero.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.greek.law",
+      "collection": "greek",
+      "sourcePath": "public/images/greek/law.png",
+      "fallbackPath": "/images/optimized/greek/law.optimized.webp",
+      "preset": "drawing",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.greek.locator",
+      "collection": "greek",
+      "sourcePath": "public/images/greek/locator.jpg",
+      "fallbackPath": "/images/optimized/greek/locator.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
       "id": "media.hammurabi.babylon-hero",
       "collection": "hammurabi",
       "sourcePath": "public/images/hammurabi/babylon-reconstruction.jpg",
@@ -786,6 +942,78 @@
       ]
     },
     {
+      "id": "media.olmec.cuts",
+      "collection": "olmec",
+      "sourcePath": "public/images/olmec/cuts.jpg",
+      "fallbackPath": "/images/optimized/olmec/cuts.optimized.webp",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.olmec.group",
+      "collection": "olmec",
+      "sourcePath": "public/images/olmec/group.jpg",
+      "fallbackPath": "/images/optimized/olmec/group.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.olmec.head",
+      "collection": "olmec",
+      "sourcePath": "public/images/olmec/head.jpg",
+      "fallbackPath": "/images/optimized/olmec/head.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.olmec.hero",
+      "collection": "olmec",
+      "sourcePath": "public/images/lessons/olmec/hero.jpg",
+      "fallbackPath": "/images/optimized/olmec/hero.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.olmec.locator",
+      "collection": "olmec",
+      "sourcePath": "public/images/olmec/locator.png",
+      "fallbackPath": "/images/optimized/olmec/locator.optimized.webp",
+      "preset": "drawing",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.olmec.san-lorenzo",
+      "collection": "olmec",
+      "sourcePath": "public/images/lessons/olmec/san-lorenzo.jpg",
+      "fallbackPath": "/images/optimized/olmec/san-lorenzo.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        800,
+        1600
+      ]
+    },
+    {
       "id": "media.pyramids.giza-evidence-chain",
       "collection": "pyramids",
       "sourcePath": "public/images/evidence/pyramids-giza-evidence-chain.jpg",
@@ -1097,6 +1325,64 @@
         1280
       ],
       "preset": "photo"
+    },
+    {
+      "id": "media.zhou.after-victory",
+      "collection": "zhou",
+      "sourcePath": "public/images/lessons/zhou/after-victory.jpg",
+      "fallbackPath": "/images/optimized/zhou/after-victory.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        800,
+        1600
+      ]
+    },
+    {
+      "id": "media.zhou.cauldron",
+      "collection": "zhou",
+      "sourcePath": "public/images/zhou/cauldron.jpg",
+      "fallbackPath": "/images/optimized/zhou/cauldron.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        1000
+      ]
+    },
+    {
+      "id": "media.zhou.hero",
+      "collection": "zhou",
+      "sourcePath": "public/images/lessons/zhou/hero.jpg",
+      "fallbackPath": "/images/optimized/zhou/hero.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.zhou.inside",
+      "collection": "zhou",
+      "sourcePath": "public/images/zhou/inside.jpg",
+      "fallbackPath": "/images/optimized/zhou/inside.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        1000
+      ]
+    },
+    {
+      "id": "media.zhou.locator",
+      "collection": "zhou",
+      "sourcePath": "public/images/zhou/locator.jpg",
+      "fallbackPath": "/images/optimized/zhou/locator.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1440
+      ]
     }
   ]
 }

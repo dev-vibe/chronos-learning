@@ -10,6 +10,10 @@
       "lessonId": "lesson.mesopotamia.akkadian-empire",
       "fingerprint": "a7eb9e7b419fa8d2b946ba3f0c7d5affd98df9d75b96b9dbdbaa80d5924f4d07"
     },
+    "guess.assyria.move": {
+      "lessonId": "lesson.assyria.empire-and-deportation",
+      "fingerprint": "f18bdd99ffff4de1165371e8b8581c5b1076782509bfd04926228537bdbdb108"
+    },
     "guess.exchange.tin-from-far-away": {
       "lessonId": "lesson.bronze-age.exchange-networks",
       "fingerprint": "5f9b4c22a840e51a3acfd95c9f2a8a497f3ca87fee50e266f04bd8307e4c7401"
@@ -25,6 +29,10 @@
     "guess.wheels-metals.what-it-took": {
       "lessonId": "lesson.technology.wheels-metals-and-work",
       "fingerprint": "95c7a5932dd3731c188ed1da7a0edf36732e08b2f547ce51fab1c6c368f04253"
+    },
+    "guess.zhou.job": {
+      "lessonId": "lesson.china.zhou-mandate-and-order",
+      "fingerprint": "7f141c30a2ee6d1a0cf8795c05504fb29a2d81b261f442fea19dff4037532d30"
     },
     "prompt.akkad.evidence-of-rule": {
       "lessonId": "lesson.mesopotamia.akkadian-empire",
@@ -59,6 +67,14 @@
       "lessonId": "lesson.mesopotamia.akkadian-empire",
       "fingerprint": "4eee8858a0b915a7c86d94ce52031dd843fd57fbef32d6efb272443d4eacf626"
     },
+    "prompt.alpha.label": {
+      "lessonId": "lesson.alphabets.mediterranean-transmission",
+      "fingerprint": "09ace82b61e34b3f5f8965a6fd24320c08e70f7604abec01a8c3b48c4d4a6f4e"
+    },
+    "prompt.alpha.sound": {
+      "lessonId": "lesson.alphabets.mediterranean-transmission",
+      "fingerprint": "4adef225536abebf1f3ca4dffddefe24e7cc32f64d3a2135cacf6bc24581b11e"
+    },
     "prompt.animals.ganj-dareh-bones": {
       "lessonId": "lesson.animals.domestication-and-pastoralism",
       "fingerprint": "1c0e39e9345b665826ddfc841aa40c9ce94dd038ea7d682746ce259fba2f95b9"
@@ -70,6 +86,14 @@
     "prompt.animals.why-herders-moved": {
       "lessonId": "lesson.animals.domestication-and-pastoralism",
       "fingerprint": "bc098d534159064694b4f0d6282f6369cadf4816886cecd6dac26708ecb72f54"
+    },
+    "prompt.assyria.museum": {
+      "lessonId": "lesson.assyria.empire-and-deportation",
+      "fingerprint": "7154e16a7c6ae6e3daa1bd92c00d35bec4ba59fd7577f7508dddc574398334b8"
+    },
+    "prompt.assyria.towns": {
+      "lessonId": "lesson.assyria.empire-and-deportation",
+      "fingerprint": "6ec30da82991ade85c8c5b77abdc21b1869b5574e22d04cbafb6587cff95b4eb"
     },
     "prompt.caral.coast-valley-and-mounds": {
       "lessonId": "lesson.caral.andean-urbanism",
@@ -153,6 +177,14 @@
     "prompt.farming.what-the-house-shows": {
       "lessonId": "lesson.farming.settlements",
       "fingerprint": "d99247607ad722ea87125a77e8781202cbf43f9f0007da785bde4fc724e276ab"
+    },
+    "prompt.greek.return": {
+      "lessonId": "lesson.greece.epic-law-and-public-argument",
+      "fingerprint": "c7a72c99c7864821c6f3f600d32879386491a2d148fd5d85d4abbdde3f3c140a"
+    },
+    "prompt.greek.stories": {
+      "lessonId": "lesson.greece.epic-law-and-public-argument",
+      "fingerprint": "e4b7aefc33063aceffaa94c698238d36c946d138b59b1c21161de034daa64796"
     },
     "prompt.hammurabi.careless-boatman": {
       "lessonId": "lesson.mesopotamia.law-and-kingship",
@@ -255,6 +287,14 @@
       "fingerprint": "75b078a9c581cf0f239bc19c8dbb4400ccfd1b1aa3f449e272568dc344156d29",
       "retired": true
     },
+    "prompt.olmec.journey": {
+      "lessonId": "lesson.mesoamerica.olmec-world",
+      "fingerprint": "5b09f099af0070776bac31f10cea9254854ea85e855e2d6322fffcb702a4bfab"
+    },
+    "prompt.olmec.keep": {
+      "lessonId": "lesson.mesoamerica.olmec-world",
+      "fingerprint": "e4362a607a385f6dbeab3a2f9fd2f51f6ab5bac61b5a57b08c16f49b5bb1c212"
+    },
     "prompt.pyramids.build-evidence-chain": {
       "lessonId": "lesson.egypt.pyramids-and-state-labor",
       "fingerprint": "7d0df31b86c5f627400042d8a6cfb7a39f6623a0e16b50131ae0ed6de08595dd"
@@ -332,6 +372,14 @@
     "prompt.writing.what-tablet-shows": {
       "lessonId": "lesson.writing.early-systems",
       "fingerprint": "87ef6c3651d277be6aff0231f09db1e1e3bf1e69688a2997774817dcb871f9e4"
+    },
+    "prompt.zhou.blame": {
+      "lessonId": "lesson.china.zhou-mandate-and-order",
+      "fingerprint": "86c554e0c73a6af58b259b172ead86f8084917b4c5143240761aa5b93323c5a9"
+    },
+    "prompt.zhou.warning": {
+      "lessonId": "lesson.china.zhou-mandate-and-order",
+      "fingerprint": "2aadb5c72095df841379ebc892453f14b2dfb5cf4e38dc8a91651b346707145a"
     }
   }
 }
