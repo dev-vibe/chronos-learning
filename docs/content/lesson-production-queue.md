@@ -96,7 +96,7 @@ Carlin authorized a readiness review across the existing World History roster on
 | 320 | `lesson.china.confucian-daoist-legalist-debates` — Hundred Schools: Competing Ways to Order Society | 37 | Compare rival answers to one problem of government and trace their later use. | — | `Ready` | — |
 | 330 | `lesson.persia.achaemenid-empire` — The Achaemenid Persian Empire | 38 | Follow a provincial obligation along imperial roads to see how local authority worked. | — | `Ready` | — |
 | 340 | `lesson.rome.republic-and-expansion` — The Roman Republic and Mediterranean Expansion | 39 | Connect Mediterranean conquest and slavery to conflict over power within the Republic. | — | `Ready` | — |
-| 350 | `lesson.greece.socrates-plato-and-good-life` — Socrates and Plato: How Should We Live? | 40 | Use the trial of Socrates to ask who could judge the good life and how Plato kept the argument alive. | — | `Ready` | — |
+| 350 | `lesson.greece.socrates-plato-and-good-life` — Socrates and Plato: How Should We Live? | 40 | Use the trial of Socrates to ask who could judge the good life and how Plato kept the argument alive. | — | `Active` | — |
 
 ### Chapter 4 · Continental empires and belief networks
 
