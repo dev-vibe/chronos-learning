@@ -645,3 +645,7 @@ Owner hosted check (owner touchpoint 3): pending
 Vercel Blob, release from [reviewed files](https://github.com/dev-vibe/chronos-learning/commit/cf8810237fad7b375a27289bf35194f1819a5730) on 2026-12-24. Scoped to `media.zhou.hero`, `media.zhou.locator`, `media.zhou.cauldron`, `media.zhou.inside`. Verified private checksums and anonymous denial for 4 inputs, public MIME and SHA-256 for 8 variants, and 12 backup checksums. The generated receipt matched `4a0f031b7b62689729bc504e9854885ba6048de23e0e40c5c5e13ae280e81dd2` and the offline delivery check passed.
 
 Fresh isolated browser, audit off, local production build. The title surfaced in Search and the direct route opened a preview without changing browser storage. No prototype annotations appeared. A separate fixture with preceding roadmap steps complete could enter and reached the end of available lessons on this branch. One card resolves on a pass. No live account activity. The hosted owner check remains pending.
+
+### Revised opening delivery
+
+2026-12-24. The new hero `media.zhou.after-victory` replaces the previous opening for review. [Scoped Vercel Blob release](https://github.com/dev-vibe/chronos-learning/commit/60e80fe0a1c8643901b7865218c16d60f3a5e3c8) verified the private input, anonymous denial, public MIME and SHA-256 for 3 variants and all 4 backup checksums. Independent verification passed. The recorded receipt matched `6dae765f532b4917bb2eac14b85d2b2ba7dbc600b943d8a0c9bb00aae7a9d083` and the offline delivery check passed. The owner’s hosted check remains pending.

@@ -301,10 +301,17 @@ sources.push(
 const credit = { visualBriefRef: 'docs/research/zhou-rule-and-the-mandate-of-heaven.md#image-lifecycle', reviewStatus: 'approved' } as const;
 const potLabel = 'Yu’s cauldron · museum photograph';
 const media: MediaAsset[] = [
-  { ...credit, id: 'media.zhou.hero', locator: mediaLocator('media.zhou.hero'),
-    alt: 'A king addresses Yu. A covered jar stands nearby.',
-    depictionMode: 'evidence-based-reconstruction', depictionLabel: 'Imagined audience with the Zhou king',
-    rightsLabel: 'Chronos · AI-generated historical reconstruction', sourceIds: ['source.zhou.yu','source.zhou.order','source.zhou.vessel'] },
+  {
+    id: 'media.zhou.after-victory',
+    locator: mediaLocator('media.zhou.after-victory'),
+    alt: 'A soldier watches a two-horse chariot cross a dusty plain beneath a long red banner. A settlement lies in the distance.',
+    depictionMode: 'evidence-based-reconstruction',
+    depictionLabel: 'After the Zhou victory',
+    rightsLabel: 'Chronos · AI-assisted illustration',
+    sourceIds: ['source.zhou.region', 'source.zhou.li', 'source.zhou.memory'],
+    reviewStatus: 'approved',
+    visualBriefRef: 'docs/research/zhou-rule-and-the-mandate-of-heaven.md#image-lifecycle'
+  },
   { ...credit, id: 'media.zhou.locator', locator: mediaLocator('media.zhou.locator'),
     alt: 'Two soft marks on a map of northern China show the Zhou homeland in the west and the late Shang center farther east in the Yellow River basin.',
     depictionMode: 'map', depictionLabel: 'Modern river and coast', sourceIds: mapSources,
@@ -682,19 +689,9 @@ const lesson: Lesson = {
   learningOutcome: 'You worked out why a king’s warning to one official could come back to haunt the king himself.',
   sections, terms, sectionIdsRequired: sections.map(section => section.id),
   claimIds: claims.map(claim => claim.id), sourceIds: sources.map(source => source.id),
-  heroMediaId: 'media.zhou.hero', heroLabel: 'Reconstruction',
-  heroCaption: 'The king gave Yu wine. The people, the room and the shape of the jar are imagined.',
+  heroMediaId: 'media.zhou.after-victory', heroLabel: 'Reconstruction',
+  heroCaption: 'A bronze bowl records the Zhou victory. The artist imagined what a soldier might have seen afterward.',
   mediaIds: media.map(item => item.id), orientationMapModuleId: locator.id, promptIds: prompts.map(prompt => prompt.id),
 };
 
-export const zhouContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media: [...media, {
-    id: 'media.zhou.after-victory',
-    locator: mediaLocator('media.zhou.after-victory'),
-    alt: 'A soldier watches a two-horse chariot cross a dusty plain beneath a long red banner. A settlement lies in the distance.',
-    depictionMode: 'evidence-based-reconstruction',
-    depictionLabel: 'After the Zhou victory',
-    rightsLabel: 'Chronos · AI-assisted illustration',
-    sourceIds: ['source.zhou.region', 'source.zhou.li', 'source.zhou.memory'],
-    reviewStatus: 'approved',
-    visualBriefRef: 'docs/research/zhou-rule-and-the-mandate-of-heaven.md#image-lifecycle'
-  }], cards: [card] };
+export const zhouContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media, cards: [card] };

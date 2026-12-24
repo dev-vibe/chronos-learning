@@ -9,8 +9,8 @@ export const zhouReview: LessonPrototypeReview = {
     {
       sectionId: "section.zhou.pot",
       kind: "reconstruction",
-      status: 'ready', mediaId: 'media.zhou.hero',
-      purpose: "A Zhou king gives Yu his orders. Picture two people in a private audience with a small covered wine jar set apart. The great inscribed pot came later."
+      status: 'ready', mediaId: 'media.zhou.after-victory',
+      purpose: "Give a soldier a view of the land the Zhou have won and now have to govern.",
     },
     {
       sectionId: "section.zhou.pot",
