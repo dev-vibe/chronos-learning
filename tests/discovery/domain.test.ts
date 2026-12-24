@@ -143,6 +143,14 @@ describe('learner journey state', () => {
     const completed: Record<string, { lessonId: string; status: 'completed' }> = {};
     for (const [index, lessonId] of ids.entries()) {
       completed[lessonId] = { lessonId, status: 'completed' };
+      if (ids[index + 1] === 'lesson.greece.epic-law-and-public-argument' &&
+          !ids.includes('lesson.alphabets.mediterranean-transmission')) {
+        const blockerId = 'lesson.alphabets.mediterranean-transmission';
+        expect(selectJourneyNextAction(world, chronosContent.lessons, completed, lessonId))
+          .toEqual({ kind: 'blocked', blockerId });
+        // Exercise the normal next action with the canonical prerequisite satisfied.
+        completed[blockerId] = { lessonId: blockerId, status: 'completed' };
+      }
       if (index < ids.length - 1) {
         expect(selectJourneyNextAction(world, chronosContent.lessons, completed, lessonId)).toEqual({
           kind: 'lesson', lessonId: ids[index + 1], source: 'next',

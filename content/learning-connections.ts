@@ -117,4 +117,9 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'Follow a message about a murder on the road. What could one king expect another to do about it?',
     reasoningSkill: 'Compare a request with a written promise and work out when a ruler had to act.',
   },
+  'lesson.greece.epic-law-and-public-argument': {
+    retrieve: { lessonId: 'lesson.writing.early-systems', prompt: 'What could someone learn from marks left on clay long after the writer was gone?' },
+    extend: 'At Dreros, people put a limit on a judge’s power in writing. Would you keep their rule?',
+    reasoningSkill: 'Compare a story, a public rule and an argument that anyone could check against the sky.',
+  },
 };

@@ -35,6 +35,13 @@ describe('ordinary access, including detours', () => {
   it('makes the first step of each preview playable and never routes to a locked successor', () => {
     for (const target of content.lessons.filter(l => l.status === 'published')) {
       const first = discoveryAccess(content, {}, target.id);
+      // This branch can land before its prerequisite. A missing lesson must stay locked.
+      if (target.id === 'lesson.greece.epic-law-and-public-argument' &&
+          !content.lessons.some(l => l.id === 'lesson.alphabets.mediterranean-transmission' && l.status === 'published')) {
+        expect(first).toEqual({ accessible: false, label: 'Preview only', steps: [] });
+        expect(discoveryAccess(content, done('lesson.alphabets.mediterranean-transmission'), target.id).accessible).toBe(true);
+        continue;
+      }
       const completed: Record<string, JourneyProgressSummary> = {};
       for (const step of first.steps) {
         expect(discoveryAccess(content, completed, step.id).accessible).toBe(true);
