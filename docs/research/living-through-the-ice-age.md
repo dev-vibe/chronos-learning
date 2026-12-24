@@ -445,6 +445,12 @@ One original wide landscape 16:9 historical oil painting for the Chronos collect
 
 Research checkpoint response (owner touchpoint 1): approved 2026-12-24.  
 Prototype approval (owner touchpoint 2): approved 2026-12-24 at [this revision](https://github.com/dev-vibe/chronos-learning/commit/7ad30535bba0623135ee3757ca6c79e3703a3af5).  
-Implementation and release gates: pending  
-Publication: [PR #124](https://github.com/dev-vibe/chronos-learning/pull/124), pending media release and merge  
+Implementation and release gates: passed 2026-12-24. Publication preparation recorded prompt fingerprints and removed the draft review from the registry. Content validation and TypeScript passed.  
+Publication: [PR #124](https://github.com/dev-vibe/chronos-learning/pull/124), awaiting hosted check and merge  
 Owner hosted check (owner touchpoint 3): pending
+
+### Delivery and ordinary access
+
+Vercel Blob, release from [reviewed files](https://github.com/dev-vibe/chronos-learning/commit/ca7c54658e0a244d86363dc36558821c06784e0d) on 2026-12-24. Scoped to `media.ice.hero`, `media.ice.locator`, `media.ice.replace`. Verified private checksums and anonymous denial for 3 inputs, public MIME and SHA-256 for 8 variants, and 11 backup checksums. The generated receipt matched `f4e14ade1df045d7fdd622b76a35e092eaad17f89ea726473b719407ecc627e0` and the offline delivery check passed.
+
+Fresh isolated browser, audit off, local production build. The title surfaced in Search and the direct route opened the full lesson under the early access rule. No prototype annotations appeared. A separate fixture with preceding roadmap steps complete could enter and continue to Many Beginnings of Farming. One card resolves on a pass. No live account activity. The hosted owner check remains pending.

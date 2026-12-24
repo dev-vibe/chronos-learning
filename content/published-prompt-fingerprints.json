@@ -18,6 +18,10 @@
       "lessonId": "lesson.mesopotamia.law-and-kingship",
       "fingerprint": "09cb6432a410df60f5b04c4fe51cc70e43a11d9ac18b8fa0832363fa1d341ea0"
     },
+    "guess.ice.return": {
+      "lessonId": "lesson.humans.ice-age-lifeways",
+      "fingerprint": "dd191e5ab809688c8a024a8cf8fe3a7f27754551567f57ddb70886ac597db726"
+    },
     "guess.wheels-metals.what-it-took": {
       "lessonId": "lesson.technology.wheels-metals-and-work",
       "fingerprint": "95c7a5932dd3731c188ed1da7a0edf36732e08b2f547ce51fab1c6c368f04253"
@@ -206,6 +210,14 @@
     "prompt.humans.sahul.sand-date-supports": {
       "lessonId": "lesson.humans.sahul-crossing",
       "fingerprint": "d5cf03289bcb1ba33005d0784a33d12923949a6b0caf1776a580c928458e1734"
+    },
+    "prompt.ice.pack": {
+      "lessonId": "lesson.humans.ice-age-lifeways",
+      "fingerprint": "8c86b0541351a9af3c188f0742d628ac199d657a592b4270ce470ce5b2506857"
+    },
+    "prompt.ice.repair": {
+      "lessonId": "lesson.humans.ice-age-lifeways",
+      "fingerprint": "50208235ff25667cd52bcfebd99619254f84f22fee114bc1602c48806522c138"
     },
     "prompt.indus.shared-standards": {
       "lessonId": "lesson.indus.cities-and-signs",

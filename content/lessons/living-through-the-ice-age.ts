@@ -538,7 +538,7 @@ const terms: Lesson['terms'] = [
 ];
 
 const lesson: Lesson = {
-  id: lessonId, status: 'draft', legacyAliases: [],
+  id: lessonId, status: 'published', legacyAliases: [],
   title: 'Living Through the Ice Age', masthead: 'About 19,000 years ago',
   place: 'Kharaneh IV, eastern Jordan, Southwest Asia',
   chronology: { startYear: -45000, endYear: -15000, display: 'About 45,000–15,000 BCE', approximate: true },
