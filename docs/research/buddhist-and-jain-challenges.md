@@ -1,5 +1,7 @@
 # Buddhist and Jain Challenges research and editorial note
 
+> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+
 ## Owner decision card (Stage 3B)
 
 **Upāli sets out to beat the Buddha in an argument. He comes home a Buddhist.** Now his gatekeeper has two orders about Upāli’s old teachers.
@@ -109,3 +111,85 @@ Screened c. 1976–2026, extending to the transmitted texts, Jacobi's 1895 trans
 Packet shared (date/link): Prepared 2026-12-24 for [draft PR #132](https://github.com/dev-vibe/chronos-learning/pull/132) and owner handoff.
 Product-owner response (date and reference): Pending.
 Follow-up research and disposition: None requested yet. Reopen the audit if the scope changes.
+
+## Direction approval
+
+Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+
+[Approved packet](https://github.com/dev-vibe/chronos-learning/blob/ec0a31f91f217b08ea6cb6df01bdd1ea312ecd65/docs/research/buddhist-and-jain-challenges.md)
+
+## Claim ledger
+
+| Claim | Reading | Support |
+| --- | --- | --- |
+| claim.wh36.story1 | In a Buddhist account, Upali becomes a follower of the Buddha and tells his gatekeeper to offer food outside to Jain visitors. | source.wh36.b36-upali, source.wh36.b36-tan |
+| claim.wh36.story2 | The Buddhist dialogue places Upali at Nalanda and has him distinguish accidental from deliberate killing amid wider disagreements over action and rebirth. | source.wh36.b36-siderits, source.wh36.b36-neelis, source.wh36.b36-fruits, source.wh36.b36-upali, source.wh36.b36-tan, source.wh36.b36-balbir, source.wh36.b36-webb |
+| claim.wh36.story3 | Jain instructions call for sustained attention while walking, and Jain teaching connects care for living beings with preventing karma from binding the soul. | source.wh36.b36-walk, source.wh36.b36-road, source.wh36.b36-gorisse |
+| claim.wh36.story4 | Buddhist teachings question a permanent self and stress intention, stopping harmful acts and overcoming the craving that sustains suffering and rebirth. | source.wh36.b36-mirror, source.wh36.b36-intent, source.wh36.b36-wheel, source.wh36.b36-siderits |
+| claim.wh36.story5 | In the Buddhist story the Buddha encourages continued giving to Jain monks, and the first Jain visitor declines the gatekeeper’s offer. | source.wh36.b36-upali, source.wh36.b36-tan, source.wh36.b36-walk, source.wh36.b36-fruits, source.wh36.b36-alms |
+
+## Central claim support
+
+| Claim | Source | Locator | Review |
+| --- | --- | --- | --- |
+| claim.wh36.story1 | source.wh36.b36-upali | Passage — Q1,3–4. Nālandā opening and Dīgha Tapassin's exchange, Upāli's challenge, sick ascetic then walking, admission after four examples, refuge, graduated teaching and gate through Dīgha's refusal. See b36-tan §§11–12, 15a–21 | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh36.story1 | source.wh36.b36-tan | Passage — Q3–4. Introduction on parallels and identification of Nāṭaputta, §12 and n. 77, §15a and n. 86, §§19–21. Relative blame, first example, offer and refusal | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh36.story2 | source.wh36.b36-siderits | Passage — Q1–2. §1, opening life, śramaṇas, Upaniṣads and transmission discussion. §2, four truths through appropriation and training. Ganges setting, competition, attachment and non-self | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh36.story2 | source.wh36.b36-neelis | Passage — Q1. Ch. 2 pp. 67–70, esp. nn. 4–12, chronology table, Lumbinī inscription and caution on later social settings | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh36.story2 | source.wh36.b36-fruits | Passage — Q2–4. “Purification through Wandering-on”, “Annihilation”, “The First Visible Fruit”, first precept in “The Lesser Section on Virtue”. Fate, Ajita's materialist alternative, imagined gifts to renouncers, care for life | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh36.story2 | source.wh36.b36-upali | Passage — Q1,3–4. Nālandā opening and Dīgha Tapassin's exchange, Upāli's challenge, sick ascetic then walking, admission after four examples, refuge, graduated teaching and gate through Dīgha's refusal. See b36-tan §§11–12, 15a–21 | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh36.story2 | source.wh36.b36-tan | Passage — Q3–4. Introduction on parallels and identification of Nāṭaputta, §12 and n. 77, §15a and n. 86, §§19–21. Relative blame, first example, offer and refusal | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh36.story2 | source.wh36.b36-balbir | Passage — Q3–4. pp. 27–29, esp. nn. 76–81. Carelessness, culpability, walking, later accounts of passion. Also opening survey of confrontational dialogues | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh36.story2 | source.wh36.b36-webb | Passage — Q2. Opening discussion of orthodox and unorthodox schools, Vedic authority | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh36.story3 | source.wh36.b36-walk | Passage — Q3–4. vv. 1–2, 4–8, 11–12, 24–25. Daylight, suitable path, gaze a yuga ahead, attention throughout, rules for receiving food and avoiding injury | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh36.story3 | source.wh36.b36-road | Passage — Q2,4. v. 14 and vv. 32–35. Watchfulness prevents influx, conduct and austerities help remove karma binding the soul | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh36.story3 | source.wh36.b36-gorisse | Passage — Q1–2,4. Introduction, §§1.1–1.2 through Ācārāṅga 1.1.22–23. Mahāvīra in Magadha, enduring selves, non-harm and liberation. Dates Later Chapters to c. second century BCE–first century CE | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh36.story4 | source.wh36.b36-mirror | Passage — Q4. Immediately after mirror analogy, bodily action before, during and after. Stop when harm becomes evident | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh36.story4 | source.wh36.b36-intent | Passage — Q2,4. [5], kamma through its cessation. Intention expressed through bodily, spoken and mental action | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh36.story4 | source.wh36.b36-wheel | Passage — Q2. Middle way and four truths, from path through cessation and practice. Craving sustains renewed existence, training includes action and speech | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh36.story4 | source.wh36.b36-siderits | Passage — Q1–2. §1, opening life, śramaṇas, Upaniṣads and transmission discussion. §2, four truths through appropriation and training. Ganges setting, competition, attachment and non-self | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh36.story5 | source.wh36.b36-upali | Passage — Q1,3–4. Nālandā opening and Dīgha Tapassin's exchange, Upāli's challenge, sick ascetic then walking, admission after four examples, refuge, graduated teaching and gate through Dīgha's refusal. See b36-tan §§11–12, 15a–21 | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh36.story5 | source.wh36.b36-tan | Passage — Q3–4. Introduction on parallels and identification of Nāṭaputta, §12 and n. 77, §15a and n. 86, §§19–21. Relative blame, first example, offer and refusal | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh36.story5 | source.wh36.b36-walk | Passage — Q3–4. vv. 1–2, 4–8, 11–12, 24–25. Daylight, suitable path, gaze a yuga ahead, attention throughout, rules for receiving food and avoiding injury | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh36.story5 | source.wh36.b36-fruits | Passage — Q2–4. “Purification through Wandering-on”, “Annihilation”, “The First Visible Fruit”, first precept in “The Lesser Section on Virtue”. Fate, Ajita's materialist alternative, imagined gifts to renouncers, care for life | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh36.story5 | source.wh36.b36-alms | Passage — Q3,5. First five paragraphs, lay and mendicant obligations, variation in food rules | Codex research pass close-reviewed 2026-12-24 |
+
+## Content triage
+
+Why keep feeding your old teachers after you’ve chosen a new one?
+
+Kid’s answer — Upali chose the Buddha as his teacher and could still help Jain monks who depended on families like his for meals.
+
+Keep the five turns below. Reserve the wider scholarship and challenges above for author reference.
+
+## Learning blueprint
+
+Retrieve: lesson.greece.epic-law-and-public-argument — What bothered the Greek poet Xenophanes about the way Homer’s gods behaved?
+Extend: Try looking at the path through a Jain monk’s eyes. What could he do before the accident the Buddha asks Upali to imagine?
+Revisit: Upali chose the Buddha as his teacher. Why did he still offer food to Jain monks?
+Reasoning progression: Use a Jain walking rule to explain how a monk could prevent the accident in a Buddhist story.
+Transfer plan: Imagine a Jain monk setting out while it’s still dark to reach a village for a meal. Why might another monk call him back? Use the walking rule in one or two sentences.
+Completion versus mastery: Both attempts count. Look for the reasoning in this example, allowing other defensible readings. A monk walking in the dark might miss tiny creatures and step on them. A good answer connects waiting for daylight with being able to see and spare those lives.
+
+## Section/component storyboard
+
+| Section | Heading | Form | Teaching point |
+| --- | --- | --- | --- |
+| section.wh36.story1 | Two orders for the gatekeeper | prose | In a Buddhist account, Upali becomes a follower of the Buddha and tells his gatekeeper to offer food outside to Jain visitors. |
+| section.wh36.story2 | A foot on the path | prose | The Buddhist dialogue places Upali at Nalanda and has him distinguish accidental from deliberate killing amid wider disagreements over action and rebirth. |
+| section.wh36.story3 | Before the next step | prose | Jain instructions call for sustained attention while walking, and Jain teaching connects care for living beings with preventing karma from binding the soul. |
+| section.wh36.story4 | The pull of wanting more | prose | Buddhist teachings question a permanent self and stress intention, stopping harmful acts and overcoming the craving that sustains suffering and rebirth. |
+| section.wh36.story5 | A visitor at the gate | prose | In the Buddhist story the Buddha encourages continued giving to Jain monks, and the first Jain visitor declines the gatekeeper’s offer. |
+| section.wh36.think | Your turn | prompt | Use a Jain walking rule to explain how a monk could prevent the accident in a Buddhist story. |
+
+## Prototype review
+
+Owner decision pending. Media intentions only.
+
+Opening painting — Paint the instant before a bare foot comes down on a sunlit trail. At ground level a file of tiny ants crosses the path. Above them a traveler in plain cloth checks his stride. Let a long morning shadow cut across the trail. An imagined danger from the story, with no injury shown.
+
+Locator — Locate South Asia, trace the Ganges across northern India and mark Nalanda south of the river in present-day Bihar.
+
+Evidence — In section 3, place the imagined accident in the Buddhist story beside the Jain walking instructions in Uttaradhyayana 24.4–8. Show a short stretch of path in daylight and ask where the monk should look before his next step.
+
+Possible card — A visitor at Upali’s gate could be turned away from the house and still be offered a meal.
