@@ -1,5 +1,7 @@
 # Peopling the Americas research and editorial note
 
+> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+
 ## Owner decision card (Stage 3B)
 
 **At White Sands in New Mexico, a large animal in the dog family planted a paw in someone's footprint. We know who stepped there first. How did people get so far south when ice blocked the way?**
@@ -136,3 +138,80 @@ Searched 1976–2026 with earlier origins traced through ice22. Queries included
 **Product-owner response.** Pending at Stop 1. Parallel research authorization did not approve this direction.
 
 **Follow-up research and disposition.** No owner follow-up yet. If the original TH3 photograph cannot be verified for display later, the documented track levels remain a usable evidence encounter.
+
+## Direction approval
+
+Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+
+[Approved packet](https://github.com/dev-vibe/chronos-learning/blob/9abf709aa7b337b3e2a0fc99e93a90e331a2466a/docs/research/peopling-the-americas.md)
+
+## Claim ledger
+
+| Claim | Reading | Support |
+| --- | --- | --- |
+| claim.wh5.story1 | A large canid left a print over a human track at White Sands, where the range of print sizes across many layers suggests young children also walked. | source.wh5.ws26, source.wh5.tracks21, source.wh5.pac23 |
+| claim.wh5.story2 | After comparing aquatic seeds with land pollen and adjusting for old carbon, the 2026 team estimated that the tracks date to about 23,500 to 21,700 years ago. | source.wh5.photo, source.wh5.ws26, source.wh5.rhode24, source.wh5.lake25 |
+| claim.wh5.story3 | Low seas exposed land between Siberia and Alaska, and Kim Pasqual-Charlie distinguished an account of movement from the north in Acoma history from the Bering land bridge account. | source.wh5.land, source.wh5.pac23, source.wh5.acoma23 |
+| claim.wh5.story4 | The inland passage reopened about 13,800 years ago, too late for the White Sands walks, while travel before the ice sheets joined remains a less supported possibility. | source.wh5.ice22, source.wh5.pac23, source.wh5.genes26, source.wh5.ws26 |
+| claim.wh5.story5 | Winter sea ice and summer access to marine food may have helped early coastal travel, though some former shores are submerged and the route remains unconfirmed. | source.wh5.pac23, source.wh5.routes19 |
+
+## Central claim support
+
+| Claim | Source | Locator | Review |
+| --- | --- | --- | --- |
+| claim.wh5.story1 | source.wh5.ws26 | Passage — Q2, Q3. “An extended stratigraphic sequence” and “Ichnology,” figs. 1A–C, 2A and 2C–E. TH3 canid over human print. 152 measured prints across 20 horizons or groups of layers. “A refined chronology,” especially new pollen blank and figs. 1C, 3A–C. Model 4 gives 23.5–21.7 thousand years BP. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh5.story1 | source.wh5.tracks21 | Passage — Q2, Q3. First two figures of extract, figs. 1B–E and 2A–B. Prints on TH4, a print on TH5 and track surfaces at different levels in the trench. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh5.story1 | source.wh5.pac23 | Passage — Q1, Q4. Introduction, fig. 1A–D, “Favorable Times for Migration” and fig. 5. Merger near 26 ± 1 thousand years BP in this reconstruction. Winter connections and summer open water could favor movement about 24.5–22 and 16.4–14.8 thousand years ago. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh5.story2 | source.wh5.photo | Passage — Q2, Q3. Detailed Description, fig. 2 upper left seed collection, upper right TH1/3/4, lower TH4 human tracks. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh5.story2 | source.wh5.ws26 | Passage — Q2, Q3. “An extended stratigraphic sequence” and “Ichnology,” figs. 1A–C, 2A and 2C–E. TH3 canid over human print. 152 measured prints across 20 horizons or groups of layers. “A refined chronology,” especially new pollen blank and figs. 1C, 3A–C. Model 4 gives 23.5–21.7 thousand years BP. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh5.story2 | source.wh5.rhode24 | Passage — Q3. End of luminescence discussion and §7 points 1–5. Hard water, redeposited pollen, incomplete resetting of sand grains, moisture assumptions and internal scatter. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh5.story2 | source.wh5.lake25 | Passage — Q3. Figs. 6–7, unit 2A, table 1 including AA115991 and AA115990, first discussion paragraphs through bulk sediment limitations. 26 radiocarbon determinations in related wetland deposits, two additional labs, little evidence of extensive channel cutting. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh5.story3 | source.wh5.land | Passage — Q1. Paragraph beginning “Spanning approximately 55 miles” identifies the strait and exposed land between Siberia and Alaska. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh5.story3 | source.wh5.pac23 | Passage — Q1, Q4. Introduction, fig. 1A–D, “Favorable Times for Migration” and fig. 5. Merger near 26 ± 1 thousand years BP in this reconstruction. Winter connections and summer open water could favor movement about 24.5–22 and 16.4–14.8 thousand years ago. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh5.story3 | source.wh5.acoma23 | Passage — Q5. Her account of the visit, paragraph on park consultation, and interview on movement from the north. She relates the tracks to Acoma history and distinguishes that history from a land bridge account. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh5.story4 | source.wh5.ice22 | Passage — Q1, Q4. Manuscript lines 69–78, 221–229, 240–256 and 261–266, figs. 2 and 4A. The last sampled bottleneck, BCS in British Columbia, has 15 exposure ages yielding 13.8 ± 0.5 thousand years. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh5.story4 | source.wh5.pac23 | Passage — Q1, Q4. Introduction, fig. 1A–D, “Favorable Times for Migration” and fig. 5. Merger near 26 ± 1 thousand years BP in this reconstruction. Winter connections and summer open water could favor movement about 24.5–22 and 16.4–14.8 thousand years ago. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh5.story4 | source.wh5.genes26 | Passage — Q1, Q5. Table 1, “A pre-last glacial maximum migration,” last two paragraphs on sampling and White Sands. Sampled ancestry models make very early migration difficult to reconcile. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh5.story4 | source.wh5.ws26 | Passage — Q2, Q3. “An extended stratigraphic sequence” and “Ichnology,” figs. 1A–C, 2A and 2C–E. TH3 canid over human print. 152 measured prints across 20 horizons or groups of layers. “A refined chronology,” especially new pollen blank and figs. 1C, 3A–C. Model 4 gives 23.5–21.7 thousand years BP. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh5.story5 | source.wh5.pac23 | Passage — Q1, Q4. Introduction, fig. 1A–D, “Favorable Times for Migration” and fig. 5. Merger near 26 ± 1 thousand years BP in this reconstruction. Winter connections and summer open water could favor movement about 24.5–22 and 16.4–14.8 thousand years ago. | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh5.story5 | source.wh5.routes19 | Passage — Q1, Q4. “Routes into the Americas,” opening and fig. 1. Dating discussion immediately before it explains the lag between deglaciation and plant remains. | Codex research pass close-reviewed 2026-12-24 |
+
+## Content triage
+
+How did people get as far south as New Mexico when ice blocked the way?
+
+Kid’s answer — People may have followed the Pacific coast or crossed inland before the ice closed the gap, because they were already in New Mexico thousands of years before it reopened.
+
+Keep the five turns below. Reserve the wider scholarship and challenges above for author reference.
+
+## Learning blueprint
+
+Retrieve: lesson.humans.sahul-crossing — When the sea was lower, what still stood between the island travellers and Sahul?
+Extend: Draw the shore in winter and summer. Mark one place where freezing water could help people travel and one where open water could help them eat.
+Revisit: When did people walk at White Sands compared with the time the gap in Canada reopened?
+Reasoning progression: Compare the age of a footprint with the date a path opened to see whether people could have used it in time.
+Transfer plan: Suppose a path along the coast first opened 18,000 years ago. Could people have taken it to reach White Sands in time to leave those prints? Use the dates in one or two sentences.
+Completion versus mastery: Both attempts count. Look for the reasoning in this example, allowing other defensible readings. The path would have opened too late. Even the youngest walks the team dated took place about 21,700 years ago, several thousand years before this path opened.
+
+## Section/component storyboard
+
+| Section | Heading | Form | Teaching point |
+| --- | --- | --- | --- |
+| section.wh5.story1 | A paw in a footprint | prose | A large canid left a print over a human track at White Sands, where the range of print sizes across many layers suggests young children also walked. |
+| section.wh5.story2 | The trouble with seeds | prose | After comparing aquatic seeds with land pollen and adjusting for old carbon, the 2026 team estimated that the tracks date to about 23,500 to 21,700 years ago. |
+| section.wh5.story3 | Land between two continents | prose | Low seas exposed land between Siberia and Alaska, and Kim Pasqual-Charlie distinguished an account of movement from the north in Acoma history from the Bering land bridge account. |
+| section.wh5.story4 | The gap in the ice | prose | The inland passage reopened about 13,800 years ago, too late for the White Sands walks, while travel before the ice sheets joined remains a less supported possibility. |
+| section.wh5.story5 | Along the Pacific coast | prose | Winter sea ice and summer access to marine food may have helped early coastal travel, though some former shores are submerged and the route remains unconfirmed. |
+| section.wh5.think | Your turn | prompt | Compare the age of a footprint with the date a path opened to see whether people could have used it in time. |
+
+## Prototype review
+
+Owner decision pending. Media intentions only.
+
+Opening painting — A low view across wet lakeshore mud at White Sands. Light from one side catches a large paw print pressed into part of a human footprint. Beyond it, shallow water meets the distant mountains. Keep both walkers out of view and check the overlap against the original TH3 photograph before painting.
+
+Locator — Locate Siberia, Alaska, western Canada and White Sands on two views of North America. Compare the broad land of Beringia and the joined ice sheets around 23,000 years ago with the inland gap around 13,000 years ago. Leave the Pacific coast visible without drawing a known trail.
+
+Evidence — In section 2, use the USGS trench photograph by Pigati and Springer to locate the layers with footprints and the seeds collected nearby. Pair a water plant seed with a grain of tree pollen at separate scales.
+
+Possible card — A paw pressed into a footprint tells us which step came first. Seeds and pollen in the mud put the walks thousands of years before the gap in Canada reopened.

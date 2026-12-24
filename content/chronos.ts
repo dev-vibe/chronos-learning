@@ -25,11 +25,12 @@ import { alphaContent } from './lessons/alphabets-across-the-mediterranean';
 import { zhouContent } from './lessons/zhou-rule-and-the-mandate-of-heaven';
 import { assyriaContent } from './lessons/assyria-empire-and-deportation';
 import { greekContent } from './lessons/from-epic-tradition-to-public-argument';
+import { wh5Content } from './lessons/peopling-the-americas';
 import { worldHistoryJourney } from './journeys/world-history';
 import { journeyInvitations } from './journeys/invitations';
 
 export const chronosContent = assembleContent(
-  [homoSapiensOriginsContent, migrationsAncientDnaContent, sahulCrossingContent, iceContent, manyBeginningsOfFarmingContent, farmingSettlementsContent, animalsHerdingContent, wheelsMetalsContent, urukContent, earlyWritingSystemsContent, egyptNileStateContent, caralAndeanUrbanismContent, pyramidsPowerStateLaborContent, indusContent, kermaContent, akkadContent, exchangeContent, steppeContent, hammurabiContent, shangContent, diplomacyContent, olmecContent, alphaContent, zhouContent, assyriaContent, greekContent],
+  [homoSapiensOriginsContent, migrationsAncientDnaContent, sahulCrossingContent, iceContent, wh5Content, manyBeginningsOfFarmingContent, farmingSettlementsContent, animalsHerdingContent, wheelsMetalsContent, urukContent, earlyWritingSystemsContent, egyptNileStateContent, caralAndeanUrbanismContent, pyramidsPowerStateLaborContent, indusContent, kermaContent, akkadContent, exchangeContent, steppeContent, hammurabiContent, shangContent, diplomacyContent, olmecContent, alphaContent, zhouContent, assyriaContent, greekContent],
   [worldHistoryJourney],
   journeyInvitations,
 );
