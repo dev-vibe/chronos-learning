@@ -55,30 +55,55 @@
       "lessonId": "lesson.mesopotamia.akkadian-empire",
       "fingerprint": "4eee8858a0b915a7c86d94ce52031dd843fd57fbef32d6efb272443d4eacf626"
     },
+    "prompt.animals.ask-a-herder": {
+      "lessonId": "lesson.animals.domestication-and-pastoralism",
+      "fingerprint": "d70229b91b5058ddd7199db37ff591a74f3cafbd55382b108983f92d4a78c60a"
+    },
     "prompt.animals.ganj-dareh-bones": {
       "lessonId": "lesson.animals.domestication-and-pastoralism",
-      "fingerprint": "1c0e39e9345b665826ddfc841aa40c9ce94dd038ea7d682746ce259fba2f95b9"
+      "fingerprint": "1c0e39e9345b665826ddfc841aa40c9ce94dd038ea7d682746ce259fba2f95b9",
+      "retired": true
+    },
+    "prompt.animals.goat-survival": {
+      "lessonId": "lesson.animals.domestication-and-pastoralism",
+      "fingerprint": "2f160a1912031ca6f1b9a6a2cd4ba2ee07d5f9be12ed1c0867dc5e1403d621c9"
+    },
+    "prompt.animals.green-sahara": {
+      "lessonId": "lesson.animals.domestication-and-pastoralism",
+      "fingerprint": "0fca109456f9dcbe4b0ea786aecf05463b016ef383ee1625ecad5f5c75dd25a0"
     },
     "prompt.animals.herder-question": {
       "lessonId": "lesson.animals.domestication-and-pastoralism",
-      "fingerprint": "7b634a355785d1ac0a7288b5f968b2a444d9fa33812009c3afa943e9f377ed0f"
+      "fingerprint": "7b634a355785d1ac0a7288b5f968b2a444d9fa33812009c3afa943e9f377ed0f",
+      "retired": true
     },
     "prompt.animals.why-herders-moved": {
       "lessonId": "lesson.animals.domestication-and-pastoralism",
-      "fingerprint": "bc098d534159064694b4f0d6282f6369cadf4816886cecd6dac26708ecb72f54"
+      "fingerprint": "bc098d534159064694b4f0d6282f6369cadf4816886cecd6dac26708ecb72f54",
+      "retired": true
     },
     "prompt.caral.coast-valley-and-mounds": {
       "lessonId": "lesson.caral.andean-urbanism",
-      "fingerprint": "daade7e732c4e03cda4e34099c185fc46ecf2a9edf5fca450058a9840d0a9e19"
+      "fingerprint": "daade7e732c4e03cda4e34099c185fc46ecf2a9edf5fca450058a9840d0a9e19",
+      "retired": true
+    },
+    "prompt.caral.cotton-to-catch": {
+      "lessonId": "lesson.caral.andean-urbanism",
+      "fingerprint": "2c17888f9b228117d0a863b758007544b5019a3d697d02b5db5da984580b2e72"
     },
     "prompt.caral.evidence-and-limit": {
       "lessonId": "lesson.caral.andean-urbanism",
       "fingerprint": "997cd084b2b4036df4acd668183c157a0b3eef8d362dba8ce98b8541fa7b7f8b",
       "retired": true
     },
+    "prompt.caral.mound-crew": {
+      "lessonId": "lesson.caral.andean-urbanism",
+      "fingerprint": "430404bbcaf51fac38418009ef1b8b32dd80ee10e6c80e0e760477d6a1605a85"
+    },
     "prompt.caral.one-clue-and-gap": {
       "lessonId": "lesson.caral.andean-urbanism",
-      "fingerprint": "668f1b728db1e851e026158f79553f0cf97c173c6446cb56cf63a013a6431ea3"
+      "fingerprint": "668f1b728db1e851e026158f79553f0cf97c173c6446cb56cf63a013a6431ea3",
+      "retired": true
     },
     "prompt.caral.supported-model": {
       "lessonId": "lesson.caral.andean-urbanism",
@@ -98,9 +123,14 @@
       "fingerprint": "cb38be423238cdeb5861f2475a9be41506f62093cb8509b0db8d7f8eaae6215e",
       "retired": true
     },
+    "prompt.egypt.grain-boat": {
+      "lessonId": "lesson.egypt.nile-state",
+      "fingerprint": "90d267887e70e7e7baf8ab8e70468f5892788110e5145b2d0f5059642d35ab4b"
+    },
     "prompt.egypt.palette-royal-message": {
       "lessonId": "lesson.egypt.nile-state",
-      "fingerprint": "2783fcd7ab74985229a0f05e607661ff71383b0c35daff0f90e062bb4471b102"
+      "fingerprint": "2783fcd7ab74985229a0f05e607661ff71383b0c35daff0f90e062bb4471b102",
+      "retired": true
     },
     "prompt.egypt.palette-supported-claim": {
       "lessonId": "lesson.egypt.nile-state",
@@ -109,7 +139,12 @@
     },
     "prompt.egypt.source-and-gap": {
       "lessonId": "lesson.egypt.nile-state",
-      "fingerprint": "4157b639d9db3d4df0b6ee9c596ffb6f54b192255a9f0bd5f502e2d707828ff9"
+      "fingerprint": "4157b639d9db3d4df0b6ee9c596ffb6f54b192255a9f0bd5f502e2d707828ff9",
+      "retired": true
+    },
+    "prompt.egypt.two-crowns": {
+      "lessonId": "lesson.egypt.nile-state",
+      "fingerprint": "ac4185566e7355faf6c3085631958ef98b017a374196bda3dc32879aba0a86c0"
     },
     "prompt.exchange.how-tin-reached-kanesh": {
       "lessonId": "lesson.bronze-age.exchange-networks",
@@ -279,15 +314,34 @@
     },
     "prompt.uruk.administration-evidence": {
       "lessonId": "lesson.uruk.first-city",
-      "fingerprint": "08b32acdae828c746a178a41061fd52fb32d73c011fd932fe302c4336cd988fb"
+      "fingerprint": "08b32acdae828c746a178a41061fd52fb32d73c011fd932fe302c4336cd988fb",
+      "retired": true
+    },
+    "prompt.uruk.brickmakers-bargain": {
+      "lessonId": "lesson.uruk.first-city",
+      "fingerprint": "c2445bf4b7cc5170bccc49c10934317480950cd172cc986e694a4f23f7b9513a"
+    },
+    "prompt.uruk.grain-dispute": {
+      "lessonId": "lesson.uruk.first-city",
+      "fingerprint": "4c847aae030801a420d79ca9f0ce3290c2782cc8cf32fef5ef31e017647bcd3f"
     },
     "prompt.uruk.opportunity-and-cost": {
       "lessonId": "lesson.uruk.first-city",
-      "fingerprint": "7647a5b4e72da8851429b924b7ece75c0b3b9924a6fbec026dab01a62c795ccb"
+      "fingerprint": "7647a5b4e72da8851429b924b7ece75c0b3b9924a6fbec026dab01a62c795ccb",
+      "retired": true
+    },
+    "prompt.wheels-metals.loaded-cart": {
+      "lessonId": "lesson.technology.wheels-metals-and-work",
+      "fingerprint": "ed4f567e71942b75289a28d4eaaf86e475608c5f63444a66b88979d1813afafd"
     },
     "prompt.wheels-metals.make-or-depend": {
       "lessonId": "lesson.technology.wheels-metals-and-work",
-      "fingerprint": "1d694a10131d26951dfb2002f5b11b181dcaf3fa39bdcbce82181ad552fafb15"
+      "fingerprint": "1d694a10131d26951dfb2002f5b11b181dcaf3fa39bdcbce82181ad552fafb15",
+      "retired": true
+    },
+    "prompt.wheels-metals.otzi-toolkit": {
+      "lessonId": "lesson.technology.wheels-metals-and-work",
+      "fingerprint": "a7bb128e9884e054e9b77f5065954e1642070cf507899fd58481892453428cf8"
     },
     "prompt.wheels-metals.what-it-needed": {
       "lessonId": "lesson.technology.wheels-metals-and-work",
@@ -296,7 +350,8 @@
     },
     "prompt.wheels-metals.what-mexico-lacked": {
       "lessonId": "lesson.technology.wheels-metals-and-work",
-      "fingerprint": "a1f36eb7c82d8fdef01b63d08ecb48ecb2dbd098e1cb5c1391177f0e31756cb9"
+      "fingerprint": "a1f36eb7c82d8fdef01b63d08ecb48ecb2dbd098e1cb5c1391177f0e31756cb9",
+      "retired": true
     },
     "prompt.wheels-metals.where-wheels-began": {
       "lessonId": "lesson.technology.wheels-metals-and-work",
@@ -308,6 +363,10 @@
       "fingerprint": "30294a367090514e7978abef3af50714237a8afe3dee4a402d5b3d0dd22136a7",
       "retired": true
     },
+    "prompt.writing.grain-count": {
+      "lessonId": "lesson.writing.early-systems",
+      "fingerprint": "0cd352a11d009aa96f93d1754e26b4fab49ad20ae9619ef7669c0ebedd36cf3c"
+    },
     "prompt.writing.possibility-and-limit": {
       "lessonId": "lesson.writing.early-systems",
       "fingerprint": "e3709b42bbf2a27f0755ff45f1034193acdaa2e413dc42bc3ff07dc0d08c7334",
@@ -315,11 +374,17 @@
     },
     "prompt.writing.records-and-gaps": {
       "lessonId": "lesson.writing.early-systems",
-      "fingerprint": "97e4525aa57b7dc9c310d13c82f4f0ecbc9fae1c9be0bb14b14ed8fab3e85471"
+      "fingerprint": "97e4525aa57b7dc9c310d13c82f4f0ecbc9fae1c9be0bb14b14ed8fab3e85471",
+      "retired": true
+    },
+    "prompt.writing.two-counts": {
+      "lessonId": "lesson.writing.early-systems",
+      "fingerprint": "fa8aa11b9d87408ea5b6ae7f7d13f6d5175fb15e378fd9c149492617c8a84db3"
     },
     "prompt.writing.what-tablet-shows": {
       "lessonId": "lesson.writing.early-systems",
-      "fingerprint": "87ef6c3651d277be6aff0231f09db1e1e3bf1e69688a2997774817dcb871f9e4"
+      "fingerprint": "87ef6c3651d277be6aff0231f09db1e1e3bf1e69688a2997774817dcb871f9e4",
+      "retired": true
     }
   }
 }

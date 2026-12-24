@@ -8,7 +8,7 @@ const uruk = chronosContent.lessons.find((lesson) => lesson.id === 'lesson.uruk.
 describe('submitted questions', () => {
   it('records only the written questions, in lesson order', () => {
     expect(snapshotQuestions(uruk.promptIds.map((id) => promptById.get(id)!))).toEqual([
-      expect.objectContaining({ promptId: 'prompt.uruk.opportunity-and-cost', kind: 'concise-explanation', required: true }),
+      expect.objectContaining({ promptId: 'prompt.uruk.brickmakers-bargain', kind: 'concise-explanation', required: true }),
     ]);
   });
 

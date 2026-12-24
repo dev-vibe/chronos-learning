@@ -17,11 +17,11 @@ describe('parent review submissions', () => {
 
   it('sends only this lesson’s written answers', () => {
     expect(submissionAnswers('lesson.uruk.first-city', {
-      'prompt.uruk.opportunity-and-cost': 'Specialists, but unequal labor.',
-      'prompt.writing.records-and-gaps': 'Wrong lesson',
-      'prompt.uruk.administration-evidence': 'option.uruk.tablets',
+      'prompt.uruk.brickmakers-bargain': 'Specialists, but unequal labor.',
+      'prompt.writing.two-counts': 'Wrong lesson',
+      'prompt.uruk.grain-dispute': 'option.uruk.clay-account',
     })).toEqual({
-      'prompt.uruk.opportunity-and-cost': 'Specialists, but unequal labor.',
+      'prompt.uruk.brickmakers-bargain': 'Specialists, but unequal labor.',
     });
   });
 
@@ -44,14 +44,14 @@ describe('parent review submissions', () => {
   it('submits the latest answers through the submit_lesson command', async () => {
     const rpc = vi.fn(async () => ({ data: {}, error: null }));
     const gateway = new SupabaseLearnGateway('11111111-1111-4111-a111-111111111111', { rpc } as any);
-    const state = { learnerId: 'x', lessonId: 'lesson.uruk.first-city', status: 'in-progress' as const, attemptedPromptIds: [], exploredSectionIds: [], responses: { 'prompt.uruk.administration-evidence': 'option.uruk.tablets', 'prompt.uruk.opportunity-and-cost': 'Specialists, but unequal labor.' }, version: 1 as const };
+    const state = { learnerId: 'x', lessonId: 'lesson.uruk.first-city', status: 'in-progress' as const, attemptedPromptIds: [], exploredSectionIds: [], responses: { 'prompt.uruk.grain-dispute': 'option.uruk.clay-account', 'prompt.uruk.brickmakers-bargain': 'Specialists, but unequal labor.' }, version: 1 as const };
     vi.spyOn(gateway, 'load').mockResolvedValue(state);
     await gateway.submit('lesson.uruk.first-city');
     expect(rpc).toHaveBeenCalledWith('submit_lesson', {
       p_lesson_id: 'lesson.uruk.first-city',
-      p_answers: { 'prompt.uruk.opportunity-and-cost': 'Specialists, but unequal labor.' },
+      p_answers: { 'prompt.uruk.brickmakers-bargain': 'Specialists, but unequal labor.' },
       p_learner_id: '11111111-1111-4111-a111-111111111111',
-      p_questions: [expect.objectContaining({ promptId: 'prompt.uruk.opportunity-and-cost', kind: 'concise-explanation', question: expect.stringMatching(/opportunity and one cost/) })],
+      p_questions: [expect.objectContaining({ promptId: 'prompt.uruk.brickmakers-bargain', kind: 'concise-explanation', question: expect.stringMatching(/grow your own grain or make bricks/) })],
     });
     await gateway.acknowledgePass('lesson.uruk.first-city');
     expect(rpc).toHaveBeenLastCalledWith('acknowledge_pass', { p_lesson_id: 'lesson.uruk.first-city', p_learner_id: '11111111-1111-4111-a111-111111111111' });

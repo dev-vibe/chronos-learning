@@ -39,8 +39,8 @@ describe('Uruk Learn progress boundary', () => {
 
   it('persists attempts and finishes idempotently', async () => {
     const gateway = new LocalPreviewGateway(); const lessonId = 'lesson.uruk.first-city';
-    await gateway.saveAttempt(lessonId, 'prompt.uruk.administration-evidence', 'option.uruk.tablets');
-    await gateway.saveAttempt(lessonId, 'prompt.uruk.opportunity-and-cost', 'Specialized work was possible, but coordinated labor placed unequal burdens on people.');
+    await gateway.saveAttempt(lessonId, 'prompt.uruk.grain-dispute', 'option.uruk.clay-account');
+    await gateway.saveAttempt(lessonId, 'prompt.uruk.brickmakers-bargain', 'Specialized work was possible, but coordinated labor placed unequal burdens on people.');
     const state = await gateway.load(lessonId);
     expect(canExplicitlyComplete(chronosContent.lessons.find((lesson) => lesson.id === lessonId)!.promptIds, { lessonId, idempotencyKey: 'stable-key', explicitCompletion: true, attemptedPromptIds: state.attemptedPromptIds })).toBe(true);
     expect(await gateway.submit(lessonId)).toMatchObject({ status: 'completed', cardIds: [] });
@@ -109,9 +109,9 @@ describe('multi-lesson local progress boundary', () => {
     const gateway = new LocalPreviewGateway();
     const writingId = 'lesson.writing.early-systems';
     await gateway.markSection(writingId, 'section.writing.signs-change');
-    await gateway.saveAttempt(writingId, 'prompt.writing.what-tablet-shows', 'option.writing.counted-goods');
+    await gateway.saveAttempt(writingId, 'prompt.writing.grain-count', 'option.writing.quantity');
     await expect(gateway.submit(writingId)).rejects.toThrow('required prompt attempts missing');
-    await gateway.saveAttempt(writingId, 'prompt.writing.records-and-gaps', 'Writing made durable allocations possible, while surviving administrative records omit many voices.');
+    await gateway.saveAttempt(writingId, 'prompt.writing.two-counts', 'Writing made durable allocations possible, while surviving administrative records omit many voices.');
 
     expect(await gateway.submit(writingId)).toMatchObject({ status: 'completed' });
     expect(await gateway.load(writingId)).toMatchObject({ status: 'completed', resumeSectionId: 'section.writing.signs-change' });
