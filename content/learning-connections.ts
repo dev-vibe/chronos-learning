@@ -117,4 +117,9 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'Follow a message about a murder on the road. What could one king expect another to do about it?',
     reasoningSkill: 'Compare a request with a written promise and work out when a ruler had to act.',
   },
+  'lesson.assyria.empire-and-deportation': {
+    retrieve: { lessonId: 'lesson.egypt.pyramids-and-state-labor', prompt: 'What supplies did the people working at Giza need each day?' },
+    extend: 'An Assyrian governor has thousands of people to feed. Who made them leave home?',
+    reasoningSkill: 'Compare an official’s supply problem with a palace image of the families forced to move.',
+  },
 };
