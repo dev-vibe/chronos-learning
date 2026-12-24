@@ -120,3 +120,226 @@ Across the 1976–2026 window, searches included “SAA 19 081 barley Arrapha,�
 
 **Product-owner response (date and reference)** — On 2026-12-24 Carlin replied “approved, all six” to the six direction packets, including [this version](https://github.com/dev-vibe/chronos-learning/blob/ebdb18d827cfcc0caf91fffb186bdff0bdf7a12c/docs/research/assyria-empire-and-deportation.md).  
 **Follow-up research and disposition** — No changes requested. Proceed to the unpublished prototype.
+
+## Claim ledger
+
+The approved node proposal governs this draft. Historical scope is c. 900–609 BCE with a close view from about 729 to 701 BCE and a slightly later royal image. Keep the governor’s 6,000, another official’s 160 and the families from Lachish separate. The next stage needs Carlin’s review of the wording and proposed media.
+
+| Claim ID and wording | Kind | Certainty | Sources | Counterevidence/limits | Missing perspective | Learner treatment | Review |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| claim.assyria.rule · The Assyrian Empire expanded from what is now northern Iraq. Its governors took responsibility for territories called provinces. | observation | high | museum, luukko, barley | A long process, not a map of one year | Governors speak for themselves | Introduce the governor by his job | Checked, owner pending |
+| claim.assyria.order · Around 729 BCE an Assyrian governor reported an order to feed 6,000 captives. He asked how long and recalled an earlier warning about the barley supply. | observation | high | barley, luukko | Approximate date. No claim about actual stocks or delivery | The official wants assistance | Open on the reply | Checked, owner pending |
+| claim.assyria.split · The governor proposed that another official take 3,000. He reported the king’s plans for later captives and kept pressing to share the work. | observation | high | barley | Success of the proposal unknown | Only the governor reports the exchange | Follow the bargaining | Checked, owner pending |
+| claim.assyria.move · Assyrian kings forced groups to move and live elsewhere. Officials organized routes and food, and armed escorts accompanied forced moves. | interpretation | high | luukko, valk, barley | Conditions varied | Kings’ orders favor their own aims | Name deportation and explain the cost | Checked, owner pending |
+| claim.assyria.oil · Under a later king, another official reported receiving 160 people, an order to settle them at Marqasa with bread, and a question about giving them oil. | observation | high | settle, barley, luukko | Order distinct from outcome | No account by the 160 | Switch to a separate letter | Checked, owner pending |
+| claim.assyria.siege · In 701 BCE Assyrian forces took Lachish in Judah. The remains of a stone ramp mark the assault. The ramp gave heavy siege machines a way up to the wall. | observation | high | ramp, museum, valk | Ramp details debated | The camp of the attackers dominates | Anchor another campaign in a surviving place | Checked, owner pending |
+| claim.assyria.wall · Carvers recorded the victory in the king’s palace at Nineveh in northern Iraq. On panels 8–9, troops carry off a throne, shields and other goods above captive families taking possessions and animals into exile. | observation | high | palace, museum | Different campaign from either letter. A victory scene selects its details | Families appear without personal testimony | Read the wall from the top down | Checked, owner pending |
+| claim.assyria.work · Moving people supplied workers who could farm land elsewhere, while taking workers away could hurt the places they left. | interpretation | high | luukko, valk | No specific occupations assigned to these groups | The costs to particular households are unknown | Compare two places | Checked, owner pending |
+| claim.assyria.resistance · In the eastern Mediterranean region, removals often followed resistance. They could weaken communities and warn neighboring rulers against fighting Assyria. | interpretation | moderate | valk, luukko, museum | A regional argument. Resistance did not always bring removal | Royal texts rationalize violence | Weigh the regional pattern | Checked, owner pending |
+| claim.assyria.choice · Access to provisions and the ability to take possessions were compatible with losing the choice of where to live. | interpretation | high | barley, settle, palace, valk | No transfer of identities or supplies across cases | The records leave the captives’ own words unheard | Return to the families and the letter | Checked, owner pending |
+
+### Source additions and checks
+
+On 2026-12-24 I checked the cited passages for the prototype against the source ledger. Keys above add the prefix `source.assyria.` in the [lesson module](../../content/lessons/assyria-empire-and-deportation.ts). The journal article on the siege and the British Museum entry support the ramp and geography. I used the [ORACC mirror of Luukko](https://build.oracc.org/saao/aebp/downloads/luukko_saa_19_intro.pdf#page=37) and the translated extracts in Dezső. The two scholarly treatments of the bread letter use the same document. No. 81’s modern itinerary and alternative reading of the grain exchange remain outside the lesson. Use the earlier ledger’s caution about Ferreira. This pass did not recover that article again or read either original tablet.
+
+Supplemental source **assyria.museum** · British Museum, [Discover the Arab World, Stone relief of the siege of Lachish](https://www.britishmuseum.org/sites/default/files/2019-09/Arab_World_Resource_Web.pdf#page=27), object description, glossary and paragraph on the throne. Central supporting museum teaching guide, accessed 2026-12-24 by the Assyria author. The description corroborates the grouping in Gentz’s transcription of the museum label. Both use the same object. Use the guide’s present-day names cautiously. No use of its campaign total or speculation on the fate of these captives. Research only. High-resolution object, reproduction rights and image accessibility still need review.
+
+## Central claim support
+
+| Claim ID | Source ID | Locator | Review |
+| --- | --- | --- | --- |
+| claim.assyria.rule | source.assyria.museum | Object entry Stone relief of the siege of Lachish, opening paragraphs on northern Iraq and conquest | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.rule | source.assyria.luukko | Passage on Tiglath-pileser III appointing provincial governors before introductory concordance | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.rule | source.assyria.barley | Section II.1.1.2.5, n. 389 identifies governor of Arrapha | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.order | source.assyria.luukko | Table III, no. 81, c. 729 BCE and discussion after no. 17 | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.order | source.assyria.barley | Section II.1.1.2.5, n. 389, ND 2634 lines 16–rev. 1, governor’s question and barley warning | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.split | source.assyria.barley | Section II.1.1.2.5, nn. 390–392, ND 2634 rev. 1–25, paired 3,000, later captives and 150 walled towns | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.move | source.assyria.luukko | pp. XXXVI–XXXIX, Deportations, discussion after table III on routes and supply | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.move | source.assyria.valk | pp. 2–3, armed escorts, resettlement and expense | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.move | source.assyria.barley | Section II.1.1.2.5, nn. 383–387, stored grain and movement orders | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.oil | source.assyria.settle | p. 84, nn. 70–72, SAA 1 257 on the 160 and their proposed destination | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.oil | source.assyria.barley | Section II.1.1.2.5, n. 387, SAA 1 257, bread and question about oil under Sargon II | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.oil | source.assyria.luukko | Table III and discussion of no. 81 under Tiglath-pileser III, separate earlier reign | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.siege | source.assyria.ramp | Introduction p. 1 and figs. 1–4, comparison of the ramp remains and elevation. Conclusion pp. 20–21 on heavy siege machines | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.siege | source.assyria.museum | Object entry Stone relief of the siege of Lachish, Description and Glossary for kingdom, siege and outcome | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.siege | source.assyria.valk | pp. 5–7, captions for the Lachish relief sequence | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.wall | source.assyria.palace | Object label Booty from Lachish, room XXXVI, panels 8–9, n. 11, throne and round shields above families with goods and animals | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.wall | source.assyria.museum | Object entry Stone relief of the siege of Lachish, palace provenance and paragraph on throne and departing residents | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.work | source.assyria.luukko | pp. XXXVI–XXXVIII, cultivation and depopulation, labor as one possible explanation for no. 81 | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.work | source.assyria.valk | pp. 2–3, growing population in the heartland and losses elsewhere | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.resistance | source.assyria.valk | pp. 4–5 and 8–9, timing of removals, visiting dignitaries, political cost, and exceptions | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.resistance | source.assyria.luukko | pp. XXXVI–XXXVIII, political objectives and disruption, continued ability to revolt | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.resistance | source.assyria.museum | Object entry Stone relief of the siege of Lachish, account of refusal to pay and military response | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.choice | source.assyria.barley | Section II.1.1.2.5, nn. 387–392, whose concerns feature in the letters | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.choice | source.assyria.settle | p. 84, nn. 70–71, recipient reports the king’s order | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.choice | source.assyria.palace | Object label Booty from Lachish, n. 11, prisoners leaving in families | Codex Assyria author, 2026-12-24, close-reviewed |
+| claim.assyria.choice | source.assyria.valk | pp. 2–3 and 7–9, force, cost and consequences | Codex Assyria author, 2026-12-24, close-reviewed |
+
+## Content triage
+
+| Candidate idea | Essential/supporting/enrichment/deferred/rejected | Why | Destination |
+| --- | --- | --- | --- |
+| Share the 6,000 and the next arrivals | Essential | Even a royal order needs food and cooperation. | Sections 1–2 |
+| 160 people and the question about oil | Essential | A second order makes the loss of choice specific. | Section 3 |
+| Ramp and two rows at Lachish | Essential | The soldiers get to take a throne. The prisoners have to leave their town. | Sections 4–5 |
+| 150 towns and the round shields | Supporting | Concrete ways to picture the official’s reach and the burden of plunder. | Sections 2 and 5 |
+| Food, farm work and resistance | Essential | Labor explains one benefit. Timing near Judah explains another. | Section 6 |
+| Precise daily rations, modern weights and the journey of the 6,000 | Rejected | Contentious arithmetic, conjectural itinerary and unsettled outcome. | Retain only the shared counts and proposed split |
+| Judahite tradition and siege technology | Deferred | Complement the court record when the siege itself is the question. | Later Investigation |
+| Royal names, graphic punishment and the disputed sandals | Rejected | Dynastic recall and injury detail add little here. The sandals may be for troops. | Research only |
+
+## Learning blueprint
+
+Indispensable vocabulary: governor, province, captives, deportation. Lachish is where the army attacked. Nineveh is where the carving went on display.  
+Historical-thinking move: Compare the expense a governor records with the loss visible in a different campaign. Test a labor explanation against the timing of removals.  
+Retrieve: The work states relied on in `lesson.iron-age.technology-and-states` is a curriculum prerequisite still awaiting publication. Recall the everyday problem of feeding a crowd so the draft stands on its own.  
+Extend: Officials could decide where others lived, but gathering the food and agreeing on who supplied it were problems even a king faced.  
+Revisit: A planned comparison with Persian provincial rule at position 38 can separate similar tools of rule from their specific uses.  
+Reasoning progression: Notice a request to share the food bill → compare a second order → follow the lower row → consider who bears each cost.  
+Transfer plan: Pick one object for a museum with a purpose that neither the official nor the palace artists chose.  
+Completion versus mastery: Choosing the best response and saving an attempt support explicit completion in preview. Independent understanding would appear in an explanation of why both a supply problem and an emptied town could follow victory.  
+Required sincere-attempt evidence: One correct selection and one reasoned choice grounded in the letter or the carving. A parent assesses the written answer after publication.  
+Story spine: A governor who wants help feeding thousands gives way to families who must leave a city. What did moving people cost, and why did kings insist on it?  
+Memorable moments: A proposal to divide the task in half. A question about oil. A captured throne traveling above ordinary belongings.
+
+## Kid's question
+
+Kid's question: What do you think the king hoped to gain by forcing people to leave home?  
+Kid's answer: Assyrian kings could get workers for farms far away and make it harder for towns to fight them again. Somebody still had to feed the people along the way. One governor tried to get help with half of his 6,000 prisoners.  
+Big question: Would you show what forced moves meant for officials or for families, using the governor’s letter or the carving of families leaving Lachish?
+How we know, in one line: The governor’s plea tells us about the food bill, while a different king’s stone wall shows families leaving a captured town with their animals.
+
+## Section/component storyboard
+
+Claim and source suffixes below use the `claim.assyria.` and `source.assyria.` prefixes. [Read all seven sections and checks](../../content/lessons/assyria-empire-and-deportation.ts). Open the vocabulary panel after the hook. The fifth section gives the first encounter its human scale.
+
+| Order | Section ID | Learner-facing heading | Point | Authoring purpose | Claims/sources | Module | Media/action | Transition |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | section.assyria.barley | Feeding 6,000 captives | A governor who had warned of a grain shortage now had to feed thousands of people. | Put the cost of forcing people to move into a real exchange. | order, rule, move / barley, luukko, museum, valk | Prose + guess | Grain and locator, save a guess | What could one official do? |
+| 2 | section.assyria.bargain | The governor’s plan | The governor wanted to share the work, and the king already had plans for the other officials. | Show how much argument could lie behind one order. | order, split / barley, luukko | Prose | Divide the work | Who decided where people would live? |
+| 3 | section.assyria.bread | A new home by royal order | The king could choose a new home for people and leave even small decisions about food in doubt. | Separate an order from an arrival report in a second case. | oil, move, choice / settle, barley, luukko, valk, palace | Prose | Distinguish choice of food from choice of city | What did it cost to be sent away? |
+| 4 | section.assyria.lachish | The capture of Lachish | A stone ramp helped an Assyrian army attack a city high above it. | Make a clean jump from letters to a separate conquest. | siege, wall / ramp, museum, valk, palace | Prose | Picture the slope | How did a victory far away come to cover a palace wall? |
+| 5 | section.assyria.families | Families on the palace wall | Soldiers carry trophies above families being forced from home. | Hold both rows of one carved scene in view at once. | wall, choice / palace, museum, barley, settle, valk | Prose | Compare rows | Why did the king want people as well as treasure? |
+| 6 | section.assyria.why | Why Assyria forced people to move | Kings could get workers for farms and make it harder for people to fight back. | Compare labor with the timing of punishment and return to a household. | work, move, resistance, choice, wall / luukko, valk, barley, museum, settle, palace | Prose | Revisit the guess | Which cost is easiest to overlook? |
+| 7 | section.assyria.check | The king’s orders and their cost | One forced move could cost the empire food and a family its home. | Test the reasoning and ask for a judgment about the history. | Return to order, wall and resistance | Two prompts | Choose an exhibit | Carry the question of whose voice survives into later lessons. |
+
+## Terms
+
+| Term ID | Label | Kind | Definition | Gloss | Featured | Primary section | Claims/sources | Marked in sections |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| term.assyria.governor | governor | word | An official who ran part of the empire for the king. One governor had to find food for 6,000 captives. | Official who ran part of the empire | Yes | section.assyria.barley | rule order / museum, luukko, barley | barley |
+| term.assyria.move | deportation | word | Forcing people to leave home and live somewhere else. Assyrian kings did this to some of the people they conquered. | Forcing people to move away from home | Yes | section.assyria.barley | move / luukko, valk, barley | barley, why |
+| term.assyria.lachish | Lachish | place | A city in Judah. An Assyrian army built a stone ramp to attack it in 701 BCE. | City the Assyrians captured in Judah | Yes | section.assyria.lachish | siege / ramp, museum, valk | lachish |
+| term.assyria.nineveh | Nineveh | place | A city in northern Iraq where an Assyrian king had the capture of Lachish carved on his palace walls. | Home of the palace carving | Yes | section.assyria.lachish | wall / palace, museum | lachish |
+
+## Media decisions
+
+[Section-linked intentions](../../content/prototype-reviews/assyria-empire-and-deportation.ts) are for development review. The text carries the lesson. All final visuals await approval, provenance, rights and accuracy review.
+
+| Intention ID | Section ID | Teaching question | Form | Evidence/claim basis | Depiction label | Accessible equivalent | Stage 14A treatment | Commitment / deferral | Final review |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| assyria.grain | section.assyria.barley | What must someone do after a king gives that order? | Painterly close view of hands measuring barley, background indistinct | order, move / barley | Historical reconstruction | Someone portions grain. No distribution to this group is assured. | Prose and annotation | Recommended hero, use reviewed period references for container and measuring action | Pending |
+| assyria.locator | section.assyria.barley | Which city was captured and which held the carving? | Small factual locator anchored to verified geography | rule, siege, wall / museum, ramp | Modern locator | Northern Iraq with Nineveh, and Lachish far to the west near the Mediterranean. | Named in prose and annotation | Recommended. No exact borders or routes. Use map runbook before production. | Pending |
+| assyria.ramp | section.assyria.lachish | How did the machines get uphill? | Licensed site view | siege / ramp | Surviving remains | A stone slope rises to the edge of the city. | Prose and annotation | Optional if an accurate view can be cleared | Pending |
+| assyria.rows | section.assyria.families | Who moves in each row? | Licensed original detail of panels 8–9 | wall / palace, museum | Surviving palace carving | Soldiers with shields and a throne above families taking goods and animals away. | Prose and annotation | Required. Check original orientation and exact panel bounds. Avoid adjoining graphic punishments. | Pending |
+
+No division graphic implying that the split happened. Keep the oil question in prose. Avoid inventing a family or staging a forced march. No video, reenacted speech or sound is needed. Preserve the lower row at phone size, offer a keyboard-accessible zoom, and keep all descriptions readable without it. Any failure to clear the required relief goes back to editorial review.
+
+## Knowledge Card decision
+
+Decision: card  
+Rationale: The two rows preserve the contrast a learner can carry into a later encounter with another ruler’s victory image.  
+Stable card ID, category, class, and unlock lesson: `card.assyria.lachish-relief`, artifact, Witness, `lesson.assyria.empire-and-deportation` on parent pass.  
+Understanding anchored: A victory portrait at Nineveh also records the cost to families in Lachish.  
+Date and place: Nineveh, c. 700–692 BCE, depicting the 701 BCE conquest.  
+Facts: Assyrian soldiers carried away a throne. Captive families appear below them with their animals. The carving decorated a royal palace far from the city it depicts.  
+Reveal title: The Lachish Relief  
+Reveal body: You followed both rows of a king’s victory scene, all the way down to the families leaving home.  
+Sources and visual brief: palace, museum and ramp. Reuse the reviewed image of the two-row scene as surviving evidence, retaining both rows and the throne at card size. No earned object or unlock in the prototype.
+
+## Prompt rationale
+
+| Prompt ID | Draft question, then link to authored wording | Sentence it checks or big question | What the lesson must show first | Misconception a wrong choice exposes | Kid read |
+| --- | --- | --- | --- | --- | --- |
+| prompt.assyria.towns | [Why force people out after a town fought back?](../../content/lessons/assyria-empire-and-deportation.ts) | A town could lose the strength to fight again. | Supply burden, missing farmers and regional timing | Moving people saves food or helps the old town harvest. | [Independent read](#kid-read-stage-14c) |
+| prompt.assyria.museum | [Which object would you display to show the effect on people?](../../content/lessons/assyria-empire-and-deportation.ts) | The big question admits different judgments. | A governor can bargain. A family must go. | Treating the carving as a portrait of the 6,000 would miss the change of case. | [Independent read](#kid-read-stage-14c) |
+
+| Guess ID | Question | Sentence starter | Payoff module | Kid reader's restatement |
+| --- | --- | --- | --- | --- |
+| guess.assyria.move | What do you think the king hoped to gain by forcing people to leave home? | Maybe the king wanted | module.assyria.resistance, following the farm explanation | [Independent read](#kid-read-stage-14c) |
+
+## Ages 11–15 transformations
+
+- Make the scale of forced movement visible in the request to halve the feeding job. Paraphrase the letter in indirect speech.
+- Keep the change of king and campaign explicit without asking readers to memorize three royal names.
+- Describe captivity and the loss of home plainly. Avoid invented dialogue, injuries as spectacle, and asking a learner to decide whom to deport.
+- Preserve an unanswered question about the split. Give the learner a real judgment about what an exhibit would bring into view.
+- The reading target is roughly 12–13. Actual age fit awaits observation.
+
+## Learner-prototype review
+
+Prototype lesson ID: `lesson.assyria.empire-and-deportation`  
+Research-note identity/version: assyria-empire-and-deportation · direction approved, unpublished prototype · 2026-12-24  
+Preview route: [Lesson source](../../content/lessons/assyria-empire-and-deportation.ts) via `/audit?on&next=%2Flearn%2Flesson.assyria.empire-and-deportation`  
+Prototype commit: the commit introducing this block in [draft PR #126](https://github.com/dev-vibe/chronos-learning/pull/126). The PR links the immutable lesson and preview.  
+Validation tier: high-risk  
+Deterministic prototype gate: pass
+
+### Media intentions
+
+[Section annotations](../../content/prototype-reviews/assyria-empire-and-deportation.ts) · [Authored prompts and feedback](../../content/lessons/assyria-empire-and-deportation.ts)
+
+Governor and grain reconstruction, locator, surviving relief and optional ramp. Lachish relief Witness card. The development view includes section annotations. The hosted audit build shows the story and checks without those development labels. Media and card work awaits approval.
+
+### Targeted passes (Stage 14D)
+
+Independent combined editor, 2026-12-24. The reader saw only the feedback export, section points and intended retelling. Export instructions and separators were checked against the live shell and are not lesson copy.
+
+| Pass | Findings and changes |
+| --- | --- |
+| Names | Put the official with 150 towns first so the proposal has a clear partner. |
+| Points and details | The offer stays in one letter. The governor’s request has no invented resolution. Keep the second letter and the siege separate. |
+| Plain words | Named the hill, removed saving officials and replaced take up arms with fight back together. |
+| Questions | A separate prompt editor confirmed cost could sound exclusively financial. Named officials and families. The guess now asks what the king hoped to gain. A fresh retry reader could locate both passages. Kept the fields cue open so the wrong choice requires a comparison. |
+
+### Kid read (Stage 14C)
+
+Independent editorial reads by fresh agents. No child participated. The first reader saw the story alone, then the question export, then the choices, hints and definitions. No answer key. A separate reader got the feedback export. New readers tested edits.  
+Unaided retelling and first point of confusion: The reader connected farm labor, suppression of resistance and the governor’s provisioning problem. They pictured soldiers building the stone ramp and recalled the official asking about oil. Tracking the officials took a reread.  
+Story points in order: Grain shortage, proposed split, new homes, ramp, families, labor and resistance.  
+Feedback: Both wrong options sent the reader to a named section and detail. The successful choice explains the result.  
+lesson:check-questions: no flags on the final module.
+
+First round’s task restatements, verbatim
+
+- Opening guess — “What could the king gain from making people move when it’s so much work?” (sort of)
+- Selection — “Besides getting farm workers, why move families out of a town that fought back?” (yes)
+- Written — “Which museum item better shows what people lost or had to spend because of the move? Explain using the story.” (sort of)
+
+The first reader knew what the king was being asked about but was unsure how to guess and read “cost” as money or grain. A specialist and a fresh reader checked the revision. New guess — “How might making people leave home help the king?” New selection — “Besides getting farmworkers, what could the king gain by moving families out of a town that fought him?” New written task — “Pick the letter or the carving for a museum. In a sentence or two, explain what it shows about how the move affected officials or families.” All three yes. Both revised retry cues located the relevant details. The fields cue is about destination versus origin, not a city name. C. Fewer neighbors could fight together. Show the carving because families had no choice about leaving.
+
+The second reader recovered both motives and pictured the throne and the displaced families. The official’s proposed bargain now tracks one partner and the wider group separately.
+
+### Author quality check (Stage 14B)
+
+Integration review, 2026-12-24. Tested the real Learn route in Chrome using local Vite bundles. Browser loopback was unavailable, so the test fulfilled same-origin requests from the built files. Development flags exercised annotations. A separate build used the audit redirect without those flags.
+
+| Area | Result | Evidence and disposition |
+| --- | --- | --- |
+| Mental model and section points | pass | The independent retellings and points above recover the main historical link. |
+| Cumulative learning | pass | The earlier idea is restated in the story. Future connections in the blueprint are plans, not extra progress steps. |
+| Momentum, meaning and story | pass | The empire organized a forced journey. A governor could negotiate over grain while families could not choose to stay. The museum choice makes both perspectives count. |
+| Headings and cognitive load | pass | All story headings matched the retold points. Names and wording changes are recorded above. |
+| Prompt fit | pass | Correct choice and a reasoned judgment were both possible from the reading. The hint supplies a starter. |
+| Evidence reasoning, research and proportion | pass | Coercion is explicit. The letters and royal scene concern different people. Their voices are missing and the soldiers’ display belongs to the victor. See the central claim table for locators. |
+| First encounter | pass | The reader pictured the stone ramp and the two rows on the palace wall, including the throne above displaced households. |
+| Visual value, rights and access | pass for prototype | Story remains readable without assets. At 390 and 1366 CSS pixels, both themes fit the viewport with the planned annotations. Final image rights, detail, keyboard inspection and contrast must be checked on the real assets. |
+| Next action and technical integrity | pass | Draft only. Checked drawer, guess save and recall, hint, selection, written save, explicit finish and reopening at the top on a fresh local guest profile. No production submission, card award or change to stored learner data. |
+
+### Product/editorial review
+
+Reviewer: Carlin Aylsworth  
+State: pending  
+Material decisions: story, questions, visual commitments and card. Approval authorizes final media and publication work.  
+Blocking findings: none outstanding for prototype review.  
+Explicit safe deferrals: final media and rights, actual learner observation, implementation and release checks, then the owner’s hosted check.

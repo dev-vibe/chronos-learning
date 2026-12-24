@@ -1,0 +1,58 @@
+import type { LessonPrototypeReview } from '../../src/infrastructure/content/prototypeReview';
+
+export const assyriaReview: LessonPrototypeReview = {
+  lessonId: 'lesson.assyria.empire-and-deportation',
+  researchNotePath: 'docs/research/assyria-empire-and-deportation.md',
+  validationTier: 'high-risk',
+  mediaIntentions: [
+    {
+      sectionId: "section.assyria.barley",
+      kind: "reconstruction",
+      status: "planned",
+      purpose: "A close view of hands measuring out barley from a supply of grain. Reconstruct the job behind the order, leaving the exact amount and the governor’s own stores unknown."
+    },
+    {
+      sectionId: "section.assyria.barley",
+      kind: "map",
+      status: "planned",
+      purpose: "Find Assyria’s homeland in northern Iraq, including Nineveh. Look west for Lachish near the eastern Mediterranean. Keep the groups in the two letters separate from the people of Lachish."
+    },
+    {
+      sectionId: "section.assyria.bargain",
+      kind: "other",
+      status: "not-needed",
+      purpose: "The governor’s two groups of 3,000 were a proposal. Keep the bargaining in the text."
+    },
+    {
+      sectionId: "section.assyria.bread",
+      kind: "other",
+      status: "not-needed",
+      purpose: "Read the order about bread and the question about oil together in the prose."
+    },
+    {
+      sectionId: "section.assyria.lachish",
+      kind: "evidence",
+      status: "planned",
+      purpose: "A view of the surviving stone ramp below the city shows the slope the attackers faced. Mark the surviving portion separately from any reconstruction."
+    },
+    {
+      sectionId: "section.assyria.families",
+      kind: "evidence",
+      status: "planned",
+      purpose: "Inspect two rows of the palace carving in their original positions. Above, soldiers carry shields and a throne. Below, captive families leave with belongings and animals."
+    },
+    {
+      sectionId: "section.assyria.why",
+      kind: "other",
+      status: "not-needed",
+      purpose: "Return to the two rows in words, without implying that anyone in the carving belonged to either letter."
+    },
+    {
+      sectionId: "section.assyria.check",
+      kind: "other",
+      status: "not-needed",
+      purpose: "Both questions work from the written story."
+    }
+  ],
+  productReview: { state: 'pending' }
+};
