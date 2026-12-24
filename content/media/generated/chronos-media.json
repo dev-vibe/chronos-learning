@@ -504,6 +504,77 @@
       }
     },
     {
+      "id": "media.assyria.siege-and-exile",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/assyria/siege-and-exile.optimized.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        "variants": [
+          {
+            "objectKey": "assyria/media.assyria.siege-and-exile/2030d8f63ab92beb/optimized/ql-v1/480w-webp-lossless-58b9cbb0e4f60c78.webp",
+            "mimeType": "image/webp",
+            "bytes": 220266,
+            "sha256": "58b9cbb0e4f60c7893e07c74e5aad4fadb7e4a18f98b2862b124bb34b45c5a6e",
+            "width": 480,
+            "height": 270,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "assyria/media.assyria.siege-and-exile/2030d8f63ab92beb/optimized/ql-v1/800w-webp-lossless-68faaae9f69a2167.webp",
+            "mimeType": "image/webp",
+            "bytes": 628438,
+            "sha256": "68faaae9f69a21675ed4b188d74cf134e1c99bed0ba930cc775db1a644ac94a0",
+            "width": 800,
+            "height": 450,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "assyria/media.assyria.siege-and-exile/2030d8f63ab92beb/optimized/ql-v1/1600w-source-jpeg-2030d8f63ab92beb.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 741969,
+            "sha256": "2030d8f63ab92beb235b54c6a88b4207265596f7b405741f88d550660d81e6b4",
+            "width": 1600,
+            "height": 900,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "media.caral.excavated-shicra",
       "locator": {
         "provider": "object-storage",

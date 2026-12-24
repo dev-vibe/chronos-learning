@@ -553,4 +553,14 @@ const lesson: Lesson = {
   mediaIds: media.map(asset => asset.id), promptIds: prompts.map(prompt => prompt.id),
 };
 
-export const assyriaContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media, cards: [card] };
+export const assyriaContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media: [...media, {
+    id: 'media.assyria.siege-and-exile',
+    locator: mediaLocator('media.assyria.siege-and-exile'),
+    alt: 'A woman carrying a bundle looks back at a city under attack. Archers cover a siege engine as soldiers lead families away.',
+    depictionMode: 'evidence-based-reconstruction',
+    depictionLabel: 'Forced from home',
+    rightsLabel: 'Chronos · Adapted from Zunkir, CC BY-SA 4.0',
+    sourceIds: ['source.assyria.ramp', 'source.assyria.museum', 'source.assyria.photograph'],
+    reviewStatus: 'approved',
+    visualBriefRef: 'docs/research/assyria-empire-and-deportation.md#image-lifecycle'
+  }], cards: [card] };

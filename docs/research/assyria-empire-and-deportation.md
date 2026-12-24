@@ -409,7 +409,45 @@ Reviewer/date/status: Chronos production agent, 2026-12-24, accepted. Fidelity v
 
 The new supporting object record is source.assyria.photograph. Its linked Commons page supplies creator, license, date and subject.
 
-### media.assyria.hero — Opening painting
+### media.assyria.siege-and-exile — Forced from home
+
+#### 1. Reasoning and source basis
+
+Follow the gaze of someone losing her home from the forced march to the assault behind her.
+
+The attack draws on evidence from Lachish in 701 BCE. [Garfinkel et al., PDF pp. 6–9, Table 1 and “Protecting the work” through “Smoothing the top of the ramp”](https://huji.org.ar/wp-content/uploads/2021/11/Garfinkel-et-al.-2021-Constructing-the-Assyrian-Siege-Ramp-at-Lachish.pdf#page=6) connect a stone ramp with the uphill advance of heavy battering rams and describe archers covering the attack against defenders above (`source.assyria.ramp`, `claim.assyria.siege`).
+
+The [British Museum’s “Stone relief of the siege of Lachish,” description of the departing residents](https://www.britishmuseum.org/sites/default/files/2019-09/Arab_World_Resource_Web.pdf#page=27) and [palace panels 8–9](https://commons.wikimedia.org/wiki/File:Capture_of_Lachish_-_booty_and_exiles.jpg) show the human cost through families carrying what they could save (`source.assyria.museum`, `source.assyria.photograph`, `claim.assyria.wall`). The painting brings the attack and forced departure into one imagined view. The city layout and timing are conjectural. The governor’s letter about feeding 6,000 prisoners concerns an earlier event.
+
+#### 2. Reference image or reviewed data actually used
+
+![Source for the adaptation](assyria-visuals/rows.jpg)
+
+Adapted from [Zunkir, Capture of Lachish, booty and exiles](https://commons.wikimedia.org/wiki/File:Capture_of_Lachish_-_booty_and_exiles.jpg), 2020. Reference and adapted painting under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The relief informs the column, bundles and clothing. Full color, expressions, setting, siege action and viewpoint are imagined. The original remains available for inspection in the lesson.
+
+Input SHA-256 `99ce06c07f1a9314287dc2a4d09307c138deca055856c6b7a4c337130bce4a33`. Accessed 2026-12-24.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-24. Adapted composition from the credited reference above. Carlin rejected the previous opening and approved this change in subject in the six-lesson review. This replaces `media.assyria.hero` in the opening. The first new composition was selected after comparison at both aspect ratios. The earlier proposal and decision record below are retained for context.
+
+```text
+Paint a single breathtaking panoramic historical adventure painting for the opening of Chronos. WIDE LANDSCAPE 16:9, full bleed. The middle 60 percent vertically must read as a complete 2.85:1 book-cover panorama when top and bottom are cropped: keep the essential action, heads and expressions in that middle band. A museum-scale painter's oil on rough linen, vigorous broad bristle marks, dragged dry paint, bright impasto flecks where the light cuts through. Sophisticated, natural, region-specific features and believable anatomy, atmospheric distance, a distinctive silhouette, a decisive instant caught in motion. Let some edges dissolve into shadow. No lettering, symbols, watermark, decorative borders or collage. No plastic digital rendering, no photography, no animation aesthetic, no children's-book sweetness, no brown wash. Never a close-up of an object or a hand. An epic, deeply human scene from the Neo-Assyrian campaigns in the hill country of Judah in the late eighth century BCE. Use the supplied ancient palace relief ONLY for the dress, bundles and walking poses of the departing families in the foreground. Adapt these motifs freely into an immersive full-color painting from eye height with real human faces, no stone texture or horizontal registers. A striking diagonal composition. On the RIGHT foreground an exhausted brown-skinned Judean woman with a woven shawl over her dark hair carries a tied bundle and turns to look back over her shoulder at the place she is forced to leave. Beside her, a bearded man in a striped knee-length tunic leads a loaded donkey. The column of uprooted families in simple earth-toned wraps recedes across the dusty road, under guard by Assyrian soldiers with pointed bronze helmets. The woman's gaze directs us LEFT to a vast siege unfolding up the steep opposite hillside. Small ranks of Assyrian archers shoot uphill, a low roofed wooden battering engine on wheels climbs a rubble ramp against a high sunbaked mudbrick city wall. Small defenders along squared battlements, dust and smoke rising into a blood-orange sky. Olive trees and broken vineyard terraces on the limestone hillside. Copper evening and indigo smoke, angled shafts of dusty light, families individually lit. The foreground faces and the besieged wall must both be in the middle horizontal band of the painting. No gore, no fantasy, no medieval European castles, no cannon, crossbows, modern flags, obelisks, monumental carved gateways, illustration of a relief or surface pattern. This is an imagined compression of attack and aftermath, no exact site layout.
+```
+
+#### 4. Accepted final image
+
+| Wide lesson crop | Full painting |
+| --- | --- |
+| ![Wide preview](assets/assyria/siege-and-exile-wide.jpg) | ![A woman carrying a bundle looks back at a city under attack. Archers cover a siege engine as soldiers lead families away.](assets/assyria/siege-and-exile.png) |
+
+- Master `docs/research/assets/assyria/siege-and-exile.png`, 1672 × 941. SHA-256 `b6f2dd1d4fc2e76930b1b0e5860fe8534f75e678f1f3afe8a6ffa3c5af371af1`.
+- Runtime `public/images/lessons/assyria/siege-and-exile.jpg`, 1600 × 900, JPEG quality 90, 4:4:4. SHA-256 `2030d8f63ab92beb235b54c6a88b4207265596f7b405741f88d550660d81e6b4`.
+- Fallback `public/images/optimized/assyria/siege-and-exile.optimized.jpg`, SHA-256 `2030d8f63ab92beb235b54c6a88b4207265596f7b405741f88d550660d81e6b4`.
+- Fidelity verdict: A woman carrying a bundle looks back at a city under attack. Archers cover a siege engine as soldiers lead families away. The artist imagined the siege of Lachish and the forced march together. The letter about 6,000 prisoners came decades earlier. Wide crop anchored at 15% vertically. The phone view keeps the whole painting.
+- Reviewer/date/status: Chronos editorial pass, 2026-12-24. Ready for the owner's hosted review.
+
+### media.assyria.hero — Superseded opening, archived
 
 #### 1. Reasoning and source basis
 
@@ -451,7 +489,7 @@ Implementation and release gates: passed 2026-12-24. Publication preparation rec
 Publication: [PR #126](https://github.com/dev-vibe/chronos-learning/pull/126), awaiting hosted check and merge  
 Owner hosted check (owner touchpoint 3): pending
 
-### Delivery and ordinary access
+### Delivery and ordinary access before the painting revision
 
 Vercel Blob, release from [reviewed files](https://github.com/dev-vibe/chronos-learning/commit/f4f6b0dde2c394eba336e50ef023c5d45f694fb1) on 2026-12-24. Scoped to `media.assyria.hero`, `media.assyria.locator`, `media.assyria.rows`. Verified private checksums and anonymous denial for 3 inputs, public MIME and SHA-256 for 7 variants, and 10 backup checksums. The generated receipt matched `f44e1eddbb95a5115a76c7c0ede0b38e3158d3f45b8de2ebd863036adf0eb567` and the offline delivery check passed.
 

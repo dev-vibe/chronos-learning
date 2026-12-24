@@ -108,6 +108,18 @@
       ]
     },
     {
+      "id": "media.assyria.siege-and-exile",
+      "collection": "assyria",
+      "sourcePath": "public/images/lessons/assyria/siege-and-exile.jpg",
+      "fallbackPath": "/images/optimized/assyria/siege-and-exile.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        800,
+        1600
+      ]
+    },
+    {
       "id": "media.caral.excavated-shicra",
       "collection": "caral",
       "sourcePath": "public/images/evidence/caral-excavated-shicra.jpg",
