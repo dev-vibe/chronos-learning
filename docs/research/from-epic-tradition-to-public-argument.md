@@ -25,7 +25,7 @@ Greek communities were finding ways to limit who could make a decision and to qu
 **Decision-changing caveat**  
 The poems never record a face-to-face debate. The cloud idea challenges an old way of reading the sky. Xenophanes also urged people to honor the gods. That combination is the heart of the story.
 
-[Research packet](#recent-challenge-audit-stages-3a3b) · **Decision status** — Direction approved. Prototype review pending.
+[Research packet](#recent-challenge-audit-stages-3a3b) · **Decision status** — Direction, prototype and hosted release approved on 2026-12-24.
 
 ## Work boundary
 
@@ -488,15 +488,16 @@ One original wide landscape 16:9 historical oil painting for the Chronos collect
 Research checkpoint response (owner touchpoint 1): approved 2026-12-24.  
 Prototype approval (owner touchpoint 2): approved 2026-12-24 at [this revision](https://github.com/dev-vibe/chronos-learning/commit/771b8b7e93621b295c7b3fb236c2ada96ec6bde3).  
 Implementation and release gates: passed 2026-12-24. Publication preparation recorded prompt fingerprints and removed the draft review from the registry. Content validation and TypeScript passed.  
-Publication: [PR #128](https://github.com/dev-vibe/chronos-learning/pull/128), awaiting hosted check and merge  
-Owner hosted check (owner touchpoint 3): pending
+Publication: [PR #128](https://github.com/dev-vibe/chronos-learning/pull/128), approved for publication on 2026-12-24  
+Media verification passed for the revised painting and lesson images. See the delivery records below.  
+Owner hosted check (owner touchpoint 3): Carlin approved the [revised candidate](https://github.com/dev-vibe/chronos-learning/commit/b5067f798a70842d32a3162e9ea12e950f1c1a7b) on 2026-12-24 with “ok approved” in the six-lesson Chronos thread.
 
 ### Delivery and ordinary access before the painting revision
 
 Vercel Blob, release from [reviewed files](https://github.com/dev-vibe/chronos-learning/commit/860f716792c81b4ca9149c8ea5848d36cd4573bb) on 2026-12-24. Scoped to `media.greek.hero`, `media.greek.locator`, `media.greek.law`. Verified private checksums and anonymous denial for 3 inputs, public MIME and SHA-256 for 8 variants, and 11 backup checksums. The generated receipt matched `4e999c4d6d1a27f96b226131a2b565e7086a39afc2b888988ab9b75c3585e6ca` and the offline delivery check passed.
 
-Fresh isolated browser, audit off, local production build. The title surfaced in Search and the direct route opened a preview without changing browser storage. No prototype annotations appeared. A separate fixture with preceding roadmap steps complete could enter and reached the end of available lessons on this branch. One card resolves on a pass. No live account activity. The hosted owner check remains pending.
+Fresh isolated browser, audit off, local production build. The title surfaced in Search and the direct route opened a preview without changing browser storage. No prototype annotations appeared. A separate fixture with preceding roadmap steps complete could enter and reached the end of available lessons on this branch. One card resolves on a pass. No live account activity.
 
 ### Revised opening delivery
 
-2026-12-24. The new hero `media.greek.athena` replaces the previous opening for review. [Scoped Vercel Blob release](https://github.com/dev-vibe/chronos-learning/commit/41f585223c608d857eef1b4e896904d0fd9942cc) verified the private input, anonymous denial, public MIME and SHA-256 for 2 variants and all 3 backup checksums. Independent verification passed. The recorded receipt matched `b91d89101d33b441f0a6c5f16b30e4880b3123469bbb24ac7f6247ecb74db321` and the offline delivery check passed. The owner’s hosted check remains pending.
+2026-12-24. The new hero `media.greek.athena` replaces the previous opening for review. [Scoped Vercel Blob release](https://github.com/dev-vibe/chronos-learning/commit/41f585223c608d857eef1b4e896904d0fd9942cc) verified the private input, anonymous denial, public MIME and SHA-256 for 2 variants and all 3 backup checksums. Independent verification passed. The recorded receipt matched `b91d89101d33b441f0a6c5f16b30e4880b3123469bbb24ac7f6247ecb74db321` and the offline delivery check passed.
