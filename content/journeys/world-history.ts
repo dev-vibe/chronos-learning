@@ -53,5 +53,13 @@ export const worldHistoryJourney: Journey = {
         { id: 'entry.world-history.diplomacy', lessonId: 'lesson.bronze-age.diplomacy-and-rivalry', position: 13, required: true, framing: 'Read a murder complaint and a treaty to find out what an enemy could ask of a king he called his brother.' },
       ],
     },
+    {
+      id: 'chapter.world-history.iron-age-and-classical-foundations',
+      title: 'Iron Age Societies and Classical Foundations',
+      position: 2,
+      entries: [
+        { id: 'entry.world-history.olmec-world', lessonId: 'lesson.mesoamerica.olmec-world', position: 0, required: true, framing: "Follow a trail of jade to a gathering of stone people hidden under a floor in southern Mexico." },
+      ],
+    },
   ],
 };
