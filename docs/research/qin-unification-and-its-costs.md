@@ -1,5 +1,7 @@
 # Qin Unification and Its Costs research and editorial note
 
+> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+
 ## Owner decision card (Stage 3B)
 
 **Thousands of clay soldiers guard the First Emperor’s tomb. What did it take to keep a real Qin soldier in the field?** During the wars that made Qin an empire, Heifu asked his mother to check the price of cloth back home. If it cost too much, she could send money and he’d make his own clothes.
@@ -88,3 +90,152 @@ Baseline account that would otherwise be inherited: one decree made China unifor
 **Source brief and provisional synthesis.** Follow the family, bronze measure and tomb in the [ledger](#source-ledger). Grain collected from households fed workers the state could compel to leave home. The emperor’s burial project began before unification and shows the scale of that power. As his successor purged officials and renewed palace demands, regional opponents recruited and fought. Liu Bang received the last ruler’s surrender. Later dynasties inherited Qin’s way of governing across former kingdoms through local offices.
 
 Keep the [audit](#recent-challenge-audit-stages-3a-3b) limits. Reserve the disputed succession and workshop organization for an Investigation. No additional production condition. Owner touchpoint 1 pending on [PR #139](https://github.com/dev-vibe/chronos-learning/pull/139). Direction only. No response or follow-up recorded. Stop before Stage 4.
+
+## Direction approval
+
+Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+
+[Approved packet](https://github.com/dev-vibe/chronos-learning/blob/a698b10e11e670a7f07c5b911ea2e8523e0dcdf9/docs/research/qin-unification-and-its-costs.md)
+
+## Claim ledger
+
+| Claim | Reading | Support |
+| --- | --- | --- |
+| claim.wh44.story1 | Around 223 BCE, the Qin soldier Heifu asked his family for help getting summer clothes during the wars that made the First Emperor’s rule possible. | source.wh44.qin-letter, source.wh44.qin-m4, source.wh44.qin-chu, source.wh44.qin-clay, source.wh44.qin-met |
+| claim.wh44.story2 | After conquering six rivals, the First Emperor ordered common measures that could help officials compare grain tax payments. | source.wh44.qin-chu, source.wh44.qin-sanft, source.wh44.qin-met, source.wh44.qin-lander, source.wh44.qin-bronze, source.wh44.qin-edict |
+| claim.wh44.story3 | County records at Liye tracked households, grain and labor, and Qin used grain taxes to feed workers it could compel to serve. | source.wh44.qin-lander, source.wh44.qin-sanft |
+| claim.wh44.story4 | Thousands of terracotta figures guarded the burial complex, where cemetery tiles record distant home places without settling the terms of service of individual craftspeople. | source.wh44.qin-sanft, source.wh44.qin-met, source.wh44.qin-clay, source.wh44.qin-tiles, source.wh44.qin-lander |
+| claim.wh44.story5 | Demands for grain and labor, conflict at court and rival armies contributed to Qin’s fall by 206 BCE, while later rulers retained county government. | source.wh44.qin-sanft, source.wh44.qin-heir, source.wh44.qin-lander, source.wh44.qin-south, source.wh44.qin-chu |
+
+## Central claim support
+
+| Claim | Source | Locator | Review |
+| --- | --- | --- | --- |
+| claim.wh44.story1 | source.wh44.qin-letter | Passage — Selection 4.1, pp. 33–34, opening through Huaiyang. Price, cash, sewing, c. 223 BCE | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh44.story1 | source.wh44.qin-m4 | Passage — Shuihudi M4 tablet 11, 22 × 4 cm, Yunmeng, 1975. Brothers on campaign | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh44.story1 | source.wh44.qin-chu | Passage — Board 6 and context, nn. 33–34. Huaiyang campaign 224–223 BCE, Anlu home | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh44.story1 | source.wh44.qin-clay | Passage — Introduction, figs. 1a, 2a, table 1, Production location. Three pits, estimated 7,000 figures including horses, likely nearby manufacture | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh44.story1 | source.wh44.qin-met | Passage — ¶¶1–3, 5. Ying Zheng, six rivals, expansion, figures | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh44.story2 | source.wh44.qin-chu | Passage — Board 6 and context, nn. 33–34. Huaiyang campaign 224–223 BCE, Anlu home | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh44.story2 | source.wh44.qin-sanft | Passage — pp. 12, 15–17, 22–24, chronology 209. Conquest, title, grain, county hierarchy, Huhai, Chen Sheng, surrender, legacy | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh44.story2 | source.wh44.qin-met | Passage — ¶¶1–3, 5. Ying Zheng, six rivals, expansion, figures | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh44.story2 | source.wh44.qin-lander | Passage — Map 1, nn. 20–25, 31–41, 55–58. Millions, uneven reach, Liye registers, tax grain feeding workers, compelled labor | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh44.story2 | source.wh44.qin-bronze | Passage — Two bronze measures, exterior year 26 edict, grain calculation | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh44.story2 | source.wh44.qin-edict | Passage — pp. 186–88, 194. Edict text and letterform variation | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh44.story3 | source.wh44.qin-lander | Passage — Map 1, nn. 20–25, 31–41, 55–58. Millions, uneven reach, Liye registers, tax grain feeding workers, compelled labor | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh44.story3 | source.wh44.qin-sanft | Passage — pp. 12, 15–17, 22–24, chronology 209. Conquest, title, grain, county hierarchy, Huhai, Chen Sheng, surrender, legacy | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh44.story4 | source.wh44.qin-sanft | Passage — pp. 12, 15–17, 22–24, chronology 209. Conquest, title, grain, county hierarchy, Huhai, Chen Sheng, surrender, legacy | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh44.story4 | source.wh44.qin-met | Passage — ¶¶1–3, 5. Ying Zheng, six rivals, expansion, figures | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh44.story4 | source.wh44.qin-clay | Passage — Introduction, figs. 1a, 2a, table 1, Production location. Three pits, estimated 7,000 figures including horses, likely nearby manufacture | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh44.story4 | source.wh44.qin-tiles | Passage — nn. 51–54. Zhaobeihu cemetery tiles preserve names, rank and distant home places | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh44.story4 | source.wh44.qin-lander | Passage — Map 1, nn. 20–25, 31–41, 55–58. Millions, uneven reach, Liye registers, tax grain feeding workers, compelled labor | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh44.story5 | source.wh44.qin-sanft | Passage — pp. 12, 15–17, 22–24, chronology 209. Conquest, title, grain, county hierarchy, Huhai, Chen Sheng, surrender, legacy | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh44.story5 | source.wh44.qin-heir | Passage — nn. 8–10, Zhao Zheng manuscript and Tuzishan well 9 edict | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh44.story5 | source.wh44.qin-lander | Passage — Map 1, nn. 20–25, 31–41, 55–58. Millions, uneven reach, Liye registers, tax grain feeding workers, compelled labor | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh44.story5 | source.wh44.qin-south | Passage — Qin expansion immediately before fig. 9. Officials and displaced aristocracies in rebellion | Codex research pass close-reviewed 2026-12-24 |
+| claim.wh44.story5 | source.wh44.qin-chu | Passage — Board 6 and context, nn. 33–34. Huaiyang campaign 224–223 BCE, Anlu home | Codex research pass close-reviewed 2026-12-24 |
+
+## Content triage
+
+How did one ruler get people in six conquered kingdoms to work for him?
+
+Kid’s answer — The First Emperor relied on local officials to collect grain and call up workers, and those demands helped fuel rebellions against Qin.
+
+Keep the five turns below. Reserve the wider scholarship and challenges above for author reference.
+
+## Learning blueprint
+
+Retrieve: lesson.china.zhou-mandate-and-order — What warning from a Zhou king did Yu have cast inside his bronze pot?
+Extend: Look for the county offices when the Han take over. Which jobs would a new ruler still need someone to do?
+Revisit: Qin officials could order people to work far from home. How could officials feed the workers?
+Reasoning progression: Explain how the same order could help a ruler finish a project and make life harder for a family.
+Transfer plan: You collect taxes for Qin. Why might you ask the emperor to wait until after harvest to call farmers away? Use a detail from the story in one or two sentences.
+Completion versus mastery: Both attempts count. Look for the reasoning in this example, allowing other defensible readings. A strong answer links the timing of the work to the grain tax. Leaving farmers home to gather the crop could help families pay what they owed and give officials more grain to feed workers.
+
+## Section/component storyboard
+
+| Section | Heading | Form | Teaching point |
+| --- | --- | --- | --- |
+| section.wh44.story1 | Summer clothes for Heifu | prose | Around 223 BCE, the Qin soldier Heifu asked his family for help getting summer clothes during the wars that made the First Emperor’s rule possible. |
+| section.wh44.story2 | An order on a pot | prose | After conquering six rivals, the First Emperor ordered common measures that could help officials compare grain tax payments. |
+| section.wh44.story3 | County records in a well | prose | County records at Liye tracked households, grain and labor, and Qin used grain taxes to feed workers it could compel to serve. |
+| section.wh44.story4 | The army underground | prose | Thousands of terracotta figures guarded the burial complex, where cemetery tiles record distant home places without settling the terms of service of individual craftspeople. |
+| section.wh44.story5 | Rebellion in Chu | prose | Demands for grain and labor, conflict at court and rival armies contributed to Qin’s fall by 206 BCE, while later rulers retained county government. |
+| section.wh44.think | Your turn | prompt | Explain how the same order could help a ruler finish a project and make life harder for a family. |
+
+## Prototype review
+
+Owner decision pending. Media intentions only.
+
+Opening painting — Reconstruct the burial pit near Xi’an while the terracotta army is taking shape. Look past a worker’s shoulder along a line of life-size clay soldiers. The nearest warrior’s folded collar catches the light. Farther down the aisle, workers position another figure among ranks of horses and infantry. Base the rows on Pit 1.
+
+Locator — Locate Qin in East Asia. Mark the brothers’ campaign at Huaiyang and their home at Anlu to the southwest, then the capital Xianyang and the tomb near modern Xi’an farther west. Pin Liye in the south.
+
+Evidence — In section 2, show a bronze grain measure from the National Museum of China with a close view of the emperor’s order on its outer wall.
+
+Possible card — Heifu’s wooden letter, just four centimeters wide, beside the folded clay collar of a terracotta soldier.
+
+## Learner-prototype review
+
+Prototype lesson ID: lesson.china.qin-unification
+
+Integrated preview commit: ef7b267eff794ec199082e8057f798b98afdcf2a
+
+Preview route: https://chronos-learning-1nb03tihu-dev-vibes-projects.vercel.app/learn/lesson.china.qin-unification
+
+Validation tier: ordinary
+
+Deterministic prototype gate: pass
+
+### Targeted passes (Stage 14D)
+
+Independent editorial reader with learner export, feedback, intended section points and takeaway. First pass before revisions.
+
+| Area | Finding |
+| --- | --- |
+| names | “Jing” and “Chen Sheng” add little to the explanation of labor and grain. Retain Heifu and Chu so the return to the former battlefield makes sense. |
+| points | “Even the king … depended on help from families” jumps from one request to an empire-wide claim. “Those demands helped fuel a rebellion” needs a clearer distinction between farmers losing labor and powerful families raising armies. |
+| words | “Lists of their lists” is memorable but says little about finding workers. “Families who had lost power” could sound like the farm families just mentioned. Identify former ruling families if supported. |
+| questions | Q1 “How did those workers get their food?” turns “could feed” into certainty. Ask how the county could feed a new group of workers. Retry A asks what Heifu requested, though he offered alternatives. Q2 should connect the harvest to the tax supply. Drop “I’d ask him to wait because.” |
+
+Kept the contrast with Heifu’s letter personal and made the use of grain conditional. The succession fight and the competing armies remain distinct from the labor demands.
+
+### Kid read (Stage 14C)
+
+Independent editorial read. The cold reader had the story only before retelling, followed by the questions and then the options. These are proxy readers. No child participated.
+
+Unaided retelling and first reaction — China’s first emperor took over six kingdoms and had officials keep lists of who owed grain and who could be sent away to work. They even made lists of their lists! I lost track of who was fighting who at the end, but families still had to pay with fewer people left to farm, and people rebelled.
+
+First restatements in the reader’s words — 1. Where did food for the workers come from? Yes. 2. If I collected taxes, why would I want farmers to finish harvesting before they left? Yes.
+
+Answers — 1. B. Officials collected taxes in grain and could feed workers with it. 2. I’d want everyone there to harvest the grain. With fewer people to bring it in, the family might not have enough to pay me.
+
+Section points and picture — Clothes — Heifu needed help from home while fighting for Qin. Words — kingdom, emperor and hard clay. Pot — equal measures made grain taxes comparable. Well — lists showed who owed work and food. Army — distant workers helped build the tomb. Rebellion — demanding work and grain helped start a revolt and Qin fell.
+
+Reader notes — I picture the brothers writing to Mom on a skinny piece of wood. I’d tap Qin Shi Huang to check whether it’s a name. I lost track of the different groups fighting in Chu.
+
+Independent feedback read — A asks me to check Heifu’s request to his mother in “Summer clothes for Heifu”. C sends me to “County records in a well” to identify who ran the conquered counties. Neither gives the food source.
+
+Question lint — no outstanding wording flags.
+
+### Author quality check (Stage 14B)
+
+Codex • 2026-12-24. Checked in the combined Learn preview. Final media and child feedback are still outstanding.
+
+| Area | Result | Evidence |
+| --- | --- | --- |
+| Mental model and meaning | pass | The First Emperor relied on local officials to collect grain and call up workers, and those demands helped fuel rebellions against Qin. |
+| Section points and headings | pass | Summer clothes for Heifu → An order on a pot → County records in a well → The army underground → Rebellion in Chu |
+| Cumulative learning | pass | What warning from a Zhou king did Yu have cast inside his bronze pot? Explain how the same order could help a ruler finish a project and make life harder for a family. |
+| Momentum and story | pass | How did one ruler get people in six conquered kingdoms to work for him? Demands for grain and labor, conflict at court and rival armies contributed to Qin’s fall by 206 BCE, while later rulers retained county government. |
+| Cognitive load | pass | Qin, Qin Shi Huang, terracotta have word help. The reading uses five short sections. |
+| Prompt fit | pass | 1. B. Officials collected taxes in grain and could feed workers with it. 2. I’d want everyone there to harvest the grain. With fewer people to bring it in, the family might not have enough to pay me. |
+| Evidence reasoning and proportionality | pass | County records at Liye tracked households, grain and labor, and Qin used grain taxes to feed workers it could compel to serve. See the ledger and challenge audit for the limits. |
+| First encounter | pass | Clothes — Heifu needed help from home while fighting for Qin. Words — kingdom, emperor and hard clay. Pot — equal measures made grain taxes comparable. Well — lists showed who owed work and food. Army — distant workers helped build the tomb. Rebellion — demanding work and grain helped start a revolt and Qin fell. |
+| Visual value | pass | In section 2, show a bronze grain measure from the National Museum of China with a close view of the emperor’s order on its outer wall. |
+| Next action | pass | Opened via the dropdown. Both attempts unlock Finish. The saved result survives reload. |
+| Research integrity | pass | Explicit source links and locators above. Retain the scope and exceptions in the research ledger. |
+| Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
+| Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
+
+Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.

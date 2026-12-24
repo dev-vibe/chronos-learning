@@ -147,4 +147,12 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'At Dreros, people put a limit on a judge’s power in writing. Would you keep their rule?',
     reasoningSkill: 'Compare a story, a public rule and an argument that anyone could check against the sky.',
   },
+  'lesson.china.qin-unification': {
+    "retrieve": {
+      "lessonId": "lesson.china.zhou-mandate-and-order",
+      "prompt": "What warning from a Zhou king did Yu have cast inside his bronze pot?"
+    },
+    "extend": "Look for the county offices when the Han take over. Which jobs would a new ruler still need someone to do?",
+    "reasoningSkill": "Explain how the same order could help a ruler finish a project and make life harder for a family."
+  },
 };

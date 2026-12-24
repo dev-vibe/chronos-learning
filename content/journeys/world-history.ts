@@ -66,5 +66,13 @@ export const worldHistoryJourney: Journey = {
         { id: 'entry.world-history.epic-law-and-public-argument', lessonId: 'lesson.greece.epic-law-and-public-argument', position: 4, required: true, framing: "Follow a rainbow from Homer’s battle scene to a traveling poet who challenged his stories about the gods." },
       ],
     },
+    {
+      id: 'chapter.world-history.continental-empires-and-belief-networks',
+      title: 'Continental Empires and Belief Networks',
+      position: 3,
+      entries: [
+        { id: 'entry.world-history.qin-unification', lessonId: 'lesson.china.qin-unification', position: 0, required: true, framing: "Step between the ranks of clay soldiers, then read what a real soldier asked his mother to send him." },
+      ],
+    },
   ],
 };
