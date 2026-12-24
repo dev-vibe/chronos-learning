@@ -147,4 +147,68 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'At Dreros, people put a limit on a judge’s power in writing. Would you keep their rule?',
     reasoningSkill: 'Compare a story, a public rule and an argument that anyone could check against the sky.',
   },
+  'lesson.humans.peopling-americas': {
+    "retrieve": {
+      "lessonId": "lesson.humans.sahul-crossing",
+      "prompt": "When the sea was lower, what still stood between the island travellers and Sahul?"
+    },
+    "extend": "Draw the shore in winter and summer. Mark one place where freezing water could help people travel and one where open water could help them eat.",
+    "reasoningSkill": "Compare the age of a footprint with the date a path opened to see whether people could have used it in time."
+  },
+  'lesson.india.vedic-upanishadic-inquiry': {
+    "retrieve": {
+      "lessonId": "lesson.animals.domestication-and-pastoralism",
+      "prompt": "Why did the herders at Ganj Dareh keep so many female goats alive?"
+    },
+    "extend": "Tell the cattle story from the pupil’s point of view. Where would you have to stop because the pupil was away with the herd?",
+    "reasoningSkill": "Trace a decision back to the desire that set it in motion."
+  },
+  'lesson.greece.polis-citizenship-exclusion': {
+    "retrieve": {
+      "lessonId": "lesson.greece.epic-law-and-public-argument",
+      "prompt": "In the town on Achilles' shield, people shouted for both sides. Who got to judge the case?"
+    },
+    "extend": "Compare the crowd on Achilles' shield with the men shouting in Sparta. Whose shouts counted as votes?",
+    "reasoningSkill": "Tell the difference between helping to change a decision and having the right to vote on it."
+  },
+  'lesson.india.buddhist-jain-challenges': {
+    "retrieve": {
+      "lessonId": "lesson.greece.epic-law-and-public-argument",
+      "prompt": "What bothered the Greek poet Xenophanes about the way Homer’s gods behaved?"
+    },
+    "extend": "Try looking at the path through a Jain monk’s eyes. What could he do before the accident the Buddha asks Upali to imagine?",
+    "reasoningSkill": "Use a Jain walking rule to explain how a monk could prevent the accident in a Buddhist story."
+  },
+  'lesson.china.confucian-daoist-legalist-debates': {
+    "retrieve": {
+      "lessonId": "lesson.china.zhou-mandate-and-order",
+      "prompt": "Why did the Zhou think Heaven might take away their right to rule?"
+    },
+    "extend": "Put yourself in the place of an official who must recommend an honest person. How would you decide whose name to send to Emperor Wu?",
+    "reasoningSkill": "Use competing ideas about governing to advise a king faced with dishonest officials."
+  },
+  'lesson.persia.achaemenid-empire': {
+    "retrieve": {
+      "lessonId": "lesson.assyria.empire-and-deportation",
+      "prompt": "Why did an Assyrian governor ask for help when 6,000 prisoners arrived?"
+    },
+    "extend": "Put the governor’s letter beside Karma’s clay records. Which would you use to check that someone actually handed out flour?",
+    "reasoningSkill": "Turn an order into a record of what happened and a decision for tomorrow."
+  },
+  'lesson.rome.republic-and-expansion': {
+    "retrieve": {
+      "lessonId": "lesson.mesopotamia.law-and-kingship",
+      "prompt": "What did Hammurabi order his official to do about the shepherd’s field?"
+    },
+    "extend": "Compare Hammurabi’s letter with the vote on the Roman land law. Who had the power to give someone a field in each story?",
+    "reasoningSkill": "Use the order of the two votes to explain how one elected official got past another."
+  },
+  'lesson.greece.socrates-plato-and-good-life': {
+    "retrieve": {
+      "lessonId": "lesson.greece.epic-law-and-public-argument",
+      "prompt": "In the Greek town of Dreros, what happened to a judge’s decisions if he took the job again too soon?"
+    },
+    "extend": "Socrates would keep asking questions even if a court told him to stop. How could he say that and still refuse to escape?",
+    "reasoningSkill": "Weigh Crito’s worry as a father’s friend against the answer Socrates imagines the Laws giving him."
+  },
 };

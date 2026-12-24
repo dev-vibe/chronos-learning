@@ -25,11 +25,19 @@ import { alphaContent } from './lessons/alphabets-across-the-mediterranean';
 import { zhouContent } from './lessons/zhou-rule-and-the-mandate-of-heaven';
 import { assyriaContent } from './lessons/assyria-empire-and-deportation';
 import { greekContent } from './lessons/from-epic-tradition-to-public-argument';
+import { wh5Content } from './lessons/peopling-the-americas';
+import { wh34Content } from './lessons/vedic-traditions-and-upanishadic-questions';
+import { wh35Content } from './lessons/the-greek-polis-citizenship-and-exclusion';
+import { wh36Content } from './lessons/buddhist-and-jain-challenges';
+import { wh37Content } from './lessons/hundred-schools-competing-ways-to-order-society';
+import { wh38Content } from './lessons/the-achaemenid-persian-empire';
+import { wh39Content } from './lessons/the-roman-republic-and-mediterranean-expansion';
+import { wh40Content } from './lessons/socrates-and-plato-how-should-we-live';
 import { worldHistoryJourney } from './journeys/world-history';
 import { journeyInvitations } from './journeys/invitations';
 
 export const chronosContent = assembleContent(
-  [homoSapiensOriginsContent, migrationsAncientDnaContent, sahulCrossingContent, iceContent, manyBeginningsOfFarmingContent, farmingSettlementsContent, animalsHerdingContent, wheelsMetalsContent, urukContent, earlyWritingSystemsContent, egyptNileStateContent, caralAndeanUrbanismContent, pyramidsPowerStateLaborContent, indusContent, kermaContent, akkadContent, exchangeContent, steppeContent, hammurabiContent, shangContent, diplomacyContent, olmecContent, alphaContent, zhouContent, assyriaContent, greekContent],
+  [homoSapiensOriginsContent, migrationsAncientDnaContent, sahulCrossingContent, iceContent, wh5Content, manyBeginningsOfFarmingContent, farmingSettlementsContent, animalsHerdingContent, wheelsMetalsContent, urukContent, earlyWritingSystemsContent, egyptNileStateContent, caralAndeanUrbanismContent, pyramidsPowerStateLaborContent, indusContent, kermaContent, akkadContent, exchangeContent, steppeContent, hammurabiContent, shangContent, diplomacyContent, olmecContent, alphaContent, zhouContent, assyriaContent, greekContent, wh34Content, wh35Content, wh36Content, wh37Content, wh38Content, wh39Content, wh40Content],
   [worldHistoryJourney],
   journeyInvitations,
 );
