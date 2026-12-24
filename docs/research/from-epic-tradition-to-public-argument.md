@@ -124,3 +124,227 @@ Searched the 1976–2026 debate and foundational older work through Perseus, Sta
 **Product-owner response (date and reference)** — On 2026-12-24 Carlin replied “approved, all six” to the six direction packets, including [this version](https://github.com/dev-vibe/chronos-learning/blob/cb0309e3358190c4e370123c1df6c9be55e63361/docs/research/from-epic-tradition-to-public-argument.md).  
 
 **Follow-up research and disposition** — No changes requested. Proceed to the unpublished prototype.
+
+## Claim ledger
+
+The agreed node proposal governs the draft below. Source names here are registered in [the lesson module](../../content/lessons/from-epic-tradition-to-public-argument.ts). The claim IDs use the prefix `claim.greek.`. A description of a poem reports what the text says, regardless of whether its events happened. Historical review by the owner remains open.
+
+| Claim ID and wording | Kind | Certainty | Sources | Counterevidence/limits | Missing perspective | Learner treatment | Review |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| claim.greek.epic — The Iliad, associated with Homer, grew out of Greek oral poetry and tells part of the story of the war at Troy. It centers on the warrior Achilles. | interpretation | high | source.greek.voice, source.greek.troy, source.greek.words | Tradition and performance, with no claim to a single first performance. | Original listeners | A rainbow in the Iliad, The argument on a shield | Checked in context |
+| claim.greek.warning — In the Iliad the arrival of Athena in battle is compared to a rainbow sent by Zeus that could signal war or a storm disturbing workers and flocks. | observation | high | source.greek.sky | The rainbow belongs to a comparison inside the epic. | Original listeners | A rainbow in the Iliad, Two lines about a cloud | Checked in context |
+| claim.greek.shield — A god makes a shield for Achilles. One of the imagined towns on it includes a wedding procession, dancing and a quarrel about payment after a death. | observation | high | source.greek.shield, source.greek.crowd | This is a story in verse, without an excavated shield. | Original listeners | The argument on a shield | Checked in context |
+| claim.greek.crowd — Bystanders call out for opposing sides, while elders on stone seats stand with staffs to give judgments in turn. | observation | high | source.greek.crowd | The legal point and outcome remain open. | Original listeners | The argument on a shield | Checked in context |
+| claim.greek.square — Dreros on Crete had a small gathering space near a temple. A broken piece of local limestone bears a law from roughly 650 BCE in lines that change reading direction. | observation | high | source.greek.stone, source.greek.law | The findspot cannot settle its original display. | Officeholders and residents outside the text | The argument on a shield, The ten-year wait in Dreros, The poet who challenged Homer | Checked in context |
+| claim.greek.limit — On the usual reading of the Dreros rule, a leading official with power to judge cases had to wait ten years to serve again. His official acts during an illegal return would be void. | interpretation | moderate | source.greek.law, source.greek.stone | A different reading emphasizes continuing to act after service. No enforcement story survives here. | Officeholders and residents outside the text | The argument on a shield, The ten-year wait in Dreros | Checked in context |
+| claim.greek.oath — The last line names people to take an oath, including the official whose powers the rule restricts. | observation | high | source.greek.law, source.greek.stone | Neither time nor ceremony is specified. | Officeholders and residents outside the text | The ten-year wait in Dreros | Checked in context |
+| claim.greek.career — Xenophanes, a traveling Greek poet active around 540 BCE, described Homer’s influence and criticized stories told by Homer and Hesiod. | observation | high | source.greek.poet, source.greek.words | No meeting or staged exchange. | Original listeners | A rainbow in the Iliad, The poet who challenged Homer, Two lines about a cloud | Checked in context |
+| claim.greek.conduct — Xenophanes objected to poets making gods steal and deceive. In a poem about a feast he calls for a hymn to a god and describes bread, cheese and honey. | observation | high | source.greek.words, source.greek.poet | Criticism of a story can coexist with worship. | Original listeners | The poet who challenged Homer | Checked in context |
+| claim.greek.cloud — Xenophanes described Iris, the rainbow, as a cloud and named purple, red and a yellow-green color. | observation | high | source.greek.words, source.greek.poet | The fragment describes an appearance without explaining light or naming Homer. | Original listeners | The poet who challenged Homer, Two lines about a cloud | Checked in context |
+| claim.greek.compare — The color list invites comparison with something visible. Seeing colors alone cannot decide whether a warning was intended. | interpretation | moderate | source.greek.poet, source.greek.words, source.greek.sky | An invitation to compare is a reading, not a documented audience reaction. | Original listeners | The ten-year wait in Dreros, Two lines about a cloud | Checked in context |
+| claim.greek.snakes — In Book 11, the poet compares snakes on armor to rainbows. | observation | high | source.greek.armor | A different piece of armor from the shield. | Original listeners | Two lines about a cloud | Checked in context |
+| claim.greek.note — A later commentary on Iliad 11.27 preserves the two lines in which Xenophanes describes the cloud. | observation | high | source.greek.words, source.greek.armor | The fragment edition identifies a scholium. No surviving author’s copy or motive claimed. | Original listeners | Two lines about a cloud | Checked in context |
+
+## Central claim support
+
+| Claim ID | Source ID | Locator | Review |
+| --- | --- | --- | --- |
+| claim.greek.epic | source.greek.voice | Passage or object in Oral poetry, in Literacy and Orality in Ancient Greece — Opening discussion of Parry, inherited phrases and performance. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.epic | source.greek.troy | Passage or object in Greek Art from Prehistoric to Classical — Lore about the Trojan War, opening paragraphs. The story around Troy and the focus on Achilles. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.epic | source.greek.words | Passage or object in A Presocratics Reader, Xenophanes — B1, B10–11 and B32 with the note on Iliad 11.27 identified on p. 36. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.warning | source.greek.sky | Passage or object in Iliad, Book 17 — Passage 17.543–555. Athena and the comparison with a rainbow. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.shield | source.greek.shield | Passage or object in Iliad, Book 18 — The request for armor for Achilles and the forging of the shield, 18.458–508. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.shield | source.greek.crowd | Passage or object in Iliad, Book 18, the two cities — Passage 18.490–508. Compare the crowd with the seated elders. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.crowd | source.greek.crowd | Passage or object in Iliad, Book 18, the two cities — Passage 18.490–508. Compare the crowd with the seated elders. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.square | source.greek.stone | Passage or object in Archaic Cretan Inscriptions. Texts or Things? — Section 2, pp. 5–6, paragraphs 14–17 and fig. 2. Oath, stone, public space and disputed function. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.square | source.greek.law | Passage or object in Law of Dreros on the prohibition of holding the office of kosmos more than once within ten years — Dr1, lines 1–4 and commentary on the disputed readings of the office and issuing authority. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.limit | source.greek.law | Passage or object in Law of Dreros on the prohibition of holding the office of kosmos more than once within ten years — Dr1, lines 1–4 and commentary on the disputed readings of the office and issuing authority. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.limit | source.greek.stone | Passage or object in Archaic Cretan Inscriptions. Texts or Things? — Section 2, pp. 5–6, paragraphs 14–17 and fig. 2. Oath, stone, public space and disputed function. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.oath | source.greek.law | Passage or object in Law of Dreros on the prohibition of holding the office of kosmos more than once within ten years — Dr1, lines 1–4 and commentary on the disputed readings of the office and issuing authority. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.oath | source.greek.stone | Passage or object in Archaic Cretan Inscriptions. Texts or Things? — Section 2, pp. 5–6, paragraphs 14–17 and fig. 2. Oath, stone, public space and disputed function. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.career | source.greek.poet | Passage or object in Xenophanes — Sections 1, 2 and 5, life, criticism of Homer and the account of Iris. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.career | source.greek.words | Passage or object in A Presocratics Reader, Xenophanes — B1, B10–11 and B32 with the note on Iliad 11.27 identified on p. 36. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.conduct | source.greek.words | Passage or object in A Presocratics Reader, Xenophanes — B1, B10–11 and B32 with the note on Iliad 11.27 identified on p. 36. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.conduct | source.greek.poet | Passage or object in Xenophanes — Sections 1, 2 and 5, life, criticism of Homer and the account of Iris. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.cloud | source.greek.words | Passage or object in A Presocratics Reader, Xenophanes — B1, B10–11 and B32 with the note on Iliad 11.27 identified on p. 36. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.cloud | source.greek.poet | Passage or object in Xenophanes — Sections 1, 2 and 5, life, criticism of Homer and the account of Iris. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.compare | source.greek.poet | Passage or object in Xenophanes — Sections 1, 2 and 5, life, criticism of Homer and the account of Iris. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.compare | source.greek.words | Passage or object in A Presocratics Reader, Xenophanes — B1, B10–11 and B32 with the note on Iliad 11.27 identified on p. 36. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.compare | source.greek.sky | Passage or object in Iliad, Book 17 — Passage 17.543–555. Athena and the comparison with a rainbow. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.snakes | source.greek.armor | Passage or object in Iliad, Book 11 — Opening description of Agamemnon putting on his armor, 11.19–28. Serpents and rainbows. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.note | source.greek.words | Passage or object in A Presocratics Reader, Xenophanes — B1, B10–11 and B32 with the note on Iliad 11.27 identified on p. 36. | Codex, 2026-12-24, close-reviewed |
+| claim.greek.note | source.greek.armor | Passage or object in Iliad, Book 11 — Opening description of Agamemnon putting on his armor, 11.19–28. Serpents and rainbows. | Codex, 2026-12-24, close-reviewed |
+
+### Source crosswalk and additions
+
+On 2026-12-24 the Greek authoring thread checked the cited passages again. The registered suffixes sky, crowd and voice map to epic.sky, epic.crowd and epic.voice. Law and stone map to crete.rule and crete.place. Words and poet map to inquiry.words and inquiry.life. Read Thomas through the Cambridge chapter link in the module. The date of a first performance and the biography of a single author remain open. Tor stays in the historical challenge audit. No claim that the rainbow verse denies divine action depends on it. Whitley’s printed pp. 5–6, including the photo of the carved block, were inspected directly. The favored reading is attributed in the story.
+
+Three additions to the ledger carry the extra detail. All are paraphrase only, with no license to reproduce images assumed.
+
+| Registered source | Citation and role | Close-reviewed passage | Limit and comparison |
+| --- | --- | --- | --- |
+| source.greek.troy | [Greek Art from Prehistoric to Classical](https://resources.metmuseum.org/resources/metpublications/pdf/Greek_Art_From_Prehistoric_to_Classical.pdf#page=152), Metropolitan Museum of Art · Lore about the Trojan War · supporting | Lore about the Trojan War, opening paragraphs. The story around Troy and the focus on Achilles. | Museum overview. Thomas covers oral tradition. The exact date need not carry the opening. |
+| source.greek.shield | [Iliad, Book 18](https://classics.mit.edu/Homer/iliad.18.xviii.html), Homer, translated by Samuel Butler · MIT Internet Classics Archive · supporting | The request for armor for Achilles and the forging of the shield, 18.458–508. | Check the armor request and the shield itself. The Perseus translation draws on Butler too. |
+| source.greek.armor | [Iliad, Book 11](https://classics.mit.edu/Homer/iliad.11.xi.html), Homer, translated by Samuel Butler · MIT Internet Classics Archive · supporting | Opening description of Agamemnon putting on his armor, 11.19–28. Serpents and rainbows. | The breastplate comparison fits the B32 attribution in the Reader. Different witnesses for the armor and the note. |
+
+## Content triage
+
+| Candidate idea | Decision | Why | Destination |
+| --- | --- | --- | --- |
+| Threat to work and flocks | Essential | Explains why listeners might care about a colored sky. | Opening |
+| Dance beside the dispute | Supporting | A few sounds bring the shield town to life. | Shield |
+| Staff and stone seats, penalty for a premature return | Essential | Separate shouting from deciding. Let a reader feel a lost victory. | Shield and law |
+| Greek name of the office, disputed loss of political rights | Deferred | The force of one judgment gives enough leverage. | Lesson 35 or an Investigation |
+| Bread, cheese and honey | Supporting | Makes the call to praise a god a scene, with the poet’s own food. | Feast |
+| The rainbow in Book 11 and the later note | Essential | Explains why the cloud description survived and repays the opening. | Cloud |
+| A direct rebuttal to Book 17 or discovery of optics | Rejected | The surviving verses support neither. | Omit |
+
+## Learning blueprint
+
+Indispensable vocabulary: Epic is a long story in verse. The official’s term is his time in the job. An oath is a solemn promise.  
+Historical-thinking move: Decide what gives a person’s words force in each setting. Compare the powers of an elder, an officeholder and a poet.  
+Retrieve: In [lesson 28](https://github.com/dev-vibe/chronos-learning/pull/125) an inscription reads from right to left. Reintroduce Greek letters in the town’s own rule, where their direction changes. The previous jug is a planned prerequisite in a separate PR.  
+Extend: A group can make a decision by a rule. A description of the sky lets listeners look up and check part of it themselves.  
+Revisit: Planned 35 asks who had a say in a city. Planned 40 can revisit the difference between a claim and an argument.  
+Reasoning progression: Hear a disagreement → find out who can settle it → try the rule on a new case → compare two accounts of the same sight.  
+Transfer plan: The invented three-year return makes the stakes clear. In the new case everyone trusts the returning judge. What is gained or lost by allowing an exception?  
+Completion versus mastery: The selection and sincere written attempt record study. An independent comparison of who can settle another dispute and why would tell us more about mastery.  
+Required sincere-attempt evidence: Identify what the poet objected to and give a reason tied to a real part of the ten-year rule.  
+Story spine: A rainbow starts and ends a search for who gets the last word. The noisy town inside the poem leads to an actual town’s rule, then back to the poet who publicly disagreed.  
+Memorable moments: Shouts around smooth benches, a lost win, a feast before a hymn, and snakes on armor that helped save two lines about a cloud.
+
+## Kid's question
+
+Kid's question: Who could tell Homer he was wrong?  
+Kid's answer: Another poet could. Xenophanes thought Homer made the gods do terrible things and still wanted people to sing to a god. A town could decide who got to judge a case, but anyone could look up and check the colors in his poem about a rainbow.  
+Big question: Should a trusted judge have to wait like everyone else? A predictable rule protects decisions and makes space for someone else. An exception could keep a respected judge at work. Neither answer is supplied to the reader.  
+How we know, in one line: A note explaining the rainbow comparison on a warrior’s armor quotes the cloud verse of Homer’s critic.
+
+## Section/component storyboard
+
+| Order | Section ID | Learner-facing heading | Point | Authoring purpose | Claims/sources | Module | Media/action | Transition |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | section.greek.sky | A rainbow in the Iliad | An epic could make a rainbow feel dangerous. | Start in the middle of a fight and take the listener out to the flock. | claim.greek.warning, claim.greek.epic, claim.greek.career / source.greek.sky, source.greek.voice, source.greek.troy, source.greek.words, source.greek.poet | Prose | Painterly hero | Find a dispute inside the poem. |
+| 2 | section.greek.shield | The argument on a shield | The poem gives the crowd a voice and the elders the job of judging. | Distinguish taking a side from having power to rule. | claim.greek.shield, claim.greek.epic, claim.greek.crowd, claim.greek.square, claim.greek.limit / source.greek.shield, source.greek.crowd, source.greek.voice, source.greek.troy, source.greek.words, source.greek.stone, source.greek.law | Prose | Painted shield detail | Compare a town with the town on the shield. |
+| 3 | section.greek.law | The ten-year wait in Dreros | A town could strip a powerful official’s decision of its force. | Ground a limit on office in the place, the carving and its human consequences. | claim.greek.square, claim.greek.limit, claim.greek.oath, claim.greek.compare / source.greek.stone, source.greek.law, source.greek.poet, source.greek.words, source.greek.sky | Prose | Atlas locator, Whole stone and enlargable detail | Who can settle a claim about the sky? |
+| 4 | section.greek.poet | The poet who challenged Homer | A poet could honor the gods and object to the way Homer described them. | Name the critic only as he takes the central role. | claim.greek.career, claim.greek.conduct, claim.greek.square, claim.greek.cloud / source.greek.poet, source.greek.words, source.greek.stone, source.greek.law | Prose | Text | What did this poet see in a rainbow? |
+| 5 | section.greek.cloud | Two lines about a cloud | Xenophanes offered a description people could check. A note on Homer kept his words alive. | Return to the two kinds of questions the rainbow raises and close on a transmission surprise. | claim.greek.cloud, claim.greek.compare, claim.greek.warning, claim.greek.note, claim.greek.snakes, claim.greek.career / source.greek.words, source.greek.poet, source.greek.sky, source.greek.armor | Prose | Native text comparison with a linked note | Test the two forms of judgment. |
+| 6 | section.greek.choices | Poets and judges | A poet can challenge a story and a city can limit a judge. | Use the poet’s own criticism and weigh an exception to the law. | claim.greek.limit, claim.greek.conduct / source.greek.law, source.greek.stone, source.greek.words, source.greek.poet | Two prompts | Text | Save both answers and finish. |
+
+## Terms
+
+| Term ID | Label | Kind | Definition | Gloss | Featured | Primary section | Claims/sources | Marked in sections |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| term.greek.poem | Iliad | thing | A long Greek poem about part of the war at Troy. It includes a town full of people on a warrior’s shield. | Greek poem about the war at Troy | Yes | section.greek.sky | claim.greek.epic, claim.greek.shield / source.greek.voice, source.greek.troy, source.greek.words, source.greek.shield, source.greek.crowd | sky, shield, cloud |
+| term.greek.homer | Homer | person | The name Greeks gave the poet of the Iliad. The story drew on generations of singers. | Poet linked to the Iliad | Yes | section.greek.sky | claim.greek.epic / source.greek.voice, source.greek.troy, source.greek.words | sky, poet |
+| term.greek.town | Dreros | place | A town on the Greek island of Crete. Its law limited how often one man could hold a powerful job. | Town on Crete with a ten-year wait between terms | Yes | section.greek.law | claim.greek.square, claim.greek.limit / source.greek.stone, source.greek.law | law |
+| term.greek.poet | Xenophanes | person | A traveling Greek poet who questioned Homer’s stories about the gods. His own poems urged people to honor them. | Poet who challenged Homer’s stories | Yes | section.greek.poet | claim.greek.career, claim.greek.conduct / source.greek.poet, source.greek.words | poet, cloud |
+
+## Media decisions
+
+| Intention ID | Section ID | Teaching question | Form | Evidence/claim basis | Depiction label | Accessible equivalent | Stage 14A treatment | Commitment / deferral | Final review |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| greek.1 | section.greek.sky | What could a rainbow threaten? | Painterly hero | warning | Imagined comparison from the Iliad | A rainbow hangs above a flock ahead of bad weather. | Development annotation | Required | Pending |
+| greek.2 | section.greek.shield | Who gets to speak? | Painted shield detail | shield, crowd | Imagined scene from the Iliad | An elder gets up holding a staff while people on either side shout. | Development annotation | Preferred / optional | Pending |
+| greek.3 | section.greek.law | Where was this town? | Atlas locator | square | Modern locator | Dreros on Crete south of mainland Greece in the eastern Mediterranean. | Development annotation | Recommended | Pending |
+| greek.4 | section.greek.law | What did the law look like? | Whole stone and enlargable detail | square, limit, oath | Surviving inscription | A crack crosses letters that change direction between lines. Plain account of the waiting period and the oath. | Development annotation | Required | Pending |
+| greek.5 | section.greek.poet | Can a critic still honor a god? | Text | conduct | Poetic description | Feast described in full. | Text | No media | N/A |
+| greek.6 | section.greek.cloud | How did a poem survive inside another? | Native text comparison with a linked note | snakes, note, cloud | Schematic reading guide | The snakes on the armor recall rainbows. The note preserves the cloud verse. | Development annotation | Recommended | Pending |
+| greek.7 | section.greek.choices | What would you decide? | Text | limit, conduct | Questions | Questions independent of images. | Text | No media | N/A |
+
+Use the painterly opening approach already established in Chronos. The hero depicts the storm comparison in a landscape with animals. Omit the battle, a visible god or any claim that a rainbow appeared at Troy. The optional shield is a literary imagining whose detail should show the standing speaker at phone size. Omit unsupported dress or architectural detail. Choose an authoritative geographic base for the locator, with modern coastlines, no routes, inferred borders or modern political overlays. Check the location against a site record before placing a point. Review the photograph’s rights separately. Seek a licensed whole-block photograph or reviewed faithful rendering preserving the breaks, orientation and line changes if necessary. Keep all words native. The cloud comparison should be readable in vertical order without implying a particular manuscript layout or a direct reply. A reader can already reconstruct the connection from the prose. No motion or sound needed.
+
+## Knowledge Card decision
+
+Decision: card  
+Rationale: The rainbow that survives in two poems recalls both disagreement and preservation.  
+Stable card ID, category, class, and unlock lesson: `card.greek.rainbow`, idea, legacy, `lesson.greece.epic-law-and-public-argument`, on parent pass.  
+Title, date and place: Two Poets and a Rainbow · c. 800–500 BCE · Greek world. The later note belongs to the survival story.  
+Understanding anchored: You could love a story enough to pass it on and still argue about what it said.  
+Facts: In the epic, Zeus can send a warning. Xenophanes named a cloud’s colors. He also wanted guests to praise a god. A reader’s note on the armor preserves his lines.  
+Sources and visual brief: sky, words, armor, poet. Reuse the hero as an imagined scene from the Iliad, keeping the sky and flock inside the landscape crop.  
+Reveal: “Two views of the sky” / “You followed a rainbow from a warning in a war story to two lines someone saved in a note.”
+
+## Prompt rationale
+
+| Prompt ID | Draft question and authored wording | Sentence it checks or big question | What the lesson must show first | Misconception a wrong choice exposes | Independent read |
+| --- | --- | --- | --- | --- | --- |
+| prompt.greek.stories | [Xenophanes wanted guests at a feast to sing to a god. What bothered him about Homer’s stories?](../../content/lessons/from-epic-tradition-to-public-argument.ts) | Criticizing stories while honoring a god | Feast, theft and deception attributed to the right speakers | Confusing his feast with Homer’s scene or his complaint with the shield dispute. | [Reader record](#kid-read-stage-14c) |
+| prompt.greek.return | [Imagine everyone in Dreros trusts the judge who just finished his term. Would you keep the rule that makes him wait ten years or change it? Give one reason from the story in a sentence or two.](../../content/lessons/from-epic-tradition-to-public-argument.ts) | Trusted judge exception | Term, wait, authority and the lost win | Trust alone changes an existing law. Separate a desired change from the existing rule. | [Reader record](#kid-read-stage-14c) |
+
+The opening stays open for the first read. The answer to who criticized Homer needs a new name and a specific complaint. The written judgment is reserved until readers have the real law.
+
+## Ages 11–15 transformations
+
+- Public authority → a case you thought you won.
+- A long Greek title for an office → the official who can judge your case.
+- The study of natural phenomena → colors you can try to spot.
+- A scholium → a reader’s note on the snakes, distinct from the opening comparison.
+- The relationship between poem and history → one imagined town followed by the surviving stone from a named town.
+
+## Learner-prototype review
+
+Prototype lesson ID: `lesson.greece.epic-law-and-public-argument`  
+Research-note identity/version: from-epic-tradition-to-public-argument · direction approved, unpublished prototype · 2026-12-24  
+Preview route: [Lesson source](../../content/lessons/from-epic-tradition-to-public-argument.ts) via `/audit?on&next=%2Flearn%2Flesson.greece.epic-law-and-public-argument`  
+Prototype commit: the commit introducing this block in [draft PR #128](https://github.com/dev-vibe/chronos-learning/pull/128). The PR links the immutable lesson and preview.  
+Validation tier: ordinary  
+Deterministic prototype gate: pass
+
+### Media intentions
+
+[Section annotations](../../content/prototype-reviews/from-epic-tradition-to-public-argument.ts) · [Authored prompts and feedback](../../content/lessons/from-epic-tradition-to-public-argument.ts)
+
+Storm and flock painting, real Dreros inscription, locator and note comparison. Optional shield reconstruction. Two Poets and a Rainbow Legacy card. The development view includes section annotations. The hosted audit build shows the story and checks without those development labels. Media and card work awaits approval.
+
+### Targeted passes (Stage 14D)
+
+Independent combined editor, 2026-12-24. The reader saw only the feedback export, section points and intended retelling. Export instructions and separators were checked against the live shell and are not lesson copy.
+
+| Pass | Findings and changes |
+| --- | --- |
+| Names | The glossary identifies a poet who challenged stories. There is no face-to-face exchange. |
+| Points and details | Added the question of who can settle a dispute about Homer and returned to the authority of the judges at the end. The second reader made the connection at the close. |
+| Plain words | The wait is between terms. Retained letter direction as a concrete link to the earlier writing lesson. |
+| Questions | Made the written task a choice to change a rule. Retries now separate the feast and the gods from the town dispute. |
+
+### Kid read (Stage 14C)
+
+Independent editorial reads by fresh agents. No child participated. The first reader saw the story alone, then the question export, then the choices, hints and definitions. No answer key. A separate reader got the feedback export. New readers tested edits.  
+Unaided retelling and first point of confusion: The reader retold the two rainbow accounts, criticism of divine behavior and continued reverence. The note preserving the verse stuck. The judge sequence initially felt disconnected.  
+Story points in order: Rainbow simile, elders and crowd, limits on office, critical piety, two preserved lines.  
+Feedback: Both wrong options sent the reader to a named section and detail. The successful choice explains the result.  
+lesson:check-questions: no flags on the final module.
+
+First round’s task restatements, verbatim
+
+- Selection — “If Xenophanes respected the gods, what didn’t he like about how Homer described them?” (yes)
+- Written — “Should a judge everyone trusts still have to wait ten years to get his job back? Use the story to explain my choice.” (yes)
+
+The next independent reader restated every task with a yes and answered on target. A. People would be blamed for the same acts. Readers defended opposite decisions about the wait, citing the oath and a verdict that could be lost.
+
+The reader put the judges and poets together at the ending. Kept the delayed resolution, with a bridge at the rule and an explicit return to the judges in the closing paragraph.
+
+### Author quality check (Stage 14B)
+
+Integration review, 2026-12-24. Tested the real Learn route in Chrome using local Vite bundles. Browser loopback was unavailable, so the test fulfilled same-origin requests from the built files. Development flags exercised annotations. A separate build used the audit redirect without those flags.
+
+| Area | Result | Evidence and disposition |
+| --- | --- | --- |
+| Mental model and section points | pass | The independent retellings and points above recover the main historical link. |
+| Cumulative learning | pass | The earlier idea is restated in the story. Future connections in the blueprint are plans, not extra progress steps. |
+| Momentum, meaning and story | pass | Who gets to judge? A decision could be void, a poet could question another and a note could preserve a rival account. |
+| Headings and cognitive load | pass | All story headings matched the retold points. Names and wording changes are recorded above. |
+| Prompt fit | pass | Correct choice and a reasoned judgment were both possible from the reading. The hint supplies a starter. |
+| Evidence reasoning, research and proportion | pass | A substance claim about clouds cannot settle divine purpose. The quotation survives beside a different Homeric passage. No claim of a direct reply. See the central claim table for locators. |
+| First encounter | pass | The reader pictured the stone inscription running in two directions and the elders passing a staff. |
+| Visual value, rights and access | pass for prototype | Story remains readable without assets. At 390 and 1366 CSS pixels, both themes fit the viewport with the planned annotations. Final image rights, detail, keyboard inspection and contrast must be checked on the real assets. |
+| Next action and technical integrity | pass | Draft only. Checked drawer, hint, selection, written save, explicit finish and reopening at the top on a fresh local guest profile. No production submission, card award or change to stored learner data. |
+
+### Product/editorial review
+
+Reviewer: Carlin Aylsworth  
+State: pending  
+Material decisions: story, questions, visual commitments and card. Approval authorizes final media and publication work.  
+Blocking findings: none outstanding for prototype review.  
+Explicit safe deferrals: final media and rights, actual learner observation, implementation and release checks, then the owner’s hosted check.
