@@ -518,7 +518,45 @@ No generation. Dwyer crop x376 y55 w214 h251, resized to 642 by 753. Sauber crop
 - Fidelity verdict: In the left view the two surviving pits interrupt the left edge of piece 4. The second view makes the scratched lines easier to see. The blades retain their separation, without completing lost marks.
 - Lesson-size review: The dark edge pits and the interrupted marks can be found in the two crops. A single wide shot lost these details. Zoom helps with fine lines.
 
-### media.olmec.hero — Opening painting
+### media.olmec.san-lorenzo — Above the river at San Lorenzo
+
+#### 1. Reasoning and source basis
+
+Let a porter and a carved face establish human scale before the story moves to the small group at La Venta.
+
+`claim.olmec.centers` and `claim.olmec.boulder` draw on `source.olmec.doyle` ([The Met, paragraph on San Lorenzo’s imported basalt](https://www.metmuseum.org/essays/olmec-art)) and `source.olmec.head` ([Ann Cyphers, SL61, caption and first paragraph, pp. 54–55](https://arqueologiamexicana.mx/mexico-antiguo/cabeza-colosal-8-san-lorenzo)). Head 8 stands 2.2 m high. Its furrowed brow and four hooks across the band distinguish it from other portraits.
+
+Cyphers describes the [earthen terraces around the summit](https://arqueologiamexicana.mx/mexico-antiguo/la-capital-olmeca-en-una-meseta) in the first three paragraphs. The painting imagines people moving past the head. The crowd, viewpoint and exact placement are conjectural. The buried figures in the opening story come from a different center, La Venta.
+
+#### 2. Reference image or reviewed data actually used
+
+![Source for the adaptation](assets/olmec/sl61-gonzalez.jpg)
+
+Adapted from [Sergio Gonzalez, San Lorenzo Colossal Head 8](https://commons.wikimedia.org/wiki/File:San_Lorenzo_Colossal_Head_8.jpg), 2012. Reference and adapted painting under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). The carving retains its frontal gaze, cap band with four hooks, broad nose and full lips. The museum setting is replaced with a conjectural view from below an earthen terrace.
+
+Input SHA-256 `1f1dcaffae3f441841b8f64028bfd3eaac32fc8690640e63a32bdc2796eb838b`. Accessed 2026-12-24.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-24. Adapted composition from the credited reference above. Carlin rejected the previous opening and approved this change in subject in the six-lesson review. This replaces `media.olmec.hero` in the opening. The first new composition was selected after comparison at both aspect ratios. The earlier proposal and decision record below are retained for context.
+
+```text
+Paint a single breathtaking panoramic historical adventure painting for the opening of Chronos. WIDE LANDSCAPE 16:9, full bleed. The middle 60 percent vertically must read as a complete 2.85:1 book-cover panorama when top and bottom are cropped: keep the essential action, heads and expressions in that middle band. A museum-scale painter's oil on rough linen, vigorous broad bristle marks, dragged dry paint, bright impasto flecks where the light cuts through. Sophisticated, natural, region-specific features and believable anatomy, atmospheric distance, a distinctive silhouette, a decisive instant caught in motion. Let some edges dissolve into shadow. No lettering, symbols, watermark, decorative borders or collage. No plastic digital rendering, no photography, no animation aesthetic, no children's-book sweetness, no brown wash. Never a close-up of an object or a hand. Use the supplied photograph of San Lorenzo colossal head 8 as an exact visual guide for the basalt head ONLY. Repaint the carving in the scene, preserving its frontal proportions, four hook designs in the two bands of the cap, furrowed brow, full lips, broad nose, cheeks, chin and eye shapes. No writing or invented carving. Remove every trace of the museum. A visitor arriving in an ancient Olmec center in the Gulf lowlands of Mexico, roughly 1100 BCE, gazes up from just below an earthen terrace. The monumental head, taller than an adult at about 2.2 m, dominates the near LEFT center as shafts of milky morning sunlight strike the brow, damp charcoal-grey volcanic stone. Position the eyes mid-height. Make it imposing with perspective, not by exaggerating its scale. A youthful adult Indigenous Gulf Coast porter in profile on the right, black hair, brown skin, simple woven waist wrap, shoulder burden of woven reeds, has stopped in motion to look up at this face in the light. People farther back carrying heavy baskets and bundles weave between thatched houses on broad packed-earth platforms. Distant gleam of a winding river. Saturated deep jade-green humid foliage, huge ceiba branches, red wet clay underfoot, blue morning mist. The face and community are both important. No stepped pyramids or monumental stone architecture, Maya or Aztec costumes, exaggerated headdresses, modern tools or fantasy relics. Imagined surroundings, not a site plan.
+```
+
+#### 4. Accepted final image
+
+| Wide lesson crop | Full painting |
+| --- | --- |
+| ![Wide preview](assets/olmec/san-lorenzo-wide.jpg) | ![A porter looks up at a colossal stone face as people carry baskets across a terrace overlooking a river.](assets/olmec/san-lorenzo.png) |
+
+- Master `docs/research/assets/olmec/san-lorenzo.png`, 1672 × 941. SHA-256 `51ce971e44c722462738cf3305e6c03debdc37a5a891fb1f5173292fda858c74`.
+- Runtime `public/images/lessons/olmec/san-lorenzo.jpg`, 1600 × 900, JPEG quality 91, 4:4:4. SHA-256 `0bb9c5514653854009d2503264f786418c09bec6066c7ad237b031b129d64c46`.
+- Fallback `public/images/optimized/olmec/san-lorenzo.optimized.jpg`, SHA-256 `0bb9c5514653854009d2503264f786418c09bec6066c7ad237b031b129d64c46`.
+- Fidelity verdict: A porter looks up at a colossal stone face as people carry baskets across a terrace overlooking a river. This stone head stood taller than a person at San Lorenzo. The artist imagined the scene around it. Wide crop anchored at 30% vertically. The phone view keeps the whole painting.
+- Reviewer/date/status: Chronos editorial pass, 2026-12-24. Ready for the owner's hosted review.
+
+### media.olmec.hero — Superseded opening, archived
 
 #### 1. Reasoning and source basis
 
@@ -560,7 +598,7 @@ Implementation and release gates: passed 2026-12-24. Publication preparation rec
 Publication: [PR #123](https://github.com/dev-vibe/chronos-learning/pull/123), awaiting hosted check and merge  
 Owner hosted check (owner touchpoint 3): pending
 
-### Delivery and ordinary access
+### Delivery and ordinary access before the painting revision
 
 Vercel Blob, release from [reviewed files](https://github.com/dev-vibe/chronos-learning/commit/4277c17c08f509f3b6c0ec759b8ebcc18930e62d) on 2026-12-24. Scoped to `media.olmec.hero`, `media.olmec.locator`, `media.olmec.head`, `media.olmec.group`, `media.olmec.cuts`. Verified private checksums and anonymous denial for 5 inputs, public MIME and SHA-256 for 8 variants, and 13 backup checksums. The generated receipt matched `04291bdb0d1072b0ac7bea2dff021901ab4a965895568b45eaf0a29b33c24bd8` and the offline delivery check passed.
 

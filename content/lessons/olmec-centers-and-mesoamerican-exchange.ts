@@ -723,4 +723,14 @@ const lesson: Lesson = {
   mediaIds: media.map(item => item.id), promptIds: prompts.map(prompt => prompt.id),
 };
 
-export const olmecContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media, cards: [card] };
+export const olmecContent: AuthoredContentModule = { sources, claims, lessons: [lesson], prompts, media: [...media, {
+    id: 'media.olmec.san-lorenzo',
+    locator: mediaLocator('media.olmec.san-lorenzo'),
+    alt: 'A porter looks up at a colossal stone face as people carry baskets across a terrace overlooking a river.',
+    depictionMode: 'evidence-based-reconstruction',
+    depictionLabel: 'Above the river at San Lorenzo',
+    rightsLabel: 'Chronos · Adapted from Sergio Gonzalez, CC BY-SA 2.0',
+    sourceIds: ['source.olmec.head', 'source.olmec.doyle', 'source.olmec.lorenzo', 'source.olmec.sl61'],
+    reviewStatus: 'approved',
+    visualBriefRef: 'docs/research/olmec-centers-and-mesoamerican-exchange.md#image-lifecycle'
+  }], cards: [card] };

@@ -3800,6 +3800,77 @@
       }
     },
     {
+      "id": "media.olmec.san-lorenzo",
+      "locator": {
+        "provider": "object-storage",
+        "bucket": "media-public",
+        "fallback": {
+          "path": "/images/optimized/olmec/san-lorenzo.optimized.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        "variants": [
+          {
+            "objectKey": "olmec/media.olmec.san-lorenzo/0bb9c55146538540/optimized/ql-v1/480w-webp-lossless-c43730e889f9f2e0.webp",
+            "mimeType": "image/webp",
+            "bytes": 233348,
+            "sha256": "c43730e889f9f2e0c493c4225ac4c476c4a9b2bd53881115b47d6d1508463001",
+            "width": 480,
+            "height": 270,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "olmec/media.olmec.san-lorenzo/0bb9c55146538540/optimized/ql-v1/800w-webp-lossless-690d9524931fe278.webp",
+            "mimeType": "image/webp",
+            "bytes": 636410,
+            "sha256": "690d9524931fe278f295b52131ab78c6c7cc51dcd27e99819392aa8bc6d4e949",
+            "width": 800,
+            "height": 450,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "webp",
+              "encoder": "webp-lossless"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          },
+          {
+            "objectKey": "olmec/media.olmec.san-lorenzo/0bb9c55146538540/optimized/ql-v1/1600w-source-jpeg-0bb9c55146538540.jpg",
+            "mimeType": "image/jpeg",
+            "bytes": 740158,
+            "sha256": "0bb9c5514653854009d2503264f786418c09bec6066c7ad237b031b129d64c46",
+            "width": 1600,
+            "height": 900,
+            "compression": {
+              "profile": "ql-v1",
+              "codec": "jpeg",
+              "encoder": "source-passthrough"
+            },
+            "fidelity": {
+              "mode": "pixel-exact",
+              "psnrDb": null,
+              "meanAbsoluteError": 0,
+              "maximumChannelDelta": 0
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "media.pyramids.giza-evidence-chain",
       "locator": {
         "provider": "object-storage",
