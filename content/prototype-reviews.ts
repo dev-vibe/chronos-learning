@@ -1,5 +1,4 @@
 import type { LessonPrototypeReview } from '../src/infrastructure/content/prototypeReview';
-import { assyriaReview } from './prototype-reviews/assyria-empire-and-deportation';
 
 /**
  * Development and authoring-only review metadata.
@@ -8,4 +7,4 @@ import { assyriaReview } from './prototype-reviews/assyria-empire-and-deportatio
  * imports it only in Vite development preview mode, while lesson gate scripts
  * import it directly for deterministic validation.
  */
-export const chronosPrototypeReviews: readonly LessonPrototypeReview[] = [assyriaReview];
+export const chronosPrototypeReviews: readonly LessonPrototypeReview[] = [];

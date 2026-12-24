@@ -537,7 +537,7 @@ const card: KnowledgeCard = {
 };
 
 const lesson: Lesson = {
-  id: lessonId, status: 'draft', legacyAliases: [],
+  id: lessonId, status: 'published', legacyAliases: [],
   title: 'Assyria: Empire, Administration, and Deportation',
   masthead: 'About 729–701 BCE',
   place: 'Assyria and Judah, Southwest Asia',

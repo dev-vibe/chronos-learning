@@ -10,6 +10,10 @@
       "lessonId": "lesson.mesopotamia.akkadian-empire",
       "fingerprint": "a7eb9e7b419fa8d2b946ba3f0c7d5affd98df9d75b96b9dbdbaa80d5924f4d07"
     },
+    "guess.assyria.move": {
+      "lessonId": "lesson.assyria.empire-and-deportation",
+      "fingerprint": "f18bdd99ffff4de1165371e8b8581c5b1076782509bfd04926228537bdbdb108"
+    },
     "guess.exchange.tin-from-far-away": {
       "lessonId": "lesson.bronze-age.exchange-networks",
       "fingerprint": "5f9b4c22a840e51a3acfd95c9f2a8a497f3ca87fee50e266f04bd8307e4c7401"
@@ -66,6 +70,14 @@
     "prompt.animals.why-herders-moved": {
       "lessonId": "lesson.animals.domestication-and-pastoralism",
       "fingerprint": "bc098d534159064694b4f0d6282f6369cadf4816886cecd6dac26708ecb72f54"
+    },
+    "prompt.assyria.museum": {
+      "lessonId": "lesson.assyria.empire-and-deportation",
+      "fingerprint": "7154e16a7c6ae6e3daa1bd92c00d35bec4ba59fd7577f7508dddc574398334b8"
+    },
+    "prompt.assyria.towns": {
+      "lessonId": "lesson.assyria.empire-and-deportation",
+      "fingerprint": "6ec30da82991ade85c8c5b77abdc21b1869b5574e22d04cbafb6587cff95b4eb"
     },
     "prompt.caral.coast-valley-and-mounds": {
       "lessonId": "lesson.caral.andean-urbanism",
