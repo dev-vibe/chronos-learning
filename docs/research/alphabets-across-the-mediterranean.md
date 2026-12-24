@@ -24,7 +24,7 @@ People who met across the Mediterranean could take home a way of writing and cha
 **Decision-changing caveat**  
 The jug itself may have been the prize. We can read the dancer’s praise much better than the ending. We can also trace the letters more confidently than we can name the first person or port where the change took place.
 
-[Research packet](#recent-challenge-audit-stages-3a3b) · **Decision status** — Awaiting Carlin. Approve the direction or flag a change by number.
+[Research packet](#recent-challenge-audit-stages-3a3b) · **Decision status** — Direction approved. Prototype review pending.
 
 ## Work boundary
 
@@ -126,6 +126,6 @@ Searches spanned the 1976–2026 debate, including explicit 2025–26 searches, 
 
 **Packet shared (date/link)** — 2026-12-23 via [draft PR #125](https://github.com/dev-vibe/chronos-learning/pull/125) and the parallel lesson review.
 
-**Product-owner response (date and reference)** — Pending.
+**Product-owner response (date and reference)** — On 2026-12-24 Carlin replied “approved, all six” to the six direction packets, including [this version](https://github.com/dev-vibe/chronos-learning/blob/1c5a592a032e6fce1d958cee0ba959ce57581cae/docs/research/alphabets-across-the-mediterranean.md).  
 
-**Follow-up research and disposition** — None requested. Stop at direction review.
+**Follow-up research and disposition** — No changes requested. Proceed to the unpublished prototype.
