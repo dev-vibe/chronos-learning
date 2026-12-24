@@ -21,7 +21,7 @@ The letters and carving concern **different people**. The governor proposed a sp
 
 Approve this direction or flag a change by number.
 
-[Research packet](#recent-challenge-audit-stages-3a3b) · Decision status: awaiting Carlin’s direction.
+[Research packet](#recent-challenge-audit-stages-3a3b) · **Decision status** — Direction approved. Prototype review pending.
 
 ## Work boundary
 
@@ -118,5 +118,5 @@ Across the 1976–2026 window, searches included “SAA 19 081 barley Arrapha,�
 
 **Packet shared (date/link)** — 2026-12-23 · [Draft PR #126](https://github.com/dev-vibe/chronos-learning/pull/126), with a permalink to this revision.
 
-**Product-owner response (date and reference)** — Pending.  
-**Follow-up research and disposition** — Await direction before Stage 4.
+**Product-owner response (date and reference)** — On 2026-12-24 Carlin replied “approved, all six” to the six direction packets, including [this version](https://github.com/dev-vibe/chronos-learning/blob/ebdb18d827cfcc0caf91fffb186bdff0bdf7a12c/docs/research/assyria-empire-and-deportation.md).  
+**Follow-up research and disposition** — No changes requested. Proceed to the unpublished prototype.
