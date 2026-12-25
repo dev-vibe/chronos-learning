@@ -1,8 +1,8 @@
 # 95 · The Columbian Exchange
 
-[All directions](README.md) · c. 1492–1700 CE · **Open for direction review**
+[All directions](README.md) · c. 1492–1700 CE · **Eligible for drafting**
 
-## Proposed direction
+## Approved direction
 
 Two crops crossed the Atlantic in opposite directions. One could change what a family cooked. The other changed who controlled whole stretches of Caribbean land.
 
@@ -67,7 +67,7 @@ Forced labor and colonial losses. Broad regional comparison.
 
 ### Production boundary
 
-Carlin requested a single review of the remaining roster on 24 December 2026. Carlin is the accountable reviewer. No approval recorded here. This is a proposal only, with no learner text, final media, completion or release changes.
+Carlin approved all 142 research directions on 24 December 2026 with “approve all” in the Chronos World History review, against [the submitted set](https://github.com/dev-vibe/chronos-learning/tree/f1abd282c5c0badfe4387731a7c1b5ac4193568e/docs/research/world-history-directions). This records direction approval only. Existing holds and merge dependencies remain in force. Prototype, media and release decisions are separate.
 
 `lesson.columbian-exchange.people-plants-pathogens` · [Queue order 900](../../content/lesson-production-queue.md) · [Review PR #146](https://github.com/dev-vibe/chronos-learning/pull/146)
 

@@ -1,8 +1,8 @@
 # 134 · Evolution, Germs, and Modern Medicine
 
-[All directions](README.md) · c. 1850–1914 CE · **Open for direction review**
+[All directions](README.md) · c. 1850–1914 CE · **Eligible for drafting**
 
-## Proposed direction
+## Approved direction
 
 A pigeon with a magnificent tail and another bred for its beak looked like different species. Darwin argued that both descended from the same wild bird.
 
@@ -69,7 +69,7 @@ Why simple claims about complex human traits were unsound.
 
 ### Production boundary
 
-Carlin requested a single review of the remaining roster on 24 December 2026. Carlin is the accountable reviewer. No approval recorded here. This is a proposal only, with no learner text, final media, completion or release changes.
+Carlin approved all 142 research directions on 24 December 2026 with “approve all” in the Chronos World History review, against [the submitted set](https://github.com/dev-vibe/chronos-learning/tree/f1abd282c5c0badfe4387731a7c1b5ac4193568e/docs/research/world-history-directions). This records direction approval only. Existing holds and merge dependencies remain in force. Prototype, media and release decisions are separate.
 
 `lesson.science.evolution-germs-and-modern-medicine` · [Queue order 1290](../../content/lesson-production-queue.md) · [Review PR #146](https://github.com/dev-vibe/chronos-learning/pull/146)
 

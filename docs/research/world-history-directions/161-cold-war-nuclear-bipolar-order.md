@@ -1,8 +1,8 @@
 # 161 · The Cold War and a Nuclear Bipolar Order
 
-[All directions](README.md) · c. 1945–1962 CE · **Open for direction review**
+[All directions](README.md) · c. 1945–1962 CE · **Eligible for drafting**
 
-## Proposed direction
+## Approved direction
 
 Coal came to West Berlin by airplane. A city was trying to get through winter with fuel delivered a plane at a time.
 
@@ -62,7 +62,7 @@ Comparative account of competing aid systems.
 
 ### Production boundary
 
-Carlin requested a single review of the remaining roster on 24 December 2026. Carlin is the accountable reviewer. No approval recorded here. This is a proposal only, with no learner text, final media, completion or release changes.
+Carlin approved all 142 research directions on 24 December 2026 with “approve all” in the Chronos World History review, against [the submitted set](https://github.com/dev-vibe/chronos-learning/tree/f1abd282c5c0badfe4387731a7c1b5ac4193568e/docs/research/world-history-directions). This records direction approval only. Existing holds and merge dependencies remain in force. Prototype, media and release decisions are separate.
 
 `lesson.cold-war.nuclear-bipolar-order` · [Queue order 1560](../../content/lesson-production-queue.md) · [Review PR #146](https://github.com/dev-vibe/chronos-learning/pull/146)
 

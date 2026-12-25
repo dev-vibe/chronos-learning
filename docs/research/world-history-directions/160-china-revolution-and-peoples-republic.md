@@ -1,8 +1,8 @@
 # 160 · The Chinese Revolution and the People's Republic
 
-[All directions](README.md) · 1945–1949 CE · **Open for direction review**
+[All directions](README.md) · 1945–1949 CE · **Eligible for drafting**
 
-## Proposed direction
+## Approved direction
 
 When Japan surrendered in 1945, two Chinese armies claimed the right to decide what happened next.
 
@@ -62,7 +62,7 @@ UK educational synthesis of competing pressures, not a village survey.
 
 ### Production boundary
 
-Carlin requested a single review of the remaining roster on 24 December 2026. Carlin is the accountable reviewer. No approval recorded here. This is a proposal only, with no learner text, final media, completion or release changes.
+Carlin approved all 142 research directions on 24 December 2026 with “approve all” in the Chronos World History review, against [the submitted set](https://github.com/dev-vibe/chronos-learning/tree/f1abd282c5c0badfe4387731a7c1b5ac4193568e/docs/research/world-history-directions). This records direction approval only. Existing holds and merge dependencies remain in force. Prototype, media and release decisions are separate.
 
 `lesson.china.revolution-and-peoples-republic` · [Queue order 1550](../../content/lesson-production-queue.md) · [Review PR #146](https://github.com/dev-vibe/chronos-learning/pull/146)
 

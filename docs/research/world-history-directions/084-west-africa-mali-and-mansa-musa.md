@@ -1,8 +1,8 @@
 # 84 · Mali, Mansa Musa, and a Scholarly Sahel
 
-[All directions](README.md) · c. 1230–1500 CE · **Open for direction review**
+[All directions](README.md) · c. 1230–1500 CE · **Eligible for drafting**
 
-## Proposed direction
+## Approved direction
 
 In Cairo an official asked Mali’s king to bow. In a story told years later, Musa found a way to bow to God while keeping his dignity as a ruler.
 
@@ -67,7 +67,7 @@ Learning in the fifteenth and sixteenth centuries. Buildings were restored.
 
 ### Production boundary
 
-Carlin requested a single review of the remaining roster on 24 December 2026. Carlin is the accountable reviewer. No approval recorded here. This is a proposal only, with no learner text, final media, completion or release changes.
+Carlin approved all 142 research directions on 24 December 2026 with “approve all” in the Chronos World History review, against [the submitted set](https://github.com/dev-vibe/chronos-learning/tree/f1abd282c5c0badfe4387731a7c1b5ac4193568e/docs/research/world-history-directions). This records direction approval only. Existing holds and merge dependencies remain in force. Prototype, media and release decisions are separate.
 
 `lesson.west-africa.mali-and-mansa-musa` · [Queue order 790](../../content/lesson-production-queue.md) · [Review PR #146](https://github.com/dev-vibe/chronos-learning/pull/146)
 

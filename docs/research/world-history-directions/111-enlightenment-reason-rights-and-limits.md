@@ -1,8 +1,8 @@
 # 111 · Enlightenment Arguments: Reason, Rights, and Limits
 
-[All directions](README.md) · c. 1680–1789 CE · **Open for direction review**
+[All directions](README.md) · c. 1680–1789 CE · **Eligible for drafting**
 
-## Proposed direction
+## Approved direction
 
 In 1777 Black petitioners in Massachusetts told legislators that every argument the Americans used against Britain made an even stronger case for their own freedom.
 
@@ -68,7 +68,7 @@ Political theory for comparison. No proof that petitioners read a particular edi
 
 ### Production boundary
 
-Carlin requested a single review of the remaining roster on 24 December 2026. Carlin is the accountable reviewer. No approval recorded here. This is a proposal only, with no learner text, final media, completion or release changes.
+Carlin approved all 142 research directions on 24 December 2026 with “approve all” in the Chronos World History review, against [the submitted set](https://github.com/dev-vibe/chronos-learning/tree/f1abd282c5c0badfe4387731a7c1b5ac4193568e/docs/research/world-history-directions). This records direction approval only. Existing holds and merge dependencies remain in force. Prototype, media and release decisions are separate.
 
 `lesson.enlightenment.reason-rights-and-limits` · [Queue order 1060](../../content/lesson-production-queue.md) · [Review PR #146](https://github.com/dev-vibe/chronos-learning/pull/146)
 

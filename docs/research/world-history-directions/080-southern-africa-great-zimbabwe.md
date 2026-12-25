@@ -2,7 +2,7 @@
 
 [All directions](README.md) · c. 1100–1450 CE · **Merge dependency**
 
-## Proposed direction
+## Approved direction
 
 Someone excavating Great Zimbabwe called a small pot a model bowl. A later team recognized equipment for working gold.
 
@@ -65,7 +65,7 @@ Local livelihoods and foreign links. The household model interprets a disturbed 
 
 ### Production boundary
 
-Carlin requested a single review of the remaining roster on 24 December 2026. Carlin is the accountable reviewer. No approval recorded here. This is a proposal only, with no learner text, final media, completion or release changes.
+Carlin approved all 142 research directions on 24 December 2026 with “approve all” in the Chronos World History review, against [the submitted set](https://github.com/dev-vibe/chronos-learning/tree/f1abd282c5c0badfe4387731a7c1b5ac4193568e/docs/research/world-history-directions). This records direction approval only. Existing holds and merge dependencies remain in force. Prototype, media and release decisions are separate.
 
 `lesson.southern-africa.great-zimbabwe` · [Queue order 750](../../content/lesson-production-queue.md) · [Review PR #146](https://github.com/dev-vibe/chronos-learning/pull/146)
 

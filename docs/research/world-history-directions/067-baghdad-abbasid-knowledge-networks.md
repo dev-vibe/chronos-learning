@@ -1,8 +1,8 @@
 # 67 · Baghdad and Abbasid Knowledge Networks
 
-[All directions](README.md) · c. 750–1000 CE · **Open for direction review**
+[All directions](README.md) · c. 750–1000 CE · **Eligible for drafting**
 
-## Proposed direction
+## Approved direction
 
 A doctor translated a Greek book about the human body into Syriac. His nephew translated that version into Arabic. Then the uncle took the Arabic back to make corrections.
 
@@ -62,7 +62,7 @@ Other translation and revision projects. Attribution and survival vary by work.
 
 ### Production boundary
 
-Carlin requested a single review of the remaining roster on 24 December 2026. Carlin is the accountable reviewer. No approval recorded here. This is a proposal only, with no learner text, final media, completion or release changes.
+Carlin approved all 142 research directions on 24 December 2026 with “approve all” in the Chronos World History review, against [the submitted set](https://github.com/dev-vibe/chronos-learning/tree/f1abd282c5c0badfe4387731a7c1b5ac4193568e/docs/research/world-history-directions). This records direction approval only. Existing holds and merge dependencies remain in force. Prototype, media and release decisions are separate.
 
 `lesson.baghdad.abbasid-knowledge-networks` · [Queue order 620](../../content/lesson-production-queue.md) · [Review PR #146](https://github.com/dev-vibe/chronos-learning/pull/146)
 

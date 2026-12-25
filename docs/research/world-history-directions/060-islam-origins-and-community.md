@@ -1,8 +1,8 @@
 # 60 · The Origins of Islam
 
-[All directions](README.md) · c. 570–632 CE · **Open for direction review**
+[All directions](README.md) · c. 570–632 CE · **Eligible for drafting**
 
-## Proposed direction
+## Approved direction
 
 The calendar Muslims use begins with a journey. The community that left Mecca in 622 had to make a home among new neighbors.
 
@@ -63,7 +63,7 @@ Two leaves with passages from surahs 18–20. The 568–645 CE interval dates an
 
 ### Production boundary
 
-Carlin requested a single review of the remaining roster on 24 December 2026. Carlin is the accountable reviewer. No approval recorded here. This is a proposal only, with no learner text, final media, completion or release changes.
+Carlin approved all 142 research directions on 24 December 2026 with “approve all” in the Chronos World History review, against [the submitted set](https://github.com/dev-vibe/chronos-learning/tree/f1abd282c5c0badfe4387731a7c1b5ac4193568e/docs/research/world-history-directions). This records direction approval only. Existing holds and merge dependencies remain in force. Prototype, media and release decisions are separate.
 
 `lesson.islam.origins-and-community` · [Queue order 550](../../content/lesson-production-queue.md) · [Review PR #146](https://github.com/dev-vibe/chronos-learning/pull/146)
 

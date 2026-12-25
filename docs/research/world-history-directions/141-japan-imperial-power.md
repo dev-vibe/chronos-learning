@@ -1,8 +1,8 @@
 # 141 · Japan Becomes an Imperial Power
 
-[All directions](README.md) · 1894–1910 CE · **Open for direction review**
+[All directions](README.md) · 1894–1910 CE · **Eligible for drafting**
 
-## Proposed direction
+## Approved direction
 
 Korean envoys traveled to a peace conference at The Hague in 1907. They got their case into print but could not take part in the official meetings.
 
@@ -63,7 +63,7 @@ Korean objections, police bans and diplomatic consequences. Verify the exact leg
 
 ### Production boundary
 
-Carlin requested a single review of the remaining roster on 24 December 2026. Carlin is the accountable reviewer. No approval recorded here. This is a proposal only, with no learner text, final media, completion or release changes.
+Carlin approved all 142 research directions on 24 December 2026 with “approve all” in the Chronos World History review, against [the submitted set](https://github.com/dev-vibe/chronos-learning/tree/f1abd282c5c0badfe4387731a7c1b5ac4193568e/docs/research/world-history-directions). This records direction approval only. Existing holds and merge dependencies remain in force. Prototype, media and release decisions are separate.
 
 `lesson.japan.imperial-power` · [Queue order 1360](../../content/lesson-production-queue.md) · [Review PR #146](https://github.com/dev-vibe/chronos-learning/pull/146)
 

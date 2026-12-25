@@ -1,8 +1,8 @@
 # 113 · The American Revolution and a Contested Constitution
 
-[All directions](README.md) · 1765–1789 CE · **Open for direction review**
+[All directions](README.md) · 1765–1789 CE · **Eligible for drafting**
 
-## Proposed direction
+## Approved direction
 
 During the Revolution a treaty raised the possibility that a state led by the Delaware Nation could have a seat in Congress. It came with a condition.
 
@@ -68,7 +68,7 @@ State bargaining and slavery. Delegates’ interests dominate this history.
 
 ### Production boundary
 
-Carlin requested a single review of the remaining roster on 24 December 2026. Carlin is the accountable reviewer. No approval recorded here. This is a proposal only, with no learner text, final media, completion or release changes.
+Carlin approved all 142 research directions on 24 December 2026 with “approve all” in the Chronos World History review, against [the submitted set](https://github.com/dev-vibe/chronos-learning/tree/f1abd282c5c0badfe4387731a7c1b5ac4193568e/docs/research/world-history-directions). This records direction approval only. Existing holds and merge dependencies remain in force. Prototype, media and release decisions are separate.
 
 `lesson.america.revolution-and-constitution` · [Queue order 1080](../../content/lesson-production-queue.md) · [Review PR #146](https://github.com/dev-vibe/chronos-learning/pull/146)
 

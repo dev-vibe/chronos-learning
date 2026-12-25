@@ -2,7 +2,7 @@
 
 [All directions](README.md) · c. 10,900–9700 BCE · **Research hold**
 
-## Proposed direction
+## Approved direction
 
 A gazelle’s tooth grew layer by layer during the last cold spell of the Ice Age. Each strip of enamel kept a record of a different part of the year.
 
@@ -79,7 +79,7 @@ Counterargument about origin of particles. A response by advocates, not independ
 
 ### Production boundary
 
-Carlin requested a single review of the remaining roster on 24 December 2026. Carlin is the accountable reviewer. No approval recorded here. This is a proposal only, with no learner text, final media, completion or release changes.
+Carlin approved all 142 research directions on 24 December 2026 with “approve all” in the Chronos World History review, against [the submitted set](https://github.com/dev-vibe/chronos-learning/tree/f1abd282c5c0badfe4387731a7c1b5ac4193568e/docs/research/world-history-directions). This records direction approval only. Existing holds and merge dependencies remain in force. Prototype, media and release decisions are separate.
 
 `lesson.climate.holocene-transition` · [Queue order 190](../../content/lesson-production-queue.md) · [Review PR #146](https://github.com/dev-vibe/chronos-learning/pull/146)
 

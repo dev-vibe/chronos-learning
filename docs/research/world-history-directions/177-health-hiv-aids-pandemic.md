@@ -1,8 +1,8 @@
 # 177 · The HIV/AIDS Pandemic
 
-[All directions](README.md) · c. 1981–2005 CE · **Open for direction review**
+[All directions](README.md) · c. 1981–2005 CE · **Eligible for drafting**
 
-## Proposed direction
+## Approved direction
 
 The medicine was offered free. South African activists still had to go to court to get it into more hospitals.
 
@@ -77,7 +77,7 @@ Contemporary discussion of fees and access. A policy recommendation cannot show 
 
 ### Production boundary
 
-Carlin requested a single review of the remaining roster on 24 December 2026. Carlin is the accountable reviewer. No approval recorded here. This is a proposal only, with no learner text, final media, completion or release changes.
+Carlin approved all 142 research directions on 24 December 2026 with “approve all” in the Chronos World History review, against [the submitted set](https://github.com/dev-vibe/chronos-learning/tree/f1abd282c5c0badfe4387731a7c1b5ac4193568e/docs/research/world-history-directions). This records direction approval only. Existing holds and merge dependencies remain in force. Prototype, media and release decisions are separate.
 
 `lesson.health.hiv-aids-pandemic` · [Queue order 1720](../../content/lesson-production-queue.md) · [Review PR #146](https://github.com/dev-vibe/chronos-learning/pull/146)
 

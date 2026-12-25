@@ -1,8 +1,8 @@
 # 156 · The United Nations and a Postwar Economic Order
 
-[All directions](README.md) · 1944–1948 CE · **Open for direction review**
+[All directions](README.md) · 1944–1948 CE · **Eligible for drafting**
 
-## Proposed direction
+## Approved direction
 
 A country could lose a vote in the United Nations General Assembly and still block a decision in the much smaller Security Council.
 
@@ -63,7 +63,7 @@ Institutional account of planned financial roles, not a measure of recovery.
 
 ### Production boundary
 
-Carlin requested a single review of the remaining roster on 24 December 2026. Carlin is the accountable reviewer. No approval recorded here. This is a proposal only, with no learner text, final media, completion or release changes.
+Carlin approved all 142 research directions on 24 December 2026 with “approve all” in the Chronos World History review, against [the submitted set](https://github.com/dev-vibe/chronos-learning/tree/f1abd282c5c0badfe4387731a7c1b5ac4193568e/docs/research/world-history-directions). This records direction approval only. Existing holds and merge dependencies remain in force. Prototype, media and release decisions are separate.
 
 `lesson.postwar.un-and-global-economic-order` · [Queue order 1510](../../content/lesson-production-queue.md) · [Review PR #146](https://github.com/dev-vibe/chronos-learning/pull/146)
 

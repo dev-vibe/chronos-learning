@@ -1,8 +1,8 @@
 # 53 · Debate, Logic, and Knowledge in Classical India
 
-[All directions](README.md) · c. 200–700 CE · **Open for direction review**
+[All directions](README.md) · c. 200–700 CE · **Eligible for drafting**
 
-## Proposed direction
+## Approved direction
 
 A wisp rises above a distant hill. The person beside you agrees there is smoke. They still want you to prove there is a fire.
 
@@ -62,7 +62,7 @@ Establishes multiple uses in debate. Shared examples alone do not settle school 
 
 ### Production boundary
 
-Carlin requested a single review of the remaining roster on 24 December 2026. Carlin is the accountable reviewer. No approval recorded here. This is a proposal only, with no learner text, final media, completion or release changes.
+Carlin approved all 142 research directions on 24 December 2026 with “approve all” in the Chronos World History review, against [the submitted set](https://github.com/dev-vibe/chronos-learning/tree/f1abd282c5c0badfe4387731a7c1b5ac4193568e/docs/research/world-history-directions). This records direction approval only. Existing holds and merge dependencies remain in force. Prototype, media and release decisions are separate.
 
 `lesson.india.classical-debate-logic-and-knowledge` · [Queue order 480](../../content/lesson-production-queue.md) · [Review PR #146](https://github.com/dev-vibe/chronos-learning/pull/146)
 

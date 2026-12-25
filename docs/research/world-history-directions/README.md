@@ -1,16 +1,16 @@
-# World History · 142 proposed lesson directions
+# World History · 142 approved lesson directions
 
-**24 December 2026 · Carlin’s editorial review**
+**24 December 2026 · Direction approval**
 
 The 185-lesson sequence has 26 [published lessons](../../../content/journeys/world-history.ts), 16 [approved prototypes](https://github.com/dev-vibe/chronos-learning/pull/145) in the coordinated preview and [lesson 24](https://github.com/dev-vibe/chronos-learning/pull/117) in its own preview. The remaining 142 proposals are here. Each numbered link opens one decision card and its research packet.
 
 ## Decision
 
-Review the proposed openings, historical explanations and limits together. A single approval can cover the set with exceptions by lesson number. Direction approval keeps all existing holds in place. It authorizes no release.
+Carlin approved all 142 research directions on 24 December 2026 with “approve all” in the Chronos World History review, against [the submitted set](https://github.com/dev-vibe/chronos-learning/tree/f1abd282c5c0badfe4387731a7c1b5ac4193568e/docs/research/world-history-directions). This records direction approval only. Existing holds and merge dependencies remain in force. Prototype, media and release decisions are separate.
 
-**115 open directions** · **10 waiting on earlier merges** · **17 research holds**
+**115 eligible for drafting** · **10 waiting on earlier merges** · **17 research holds**
 
-The 27 dependent or held proposals are for advance review only. The [production queue](../../content/lesson-production-queue.md) continues to control eligibility. The [roster](../../content/data/world-spine-canonical-roster.csv) sets the order. No production slots are claimed by this collection. Open individual production branches from the current main branch when advancing eligible lessons.
+The 27 dependent or held proposals remain on hold for production. The [production queue](../../content/lesson-production-queue.md) continues to control eligibility. The [roster](../../content/data/world-spine-canonical-roster.csv) sets the order. No production slots are claimed by this collection. Open individual production branches from the current main branch when advancing eligible lessons.
 
 ## Research and review limits
 

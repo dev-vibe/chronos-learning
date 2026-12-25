@@ -1,8 +1,8 @@
 # 182 · The Global Financial Crisis
 
-[All directions](README.md) · 2007–2012 CE · **Open for direction review**
+[All directions](README.md) · 2007–2012 CE · **Eligible for drafting**
 
-## Proposed direction
+## Approved direction
 
 A British bank that lent money to British homebuyers ran into trouble when American mortgage losses frightened lenders.
 
@@ -68,7 +68,7 @@ US macroeconomic context, not evidence about a single UK balance sheet.
 
 ### Production boundary
 
-Carlin requested a single review of the remaining roster on 24 December 2026. Carlin is the accountable reviewer. No approval recorded here. This is a proposal only, with no learner text, final media, completion or release changes.
+Carlin approved all 142 research directions on 24 December 2026 with “approve all” in the Chronos World History review, against [the submitted set](https://github.com/dev-vibe/chronos-learning/tree/f1abd282c5c0badfe4387731a7c1b5ac4193568e/docs/research/world-history-directions). This records direction approval only. Existing holds and merge dependencies remain in force. Prototype, media and release decisions are separate.
 
 `lesson.economy.global-financial-crisis` · [Queue order 1770](../../content/lesson-production-queue.md) · [Review PR #146](https://github.com/dev-vibe/chronos-learning/pull/146)
 

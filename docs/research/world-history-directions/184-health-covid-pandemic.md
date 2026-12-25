@@ -2,7 +2,7 @@
 
 [All directions](README.md) · 2019–2023 CE · **Research hold**
 
-## Proposed direction
+## Approved direction
 
 In February 2021 a shipment of 600,000 vaccine doses arrived in Ghana. Millions of people around the world still had no idea when their turn would come.
 
@@ -86,7 +86,7 @@ Contemporaneous statement of what was known about transmission and what still ne
 
 ### Production boundary
 
-Carlin requested a single review of the remaining roster on 24 December 2026. Carlin is the accountable reviewer. No approval recorded here. This is a proposal only, with no learner text, final media, completion or release changes.
+Carlin approved all 142 research directions on 24 December 2026 with “approve all” in the Chronos World History review, against [the submitted set](https://github.com/dev-vibe/chronos-learning/tree/f1abd282c5c0badfe4387731a7c1b5ac4193568e/docs/research/world-history-directions). This records direction approval only. Existing holds and merge dependencies remain in force. Prototype, media and release decisions are separate.
 
 `lesson.health.covid-pandemic` · [Queue order 1790](../../content/lesson-production-queue.md) · [Review PR #146](https://github.com/dev-vibe/chronos-learning/pull/146)
 

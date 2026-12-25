@@ -2,7 +2,7 @@
 
 [All directions](README.md) · c. 1000–586 BCE · **Research hold**
 
-## Proposed direction
+## Approved direction
 
 An Assyrian king had artists carve an attack on a hill town into his palace wall. At Lachish the attackers’ ramp still climbs the hill.
 
@@ -73,7 +73,7 @@ Reviews the case for a disputed restoration. The clear name Israel and the fragm
 
 ### Production boundary
 
-Carlin requested a single review of the remaining roster on 24 December 2026. Carlin is the accountable reviewer. No approval recorded here. This is a proposal only, with no learner text, final media, completion or release changes.
+Carlin approved all 142 research directions on 24 December 2026 with “approve all” in the Chronos World History review, against [the submitted set](https://github.com/dev-vibe/chronos-learning/tree/f1abd282c5c0badfe4387731a7c1b5ac4193568e/docs/research/world-history-directions). This records direction approval only. Existing holds and merge dependencies remain in force. Prototype, media and release decisions are separate.
 
 `lesson.levant.israel-judah-evidence` · [Queue order 250](../../content/lesson-production-queue.md) · [Review PR #146](https://github.com/dev-vibe/chronos-learning/pull/146)
 

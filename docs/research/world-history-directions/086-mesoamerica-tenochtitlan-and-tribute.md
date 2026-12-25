@@ -1,8 +1,8 @@
 # 86 · Tenochtitlan and the Mexica Tribute Empire
 
-[All directions](README.md) · 1325–1521 CE · **Open for direction review**
+[All directions](README.md) · 1325–1521 CE · **Eligible for drafting**
 
-## Proposed direction
+## Approved direction
 
 An island city received regular deliveries of maize from towns its armies had beaten. A painter recorded what people owed.
 
@@ -68,7 +68,7 @@ Lake agriculture and connections. Avoid its misleading floating barge descriptio
 
 ### Production boundary
 
-Carlin requested a single review of the remaining roster on 24 December 2026. Carlin is the accountable reviewer. No approval recorded here. This is a proposal only, with no learner text, final media, completion or release changes.
+Carlin approved all 142 research directions on 24 December 2026 with “approve all” in the Chronos World History review, against [the submitted set](https://github.com/dev-vibe/chronos-learning/tree/f1abd282c5c0badfe4387731a7c1b5ac4193568e/docs/research/world-history-directions). This records direction approval only. Existing holds and merge dependencies remain in force. Prototype, media and release decisions are separate.
 
 `lesson.mesoamerica.tenochtitlan-and-tribute` · [Queue order 810](../../content/lesson-production-queue.md) · [Review PR #146](https://github.com/dev-vibe/chronos-learning/pull/146)
 

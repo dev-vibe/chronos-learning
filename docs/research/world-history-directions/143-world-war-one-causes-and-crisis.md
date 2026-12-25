@@ -1,8 +1,8 @@
 # 143 · Why the First World War Began
 
-[All directions](README.md) · c. 1871–1914 CE · **Open for direction review**
+[All directions](README.md) · c. 1871–1914 CE · **Eligible for drafting**
 
-## Proposed direction
+## Approved direction
 
 A month passed between the shooting in Sarajevo and Austria-Hungary's declaration of war. In that month, governments had choices.
 
@@ -63,7 +63,7 @@ Dates of demands and declarations. Use specialist account for attribution.
 
 ### Production boundary
 
-Carlin requested a single review of the remaining roster on 24 December 2026. Carlin is the accountable reviewer. No approval recorded here. This is a proposal only, with no learner text, final media, completion or release changes.
+Carlin approved all 142 research directions on 24 December 2026 with “approve all” in the Chronos World History review, against [the submitted set](https://github.com/dev-vibe/chronos-learning/tree/f1abd282c5c0badfe4387731a7c1b5ac4193568e/docs/research/world-history-directions). This records direction approval only. Existing holds and merge dependencies remain in force. Prototype, media and release decisions are separate.
 
 `lesson.world-war-one.causes-and-crisis` · [Queue order 1380](../../content/lesson-production-queue.md) · [Review PR #146](https://github.com/dev-vibe/chronos-learning/pull/146)
 

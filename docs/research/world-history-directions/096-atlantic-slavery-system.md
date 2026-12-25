@@ -1,8 +1,8 @@
 # 96 · The Atlantic Slave Trade Becomes a System
 
-[All directions](README.md) · c. 1500–1750 CE · **Open for direction review**
+[All directions](README.md) · c. 1500–1750 CE · **Eligible for drafting**
 
-## Proposed direction
+## Approved direction
 
 A king wrote to Portugal about people seized and sold from his own kingdom. He wanted the kidnappings stopped even as his court took part in the trade.
 
@@ -68,7 +68,7 @@ The two remedies differ. These translated excerpts describe royal policy and can
 
 ### Production boundary
 
-Carlin requested a single review of the remaining roster on 24 December 2026. Carlin is the accountable reviewer. No approval recorded here. This is a proposal only, with no learner text, final media, completion or release changes.
+Carlin approved all 142 research directions on 24 December 2026 with “approve all” in the Chronos World History review, against [the submitted set](https://github.com/dev-vibe/chronos-learning/tree/f1abd282c5c0badfe4387731a7c1b5ac4193568e/docs/research/world-history-directions). This records direction approval only. Existing holds and merge dependencies remain in force. Prototype, media and release decisions are separate.
 
 `lesson.atlantic.slavery-system` · [Queue order 910](../../content/lesson-production-queue.md) · [Review PR #146](https://github.com/dev-vibe/chronos-learning/pull/146)
 

@@ -1,8 +1,8 @@
 # 176 · 1989 and the Soviet Collapse
 
-[All directions](README.md) · 1980–1991 CE · **Open for direction review**
+[All directions](README.md) · 1980–1991 CE · **Eligible for drafting**
 
-## Proposed direction
+## Approved direction
 
 At a live press conference an East German official shuffled his papers. A reporter wanted to know when people could cross the border. His answer made it sound like they could go right away.
 
@@ -62,7 +62,7 @@ US diplomatic account of the dissolution and republic decisions.
 
 ### Production boundary
 
-Carlin requested a single review of the remaining roster on 24 December 2026. Carlin is the accountable reviewer. No approval recorded here. This is a proposal only, with no learner text, final media, completion or release changes.
+Carlin approved all 142 research directions on 24 December 2026 with “approve all” in the Chronos World History review, against [the submitted set](https://github.com/dev-vibe/chronos-learning/tree/f1abd282c5c0badfe4387731a7c1b5ac4193568e/docs/research/world-history-directions). This records direction approval only. Existing holds and merge dependencies remain in force. Prototype, media and release decisions are separate.
 
 `lesson.cold-war.1989-and-soviet-collapse` · [Queue order 1710](../../content/lesson-production-queue.md) · [Review PR #146](https://github.com/dev-vibe/chronos-learning/pull/146)
 
