@@ -9,13 +9,14 @@ export const wh49Review: LessonPrototypeReview = {
       "sectionId": "section.wh49.story1",
       "kind": "reconstruction",
       "purpose": "Lamplight falls on an untouched empty place beside diners breaking bread in a Corinthian home.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh49.supper"
     },
     {
       "sectionId": "section.wh49.story5",
       "kind": "evidence",
-      "purpose": "Read Paul’s complaint and remedy in the same letter. Which people do we hear about only because someone else spoke for them?",
-      "status": "planned"
+      "purpose": "Compare Paul’s complaint, the bread he recalls and his advice in 1 Corinthians 11. Identify whose voice is missing. The lesson uses native text in module.wh49.letter and module.wh49.voices, so no separate image is needed.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

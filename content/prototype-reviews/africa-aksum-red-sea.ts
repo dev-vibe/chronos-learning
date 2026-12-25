@@ -8,14 +8,30 @@ export const wh51Review: LessonPrototypeReview = {
     {
       "sectionId": "section.wh51.story1",
       "kind": "reconstruction",
-      "purpose": "A trader turns a small gold coin toward the light, with loaded boats in the harbor of Adulis.",
-      "status": "planned"
+      "purpose": "A trader turns a small coin toward the light near the anchorage at Adulis. Keep marks indistinct and the town back from the water.",
+      "status": "ready",
+      "mediaId": "media.wh51.anchorage"
     },
     {
       "sectionId": "section.wh51.story1",
       "kind": "evidence",
-      "purpose": "Compare the signs above Ezana with the royal image on the later Ebana coin, then locate the port separately.",
-      "status": "planned"
+      "purpose": "Locate the crescent and disc on the silver coin in Ezana’s name.",
+      "status": "ready",
+      "mediaId": "media.wh51.ezana-silver"
+    },
+    {
+      "sectionId": "section.wh51.story1",
+      "kind": "evidence",
+      "purpose": "Compare the gold coin’s crosses with the silver design. Keep the possibility of later production in Ezana’s name visible.",
+      "status": "ready",
+      "mediaId": "media.wh51.ezana-gold"
+    },
+    {
+      "sectionId": "section.wh51.story5",
+      "kind": "evidence",
+      "purpose": "Compare Ebana’s crown and grain with Ezana’s gold. Separate the photographed coin from the find in Yemen.",
+      "status": "ready",
+      "mediaId": "media.wh51.ebana-gold"
     }
   ],
   "productReview": {

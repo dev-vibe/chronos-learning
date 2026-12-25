@@ -1257,6 +1257,78 @@
       ]
     },
     {
+      "id": "media.wh49.supper",
+      "collection": "wh49",
+      "sourcePath": "public/images/wh49/supper.jpg",
+      "fallbackPath": "/images/optimized/wh49/supper.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.wh51.anchorage",
+      "collection": "wh51",
+      "sourcePath": "public/images/wh51/anchorage.jpg",
+      "fallbackPath": "/images/optimized/wh51/anchorage.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.wh51.ebana-gold",
+      "collection": "wh51",
+      "sourcePath": "public/images/wh51/ebana-gold.jpg",
+      "fallbackPath": "/images/optimized/wh51/ebana-gold.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.wh51.ezana-gold",
+      "collection": "wh51",
+      "sourcePath": "public/images/wh51/ezana-gold.jpg",
+      "fallbackPath": "/images/optimized/wh51/ezana-gold.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.wh51.ezana-silver",
+      "collection": "wh51",
+      "sourcePath": "public/images/wh51/ezana-silver.png",
+      "fallbackPath": "/images/optimized/wh51/ezana-silver.optimized.webp",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
+      "id": "media.wh52.screen",
+      "collection": "wh52",
+      "sourcePath": "public/images/wh52/screen.jpg",
+      "fallbackPath": "/images/optimized/wh52/screen.optimized.jpg",
+      "preset": "photo",
+      "widths": [
+        480,
+        960,
+        1600
+      ]
+    },
+    {
       "id": "media.wheels-metals.iceman-axe",
       "collection": "wheels-metals",
       "sourcePath": "public/images/wheels-metals/iceman-axe-blade.jpg",
