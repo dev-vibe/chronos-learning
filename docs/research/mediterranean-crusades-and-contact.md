@@ -71,17 +71,25 @@ source.wh79.ref1, source.wh79.ref2, source.wh79.ref3
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh79.story1 | source.wh79.ref2, source.wh79.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh79.story2 | source.wh79.ref1, source.wh79.ref2, source.wh79.ref3, source.wh79.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh79.story3 | source.wh79.ref1, source.wh79.ref2, source.wh79.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh79.story4 | source.wh79.ref3, source.wh79.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh79.story5 | source.wh79.ref2, source.wh79.ref3, source.wh79.ref4, source.wh79.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh79.clue1 | source.wh79.ref1, source.wh79.ref2, source.wh79.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh79.clue2 | source.wh79.ref1, source.wh79.ref2, source.wh79.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh79.clue3 | source.wh79.ref1, source.wh79.ref2, source.wh79.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh79.finding | source.wh79.ref1, source.wh79.ref2, source.wh79.ref3 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh79.story1 | source.wh79.ref2 | Passage — Introduction and passage on Abu Sa’d in the translation by Amir Ashur and Benjamin Outhwaite. The appeal to Fustat gives an approximate age, reports an exchange secondhand and says money had already been spent. The final paragraphs list costs for transport, provisions, guards and care, and give a customary ransom for three prisoners. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh79.story1 | source.wh79.ref5 | Passage — Document 1560, description and first lines of the recto. The writers acknowledge an earlier donation from Fustat and seek further help. The catalogue dates the appeal to summer 1100 and describes the cost of caring for people after release. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh79.story2 | source.wh79.ref1 | Passage — Chapter 27, from the failed ladder attack to the pursuit through the streets. Fulcher credits divine aid, describes the siege tower and bridge, and celebrates the attackers while reporting the killing of civilians. His account supplies a perspective on the battle, without establishing his presence there. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh79.story2 | source.wh79.ref2 | Passage — Introduction and passage on Abu Sa’d in the translation by Amir Ashur and Benjamin Outhwaite. The appeal to Fustat gives an approximate age, reports an exchange secondhand and says money had already been spent. The final paragraphs list costs for transport, provisions, guards and care, and give a customary ransom for three prisoners. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh79.story2 | source.wh79.ref3 | Passage — Document 5, textbook p. 85, PDF p. 15. Ibn Jubayr describes Muslim traders on the Damascus–Acre route, taxes on both sides, Arabic-speaking Christian clerks and upstairs lodging at the customs house in 1184. The lesson on textbook pp. 78–79 explains the armed pilgrimage and promise of forgiveness. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh79.story2 | source.wh79.ref4 | Passage — ‘The First Crusade’ places Urban II’s call in 1095 and dates the fall of Jerusalem after five weeks of siege. ‘Second and Third Crusade’ discusses Ibn Jubayr’s account of travel during hostilities. ‘Later Crusades’ records the loss of Acre in 1291. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh79.story3 | source.wh79.ref1 | Passage — Chapter 27, from the failed ladder attack to the pursuit through the streets. Fulcher credits divine aid, describes the siege tower and bridge, and celebrates the attackers while reporting the killing of civilians. His account supplies a perspective on the battle, without establishing his presence there. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh79.story3 | source.wh79.ref2 | Passage — Introduction and passage on Abu Sa’d in the translation by Amir Ashur and Benjamin Outhwaite. The appeal to Fustat gives an approximate age, reports an exchange secondhand and says money had already been spent. The final paragraphs list costs for transport, provisions, guards and care, and give a customary ransom for three prisoners. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh79.story3 | source.wh79.ref5 | Passage — Document 1560, description and first lines of the recto. The writers acknowledge an earlier donation from Fustat and seek further help. The catalogue dates the appeal to summer 1100 and describes the cost of caring for people after release. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh79.story4 | source.wh79.ref3 | Passage — Document 5, textbook p. 85, PDF p. 15. Ibn Jubayr describes Muslim traders on the Damascus–Acre route, taxes on both sides, Arabic-speaking Christian clerks and upstairs lodging at the customs house in 1184. The lesson on textbook pp. 78–79 explains the armed pilgrimage and promise of forgiveness. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh79.story4 | source.wh79.ref4 | Passage — ‘The First Crusade’ places Urban II’s call in 1095 and dates the fall of Jerusalem after five weeks of siege. ‘Second and Third Crusade’ discusses Ibn Jubayr’s account of travel during hostilities. ‘Later Crusades’ records the loss of Acre in 1291. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh79.story5 | source.wh79.ref2 | Passage — Introduction and passage on Abu Sa’d in the translation by Amir Ashur and Benjamin Outhwaite. The appeal to Fustat gives an approximate age, reports an exchange secondhand and says money had already been spent. The final paragraphs list costs for transport, provisions, guards and care, and give a customary ransom for three prisoners. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh79.story5 | source.wh79.ref3 | Passage — Document 5, textbook p. 85, PDF p. 15. Ibn Jubayr describes Muslim traders on the Damascus–Acre route, taxes on both sides, Arabic-speaking Christian clerks and upstairs lodging at the customs house in 1184. The lesson on textbook pp. 78–79 explains the armed pilgrimage and promise of forgiveness. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh79.story5 | source.wh79.ref4 | Passage — ‘The First Crusade’ places Urban II’s call in 1095 and dates the fall of Jerusalem after five weeks of siege. ‘Second and Third Crusade’ discusses Ibn Jubayr’s account of travel during hostilities. ‘Later Crusades’ records the loss of Acre in 1291. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh79.story5 | source.wh79.ref5 | Passage — Document 1560, description and first lines of the recto. The writers acknowledge an earlier donation from Fustat and seek further help. The catalogue dates the appeal to summer 1100 and describes the cost of caring for people after release. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -145,6 +153,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A reader in Fustat spreads out a much-traveled letter seeking money to free captives in Jerusalem. See source.wh79.ref2, source.wh79.ref5.
 
+Readings for the reconstruction · [source.wh79.ref2](<https://www.posenlibrary.com/entry/letter-capture-jerusalem>) · [source.wh79.ref5](<https://geniza.princeton.edu/en/documents/1560/>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined reader in Fustat, Egypt, unfolds the appeal of 1100 for help freeing captives from Jerusalem. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -153,17 +163,30 @@ An imagined reader in Fustat, Egypt, unfolds the appeal of 1100 for help freeing
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh79-hero.png) · Git blob aeb942f81f6f1c10b52631f710edbe1679aeeca5.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 Fustat, Egypt, circa 1100 CE in the Fatimid era. An intimate imagined scene in a Jewish household. A letter has come from Alexandria with an appeal for money to ransom people taken captive in Jerusalem. View diagonally down from beside the reader at a low dark wooden writing table. A middle-aged Egyptian Jewish man with a short graying dark beard in a plain ivory linen turban, washed indigo outer robe and flax tunic leans forward in quiet concern. See his intent downturned face in three-quarter profile just left of center as he spreads open one long hand-sized-width creased sheet of pale rag paper on the table, one hand gently flattening a fold, the other holding a curling corner. This much-traveled letter catches the strongest light in the center and is tilted toward him. Suggest dense faded ink lines only through broken indistinct brush marks. A few small dull gold dinars beside a worn purse near the page imply the choice he faces. A glazed turquoise ceramic inkpot on the edge of the table, woven rush floor mat. Across an open doorway to the right lies a sunlit courtyard of warm worn plaster and brick with a water jar and the luminous shadow of a palm frond. Subdued lapis shadows and amber light. An ordinary moment freighted with a hard decision. Anonymous imagined person and surroundings, no literal reproduction of a manuscript, no modern elements, no weapons, no religious emblems, no readable script, no montage.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A man in a white turban and blue robe smooths a creased letter beside three coins and an open purse. Sunlight falls across the page. Rights and final visual review are pending.
+Accepted for the illustrated draft. A man in a white turban and blue robe smooths a creased letter beside three coins and an open purse. Sunlight falls across the page.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 79](./art/wh79-hero.png) | ![Web copy for World History 79](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh79/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh79.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.mediterranean.crusades-and-contact) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.mediterranean.crusades-and-contact) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

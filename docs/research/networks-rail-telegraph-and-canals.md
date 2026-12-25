@@ -83,17 +83,22 @@ source.wh132.ref2, source.wh132.ref3, source.wh132.ref9
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh132.story1 | source.wh132.ref1, source.wh132.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh132.story2 | source.wh132.ref1, source.wh132.ref7, source.wh132.ref8, source.wh132.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh132.story3 | source.wh132.ref4, source.wh132.ref6, source.wh132.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh132.story4 | source.wh132.ref3, source.wh132.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh132.story5 | source.wh132.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh132.clue1 | source.wh132.ref2, source.wh132.ref3, source.wh132.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh132.clue2 | source.wh132.ref2, source.wh132.ref3, source.wh132.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh132.clue3 | source.wh132.ref2, source.wh132.ref3, source.wh132.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh132.finding | source.wh132.ref2, source.wh132.ref3, source.wh132.ref9 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh132.story1 | source.wh132.ref1 | Passage — The section on Porthcurno 150+1 names the June 1870 landing and the connections in Portugal, Gibraltar, Malta and Egypt. The Cable King exhibit identifies Investigator. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh132.story1 | source.wh132.ref6 | Passage — The introduction compares telegraph and earlier message speeds. In the Beginning identifies John Pender’s switch from Falmouth to Porthcurno and the steamer Investigator’s June 7, 1870 landing. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh132.story2 | source.wh132.ref1 | Passage — The section on Porthcurno 150+1 names the June 1870 landing and the connections in Portugal, Gibraltar, Malta and Egypt. The Cable King exhibit identifies Investigator. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh132.story2 | source.wh132.ref7 | Passage — The sections on cable code and Morse code explain how letters can be conveyed by coded electrical pulses. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh132.story2 | source.wh132.ref8 | Passage — The account describes the duties of operators on p. 93. The later passage on retransmission lists Malta, Suez and Aden among the stations handling a message between Bombay and London. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh132.story2 | source.wh132.ref9 | Passage — The notice dated June 14 describes service through Egypt and Aden to Bombay. The Bombay row lists £1 17s for ten words and a higher twenty-word charge. The final direction makes “Via Falmouth” a free routing instruction. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh132.story3 | source.wh132.ref4 | Passage — Chapter 5, summary, paragraphs 1–3. The November 1869 opening shortened Europe–Asia routes. Towage charges and variable winds in the Red Sea favored steam over sail compared with the route around the Cape of Good Hope. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh132.story3 | source.wh132.ref6 | Passage — The introduction compares telegraph and earlier message speeds. In the Beginning identifies John Pender’s switch from Falmouth to Porthcurno and the steamer Investigator’s June 7, 1870 landing. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh132.story3 | source.wh132.ref8 | Passage — The account describes the duties of operators on p. 93. The later passage on retransmission lists Malta, Suez and Aden among the stations handling a message between Bombay and London. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh132.story4 | source.wh132.ref3 | Passage — Royal Museums Greenwich, P&O/17/4. The title and object details describe three items from 1874 concerning a proposed canal route for the heavier mail serving India, China and Australia. The catalog gives no outcome. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh132.story4 | source.wh132.ref4 | Passage — Chapter 5, summary, paragraphs 1–3. The November 1869 opening shortened Europe–Asia routes. Towage charges and variable winds in the Red Sea favored steam over sail compared with the route around the Cape of Good Hope. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh132.story5 | source.wh132.ref5 | Passage — Smithsonian, On Time, sections Time Zones, Local Time and Standard Time. Local solar times, regional railroad times, the change on November 18, 1883, and gradual public adoption. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -157,6 +162,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Cable workers haul a heavy dark line from the surf onto a Cornish beach in 1870. See source.wh132.ref1, source.wh132.ref6.
 
+Readings for the reconstruction · [source.wh132.ref1](<https://pkporthcurno.com/pk-150/>) · [source.wh132.ref6](<https://pkporthcurno.com/collections/our-history/>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined view of workers landing the telegraph cable at Porthcurno, Cornwall, in June 1870. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -165,17 +172,30 @@ An imagined view of workers landing the telegraph cable at Porthcurno, Cornwall,
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh132-hero.png) · Git blob 22e2e810f138680ed0932934e7ab7084a755ed45.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 An imaginative historical reconstruction on the pale shell sand of Porthcurno cove, Cornwall, southwestern England, June 1870. Catch the instant a wave slides back and a crew of five adult Victorian cable workers heave together to haul a single continuous, heavy, wet black submarine telegraph cable from the surf up onto the beach. We look along the beach from just above the water in a strong side view, sea to the left, land on the right. A wrist-thick dark line emerges from the shining green water on the left, passes through their low gripping hands in a single diagonal to the right. Balanced convincing weight and effort, feet dug into wet sand, bent knees, bodies straining inland, one man glances back to time the next pull. Distinct anonymous individuals, rolled up coarse shirtsleeves, cream and dull madder, navy gansey, braces, dark high-waisted work trousers with rolled cuffs, a wool cap or two. Reflected light from foam under their chins. Behind them a distant small dark-hulled 1860s cable steamer with masts and one narrow smokestack lies offshore at left in sea haze. Broken granite headland with brown-green turf behind at right. Pearly clouds open onto a pool of June sun blazing on turquoise water and on the men's sleeves. Cool lilac shadows and amber reflections in the foreground. Spacious Atlantic light. Paint the weight and the teamwork above all. No modern infrastructure or equipment, no text or signatures.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Five workers brace their feet in the surf and pull a dripping black cable up a sandy beach. A steamship lies offshore. Rights and final visual review are pending.
+Accepted for the illustrated draft. Five workers brace their feet in the surf and pull a dripping black cable up a sandy beach. A steamship lies offshore.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 132](./art/wh132-hero.png) | ![Web copy for World History 132](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh132/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh132.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.networks.rail-telegraph-and-canals) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.networks.rail-telegraph-and-canals) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

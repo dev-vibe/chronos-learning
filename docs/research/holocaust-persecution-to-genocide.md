@@ -80,17 +80,26 @@ source.wh153.ref1, source.wh153.ref3, source.wh153.ref7
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh153.story1 | source.wh153.ref1, source.wh153.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh153.story2 | source.wh153.ref2, source.wh153.ref4, source.wh153.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh153.story3 | source.wh153.ref1, source.wh153.ref4, source.wh153.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh153.story4 | source.wh153.ref1, source.wh153.ref2, source.wh153.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh153.story5 | source.wh153.ref1, source.wh153.ref3, source.wh153.ref4, source.wh153.ref6, source.wh153.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh153.clue1 | source.wh153.ref1, source.wh153.ref3, source.wh153.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh153.clue2 | source.wh153.ref1, source.wh153.ref3, source.wh153.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh153.clue3 | source.wh153.ref1, source.wh153.ref3, source.wh153.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh153.finding | source.wh153.ref1, source.wh153.ref3, source.wh153.ref7 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh153.story1 | source.wh153.ref1 | Passage — Opening and ‘The Archivists’ explain the Sabbath meetings and Ringelblum’s network. ‘Creating a Historical Record’ lists drawings, food cards, doorbell codes, German notices and personal appeals. ‘Burying the Archive’ and ‘Recovering the Archive’ identify the school, ten boxes, two cans, surviving search leaders and missing third collection. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh153.story1 | source.wh153.ref3 | Passage — Anna Majchrowska’s opening and the account of construction at 68 Nowolipki identify the December 1950 chance discovery. The paragraphs following the photograph of the can compare preservation in airtight cans with the earlier find and give the approximate page count. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh153.story2 | source.wh153.ref2 | Passage — ‘Persecution of Jews in the 1930s’ and ‘World War II’ cover laws, coercion and occupation. ‘Systematic Mass Murder of Jews’ dates the invasion of the Soviet Union, escalation of shootings, planning for genocide across Europe and killing centers. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh153.story2 | source.wh153.ref4 | Passage — Anna Majchrowska’s profiles of Nachum Grzywacz and Dawid Graber describe the kitchen, recruitment, sorting and packing. Nachum’s July 30 testament asks readers to remember his name. His profile records his diary in the last box and his death that summer. The opening dates the burial to August 3, 1942. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh153.story2 | source.wh153.ref5 | Passage — The October 1940 decree and November closure paragraphs describe the guarded wall. The food allotment passage explains starvation and disease. The July 22 to September 21, 1942 account gives about 265,000 deportees to Treblinka. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh153.story3 | source.wh153.ref1 | Passage — Opening and ‘The Archivists’ explain the Sabbath meetings and Ringelblum’s network. ‘Creating a Historical Record’ lists drawings, food cards, doorbell codes, German notices and personal appeals. ‘Burying the Archive’ and ‘Recovering the Archive’ identify the school, ten boxes, two cans, surviving search leaders and missing third collection. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh153.story3 | source.wh153.ref4 | Passage — Anna Majchrowska’s profiles of Nachum Grzywacz and Dawid Graber describe the kitchen, recruitment, sorting and packing. Nachum’s July 30 testament asks readers to remember his name. His profile records his diary in the last box and his death that summer. The opening dates the burial to August 3, 1942. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh153.story3 | source.wh153.ref5 | Passage — The October 1940 decree and November closure paragraphs describe the guarded wall. The food allotment passage explains starvation and disease. The July 22 to September 21, 1942 account gives about 265,000 deportees to Treblinka. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh153.story4 | source.wh153.ref1 | Passage — Opening and ‘The Archivists’ explain the Sabbath meetings and Ringelblum’s network. ‘Creating a Historical Record’ lists drawings, food cards, doorbell codes, German notices and personal appeals. ‘Burying the Archive’ and ‘Recovering the Archive’ identify the school, ten boxes, two cans, surviving search leaders and missing third collection. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh153.story4 | source.wh153.ref2 | Passage — ‘Persecution of Jews in the 1930s’ and ‘World War II’ cover laws, coercion and occupation. ‘Systematic Mass Murder of Jews’ dates the invasion of the Soviet Union, escalation of shootings, planning for genocide across Europe and killing centers. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh153.story4 | source.wh153.ref5 | Passage — The October 1940 decree and November closure paragraphs describe the guarded wall. The food allotment passage explains starvation and disease. The July 22 to September 21, 1942 account gives about 265,000 deportees to Treblinka. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh153.story5 | source.wh153.ref1 | Passage — Opening and ‘The Archivists’ explain the Sabbath meetings and Ringelblum’s network. ‘Creating a Historical Record’ lists drawings, food cards, doorbell codes, German notices and personal appeals. ‘Burying the Archive’ and ‘Recovering the Archive’ identify the school, ten boxes, two cans, surviving search leaders and missing third collection. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh153.story5 | source.wh153.ref3 | Passage — Anna Majchrowska’s opening and the account of construction at 68 Nowolipki identify the December 1950 chance discovery. The paragraphs following the photograph of the can compare preservation in airtight cans with the earlier find and give the approximate page count. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh153.story5 | source.wh153.ref4 | Passage — Anna Majchrowska’s profiles of Nachum Grzywacz and Dawid Graber describe the kitchen, recruitment, sorting and packing. Nachum’s July 30 testament asks readers to remember his name. His profile records his diary in the last box and his death that summer. The opening dates the burial to August 3, 1942. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh153.story5 | source.wh153.ref6 | Passage — Opening definition and key facts identify Nazi Germany, allies and collaborators, the period 1933–1945 and the murder of six million European Jews. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh153.story5 | source.wh153.ref8 | Passage — Eleonora Bergman compares damp box contents to sealed cans, estimates nearly 8,000 pages and cards and explains that the burial date is inferred from the dates on documents. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -154,6 +163,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A teacher and two young helpers fit papers into metal boxes in a cellar in the Warsaw ghetto. See source.wh153.ref1, source.wh153.ref3.
 
+Readings for the reconstruction · [source.wh153.ref1](<https://encyclopedia.ushmm.org/content/en/article/the-oneg-shabbat-archive>) · [source.wh153.ref3](<https://www.jhi.pl/en/articles/68th-anniversary-of-discovering-the-second-part-of-the-ringelblum-archive,404>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined scene of Izrael Lichtensztajn and two former pupils packing the first part of the secret archive in the Warsaw ghetto, August 1942. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -162,16 +173,29 @@ An imagined scene of Izrael Lichtensztajn and two former pupils packing the firs
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh153-hero.png) · Git blob a29261593ea1438bbae88da1b7aeda2beb43f503.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 Warsaw ghetto, German-occupied Poland, early August 1942. An imagined, humane reconstruction of the secret Jewish archive being packed in the cellar of a former school at 68 Nowolipki Street. Three male figures only. Seen from slightly above the short staircase, a Polish Jewish schoolteacher of about 38 and two former pupils, young men aged about 17 and 19, working intently together at a simple low wooden table. The male teacher, center, a mature man with short neatly parted dark hair, a receding hairline, short brown mustache and prominent five o’clock stubble, in an ordinary pale cotton shirt with sleeves pushed up, carefully lowers a flat packet of papers into an open, plain rectangular dull silver tin box the size of a large shoebox, with a separate thin lift-off lid on the table. At left a youth in a faded blue shirt brings another tied stack of paper. At right the other youth in a worn light shirt and charcoal vest, partly seen from behind, aligns some envelopes. Ordinary short haircuts, 1940s Polish civilian clothing. Absorbed profiles and three-quarter backs, faces suggested with paint, no specific likenesses. Keep the heads, the archive papers and the open box close together in the heart of the canvas, framed by the deep shadows of worn brick and patchy lime plaster. Cool angled daylight from a high narrow cellar window just touches the cream edges of the papers, fingers and dull metal. A couple of other closed tin boxes in the shadows. Muted earthy reds, smoke blues, lead whites. Quiet, dignified, matter-of-fact concentration and care. No modern items, soldiers, uniforms, violence, suffering, milk cans or theatrical symbolism.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-In a brick cellar, a man lowers a tied bundle of papers into a tin box while two youths sort documents at a wooden table. Rights and final visual review are pending.
+Accepted for the illustrated draft. In a brick cellar, a man lowers a tied bundle of papers into a tin box while two youths sort documents at a wooden table.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 153](./art/wh153-hero.png) | ![Web copy for World History 153](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh153/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh153.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.holocaust.persecution-to-genocide) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.holocaust.persecution-to-genocide) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

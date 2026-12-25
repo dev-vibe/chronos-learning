@@ -81,18 +81,23 @@ source.wh138.ref1, source.wh138.ref2, source.wh138.ref4
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh138.story1 | source.wh138.ref1, source.wh138.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh138.story2 | source.wh138.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh138.story3 | source.wh138.ref1, source.wh138.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh138.story4 | source.wh138.ref5, source.wh138.ref6, source.wh138.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh138.story5 | source.wh138.ref2, source.wh138.ref3, source.wh138.ref4, source.wh138.ref5, source.wh138.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh138.clue1 | source.wh138.ref1, source.wh138.ref2, source.wh138.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh138.clue2 | source.wh138.ref1, source.wh138.ref2, source.wh138.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh138.clue3 | source.wh138.ref1, source.wh138.ref2, source.wh138.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh138.clue4 | source.wh138.ref1, source.wh138.ref2, source.wh138.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh138.finding | source.wh138.ref1, source.wh138.ref2, source.wh138.ref4 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh138.story1 | source.wh138.ref1 | Passage — The paragraph following the 1889 L’Illustrazione Italiana illustration describes the May agreement, the hope of avoiding war and the cross inside a star. The following Adwa discussion confirms the 1896 victory. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh138.story1 | source.wh138.ref4 | Passage — Printed pp. 71–73, lesson on Wuchale and Adwa. Article 17, replies to letters, the 1891 circular, the 1893 rejection, changing alliances, Taytu’s control of water at Mekelle, the campaign and the October settlement. Page 76 identifies Italy’s envoy. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh138.story2 | source.wh138.ref4 | Passage — Printed pp. 71–73, lesson on Wuchale and Adwa. Article 17, replies to letters, the 1891 circular, the 1893 rejection, changing alliances, Taytu’s control of water at Mekelle, the campaign and the October settlement. Page 76 identifies Italy’s envoy. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh138.story3 | source.wh138.ref1 | Passage — The paragraph following the 1889 L’Illustrazione Italiana illustration describes the May agreement, the hope of avoiding war and the cross inside a star. The following Adwa discussion confirms the 1896 victory. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh138.story3 | source.wh138.ref4 | Passage — Printed pp. 71–73, lesson on Wuchale and Adwa. Article 17, replies to letters, the 1891 circular, the 1893 rejection, changing alliances, Taytu’s control of water at Mekelle, the campaign and the October settlement. Page 76 identifies Italy’s envoy. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh138.story4 | source.wh138.ref5 | Passage — Chapter 6, p. 143, Asante passage near note 64. The governor’s demand, the Stool’s significance, leadership of Yaa Asantewaa and the governor’s escape from Kumasi Fort. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh138.story4 | source.wh138.ref6 | Passage — Printed pp. 50–51, notes 45–53. The Stool symbolizes unity. British authorities exiled Prempeh in 1896. The governor spoke in Kumasi on 28 March 1900. British annexation followed, but the Asante never surrendered the Stool. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh138.story4 | source.wh138.ref7 | Passage — Asante discussion around figure 814. The Golden Stool represents the soul of the nation. It has a throne of its own and no one sits on it. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh138.story5 | source.wh138.ref2 | Passage — The museum’s opening history describes destruction in 1874, rebuilding in 1897, the encirclement in 1900 and the imprisonment and exile of the Queen Mother of Ejisu. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh138.story5 | source.wh138.ref3 | Passage — The Yaa Asantewaa section, paragraph beginning “For months”, reports British reinforcements and artillery. Used only for the response to the siege. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh138.story5 | source.wh138.ref4 | Passage — Printed pp. 71–73, lesson on Wuchale and Adwa. Article 17, replies to letters, the 1891 circular, the 1893 rejection, changing alliances, Taytu’s control of water at Mekelle, the campaign and the October settlement. Page 76 identifies Italy’s envoy. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh138.story5 | source.wh138.ref5 | Passage — Chapter 6, p. 143, Asante passage near note 64. The governor’s demand, the Stool’s significance, leadership of Yaa Asantewaa and the governor’s escape from Kumasi Fort. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh138.story5 | source.wh138.ref6 | Passage — Printed pp. 50–51, notes 45–53. The Stool symbolizes unity. British authorities exiled Prempeh in 1896. The governor spoke in Kumasi on 28 March 1900. British annexation followed, but the Asante never surrendered the Stool. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -156,6 +161,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Ethiopian messengers and mounted soldiers converge on the highlands below the ridges of Adwa. See source.wh138.ref1, source.wh138.ref4.
 
+Readings for the reconstruction · [source.wh138.ref1](<https://blogs.loc.gov/international-collections/2020/03/emperor-menelik-ii-of-ethiopia-and-the-battle-of-adwa-a-pictorial-history/?loclr=fbint>) · [source.wh138.ref4](<https://www.ethiopiafederalmejlis.org/downloads/G12-%20history-%20text%20book%20%40Ethiopian_Digital_Library.pdf#page=78>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined meeting in the highlands near Adwa as Ethiopian forces gathered in 1896. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -164,17 +171,30 @@ An imagined meeting in the highlands near Adwa as Ethiopian forces gathered in 1
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh138-hero.png) · Git blob 1e57e266feb6433ccd4ab82aaa1463d86b2706db.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 Adwa highlands of Tigray, northern Ethiopia, late February 1896, a quiet charged encounter before the battle. A human-scale reconstruction looking along a stony mountain path at a fork. At the heart of the canvas an Ethiopian messenger on foot in a white shamma with a fine woven red border points out a pass to a mounted Ethiopian soldier. The rider, on a compact chestnut horse in profile, leans to listen, his expressive face in half-shadow. A second messenger hurries up the slope behind them. Other Ethiopian horsemen and infantry converge on the two winding paths far below. Men of the Ethiopian highlands with short tightly curled hair, brown skin, varied individual faces, cotton tunics and loose white trousers with woven wraps, simple leather bridles, a few long wood-stock period rifles slung over shoulders, a round dark hide shield. The convergence feels spontaneous. Visible through gaps in the ochre dust are the distinctive jagged volcanic peaks of Adwa, blue mauve ridges receding beyond straw-colored grasses and dark rocks, scattered thorn trees. A shaft of early light breaks over the ridge and catches the white folds of the messenger’s moving cloth and the horse’s mane. Preserve a sweeping asymmetrical panorama with expressive dark foreground stones framing the vista. A singular imagined moment, no identifiable historical portraits, no copied compositions, no modern equipment, no combat or wounds.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A messenger in white points across a rocky valley as a rider leans toward him. More Ethiopian troops climb winding paths below jagged peaks. Rights and final visual review are pending.
+Accepted for the illustrated draft. A messenger in white points across a rocky valley as a rider leans toward him. More Ethiopian troops climb winding paths below jagged peaks.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 138](./art/wh138-hero.png) | ![Web copy for World History 138](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh138/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh138.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.imperialism.african-resistance-and-state-change) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.imperialism.african-resistance-and-state-change) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

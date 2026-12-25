@@ -75,18 +75,19 @@ source.wh163.ref2, source.wh163.ref4, source.wh163.ref5, source.wh163.ref6
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh163.story1 | source.wh163.ref4, source.wh163.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh163.story2 | source.wh163.ref4, source.wh163.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh163.story3 | source.wh163.ref2, source.wh163.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh163.story4 | source.wh163.ref2, source.wh163.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh163.story5 | source.wh163.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh163.clue1 | source.wh163.ref2, source.wh163.ref4, source.wh163.ref5, source.wh163.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh163.clue2 | source.wh163.ref2, source.wh163.ref4, source.wh163.ref5, source.wh163.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh163.clue3 | source.wh163.ref2, source.wh163.ref4, source.wh163.ref5, source.wh163.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh163.clue4 | source.wh163.ref2, source.wh163.ref4, source.wh163.ref5, source.wh163.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh163.finding | source.wh163.ref2, source.wh163.ref4, source.wh163.ref5, source.wh163.ref6 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh163.story1 | source.wh163.ref4 | Passage — Printed pp. 9–10, from the Positive Action campaign through independence. Identifies James Fort, Accra Central, 34 of 38 elected seats, 22 additional supporters in the 84-member assembly, Nkrumah’s office and the 1957 date. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh163.story1 | source.wh163.ref5 | Passage — Final paragraphs on p. 1 and opening of p. 2 describe the rise in Nkrumah’s popularity in prison, his electoral victory, release by the governor and their six years of collaboration. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh163.story2 | source.wh163.ref4 | Passage — Printed pp. 9–10, from the Positive Action campaign through independence. Identifies James Fort, Accra Central, 34 of 38 elected seats, 22 additional supporters in the 84-member assembly, Nkrumah’s office and the 1957 date. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh163.story2 | source.wh163.ref5 | Passage — Final paragraphs on p. 1 and opening of p. 2 describe the rise in Nkrumah’s popularity in prison, his electoral victory, release by the governor and their six years of collaboration. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh163.story3 | source.wh163.ref2 | Passage — Andrew H. Bellisari’s transcript on French administration of the coast, settlers in 1954, conscription, opposition to the talks, the March 18 signature, orders at noon the next day and the July referendum and recognition. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh163.story3 | source.wh163.ref6 | Passage — Catalina Mackaman-Lofland’s opening account and discussion of the OAS campaign identify the June 7 attack, revised estimate of library losses, FLN uprising and opponents’ effort to prevent independence. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh163.story4 | source.wh163.ref2 | Passage — Andrew H. Bellisari’s transcript on French administration of the coast, settlers in 1954, conscription, opposition to the talks, the March 18 signature, orders at noon the next day and the July referendum and recognition. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh163.story4 | source.wh163.ref6 | Passage — Catalina Mackaman-Lofland’s opening account and discussion of the OAS campaign identify the June 7 attack, revised estimate of library losses, FLN uprising and opponents’ effort to prevent independence. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh163.story5 | source.wh163.ref7 | Passage — Opening paragraph on the bipartisan committee of 1961–62 and the Independence Act. Chapter 5, Parliament, describes the two houses and the 13 and eight Senate nominations. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -150,6 +151,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 People gathering outside a colonial prison in the Gold Coast as election news spreads in 1951. See source.wh163.ref4, source.wh163.ref5.
 
+Readings for the reconstruction · [source.wh163.ref4](<https://ndpc.gov.gh/media/Ghana_100_Final.pdf#page=19>) · [source.wh163.ref5](<https://www.history.ox.ac.uk/files/teachingresourceghanasindependencepdf#page=1>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined gathering outside James Fort in Accra as news of the Gold Coast election spreads in February 1951. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -158,16 +161,29 @@ An imagined gathering outside James Fort in Accra as news of the Gold Coast elec
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh163-hero.png) · Git blob adade13f49ef081cc6ed5b33ffb2fca4a45dd723.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 Accra on the Atlantic coast of West Africa in February 1951, at street level among Gold Coast townspeople gathering outside a British colonial prison as news of an astonishing election result spreads. An evocative imaginative reconstruction. The narrow shut dark gate and weathered ochre-white masonry walls of a low coastal fort with high small barred openings behind them. Central intimate triangle in oblique view, a youthful Black Ghanaian man in a faded sky-blue open collar shirt with sleeves rolled up, dismounted from his period black bicycle, leaning forward to eagerly tell two women the news, turning his head towards the gate just behind them. One woman in patterned indigo cotton and a warm saffron headwrap bows toward him to hear, another turns her gaze toward the shut gate. Surrounding them a dozen local women and men in mid-century Accra clothing, fitted print blouses with wrap skirts, short-sleeve collared shirts and loose high waist trousers, passing news between small groups in the sunlit haze. A swell of excitement and suspense, no staged posing. Slanting coastal light catches faces in the cool shadow of the prison, warm luminous wall recedes diagonally toward a glint of the sea at far left. Realistic anatomy and strong distinct individual faces. No flags, modern objects, celebrities, identifiable historical figures or exact replicas.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A man holding a bicycle talks to a woman in a gold headwrap as others watch a closed prison gate by the sea. Rights and final visual review are pending.
+Accepted for the illustrated draft. A man holding a bicycle talks to a woman in a gold headwrap as others watch a closed prison gate by the sea.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 163](./art/wh163-hero.png) | ![Web copy for World History 163](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh163/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh163.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.decolonization.asia-africa-and-caribbean) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.decolonization.asia-africa-and-caribbean) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

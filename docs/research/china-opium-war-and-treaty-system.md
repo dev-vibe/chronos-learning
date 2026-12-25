@@ -81,18 +81,28 @@ source.wh126.ref1
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh126.story1 | source.wh126.ref1, source.wh126.ref2, source.wh126.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh126.story2 | source.wh126.ref2, source.wh126.ref3, source.wh126.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh126.story3 | source.wh126.ref3, source.wh126.ref4, source.wh126.ref5, source.wh126.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh126.story4 | source.wh126.ref1, source.wh126.ref2, source.wh126.ref4, source.wh126.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh126.story5 | source.wh126.ref1, source.wh126.ref2, source.wh126.ref5, source.wh126.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh126.clue1 | source.wh126.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh126.clue2 | source.wh126.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh126.clue3 | source.wh126.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh126.clue4 | source.wh126.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh126.finding | source.wh126.ref1 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh126.story1 | source.wh126.ref1 | Passage — Columbia University, Asia for Educators. Article II lists five ports, residence with families for commerce, appointment of consuls, their duty to communicate with Chinese authorities and to ensure payment of Chinese dues. Article III cedes Hong Kong Island and assigns legislative power there. Article X covers trade duties. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh126.story1 | source.wh126.ref2 | Passage — Balance of trade, Chinese resistance and Mutual suspicions cover tea, silver, imported opium, dependence and the Canton restriction. British demands and Victory describe compensation, the capture of Shanghai, the Yangtze campaign and the threat to Nanjing. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh126.story1 | source.wh126.ref4 | Passage — Lin’s letter published in The Chinese Repository, February 1840, pp. 497–503, reports 20,283 chests and asks Victoria to imagine opium brought into England. The Treaty of Nankin (1842), Article IV, sets the opium payment at six million dollars. The closing attestation places the signing aboard Cornwallis on 29 August 1842. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh126.story2 | source.wh126.ref2 | Passage — Balance of trade, Chinese resistance and Mutual suspicions cover tea, silver, imported opium, dependence and the Canton restriction. British demands and Victory describe compensation, the capture of Shanghai, the Yangtze campaign and the threat to Nanjing. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh126.story2 | source.wh126.ref3 | Passage — Discussion of Bengal production and sections Lin’s Pyrrhic Victory and Destroying the Foreigners’ Opium cover detention, Charles Elliot’s surrender of the cargo, workers, trenches and disposal at sea. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh126.story2 | source.wh126.ref7 | Passage — Introduction links the wars of 1839–42 and 1856–60 to coerced opening of ports and the unequal treaties. Mandarins, Merchants & Missionaries describes collaboration by Chinese merchants in smuggling. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh126.story3 | source.wh126.ref3 | Passage — Discussion of Bengal production and sections Lin’s Pyrrhic Victory and Destroying the Foreigners’ Opium cover detention, Charles Elliot’s surrender of the cargo, workers, trenches and disposal at sea. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh126.story3 | source.wh126.ref4 | Passage — Lin’s letter published in The Chinese Repository, February 1840, pp. 497–503, reports 20,283 chests and asks Victoria to imagine opium brought into England. The Treaty of Nankin (1842), Article IV, sets the opium payment at six million dollars. The closing attestation places the signing aboard Cornwallis on 29 August 1842. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh126.story3 | source.wh126.ref5 | Passage — Introduction and Phase I discuss troops from India, British policy, the undelivered letter under Commissioner Lin’s Letter to Queen Victoria, and how shallow-draft steamers including Nemesis towed larger warships into firing range. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh126.story3 | source.wh126.ref6 | Passage — Preface places the public destruction at Humen in Guangdong in 1839. Part III, Anti-Opium Campaigns, describes the emperor sending Lin Zexu to Guangdong. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh126.story4 | source.wh126.ref1 | Passage — Columbia University, Asia for Educators. Article II lists five ports, residence with families for commerce, appointment of consuls, their duty to communicate with Chinese authorities and to ensure payment of Chinese dues. Article III cedes Hong Kong Island and assigns legislative power there. Article X covers trade duties. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh126.story4 | source.wh126.ref2 | Passage — Balance of trade, Chinese resistance and Mutual suspicions cover tea, silver, imported opium, dependence and the Canton restriction. British demands and Victory describe compensation, the capture of Shanghai, the Yangtze campaign and the threat to Nanjing. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh126.story4 | source.wh126.ref4 | Passage — Lin’s letter published in The Chinese Repository, February 1840, pp. 497–503, reports 20,283 chests and asks Victoria to imagine opium brought into England. The Treaty of Nankin (1842), Article IV, sets the opium payment at six million dollars. The closing attestation places the signing aboard Cornwallis on 29 August 1842. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh126.story4 | source.wh126.ref5 | Passage — Introduction and Phase I discuss troops from India, British policy, the undelivered letter under Commissioner Lin’s Letter to Queen Victoria, and how shallow-draft steamers including Nemesis towed larger warships into firing range. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh126.story5 | source.wh126.ref1 | Passage — Columbia University, Asia for Educators. Article II lists five ports, residence with families for commerce, appointment of consuls, their duty to communicate with Chinese authorities and to ensure payment of Chinese dues. Article III cedes Hong Kong Island and assigns legislative power there. Article X covers trade duties. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh126.story5 | source.wh126.ref2 | Passage — Balance of trade, Chinese resistance and Mutual suspicions cover tea, silver, imported opium, dependence and the Canton restriction. British demands and Victory describe compensation, the capture of Shanghai, the Yangtze campaign and the threat to Nanjing. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh126.story5 | source.wh126.ref5 | Passage — Introduction and Phase I discuss troops from India, British policy, the undelivered letter under Commissioner Lin’s Letter to Queen Victoria, and how shallow-draft steamers including Nemesis towed larger warships into firing range. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh126.story5 | source.wh126.ref7 | Passage — Introduction links the wars of 1839–42 and 1856–60 to coerced opening of ports and the unequal treaties. Mandarins, Merchants & Missionaries describes collaboration by Chinese merchants in smuggling. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -156,6 +166,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Chinese officials oversee the surrender of wooden opium chests on the Guangdong coast in 1839. See source.wh126.ref1, source.wh126.ref2, source.wh126.ref4.
 
+Readings for the reconstruction · [source.wh126.ref1](<https://afe.easia.columbia.edu/main_pop/ps/ps_china-nanjing.htm>) · [source.wh126.ref2](<https://www.nam.ac.uk/explore/first-china-war-1839-1842?trk=article-ssr-frontend-pulse_little-text-block>) · [source.wh126.ref4](<https://fass.nus.edu.sg/hist/eia/historical-texts-archive/>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined handover of opium chests to Qing officials on the Guangdong coast in 1839. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -164,16 +176,29 @@ An imagined handover of opium chests to Qing officials on the Guangdong coast in
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh126-hero.png) · Git blob 4e5a8b3804db1d7debf60e02cbf496cfd0e10e3c.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 Pearl River estuary, Guangdong, southern Qing China, spring 1839. Imagine the quiet tension as Qing officials take custody of the surrendered opium cargo. View from a low, crowded wooden landing at tide level. The heart of the scene is a single plain, heavy rectangular plank cargo chest bound with dark rattan straps, glowing warm honey in a shaft of sideways sunlight. Two Cantonese porters in faded indigo cotton and undyed short jackets and loose trousers crouch with a careful grip to slide it off a low cargo boat onto the landing. They wear their hair in long queues with shaved foreheads, one has a broad woven straw hat. Close beside them two Chinese Qing civil officials in ink blue long robes and summer conical official hats with scarlet tassels watch the handover intently, one counting with a brush and ledger held close. Tiny glimpse of a European merchant in a dark 1830s coat back on the boat. Show three-quarter figures at human scale, an intimate working moment, weight and strain in their postures. On the periphery repeat the shapes of many more similar compact wooden chests stacked along the wharf receding into lilac shadows. Through gaps between the figures pearl-green river water, Chinese wooden junks with battened sails, distant square-rigged foreign trading ships dissolve against the low blue ridges of the estuary. After a passing shower, wet planks reflecting ochre light under a bleached oyster sky. No violence, no fire, no smoking, no modern buildings, no named portraits, no treasure chests, all cargo firmly closed. Original composition.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Two porters lift a bound wooden chest beside a boat as Qing officials watch and one writes in a ledger. More chests line the wharf. Rights and final visual review are pending.
+Accepted for the illustrated draft. Two porters lift a bound wooden chest beside a boat as Qing officials watch and one writes in a ledger. More chests line the wharf.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 126](./art/wh126-hero.png) | ![Web copy for World History 126](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh126/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh126.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.china.opium-war-and-treaty-system) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.china.opium-war-and-treaty-system) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

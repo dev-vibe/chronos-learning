@@ -78,18 +78,22 @@ source.wh112.ref2
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh112.story1 | source.wh112.ref2, source.wh112.ref4, source.wh112.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh112.story2 | source.wh112.ref1, source.wh112.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh112.story3 | source.wh112.ref3, source.wh112.ref4, source.wh112.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh112.story4 | source.wh112.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh112.story5 | source.wh112.ref1, source.wh112.ref2, source.wh112.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh112.clue1 | source.wh112.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh112.clue2 | source.wh112.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh112.clue3 | source.wh112.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh112.clue4 | source.wh112.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh112.finding | source.wh112.ref2 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh112.story1 | source.wh112.ref2 | Passage — Yale Law School, preamble and Articles IV, VIII, X and XI. Canada, Guadeloupe’s forts and the eighteen-month business provision, Senegal River posts, and the 1749 baseline and military restrictions in Bengal. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh112.story1 | source.wh112.ref4 | Passage — University of Michigan, Clements Library. Expedition overview and notes on the Basse-Terre bombardment, Fort Royal views and capitulations. Pitt’s bargaining aim, 6,000 troops, the captured fort and British flag. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh112.story1 | source.wh112.ref5 | Passage — John D. Garrigus, 2008, pp. 3–4, Guadeloupe discussion before note 4. Planters retained estates, bought enslaved Africans from British merchants and exported sugar to London. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh112.story2 | source.wh112.ref1 | Passage — OpenStax, “The French and Indian War,” paragraphs on the Ohio Company, 1754 outbreak, Indigenous alliances, Pitt’s recruitment bounties and the captures of Quebec and Montreal. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh112.story2 | source.wh112.ref4 | Passage — University of Michigan, Clements Library. Expedition overview and notes on the Basse-Terre bombardment, Fort Royal views and capitulations. Pitt’s bargaining aim, 6,000 troops, the captured fort and British flag. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh112.story3 | source.wh112.ref3 | Passage — Library of Congress, collected works, volume IV, section 8, printed pp. 79–82. The writer tests an opponent’s £300,000 export forecast, asks who profits, weighs defense costs and favors Canada. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh112.story3 | source.wh112.ref4 | Passage — University of Michigan, Clements Library. Expedition overview and notes on the Basse-Terre bombardment, Fort Royal views and capitulations. Pitt’s bargaining aim, 6,000 troops, the captured fort and British flag. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh112.story3 | source.wh112.ref5 | Passage — John D. Garrigus, 2008, pp. 3–4, Guadeloupe discussion before note 4. Planters retained estates, bought enslaved Africans from British merchants and exported sugar to London. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh112.story4 | source.wh112.ref2 | Passage — Yale Law School, preamble and Articles IV, VIII, X and XI. Canada, Guadeloupe’s forts and the eighteen-month business provision, Senegal River posts, and the 1749 baseline and military restrictions in Bengal. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh112.story5 | source.wh112.ref1 | Passage — OpenStax, “The French and Indian War,” paragraphs on the Ohio Company, 1754 outbreak, Indigenous alliances, Pitt’s recruitment bounties and the captures of Quebec and Montreal. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh112.story5 | source.wh112.ref2 | Passage — Yale Law School, preamble and Articles IV, VIII, X and XI. Canada, Guadeloupe’s forts and the eighteen-month business provision, Senegal River posts, and the 1749 baseline and military restrictions in Bengal. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh112.story5 | source.wh112.ref6 | Passage — OpenStax, discussion of Indigenous territorial control, Pontiac at Fort Detroit, 10,000 troops, war debt, Sugar Act enforcement and colonial objections about representation. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -153,6 +157,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 On the waterfront at Guadeloupe, workers roll sugar barrels toward waiting ships beneath a captured fort. See source.wh112.ref2, source.wh112.ref4, source.wh112.ref5.
 
+Readings for the reconstruction · [source.wh112.ref2](<https://avalon.law.yale.edu/18th_Century/paris763.asp>) · [source.wh112.ref4](<https://clements.umich.edu/exhibit/1759-britains-year-of-victories/case-13/>) · [source.wh112.ref5](<https://www.bu.edu/historic/conference08/Garrigus.pdf#page=4>)
+
 #### 2. Reference image or reviewed data actually used
 
 Workers move sugar below Fort Royal at Basse-Terre, Guadeloupe. This reconstruction imagines the waterfront during British occupation, 1759–1763. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -161,16 +167,29 @@ Workers move sugar below Fort Royal at Basse-Terre, Guadeloupe. This reconstruct
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh112-hero.png) · Git blob 9b16f20689b86193eb35dfade2a2d250353feff4.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 At the waterfront of Basse-Terre, Guadeloupe, in the French Caribbean under British occupation circa 1761, an imaginative reconstruction. View diagonally from just above barrel height between shadowed stacks of wooden casks toward the dazzling sea on the right. The drama is the exact instant two adult Black Caribbean dockworkers in faded natural linen shirts and loose, cropped work trousers, one in indigo headcloth, push a heavy, waist-high hooped sugar hogshead on its curved side along the waterfront landing toward a longboat bound for the waiting square-rigged wooden merchant vessels with furled sails moored offshore. Their weight shifts in unison, strong hands bracing the staves, distinct expressive profiles, absorbed and dignified. Cast shadows and a diagonal streak of warm light on worn timber. Above and beyond them to the left, on a low rocky green promontory, the angular stone bastions of captured Fort Royal with an uninterrupted bare stone parapet beneath a clear patch of sky, a green volcanic ridge in rain clouds behind. Deep teal and warm silver light on the water, ochre wood and ultramarine shadows. Keep the hillside fort and one ship near enough to center that they frame the workers. No battle, no modern objects, no posed portrait or copied artwork. There are absolutely NO FLAGS, no flagpoles, no banners, decorative pennants or other insignia anywhere in the entire painting. Leave the fort walls completely bare, sky unbroken above them, the ship with only bare masts, rigging and furled sails. No emblems or insignia on clothing, buildings or ships.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Two Black dockworkers roll a large barrel toward a wooden boat. A stone fort overlooks the waterfront, and a three-masted ship waits offshore. Rights and final visual review are pending.
+Accepted for the illustrated draft. Two Black dockworkers roll a large barrel toward a wooden boat. A stone fort overlooks the waterfront, and a three-masted ship waits offshore.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 112](./art/wh112-hero.png) | ![Web copy for World History 112](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh112/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh112.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.global.seven-years-war) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.global.seven-years-war) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

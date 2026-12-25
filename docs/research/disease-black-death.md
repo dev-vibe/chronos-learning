@@ -62,17 +62,16 @@ source.wh87.ref1
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh87.story1 | source.wh87.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh87.story2 | source.wh87.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh87.story3 | source.wh87.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh87.story4 | source.wh87.ref1, source.wh87.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh87.story5 | source.wh87.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh87.clue1 | source.wh87.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh87.clue2 | source.wh87.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh87.clue3 | source.wh87.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh87.finding | source.wh87.ref1 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh87.story1 | source.wh87.ref1 | Passage — Spyrou et al., Fig. 1a–d for locations, dates, three infections and Sanmaq’s inscription. Extended Data Fig. 1d–e distinguishes these stones from sampled burials. Supplementary Information 2 gives the Syriac texts. Methods documents seven teeth. Fig. 2b–c and accompanying text place the valley strain at the split into branches 1–4, two DNA changes from five European genomes. Discussion covers trade and the eight-year gap to 1346. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh87.story2 | source.wh87.ref1 | Passage — Spyrou et al., Fig. 1a–d for locations, dates, three infections and Sanmaq’s inscription. Extended Data Fig. 1d–e distinguishes these stones from sampled burials. Supplementary Information 2 gives the Syriac texts. Methods documents seven teeth. Fig. 2b–c and accompanying text place the valley strain at the split into branches 1–4, two DNA changes from five European genomes. Discussion covers trade and the eight-year gap to 1346. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh87.story3 | source.wh87.ref1 | Passage — Spyrou et al., Fig. 1a–d for locations, dates, three infections and Sanmaq’s inscription. Extended Data Fig. 1d–e distinguishes these stones from sampled burials. Supplementary Information 2 gives the Syriac texts. Methods documents seven teeth. Fig. 2b–c and accompanying text place the valley strain at the split into branches 1–4, two DNA changes from five European genomes. Discussion covers trade and the eight-year gap to 1346. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh87.story4 | source.wh87.ref1 | Passage — Spyrou et al., Fig. 1a–d for locations, dates, three infections and Sanmaq’s inscription. Extended Data Fig. 1d–e distinguishes these stones from sampled burials. Supplementary Information 2 gives the Syriac texts. Methods documents seven teeth. Fig. 2b–c and accompanying text place the valley strain at the split into branches 1–4, two DNA changes from five European genomes. Discussion covers trade and the eight-year gap to 1346. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh87.story4 | source.wh87.ref2 | Passage — Izdebski et al., ‘Validity test using Sweden and Poland’ and Fig. 3 compare cereal pollen and historical records. Figs. 4–5 and accompanying text discuss regional variation and shifts to herding. Discussion of cereal imports traces Black Sea grain to Italy in 1347–1348. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh87.story5 | source.wh87.ref2 | Passage — Izdebski et al., ‘Validity test using Sweden and Poland’ and Fig. 3 compare cereal pollen and historical records. Figs. 4–5 and accompanying text discuss regional variation and shifts to herding. Discussion of cereal imports traces Black Sea grain to Italy in 1347–1348. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -136,6 +135,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A stonecutter leans close to incise a line of Syriac on a gravestone in the foothills of the Tian Shan. See source.wh87.ref1.
 
+Readings for the reconstruction · [source.wh87.ref1](<https://pmc.ncbi.nlm.nih.gov/articles/PMC9217749/>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined stonecutter at work in the Chüy Valley, in the foothills of the Tian Shan, around 1338. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -144,16 +145,29 @@ An imagined stonecutter at work in the Chüy Valley, in the foothills of the Tia
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh87-hero.png) · Git blob 6494b25b5363c25f7ecf02a6c1b221984780e0cc.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 An imagined quiet moment in 1338 in the Chüy Valley at Kara-Djigach, Central Asia, today Kyrgyzstan. Near ground level, looking across an oval river cobble gravestone toward a seated Turkic Central Asian stonecutter with worn indigo wrap coat, belted, sleeves pushed up, plain soft brown felt cap, dark short beard. His intent face bends down very close as his left hand guides a small iron chisel, right hand holding a modest hammer poised just above. See the exact place where the chisel meets the stone, with a few light chips. The broad gray fieldstone the size of a small cushion lies almost flat, tipped on the earth, with a small simple incised flared equal-armed cross of a medieval East Syriac Christian community, a few shallow clustered marks around it suggesting the start of a line of Syriac from an oblique angle, all indistinct. His face, hands and the flat gravestone are one closely grouped triangle in the middle. A pair of other low scattered rounded stones nearly lost in windblown tawny grasses. In the distance beyond the grass, poplars, a few earth homes, then the high blue and snow-streaked Tian Shan range under towering gray clouds. One blade of late sun grazing his cheek and lighting the stone dust. Convey tender respect for ordinary work and remembrance. No modern grave markers, no tall crosses, no monuments, no portraits, no illness shown.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A stonecutter in a blue coat holds a hammer over a chisel beside a cross on a rounded stone. Snowy peaks rise beyond the grassland. Rights and final visual review are pending.
+Accepted for the illustrated draft. A stonecutter in a blue coat holds a hammer over a chisel beside a cross on a rounded stone. Snowy peaks rise beyond the grassland.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 87](./art/wh87-hero.png) | ![Web copy for World History 87](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh87/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh87.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.disease.black-death) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.disease.black-death) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

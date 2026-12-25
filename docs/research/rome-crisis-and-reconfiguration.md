@@ -98,17 +98,35 @@ source.wh55.ref1, source.wh55.ref4, source.wh55.ref6, source.wh55.ref7, source.w
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh55.story1 | source.wh55.ref1, source.wh55.ref2, source.wh55.ref8, source.wh55.ref10, source.wh55.ref11 | See source ledger for passages. Human review pending. |
-| claim.wh55.story2 | source.wh55.ref3, source.wh55.ref4, source.wh55.ref5, source.wh55.ref13 | See source ledger for passages. Human review pending. |
-| claim.wh55.story3 | source.wh55.ref3, source.wh55.ref4, source.wh55.ref5, source.wh55.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh55.story4 | source.wh55.ref1, source.wh55.ref5, source.wh55.ref6, source.wh55.ref7, source.wh55.ref8, source.wh55.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh55.story5 | source.wh55.ref2, source.wh55.ref7, source.wh55.ref8, source.wh55.ref9, source.wh55.ref10, source.wh55.ref11 | See source ledger for passages. Human review pending. |
-| claim.wh55.clue1 | source.wh55.ref1, source.wh55.ref4, source.wh55.ref6, source.wh55.ref7, source.wh55.ref8, source.wh55.ref9, source.wh55.ref10, source.wh55.ref11, source.wh55.ref12, source.wh55.ref14 | See source ledger for passages. Human review pending. |
-| claim.wh55.clue2 | source.wh55.ref1, source.wh55.ref4, source.wh55.ref6, source.wh55.ref7, source.wh55.ref8, source.wh55.ref9, source.wh55.ref10, source.wh55.ref11, source.wh55.ref12, source.wh55.ref14 | See source ledger for passages. Human review pending. |
-| claim.wh55.clue3 | source.wh55.ref1, source.wh55.ref4, source.wh55.ref6, source.wh55.ref7, source.wh55.ref8, source.wh55.ref9, source.wh55.ref10, source.wh55.ref11, source.wh55.ref12, source.wh55.ref14 | See source ledger for passages. Human review pending. |
-| claim.wh55.finding | source.wh55.ref1, source.wh55.ref4, source.wh55.ref6, source.wh55.ref7, source.wh55.ref8, source.wh55.ref9, source.wh55.ref10, source.wh55.ref11, source.wh55.ref12, source.wh55.ref14 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh55.story1 | source.wh55.ref1 | Passage — Key Events, 330, 395, 476 and 493. The dated entries distinguish Constantine’s new capital, the brothers’ separate responsibilities and Odoacer’s takeover from Theodoric’s later victory. The overview conflates the last two changes. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story1 | source.wh55.ref2 | Passage — Definition and timeline entries for 476 and 476–493. Soldiers sought land, supported Odoacer and helped him gain power. This digest and the full article in ref11 share one origin. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story1 | source.wh55.ref8 | Passage — M. Shane Bjornlie, introduction, pp. 4–5. Provincial losses reduced western resources. The Senate and army backed Odoacer while Zeno ruled in the east. This is the modern introduction, not an eyewitness letter. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story1 | source.wh55.ref10 | Passage — Michael Goodyear, Rise to Power, paragraphs on Zeno’s flight in 475 and return in 476. The introduction dates the end of his reign to 491. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story1 | source.wh55.ref11 | Passage — Joshua J. Mark, paragraphs on the young Romulus, his father’s refusal of land, the change of allegiance and the Senate’s message following Ravenna. The quotation from Halsall complicates formal recognition by Zeno. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story2 | source.wh55.ref3 | Passage — Joshua J. Mark, Rome & Crisis, paragraphs on the murder of Alexander Severus in 235, military succession and Diocletian’s sharing of command. Avoid precise counts of rivals and an early date for Byzantium as capital. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story2 | source.wh55.ref4 | Passage — Christopher S. Lightfoot, soldier-emperors passage and first two paragraphs of Diocletian, Constantine, and the Late Empire. Military support, four offices in 293 and Constantine’s sole rule in 324. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story2 | source.wh55.ref5 | Passage — Paul Freedman, HIST 210, lecture 2, chapters 2–3 and 6. Frontier pressures, army backing for rival generals, two junior rulers succeeding their seniors in 305, and taxes for army pay. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story2 | source.wh55.ref13 | Passage — Donald L. Wasson, campaign narrative immediately before An Untimely Death and that section’s opening. Persian campaign, Rhine forts, troops acclaiming Maximinus and the murder of Alexander in 235. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story3 | source.wh55.ref3 | Passage — Joshua J. Mark, Rome & Crisis, paragraphs on the murder of Alexander Severus in 235, military succession and Diocletian’s sharing of command. Avoid precise counts of rivals and an early date for Byzantium as capital. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story3 | source.wh55.ref4 | Passage — Christopher S. Lightfoot, soldier-emperors passage and first two paragraphs of Diocletian, Constantine, and the Late Empire. Military support, four offices in 293 and Constantine’s sole rule in 324. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story3 | source.wh55.ref5 | Passage — Paul Freedman, HIST 210, lecture 2, chapters 2–3 and 6. Frontier pressures, army backing for rival generals, two junior rulers succeeding their seniors in 305, and taxes for army pay. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story3 | source.wh55.ref6 | Passage — Paul Freedman, HIST 210, lecture 3, passage on Byzantium before chapter 6. Sea route on the Bosporus, the wealthy east, taxation and Constantine’s authority over both cities. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story4 | source.wh55.ref1 | Passage — Key Events, 330, 395, 476 and 493. The dated entries distinguish Constantine’s new capital, the brothers’ separate responsibilities and Odoacer’s takeover from Theodoric’s later victory. The overview conflates the last two changes. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story4 | source.wh55.ref5 | Passage — Paul Freedman, HIST 210, lecture 2, chapters 2–3 and 6. Frontier pressures, army backing for rival generals, two junior rulers succeeding their seniors in 305, and taxes for army pay. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story4 | source.wh55.ref6 | Passage — Paul Freedman, HIST 210, lecture 3, passage on Byzantium before chapter 6. Sea route on the Bosporus, the wealthy east, taxation and Constantine’s authority over both cities. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story4 | source.wh55.ref7 | Passage — Wim Blockmans and Peter Hoppenbrouwers, fourth edition, chapter 1. Printed p. 21 on grain taxes from Egypt and Africa, army costs and the Vandal conquest, p. 32 on Carthage and pp. 34–35 on king and emperor. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story4 | source.wh55.ref8 | Passage — M. Shane Bjornlie, introduction, pp. 4–5. Provincial losses reduced western resources. The Senate and army backed Odoacer while Zeno ruled in the east. This is the modern introduction, not an eyewitness letter. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story4 | source.wh55.ref9 | Passage — Sarah T. Brooks, opening passage on the port, New Rome and Roman self-identification. The Beginning of Byzantium discusses the eastern court, wealthy territories including Egypt and subsequent rule. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story5 | source.wh55.ref2 | Passage — Definition and timeline entries for 476 and 476–493. Soldiers sought land, supported Odoacer and helped him gain power. This digest and the full article in ref11 share one origin. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story5 | source.wh55.ref7 | Passage — Wim Blockmans and Peter Hoppenbrouwers, fourth edition, chapter 1. Printed p. 21 on grain taxes from Egypt and Africa, army costs and the Vandal conquest, p. 32 on Carthage and pp. 34–35 on king and emperor. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story5 | source.wh55.ref8 | Passage — M. Shane Bjornlie, introduction, pp. 4–5. Provincial losses reduced western resources. The Senate and army backed Odoacer while Zeno ruled in the east. This is the modern introduction, not an eyewitness letter. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story5 | source.wh55.ref9 | Passage — Sarah T. Brooks, opening passage on the port, New Rome and Roman self-identification. The Beginning of Byzantium discusses the eastern court, wealthy territories including Egypt and subsequent rule. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story5 | source.wh55.ref10 | Passage — Michael Goodyear, Rise to Power, paragraphs on Zeno’s flight in 475 and return in 476. The introduction dates the end of his reign to 491. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh55.story5 | source.wh55.ref11 | Passage — Joshua J. Mark, paragraphs on the young Romulus, his father’s refusal of land, the change of allegiance and the Senate’s message following Ravenna. The quotation from Halsall complicates formal recognition by Zeno. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -172,6 +190,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A Roman messenger at the water’s edge sees Constantinople rising across the strait. See source.wh55.ref6, source.wh55.ref9.
 
+Readings for the reconstruction · [source.wh55.ref6](<https://oyc.yale.edu/history/hist-210/lecture-3>) · [source.wh55.ref9](<https://www.metmuseum.org/essays/byzantium-ca-330-1453>)
+
 #### 2. Reference image or reviewed data actually used
 
 A reconstruction of the view across the Bosporus toward Constantinople in the fifth century. The messenger is imagined. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -180,15 +200,28 @@ A reconstruction of the view across the Bosporus toward Constantinople in the fi
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh55-hero.png) · Git blob 5ba0e242f9b4804fb971bd0b22919560451f7205.
 
-> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Fifth-century late Roman courier with short cropped hair and a dark red travel cloak viewed from behind on wooded Asian shore of Bosporus looks across glittering water toward indistinct hazy late Roman Constantinople on opposite hills. Low tiled rooftops, long walls, small lateen boats, no minarets, no later Byzantine dome.
+```text
+Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Fifth-century late Roman courier with short cropped hair and a dark red travel cloak viewed from behind on wooded Asian shore of Bosporus looks across glittering water toward indistinct hazy late Roman Constantinople on opposite hills. Low tiled rooftops, long walls, small lateen boats, no minarets, no later Byzantine dome.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A messenger stands at the water’s edge, looking across the strait toward Constantinople. Rights and final visual review are pending.
+Accepted for the illustrated draft. A messenger stands at the water’s edge, looking across the strait toward Constantinople.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 55](./art/wh55-hero.png) | ![Web copy for World History 55](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh55/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh55.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.rome.crisis-and-reconfiguration) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.rome.crisis-and-reconfiguration) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

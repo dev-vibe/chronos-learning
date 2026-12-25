@@ -84,18 +84,26 @@ source.wh143.ref9, source.wh143.ref2, source.wh143.ref4
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh143.story1 | source.wh143.ref9, source.wh143.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh143.story2 | source.wh143.ref9, source.wh143.ref3, source.wh143.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh143.story3 | source.wh143.ref9, source.wh143.ref2, source.wh143.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh143.story4 | source.wh143.ref9, source.wh143.ref2, source.wh143.ref5, source.wh143.ref6, source.wh143.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh143.story5 | source.wh143.ref9, source.wh143.ref2, source.wh143.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh143.clue1 | source.wh143.ref9, source.wh143.ref2, source.wh143.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh143.clue2 | source.wh143.ref9, source.wh143.ref2, source.wh143.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh143.clue3 | source.wh143.ref9, source.wh143.ref2, source.wh143.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh143.clue4 | source.wh143.ref9, source.wh143.ref2, source.wh143.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh143.finding | source.wh143.ref9, source.wh143.ref2, source.wh143.ref4 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh143.story1 | source.wh143.ref9 | Passage — Sections 2–3 cover the Sarajevo shooting, Franz Ferdinand’s opposition to war, the conspirators’ links to officers and Vienna’s limited evidence. Sections 4–6 cover the ambassador’s July 5 report, July 7 council, 48-hour deadline, reply and mediation proposals. Section 7 discusses disputed responsibility. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh143.story1 | source.wh143.ref2 | Passage — Opening summary and Key Dates list the alliances, British debate and sequence of ultimatums and declarations. Timeline entries at 6 a.m., 8:02 a.m. and 2 p.m. document the Belgian refusal, crossing and British protest. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh143.story2 | source.wh143.ref9 | Passage — Sections 2–3 cover the Sarajevo shooting, Franz Ferdinand’s opposition to war, the conspirators’ links to officers and Vienna’s limited evidence. Sections 4–6 cover the ambassador’s July 5 report, July 7 council, 48-hour deadline, reply and mediation proposals. Section 7 discusses disputed responsibility. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh143.story2 | source.wh143.ref3 | Passage — Dynamics of a Naval Race, pp. 2–3, and Legacies, p. 4, connect battleship construction to mutual suspicion and distinguish it from the immediate decisions of 1914. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh143.story2 | source.wh143.ref8 | Passage — World War I section and the biographical entry on Gavrilo Princip describe South Slav unity, the membership of Young Bosnia and weapons supplied through the Black Hand. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh143.story3 | source.wh143.ref9 | Passage — Sections 2–3 cover the Sarajevo shooting, Franz Ferdinand’s opposition to war, the conspirators’ links to officers and Vienna’s limited evidence. Sections 4–6 cover the ambassador’s July 5 report, July 7 council, 48-hour deadline, reply and mediation proposals. Section 7 discusses disputed responsibility. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh143.story3 | source.wh143.ref2 | Passage — Opening summary and Key Dates list the alliances, British debate and sequence of ultimatums and declarations. Timeline entries at 6 a.m., 8:02 a.m. and 2 p.m. document the Belgian refusal, crossing and British protest. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh143.story3 | source.wh143.ref4 | Passage — Compare point 6 in the July 23 demand and July 25 reply on the judicial inquiry. The reply offers possible disclosure of results and ends with a proposal for outside arbitration. The July 28 telegram calls the reply unsatisfactory and announces war. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh143.story4 | source.wh143.ref9 | Passage — Sections 2–3 cover the Sarajevo shooting, Franz Ferdinand’s opposition to war, the conspirators’ links to officers and Vienna’s limited evidence. Sections 4–6 cover the ambassador’s July 5 report, July 7 council, 48-hour deadline, reply and mediation proposals. Section 7 discusses disputed responsibility. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh143.story4 | source.wh143.ref2 | Passage — Opening summary and Key Dates list the alliances, British debate and sequence of ultimatums and declarations. Timeline entries at 6 a.m., 8:02 a.m. and 2 p.m. document the Belgian refusal, crossing and British protest. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh143.story4 | source.wh143.ref5 | Passage — Page 3 describes Nicholas II’s hope to limit mobilization to the Austrian front, military objections to partial measures and his July 30 general order. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh143.story4 | source.wh143.ref6 | Passage — Discussion of the two-front problem and Schlieffen’s and Moltke’s plans, pp. 3–5, explains the west-first offensive, Belgian route around fortifications and faster Russian mobilization. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh143.story4 | source.wh143.ref7 | Passage — Pages 1–3 discuss Russia’s limited border connections, wartime troop call-ups and military railway operations to assemble troops. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh143.story5 | source.wh143.ref9 | Passage — Sections 2–3 cover the Sarajevo shooting, Franz Ferdinand’s opposition to war, the conspirators’ links to officers and Vienna’s limited evidence. Sections 4–6 cover the ambassador’s July 5 report, July 7 council, 48-hour deadline, reply and mediation proposals. Section 7 discusses disputed responsibility. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh143.story5 | source.wh143.ref2 | Passage — Opening summary and Key Dates list the alliances, British debate and sequence of ultimatums and declarations. Timeline entries at 6 a.m., 8:02 a.m. and 2 p.m. document the Belgian refusal, crossing and British protest. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh143.story5 | source.wh143.ref6 | Passage — Discussion of the two-front problem and Schlieffen’s and Moltke’s plans, pp. 3–5, explains the west-first offensive, Belgian route around fortifications and faster Russian mobilization. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -159,6 +167,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A messenger carries a sealed dispatch along a crowded Viennese railway platform in July 1914. See source.wh143.ref9, source.wh143.ref2.
 
+Readings for the reconstruction · [source.wh143.ref9](<https://encyclopedia.1914-1918-online.net/article/july-crisis-1914-1-1/?format=pdf#page=7>) · [source.wh143.ref2](<https://www.iwm.org.uk/sites/default/files/press-release/4_August_1914_Factsheet.pdf#page=1>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined scene on a Vienna platform in July 1914. Early that month, an envoy carried a letter from Austria’s emperor to Berlin to find out whether Germany would back its ally. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -167,17 +177,30 @@ An imagined scene on a Vienna platform in July 1914. Early that month, an envoy 
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh143-hero.png) · Git blob 78e4d2a7503e56739d2442ee468e77c3dc757725.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 Vienna, Austria-Hungary, on a crowded railway platform on a bright summer morning in July 1914, just before the war. View across the platform through a gap between passengers, from the step of a carriage. At the very center, waist-up in three-quarter profile, a young Austrian messenger in plain dark blue buttoned tunic and peaked cap strides against the flow of travelers, his expression quietly urgent, gripping one conspicuous folded ivory dispatch with a single dark red wax seal flat against his chest. The sun strikes his cheek and the sealed paper. A scuffed brown dispatch bag hangs at his hip. Lively, ordinary middle-European travelers make way for him. A woman in a straw hat and long soft green summer dress glances back. Men in felt hats or summer boaters, a porter and a pile of leather luggage at the margins. Beyond, a long dark olive passenger train with wooden compartment doors runs diagonally into pearl steam haze under a soaring, distinctly late Habsburg riveted iron and glass station roof. Slants of gold and pale turquoise light across deep violet-blue shadows, strong dark foreground shapes, gestures of bustle and motion, lyrical Viennese modernist handling of paint. Invented scene, anonymous figures, no likenesses or exact architectural replication. Entirely civilian scene, no flags or fighting, no modern equipment.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A messenger in a dark cap hurries past a train, clutching a cream envelope sealed with red wax. A woman in green turns to look. Rights and final visual review are pending.
+Accepted for the illustrated draft. A messenger in a dark cap hurries past a train, clutching a cream envelope sealed with red wax. A woman in green turns to look.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 143](./art/wh143-hero.png) | ![Web copy for World History 143](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh143/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh143.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.world-war-one.causes-and-crisis) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.world-war-one.causes-and-crisis) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

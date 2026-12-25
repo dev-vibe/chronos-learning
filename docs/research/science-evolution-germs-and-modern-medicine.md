@@ -74,17 +74,19 @@ source.wh134.ref2, source.wh134.ref5
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh134.story1 | source.wh134.ref1, source.wh134.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh134.story2 | source.wh134.ref1, source.wh134.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh134.story3 | source.wh134.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh134.story4 | source.wh134.ref2, source.wh134.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh134.story5 | source.wh134.ref3, source.wh134.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh134.clue1 | source.wh134.ref2, source.wh134.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh134.clue2 | source.wh134.ref2, source.wh134.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh134.clue3 | source.wh134.ref2, source.wh134.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh134.finding | source.wh134.ref2, source.wh134.ref5 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh134.story1 | source.wh134.ref1 | Passage — Original ledger edition, chapter I, domestic pigeons and rock-pigeon ancestry. The PDF was inaccessible during review. The corresponding passages were checked directly in the 1859 first edition, ref 5. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh134.story1 | source.wh134.ref5 | Passage — Darwin Online, chapter I, pp. 20–22, 25–27 and 29–32. London clubs, feather counts, the carrier, the blue grandchild of white fantails and black barbs, shared ancestry and cumulative selection. Chapter IV, pp. 80–81, describes natural selection through differences in survival and reproduction. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh134.story2 | source.wh134.ref1 | Passage — Original ledger edition, chapter I, domestic pigeons and rock-pigeon ancestry. The PDF was inaccessible during review. The corresponding passages were checked directly in the 1859 first edition, ref 5. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh134.story2 | source.wh134.ref5 | Passage — Darwin Online, chapter I, pp. 20–22, 25–27 and 29–32. London clubs, feather counts, the carrier, the blue grandchild of white fantails and black barbs, shared ancestry and cumulative selection. Chapter IV, pp. 80–81, describes natural selection through differences in survival and reproduction. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh134.story3 | source.wh134.ref5 | Passage — Darwin Online, chapter I, pp. 20–22, 25–27 and 29–32. London clubs, feather counts, the carrier, the blue grandchild of white fantails and black barbs, shared ancestry and cumulative selection. Chapter IV, pp. 80–81, describes natural selection through differences in survival and reproduction. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh134.story4 | source.wh134.ref2 | Passage — CDC historical review, opening three paragraphs and paragraph on diagnosis. The March 1882 Berlin announcement, recurring bacterium, failure of the 1890 treatment and later diagnostic use of tuberculin, including skin testing in 1907–08. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh134.story4 | source.wh134.ref4 | Passage — AARC Virtual Museum, Christmas Seals entry describing the 1908 seal. Emily Bissell sold penny seals in 1907 for the Brandywine tuberculosis sanatorium in Delaware. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh134.story5 | source.wh134.ref3 | Passage — NHGRI, “The Big Picture” and “What are eugenics and scientific racism?” document false claims about simple inheritance of complex qualities and coercive efforts to control reproduction. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh134.story5 | source.wh134.ref6 | Passage — Indiana Historical Bureau, marker side one and annotated notes 1–3 on the belief that poverty was inherited and the March 1907 compulsory sterilization law for certain people in state custody. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -148,6 +150,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A fan-tailed pigeon and a long-beaked pigeon stand side by side on a wooden ledge in a Victorian loft. See source.wh134.ref1, source.wh134.ref5.
 
+Readings for the reconstruction · [source.wh134.ref1](<https://darwin-online.org.uk/converted/pdf/1860_Origin_F379.pdf#page=33>) · [source.wh134.ref5](<https://darwin-online.org.uk/converted/published/1859_Origin_F373/1859_Origin_F373.html>)
+
 #### 2. Reference image or reviewed data actually used
 
 A fantail and an English carrier share a ledge in an imagined pigeon loft in Victorian England. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -156,16 +160,29 @@ A fantail and an English carrier share a ledge in an imagined pigeon loft in Vic
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh134-hero.png) · Git blob 3abf5658f49643a6940acbefe649ae9186d1a4cd.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 A Victorian pigeon loft in the Kent countryside, England, about 1858, seen at the birds’ eye level. Just two pigeons standing close together on the same rough wooden shelf form a striking double portrait at the very center of this broad canvas. Left, a snow-white English fantail pigeon turned slightly towards us, its wide circular fan of tail feathers held high behind its small head like an open ivory folding fan, light filtering through their delicate edges. Right, a lean slate-blue English carrier pigeon in clear left-facing profile with an unusually long straight stout pale beak and pronounced pale knobbly cere at its base, orange eye, viridian and violet shimmer at the throat and two dark bars on folded wing. Both whole birds, pink toes grasping wood, beaks almost meeting. A tiny down feather floats in the still air. A shaft of warm morning light from the right skims the ledge. Rich dark umber shadows of timber nesting boxes and straw at left and a soft glimpse of distant Kentish fields through an open wooden shutter at far right. Painted from imagination with conviction and restraint. No people or other animals.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A white pigeon raises a broad fan of feathers beside a long-beaked gray pigeon with two dark wing bars on a sunlit wooden ledge. Rights and final visual review are pending.
+Accepted for the illustrated draft. A white pigeon raises a broad fan of feathers beside a long-beaked gray pigeon with two dark wing bars on a sunlit wooden ledge.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 134](./art/wh134-hero.png) | ![Web copy for World History 134](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh134/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh134.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.science.evolution-germs-and-modern-medicine) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.science.evolution-germs-and-modern-medicine) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

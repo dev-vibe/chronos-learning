@@ -69,18 +69,17 @@ source.wh109.ref1, source.wh109.ref2
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh109.story1 | source.wh109.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh109.story2 | source.wh109.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh109.story3 | source.wh109.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh109.story4 | source.wh109.ref1, source.wh109.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh109.story5 | source.wh109.ref2, source.wh109.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh109.clue1 | source.wh109.ref1, source.wh109.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh109.clue2 | source.wh109.ref1, source.wh109.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh109.clue3 | source.wh109.ref1, source.wh109.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh109.clue4 | source.wh109.ref1, source.wh109.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh109.finding | source.wh109.ref1, source.wh109.ref2 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh109.story1 | source.wh109.ref2 | Passage — David A. Bello, “Cultivating Torghuts in Theory,” notes 23, 27 and 32 for the grain policy, 1754 poem and seasonal pasture plan. “Cultivating Torghuts in Practice,” notes 35–41 and 45 for planting, crop losses, six-month estimate, water limits, snowmelt and permission to buy milk sheep. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh109.story2 | source.wh109.ref1 | Passage — Jaymin Kim, Saksaha 18, p. 2 on departure, Russian pressures, Qing conquest, losses and submission at Ili. Table 1 and the passages at notes 15 and 27 trace Anci and Iši from separation to escape. The passage at note 32 identifies the pasture assignments. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh109.story3 | source.wh109.ref1 | Passage — Jaymin Kim, Saksaha 18, p. 2 on departure, Russian pressures, Qing conquest, losses and submission at Ili. Table 1 and the passages at notes 15 and 27 trace Anci and Iši from separation to escape. The passage at note 32 identifies the pasture assignments. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh109.story4 | source.wh109.ref1 | Passage — Jaymin Kim, Saksaha 18, p. 2 on departure, Russian pressures, Qing conquest, losses and submission at Ili. Table 1 and the passages at notes 15 and 27 trace Anci and Iši from separation to escape. The passage at note 32 identifies the pasture assignments. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh109.story4 | source.wh109.ref2 | Passage — David A. Bello, “Cultivating Torghuts in Theory,” notes 23, 27 and 32 for the grain policy, 1754 poem and seasonal pasture plan. “Cultivating Torghuts in Practice,” notes 35–41 and 45 for planting, crop losses, six-month estimate, water limits, snowmelt and permission to buy milk sheep. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh109.story5 | source.wh109.ref2 | Passage — David A. Bello, “Cultivating Torghuts in Theory,” notes 23, 27 and 32 for the grain policy, 1754 poem and seasonal pasture plan. “Cultivating Torghuts in Practice,” notes 35–41 and 45 for planting, crop losses, six-month estimate, water limits, snowmelt and permission to buy milk sheep. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh109.story5 | source.wh109.ref3 | Passage — Columbia University, Asia for Educators, “Creation of a Multiethnic State under the Qianlong Emperor” and “The Qianlong Emperor as a ‘Universal Ruler’” on expansion and the emperor’s roles as scholar, Buddhist figure and steppe prince. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -144,6 +143,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Torghut herders guide animals toward summer grass while small cultivated plots lie below along the river. See source.wh109.ref2.
 
+Readings for the reconstruction · [source.wh109.ref2](<https://www.cambridge.org/core/journals/journal-of-chinese-history/article/cultivating-torghut-mongols-in-a-semiarid-steppe/E0858F0DE3DB0222A64FC6E5A99FA676>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined summer journey to higher pasture above the Hobok River in the 1770s. The Torghut herders leave the grain fields below. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -152,17 +153,30 @@ An imagined summer journey to higher pasture above the Hobok River in the 1770s.
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh109-hero.png) · Git blob bd1222631cde99992108395c2a97509a4df14c16.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 Early summer in the 1770s, Torghut Mongols on the dry steppe above the small Hobok River in northern Xinjiang, Central Asia. Original imagined view from within a moving flock of woolly cream, brown and black-faced sheep, low enough to see the bright edges of individual ears yet looking over the lip of a high grassy shoulder into a broad valley. Just left of center, in three-quarter rear view, a working Oirat Mongol herder in a weathered indigo belted long wrap coat, leather boots, a simple low-crowned felt hat with a red tuft, wheels a stocky dun steppe horse a little sideways to turn two straying sheep uphill onto greener grass. Plain leather reins, wooden saddle on wool blanket. A second, smaller rider in russet further up the trail leads the flock to the left. At center-right beyond the animals, a thin silver winding river below borders a few small, irregular cultivated strips of green grain with earthen banks, patches of tawny earth and no buildings, clear enough to recognize from above. Layered blue-violet mountains streaked with lingering snow beyond arid sage-colored hills. A gap in a cool grey cloud bank throws a ribbon of amber morning light across the horses and backs of the sheep, echoing the light on the distant fields. A quiet moment of skilled work in a vast landscape. No modern objects, no fences, no portraits.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Two riders guide a flock of sheep up a sunlit slope above green fields and a winding river. Snow streaks the distant mountains. Rights and final visual review are pending.
+Accepted for the illustrated draft. Two riders guide a flock of sheep up a sunlit slope above green fields and a winding river. Snow streaks the distant mountains.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 109](./art/wh109-hero.png) | ![Web copy for World History 109](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh109/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh109.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.china.qing-expansion) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.china.qing-expansion) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

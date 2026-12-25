@@ -72,18 +72,23 @@ source.wh74.ref1, source.wh74.ref3, source.wh74.ref4
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh74.story1 | source.wh74.ref1, source.wh74.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh74.story2 | source.wh74.ref1, source.wh74.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh74.story3 | source.wh74.ref1, source.wh74.ref3, source.wh74.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh74.story4 | source.wh74.ref1, source.wh74.ref3, source.wh74.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh74.story5 | source.wh74.ref2, source.wh74.ref3, source.wh74.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh74.clue1 | source.wh74.ref1, source.wh74.ref3, source.wh74.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh74.clue2 | source.wh74.ref1, source.wh74.ref3, source.wh74.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh74.clue3 | source.wh74.ref1, source.wh74.ref3, source.wh74.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh74.clue4 | source.wh74.ref1, source.wh74.ref3, source.wh74.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh74.finding | source.wh74.ref1, source.wh74.ref3, source.wh74.ref4 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh74.story1 | source.wh74.ref1 | Passage — Columbia University, Asia for Educators, opening three paragraphs under From Copper Coins to Paper Notes. Coin strings, rising trade, late Tang deposit receipts, restricted issuers and government takeover in the 1020s. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh74.story1 | source.wh74.ref4 | Passage — Section 5.1, Paper Money in China, pp. 32–33. The salt comparison cites von Glahn (2005), p. 67. The surrounding account covers stringing coins, Sichuan’s iron currency, rebellion, early exchange for coins and later loss of value. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh74.story2 | source.wh74.ref1 | Passage — Columbia University, Asia for Educators, opening three paragraphs under From Copper Coins to Paper Notes. Coin strings, rising trade, late Tang deposit receipts, restricted issuers and government takeover in the 1020s. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh74.story2 | source.wh74.ref4 | Passage — Section 5.1, Paper Money in China, pp. 32–33. The salt comparison cites von Glahn (2005), p. 67. The surrounding account covers stringing coins, Sichuan’s iron currency, rebellion, early exchange for coins and later loss of value. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh74.story3 | source.wh74.ref1 | Passage — Columbia University, Asia for Educators, opening three paragraphs under From Copper Coins to Paper Notes. Coin strings, rising trade, late Tang deposit receipts, restricted issuers and government takeover in the 1020s. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh74.story3 | source.wh74.ref3 | Passage — Conference manuscript conclusion, pp. 10–11. Describes the 990s mint closures, private firms’ insolvency, failed regulation, the choice to continue jiaozi under state control, military procurement and the early twelfth-century collapse. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh74.story3 | source.wh74.ref4 | Passage — Section 5.1, Paper Money in China, pp. 32–33. The salt comparison cites von Glahn (2005), p. 67. The surrounding account covers stringing coins, Sichuan’s iron currency, rebellion, early exchange for coins and later loss of value. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh74.story4 | source.wh74.ref1 | Passage — Columbia University, Asia for Educators, opening three paragraphs under From Copper Coins to Paper Notes. Coin strings, rising trade, late Tang deposit receipts, restricted issuers and government takeover in the 1020s. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh74.story4 | source.wh74.ref3 | Passage — Conference manuscript conclusion, pp. 10–11. Describes the 990s mint closures, private firms’ insolvency, failed regulation, the choice to continue jiaozi under state control, military procurement and the early twelfth-century collapse. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh74.story4 | source.wh74.ref4 | Passage — Section 5.1, Paper Money in China, pp. 32–33. The salt comparison cites von Glahn (2005), p. 67. The surrounding account covers stringing coins, Sichuan’s iron currency, rebellion, early exchange for coins and later loss of value. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh74.story5 | source.wh74.ref2 | Passage — Page 12, Policies for Alleviating a Fiscal Crisis, first two paragraphs. Links western campaigns and rising military costs to expanded circulation of notes already used by Sichuan merchants. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh74.story5 | source.wh74.ref3 | Passage — Conference manuscript conclusion, pp. 10–11. Describes the 990s mint closures, private firms’ insolvency, failed regulation, the choice to continue jiaozi under state control, military procurement and the early twelfth-century collapse. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh74.story5 | source.wh74.ref4 | Passage — Section 5.1, Paper Money in China, pp. 32–33. The salt comparison cites von Glahn (2005), p. 67. The surrounding account covers stringing coins, Sichuan’s iron currency, rebellion, early exchange for coins and later loss of value. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -147,6 +152,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A shopkeeper leans across a counter to hand a merchant a folded receipt beside coils of heavy coins. See source.wh74.ref1, source.wh74.ref4.
 
+Readings for the reconstruction · [source.wh74.ref1](<https://afe.easia.columbia.edu/songdynasty-module/econ-rev-money.html>) · [source.wh74.ref4](<https://eml.berkeley.edu/~jsteinsson/teaching/moneybanking.pdf#page=32>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined deposit shop in Sichuan around 1010 CE. The merchant can leave the heavy iron coins behind and carry a receipt. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -155,16 +162,29 @@ An imagined deposit shop in Sichuan around 1010 CE. The merchant can leave the h
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh74-hero.png) · Git blob ded7de0dc688ad17f846661ec8af8019405e157e.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 A human-scale imagined scene inside a deposit shop in Chengdu, Sichuan, southwestern China about 1010 CE during Northern Song. Poised in the instant before the exchange: a Chinese shopkeeper on the center-left in a plain russet crossed-collar robe and dark close-tied cap leans across his long, low worn wooden counter and extends a single light-catching small folded piece of cream paper to a Chinese traveling merchant on center-right wearing a faded indigo hemp robe and hair gathered up under a dark cloth wrap. The merchant's open palm is just beneath the folded slip. See their absorbed profiles in three-quarter view, both watching the paper, the two faces close together in the middle of the composition. On the polished counter directly below the paper, several weighty coils of small thin weathered dark iron cash coins threaded tightly edge to edge on hemp cords like dense ropes, square hole visible in a loose coin. The luminous paper floats above this dark weight. Slanting honey-colored light washes in from the open timber storefront on the right, other customers and muted tiled eaves barely glimpsed in mist beyond, while at the far left a brush rests by an inkstone and a shadowy wooden storage chest. A high oblique viewpoint looking along the counter and into this private moment. Authentic ordinary working people without later Qing queues, elaborate court dress or fantasy details. No specific portrait, no copy of a banknote or known painting.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A shopkeeper in rust-colored robes holds folded paper above coils of strung coins as a merchant in blue reaches for it. Rights and final visual review are pending.
+Accepted for the illustrated draft. A shopkeeper in rust-colored robes holds folded paper above coils of strung coins as a merchant in blue reaches for it.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 74](./art/wh74-hero.png) | ![Web copy for World History 74](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh74/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh74.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.china.song-commercial-revolution) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.china.song-commercial-revolution) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

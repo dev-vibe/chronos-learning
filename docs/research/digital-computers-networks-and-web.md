@@ -86,17 +86,25 @@ source.wh159.ref4, source.wh159.ref6, source.wh159.ref8, source.wh159.ref9
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh159.story1 | source.wh159.ref1, source.wh159.ref4, source.wh159.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh159.story2 | source.wh159.ref3, source.wh159.ref10 | See source ledger for passages. Human review pending. |
-| claim.wh159.story3 | source.wh159.ref1, source.wh159.ref4, source.wh159.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh159.story4 | source.wh159.ref2, source.wh159.ref6, source.wh159.ref7, source.wh159.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh159.story5 | source.wh159.ref1, source.wh159.ref2, source.wh159.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh159.clue1 | source.wh159.ref4, source.wh159.ref6, source.wh159.ref8, source.wh159.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh159.clue2 | source.wh159.ref4, source.wh159.ref6, source.wh159.ref8, source.wh159.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh159.clue3 | source.wh159.ref4, source.wh159.ref6, source.wh159.ref8, source.wh159.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh159.finding | source.wh159.ref4, source.wh159.ref6, source.wh159.ref8, source.wh159.ref9 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh159.story1 | source.wh159.ref1 | Passage — Opening paragraphs on the October 29, 1969 UCLA and Stanford Research Institute test identify Kline, LOGIN and the two letters. The paragraph after Kleinrock’s recollection names ARPANET. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh159.story1 | source.wh159.ref4 | Passage — Final account from the teletypewriter through the successful retry describes the telephone checks, the octal readings 114 and 117 for uppercase L and O, and the crash at G. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh159.story1 | source.wh159.ref5 | Passage — Commentary accompanying the UCLA IMP log names Kline and Duvall, identifies the two host computers, and reports LO followed by a successful login later that night. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh159.story2 | source.wh159.ref3 | Passage — ENIAC programmers identifies Bilas and Jennings and their mathematics degrees. Both ENIAC being set up captions cover the many days spent planning, wiring and setting switches and the separate arithmetic units. ENIAC on a chip describes the original scale. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh159.story2 | source.wh159.ref10 | Passage — Object 102618640 dates the photograph of Bilas and Jennings at ENIAC’s main control panels to about 1946. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh159.story3 | source.wh159.ref1 | Passage — Opening paragraphs on the October 29, 1969 UCLA and Stanford Research Institute test identify Kline, LOGIN and the two letters. The paragraph after Kleinrock’s recollection names ARPANET. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh159.story3 | source.wh159.ref4 | Passage — Final account from the teletypewriter through the successful retry describes the telephone checks, the octal readings 114 and 117 for uppercase L and O, and the crash at G. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh159.story3 | source.wh159.ref5 | Passage — Commentary accompanying the UCLA IMP log names Kline and Duvall, identifies the two host computers, and reports LO followed by a successful login later that night. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh159.story4 | source.wh159.ref2 | Passage — Opening account describes the 1989 scientific collaboration problem, the first website’s subject and host, and the April 30, 1993 public-domain release. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh159.story4 | source.wh159.ref6 | Passage — How the Web began describes the first browser and server, the red warning, the project page and links to server instructions. The Web extends credits Pellow. Going global dates the royalty-free release and counts known servers in late 1993. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh159.story4 | source.wh159.ref7 | Passage — Losing Information at CERN explains staff turnover, missing records and questions about equipment dependencies. Linked information systems proposes related notes about projects, hardware and people. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh159.story4 | source.wh159.ref9 | Passage — The Nicola Pellow entry on the People page credits her with writing the original line-mode browser. The introduction gives CERN’s Geneva, Switzerland address. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh159.story5 | source.wh159.ref1 | Passage — Opening paragraphs on the October 29, 1969 UCLA and Stanford Research Institute test identify Kline, LOGIN and the two letters. The paragraph after Kleinrock’s recollection names ARPANET. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh159.story5 | source.wh159.ref2 | Passage — Opening account describes the 1989 scientific collaboration problem, the first website’s subject and host, and the April 30, 1993 public-domain release. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh159.story5 | source.wh159.ref6 | Passage — How the Web began describes the first browser and server, the red warning, the project page and links to server instructions. The Web extends credits Pellow. Going global dates the royalty-free release and counts known servers in late 1993. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -160,6 +168,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A student at a bulky terminal in a UCLA lab in 1969, telephone close at hand and large equipment filling the room. See source.wh159.ref1, source.wh159.ref4, source.wh159.ref5.
 
+Readings for the reconstruction · [source.wh159.ref1](<https://www.universityofcalifornia.edu/news/lo-and-behold-internet>) · [source.wh159.ref4](<https://newsroom.ucla.edu/magazine/wired-internet-computer-networking>) · [source.wh159.ref5](<https://www.lk.cs.ucla.edu/internet_first_words.html>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined view of the UCLA lab during the October 1969 ARPANET test. The programmers checked each letter by phone. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -168,16 +178,29 @@ An imagined view of the UCLA lab during the October 1969 ARPANET test. The progr
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh159-hero.png) · Git blob 71f308af6c6a82c63bbc66faca9472203ea0762f.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 Late evening in a UCLA university computer laboratory in Los Angeles, California on October 29, 1969. A moment of suspended anticipation during an early long-distance computer test. Intimate oblique view across the desk from just above the keyboard at the side of a seated young adult male student. At center-right the student in a rumpled pale blue button-down with rolled sleeves has dark wavy side-parted hair and narrow sideburns. He leans in, listening intently to a heavy black telephone handset cupped to his left ear with his left hand, its coiled black cord trailing down, while his right index finger pauses over a single key. Shown from behind and in partial profile, an imagined student, no portrait likeness. At center-left clearly show the bulky cream 1960s teletype terminal with a mechanical typewriter-style keyboard and a softly luminous broad sheet of white paper curling up from its carriage, no screen. The surrounding room is full of towering blue-gray metal mainframe cabinets, a few paired reel-to-reel tape spools in the distance, a small scattering of illuminated amber indicators and muted green walls fading into evening shadow. Keep both the telephone and teletype in the central zone. Strong naturalistic pool of warm task light on hand and paper echoed by cooler overhead light on cabinets, deep indigo and olive shadows with rich ochre accents. Quiet human concentration against great weight of machinery. A freely imagined historical reconstruction, no exact replica, no modern electronics, no modern computer monitor.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A student holds a black phone to his ear while pressing a key on a paper-fed terminal. Tall cabinets with tape reels fill the lab behind him. Rights and final visual review are pending.
+Accepted for the illustrated draft. A student holds a black phone to his ear while pressing a key on a paper-fed terminal. Tall cabinets with tape reels fill the lab behind him.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 159](./art/wh159-hero.png) | ![Web copy for World History 159](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh159/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh159.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.digital.computers-networks-and-web) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.digital.computers-networks-and-web) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

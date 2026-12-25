@@ -74,17 +74,24 @@ source.wh128.ref1, source.wh128.ref2, source.wh128.ref4, source.wh128.ref5
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh128.story1 | source.wh128.ref1, source.wh128.ref3, source.wh128.ref4, source.wh128.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh128.story2 | source.wh128.ref1, source.wh128.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh128.story3 | source.wh128.ref2, source.wh128.ref3, source.wh128.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh128.story4 | source.wh128.ref3, source.wh128.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh128.story5 | source.wh128.ref1, source.wh128.ref3, source.wh128.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh128.clue1 | source.wh128.ref1, source.wh128.ref2, source.wh128.ref4, source.wh128.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh128.clue2 | source.wh128.ref1, source.wh128.ref2, source.wh128.ref4, source.wh128.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh128.clue3 | source.wh128.ref1, source.wh128.ref2, source.wh128.ref4, source.wh128.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh128.finding | source.wh128.ref1, source.wh128.ref2, source.wh128.ref4, source.wh128.ref5 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh128.story1 | source.wh128.ref1 | Passage — U.S. Office of the Historian, paragraphs on Dutch and Chinese trade, coaling stations en route to China, Perry’s gifts and the Treaty of Kanagawa. The agreement of 1854 opened Shimoda and Hakodate for supplies and fuel. The commercial treaty followed in 1858. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh128.story1 | source.wh128.ref3 | Passage — Columbia University, Asia for Educators, Japan and the West, Meiji Restoration, and Korea sections. Perry’s steamers, loss of trust in the shogunate, centralized education, industrial growth, military conscription and unequal privileges under the 1876 treaty. For 1854 port rights see the more precise distinction in source 1. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh128.story1 | source.wh128.ref4 | Passage — Brown University, Matt Forkin, opening paragraphs and comparison of a Japanese scroll with an American expedition account. The quarter-scale train operated at Yokohama, an official gripping the carriage roof, his clothing blowing and the purpose of a display of American technology. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh128.story1 | source.wh128.ref5 | Passage — Kawai Atsushi, “Model Trains” and “British Influences” on the circular track, the Saga model and the choice to keep control of the railway. “Rails Across the Water” records Meiji’s 1872 ride. “Private Expansion and Nationalization” describes the 1880 tunnel built by Japanese engineers. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh128.story2 | source.wh128.ref1 | Passage — U.S. Office of the Historian, paragraphs on Dutch and Chinese trade, coaling stations en route to China, Perry’s gifts and the Treaty of Kanagawa. The agreement of 1854 opened Shimoda and Hakodate for supplies and fuel. The commercial treaty followed in 1858. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh128.story2 | source.wh128.ref3 | Passage — Columbia University, Asia for Educators, Japan and the West, Meiji Restoration, and Korea sections. Perry’s steamers, loss of trust in the shogunate, centralized education, industrial growth, military conscription and unequal privileges under the 1876 treaty. For 1854 port rights see the more precise distinction in source 1. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh128.story3 | source.wh128.ref2 | Passage — Columbia University, Asia for Educators, page 1, introduction and article 5. Fifteen-year-old emperor, samurai authors and the declared aim of seeking knowledge worldwide to bolster imperial rule. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh128.story3 | source.wh128.ref3 | Passage — Columbia University, Asia for Educators, Japan and the West, Meiji Restoration, and Korea sections. Perry’s steamers, loss of trust in the shogunate, centralized education, industrial growth, military conscription and unequal privileges under the 1876 treaty. For 1854 port rights see the more precise distinction in source 1. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh128.story3 | source.wh128.ref5 | Passage — Kawai Atsushi, “Model Trains” and “British Influences” on the circular track, the Saga model and the choice to keep control of the railway. “Rails Across the Water” records Meiji’s 1872 ride. “Private Expansion and Nationalization” describes the 1880 tunnel built by Japanese engineers. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh128.story4 | source.wh128.ref3 | Passage — Columbia University, Asia for Educators, Japan and the West, Meiji Restoration, and Korea sections. Perry’s steamers, loss of trust in the shogunate, centralized education, industrial growth, military conscription and unequal privileges under the 1876 treaty. For 1854 port rights see the more precise distinction in source 1. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh128.story4 | source.wh128.ref5 | Passage — Kawai Atsushi, “Model Trains” and “British Influences” on the circular track, the Saga model and the choice to keep control of the railway. “Rails Across the Water” records Meiji’s 1872 ride. “Private Expansion and Nationalization” describes the 1880 tunnel built by Japanese engineers. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh128.story5 | source.wh128.ref1 | Passage — U.S. Office of the Historian, paragraphs on Dutch and Chinese trade, coaling stations en route to China, Perry’s gifts and the Treaty of Kanagawa. The agreement of 1854 opened Shimoda and Hakodate for supplies and fuel. The commercial treaty followed in 1858. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh128.story5 | source.wh128.ref3 | Passage — Columbia University, Asia for Educators, Japan and the West, Meiji Restoration, and Korea sections. Perry’s steamers, loss of trust in the shogunate, centralized education, industrial growth, military conscription and unequal privileges under the 1876 treaty. For 1854 port rights see the more precise distinction in source 1. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh128.story5 | source.wh128.ref6 | Passage — European Journal of Sociology, “Korea,” first two paragraphs. Naval force accompanying the Japanese diplomatic mission to Kanghwa Bay in 1876, trade in Korean ports and the comparison to Perry’s tactics. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -148,6 +155,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A miniature working steam train draws a crowd of Japanese officials against the dark hulls of Perry’s fleet. See source.wh128.ref1, source.wh128.ref3, source.wh128.ref4, source.wh128.ref5.
 
+Readings for the reconstruction · [source.wh128.ref1](<https://history.state.gov/milestones/1830-1860/opening-to-japan>) · [source.wh128.ref3](<https://afe.easia.columbia.edu/main_pop/kpct/kp_1750-1919.htm>) · [source.wh128.ref4](<https://library.brown.edu/cds/perry/scroll7_Forkin.html>) · [source.wh128.ref5](<https://www.nippon.com/en/articles/-/12679>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined view of Perry’s model railway at Yokohama in 1854. A Japanese scroll and an American account both record the ride on the roof. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -156,18 +165,31 @@ An imagined view of Perry’s model railway at Yokohama in 1854. A Japanese scro
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh128-hero.png) · Git blob 3a175700aa5fabcf1e74b88dbbf809105837f9b4.
 
-> Yokohama village on the shore of Edo Bay, Japan, a cold windy afternoon in March 1854. A vivid moment of discovery and uneasy diplomacy. Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Yokohama village on the shore of Edo Bay, Japan, a cold windy afternoon in March 1854. A vivid moment of discovery and uneasy diplomacy. Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 View from about waist height across the curve of a tiny temporary circular railway on a level expanse of pale packed earth beside the bay. At the very center, seen side-on moving right, a gleaming knee-high miniature 1850s American steam locomotive on narrow rails, quarter-scale, brass fittings, black flared smokestack, dark red spoked driving wheels, a small tender and one low, enclosed wooden miniature passenger carriage on the left. A dignified Japanese samurai official is seated astride the ROOF of that tiny carriage, firmly holding its edge, knees bent and feet off the ground, an involuntary smile as his sleeves flutter. A curl of white steam caught in sunlight. Distinct clusters of curious Japanese officials in beautifully varied restrained indigo, warm grey and moss silk haori, striped hakama, shaved pates and traditional topknots lean in behind the train with space between them, a few sheathed paired swords at waists. One blue-jacketed American sailor stands to one side. Frame with two cropped backs turned toward the rider at the far edges. Beyond the figures, through a gap, the dark broad hulls of Matthew Perry’s American sidewheel steam frigates anchored in silver water, tall rigged masts, furled sails, black funnels trailing coal smoke, a pale headland receding into pearl haze. Counterpoint of tiny engine and immense fleet. Loose contemporary painterly reconstruction, imaginary people, no recognizable portraits or replicas, no modern railway station, no adult-sized train.
 
 Edit this same panoramic oil painting with a very small correction, retaining the scenery, composition, colors, figure arrangement, landscape format and proportions. Paint out the tiny bearded man at center right seated on the tender immediately behind the miniature train engine. Replace him with a few small lumps of dark coal visible inside the open black tender, with the hems of the existing full-sized onlookers’ dark robes behind that coal tender. The ONLY rider left on the model train is the full-sized Japanese man on the roof. Make the carriage windows dark brown, with faint light reflections, and EMPTY. Keep all full-sized adults unchanged including the seated Japanese man with his hands on the carriage roof, standing sailor to the right, the steam engine, spectators and the ships. No miniature humans. Preserve brushwork. No text or frame.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A grinning official rides on the roof of a tiny train as onlookers lean in. Two dark paddle steamers lie offshore. Rights and final visual review are pending.
+Accepted for the illustrated draft. A grinning official rides on the roof of a tiny train as onlookers lean in. Two dark paddle steamers lie offshore.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 128](./art/wh128-hero.png) | ![Web copy for World History 128](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh128/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh128.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.japan.meiji-transformation) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.japan.meiji-transformation) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

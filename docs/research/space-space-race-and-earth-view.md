@@ -78,18 +78,20 @@ source.wh172.ref3, source.wh172.ref6
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh172.story1 | source.wh172.ref3, source.wh172.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh172.story2 | source.wh172.ref1, source.wh172.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh172.story3 | source.wh172.ref2, source.wh172.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh172.story4 | source.wh172.ref2, source.wh172.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh172.story5 | source.wh172.ref3, source.wh172.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh172.clue1 | source.wh172.ref3, source.wh172.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh172.clue2 | source.wh172.ref3, source.wh172.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh172.clue3 | source.wh172.ref3, source.wh172.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh172.clue4 | source.wh172.ref3, source.wh172.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh172.finding | source.wh172.ref3, source.wh172.ref6 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh172.story1 | source.wh172.ref3 | Passage — The December 24, 1968 account identifies the crew, fourth orbit, roll, side window and film change. The automatic-camera and LRO reconstruction paragraphs explain the 20-second spacing and terrain matching. The final analysis explains the three unseen Earthrises. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh172.story1 | source.wh172.ref6 | Passage — Opening camera setup and AS08-12-2141 through 2143 captions identify the lenses, interval, mounting and Meitner sequence. Crew audio and editorial reconstruction at 075:47:30–075:49:09 describe the film request and change of windows. Frames AS08-13-2329, AS08-14-2383 and 2384 are placed at 075:47:44, 075:48:39 and 075:49:09. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh172.story2 | source.wh172.ref1 | Passage — John Uri’s opening two paragraphs identify the October and November 1957 Soviet launches and the Senate’s six weeks of hearings into a perceived missile gap. The account documents American fears, without establishing a Soviet missile advantage. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh172.story2 | source.wh172.ref4 | Passage — NASA’s Astronomy Picture of the Day explanation identifies the first artificial Earth satellite, the Soviet launch date, the 23-day beeping signal and the link to the Moon race. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh172.story3 | source.wh172.ref2 | Passage — JPL’s ‘About the mission’ identifies the January 31, 1958 launch as the first successful US satellite, describes Van Allen’s saturation hypothesis, and explains magnetic trapping and subsequent confirmation. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh172.story3 | source.wh172.ref5 | Passage — The paragraphs around the Explorer 3 count trace contrast Explorer 1’s lack of a recorder and its high-altitude zeros with Explorer 3’s March launch and recorded rise to the transmission limit before zero. The laboratory paragraph explains why counters needed time to recover between hits. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh172.story4 | source.wh172.ref2 | Passage — JPL’s ‘About the mission’ identifies the January 31, 1958 launch as the first successful US satellite, describes Van Allen’s saturation hypothesis, and explains magnetic trapping and subsequent confirmation. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh172.story4 | source.wh172.ref5 | Passage — The paragraphs around the Explorer 3 count trace contrast Explorer 1’s lack of a recorder and its high-altitude zeros with Explorer 3’s March launch and recorded rise to the transmission limit before zero. The laboratory paragraph explains why counters needed time to recover between hits. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh172.story5 | source.wh172.ref3 | Passage — The December 24, 1968 account identifies the crew, fourth orbit, roll, side window and film change. The automatic-camera and LRO reconstruction paragraphs explain the 20-second spacing and terrain matching. The final analysis explains the three unseen Earthrises. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh172.story5 | source.wh172.ref6 | Passage — Opening camera setup and AS08-12-2141 through 2143 captions identify the lenses, interval, mounting and Meitner sequence. Crew audio and editorial reconstruction at 075:47:30–075:49:09 describe the film request and change of windows. Frames AS08-13-2329, AS08-14-2383 and 2384 are placed at 075:47:44, 075:48:39 and 075:49:09. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -153,6 +155,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 The curved blue Earth just above the gray lunar horizon beyond an Apollo 8 window, a gloved hand bringing a camera into position. See source.wh172.ref3, source.wh172.ref6.
 
+Readings for the reconstruction · [source.wh172.ref3](<https://science.nasa.gov/earth/earth-observatory/earthrise-revisited-82693/>) · [source.wh172.ref6](<https://www.apollojournals.org/afj/ap08fj/16day4_orbit4.html>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined view from Apollo 8 as Earth came into sight on December 24, 1968. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -161,17 +165,30 @@ An imagined view from Apollo 8 as Earth came into sight on December 24, 1968. Th
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh172-hero.png) · Git blob 07e51734487422dac90a6e181fd7882d6b6d5b60.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 A sudden glimpse of home from inside the rolling American Apollo 8 capsule in lunar orbit, December 24, 1968. Imaginative close, off-axis viewpoint floating just behind the astronaut's hand in the dim, tightly cramped command module. At center slightly right a small but breathtaking half-lit blue-white Earth suspended only a finger's breadth above the Moon's diagonal gray sunlit horizon against ink-black space. Dabs of ultramarine and turquoise oceans and twisted streaks of white clouds, one side of Earth in shadow. Below that horizon is a long foreshortened sweep of lifeless silver dust strewn with tiny irregular craters and their sharp violet shadows, seen from high orbit, no atmospheric haze or sunset. In the near foreground center-left one hand in a thin ivory fabric glove lifts a black boxy late-1960s medium format Hasselblad-style film camera, a rectangular film magazine at the back facing us, a long ribbed telephoto barrel pointed away from us toward Earth, still low so the view remains clear. A slightly blurred cuff enters from lower left. The wedged steel window jambs, dark rubber seals and bronze glints on screw heads at the far sides evoke a small spacecraft window. Cool reflected lunar light catches the glove’s seams. Keep the lone blue Earth the most brilliant jewel of color. Negative space, painterly tension, a fleeting moment of recognition. No faces, no visible writing, no other spacecraft, no stars or sun, no electronic displays, no circular porthole, no copying any particular photograph or exact historical replica.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A white-gloved hand aims a black film camera through a spacecraft window at blue Earth above the Moon’s sloping, cratered horizon. Rights and final visual review are pending.
+Accepted for the illustrated draft. A white-gloved hand aims a black film camera through a spacecraft window at blue Earth above the Moon’s sloping, cratered horizon.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 172](./art/wh172-hero.png) | ![Web copy for World History 172](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh172/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh172.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.space.space-race-and-earth-view) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.space.space-race-and-earth-view) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

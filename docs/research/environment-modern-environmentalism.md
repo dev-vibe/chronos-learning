@@ -77,17 +77,21 @@ source.wh170.ref2, source.wh170.ref4, source.wh170.ref6
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh170.story1 | source.wh170.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh170.story2 | source.wh170.ref1, source.wh170.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh170.story3 | source.wh170.ref1, source.wh170.ref2, source.wh170.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh170.story4 | source.wh170.ref3, source.wh170.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh170.story5 | source.wh170.ref3, source.wh170.ref6, source.wh170.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh170.clue1 | source.wh170.ref2, source.wh170.ref4, source.wh170.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh170.clue2 | source.wh170.ref2, source.wh170.ref4, source.wh170.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh170.clue3 | source.wh170.ref2, source.wh170.ref4, source.wh170.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh170.finding | source.wh170.ref2, source.wh170.ref4, source.wh170.ref6 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh170.story1 | source.wh170.ref1 | Passage — “Establishing the Keeling Record at Mauna Loa” describes the Weather Bureau staff, interrupted 1958 measurements, Keeling’s concern, the cycle seen in 1959 and the original plan to wait a decade. “Carbon dioxide airborne fraction” gives the 1973 estimate of roughly half and explains the climate connection. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh170.story2 | source.wh170.ref1 | Passage — “Establishing the Keeling Record at Mauna Loa” describes the Weather Bureau staff, interrupted 1958 measurements, Keeling’s concern, the cycle seen in 1959 and the original plan to wait a decade. “Carbon dioxide airborne fraction” gives the 1973 estimate of roughly half and explains the climate connection. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh170.story2 | source.wh170.ref5 | Passage — “How does this program fit into the big picture?” explains daylight uptake by leaves and the continuing release of carbon dioxide by soil microbes when many leaves fall. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh170.story3 | source.wh170.ref1 | Passage — “Establishing the Keeling Record at Mauna Loa” describes the Weather Bureau staff, interrupted 1958 measurements, Keeling’s concern, the cycle seen in 1959 and the original plan to wait a decade. “Carbon dioxide airborne fraction” gives the 1973 estimate of roughly half and explains the climate connection. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh170.story3 | source.wh170.ref2 | Passage — Section 3.7, Figure 17 and its description show a long rise after removing seasonal fluctuations from the monthly Mauna Loa series. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh170.story3 | source.wh170.ref4 | Passage — Monthly average and de-seasonalized columns for May 1960 (320.03, 317.19), May 1990 (357.38, 354.23) and September 1990 (351.38, 354.69), in parts per million. Figures rounded to whole units. The file credits C. David Keeling of Scripps for the early data. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh170.story4 | source.wh170.ref3 | Passage — Pages 1.2 and 1.4, Environmental Justice and Image 2, describe fair participation, the Warren County landfill choice, objections to racial inequality, protests and national impact. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh170.story4 | source.wh170.ref6 | Passage — Historical marker essay, paragraphs 1–6, covers the 1978 dumping in 14 counties, the Afton farmland purchase, shallow groundwater, wells, local organizing, treatment alternatives, September 1982 truck protests and national attention. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh170.story5 | source.wh170.ref3 | Passage — Pages 1.2 and 1.4, Environmental Justice and Image 2, describe fair participation, the Warren County landfill choice, objections to racial inequality, protests and national impact. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh170.story5 | source.wh170.ref6 | Passage — Historical marker essay, paragraphs 1–6, covers the 1978 dumping in 14 counties, the Afton farmland purchase, shallow groundwater, wells, local organizing, treatment alternatives, September 1982 truck protests and national attention. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh170.story5 | source.wh170.ref7 | Passage — Pages 1–3 identify Afton, the community organization founded in 1979 and the 1982 truck blockade. Page 3 gives six weeks of protests, 523 arrests including young and older participants, and the governor’s promise of treatment. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -151,6 +155,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 High on Mauna Loa, a scientist examines a paper record at a remote observatory above a low bank of clouds. See source.wh170.ref1.
 
+Readings for the reconstruction · [source.wh170.ref1](<https://www.acs.org/education/whatischemistry/landmarks/keeling-curve.html>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined view inside Mauna Loa Observatory in 1958. Weather Bureau staff in Hawaii sent the readings to Charles Keeling in California. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -159,17 +165,30 @@ An imagined view inside Mauna Loa Observatory in 1958. Weather Bureau staff in H
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh170-hero.png) · Git blob 6c19720fd92ff65144f9351f9765997f823a3c82.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 Imagine an ordinary moment at the US Weather Bureau's remote Mauna Loa Observatory on the north slope of a volcano on the island of Hawaiʻi, July 1958. From inside a small weather station we look diagonally along a workbench and out through a broad open doorway across a barren lava field to a vast luminous low bank of white clouds BELOW the station, with the long low distant blue dome of Mauna Kea above them. At the very center, close, a lone young adult Japanese American scientist in three-quarter back view and a russet wool work jacket over a checked 1950s shirt bends to examine a strip of pale paper from the recorder. The chart is unrolling across the desk, a slender dark wavering trace just suggested by the brush. An oblique shaft of early sunlight picks out the cream paper, his bent attentive profile and cuff. The intense concentration of that small figure against the immense sky. In the cool shadow at far left, muted gray metal instrument case with analog dials, rubber tubing and a cylinder, plain utilitarian interior. Rugged black and rust-red basalt, sparse slim weather mast, deep cobalt sky. No astronomical telescope, no domed observatory, no vegetation, no eruption, no modern devices. An imagined historical moment, no identifiable portrait or exact replica.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A scientist in a rust-red jacket studies a paper chart beside a recorder. Through the doorway, dark lava slopes meet a bank of clouds. Rights and final visual review are pending.
+Accepted for the illustrated draft. A scientist in a rust-red jacket studies a paper chart beside a recorder. Through the doorway, dark lava slopes meet a bank of clouds.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 170](./art/wh170-hero.png) | ![Web copy for World History 170](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh170/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh170.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.environment.modern-environmentalism) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.environment.modern-environmentalism) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

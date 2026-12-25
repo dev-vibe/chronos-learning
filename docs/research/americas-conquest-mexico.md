@@ -80,17 +80,27 @@ source.wh100.ref1, source.wh100.ref2, source.wh100.ref6
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh100.story1 | source.wh100.ref1, source.wh100.ref5, source.wh100.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh100.story2 | source.wh100.ref3, source.wh100.ref5, source.wh100.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh100.story3 | source.wh100.ref5, source.wh100.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh100.story4 | source.wh100.ref1, source.wh100.ref2, source.wh100.ref4, source.wh100.ref5, source.wh100.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh100.story5 | source.wh100.ref2, source.wh100.ref3, source.wh100.ref5, source.wh100.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh100.clue1 | source.wh100.ref1, source.wh100.ref2, source.wh100.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh100.clue2 | source.wh100.ref1, source.wh100.ref2, source.wh100.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh100.clue3 | source.wh100.ref1, source.wh100.ref2, source.wh100.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh100.finding | source.wh100.ref1, source.wh100.ref2, source.wh100.ref6 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh100.story1 | source.wh100.ref1 | Passage — Florentine Codex, Book XII, chapter 29, from the description of immobility to the return of the Spaniards. The account connects hunger with a loss of care during sixty days of illness, then describes Mexica fighters in boats. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh100.story1 | source.wh100.ref5 | Passage — Kristian J. Fabian, The Americas. Opening account of the convoy and canal, discussion around figure 2 of the festival killings and retreat, and figures 4–5 on porters and assembly. Supports the 13 ships, numbered beams, 60-mile journey, canal and importance of Indigenous expertise. The discussion of question 16 in the 1565 Tlaxcalan inquiry explains the later claim to credit. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh100.story1 | source.wh100.ref8 | Passage — Discussion accompanying the Book 12 illustration of Tzilcatzin dates the manuscript to 1577. Berenice Alcántara Rojas explains the roles of Indigenous opposition to Mexica power, the Spanish expulsion and smallpox in the eventual defeat. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh100.story2 | source.wh100.ref3 | Passage — Discussion of the inland march from Veracruz and the two Xicotencatls. Tlaxcalans fought the Spaniards and disagreed over an alliance against the Mexica. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh100.story2 | source.wh100.ref5 | Passage — Kristian J. Fabian, The Americas. Opening account of the convoy and canal, discussion around figure 2 of the festival killings and retreat, and figures 4–5 on porters and assembly. Supports the 13 ships, numbered beams, 60-mile journey, canal and importance of Indigenous expertise. The discussion of question 16 in the 1565 Tlaxcalan inquiry explains the later claim to credit. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh100.story2 | source.wh100.ref7 | Passage — Opening overview, entry into Tenochtitlan and retreat sections. The conquest served the Spanish crown. The allies entered in November 1519 and retreated toward Tlaxcala in 1520. The city fell on August 13, 1521. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh100.story3 | source.wh100.ref5 | Passage — Kristian J. Fabian, The Americas. Opening account of the convoy and canal, discussion around figure 2 of the festival killings and retreat, and figures 4–5 on porters and assembly. Supports the 13 ships, numbered beams, 60-mile journey, canal and importance of Indigenous expertise. The discussion of question 16 in the 1565 Tlaxcalan inquiry explains the later claim to credit. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh100.story3 | source.wh100.ref7 | Passage — Opening overview, entry into Tenochtitlan and retreat sections. The conquest served the Spanish crown. The allies entered in November 1519 and retreated toward Tlaxcala in 1520. The city fell on August 13, 1521. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh100.story4 | source.wh100.ref1 | Passage — Florentine Codex, Book XII, chapter 29, from the description of immobility to the return of the Spaniards. The account connects hunger with a loss of care during sixty days of illness, then describes Mexica fighters in boats. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh100.story4 | source.wh100.ref2 | Passage — Third letter to Charles V, pp. 270–72. Cortés stations brigantines on both sides of the causeway, describes crossing at a raised bridge, names several allied forces and recounts the removal of a last timber at another crossing. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh100.story4 | source.wh100.ref4 | Passage — Digital History ID 3982, annotation, first and final paragraphs. The lake blockade, causeway assault, scarcity of food and water and the May–August 1521 siege. The painting is later. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh100.story4 | source.wh100.ref5 | Passage — Kristian J. Fabian, The Americas. Opening account of the convoy and canal, discussion around figure 2 of the festival killings and retreat, and figures 4–5 on porters and assembly. Supports the 13 ships, numbered beams, 60-mile journey, canal and importance of Indigenous expertise. The discussion of question 16 in the 1565 Tlaxcalan inquiry explains the later claim to credit. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh100.story4 | source.wh100.ref6 | Passage — Nancy Fitch, paragraphs on the brigantines, canoes, three causeways and the cutting of aqueducts. Supports the action of the blockade against supplies on Lake Texcoco. Use the Codex sequence for the epidemic. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh100.story5 | source.wh100.ref2 | Passage — Third letter to Charles V, pp. 270–72. Cortés stations brigantines on both sides of the causeway, describes crossing at a raised bridge, names several allied forces and recounts the removal of a last timber at another crossing. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh100.story5 | source.wh100.ref3 | Passage — Discussion of the inland march from Veracruz and the two Xicotencatls. Tlaxcalans fought the Spaniards and disagreed over an alliance against the Mexica. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh100.story5 | source.wh100.ref5 | Passage — Kristian J. Fabian, The Americas. Opening account of the convoy and canal, discussion around figure 2 of the festival killings and retreat, and figures 4–5 on porters and assembly. Supports the 13 ships, numbered beams, 60-mile journey, canal and importance of Indigenous expertise. The discussion of question 16 in the 1565 Tlaxcalan inquiry explains the later claim to credit. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh100.story5 | source.wh100.ref7 | Passage — Opening overview, entry into Tenochtitlan and retreat sections. The conquest served the Spanish crown. The allies entered in November 1519 and retreated toward Tlaxcala in 1520. The city fell on August 13, 1521. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -154,6 +164,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Canoes and Spanish-built sailing vessels crowd the lake beside a long causeway into the island city. See source.wh100.ref1, source.wh100.ref5, source.wh100.ref8.
 
+Readings for the reconstruction · [source.wh100.ref1](<https://www.historians.org/resource/plague-strikes-tenochtitlan/>) · [source.wh100.ref5](<https://www.cambridge.org/core/journals/americas/article/masters-of-the-land-native-ship-and-canal-building-during-the-spanishaztec-war/4437500B20D502903415F885D4ACACA0>) · [source.wh100.ref8](<https://www.getty.edu/news/a-rare-500-year-old-manuscript-gets-a-second-life-online/>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined encounter on Lake Texcoco during the 1521 siege. Sailing vessels could follow canoes alongside the raised road to Tenochtitlan. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -162,15 +174,28 @@ An imagined encounter on Lake Texcoco during the 1521 siege. Sailing vessels cou
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh100-hero.png) · Git blob 31368aefd22bf2c588467a4d99f241279614293b.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame. An imagined moment on Lake Texcoco, central Mexico, summer 1521. View from just above a broken stretch of the stone causeway. Across the lower center a slim dark dugout canoe viewed broadside cuts a bright wake, three adult Mexica men lean urgently into single-bladed wooden paddles, deep brown skin, black hair, plain woven cotton wraps and a russet padded tunic. One looks back. Close behind to the right, a compact Spanish wooden lake brigantine with a low open hull, small crew and a single warm ivory sail wheels across their path. The lake is busy with more slender canoes, other small sailboats in haze. A clearly visible long straight, low raised road crowded with distant figures runs diagonally from left edge into the heart of Tenochtitlan, a luminous island of low flat-roofed plaster buildings with the high twin shrines atop a broad stepped temple beyond, blue violet volcanic mountains on the far horizon. Dazzling glints on jade water under a break in rain clouds, sharp ochre sunlight on the paddlers, deep umber shadows. Tension without injury. No ocean galleons, modern buildings, ornate ceremonial costume or identifiable historical portraits.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame. An imagined moment on Lake Texcoco, central Mexico, summer 1521. View from just above a broken stretch of the stone causeway. Across the lower center a slim dark dugout canoe viewed broadside cuts a bright wake, three adult Mexica men lean urgently into single-bladed wooden paddles, deep brown skin, black hair, plain woven cotton wraps and a russet padded tunic. One looks back. Close behind to the right, a compact Spanish wooden lake brigantine with a low open hull, small crew and a single warm ivory sail wheels across their path. The lake is busy with more slender canoes, other small sailboats in haze. A clearly visible long straight, low raised road crowded with distant figures runs diagonally from left edge into the heart of Tenochtitlan, a luminous island of low flat-roofed plaster buildings with the high twin shrines atop a broad stepped temple beyond, blue violet volcanic mountains on the far horizon. Dazzling glints on jade water under a break in rain clouds, sharp ochre sunlight on the paddlers, deep umber shadows. Tension without injury. No ocean galleons, modern buildings, ornate ceremonial costume or identifiable historical portraits.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Three men paddle a canoe as a sailboat closes in. A crowded stone causeway leads across the lake to twin shrines above the city. Rights and final visual review are pending.
+Accepted for the illustrated draft. Three men paddle a canoe as a sailboat closes in. A crowded stone causeway leads across the lake to twin shrines above the city.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 100](./art/wh100-hero.png) | ![Web copy for World History 100](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh100/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh100.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.americas.conquest-mexico) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.americas.conquest-mexico) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

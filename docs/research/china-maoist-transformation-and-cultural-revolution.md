@@ -61,16 +61,17 @@ source.wh169.ref1
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh169.story1 | source.wh169.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh169.story2 | source.wh169.ref1, source.wh169.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh169.story3 | source.wh169.ref1, source.wh169.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh169.story4 | source.wh169.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh169.story5 | source.wh169.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh169.clue1 | source.wh169.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh169.clue2 | source.wh169.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh169.finding | source.wh169.ref1 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh169.story1 | source.wh169.ref1 | Passage — Wei Li and Dennis Tao Yang, pp. 841–848, especially p. 845 on communes, competing claims and the two 1958 crop revisions, Table 1 (p. 846), columns 1–3 on output, collections and grain retained, and p. 847, note 13 citing Becker on Guangshan. Pages 843 and 847–848 cover weather, diverted labor, hunger and the next crop. Estimates of deaths vary (p. 841, note 1). | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh169.story2 | source.wh169.ref1 | Passage — Wei Li and Dennis Tao Yang, pp. 841–848, especially p. 845 on communes, competing claims and the two 1958 crop revisions, Table 1 (p. 846), columns 1–3 on output, collections and grain retained, and p. 847, note 13 citing Becker on Guangshan. Pages 843 and 847–848 cover weather, diverted labor, hunger and the next crop. Estimates of deaths vary (p. 841, note 1). | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh169.story2 | source.wh169.ref3 | Passage — University of California Press, chapter 1, “The 1950s in Chen Village” and pp. 23–25. The authors trace land redistribution, the appeal of pooling flood risk to poorer households, pressure on others to join, and an interviewee’s recollection of the risk of challenging commune orders. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh169.story3 | source.wh169.ref1 | Passage — Wei Li and Dennis Tao Yang, pp. 841–848, especially p. 845 on communes, competing claims and the two 1958 crop revisions, Table 1 (p. 846), columns 1–3 on output, collections and grain retained, and p. 847, note 13 citing Becker on Guangshan. Pages 843 and 847–848 cover weather, diverted labor, hunger and the next crop. Estimates of deaths vary (p. 841, note 1). | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh169.story3 | source.wh169.ref3 | Passage — University of California Press, chapter 1, “The 1950s in Chen Village” and pp. 23–25. The authors trace land redistribution, the appeal of pooling flood risk to poorer households, pressure on others to join, and an interviewee’s recollection of the risk of challenging commune orders. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh169.story4 | source.wh169.ref1 | Passage — Wei Li and Dennis Tao Yang, pp. 841–848, especially p. 845 on communes, competing claims and the two 1958 crop revisions, Table 1 (p. 846), columns 1–3 on output, collections and grain retained, and p. 847, note 13 citing Becker on Guangshan. Pages 843 and 847–848 cover weather, diverted labor, hunger and the next crop. Estimates of deaths vary (p. 841, note 1). | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh169.story5 | source.wh169.ref2 | Passage — Youqin Wang, introduction and “Investigating Absent History” on dates, Red Guards and interviews. “The Scale and Degree of Violence Against Teachers” gives Bian’s position, years at the school and date of attack. “Teacher Reaction to the Violent Prosecution” describes the anonymous letter and disguised writing. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -134,6 +135,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 At a village grain collection point in the late 1950s, a bookkeeper checks a ledger while a family watches sacks being weighed. See source.wh169.ref1.
 
+Readings for the reconstruction · [source.wh169.ref1](<https://www3.nd.edu/~nmark/ChinaCourse/TheWeeks/Li_Yang_GLF_JPE.pdf#page=2>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined grain collection yard in northern China in 1959. A family watches a sack being weighed for the state. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -142,17 +145,30 @@ An imagined grain collection yard in northern China in 1959. A family watches a 
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh169-hero.png) · Git blob 186497f5ab622d38567a3370d68a3add38904ac3.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 Imaginative reconstruction of a village grain collection yard in the North China Plain in early autumn 1959. A moment of quiet suspense seen across the edge of a rough wooden table from just behind the seated bookkeeper on the left of center. His hand holds a pencil over an open paper ledger, its page marks indistinct. Just beyond him at the very center, a single plump tied burlap sack sits on a low old-fashioned mechanical platform scale with a horizontal balance beam. The helper bends to slide a weight on the beam. At center right a farm mother with her school-age son lean forward slightly side by side and watch the weighing intently. These four people have distinct natural Chinese faces and period faded indigo, warm grey and dull umber cloth jackets, loose trousers, black cloth shoes, mother's hair tied with a kerchief. Humble earthen brick walls with a dark tiled granary roof and a wooden handcart at the periphery. A few more sacks half in shadow on the far left. Open gateway at right with a glimpse of golden fields and distant poplars. Raking autumn sunlight from the gate catches the child's cheek, the folds of coarse sacking and a page corner. Cool deep blue shadows opposed to straw gold and russet. Restrained, candid, ordinary working people caught in a pause. No identifiable historical figures, no propaganda, no symbols, no banners, no uniforms, no modern equipment.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A woman and boy lean forward as a worker adjusts a scale holding a sack of grain. A seated bookkeeper records the weight. Rights and final visual review are pending.
+Accepted for the illustrated draft. A woman and boy lean forward as a worker adjusts a scale holding a sack of grain. A seated bookkeeper records the weight.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 169](./art/wh169-hero.png) | ![Web copy for World History 169](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh169/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh169.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.china.maoist-transformation-and-cultural-revolution) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.china.maoist-transformation-and-cultural-revolution) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

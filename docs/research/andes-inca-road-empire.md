@@ -87,18 +87,24 @@ source.wh89.ref1, source.wh89.ref4, source.wh89.ref8, source.wh89.ref9
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh89.story1 | source.wh89.ref1, source.wh89.ref2, source.wh89.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh89.story2 | source.wh89.ref3, source.wh89.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh89.story3 | source.wh89.ref2, source.wh89.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh89.story4 | source.wh89.ref1, source.wh89.ref2, source.wh89.ref3, source.wh89.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh89.story5 | source.wh89.ref1, source.wh89.ref2, source.wh89.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh89.clue1 | source.wh89.ref1, source.wh89.ref4, source.wh89.ref8, source.wh89.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh89.clue2 | source.wh89.ref1, source.wh89.ref4, source.wh89.ref8, source.wh89.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh89.clue3 | source.wh89.ref1, source.wh89.ref4, source.wh89.ref8, source.wh89.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh89.clue4 | source.wh89.ref1, source.wh89.ref4, source.wh89.ref8, source.wh89.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh89.finding | source.wh89.ref1, source.wh89.ref4, source.wh89.ref8, source.wh89.ref9 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh89.story1 | source.wh89.ref1 | Passage — Smithsonian National Museum of the American Indian, Explore a Colca. Storage illustrates chuño in ceramic vessels. Airflow and Colca Center explain ventilation and clusters of hundreds along the road. The introduction describes relief during poor harvests. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh89.story1 | source.wh89.ref2 | Passage — OpenStax, World History, Volume 1. Inca expansion after Figure 8.33, household labor, military provisions and famine relief immediately before Figure 8.35, and roads, mountain stairs, bridges and deliveries before Figure 8.37. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh89.story1 | source.wh89.ref3 | Passage — International Potato Center, Luis G. Lumbreras, La conquista de la altura, printed p. 55. Describes a traditional chuño process involving night freezing, soaking, treading, sun and frost, with storage for months or years. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh89.story2 | source.wh89.ref3 | Passage — International Potato Center, Luis G. Lumbreras, La conquista de la altura, printed p. 55. Describes a traditional chuño process involving night freezing, soaking, treading, sun and frost, with storage for months or years. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh89.story2 | source.wh89.ref4 | Passage — Smithsonian National Museum of the American Indian, Colca Canyon graphic and caption, p. 1. Corn and potatoes for freeze-drying at different heights and the value of a second harvest when frost or drought strikes. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh89.story3 | source.wh89.ref2 | Passage — OpenStax, World History, Volume 1. Inca expansion after Figure 8.33, household labor, military provisions and famine relief immediately before Figure 8.35, and roads, mountain stairs, bridges and deliveries before Figure 8.37. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh89.story3 | source.wh89.ref5 | Passage — Smithsonian National Museum of the American Indian, Why would the Inka build such a large road system?, printed p. 1. Labor obligations, expansion of older roads and llama caravans carrying potatoes and maize. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh89.story4 | source.wh89.ref1 | Passage — Smithsonian National Museum of the American Indian, Explore a Colca. Storage illustrates chuño in ceramic vessels. Airflow and Colca Center explain ventilation and clusters of hundreds along the road. The introduction describes relief during poor harvests. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh89.story4 | source.wh89.ref2 | Passage — OpenStax, World History, Volume 1. Inca expansion after Figure 8.33, household labor, military provisions and famine relief immediately before Figure 8.35, and roads, mountain stairs, bridges and deliveries before Figure 8.37. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh89.story4 | source.wh89.ref3 | Passage — International Potato Center, Luis G. Lumbreras, La conquista de la altura, printed p. 55. Describes a traditional chuño process involving night freezing, soaking, treading, sun and frost, with storage for months or years. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh89.story4 | source.wh89.ref6 | Passage — Smithsonian National Museum of the American Indian, opening paragraph. Rows of stone storehouses, thatch roofs, varied contents and arrangements to keep stores cool and dry. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh89.story5 | source.wh89.ref1 | Passage — Smithsonian National Museum of the American Indian, Explore a Colca. Storage illustrates chuño in ceramic vessels. Airflow and Colca Center explain ventilation and clusters of hundreds along the road. The introduction describes relief during poor harvests. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh89.story5 | source.wh89.ref2 | Passage — OpenStax, World History, Volume 1. Inca expansion after Figure 8.33, household labor, military provisions and famine relief immediately before Figure 8.35, and roads, mountain stairs, bridges and deliveries before Figure 8.37. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh89.story5 | source.wh89.ref7 | Passage — Smithsonian National Museum of the American Indian, opening paragraph. Food moved along roads to the capital or to communities with poor harvests. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -162,6 +168,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Workers at an Inca storehouse lower dried potatoes into a large pot while a llama train waits on a mountain road. See source.wh89.ref1, source.wh89.ref2, source.wh89.ref3.
 
+Readings for the reconstruction · [source.wh89.ref1](<https://americanindian.si.edu/nk360/inka-water/preservation/preservation>) · [source.wh89.ref2](<https://openstax.org/books/world-history-volume-1/pages/8-3-the-age-of-empires-in-the-americas>) · [source.wh89.ref3](<https://cipotato.org/wp-content/uploads/2014/05/la_papa_tesoro_de_los_andess.pdf#page=56>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined delivery of chuño to an Inca storehouse in the Peruvian Andes around 1500. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -170,16 +178,29 @@ An imagined delivery of chuño to an Inca storehouse in the Peruvian Andes aroun
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh89-hero.png) · Git blob c55b65aa6337f5892891aca6e0b6b9e4c29ad974.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 A candid moment in the Peruvian Andes under Inca rule around 1500 CE. Look from the shade beside a rough flagstone colca under a thatched eave across its sunlit threshold, past two Indigenous Andean adult workers to a train of three pack llamas waiting on a narrow stone road. The heart of the painting is the little spill of dry, irregular, pale and earth-grey wrinkled freeze-dried potatoes (chuño) tumbling from a small tilted rush basket into a single large open belly-shaped reddish clay jar. Two workers bend to their task from opposite sides of the jar with their heads and hands in the middle of the canvas. A woman tipping the basket wears a dark undyed ankle-length wrap dress pinned at the shoulders and a faded madder red woven mantle, black hair gathered behind. Her companion steadies the jar with both hands, wearing a sleeveless ochre knee-length woven tunic with narrow dark hem stripes and simple woven headband. Unposed and absorbed in their work. Outside just behind them to the right a white llama in profile lifts its elegant neck against blue Andean peaks, woven bags balanced on its back, two brown llamas following. A curve of road recedes past rows of modest stone granaries with straw roofs into a luminous steep valley with mountain terraces and distant rain. Low sun strikes the basket rim and each little potato, strong cool violet shadows. No modern objects, European dress, wheels or horses. Imagined reconstruction, no known people or exact replicas.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-One worker tips dried potatoes from a basket into a clay jar as another steadies it. Three loaded llamas wait on a mountain road. Rights and final visual review are pending.
+Accepted for the illustrated draft. One worker tips dried potatoes from a basket into a clay jar as another steadies it. Three loaded llamas wait on a mountain road.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 89](./art/wh89-hero.png) | ![Web copy for World History 89](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh89/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh89.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.andes.inca-road-empire) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.andes.inca-road-empire) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

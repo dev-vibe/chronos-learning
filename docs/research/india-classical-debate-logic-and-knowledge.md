@@ -65,17 +65,19 @@ source.wh53.ref1, source.wh53.ref3
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh53.story1 | source.wh53.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh53.story2 | source.wh53.ref1, source.wh53.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh53.story3 | source.wh53.ref1, source.wh53.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh53.story4 | source.wh53.ref1, source.wh53.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh53.story5 | source.wh53.ref1, source.wh53.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh53.clue1 | source.wh53.ref1, source.wh53.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh53.clue2 | source.wh53.ref1, source.wh53.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh53.clue3 | source.wh53.ref1, source.wh53.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh53.finding | source.wh53.ref1, source.wh53.ref3 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh53.story1 | source.wh53.ref1 | Passage — Introduction dates Vātsyāyana to about 450 CE. Section 1.b.i–iii distinguishes the sign from its link to the conclusion and gives the five steps, kitchen, hill and lake. Section 2.a surveys disputes about a lasting self. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh53.story2 | source.wh53.ref1 | Passage — Introduction dates Vātsyāyana to about 450 CE. Section 1.b.i–iii distinguishes the sign from its link to the conclusion and gives the five steps, kitchen, hill and lake. Section 2.a surveys disputes about a lasting self. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh53.story2 | source.wh53.ref2 | Passage — Section 3.1.3 dates the early Nyāya debate text and identifies smoke and fire in the Buddhist Hetu-vidyā. Section 3.2 discusses Nyāya Sūtra 1.1.32–39. Sections 4 and 4.1 date Dignāga, identify chapters 2 and 3 of Pramāṇa-samuccaya and explain the paired examples. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh53.story3 | source.wh53.ref1 | Passage — Introduction dates Vātsyāyana to about 450 CE. Section 1.b.i–iii distinguishes the sign from its link to the conclusion and gives the five steps, kitchen, hill and lake. Section 2.a surveys disputes about a lasting self. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh53.story3 | source.wh53.ref2 | Passage — Section 3.1.3 dates the early Nyāya debate text and identifies smoke and fire in the Buddhist Hetu-vidyā. Section 3.2 discusses Nyāya Sūtra 1.1.32–39. Sections 4 and 4.1 date Dignāga, identify chapters 2 and 3 of Pramāṇa-samuccaya and explain the paired examples. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh53.story4 | source.wh53.ref1 | Passage — Introduction dates Vātsyāyana to about 450 CE. Section 1.b.i–iii distinguishes the sign from its link to the conclusion and gives the five steps, kitchen, hill and lake. Section 2.a surveys disputes about a lasting self. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh53.story4 | source.wh53.ref2 | Passage — Section 3.1.3 dates the early Nyāya debate text and identifies smoke and fire in the Buddhist Hetu-vidyā. Section 3.2 discusses Nyāya Sūtra 1.1.32–39. Sections 4 and 4.1 date Dignāga, identify chapters 2 and 3 of Pramāṇa-samuccaya and explain the paired examples. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh53.story5 | source.wh53.ref1 | Passage — Introduction dates Vātsyāyana to about 450 CE. Section 1.b.i–iii distinguishes the sign from its link to the conclusion and gives the five steps, kitchen, hill and lake. Section 2.a surveys disputes about a lasting self. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh53.story5 | source.wh53.ref2 | Passage — Section 3.1.3 dates the early Nyāya debate text and identifies smoke and fire in the Buddhist Hetu-vidyā. Section 3.2 discusses Nyāya Sūtra 1.1.32–39. Sections 4 and 4.1 date Dignāga, identify chapters 2 and 3 of Pramāṇa-samuccaya and explain the paired examples. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -139,6 +141,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Two students point toward a faint gray plume above a hill, with a kitchen fire visible beside them. See source.wh53.ref1.
 
+Readings for the reconstruction · [source.wh53.ref1](<https://iep.utm.edu/nyaya/>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined scene from the Nyāya puzzle. The students can see the kitchen fire up close. The hill hides what’s making the distant plume. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -147,15 +151,28 @@ An imagined scene from the Nyāya puzzle. The students can see the kitchen fire 
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh53-hero.png) · Git blob 700bc910f9e59eff9bd602305fbc4ea1a486b064.
 
-> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Classical India, c. 5th century CE. From a shadowy rural cooking courtyard two Indian students in simple cotton wraps seen obliquely from behind follow a grey wisp of smoke above a distant hill, one pointing it out. Earthen hearth with a small visible fire under a blackened pot just beside them at left. Atmospheric forest, late monsoon light. Thin plume isolated against luminous cloud. Quiet mystery.
+```text
+Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Classical India, c. 5th century CE. From a shadowy rural cooking courtyard two Indian students in simple cotton wraps seen obliquely from behind follow a grey wisp of smoke above a distant hill, one pointing it out. Earthen hearth with a small visible fire under a blackened pot just beside them at left. Atmospheric forest, late monsoon light. Thin plume isolated against luminous cloud. Quiet mystery.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-One student points toward a thin plume of smoke on a hill while the other looks on. A fire burns under a pot nearby. Rights and final visual review are pending.
+Accepted for the illustrated draft. One student points toward a thin plume of smoke on a hill while the other looks on. A fire burns under a pot nearby.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 53](./art/wh53-hero.png) | ![Web copy for World History 53](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh53/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh53.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.india.classical-debate-logic-and-knowledge) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.india.classical-debate-logic-and-knowledge) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

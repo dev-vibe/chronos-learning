@@ -69,18 +69,20 @@ source.wh122.ref1
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh122.story1 | source.wh122.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh122.story2 | source.wh122.ref1, source.wh122.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh122.story3 | source.wh122.ref1, source.wh122.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh122.story4 | source.wh122.ref1, source.wh122.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh122.story5 | source.wh122.ref1, source.wh122.ref2, source.wh122.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh122.clue1 | source.wh122.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh122.clue2 | source.wh122.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh122.clue3 | source.wh122.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh122.clue4 | source.wh122.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh122.finding | source.wh122.ref1 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh122.story1 | source.wh122.ref1 | Passage — German History in Documents and Images, translated by Erwin Fink. Abstract and Article 1 locate the kingdom and Magdeburg. Articles 5–6 set the 25,000 quota, French garrison, upkeep and succession. Articles 10–13 address worship, legal equality, privileges and serfdom. Article 17 orders French currency, weights and measures. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh122.story2 | source.wh122.ref1 | Passage — German History in Documents and Images, translated by Erwin Fink. Abstract and Article 1 locate the kingdom and Magdeburg. Articles 5–6 set the 25,000 quota, French garrison, upkeep and succession. Articles 10–13 address worship, legal equality, privileges and serfdom. Article 17 orders French currency, weights and measures. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh122.story2 | source.wh122.ref2 | Passage — Michael Broers, Encyclopedia of Modern Europe. Opening and ‘The legacy of the revolutionary wars’ date Napoleon’s rise. ‘Restoring French hegemony, 1799–1805’ discusses legal equality, tax collection and conscription. ‘The “Great Empire,” 1805–1814’ connects the 1806–07 victories to Jérôme’s kingdom and identifies Westphalia as a source of conscripts. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh122.story3 | source.wh122.ref1 | Passage — German History in Documents and Images, translated by Erwin Fink. Abstract and Article 1 locate the kingdom and Magdeburg. Articles 5–6 set the 25,000 quota, French garrison, upkeep and succession. Articles 10–13 address worship, legal equality, privileges and serfdom. Article 17 orders French currency, weights and measures. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh122.story3 | source.wh122.ref3 | Passage — German History in Documents and Images, translated by William Hagen. Preamble invokes Article 13 of the constitution. Articles 1–2 end compulsory household service and a former lord’s control over farmers’ children’s work and departure. Article 4 requires court action for surviving obligations. Article 9 preserves rents and specified services tied to tenancy. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh122.story4 | source.wh122.ref1 | Passage — German History in Documents and Images, translated by Erwin Fink. Abstract and Article 1 locate the kingdom and Magdeburg. Articles 5–6 set the 25,000 quota, French garrison, upkeep and succession. Articles 10–13 address worship, legal equality, privileges and serfdom. Article 17 orders French currency, weights and measures. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh122.story4 | source.wh122.ref2 | Passage — Michael Broers, Encyclopedia of Modern Europe. Opening and ‘The legacy of the revolutionary wars’ date Napoleon’s rise. ‘Restoring French hegemony, 1799–1805’ discusses legal equality, tax collection and conscription. ‘The “Great Empire,” 1805–1814’ connects the 1806–07 victories to Jérôme’s kingdom and identifies Westphalia as a source of conscripts. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh122.story5 | source.wh122.ref1 | Passage — German History in Documents and Images, translated by Erwin Fink. Abstract and Article 1 locate the kingdom and Magdeburg. Articles 5–6 set the 25,000 quota, French garrison, upkeep and succession. Articles 10–13 address worship, legal equality, privileges and serfdom. Article 17 orders French currency, weights and measures. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh122.story5 | source.wh122.ref2 | Passage — Michael Broers, Encyclopedia of Modern Europe. Opening and ‘The legacy of the revolutionary wars’ date Napoleon’s rise. ‘Restoring French hegemony, 1799–1805’ discusses legal equality, tax collection and conscription. ‘The “Great Empire,” 1805–1814’ connects the 1806–07 victories to Jérôme’s kingdom and identifies Westphalia as a source of conscripts. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh122.story5 | source.wh122.ref3 | Passage — German History in Documents and Images, translated by William Hagen. Preamble invokes Article 13 of the constitution. Articles 1–2 end compulsory household service and a former lord’s control over farmers’ children’s work and departure. Article 4 requires court action for surviving obligations. Article 9 preserves rents and specified services tied to tenancy. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -144,6 +146,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A tailor measures cloth for soldiers’ coats in Magdeburg as French troops pass the open door. See source.wh122.ref1.
 
+Readings for the reconstruction · [source.wh122.ref1](<https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/constitution-of-the-kingdom-of-westphalia-proclaimed-by-napoleon-bonaparte-in-fontainebleau-november-15-1807>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined workshop in Magdeburg in 1808. Westphalia’s king had to provide clothing for the French soldiers assigned to guard the town. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -152,16 +156,29 @@ An imagined workshop in Magdeburg in 1808. Westphalia’s king had to provide cl
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh122-hero.png) · Git blob e746cddea0141dea19ef6ae7f3c790292e314ff0.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 An imagined, intimate everyday scene in Magdeburg in the German Kingdom of Westphalia, early 1808. The view is from the shadowy far end of a tailor's worn wooden cutting table, past a sumptuous cascading length of deep indigo wool into a bright cobbled street. At center left a middle-aged craftsman with tousled short brown hair in a russet high-waisted waistcoat over a loose ivory linen shirt, sleeves rolled up and neckerchief, leans in concentration. He is measuring out the indigo wool for soldiers' coats with a single simple wooden measuring stick lying flat on it. His hands, face and the sunlit edge of the cloth form a small bright triangle at center. Old iron tailor's shears and a twist of scarlet trim rest on the near corner. Through the open street door immediately beside him at center right, in cool pearly morning light a few regular French infantrymen in profile march across our view, blue long-tailed coats, little red collars, white crossbelts, tall black shako hats with small pompoms, pale breeches and black gaiters. Their distant figures are partly seen, softened by light, no posed portraits. A pale stucco townhouse beyond. The diagonal of the measuring stick draws the eye to the passing men. Flank with dark brown umber shadow and shelves of folded wool. No modern tools, no machines. One continuous composition about a quiet artisan and an army passing his door.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A tailor holds a wooden measuring stick across dark blue cloth as three French soldiers march past his open door. Rights and final visual review are pending.
+Accepted for the illustrated draft. A tailor holds a wooden measuring stick across dark blue cloth as three French soldiers march past his open door.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 122](./art/wh122-hero.png) | ![Web copy for World History 122](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh122/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh122.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.napoleon.war-law-and-empire) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.napoleon.war-law-and-empire) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

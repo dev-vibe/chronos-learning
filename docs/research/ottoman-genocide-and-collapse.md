@@ -67,16 +67,19 @@ source.wh145.ref1, source.wh145.ref2
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh145.story1 | source.wh145.ref1, source.wh145.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh145.story2 | source.wh145.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh145.story3 | source.wh145.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh145.story4 | source.wh145.ref2, source.wh145.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh145.story5 | source.wh145.ref1, source.wh145.ref4, source.wh145.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh145.clue1 | source.wh145.ref1, source.wh145.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh145.clue2 | source.wh145.ref1, source.wh145.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh145.finding | source.wh145.ref1, source.wh145.ref2 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh145.story1 | source.wh145.ref1 | Passage — iWitness, Hayastan Maghakian Terzian, Pazamashen, Kharpert, born 1903. Paragraphs 1–2 cover her father’s hiding place, Davis’s intervention, the farewell and the separation. Paragraphs 3–4 give the date of departure, the 250 orphans, her father’s assignment and the route through Aleppo. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh145.story1 | source.wh145.ref3 | Passage — Opening summary and sections “World War I,” “Massacres and Deportations” and “Centralized Orders” cover the ruling party’s aims, arrests on April 24, expansion in May, victims of all ages far from combat, conditions on the marches, government counts and evidence of intent. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh145.story2 | source.wh145.ref3 | Passage — Opening summary and sections “World War I,” “Massacres and Deportations” and “Centralized Orders” cover the ruling party’s aims, arrests on April 24, expansion in May, victims of all ages far from combat, conditions on the marches, government counts and evidence of intent. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh145.story3 | source.wh145.ref3 | Passage — Opening summary and sections “World War I,” “Massacres and Deportations” and “Centralized Orders” cover the ruling party’s aims, arrests on April 24, expansion in May, victims of all ages far from combat, conditions on the marches, government counts and evidence of intent. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh145.story4 | source.wh145.ref2 | Passage — Telegram 858, RG59 867.4016/76. The heading and signature identify the sender, destination and July 16, 1915 date. The opening paragraph gives Morgenthau’s assessment of eyewitness reports. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh145.story4 | source.wh145.ref3 | Passage — Opening summary and sections “World War I,” “Massacres and Deportations” and “Centralized Orders” cover the ruling party’s aims, arrests on April 24, expansion in May, victims of all ages far from combat, conditions on the marches, government counts and evidence of intent. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh145.story5 | source.wh145.ref1 | Passage — iWitness, Hayastan Maghakian Terzian, Pazamashen, Kharpert, born 1903. Paragraphs 1–2 cover her father’s hiding place, Davis’s intervention, the farewell and the separation. Paragraphs 3–4 give the date of departure, the 250 orphans, her father’s assignment and the route through Aleppo. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh145.story5 | source.wh145.ref4 | Passage — Yücel Yanıkdağ, final paragraph before the notes, p. 19. The rival governments were based in Istanbul and Ankara. The nationalist assembly abolished the sultanate in November 1922. The Treaty of Lausanne followed in 1923. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh145.story5 | source.wh145.ref5 | Passage — Articles 2–4 describe frontiers and explicitly refer to the attached maps. Article 3 leaves the Iraq border for later agreement. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -140,6 +143,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A young Armenian visitor enters the courtyard of the American consulate in Mezre in 1915. See source.wh145.ref1, source.wh145.ref3.
 
+Readings for the reconstruction · [source.wh145.ref1](<https://genocideeducation.org/resources/survivor_accounts/>) · [source.wh145.ref3](<https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-in-depth>)
+
 #### 2. Reference image or reviewed data actually used
 
 An artist imagines a young Armenian visitor arriving at the American consulate in Mezre in 1915. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -148,17 +153,30 @@ An artist imagines a young Armenian visitor arriving at the American consulate i
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh145-hero.png) · Git blob 255cc16d2bc128768a05f343b394668784a9cd58.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 An understated historical reconstruction in Mezre on the Kharpert plain, eastern Anatolia, Ottoman Empire, summer 1915. At child eye level from just outside a heavy open timber gate, look obliquely over the shoulder of a single young Armenian girl of about twelve walking into the quiet walled courtyard of the American consulate to visit her father. She is the center of gravity, in three-quarter rear view mid-step crossing the stone sill, a slim dark braid falling over her back from under a pale loosely knotted cotton kerchief, long-sleeved madder-russet dress, faded indigo woven vest, sturdy leather shoes. Show her whole figure at middle distance, about half the painting's height. The gate leaf takes up the left margin in cool deep shade. Sunlight spills across a pale dusty courtyard catching the edge of her kerchief. Ahead is a modest local two-storey house used as an office, cream lime plaster over masonry, thin dark timber windows and stone steps to an open shaded doorway. A few irregular vine shadows flicker across the wall. One very small furled American flag hangs from a short angled staff by a distant upper window. Dry blue mountains above the compound wall. Rich material contrasts of worn wood grain, dull copper highlights on a hinge and chalky walls. Restrained, dignified, documentary stillness. One anonymous visitor, no portrait likeness, imagined architecture and clothing, no modern objects, no distress, no violence, no soldiers.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A girl in a red dress and pale headscarf steps through a wooden gate into a sunny courtyard. An American flag hangs above the doorway ahead. Rights and final visual review are pending.
+Accepted for the illustrated draft. A girl in a red dress and pale headscarf steps through a wooden gate into a sunny courtyard. An American flag hangs above the doorway ahead.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 145](./art/wh145-hero.png) | ![Web copy for World History 145](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh145/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh145.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.ottoman.genocide-and-collapse) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.ottoman.genocide-and-collapse) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

@@ -75,18 +75,23 @@ source.wh182.ref2, source.wh182.ref4, source.wh182.ref5
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh182.story1 | source.wh182.ref2, source.wh182.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh182.story2 | source.wh182.ref1, source.wh182.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh182.story3 | source.wh182.ref1, source.wh182.ref3, source.wh182.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh182.story4 | source.wh182.ref2, source.wh182.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh182.story5 | source.wh182.ref1, source.wh182.ref2, source.wh182.ref3, source.wh182.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh182.clue1 | source.wh182.ref2, source.wh182.ref4, source.wh182.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh182.clue2 | source.wh182.ref2, source.wh182.ref4, source.wh182.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh182.clue3 | source.wh182.ref2, source.wh182.ref4, source.wh182.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh182.clue4 | source.wh182.ref2, source.wh182.ref4, source.wh182.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh182.finding | source.wh182.ref2, source.wh182.ref4, source.wh182.ref5 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh182.story1 | source.wh182.ref2 | Passage — House of Commons Treasury Committee, Government support to Northern Rock, paragraphs 97–99, links US mortgage defaults and tighter funding to Northern Rock’s reliance on financial markets, then dates the savings guarantee and public ownership. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh182.story1 | source.wh182.ref4 | Passage — House of Commons Treasury Committee, paragraphs 1, 16, 22–25 and 71–73, records the BBC report, branch queues, website and phone problems, borrowing periods, international funding, August 9 disruption and August 16 call. Paragraphs 151–152 document withdrawal channels, 72 branches, limited counters, processing time and savers’ dilemma. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh182.story2 | source.wh182.ref1 | Passage — John V. Duca, How and Why the Crisis Occurred, paragraphs on pooling and on selling or refinancing, explains the loss of these options when prices fell, repossessions, and the effects on consumer spending and business funding. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh182.story2 | source.wh182.ref3 | Passage — John Weinberg, Effects on the Financial Sector and Effects on the Broader Economy, describes uncertainty over mortgage losses, the August 2007 strain and worsening downturn in autumn 2008. The opening photograph caption identifies the April 2, 2009 job queue at a New York clothing store. The closing paragraphs of Effects on the Broader Economy date the end of the recession and describe prolonged unemployment during the first four years of recovery. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh182.story3 | source.wh182.ref1 | Passage — John V. Duca, How and Why the Crisis Occurred, paragraphs on pooling and on selling or refinancing, explains the loss of these options when prices fell, repossessions, and the effects on consumer spending and business funding. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh182.story3 | source.wh182.ref3 | Passage — John Weinberg, Effects on the Financial Sector and Effects on the Broader Economy, describes uncertainty over mortgage losses, the August 2007 strain and worsening downturn in autumn 2008. The opening photograph caption identifies the April 2, 2009 job queue at a New York clothing store. The closing paragraphs of Effects on the Broader Economy date the end of the recession and describe prolonged unemployment during the first four years of recovery. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh182.story3 | source.wh182.ref5 | Passage — Federal Reserve Board, Structure of Securities, Figure 1 and surrounding paragraphs, illustrates 400 loans and four equal shares in the simple case, then explains how other deals prioritize payments. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh182.story4 | source.wh182.ref2 | Passage — House of Commons Treasury Committee, Government support to Northern Rock, paragraphs 97–99, links US mortgage defaults and tighter funding to Northern Rock’s reliance on financial markets, then dates the savings guarantee and public ownership. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh182.story4 | source.wh182.ref4 | Passage — House of Commons Treasury Committee, paragraphs 1, 16, 22–25 and 71–73, records the BBC report, branch queues, website and phone problems, borrowing periods, international funding, August 9 disruption and August 16 call. Paragraphs 151–152 document withdrawal channels, 72 branches, limited counters, processing time and savers’ dilemma. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh182.story5 | source.wh182.ref1 | Passage — John V. Duca, How and Why the Crisis Occurred, paragraphs on pooling and on selling or refinancing, explains the loss of these options when prices fell, repossessions, and the effects on consumer spending and business funding. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh182.story5 | source.wh182.ref2 | Passage — House of Commons Treasury Committee, Government support to Northern Rock, paragraphs 97–99, links US mortgage defaults and tighter funding to Northern Rock’s reliance on financial markets, then dates the savings guarantee and public ownership. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh182.story5 | source.wh182.ref3 | Passage — John Weinberg, Effects on the Financial Sector and Effects on the Broader Economy, describes uncertainty over mortgage losses, the August 2007 strain and worsening downturn in autumn 2008. The opening photograph caption identifies the April 2, 2009 job queue at a New York clothing store. The closing paragraphs of Effects on the Broader Economy date the end of the recession and describe prolonged unemployment during the first four years of recovery. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh182.story5 | source.wh182.ref4 | Passage — House of Commons Treasury Committee, paragraphs 1, 16, 22–25 and 71–73, records the BBC report, branch queues, website and phone problems, borrowing periods, international funding, August 9 disruption and August 16 call. Paragraphs 151–152 document withdrawal channels, 72 branches, limited counters, processing time and savers’ dilemma. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -150,6 +155,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A line of customers in coats outside a Northern Rock branch on a British high street in September 2007. See source.wh182.ref2, source.wh182.ref4.
 
+Readings for the reconstruction · [source.wh182.ref2](<https://publications.parliament.uk/pa/cm200809/cmselect/cmtreasy/416/41606.htm>) · [source.wh182.ref4](<https://publications.parliament.uk/pa/cm200708/cmselect/cmtreasy/56/56i.pdf>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined scene outside a Northern Rock branch in Britain on September 14, 2007, the morning after news of emergency help broke. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -158,17 +165,30 @@ An imagined scene outside a Northern Rock branch in Britain on September 14, 200
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh182-hero.png) · Git blob c0187d899be5f5f579c343e927a72d30bab721b4.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 Britain, Friday morning 14 September 2007. An imagined quiet street scene of the bank run at a Northern Rock branch on a British high street. The long, patient single-file queue of ordinary savers in light autumn coats is the subject. A view from pavement level, looking diagonally down the street, level with customers' shoulders, towards a glass branch doorway just right of center. At the bend in the line an older woman with a short silver bob in a deep red raincoat holds a cream envelope close and turns to look back at the lengthening queue, warmed by a shaft of low sunshine. A dark-haired man in a blue-grey business suit beside her tries his small 2007 button mobile phone at his ear. Their expressions are restrained, watchful. Varied postures and profiles of British adults of different ages, complexions and backgrounds. Figures recede down the pavement to the left past red brick shopfronts and Victorian upper-storey sash windows. At right, the entrance and broad shop windows reflect a fractured double image of the waiting people and pale blue sky under a dark charcoal fascia with a slim raspberry pink accent. Quiet tension. No readable signs, no distinct logos, no modern smartphones. Anonymous imagined people, no copied photographs or identifiable portraits.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A woman in a red coat holds an envelope and looks back along a queue outside a glass-fronted bank. A man behind her is on his phone. Rights and final visual review are pending.
+Accepted for the illustrated draft. A woman in a red coat holds an envelope and looks back along a queue outside a glass-fronted bank. A man behind her is on his phone.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 182](./art/wh182-hero.png) | ![Web copy for World History 182](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh182/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh182.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.economy.global-financial-crisis) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.economy.global-financial-crisis) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

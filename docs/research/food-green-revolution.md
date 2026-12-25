@@ -74,17 +74,24 @@ source.wh158.ref5
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh158.story1 | source.wh158.ref4, source.wh158.ref5, source.wh158.ref6, source.wh158.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh158.story2 | source.wh158.ref3, source.wh158.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh158.story3 | source.wh158.ref3, source.wh158.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh158.story4 | source.wh158.ref3, source.wh158.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh158.story5 | source.wh158.ref3, source.wh158.ref5, source.wh158.ref6, source.wh158.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh158.clue1 | source.wh158.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh158.clue2 | source.wh158.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh158.clue3 | source.wh158.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh158.finding | source.wh158.ref5 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh158.story1 | source.wh158.ref4 | Passage — Printed pp. 20–22 cover irrigation, fertilizer, local research, credit and stable grain prices. The Effects of the Green Revolution on Wheat Production dates farm trials and India’s 1966 import of 18 thousand tons of seed. A participant’s account of policy aims. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh158.story1 | source.wh158.ref5 | Passage — Table 4.7(a), p. 90. National wheat totals of 11.00 and 23.83 million tonnes and yields of 851 and 1,307 kg/ha in 1960–61 and 1970–71. The 1973–74 and 1974–75 rows supply the investigation figures. In 1979–80, 68.32% of wheat area was irrigated. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh158.story1 | source.wh158.ref6 | Passage — Opening discussion of Punjab’s agricultural economy and groundwater describes the 1960s and 1970s, widespread use of tube wells, and withdrawals exceeding recharge decades later. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh158.story1 | source.wh158.ref7 | Passage — Opening paragraphs trace higher yielding wheat to the Mexican government and Rockefeller Foundation farm productivity program of the 1940s and 1950s. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh158.story2 | source.wh158.ref3 | Passage — Foreword and Summary, especially Social impacts (PDF pp. 9, 13–14), discuss irrigation, unequal gains, wages, the purchasing power of poor families and water pollution. The discussion of yield variability on PDF p. 30 describes early varieties in irrigated areas with high fertilizer use. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh158.story2 | source.wh158.ref4 | Passage — Printed pp. 20–22 cover irrigation, fertilizer, local research, credit and stable grain prices. The Effects of the Green Revolution on Wheat Production dates farm trials and India’s 1966 import of 18 thousand tons of seed. A participant’s account of policy aims. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh158.story3 | source.wh158.ref3 | Passage — Foreword and Summary, especially Social impacts (PDF pp. 9, 13–14), discuss irrigation, unequal gains, wages, the purchasing power of poor families and water pollution. The discussion of yield variability on PDF p. 30 describes early varieties in irrigated areas with high fertilizer use. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh158.story3 | source.wh158.ref5 | Passage — Table 4.7(a), p. 90. National wheat totals of 11.00 and 23.83 million tonnes and yields of 851 and 1,307 kg/ha in 1960–61 and 1970–71. The 1973–74 and 1974–75 rows supply the investigation figures. In 1979–80, 68.32% of wheat area was irrigated. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh158.story4 | source.wh158.ref3 | Passage — Foreword and Summary, especially Social impacts (PDF pp. 9, 13–14), discuss irrigation, unequal gains, wages, the purchasing power of poor families and water pollution. The discussion of yield variability on PDF p. 30 describes early varieties in irrigated areas with high fertilizer use. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh158.story4 | source.wh158.ref4 | Passage — Printed pp. 20–22 cover irrigation, fertilizer, local research, credit and stable grain prices. The Effects of the Green Revolution on Wheat Production dates farm trials and India’s 1966 import of 18 thousand tons of seed. A participant’s account of policy aims. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh158.story5 | source.wh158.ref3 | Passage — Foreword and Summary, especially Social impacts (PDF pp. 9, 13–14), discuss irrigation, unequal gains, wages, the purchasing power of poor families and water pollution. The discussion of yield variability on PDF p. 30 describes early varieties in irrigated areas with high fertilizer use. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh158.story5 | source.wh158.ref5 | Passage — Table 4.7(a), p. 90. National wheat totals of 11.00 and 23.83 million tonnes and yields of 851 and 1,307 kg/ha in 1960–61 and 1970–71. The 1973–74 and 1974–75 rows supply the investigation figures. In 1979–80, 68.32% of wheat area was irrigated. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh158.story5 | source.wh158.ref6 | Passage — Opening discussion of Punjab’s agricultural economy and groundwater describes the 1960s and 1970s, widespread use of tube wells, and withdrawals exceeding recharge decades later. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh158.story5 | source.wh158.ref8 | Passage — Printed p. 56 reports groundwater extraction beyond annual supply and farmers paying to deepen tube wells as water levels declined. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -148,6 +155,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 In a wheat field in northern India, a farmer kneels beside an irrigation channel, examining heads of grain at eye level. See source.wh158.ref4, source.wh158.ref5, source.wh158.ref6, source.wh158.ref7.
 
+Readings for the reconstruction · [source.wh158.ref4](<https://www.fao.org/4/c3017e/c3017e.pdf#page=24>) · [source.wh158.ref5](<https://desagri.gov.in/wp-content/uploads/2021/04/Agricultural-Statistics-at-a-Glance-2017.pdf#page=120>) · [source.wh158.ref6](<https://documents1.worldbank.org/curated/en/106441581422984402/pdf/Toward-Managing-Rural-Drinking-Water-Quality-in-the-State-of-Punjab-India.pdf#page=14>) · [source.wh158.ref7](<https://www.cimmyt.org/about/our-history/>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined wheat field in Punjab, northern India, around 1970. An irrigation channel runs along the edge of the crop. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -156,16 +165,29 @@ An imagined wheat field in Punjab, northern India, around 1970. An irrigation ch
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh158-hero.png) · Git blob dac28ecd63741faf927aa4687c03b9c76528c8bc.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 Punjab plain in northern India, spring around 1970. From knee height across a narrow earthen irrigation ditch, we see one Punjabi farmer kneeling low on the far bank, leaning forward in profile to inspect a head of ripening wheat at eye level, several awned wheat heads catching light beside his hand. His dark bearded face and unhurried expression of calculation seen clearly against the sunlit crop. Deep indigo cotton turban, weathered ivory cotton kurta rolled at forearms, loose clay-colored cotton trousers. Farmer's face just right of center, fingers loosely holding the stem just left of center. Pull back enough to see his folded legs in shadow and a thin ribbon of silvery water winding from bottom center past him into the field. The land is flat and wide with an immense tawny-gold and olive wheat field, a small stand of distant trees and hazy low village rooflines just visible. Slanting light under pearl-grey clouds breaks shafts of rich honey color over the grain. Restrained and intimate, a believable imagined moment of rural work with no staged smiling or posing, no recognizable person, no modern machinery.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A farmer in a dark blue turban kneels beside a narrow channel and holds a golden wheat head to the light. Rights and final visual review are pending.
+Accepted for the illustrated draft. A farmer in a dark blue turban kneels beside a narrow channel and holds a golden wheat head to the light.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 158](./art/wh158-hero.png) | ![Web copy for World History 158](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh158/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh158.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.food.green-revolution) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.food.green-revolution) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

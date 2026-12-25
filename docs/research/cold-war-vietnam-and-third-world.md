@@ -83,17 +83,28 @@ source.wh165.ref2, source.wh165.ref5, source.wh165.ref6
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh165.story1 | source.wh165.ref2, source.wh165.ref5, source.wh165.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh165.story2 | source.wh165.ref1, source.wh165.ref2, source.wh165.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh165.story3 | source.wh165.ref1, source.wh165.ref2, source.wh165.ref5, source.wh165.ref6, source.wh165.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh165.story4 | source.wh165.ref1, source.wh165.ref3, source.wh165.ref4, source.wh165.ref7, source.wh165.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh165.story5 | source.wh165.ref4, source.wh165.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh165.clue1 | source.wh165.ref2, source.wh165.ref5, source.wh165.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh165.clue2 | source.wh165.ref2, source.wh165.ref5, source.wh165.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh165.clue3 | source.wh165.ref2, source.wh165.ref5, source.wh165.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh165.finding | source.wh165.ref2, source.wh165.ref5, source.wh165.ref6 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh165.story1 | source.wh165.ref2 | Passage — The opening paragraphs and the discussion of negotiations at Geneva cover Viet Minh leadership, both armies’ positions after Dien Bien Phu, civilian migration and Diem’s refusal to accept the terms. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh165.story1 | source.wh165.ref5 | Passage — Articles 1 and 2 place the two forces on opposite sides of a temporary line and allow at most 300 days to regroup. Article 14(a) covers interim government and 14(d) requires help for civilians changing zones during the troop movements. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh165.story1 | source.wh165.ref6 | Passage — Paragraphs 6 and 7 describe a temporary military division, talks between the zones from July 20, 1955, and a nationwide secret ballot under international supervision in July 1956. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh165.story2 | source.wh165.ref1 | Passage — The paragraphs on French policy after 1945, Eisenhower’s domino analogy and the siege describe the return to colonial war, American fears of communism and the May 1954 defeat near Laos. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh165.story2 | source.wh165.ref2 | Passage — The opening paragraphs and the discussion of negotiations at Geneva cover Viet Minh leadership, both armies’ positions after Dien Bien Phu, civilian migration and Diem’s refusal to accept the terms. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh165.story2 | source.wh165.ref3 | Passage — Introduction, Materials and Background, lists regional actors and explains the 1965 deployment of U.S. ground troops and the separate civil wars in Laos and Cambodia. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh165.story3 | source.wh165.ref1 | Passage — The paragraphs on French policy after 1945, Eisenhower’s domino analogy and the siege describe the return to colonial war, American fears of communism and the May 1954 defeat near Laos. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh165.story3 | source.wh165.ref2 | Passage — The opening paragraphs and the discussion of negotiations at Geneva cover Viet Minh leadership, both armies’ positions after Dien Bien Phu, civilian migration and Diem’s refusal to accept the terms. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh165.story3 | source.wh165.ref5 | Passage — Articles 1 and 2 place the two forces on opposite sides of a temporary line and allow at most 300 days to regroup. Article 14(a) covers interim government and 14(d) requires help for civilians changing zones during the troop movements. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh165.story3 | source.wh165.ref6 | Passage — Paragraphs 6 and 7 describe a temporary military division, talks between the zones from July 20, 1955, and a nationwide secret ballot under international supervision in July 1956. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh165.story3 | source.wh165.ref7 | Passage — The discussion of the unheld national elections, Diem’s arrests and the formation of the National Liberation Front distinguishes southern political choices. The March 1965 and Nixon-era passages cover U.S. combat deployment and bombing of supply routes and bases in neighboring countries. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh165.story4 | source.wh165.ref1 | Passage — The paragraphs on French policy after 1945, Eisenhower’s domino analogy and the siege describe the return to colonial war, American fears of communism and the May 1954 defeat near Laos. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh165.story4 | source.wh165.ref3 | Passage — Introduction, Materials and Background, lists regional actors and explains the 1965 deployment of U.S. ground troops and the separate civil wars in Laos and Cambodia. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh165.story4 | source.wh165.ref4 | Passage — The passages on Cambodia in 1970, Laos in 1971 and North Vietnam’s allies in Beijing and Moscow document regional involvement. The final paragraphs describe continued fighting after the Paris agreement and the tanks at the palace on April 30, 1975. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh165.story4 | source.wh165.ref7 | Passage — The discussion of the unheld national elections, Diem’s arrests and the formation of the National Liberation Front distinguishes southern political choices. The March 1965 and Nixon-era passages cover U.S. combat deployment and bombing of supply routes and bases in neighboring countries. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh165.story4 | source.wh165.ref9 | Passage — The paragraph on Ford’s April 1975 National Security Council meeting notes that U.S. troop levels in Vietnam had once exceeded 500,000. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh165.story5 | source.wh165.ref4 | Passage — The passages on Cambodia in 1970, Laos in 1971 and North Vietnam’s allies in Beijing and Moscow document regional involvement. The final paragraphs describe continued fighting after the Paris agreement and the tanks at the palace on April 30, 1975. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh165.story5 | source.wh165.ref8 | Passage — Opening paragraph dates the last U.S. combat troop withdrawal from Vietnam to March 1973 and describes the encirclement of Saigon in April 1975. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -157,6 +168,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A map table in Geneva in 1954 with two delegations opposite each other and a finger tracing the narrow middle of Vietnam. See source.wh165.ref2, source.wh165.ref5, source.wh165.ref6.
 
+Readings for the reconstruction · [source.wh165.ref2](<https://www.cambridge.org/core/books/vietnams-lost-revolution/temporary-expedient/58563FA418FB0BFF0AD5007CDC9F5E85>) · [source.wh165.ref5](<https://history.state.gov/historicaldocuments/frus1952-54v16/d1035>) · [source.wh165.ref6](<https://history.state.gov/historicaldocuments/frus1952-54v16/d1038>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined working session in Geneva, July 1954. Negotiators considered where the two armies would separate in Vietnam. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -165,16 +178,29 @@ An imagined working session in Geneva, July 1954. Negotiators considered where t
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh165-hero.png) · Git blob f3f991fdfac6c67e21c5d141fb98bb1e1158a52d.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 Geneva, Switzerland, July 1954. Imagine a quiet working session at a map table during ceasefire negotiations between Vietnamese and French representatives. Intimate oblique viewpoint from above one end of a polished dark walnut conference table, facing into the space between two delegations. At left a Vietnamese man in a light stone grey high-collared buttoned tunic with neatly combed black hair leans across, his one outstretched index finger following the narrow waist of Vietnam on a large softly painted folded paper map in the brightest patch of light. On the right side directly opposite, an older French man in charcoal lounge suit, white shirt and thin dark tie looks with concentration at that same spot. Behind each, just a glimpse of a colleague, one with a pencil. Faces in downward three-quarter profile, unnamed, no portraits. Paper is cream with a broad mainland wash of ochre and moss, faint slender curving coastline of Indochina along a faded blue sea at right, loose suggestion only, no borders or exact cartography. One water tumbler casts a small jewel of reflected light onto the dark wood. Tall window with sheer curtains softened into patches of warm silver light in a low-key olive shadowed room. Both faces and pointing hand within central half, with a quiet tautness to the pause. Documentary imagination, avoid flags, uniforms, microphones, theatrical poses and modern accessories.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A Vietnamese delegate points to a narrow stretch of coastline on a sunlit map while a French delegate studies it across the table. Rights and final visual review are pending.
+Accepted for the illustrated draft. A Vietnamese delegate points to a narrow stretch of coastline on a sunlit map while a French delegate studies it across the table.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 165](./art/wh165-hero.png) | ![Web copy for World History 165](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh165/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh165.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.cold-war.vietnam-and-third-world) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.cold-war.vietnam-and-third-world) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

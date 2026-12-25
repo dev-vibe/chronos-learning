@@ -77,17 +77,21 @@ source.wh142.ref2, source.wh142.ref5
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh142.story1 | source.wh142.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh142.story2 | source.wh142.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh142.story3 | source.wh142.ref1, source.wh142.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh142.story4 | source.wh142.ref3, source.wh142.ref4, source.wh142.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh142.story5 | source.wh142.ref3, source.wh142.ref4, source.wh142.ref6, source.wh142.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh142.clue1 | source.wh142.ref2, source.wh142.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh142.clue2 | source.wh142.ref2, source.wh142.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh142.clue3 | source.wh142.ref2, source.wh142.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh142.finding | source.wh142.ref2, source.wh142.ref5 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh142.story1 | source.wh142.ref2 | Passage — Columbia Asia for Educators, editorial introduction and final three paragraphs of Chen’s 1916 excerpt. Chen compares two kinds of dependence, includes elders among the people and insists on voluntary participation by the majority. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh142.story2 | source.wh142.ref1 | Passage — Office of the Historian, paragraphs on the 1894–95 war and the 1905 exams, then the account from Wuchang through Sun’s telegram and the February 1912 abdication. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh142.story3 | source.wh142.ref1 | Passage — Office of the Historian, paragraphs on the 1894–95 war and the 1905 exams, then the account from Wuchang through Sun’s telegram and the February 1912 abdication. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh142.story3 | source.wh142.ref2 | Passage — Columbia Asia for Educators, editorial introduction and final three paragraphs of Chen’s 1916 excerpt. Chen compares two kinds of dependence, includes elders among the people and insists on voluntary participation by the majority. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh142.story4 | source.wh142.ref3 | Passage — Columbia Asia for Educators, introduction and section on Chen. The cultural debates over hierarchy, science and democracy predate the 1919 protests over the peace terms. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh142.story4 | source.wh142.ref4 | Passage — Ohio State East Asian Studies Center, page 1, entries on the Russian Revolution and May 4. Links some New Culture activists to communism and locates the student march in Beijing. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh142.story4 | source.wh142.ref5 | Passage — Columbia Asia for Educators, longer selection. Opening references to the Analects and family bonds and closing instructions to governors and ministers about schools, examinations and appointments. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh142.story5 | source.wh142.ref3 | Passage — Columbia Asia for Educators, introduction and section on Chen. The cultural debates over hierarchy, science and democracy predate the 1919 protests over the peace terms. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh142.story5 | source.wh142.ref4 | Passage — Ohio State East Asian Studies Center, page 1, entries on the Russian Revolution and May 4. Links some New Culture activists to communism and locates the student march in Beijing. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh142.story5 | source.wh142.ref6 | Passage — Yale Avalon Project, Article 156. The June treaty records the transfer to Japan of German rights over the Qingdao–Jinan railway, including stations, and other privileges in Shandong. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh142.story5 | source.wh142.ref7 | Passage — Discussion around notes 106–108. News of the Shandong decision prompted students to move the Beijing march forward. The May 3 meeting sent telegrams to Paris and other provinces and thousands gathered at Tiananmen on May 4. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -151,6 +155,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A young reader holds an open issue of New Youth beside other students in a sunlit courtyard. See source.wh142.ref2.
 
+Readings for the reconstruction · [source.wh142.ref2](<https://afe.easia.columbia.edu/main_pop/ps/ps_china-chen-duxiu-final-awakening.htm>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined discussion of New Youth in a Beijing school courtyard in 1918. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -159,17 +165,30 @@ An imagined discussion of New Youth in a Beijing school courtyard in 1918. The p
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh142-hero.png) · Git blob 6f39d6008335617fd32568a8d95111f48b2a71d1.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 An imagined encounter in an ordinary Beijing school courtyard in early autumn 1918, Republican China. From the shade of a covered walk we catch a very particular instant in a lively discussion among three young Chinese students, about eighteen. Central figure, a short-haired male student with round wire glasses and a pale dove-grey high-collar changshan, holds open a slim pliable paper issue of the Chinese journal New Youth, buff wrappers and cream paper, a hint of ink flecks on the pages, its print turned away. He has just raised his gaze from the pages to meet that of the student at right, who is halfway through disagreeing, one palm open. A third student in a dark indigo buttoned stand-collar school jacket leans in at left to read. Unposed thoughtful expressions, three distinct faces, plain black cropped hair, no modern items. Mid-distance waist-up group, unforced asymmetric composition, all three faces and magazine clustered close to the canvas center. Late afternoon sun pours through the leaves of an old scholar tree, illuminating the paper and one face, warm light bouncing from the paper onto a chin. At the distant sides, a deep red timber pillar, weathered grey bricks, tiled courtyard eaves, cool violet shadows and faraway students crossing a patch of brilliant warm paving. The page is the brightest small note amid the indigo and ochre rhythms of the paint. Anonymous students, no identifiable portraits, no exact facsimile.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A student in round glasses holds a sunlit magazine. One classmate leans in to read and another gestures with an open hand under a courtyard tree. Rights and final visual review are pending.
+Accepted for the illustrated draft. A student in round glasses holds a sunlit magazine. One classmate leans in to read and another gestures with an open hand under a courtyard tree.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 142](./art/wh142-hero.png) | ![Web copy for World History 142](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh142/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh142.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.china.reform-republic-and-new-culture) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.china.reform-republic-and-new-culture) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

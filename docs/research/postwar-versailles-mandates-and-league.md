@@ -87,18 +87,25 @@ source.wh148.ref10, source.wh148.ref3, source.wh148.ref4, source.wh148.ref6
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh148.story1 | source.wh148.ref10, source.wh148.ref5, source.wh148.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh148.story2 | source.wh148.ref1, source.wh148.ref3, source.wh148.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh148.story3 | source.wh148.ref10, source.wh148.ref5, source.wh148.ref6, source.wh148.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh148.story4 | source.wh148.ref3, source.wh148.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh148.story5 | source.wh148.ref4, source.wh148.ref8, source.wh148.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh148.clue1 | source.wh148.ref10, source.wh148.ref3, source.wh148.ref4, source.wh148.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh148.clue2 | source.wh148.ref10, source.wh148.ref3, source.wh148.ref4, source.wh148.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh148.clue3 | source.wh148.ref10, source.wh148.ref3, source.wh148.ref4, source.wh148.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh148.clue4 | source.wh148.ref10, source.wh148.ref3, source.wh148.ref4, source.wh148.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh148.finding | source.wh148.ref10, source.wh148.ref3, source.wh148.ref4, source.wh148.ref6 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh148.story1 | source.wh148.ref10 | Passage — Jens Boysen, Postwar Settlements, pp. 3–4. March vote, rounded German majority, armed intervention and industrial sites in the east. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh148.story1 | source.wh148.ref5 | Passage — Article 88, annex paragraphs 4–6. Eligibility regardless of sex, voting in the birthplace for eligible emigrants, local counts and geographical and economic criteria. Article 90 covers fifteen years of mine exports to Germany. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh148.story1 | source.wh148.ref6 | Passage — The account of the October decisions gives Poland 29% of the voting area and 22 of 37 blast furnaces. The importance of Upper Silesia describes buildings about a dozen meters apart separated by the border. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh148.story2 | source.wh148.ref1 | Passage — Introduction and Key Fact 1 cover the 1919 peace terms, territorial losses and reparations. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh148.story2 | source.wh148.ref3 | Passage — Preamble and Articles 12 and 22. Peaceful dispute settlement, conditional recognition of independence and the part former Ottoman communities’ wishes should play in selecting a mandatory power. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh148.story2 | source.wh148.ref5 | Passage — Article 88, annex paragraphs 4–6. Eligibility regardless of sex, voting in the birthplace for eligible emigrants, local counts and geographical and economic criteria. Article 90 covers fifteen years of mine exports to Germany. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh148.story3 | source.wh148.ref10 | Passage — Jens Boysen, Postwar Settlements, pp. 3–4. March vote, rounded German majority, armed intervention and industrial sites in the east. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh148.story3 | source.wh148.ref5 | Passage — Article 88, annex paragraphs 4–6. Eligibility regardless of sex, voting in the birthplace for eligible emigrants, local counts and geographical and economic criteria. Article 90 covers fifteen years of mine exports to Germany. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh148.story3 | source.wh148.ref6 | Passage — The account of the October decisions gives Poland 29% of the voting area and 22 of 37 blast furnaces. The importance of Upper Silesia describes buildings about a dozen meters apart separated by the border. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh148.story3 | source.wh148.ref7 | Passage — Record turnout and results describes city and village voting patterns, initial industrial district proposal, the uprising to change it and the final division. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh148.story4 | source.wh148.ref3 | Passage — Preamble and Articles 12 and 22. Peaceful dispute settlement, conditional recognition of independence and the part former Ottoman communities’ wishes should play in selecting a mandatory power. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh148.story4 | source.wh148.ref4 | Passage — Preamble and Articles 1–2 identify Britain, set limits on legislative and administrative authority, and specify the Jewish national home and civil and religious rights provisions. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh148.story5 | source.wh148.ref4 | Passage — Preamble and Articles 1–2 identify Britain, set limits on legislative and administrative authority, and specify the Jewish national home and civil and religious rights provisions. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh148.story5 | source.wh148.ref8 | Passage — Letter 3, March 16, 1922, paragraph 2(a) cites a claimed earlier British pledge of Arab independence. The Zionist Organisation reply of June 10 welcomes renewed British backing for the 1917 declaration. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh148.story5 | source.wh148.ref9 | Passage — Chapter XI, section 1, printed p. 141. Britain’s selection in 1920, confirmation in 1922 and formal entry into force on September 29, 1923. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -162,6 +169,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Voters queue outside a polling place in Upper Silesia with industrial smokestacks above the roofs, 1921. See source.wh148.ref10, source.wh148.ref5, source.wh148.ref6.
 
+Readings for the reconstruction · [source.wh148.ref10](<https://encyclopedia.1914-1918-online.net/article/polish-german-border-conflict/?format=pdf#page=4>) · [source.wh148.ref5](<https://avalon.law.yale.edu/imt/partiii.asp>) · [source.wh148.ref6](<https://eng.ipn.gov.pl/en/digital-resources/articles/9185,Another-Ireland-From-truce-to-partition-of-the-region.html>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined polling place in Upper Silesia, March 1921. Women and men could vote on whether their community should stay in Germany or join Poland. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -170,16 +179,29 @@ An imagined polling place in Upper Silesia, March 1921. Women and men could vote
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh148-hero.png) · Git blob cb15252c350a6ded73beeb1f91673503552aa9e8.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 Upper Silesia, Central Europe, March 20, 1921, a chilly spring morning on the day people voted on whether to belong to Germany or Poland. Broad panoramic view from across a damp cobbled street. Men AND women in an orderly single queue outside a red-brick school serving as a polling place. A few enter the open school door in the center-right, where an official just inside checks papers at a small wooden table. In the middle distance at the center of the painting, the calm, intent profiles of an adult woman in a russet wool headscarf and dark simple winter coat holding a small folded cream document at chest level, and a middle-aged man in a charcoal flat cap and Sunday best overcoat, patiently waiting their turn, with light striking their cheeks. Other voters recede diagonally down the street, varied poses and everyday dress of early 1920s industrial Silesia, ankle-length skirts, shawls, brimmed hats, suits. Beyond them, unmistakably tall thin industrial brick smokestacks stream pearly grey smoke above dark tiled roofs at center left, bare branches and a distant coal mine winding tower. Pale apricot light breaks through the blue-grey sky, reflected in rain-damp stone. Atmosphere of quiet anticipation, no demonstrations or flags. An imagined scene, no famous faces, no identifiable portraits, no replica.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A woman in a rust-colored headscarf holds a paper in a queue outside a brick building. Smokestacks rise over the rooftops behind her. Rights and final visual review are pending.
+Accepted for the illustrated draft. A woman in a rust-colored headscarf holds a paper in a queue outside a brick building. Smokestacks rise over the rooftops behind her.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 148](./art/wh148-hero.png) | ![Web copy for World History 148](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh148/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh148.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.postwar.versailles-mandates-and-league) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.postwar.versailles-mandates-and-league) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

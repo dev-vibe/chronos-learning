@@ -74,17 +74,24 @@ source.wh104.ref1, source.wh104.ref2, source.wh104.ref6
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh104.story1 | source.wh104.ref1, source.wh104.ref2, source.wh104.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh104.story2 | source.wh104.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh104.story3 | source.wh104.ref1, source.wh104.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh104.story4 | source.wh104.ref1, source.wh104.ref2, source.wh104.ref5, source.wh104.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh104.story5 | source.wh104.ref1, source.wh104.ref2, source.wh104.ref4, source.wh104.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh104.clue1 | source.wh104.ref1, source.wh104.ref2, source.wh104.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh104.clue2 | source.wh104.ref1, source.wh104.ref2, source.wh104.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh104.clue3 | source.wh104.ref1, source.wh104.ref2, source.wh104.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh104.finding | source.wh104.ref1, source.wh104.ref2, source.wh104.ref6 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh104.story1 | source.wh104.ref1 | Passage — Columbia University, Asia for Educators. Introduction identifies the Nagasaki officials and the Dutch exception. Clauses 1 and 2 cover ships, individual departures and the penalty for a secret attempt. Clause 10 identifies the buyers, sellers and cargo. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh104.story1 | source.wh104.ref2 | Passage — Metropolitan Museum of Art, object 2002.447.40. Description identifies the VOC mark, intended officers, Deshima trade and Chinese-style rim. Artwork Details gives Arita ware, date, underglaze blue and diameter. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh104.story1 | source.wh104.ref4 | Passage — Anna Willmann, Metropolitan Museum of Art. Paragraphs on Arita ware and kraak describe the route via Imari to Nagasaki, transfer to Dutch or Chinese carriers and the use of Chinese models for export plates. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh104.story2 | source.wh104.ref3 | Passage — OpenStax, World History Volume 2, Japan section around figure 2.19 and subsequent paragraphs on regional lords and threats from abroad. Supports the 1600 victory, 1603 appointment, alternate residence in Edo and fears of overseas alliances. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh104.story3 | source.wh104.ref1 | Passage — Columbia University, Asia for Educators. Introduction identifies the Nagasaki officials and the Dutch exception. Clauses 1 and 2 cover ships, individual departures and the penalty for a secret attempt. Clause 10 identifies the buyers, sellers and cargo. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh104.story3 | source.wh104.ref3 | Passage — OpenStax, World History Volume 2, Japan section around figure 2.19 and subsequent paragraphs on regional lords and threats from abroad. Supports the 1600 victory, 1603 appointment, alternate residence in Edo and fears of overseas alliances. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh104.story4 | source.wh104.ref1 | Passage — Columbia University, Asia for Educators. Introduction identifies the Nagasaki officials and the Dutch exception. Clauses 1 and 2 cover ships, individual departures and the penalty for a secret attempt. Clause 10 identifies the buyers, sellers and cargo. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh104.story4 | source.wh104.ref2 | Passage — Metropolitan Museum of Art, object 2002.447.40. Description identifies the VOC mark, intended officers, Deshima trade and Chinese-style rim. Artwork Details gives Arita ware, date, underglaze blue and diameter. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh104.story4 | source.wh104.ref5 | Passage — Nagasaki/Dejima Chronology, entries for 1641 and 1678. The Dutch post relocated from Hirado in 1641 and the wooden bridge was replaced by stone in 1678. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh104.story4 | source.wh104.ref6 | Passage — Nagasaki City, Dejima Restoration Office, Miyuki Yamaguchi, opening two paragraphs. The main gate controlled access across the bridge. Imports entered for inspection and exports left for Dutch ships through the water gate. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh104.story5 | source.wh104.ref1 | Passage — Columbia University, Asia for Educators. Introduction identifies the Nagasaki officials and the Dutch exception. Clauses 1 and 2 cover ships, individual departures and the penalty for a secret attempt. Clause 10 identifies the buyers, sellers and cargo. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh104.story5 | source.wh104.ref2 | Passage — Metropolitan Museum of Art, object 2002.447.40. Description identifies the VOC mark, intended officers, Deshima trade and Chinese-style rim. Artwork Details gives Arita ware, date, underglaze blue and diameter. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh104.story5 | source.wh104.ref4 | Passage — Anna Willmann, Metropolitan Museum of Art. Paragraphs on Arita ware and kraak describe the route via Imari to Nagasaki, transfer to Dutch or Chinese carriers and the use of Chinese models for export plates. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh104.story5 | source.wh104.ref6 | Passage — Nagasaki City, Dejima Restoration Office, Miyuki Yamaguchi, opening two paragraphs. The main gate controlled access across the bridge. Imports entered for inspection and exports left for Dutch ships through the water gate. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -148,6 +155,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A Japanese porcelain painter draws the blue intertwined VOC letters in the center of a plate. See source.wh104.ref1, source.wh104.ref2, source.wh104.ref4.
 
+Readings for the reconstruction · [source.wh104.ref1](<https://afe.easia.columbia.edu/main_pop/ps/ps_japan-tokugawa-edicts-foreigners.htm>) · [source.wh104.ref2](<https://www.metmuseum.org/art/collection/search/49294>) · [source.wh104.ref4](<https://www.metmuseum.org/essays/edo-period-japanese-porcelain>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined workshop in Arita, Japan, around 1660. A porcelain painter adds the Dutch East India Company’s mark. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -156,16 +165,29 @@ An imagined workshop in Arita, Japan, around 1660. A porcelain painter adds the 
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh104-hero.png) · Git blob 4f6acb6734d0ffbaee87d392828487bac235cd9d.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 An intimate imagined morning in a porcelain decorating workshop in Arita, Kyushu, southwestern Japan around 1660, early Edo period. Look steeply down over the right shoulder of one seated Japanese porcelain painter. On the right, a sliver of concentrated cheek and downcast eye, tied dark hair, faded indigo kosode with sleeves gathered back. Follow the sunlit bare forearm and poised right hand holding a slender upright bamboo calligraphy brush to its very tip touching the center of a broad chalk-white porcelain plate directly at the heart of the composition. The other hand lightly steadies its rim on a low round wooden turning stand. Make the luminous, shallow, slightly foreshortened circular plate large and unmistakable. The blue Dutch East India Company VOC emblem is still being painted, a graceful partial ornamental monogram with a tall sweeping V entangled with two smaller curved strokes of O and C on the left and right arms respectively, only partially formed, never a line of text. Muted inky blue-gray unfired pigment on matte biscuit porcelain, delicate radiating panels with stylized leaves around the rim. No exact artifact replica. Slanting light from a timber lattice at far left catches a small pigment saucer, worn honey-colored wood grain, the rim of a stack of plain pale dishes, fading into deep umber and blue shadow. Let the unpainted white of the plate glow against the dark workroom. Entirely preindustrial tools. No lettering anywhere else, no distant ships or officials.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A painter steadies a white dish and brushes a blue flourish beneath a large V intertwined with an O and a C. Blue leaves ring the rim. Rights and final visual review are pending.
+Accepted for the illustrated draft. A painter steadies a white dish and brushes a blue flourish beneath a large V intertwined with an O and a C. Blue leaves ring the rim.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 104](./art/wh104-hero.png) | ![Web copy for World History 104](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh104/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh104.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.japan.tokugawa-order) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.japan.tokugawa-order) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

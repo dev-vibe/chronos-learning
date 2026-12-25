@@ -68,17 +68,19 @@ source.wh135.ref1, source.wh135.ref2
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh135.story1 | source.wh135.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh135.story2 | source.wh135.ref1, source.wh135.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh135.story3 | source.wh135.ref1, source.wh135.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh135.story4 | source.wh135.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh135.story5 | source.wh135.ref2, source.wh135.ref3, source.wh135.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh135.clue1 | source.wh135.ref1, source.wh135.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh135.clue2 | source.wh135.ref1, source.wh135.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh135.clue3 | source.wh135.ref1, source.wh135.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh135.finding | source.wh135.ref1, source.wh135.ref2 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh135.story1 | source.wh135.ref1 | Passage — Opening account of wool prices and £1 per hundred sheep, followed by the protected replacements, arrests at Barcaldine and defeat of the strike. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh135.story2 | source.wh135.ref1 | Passage — Opening account of wool prices and £1 per hundred sheep, followed by the protected replacements, arrests at Barcaldine and defeat of the strike. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh135.story2 | source.wh135.ref2 | Passage — The 1890 maritime strike account describes police helping replacements. The photograph caption directly above “1891 shearers’ strike” identifies the removal of shearers. That section covers Jondaryan and Rockhampton, Logan Downs and racial exclusion, arrests, 22 camps and June hardship. “Formation of the Australian Labor Party” documents separate leagues, 35 of 141 seats and the balance of power. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh135.story3 | source.wh135.ref1 | Passage — Opening account of wool prices and £1 per hundred sheep, followed by the protected replacements, arrests at Barcaldine and defeat of the strike. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh135.story3 | source.wh135.ref2 | Passage — The 1890 maritime strike account describes police helping replacements. The photograph caption directly above “1891 shearers’ strike” identifies the removal of shearers. That section covers Jondaryan and Rockhampton, Logan Downs and racial exclusion, arrests, 22 camps and June hardship. “Formation of the Australian Labor Party” documents separate leagues, 35 of 141 seats and the balance of power. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh135.story4 | source.wh135.ref2 | Passage — The 1890 maritime strike account describes police helping replacements. The photograph caption directly above “1891 shearers’ strike” identifies the removal of shearers. That section covers Jondaryan and Rockhampton, Logan Downs and racial exclusion, arrests, 22 camps and June hardship. “Formation of the Australian Labor Party” documents separate leagues, 35 of 141 seats and the balance of power. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh135.story5 | source.wh135.ref2 | Passage — The 1890 maritime strike account describes police helping replacements. The photograph caption directly above “1891 shearers’ strike” identifies the removal of shearers. That section covers Jondaryan and Rockhampton, Logan Downs and racial exclusion, arrests, 22 camps and June hardship. “Formation of the Australian Labor Party” documents separate leagues, 35 of 141 seats and the balance of power. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh135.story5 | source.wh135.ref3 | Passage — The paragraphs on social ownership and political power identify the German party’s aims. Demand 1 proposes equal voting rights for men and women over twenty. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh135.story5 | source.wh135.ref4 | Passage — Chapter 6, “The 1896 London Congress: Epilogue or Prologue?”, printed pp. 113–114, especially note 9 and its preceding paragraph on Gori’s 1895 resolution and advocacy of a general strike. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -142,6 +144,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Australian shearers stand outside a timber shed while men hired to replace them approach under guard. See source.wh135.ref1.
 
+Readings for the reconstruction · [source.wh135.ref1](<https://www.slq.qld.gov.au/about/news-and-media/news/shearers-strike-1891>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined encounter during Queensland’s 1891 strike. A mounted guard escorts replacement workers toward a shearing shed. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -150,15 +154,28 @@ An imagined encounter during Queensland’s 1891 strike. A mounted guard escorts
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh135-hero.png) · Git blob 4ac6957a3dae984cb0559f257504006f30782588.
 
-> Central Queensland, Australia, 1891, a wool station in the district around Barcaldine. A still and fraught moment seen just outside a rough timber shearing shed. At centre-left two young adult striking shearers, in a faded indigo rolled-sleeve shirt and a cream sleeveless undershirt, high-waisted dark moleskin trousers, battered broad felt hats, stand idle together in the shed's cool violet shadow. One leans on the split rail fence, the other turns to watch. Across a thin lane of ochre sunlight at centre-right, walking toward them through the dust, a handful of equally weary replacement workers in worn shirts, carrying rolled blanket swags over their shoulders, escorted by a single mounted colonial police trooper in a dark tunic and pale pith helmet on a bay horse. The gaze of the leading newcomer meets the waiting shearer's. Human dignity on both sides. A few heavy fleeced pale merino sheep crowd behind the low rail at lower left. Keep the action clear, candid and asymmetrical. Edges dissolve into the grey weathered shed boards at left and shimmering sunlit grassland with sparse eucalyptus and a pale blue sky at right, level horizon. No violence, no identifiable portraits, an imagined historical reconstruction. Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Central Queensland, Australia, 1891, a wool station in the district around Barcaldine. A still and fraught moment seen just outside a rough timber shearing shed. At centre-left two young adult striking shearers, in a faded indigo rolled-sleeve shirt and a cream sleeveless undershirt, high-waisted dark moleskin trousers, battered broad felt hats, stand idle together in the shed's cool violet shadow. One leans on the split rail fence, the other turns to watch. Across a thin lane of ochre sunlight at centre-right, walking toward them through the dust, a handful of equally weary replacement workers in worn shirts, carrying rolled blanket swags over their shoulders, escorted by a single mounted colonial police trooper in a dark tunic and pale pith helmet on a bay horse. The gaze of the leading newcomer meets the waiting shearer's. Human dignity on both sides. A few heavy fleeced pale merino sheep crowd behind the low rail at lower left. Keep the action clear, candid and asymmetrical. Edges dissolve into the grey weathered shed boards at left and shimmering sunlit grassland with sparse eucalyptus and a pale blue sky at right, level horizon. No violence, no identifiable portraits, an imagined historical reconstruction. Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Two shearers by a wooden shed and a pen of sheep watch men carrying rolled blankets approach with a mounted guard. Rights and final visual review are pending.
+Accepted for the illustrated draft. Two shearers by a wooden shed and a pen of sheep watch men carrying rolled blankets approach with a mounted guard.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 135](./art/wh135-hero.png) | ![Web copy for World History 135](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh135/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh135.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.politics.labor-socialism-and-mass-parties) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.politics.labor-socialism-and-mass-parties) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

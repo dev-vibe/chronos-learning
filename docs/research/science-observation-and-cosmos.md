@@ -78,18 +78,22 @@ source.wh97.ref1, source.wh97.ref5
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh97.story1 | source.wh97.ref1, source.wh97.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh97.story2 | source.wh97.ref1, source.wh97.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh97.story3 | source.wh97.ref1, source.wh97.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh97.story4 | source.wh97.ref1, source.wh97.ref5, source.wh97.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh97.story5 | source.wh97.ref2, source.wh97.ref3, source.wh97.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh97.clue1 | source.wh97.ref1, source.wh97.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh97.clue2 | source.wh97.ref1, source.wh97.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh97.clue3 | source.wh97.ref1, source.wh97.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh97.clue4 | source.wh97.ref1, source.wh97.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh97.finding | source.wh97.ref1, source.wh97.ref5 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh97.story1 | source.wh97.ref1 | Passage — Richard Pogge, “Galileo’s Telescope” and “The Phases of Venus”. The sequence of phases and apparent diameters conflicts with the prevailing Ptolemaic arrangement and fits both Copernicus and Tycho. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh97.story1 | source.wh97.ref5 | Passage — Paolo Palmieri, Journal for the History of Astronomy 32 (2001), pp. 109–116, figures 1 and 3–8, notes 10–11. Castelli’s question, the replies of 30 December 1610, the lingering half phase, the predicted morning crescent and the geometry of competing arrangements. Figures 4–5 reconstruct relative sizes, not individual observing notes. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh97.story2 | source.wh97.ref1 | Passage — Richard Pogge, “Galileo’s Telescope” and “The Phases of Venus”. The sequence of phases and apparent diameters conflicts with the prevailing Ptolemaic arrangement and fits both Copernicus and Tycho. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh97.story2 | source.wh97.ref5 | Passage — Paolo Palmieri, Journal for the History of Astronomy 32 (2001), pp. 109–116, figures 1 and 3–8, notes 10–11. Castelli’s question, the replies of 30 December 1610, the lingering half phase, the predicted morning crescent and the geometry of competing arrangements. Figures 4–5 reconstruct relative sizes, not individual observing notes. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh97.story3 | source.wh97.ref1 | Passage — Richard Pogge, “Galileo’s Telescope” and “The Phases of Venus”. The sequence of phases and apparent diameters conflicts with the prevailing Ptolemaic arrangement and fits both Copernicus and Tycho. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh97.story3 | source.wh97.ref5 | Passage — Paolo Palmieri, Journal for the History of Astronomy 32 (2001), pp. 109–116, figures 1 and 3–8, notes 10–11. Castelli’s question, the replies of 30 December 1610, the lingering half phase, the predicted morning crescent and the geometry of competing arrangements. Figures 4–5 reconstruct relative sizes, not individual observing notes. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh97.story4 | source.wh97.ref1 | Passage — Richard Pogge, “Galileo’s Telescope” and “The Phases of Venus”. The sequence of phases and apparent diameters conflicts with the prevailing Ptolemaic arrangement and fits both Copernicus and Tycho. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh97.story4 | source.wh97.ref5 | Passage — Paolo Palmieri, Journal for the History of Astronomy 32 (2001), pp. 109–116, figures 1 and 3–8, notes 10–11. Castelli’s question, the replies of 30 December 1610, the lingering half phase, the predicted morning crescent and the geometry of competing arrangements. Figures 4–5 reconstruct relative sizes, not individual observing notes. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh97.story4 | source.wh97.ref6 | Passage — Robert Hatch, University of Florida, text below the drawing. The Sun circles a stationary Earth while the planets circle the Sun. The model retains Copernicus’s positions for Venus and Mercury. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh97.story5 | source.wh97.ref2 | Passage — Nuh Aydin, p. 345, discussion of Hartner. Al-Tusi generated straight motion from two circular motions. Hartner compares corresponding letters at five points in the diagrams and argues for borrowing. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh97.story5 | source.wh97.ref3 | Passage — Owen Gingerich, pp. 6–7, Maragha and “Influence on Copernicus?” The 13th-century observatory was in present-day Iran. Related geometry in Copernicus’s work leaves room for independent discovery. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh97.story5 | source.wh97.ref4 | Passage — Andrea Estrada, second paragraph after the byline. The Dresden Codex includes six pages tracking appearances of Venus. The lesson does not rely on the proposed new reading of a verb. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -153,6 +157,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Galileo steadies his long telescope at twilight beside small ink sketches of Venus as a crescent and a disk. See source.wh97.ref1, source.wh97.ref5.
 
+Readings for the reconstruction · [source.wh97.ref1](<https://www.astronomy.ohio-state.edu/pogge.1/Ast161/Unit3/galileo.html>) · [source.wh97.ref5](<https://sites.pitt.edu/~pap7/galileo%20and%20the%20discovery%20of%20the%20phases%20of%20Venus.pdf>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined view of Galileo following Venus at dusk in Florence in 1610. The two sketches bring different evenings together. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -161,16 +167,29 @@ An imagined view of Galileo following Venus at dusk in Florence in 1610. The two
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh97-hero.png) · Git blob 23210e0da63a3de123e08cce57e123dd32f73213.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 An Italian astronomer observing Venus, a poetic imagined moment in Florence in December 1610. View from just above an open stone loggia parapet looking obliquely over his shoulder out toward the last peach twilight over umber tile roofs, small towers and the blue folds of Tuscan hills. In central left, a middle-aged man suggesting Galileo seen from behind, thinning reddish brown hair, short grizzled beard just catching the sky glow, dark warm wool scholar's cloak, white turned-down linen collar. His eye to the near end of a long, straight, very slim meter-long brown leather covered telescope with subtle gilt tooling and simple wooden end collars. One hand at his eye, the other reaching under the tube, steadying it at a slight upward diagonal to the right. One tiny luminous white pinprick of Venus in the clear fading blue at the end of his sight line. Below his forearm in the central foreground on the wide stone sill a warmly lit piece of cream rag paper with just two small, simple freehand brown ink marks side by side, one larger slender crescent and one smaller round disk, a quill alongside. Let the scene convey a long patient vigil. An invented figure, avoid identifiable portrait likeness or replicas. No modern fittings, tripod, giant celestial objects, or visible sun.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-An observer steadies a long brown telescope above Florence’s rooftops. On the stone sill, a sheet of paper shows a large crescent and a smaller circle. Rights and final visual review are pending.
+Accepted for the illustrated draft. An observer steadies a long brown telescope above Florence’s rooftops. On the stone sill, a sheet of paper shows a large crescent and a smaller circle.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 97](./art/wh97-hero.png) | ![Web copy for World History 97](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh97/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh97.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.science.observation-and-cosmos) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.science.observation-and-cosmos) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

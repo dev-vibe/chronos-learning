@@ -71,17 +71,22 @@ source.wh113.ref1, source.wh113.ref2
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh113.story1 | source.wh113.ref1, source.wh113.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh113.story2 | source.wh113.ref1, source.wh113.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh113.story3 | source.wh113.ref2, source.wh113.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh113.story4 | source.wh113.ref2, source.wh113.ref3, source.wh113.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh113.story5 | source.wh113.ref1, source.wh113.ref2, source.wh113.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh113.clue1 | source.wh113.ref1, source.wh113.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh113.clue2 | source.wh113.ref1, source.wh113.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh113.clue3 | source.wh113.ref1, source.wh113.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh113.finding | source.wh113.ref1, source.wh113.ref2 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh113.story1 | source.wh113.ref1 | Passage — Printed pages 3–5, Article III on passage, guides, supplies, payment and a protective fort. Article VI on invitations, Lenape leadership and congressional approval. Signatures place the agreement at Fort Pitt on September 17, 1778. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh113.story1 | source.wh113.ref4 | Passage — National Museum of American Diplomacy, “Crossing Lenape Territory During The Revolutionary War” and “The Treaty-Making Process” on Detroit, the Lewis brothers and the wampum belt. “The Treaty of Fort Pitt Quickly Breaks Down” discusses the 1779 delegation and the failure of statehood. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh113.story2 | source.wh113.ref1 | Passage — Printed pages 3–5, Article III on passage, guides, supplies, payment and a protective fort. Article VI on invitations, Lenape leadership and congressional approval. Signatures place the agreement at Fort Pitt on September 17, 1778. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh113.story2 | source.wh113.ref4 | Passage — National Museum of American Diplomacy, “Crossing Lenape Territory During The Revolutionary War” and “The Treaty-Making Process” on Detroit, the Lewis brothers and the wampum belt. “The Treaty of Fort Pitt Quickly Breaks Down” discusses the 1779 delegation and the failure of statehood. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh113.story3 | source.wh113.ref2 | Passage — Original Article I, Section 2, clauses 1 and 3 on electors, the population formula, direct taxes and the initial House allocation. Section 3 on equal Senate seats. Section 8, clause 3 on trade with Indigenous nations. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh113.story3 | source.wh113.ref3 | Passage — June 13 and June 29 debates and “The Great Compromise” describe the small-state opposition, the tied Senate vote and July negotiations over slavery and representation. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh113.story4 | source.wh113.ref2 | Passage — Original Article I, Section 2, clauses 1 and 3 on electors, the population formula, direct taxes and the initial House allocation. Section 3 on equal Senate seats. Section 8, clause 3 on trade with Indigenous nations. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh113.story4 | source.wh113.ref3 | Passage — June 13 and June 29 debates and “The Great Compromise” describe the small-state opposition, the tied Senate vote and July negotiations over slavery and representation. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh113.story4 | source.wh113.ref5 | Passage — National Archives, paragraph on the equality phrase in the Declaration, explicitly notes that enslaved people could not vote. The lesson compares seats to a free-population baseline. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh113.story5 | source.wh113.ref1 | Passage — Printed pages 3–5, Article III on passage, guides, supplies, payment and a protective fort. Article VI on invitations, Lenape leadership and congressional approval. Signatures place the agreement at Fort Pitt on September 17, 1778. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh113.story5 | source.wh113.ref2 | Passage — Original Article I, Section 2, clauses 1 and 3 on electors, the population formula, direct taxes and the initial House allocation. Section 3 on equal Senate seats. Section 8, clause 3 on trade with Indigenous nations. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh113.story5 | source.wh113.ref4 | Passage — National Museum of American Diplomacy, “Crossing Lenape Territory During The Revolutionary War” and “The Treaty-Making Process” on Detroit, the Lewis brothers and the wampum belt. “The Treaty of Fort Pitt Quickly Breaks Down” discusses the 1779 delegation and the failure of statehood. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -145,6 +150,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Lenape and American delegates meet at Fort Pitt with a folded treaty resting between them. See source.wh113.ref1, source.wh113.ref4.
 
+Readings for the reconstruction · [source.wh113.ref1](<https://americanindian.si.edu/nationtonation/pdf/Treaty-with-the-Delawares-1778.pdf#page=2>) · [source.wh113.ref4](<https://diplomacy.state.gov/stories/treaty-of-fort-pitt/>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined moment at Fort Pitt in September 1778, with the folded treaty between Lenape and American delegates. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -153,17 +160,30 @@ An imagined moment at Fort Pitt in September 1778, with the folded treaty betwee
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh113-hero.png) · Git blob adc1e69de286868533ce854d19b7bca4709e6b18.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 September 1778 at Fort Pitt in the upper Ohio Valley, an imagined moment during negotiations between Lenape (Delaware Nation) diplomats and United States commissioners. At seated eye level across the end of a worn wooden plank table, a single small neatly folded treaty of warm ivory rag paper rests in a shaft of sunlight precisely between two facing leaders. Center left, a thoughtful middle-aged Lenape man speaking, one relaxed hand open palm upward beside the folded document, his high cheek in golden light. He wears a loose white linen trade shirt, a modest silver ear ornament, a deep indigo wool mantle edged with a narrow vermilion band, dark hair gathered back under a narrow red cloth headband. Center right, a weathered American civilian in a faded tobacco brown 1770s wool coat, linen neckcloth, gray hair tied low at the nape, leans in to listen, gaze steadily meeting his counterpart's eyes. Equal scale, both strong in profile, alive to what is at stake. Two additional Lenape diplomats in subdued varied trade cloth garments and one American commissioner stay quietly attentive farther from the center, loosely suggested in shadow. No theatrical gestures, no staged handshake, no feather headdresses or Plains clothing, no flags. Rough timber doorway behind them revealing a hazy distant wooded riverbank, late summer leaf greens, a sliver of pale blue river and a low earthwork. Broad compositional rhythm of dark window shadows, amber bounce light and blue reflected daylight. A quiet negotiation, with the folded paper as its brightest small accent. No recognizable portraits, no replica of an existing painting.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A Lenape speaker extends an open hand beside a folded paper as an American negotiator leans forward. Three others listen near a window overlooking the river. Rights and final visual review are pending.
+Accepted for the illustrated draft. A Lenape speaker extends an open hand beside a folded paper as an American negotiator leans forward. Three others listen near a window overlooking the river.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 113](./art/wh113-hero.png) | ![Web copy for World History 113](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh113/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh113.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.america.revolution-and-constitution) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.america.revolution-and-constitution) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

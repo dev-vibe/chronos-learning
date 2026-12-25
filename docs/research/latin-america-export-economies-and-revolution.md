@@ -70,16 +70,19 @@ source.wh139.ref8
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh139.story1 | source.wh139.ref5, source.wh139.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh139.story2 | source.wh139.ref6, source.wh139.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh139.story3 | source.wh139.ref2, source.wh139.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh139.story4 | source.wh139.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh139.story5 | source.wh139.ref8, source.wh139.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh139.clue1 | source.wh139.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh139.clue2 | source.wh139.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh139.finding | source.wh139.ref8 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh139.story1 | source.wh139.ref5 | Passage — USDA historical feature, Beloit, Wisconsin, 1878. Appleby’s wire binder posed a risk to cattle eating straw. The article describes the rye field demonstration, twine knotter and manufacturer licenses. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh139.story1 | source.wh139.ref6 | Passage — Opening two paragraphs, pp. 238–239, connect demand for binder twine on the Great Plains to Yucatán henequen, planter wealth and debt peonage among some workers. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh139.story2 | source.wh139.ref6 | Passage — Opening two paragraphs, pp. 238–239, connect demand for binder twine on the Great Plains to Yucatán henequen, planter wealth and debt peonage among some workers. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh139.story2 | source.wh139.ref7 | Passage — Henequen, printed pp. 8–10 and figure 5. Hand cutting, trimming, tying, scraping pulp, mechanical cleaning and baling. The uses section identifies binder twine for small grains. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh139.story3 | source.wh139.ref2 | Passage — Introduction, Railroads in Mexico (1884–1885) and The Consequences of Progress describe troops enforcing seizures of village land, 10,000 miles of track by 1910 and international investment in mines and railways. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh139.story3 | source.wh139.ref6 | Passage — Opening two paragraphs, pp. 238–239, connect demand for binder twine on the Great Plains to Yucatán henequen, planter wealth and debt peonage among some workers. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh139.story4 | source.wh139.ref4 | Passage — Opening account drawing on Samuel Brunk describes community ownership and the May–June corn calendar. The 1909 governor episode, first rebel action in 1910, Díaz’s departure and the November 1911 plan follow. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh139.story5 | source.wh139.ref8 | Passage — English text, PDF pp. 3–4, clauses 6 and 7. Title holders are to regain possession immediately and rivals may appeal to special courts after victory. A separate clause proposes expropriating a third of monopolized holdings after compensation. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh139.story5 | source.wh139.ref4 | Passage — Opening account drawing on Samuel Brunk describes community ownership and the May–June corn calendar. The 1909 governor episode, first rebel action in 1910, Díaz’s departure and the November 1911 plan follow. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -143,6 +146,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A worker draws pale fibers from a thick henequen leaf in the low light of a Yucatán field. See source.wh139.ref5, source.wh139.ref6.
 
+Readings for the reconstruction · [source.wh139.ref5](<https://esmis.nal.usda.gov/sites/default/release-files/3t945q772/9p290d19b/sn00b195k/TFI-03-13-1976.pdf#page=20>) · [source.wh139.ref6](<https://academic.oup.com/jah/article-abstract/96/1/238/738235>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined moment in a Yucatán field around 1900. Fibers like these became twine for tying bundles of grain. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -151,16 +156,29 @@ An imagined moment in a Yucatán field around 1900. Fibers like these became twi
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh139-hero.png) · Git blob 21b133f5423761436410ad3c765dbbf51dfdc7c5.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 Northern Yucatán, Mexico around 1900, flat limestone plain in low slanting afternoon light. Our eye is close, just above the level of cut leaves, looking through two dark spiny agave leaves at the margins. In the center a Yucatec Maya field worker, adult man with a woven palm hat and loose off-white cotton work shirt, leans forward in three-quarter view, face intent in soft shadow, studying a single freshly split thick henequen leaf held horizontally. His left hand braces its pared green base, his other hand draws out a small tuft of long silky cream plant fibers from the torn end, fingers spaced a handspan apart. Threads anchored in the torn leaf, glowing pale gold against a deep green shadow, the sharpest and brightest strokes in the painting. He is examining one leaf, no tools required. On the ground a tied bundle of trimmed leaves. Behind him the rhythmic blue-green spears of planted henequen rosettes diminish to a narrow horizon of scrub, a small distant ochre hacienda chimney and pearly sky. Rich terracotta earth flecked with pale limestone. Make an intimate, dignified imagined moment of labor, anonymous, no pose or eye contact. No mountains, cactus pads, modern objects or text.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A worker in a straw hat pulls pale fibers from a thick green leaf amid rows of spiky henequen plants. Rights and final visual review are pending.
+Accepted for the illustrated draft. A worker in a straw hat pulls pale fibers from a thick green leaf amid rows of spiky henequen plants.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 139](./art/wh139-hero.png) | ![Web copy for World History 139](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh139/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh139.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.latin-america.export-economies-and-revolution) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.latin-america.export-economies-and-revolution) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

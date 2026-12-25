@@ -81,18 +81,24 @@ source.wh124.ref3, source.wh124.ref4
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh124.story1 | source.wh124.ref1, source.wh124.ref2, source.wh124.ref5, source.wh124.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh124.story2 | source.wh124.ref2, source.wh124.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh124.story3 | source.wh124.ref1, source.wh124.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh124.story4 | source.wh124.ref1, source.wh124.ref2, source.wh124.ref4, source.wh124.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh124.story5 | source.wh124.ref2, source.wh124.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh124.clue1 | source.wh124.ref3, source.wh124.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh124.clue2 | source.wh124.ref3, source.wh124.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh124.clue3 | source.wh124.ref3, source.wh124.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh124.clue4 | source.wh124.ref3, source.wh124.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh124.finding | source.wh124.ref3, source.wh124.ref4 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh124.story1 | source.wh124.ref1 | Passage — Library of Congress, entries on Hidalgo’s indictment, José María Morelos and Agustín de Iturbide. The text dates the revolt to September 1810, records Morelos’s opposition to slavery and racial rank, and traces Iturbide’s change of allegiance and conflict with Congress. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh124.story1 | source.wh124.ref2 | Passage — OpenStax, chapter 8 summary, §§8.1–8.3. American-born elites and local councils, Indigenous and mixed-ancestry rebels, the alliance with Guerrero, the imperial succession, Bolívar’s campaigns and gradual emancipation. Use ref 1 for the revolt’s date and ref 3 for the full voting rules. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh124.story1 | source.wh124.ref5 | Passage — Mexican government historical notes, entry for 27 September 1821, p. 78. Iturbide’s assignment to defeat Guerrero, resistance in the south, their combined forces and the army’s entry into Mexico City. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh124.story1 | source.wh124.ref7 | Passage — Instituto Nacional de Estudios Históricos de las Revoluciones de México, “Bandera del Ejército Trigarante.” Describes the three colors and their meanings, the diagonal bands and gold stars, and Iturbide leading the army into Mexico City. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh124.story2 | source.wh124.ref2 | Passage — OpenStax, chapter 8 summary, §§8.1–8.3. American-born elites and local councils, Indigenous and mixed-ancestry rebels, the alliance with Guerrero, the imperial succession, Bolívar’s campaigns and gradual emancipation. Use ref 1 for the revolt’s date and ref 3 for the full voting rules. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh124.story2 | source.wh124.ref6 | Passage — Simon Collier and William F. Sater, opening paragraphs. In 1808 Napoleon removed Ferdinand VII and installed his brother Joseph. News of the crisis spread to Spanish America. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh124.story3 | source.wh124.ref1 | Passage — Library of Congress, entries on Hidalgo’s indictment, José María Morelos and Agustín de Iturbide. The text dates the revolt to September 1810, records Morelos’s opposition to slavery and racial rank, and traces Iturbide’s change of allegiance and conflict with Congress. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh124.story3 | source.wh124.ref2 | Passage — OpenStax, chapter 8 summary, §§8.1–8.3. American-born elites and local councils, Indigenous and mixed-ancestry rebels, the alliance with Guerrero, the imperial succession, Bolívar’s campaigns and gradual emancipation. Use ref 1 for the revolt’s date and ref 3 for the full voting rules. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh124.story4 | source.wh124.ref1 | Passage — Library of Congress, entries on Hidalgo’s indictment, José María Morelos and Agustín de Iturbide. The text dates the revolt to September 1810, records Morelos’s opposition to slavery and racial rank, and traces Iturbide’s change of allegiance and conflict with Congress. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh124.story4 | source.wh124.ref2 | Passage — OpenStax, chapter 8 summary, §§8.1–8.3. American-born elites and local councils, Indigenous and mixed-ancestry rebels, the alliance with Guerrero, the imperial succession, Bolívar’s campaigns and gradual emancipation. Use ref 1 for the revolt’s date and ref 3 for the full voting rules. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh124.story4 | source.wh124.ref4 | Passage — Legislature of Zacatecas, Constituciones, decretos, bandos, actas 1810–1821, pp. 33–35. Clauses 1–3 and 8 propose Catholicism, independence and a constitutional monarchy. Clauses 12–17 cover citizenship and merit, property, clergy, officials who accept the plan, the new army and continuity of rank. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh124.story4 | source.wh124.ref5 | Passage — Mexican government historical notes, entry for 27 September 1821, p. 78. Iturbide’s assignment to defeat Guerrero, resistance in the south, their combined forces and the army’s entry into Mexico City. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh124.story5 | source.wh124.ref2 | Passage — OpenStax, chapter 8 summary, §§8.1–8.3. American-born elites and local councils, Indigenous and mixed-ancestry rebels, the alliance with Guerrero, the imperial succession, Bolívar’s campaigns and gradual emancipation. Use ref 1 for the revolt’s date and ref 3 for the full voting rules. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh124.story5 | source.wh124.ref3 | Passage — Archivo General de la Nación de Colombia, articles 4, 6–11, 13 and 15. Local voters had to be Colombian, married or over 21, with real estate worth 100 pesos net or qualifying independent work. Literacy was deferred until 1840 at this level. Articles 18, 21–24 and 34 distinguish publicly naming electors from the electors’ votes for national offices. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -156,6 +162,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A former royal officer enters Mexico City under the new army’s three-colored banners in 1821. See source.wh124.ref1, source.wh124.ref2, source.wh124.ref5, source.wh124.ref7.
 
+Readings for the reconstruction · [source.wh124.ref1](<https://www.loc.gov/exhibits/mexican-revolution-and-the-united-states/independence-from-spain.html>) · [source.wh124.ref2](<https://openstax.org/books/world-history-volume-2/pages/8-section-summary>) · [source.wh124.ref5](<https://www.gob.mx/cms/uploads/attachment/file/1876/fichas_histor.pdf#page=78>) · [source.wh124.ref7](<https://inehrm.gob.mx/recursos/Libros/LaBanderaMexicana.pdf#page=17>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined view of Iturbide leading the Army of the Three Guarantees into Mexico City on September 27, 1821. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -164,17 +172,30 @@ An imagined view of Iturbide leading the Army of the Three Guarantees into Mexic
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh124-hero.png) · Git blob 8ea557a810d561d55fc758c6247b7d05a21bc0b1.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 A fleeting street-level impression of the entry of the Army of the Three Guarantees into Mexico City on September 27, 1821. The eye looks diagonally down a narrow street between ocher and red volcanic stone colonial facades with wrought iron balconies, towards hazy domes. In a luminous triangle of dusty sunlight a former royal officer on a dappled white horse advances at a walk toward the right, seen in three-quarter view, turning to acknowledge a young onlooker in a straw hat at the curb. The officer wears a dark blue high-collared early 1820s short-front military coat with gold epaulettes, pale breeches, black riding boots, a black bicorne shading his profile. An imagined figure, no identifiable portrait. Behind him a standard bearer on foot carries a square silk banner blowing to the left in a strong sweep of DIAGONAL broad bands of ivory white, green and rich red, tiny glints of gold stars in the folds. A second partly obscured banner farther back. No modern vertical flags, no eagle. The intimate foreground in deep shadow frames this bright center with the backs of city people watching, women in striped woven rebozos, men in brimmed hats, brown and olive complexions, a scatter of flower petals. Ranks of men in dark shakos and men in plain cotton shirts merge into the sunlight beyond. Spectators crowd the balconies under draped red textiles. Quiet wonder amid a celebration. Original composition, no exact replicas.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A mounted officer reaches toward a child holding flowers as troops carry a white, green and red banner through a crowded street. Rights and final visual review are pending.
+Accepted for the illustrated draft. A mounted officer reaches toward a child holding flowers as troops carry a white, green and red banner through a crowded street.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 124](./art/wh124-hero.png) | ![Web copy for World History 124](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh124/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh124.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.latin-america.independence) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.latin-america.independence) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

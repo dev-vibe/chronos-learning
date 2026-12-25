@@ -84,18 +84,26 @@ source.wh178.ref1, source.wh178.ref2, source.wh178.ref7, source.wh178.ref8
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh178.story1 | source.wh178.ref1, source.wh178.ref4, source.wh178.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh178.story2 | source.wh178.ref1, source.wh178.ref5, source.wh178.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh178.story3 | source.wh178.ref1, source.wh178.ref2, source.wh178.ref5, source.wh178.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh178.story4 | source.wh178.ref1, source.wh178.ref2, source.wh178.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh178.story5 | source.wh178.ref2, source.wh178.ref3, source.wh178.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh178.clue1 | source.wh178.ref1, source.wh178.ref2, source.wh178.ref7, source.wh178.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh178.clue2 | source.wh178.ref1, source.wh178.ref2, source.wh178.ref7, source.wh178.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh178.clue3 | source.wh178.ref1, source.wh178.ref2, source.wh178.ref7, source.wh178.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh178.clue4 | source.wh178.ref1, source.wh178.ref2, source.wh178.ref7, source.wh178.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh178.finding | source.wh178.ref1, source.wh178.ref2, source.wh178.ref7, source.wh178.ref8 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh178.story1 | source.wh178.ref1 | Passage — Handout, pp. 1–2, key messages 3.1, 3.3 and 3.5. Fossil fuel emissions drove industrial-era warming. Multiple model runs distinguish human influences from natural variability. Individual extremes require separate attribution work. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh178.story1 | source.wh178.ref4 | Passage — Opening paragraph identifies the World Meteorological Organization and United Nations Environment Programme as founders in 1988 and explains the assessment mandate. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh178.story1 | source.wh178.ref5 | Passage — IPCC Working Group I, FAQ 3.1, text and Figure 1. Compares 1850–2019 observations with simulations including natural processes alone, greenhouse gases, other human influences including cooling aerosols, and all influences together. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh178.story2 | source.wh178.ref1 | Passage — Handout, pp. 1–2, key messages 3.1, 3.3 and 3.5. Fossil fuel emissions drove industrial-era warming. Multiple model runs distinguish human influences from natural variability. Individual extremes require separate attribution work. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh178.story2 | source.wh178.ref5 | Passage — IPCC Working Group I, FAQ 3.1, text and Figure 1. Compares 1850–2019 observations with simulations including natural processes alone, greenhouse gases, other human influences including cooling aerosols, and all influences together. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh178.story2 | source.wh178.ref6 | Passage — USGS opening two paragraphs describe the 1991 Philippine eruption of Mount Pinatubo, sulfate droplets formed from sulfur dioxide and water, loss of sunlight and temporary cooling. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh178.story3 | source.wh178.ref1 | Passage — Handout, pp. 1–2, key messages 3.1, 3.3 and 3.5. Fossil fuel emissions drove industrial-era warming. Multiple model runs distinguish human influences from natural variability. Individual extremes require separate attribution work. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh178.story3 | source.wh178.ref2 | Passage — A.1.2 gives likely human and solar plus volcanic contributions for 2010–2019 relative to 1850–1900. A.2.2–A.2.4 and A.3.5 cover unequal food and water impacts and financial limits facing small farmers. A.4.2 identifies solar power as a mitigation option. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh178.story3 | source.wh178.ref5 | Passage — IPCC Working Group I, FAQ 3.1, text and Figure 1. Compares 1850–2019 observations with simulations including natural processes alone, greenhouse gases, other human influences including cooling aerosols, and all influences together. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh178.story3 | source.wh178.ref6 | Passage — USGS opening two paragraphs describe the 1991 Philippine eruption of Mount Pinatubo, sulfate droplets formed from sulfur dioxide and water, loss of sunlight and temporary cooling. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh178.story4 | source.wh178.ref1 | Passage — Handout, pp. 1–2, key messages 3.1, 3.3 and 3.5. Fossil fuel emissions drove industrial-era warming. Multiple model runs distinguish human influences from natural variability. Individual extremes require separate attribution work. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh178.story4 | source.wh178.ref2 | Passage — A.1.2 gives likely human and solar plus volcanic contributions for 2010–2019 relative to 1850–1900. A.2.2–A.2.4 and A.3.5 cover unequal food and water impacts and financial limits facing small farmers. A.4.2 identifies solar power as a mitigation option. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh178.story4 | source.wh178.ref7 | Passage — IPCC Working Group II, C.2.1. Farm water storage and irrigation can reduce vulnerability to drought. Their effectiveness depends on water availability and management. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh178.story5 | source.wh178.ref2 | Passage — A.1.2 gives likely human and solar plus volcanic contributions for 2010–2019 relative to 1850–1900. A.2.2–A.2.4 and A.3.5 cover unequal food and water impacts and financial limits facing small farmers. A.4.2 identifies solar power as a mitigation option. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh178.story5 | source.wh178.ref3 | Passage — UNFCCC introduction, How does the Paris Agreement work?, Finance and How are we tracking progress? Adoption date and place, temperature goals, five-year national plans, adaptation, financial support and separate reporting of progress. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh178.story5 | source.wh178.ref7 | Passage — IPCC Working Group II, C.2.1. Farm water storage and irrigation can reduce vulnerability to drought. Their effectiveness depends on water availability and management. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -159,6 +167,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Two technicians checking a weather station beside a dry field, a water storage tank and cultivated hills in the distance. See source.wh178.ref1, source.wh178.ref4, source.wh178.ref5.
 
+Readings for the reconstruction · [source.wh178.ref1](<https://toolkit.climate.gov/sites/default/files/2025-07/NCA5_Ch3_Earth-Systems_Handout.pdf#page=1>) · [source.wh178.ref4](<https://www.ipcc.ch/site/assets/uploads/2024/04/IPCCFactSheet_WhatisIPCC.pdf#page=1>) · [source.wh178.ref5](<https://www.ipcc.ch/report/ar6/wg1/downloads/faqs/IPCC_AR6_WGI_FAQ_Chapter_03.pdf#page=3>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined field station in the foothills of Mount Kenya in the 2010s. The tank beside the shed could hold rainwater for a dry spell. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -167,16 +177,29 @@ An imagined field station in the foothills of Mount Kenya in the 2010s. The tank
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh178-hero.png) · Git blob 16f415f75768789ae9a879f5039e0bfd398b2079.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 An imagined rural field station among rolling small farms in the eastern foothills of Mount Kenya in the mid 2010s. A close encounter seen across the tawny tassels of a dry maize field in amber late-afternoon light. Two Kenyan weather technicians in practical faded work clothes quietly check a modest weather station together. At center a slim galvanized pole with a single small cup anemometer and a white stack of sensor shields, a small metal instrument box below. Left of the pole, a woman with short braids, in a teal rolled-sleeve field shirt, leans in to inspect the instrument at chest height, one hand resting against the side of the box. Right, a man in a faded ochre cotton shirt holds a small field notebook, watching her work in profile. Figures waist up in the middle ground, faces intent, natural gestures, no posing. Just behind them to the right sits a large unmistakable dark ribbed cylindrical water storage tank on a low plinth beside a small corrugated-roof shed. Field furrows in burnt sienna lead out to receding patchwork hills of cultivation and scattered grevillea trees in blue violet evening haze. A luminous break in a slate sky picks out the technicians, the white instrument, and a silvery rim on the tank. Painterly economy and presence. No celebrity or identifiable people, no exact replica of a real location, no collage.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-One technician leans toward a weather instrument while another holds a notebook among dry maize stalks. A black water tank stands beside a shed, with farmed hills beyond. Rights and final visual review are pending.
+Accepted for the illustrated draft. One technician leans toward a weather instrument while another holds a notebook among dry maize stalks. A black water tank stands beside a shed, with farmed hills beyond.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 178](./art/wh178-hero.png) | ![Web copy for World History 178](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh178/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh178.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.climate.climate-crisis-and-global-response) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.climate.climate-crisis-and-global-response) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

@@ -72,18 +72,18 @@ source.wh174.ref1, source.wh174.ref2, source.wh174.ref3
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh174.story1 | source.wh174.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh174.story2 | source.wh174.ref1, source.wh174.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh174.story3 | source.wh174.ref1, source.wh174.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh174.story4 | source.wh174.ref1, source.wh174.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh174.story5 | source.wh174.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh174.clue1 | source.wh174.ref1, source.wh174.ref2, source.wh174.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh174.clue2 | source.wh174.ref1, source.wh174.ref2, source.wh174.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh174.clue3 | source.wh174.ref1, source.wh174.ref2, source.wh174.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh174.clue4 | source.wh174.ref1, source.wh174.ref2, source.wh174.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh174.finding | source.wh174.ref1, source.wh174.ref2, source.wh174.ref3 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh174.story1 | source.wh174.ref1 | Passage — Chapter 9, pp. 384–85, Desh’s first exports and “How the garment industry flourished.” The account gives the 1980 shirt total and follows the two letters, the roughly 180-day term, imported fabric and final payment. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh174.story2 | source.wh174.ref1 | Passage — Chapter 9, pp. 384–85, Desh’s first exports and “How the garment industry flourished.” The account gives the 1980 shirt total and follows the two letters, the roughly 180-day term, imported fabric and final payment. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh174.story2 | source.wh174.ref4 | Passage — “What is a Letter of Credit?” and “How to Apply for a Letter of Credit,” steps 1–5, explain the buyer’s bank commitment, transmission to the exporter’s bank and checks on shipping documents. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh174.story3 | source.wh174.ref1 | Passage — Chapter 9, pp. 384–85, Desh’s first exports and “How the garment industry flourished.” The account gives the 1980 shirt total and follows the two letters, the roughly 180-day term, imported fabric and final payment. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh174.story3 | source.wh174.ref4 | Passage — “What is a Letter of Credit?” and “How to Apply for a Letter of Credit,” steps 1–5, explain the buyer’s bank commitment, transmission to the exporter’s bank and checks on shipping documents. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh174.story4 | source.wh174.ref1 | Passage — Chapter 9, pp. 384–85, Desh’s first exports and “How the garment industry flourished.” The account gives the 1980 shirt total and follows the two letters, the roughly 180-day term, imported fabric and final payment. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh174.story4 | source.wh174.ref2 | Passage — Box 9.1, p. 78, table 1 and accompanying discussion. The final quotas ended January 1, 2005. Ready-made garment exports rose from US$6,417.70 million in FY05 to US$7,900.80 million in FY06, up 23.11 percent and accounting for 75.06 percent of total export earnings. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh174.story5 | source.wh174.ref2 | Passage — Box 9.1, p. 78, table 1 and accompanying discussion. The final quotas ended January 1, 2005. Ready-made garment exports rose from US$6,417.70 million in FY05 to US$7,900.80 million in FY06, up 23.11 percent and accounting for 75.06 percent of total export earnings. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -147,6 +147,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Rolls of imported cloth being checked against an order sheet in a Bangladeshi garment workshop, sewing machines receding toward sunlit windows. See source.wh174.ref1.
 
+Readings for the reconstruction · [source.wh174.ref1](<https://documents1.worldbank.org/curated/en/376241468219569121/pdf/Tales-from-the-development-frontier.pdf#page=411>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined cloth inspection in a Dhaka garment workshop around 2004. Two workers check a roll of striped fabric against the order. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -155,17 +157,30 @@ An imagined cloth inspection in a Dhaka garment workshop around 2004. Two worker
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh174-hero.png) · Git blob 57ddb8bcea90a2152e17db6efaa725e58d3a6683.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 Dhaka, Bangladesh, about 2004. Imagined scene in a busy export garment workshop seen from the near end of a big wooden fabric inspection table. In the exact center two adult Bengali women in their thirties are checking a delivery of imported shirting against a single off-white paper order sheet on the table. One in a muted vermilion cotton salwar kameez, dupatta neatly looped around her shoulders, bends intent on the order and indicates a line on the page with a pencil. Her colleague in deep teal with hair in a low bun lifts the luminous loose edge of a long bolt of finely striped pale blue shirting beside the page to compare it with a small pinned swatch. Natural, absorbed, capable expressions. Keep both women's profiles, hands, sheet and fabric together in the middle of a wide view. Foreground stacks of long rolls of pale ivory, indigo and celadon fabric, round cardboard tube ends catching slanting sunlight, lead the eye toward the sheet. Beyond them, rows of beige industrial sewing machines set into worktables with upright thread cones and adult operators recede into a hazy golden distance, concrete pillars and ceiling fans under a low ceiling, broad sunlit steel casement windows along the rear wall, humid light from the city. Rich ochre reflected light and cool violet shadows. Ordinary, practical, unposed day at work, no posed portraits, no lettering.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-One woman points a pencil at an order sheet while another lifts blue striped cloth beside a matching swatch. Sewing machines fill the sunlit room behind them. Rights and final visual review are pending.
+Accepted for the illustrated draft. One woman points a pencil at an order sheet while another lifts blue striped cloth beside a matching swatch. Sewing machines fill the sunlit room behind them.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 174](./art/wh174-hero.png) | ![Web copy for World History 174](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh174/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh174.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.globalization.production-finance-and-inequality) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.globalization.production-finance-and-inequality) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

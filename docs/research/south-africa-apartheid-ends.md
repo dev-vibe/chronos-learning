@@ -84,18 +84,25 @@ source.wh168.ref1, source.wh168.ref5, source.wh168.ref8
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh168.story1 | source.wh168.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh168.story2 | source.wh168.ref1, source.wh168.ref2, source.wh168.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh168.story3 | source.wh168.ref1, source.wh168.ref2, source.wh168.ref3, source.wh168.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh168.story4 | source.wh168.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh168.story5 | source.wh168.ref1, source.wh168.ref2, source.wh168.ref3, source.wh168.ref5, source.wh168.ref6, source.wh168.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh168.clue1 | source.wh168.ref1, source.wh168.ref5, source.wh168.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh168.clue2 | source.wh168.ref1, source.wh168.ref5, source.wh168.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh168.clue3 | source.wh168.ref1, source.wh168.ref5, source.wh168.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh168.clue4 | source.wh168.ref1, source.wh168.ref5, source.wh168.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh168.finding | source.wh168.ref1, source.wh168.ref5, source.wh168.ref8 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh168.story1 | source.wh168.ref1 | Passage — Birth date and photographs credited to Eli and Paul Weinberg, both inspected. See the Sharpeville and May 1961 strike passages, 1992 deadlock and September agreement, and the Inanda vote and 9 May presidential election paragraphs. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh168.story2 | source.wh168.ref1 | Passage — Birth date and photographs credited to Eli and Paul Weinberg, both inspected. See the Sharpeville and May 1961 strike passages, 1992 deadlock and September agreement, and the Inanda vote and 9 May presidential election paragraphs. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh168.story2 | source.wh168.ref2 | Passage — Office of the Historian, paragraphs on 1948, ANC and PAC bans, Sharpeville, grassroots campaigns, the 1986 Comprehensive Anti-Apartheid Act, economic strains and the February 1990 announcements. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh168.story2 | source.wh168.ref3 | Passage — Sections on pass controls, the 1950 Population Registration Act, 1953 Bantu Education Act, removal of Sophiatown and 1956 women’s march document racial restrictions, unequal funding, forced removals and petitions. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh168.story3 | source.wh168.ref1 | Passage — Birth date and photographs credited to Eli and Paul Weinberg, both inspected. See the Sharpeville and May 1961 strike passages, 1992 deadlock and September agreement, and the Inanda vote and 9 May presidential election paragraphs. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh168.story3 | source.wh168.ref2 | Passage — Office of the Historian, paragraphs on 1948, ANC and PAC bans, Sharpeville, grassroots campaigns, the 1986 Comprehensive Anti-Apartheid Act, economic strains and the February 1990 announcements. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh168.story3 | source.wh168.ref3 | Passage — Sections on pass controls, the 1950 Population Registration Act, 1953 Bantu Education Act, removal of Sophiatown and 1956 women’s march document racial restrictions, unequal funding, forced removals and petitions. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh168.story3 | source.wh168.ref4 | Passage — March 1960 entries record the anti-pass protest, killings and passbook burnings. May and December 1961 entries cover the strike and a joint sabotage operation against a power pylon and communications equipment. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh168.story4 | source.wh168.ref2 | Passage — Office of the Historian, paragraphs on 1948, ANC and PAC bans, Sharpeville, grassroots campaigns, the 1986 Comprehensive Anti-Apartheid Act, economic strains and the February 1990 announcements. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh168.story5 | source.wh168.ref1 | Passage — Birth date and photographs credited to Eli and Paul Weinberg, both inspected. See the Sharpeville and May 1961 strike passages, 1992 deadlock and September agreement, and the Inanda vote and 9 May presidential election paragraphs. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh168.story5 | source.wh168.ref2 | Passage — Office of the Historian, paragraphs on 1948, ANC and PAC bans, Sharpeville, grassroots campaigns, the 1986 Comprehensive Anti-Apartheid Act, economic strains and the February 1990 announcements. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh168.story5 | source.wh168.ref3 | Passage — Sections on pass controls, the 1950 Population Registration Act, 1953 Bantu Education Act, removal of Sophiatown and 1956 women’s march document racial restrictions, unequal funding, forced removals and petitions. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh168.story5 | source.wh168.ref5 | Passage — Entries for 16 May, 3 August and 26 September 1992 cover deadlock, strike demands and renewed dialogue. Entries for 1 April and 18 November 1993 cover multiparty talks and endorsement of election rules. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh168.story5 | source.wh168.ref6 | Passage — Opening and closing paragraphs describe participation across racial groups and the ANC majority in the government of national unity. Use the separate results table for figures. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh168.story5 | source.wh168.ref7 | Passage — Page 1, totals and first row of party results. Over 19 million valid ballots, with 252 of 400 seats awarded to the ANC. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -159,6 +166,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 An elderly voter lowers a folded ballot into a box in a sunlit South African polling station in April 1994, with a queue beyond the door. See source.wh168.ref1.
 
+Readings for the reconstruction · [source.wh168.ref1](<https://sahistory.org.za/people/nelson-rolihlahla-mandela?page=1>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined polling station in South Africa, April 1994. For many older voters this was their first chance to choose a national government. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -167,16 +176,29 @@ An imagined polling station in South Africa, April 1994. For many older voters t
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh168-hero.png) · Git blob d4fef9af3805a6b79ddadac1a6de51c8856a67dd.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 South Africa, April 1994, first democratic election, inside a sunlit schoolroom polling station near Durban. An intimate, dignified moment amid a crowd. A Black South African woman in her mid-seventies with a weathered, quietly smiling face, soft ochre patterned doek tied neatly around her hair, faded blue knitted cardigan over a simple print dress, leans in from center left. Her gaze follows her fingertips as she lowers ONE long narrow strip of folded white ballot paper vertically partway into the small dark slot on the lid of a large rectangular pale grey metal ballot box. Center the hand, the paper touching the slot, and her face, brightly touched by morning light. The box rests on an old school desk. Looking diagonally across the room at the voter's eye level, cropped at her waist. On the far right a seated young election official in profile, in a plain white collared shirt, watches. In the middle distance through an open blue school door a patient queue of South African adults of different ages in ordinary early 1990s clothing extends outside into the glowing morning. Steel casement windows, worn celadon plaster walls, diagonal shafts of honey light falling across cool indigo shadows. The ballot is the brightest note in the room. Quiet joy. A wholly imagined original composition with ordinary anonymous people, no recognizable public figures, no signs, no flags.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-An older woman in a gold headscarf lowers a folded ballot into a metal box as voters queue beyond an open blue door. Rights and final visual review are pending.
+Accepted for the illustrated draft. An older woman in a gold headscarf lowers a folded ballot into a metal box as voters queue beyond an open blue door.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 168](./art/wh168-hero.png) | ![Web copy for World History 168](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh168/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh168.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.south-africa.apartheid-ends) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.south-africa.apartheid-ends) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

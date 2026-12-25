@@ -75,18 +75,22 @@ source.wh85.ref2, source.wh85.ref3
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh85.story1 | source.wh85.ref2, source.wh85.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh85.story2 | source.wh85.ref1, source.wh85.ref4, source.wh85.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh85.story3 | source.wh85.ref1, source.wh85.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh85.story4 | source.wh85.ref1, source.wh85.ref2, source.wh85.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh85.story5 | source.wh85.ref2, source.wh85.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh85.clue1 | source.wh85.ref2, source.wh85.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh85.clue2 | source.wh85.ref2, source.wh85.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh85.clue3 | source.wh85.ref2, source.wh85.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh85.clue4 | source.wh85.ref2, source.wh85.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh85.finding | source.wh85.ref2, source.wh85.ref3 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh85.story1 | source.wh85.ref2 | Passage — Mark Cartwright, World History Encyclopedia. April 6 and 20 siege narrative on repairs, grain and the harbor maneuver, then the May 29 assault, Destruction and Aftermath on enslavement and the Ottoman capital. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh85.story1 | source.wh85.ref3 | Passage — Uğur Genç, translated by Angela Roome, 2023, pp. 51–57. The First Attack on the Chain and Battle with the Genoese Ships describe tall defending vessels and lowering the chain. Map 14 and the discussion of the overland route locate Galata, the Bosporus and the April 22 arrival, while noting disputed details. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh85.story2 | source.wh85.ref1 | Passage — OpenStax, World History I, paragraphs on Osman and Orhan and text around figures 17.5–17.6. Gallipoli and shipping, Serbia after Kosovo, Serbian forces at Nicopolis and Bayezid’s failed blockade. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh85.story2 | source.wh85.ref4 | Passage — Halil İnalcık, Formation of the Ottoman Empire, pp. 11–12. The 1352 settlement and 1354 seizure of fortified Gallipoli by Orhan’s son, Balkan vassals and the Nicopolis campaign. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh85.story2 | source.wh85.ref5 | Passage — Gábor Ágoston, The Cambridge History of War, chapter 17, summary, opening paragraph. Osman’s frontier command in northwestern Anatolia around 1300 and the origin of the Ottoman name. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh85.story3 | source.wh85.ref1 | Passage — OpenStax, World History I, paragraphs on Osman and Orhan and text around figures 17.5–17.6. Gallipoli and shipping, Serbia after Kosovo, Serbian forces at Nicopolis and Bayezid’s failed blockade. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh85.story3 | source.wh85.ref4 | Passage — Halil İnalcık, Formation of the Ottoman Empire, pp. 11–12. The 1352 settlement and 1354 seizure of fortified Gallipoli by Orhan’s son, Balkan vassals and the Nicopolis campaign. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh85.story4 | source.wh85.ref1 | Passage — OpenStax, World History I, paragraphs on Osman and Orhan and text around figures 17.5–17.6. Gallipoli and shipping, Serbia after Kosovo, Serbian forces at Nicopolis and Bayezid’s failed blockade. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh85.story4 | source.wh85.ref2 | Passage — Mark Cartwright, World History Encyclopedia. April 6 and 20 siege narrative on repairs, grain and the harbor maneuver, then the May 29 assault, Destruction and Aftermath on enslavement and the Ottoman capital. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh85.story4 | source.wh85.ref3 | Passage — Uğur Genç, translated by Angela Roome, 2023, pp. 51–57. The First Attack on the Chain and Battle with the Genoese Ships describe tall defending vessels and lowering the chain. Map 14 and the discussion of the overland route locate Galata, the Bosporus and the April 22 arrival, while noting disputed details. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh85.story5 | source.wh85.ref2 | Passage — Mark Cartwright, World History Encyclopedia. April 6 and 20 siege narrative on repairs, grain and the harbor maneuver, then the May 29 assault, Destruction and Aftermath on enslavement and the Ottoman capital. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh85.story5 | source.wh85.ref3 | Passage — Uğur Genç, translated by Angela Roome, 2023, pp. 51–57. The First Attack on the Chain and Battle with the Genoese Ships describe tall defending vessels and lowering the chain. Map 14 and the discussion of the overland route locate Galata, the Bosporus and the April 22 arrival, while noting disputed details. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -150,6 +154,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Sailors strain on ropes as a wooden vessel crosses the ridge above the Golden Horn during the siege of 1453. See source.wh85.ref2, source.wh85.ref3.
 
+Readings for the reconstruction · [source.wh85.ref2](<https://www.worldhistory.org/article/1180/1453-the-fall-of-constantinople/>) · [source.wh85.ref3](<https://www.ancientportsantiques.com/wp-content/uploads/Documents/ETUDESarchivees/Chains/GoldenHornChain-Genc2023.pdf>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined view of Ottoman crews hauling a vessel toward the Golden Horn during the siege of Constantinople, April 1453. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -158,16 +164,29 @@ An imagined view of Ottoman crews hauling a vessel toward the Golden Horn during
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh85-hero.png) · Git blob 300c302976ba02edaf1646c6a37b287cbe4af76d.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 An impossible-looking voyage over dry earth during the Ottoman siege of Constantinople, April 1453. Crouch beside the wooden track on the ridge above the Golden Horn looking down across the shimmering blue inlet to the distant pale Byzantine city. At center left one long lean wooden Mediterranean rowing galley, curved prow to the right, mast lowered, comes over the crest on a sturdy low timber cradle resting on squared beams laid over dry brown dirt. The hull is clearly high above the water and the keel casts a deep indigo shadow on the track. At center and center right a team of Ottoman sailors lean forward to the right and brace their feet, straining on a thick taut hemp hawser attached to the bow, more crew behind and a distant pair of yoked oxen farther right. Make the lead sailors and the looming ship's bow the heart of the image. Distinct workaday figures of Anatolian and Balkan appearance in faded linen tunics, indigo and brick-red sashes, loose trousers and simple tied headcloths. Rim of dawn gold along shoulders, rope fibres and curved planking, spring green brush on the slope, gulls over the hazy harbor. Through a gap beyond the pulling men glimpse the distant crenellated seawalls, tiled roofs and broad dome of a Byzantine church, no minarets or modern skyline, no flags, no portraits, no violence. An imagined moment, unique composition.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Sailors lean into a thick rope, pulling a long wooden ship along timbers on a hillside. Across the water stand city walls and a domed church. Rights and final visual review are pending.
+Accepted for the illustrated draft. Sailors lean into a thick rope, pulling a long wooden ship along timbers on a hillside. Across the water stand city walls and a domed church.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 85](./art/wh85-hero.png) | ![Web copy for World History 85](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh85/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh85.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.ottomans.frontier-to-empire) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.ottomans.frontier-to-empire) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

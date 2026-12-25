@@ -77,17 +77,23 @@ source.wh83.ref1, source.wh83.ref2, source.wh83.ref6
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh83.story1 | source.wh83.ref1, source.wh83.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh83.story2 | source.wh83.ref1, source.wh83.ref3, source.wh83.ref4, source.wh83.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh83.story3 | source.wh83.ref1, source.wh83.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh83.story4 | source.wh83.ref2, source.wh83.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh83.story5 | source.wh83.ref1, source.wh83.ref6, source.wh83.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh83.clue1 | source.wh83.ref1, source.wh83.ref2, source.wh83.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh83.clue2 | source.wh83.ref1, source.wh83.ref2, source.wh83.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh83.clue3 | source.wh83.ref1, source.wh83.ref2, source.wh83.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh83.finding | source.wh83.ref1, source.wh83.ref2, source.wh83.ref6 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh83.story1 | source.wh83.ref1 | Passage — Paragraphs on the four branches, Dadu and the Great Khan’s envoy give an approximate Beijing–Tabriz distance and possible travel time. Closing paragraphs cover Hülegü’s capture of Baghdad and the movement of artisans and designs. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh83.story1 | source.wh83.ref2 | Passage — Opening two paragraphs of The Status of Merchants describe the postal network’s official purpose, approximate 20-mile spacing on major routes, horses, meals, lodging and merchant use. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh83.story2 | source.wh83.ref1 | Passage — Paragraphs on the four branches, Dadu and the Great Khan’s envoy give an approximate Beijing–Tabriz distance and possible travel time. Closing paragraphs cover Hülegü’s capture of Baghdad and the movement of artisans and designs. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh83.story2 | source.wh83.ref3 | Passage — Paragraph on the 1206 assembly describes the nobles giving their leader his title after unification. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh83.story2 | source.wh83.ref4 | Passage — The fall of Baghdad and its subsequent administration, first paragraph, identifies residents and rural refugees among those killed and lists ruined houses and madrasas. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh83.story2 | source.wh83.ref5 | Passage — Opening paragraph dates Baghdad’s role as home of the Abbasid caliphs from 762 until the sack in 1258, with a ninth-century interruption. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh83.story3 | source.wh83.ref1 | Passage — Paragraphs on the four branches, Dadu and the Great Khan’s envoy give an approximate Beijing–Tabriz distance and possible travel time. Closing paragraphs cover Hülegü’s capture of Baghdad and the movement of artisans and designs. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh83.story3 | source.wh83.ref2 | Passage — Opening two paragraphs of The Status of Merchants describe the postal network’s official purpose, approximate 20-mile spacing on major routes, horses, meals, lodging and merchant use. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh83.story4 | source.wh83.ref2 | Passage — Opening two paragraphs of The Status of Merchants describe the postal network’s official purpose, approximate 20-mile spacing on major routes, horses, meals, lodging and merchant use. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh83.story4 | source.wh83.ref6 | Passage — Object 12.49.4. The date and origin, thematic discussion, visual analysis and context support the Iranian tile’s Chinese model, raised feathers, metallic luster, link to the simurgh and Prince Zal, and circulation of designs on textiles and paper. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh83.story5 | source.wh83.ref1 | Passage — Paragraphs on the four branches, Dadu and the Great Khan’s envoy give an approximate Beijing–Tabriz distance and possible travel time. Closing paragraphs cover Hülegü’s capture of Baghdad and the movement of artisans and designs. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh83.story5 | source.wh83.ref6 | Passage — Object 12.49.4. The date and origin, thematic discussion, visual analysis and context support the Iranian tile’s Chinese model, raised feathers, metallic luster, link to the simurgh and Prince Zal, and circulation of designs on textiles and paper. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh83.story5 | source.wh83.ref7 | Passage — Discussion of Central Asian silk weaving immediately before catalogue entries 35 and 36 describes captured craftspeople resettled from northern China and the eastern Iranian world, bringing techniques and designs to Mongolia and Central Asia. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -151,6 +157,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A rider at a relay station reaches for the reins of a rested horse while an attendant waters the tired one. See source.wh83.ref1, source.wh83.ref2.
 
+Readings for the reconstruction · [source.wh83.ref1](<https://www.metmuseum.org/essays/the-legacy-of-genghis-khan>) · [source.wh83.ref2](<https://afe.easia.columbia.edu/mongols/history/history4_a.htm>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined stop on the Mongol postal road around 1290. A worker waters one horse as the messenger takes another. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -159,16 +167,29 @@ An imagined stop on the Mongol postal road around 1290. A worker waters one hors
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh83-hero.png) · Git blob 4a83904b7bf765a1c54996e8af003c1888f5a578.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 An imagined Mongol imperial post station in the eastern grasslands around 1290. A change of horses in a few urgent seconds. View from the height of a shallow wooden watering trough. At dead center a Mongol courier on foot in a windblown deep madder-red belted wrap robe, small round felt cap and riding boots, a small closed dispatch pouch at his hip. He turns right in profile and reaches out for the thin leather reins of a fresh silvery dun horse, standing alert on the right facing him, its ears forward, compact body, dark mane, short strong legs and raised wooden saddle with a felt pad. On the left a tired dark bay horse faces inward, neck stretched down to drink, while a Mongol station worker in indigo pours water into the trough from a small wooden pail. Only two people and two horses. The two horse heads, one high, one low, and both figures form a very clear intimate grouping in the middle of a vast horizontal landscape. The flash of light on the stream of water echoes the arc of the reins. In the middle distance off to one side a low round felt ger, a few tethering posts. A track curls away across ochre grass into blue hills under a receding storm, low sunlight on dust and the rims of the manes. Everyday working scene, anonymous people, no armor or weapons, no modern objects or structures, no portraits.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A courier in red grasps the reins of a saddled gray horse while a worker pours water into a trough for a brown horse. Rights and final visual review are pending.
+Accepted for the illustrated draft. A courier in red grasps the reins of a saddled gray horse while a worker pours water into a trough for a brown horse.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 83](./art/wh83-hero.png) | ![Web copy for World History 83](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh83/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh83.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.mongols.conquest-and-exchange) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.mongols.conquest-and-exchange) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

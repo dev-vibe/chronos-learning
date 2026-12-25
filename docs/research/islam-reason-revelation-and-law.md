@@ -65,17 +65,16 @@ source.wh69.ref1, source.wh69.ref2
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh69.story1 | source.wh69.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh69.story2 | source.wh69.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh69.story3 | source.wh69.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh69.story4 | source.wh69.ref2, source.wh69.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh69.story5 | source.wh69.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh69.clue1 | source.wh69.ref1, source.wh69.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh69.clue2 | source.wh69.ref1, source.wh69.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh69.clue3 | source.wh69.ref1, source.wh69.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh69.finding | source.wh69.ref1, source.wh69.ref2 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh69.story1 | source.wh69.ref1 | Passage — Introduction and §§1, 3 cover Greek learning in Arabic, al-Ghazali’s education in Tus, teaching in Baghdad and twenty challenges to philosophical proofs. §§7.2–7.4 discuss the first position in Discussion 17 (cotton and observation, pp. 166–167), alternative worlds, miracles and two accounts of divine action. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh69.story2 | source.wh69.ref1 | Passage — Introduction and §§1, 3 cover Greek learning in Arabic, al-Ghazali’s education in Tus, teaching in Baghdad and twenty challenges to philosophical proofs. §§7.2–7.4 discuss the first position in Discussion 17 (cotton and observation, pp. 166–167), alternative worlds, miracles and two accounts of divine action. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh69.story3 | source.wh69.ref1 | Passage — Introduction and §§1, 3 cover Greek learning in Arabic, al-Ghazali’s education in Tus, teaching in Baghdad and twenty challenges to philosophical proofs. §§7.2–7.4 discuss the first position in Discussion 17 (cotton and observation, pp. 166–167), alternative worlds, miracles and two accounts of divine action. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh69.story4 | source.wh69.ref2 | Passage — Charles E. Butterworth translation, pp. 1–2, ¶¶1–3. The legal question, the maker and the work, Qur’anic examples of camels and the sky, and reasoning as a duty. Page 5, ¶10 gives qualifications for readers and the argument about withholding water. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh69.story4 | source.wh69.ref3 | Passage — Stanford Encyclopedia of Philosophy, opening and §§1.1–1.2. Ibn Rushd (1126–1198), a judge from Córdoba, wrote separate works defending philosophical study and answering al-Ghazali’s book, then influential in Andalusia. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh69.story5 | source.wh69.ref1 | Passage — Introduction and §§1, 3 cover Greek learning in Arabic, al-Ghazali’s education in Tus, teaching in Baghdad and twenty challenges to philosophical proofs. §§7.2–7.4 discuss the first position in Discussion 17 (cotton and observation, pp. 166–167), alternative worlds, miracles and two accounts of divine action. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -139,6 +138,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A small flame touches white cotton in an earthenware dish beside a scholar’s inkstand. See source.wh69.ref1.
 
+Readings for the reconstruction · [source.wh69.ref1](<https://plato.stanford.edu/entries/al-ghazali/>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined scene from al-Ghazali’s thought experiment. What could a witness learn from watching cotton burn? The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -147,15 +148,28 @@ An imagined scene from al-Ghazali’s thought experiment. What could a witness l
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh69-hero.png) · Git blob fd3349444a757eb04c460d94acd2346c05b84d95.
 
-> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Macro still life of a wisp of raw white cotton in a shallow earthenware dish about to catch the flame of a taper, next to a simple small bronze inkwell and a cut reed pen. Scholarly room in late 11th century Iran; mysterious dark shadows and amber reflections.
+```text
+Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Macro still life of a wisp of raw white cotton in a shallow earthenware dish about to catch the flame of a taper, next to a simple small bronze inkwell and a cut reed pen. Scholarly room in late 11th century Iran; mysterious dark shadows and amber reflections.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A small flame touches white cotton in an earthenware dish beside an inkstand. Rights and final visual review are pending.
+Accepted for the illustrated draft. A small flame touches white cotton in an earthenware dish beside an inkstand.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 69](./art/wh69-hero.png) | ![Web copy for World History 69](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh69/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh69.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.islam.reason-revelation-and-law) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.islam.reason-revelation-and-law) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

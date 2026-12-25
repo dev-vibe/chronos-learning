@@ -93,18 +93,31 @@ source.wh118.ref1, source.wh118.ref2, source.wh118.ref4, source.wh118.ref6, sour
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh118.story1 | source.wh118.ref4, source.wh118.ref6, source.wh118.ref7, source.wh118.ref11 | See source ledger for passages. Human review pending. |
-| claim.wh118.story2 | source.wh118.ref1, source.wh118.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh118.story3 | source.wh118.ref2, source.wh118.ref3, source.wh118.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh118.story4 | source.wh118.ref4, source.wh118.ref6, source.wh118.ref7, source.wh118.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh118.story5 | source.wh118.ref1, source.wh118.ref2, source.wh118.ref3, source.wh118.ref4, source.wh118.ref5, source.wh118.ref7, source.wh118.ref9, source.wh118.ref10 | See source ledger for passages. Human review pending. |
-| claim.wh118.clue1 | source.wh118.ref1, source.wh118.ref2, source.wh118.ref4, source.wh118.ref6, source.wh118.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh118.clue2 | source.wh118.ref1, source.wh118.ref2, source.wh118.ref4, source.wh118.ref6, source.wh118.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh118.clue3 | source.wh118.ref1, source.wh118.ref2, source.wh118.ref4, source.wh118.ref6, source.wh118.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh118.clue4 | source.wh118.ref1, source.wh118.ref2, source.wh118.ref4, source.wh118.ref6, source.wh118.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh118.finding | source.wh118.ref1, source.wh118.ref2, source.wh118.ref4, source.wh118.ref6, source.wh118.ref7 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh118.story1 | source.wh118.ref4 | Passage — The entry for 12 July 1863 identifies the aukati, the movement’s founding and refusal to sell, the planned Waikato River posts and the first fighting at Koheroa. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh118.story1 | source.wh118.ref6 | Passage — Dispatch of 13 July, pp. 288–289. Cameron describes the overnight carrying of boats, naval crews, the daybreak crossing, half-mile journey downstream, steep landing and intended fortification. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh118.story1 | source.wh118.ref7 | Passage — The opening account describes invasion, resistance, retreat and approximately 1.2 million acres confiscated. The 1858 timeline entry records the installation of the first Māori King. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh118.story1 | source.wh118.ref11 | Passage — Pages 33–34 describe British infantry in dark blue campaign frocks in 1860–66, often carrying possessions in blankets rolled over one shoulder. These inform the imagined clothing in the painting. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh118.story2 | source.wh118.ref1 | Passage — Kappler, pp. 439–441. The last preamble paragraph on p. 440 explains the commissioners’ rule for absent people. Articles 1–2 describe the eastern lands, money and western territory. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh118.story2 | source.wh118.ref2 | Passage — Sections on the Treaty of New Echota and 1836 Protest Petition identify the signers’ lack of authority, the split over removal, the narrow Senate vote and the petition signed by Ross, council members and 2,174 citizens. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh118.story3 | source.wh118.ref2 | Passage — Sections on the Treaty of New Echota and 1836 Protest Petition identify the signers’ lack of authority, the split over removal, the narrow Senate vote and the petition signed by Ross, council members and 2,174 citizens. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh118.story3 | source.wh118.ref3 | Passage — The introductory paragraph links the treaty deadline with the 1838 military orders to remove people to Indian Territory, now Oklahoma. It warns that the record of people involved is incomplete. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh118.story3 | source.wh118.ref8 | Passage — Persistence includes Ooloo-Cha’s account of leaving without spare clothes, the 1838 roundups and deaths in camps. Tribal Self-Removal describes Ross’s request to oversee the thirteen remaining groups. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh118.story4 | source.wh118.ref4 | Passage — The entry for 12 July 1863 identifies the aukati, the movement’s founding and refusal to sell, the planned Waikato River posts and the first fighting at Koheroa. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh118.story4 | source.wh118.ref6 | Passage — Dispatch of 13 July, pp. 288–289. Cameron describes the overnight carrying of boats, naval crews, the daybreak crossing, half-mile journey downstream, steep landing and intended fortification. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh118.story4 | source.wh118.ref7 | Passage — The opening account describes invasion, resistance, retreat and approximately 1.2 million acres confiscated. The 1858 timeline entry records the installation of the first Māori King. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh118.story4 | source.wh118.ref9 | Passage — Preamble, paragraphs 1–10. Tribal authority over the ancestral river, military river transport, subsequent confiscation, exclusion from river decisions and later drainage of wetlands. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh118.story5 | source.wh118.ref1 | Passage — Kappler, pp. 439–441. The last preamble paragraph on p. 440 explains the commissioners’ rule for absent people. Articles 1–2 describe the eastern lands, money and western territory. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh118.story5 | source.wh118.ref2 | Passage — Sections on the Treaty of New Echota and 1836 Protest Petition identify the signers’ lack of authority, the split over removal, the narrow Senate vote and the petition signed by Ross, council members and 2,174 citizens. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh118.story5 | source.wh118.ref3 | Passage — The introductory paragraph links the treaty deadline with the 1838 military orders to remove people to Indian Territory, now Oklahoma. It warns that the record of people involved is incomplete. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh118.story5 | source.wh118.ref4 | Passage — The entry for 12 July 1863 identifies the aukati, the movement’s founding and refusal to sell, the planned Waikato River posts and the first fighting at Koheroa. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh118.story5 | source.wh118.ref5 | Passage — Page 4, Land confiscation, opening three paragraphs. The government invoked rebellion under the 1863 Act, yet confiscations in lower Waikato included land occupied by neutral groups. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh118.story5 | source.wh118.ref7 | Passage — The opening account describes invasion, resistance, retreat and approximately 1.2 million acres confiscated. The 1858 timeline entry records the installation of the first Māori King. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh118.story5 | source.wh118.ref9 | Passage — Preamble, paragraphs 1–10. Tribal authority over the ancestral river, military river transport, subsequent confiscation, exclusion from river decisions and later drainage of wetlands. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh118.story5 | source.wh118.ref10 | Passage — The entry dated 3 December 1863 identifies the Act’s use of rebellion to justify confiscation for settlement and explicitly notes losses among neutral and pro-government Māori. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -168,6 +181,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A column of British soldiers pauses at the water’s edge on the Mangatāwhiri Stream in 1863. See source.wh118.ref4, source.wh118.ref6, source.wh118.ref7, source.wh118.ref11.
 
+Readings for the reconstruction · [source.wh118.ref4](<https://nzhistory.govt.nz/british-forces-invade-the-waikato>) · [source.wh118.ref6](<https://library.victoria.ac.nz/databases/nzgazettearchive/pubs/gazettes/1863/1863%20ISSUE%20031.pdf#page=8>) · [source.wh118.ref7](<https://waikatotainui.com/about-us/history/>) · [source.wh118.ref11](<https://mro.massey.ac.nz/server/api/core/bitstreams/be341167-ea4b-4209-a827-232c6fe110d6/content#page=44>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined pause at the Mangatāwhiri Stream before British troops crossed into Waikato on 12 July 1863. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -176,17 +191,30 @@ An imagined pause at the Mangatāwhiri Stream before British troops crossed into
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh118-hero.png) · Git blob 6f9313dd16ba572f2dc91440d60034b290fb0a81.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 Aotearoa New Zealand, Mangatāwhiri Stream near Pōkeno, northern Waikato, winter daybreak 12 July 1863. Imagine a quiet, unsettling moment BEFORE the invasion crossing. View at water level looking obliquely across still tea-coloured stream through a few dark harakeke leaves at bottom edge. In the centre on a muddy bank a column of British regular infantry halts at the water's edge. Two figures in profile at the head of the line, one with boots planted on wet earth looking out over the water, the next stooped under a blanket roll, others diminishing into soft shadow along a narrow track curving to the left through bracken. Restrained silhouettes of ordinary men in dark indigo wool campaign frocks, dark trousers and small round peakless forage caps, light buff straps, grey blanket rolls slung over one shoulder, long wood-stock 1850s rifle muskets held upright. No red coats. Just off centre a sailor crouches to steady a single low, open wooden pulling boat with plain oars by the bank. Everybody still at the near embarkation point. No bridge, no battle, no modern buildings. Light in the water is the protagonist. A sliver of pale apricot dawn breaks beneath lowering violet-grey cloud on the right, illuminates the edge of the boat and sends a broken silver-gold reflection past the motionless column towards the viewer. Native sedges and flax, a tī kōuka cabbage tree, low fern-covered rolling hills in mist. The landscape carries the weight of this decision. Restrained, unsentimental, no heroic posing, imagined anonymous figures, original composition.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-British soldiers in dark uniforms wait on a muddy bank as a sailor steadies a wooden boat in the dawn light. Rights and final visual review are pending.
+Accepted for the illustrated draft. British soldiers in dark uniforms wait on a muddy bank as a sailor steadies a wooden boat in the dawn light.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 118](./art/wh118-hero.png) | ![Web copy for World History 118](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh118/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh118.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.settler-empires.land-and-dispossession) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.settler-empires.land-and-dispossession) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

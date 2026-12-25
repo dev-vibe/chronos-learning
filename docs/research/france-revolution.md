@@ -76,16 +76,24 @@ source.wh119.ref1, source.wh119.ref5, source.wh119.ref6
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh119.story1 | source.wh119.ref1, source.wh119.ref3, source.wh119.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh119.story2 | source.wh119.ref2, source.wh119.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh119.story3 | source.wh119.ref1, source.wh119.ref2, source.wh119.ref3, source.wh119.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh119.story4 | source.wh119.ref2, source.wh119.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh119.story5 | source.wh119.ref2, source.wh119.ref4, source.wh119.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh119.clue1 | source.wh119.ref1, source.wh119.ref5, source.wh119.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh119.clue2 | source.wh119.ref1, source.wh119.ref5, source.wh119.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh119.finding | source.wh119.ref1, source.wh119.ref5, source.wh119.ref6 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh119.story1 | source.wh119.ref1 | Passage — The Oath of the Real Tennis Room gives the June 17 and June 20 sequence, the guards, the change of venue and the condition in the oath. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh119.story1 | source.wh119.ref3 | Passage — Robert and Cougny’s biographical entry records the deputy’s election, lone objection, the reaction, Bailly’s intervention and the signature as an opponent in the minutes. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh119.story1 | source.wh119.ref4 | Passage — Heritage Days profile, page 1, covers Bailly’s astronomy, Paris seat, reading of the oath, Assembly presidency, mayoralty, constitutional monarchism and execution during the Terror. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh119.story2 | source.wh119.ref2 | Passage — Causes and Rise of the Third Estate cover wartime debts, exemptions, population, voting, July unrest and August measures. A People’s Monarchy, Birth of a Republic and Reign of Terror cover the flight, war, palace attack and executions. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh119.story2 | source.wh119.ref5 | Passage — Opening section and the account of May 5 explain the three estates’ taxing powers and Necker’s proposal to cover the deficit with taxes. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh119.story3 | source.wh119.ref1 | Passage — The Oath of the Real Tennis Room gives the June 17 and June 20 sequence, the guards, the change of venue and the condition in the oath. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh119.story3 | source.wh119.ref2 | Passage — Causes and Rise of the Third Estate cover wartime debts, exemptions, population, voting, July unrest and August measures. A People’s Monarchy, Birth of a Republic and Reign of Terror cover the flight, war, palace attack and executions. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh119.story3 | source.wh119.ref3 | Passage — Robert and Cougny’s biographical entry records the deputy’s election, lone objection, the reaction, Bailly’s intervention and the signature as an opponent in the minutes. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh119.story3 | source.wh119.ref6 | Passage — The first two paragraphs trace the Third Estate and part of the clergy forming the Assembly and give the pledge to reconvene wherever necessary. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh119.story4 | source.wh119.ref2 | Passage — Causes and Rise of the Third Estate cover wartime debts, exemptions, population, voting, July unrest and August measures. A People’s Monarchy, Birth of a Republic and Reign of Terror cover the flight, war, palace attack and executions. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh119.story4 | source.wh119.ref7 | Passage — The introduction dates the vote to August 1789. Article 1 states the principle of equal rights at birth. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh119.story5 | source.wh119.ref2 | Passage — Causes and Rise of the Third Estate cover wartime debts, exemptions, population, voting, July unrest and August measures. A People’s Monarchy, Birth of a Republic and Reign of Terror cover the flight, war, palace attack and executions. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh119.story5 | source.wh119.ref4 | Passage — Heritage Days profile, page 1, covers Bailly’s astronomy, Paris seat, reading of the oath, Assembly presidency, mayoralty, constitutional monarchism and execution during the Terror. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh119.story5 | source.wh119.ref8 | Passage — The account of the constitutional monarchy and September 1792 distinguishes the king’s continued role under a legislature from abolition of royalty and the Convention’s declaration of a republic. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -149,6 +157,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Deputies crowd a high-walled indoor tennis court in Versailles, hands raised toward the men reading the oath. See source.wh119.ref1, source.wh119.ref3, source.wh119.ref4.
 
+Readings for the reconstruction · [source.wh119.ref1](<https://en.chateauversailles.fr/discover/history/key-dates/jeu-paume-oath-1789>) · [source.wh119.ref3](<https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=12172>) · [source.wh119.ref4](<https://www.assemblee-nationale.fr/13/evenements/images/patrimoine-2010/kakemonos/bailly.pdf>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined view of deputies taking the Tennis Court Oath at Versailles on June 20, 1789. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -157,17 +167,30 @@ An imagined view of deputies taking the Tennis Court Oath at Versailles on June 
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh119-hero.png) · Git blob c252ff7b0eea2e412790ee4273e0e573ca15744d.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 Versailles, France, June 20, 1789. Original imagined oblique view from the crush of deputies inside a plain long high-walled indoor real tennis court. View over two dark out-of-focus shoulders, just high enough to see a sea of faces stretching away below high rectangular windows and limewashed walls. At center, a slim middle-aged French deputy in an ink-black late 1780s frock coat and white neckcloth, grey hair tied back with a ribbon, elevated a little above the crowd, turned in three-quarter profile into the light, reads a single glowing sheet of cream paper with another deputy assisting at his elbow. Around him a few dozen intent men turn to hear, many with an open right hand lifted toward the readers to take the oath, varied natural gestures and spacing. One man listens in stillness, arms folded to his chest. French men of different ages, some powdered tied hair, some natural brown hair, mostly dark wool coats and linen stocks, an occasional priest in sober black. A raking shaft of cool summer daylight scumbles the plaster, catches the angled sheet, cheekbones and raised palms in warm ochre against deep blue-black and umber. Focus on urgent human faces, intimate resolve and a little doubt, no military display. All figures imagined, no identifiable portraits. No imitation of a specific artwork. No statues, modern equipment, flags or palace decor.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Light from high windows falls on a deputy reading a sheet of paper. Men crowd around him with hands raised while one stands with folded arms. Rights and final visual review are pending.
+Accepted for the illustrated draft. Light from high windows falls on a deputy reading a sheet of paper. Men crowd around him with hands raised while one stands with folded arms.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 119](./art/wh119-hero.png) | ![Web copy for World History 119](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh119/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh119.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.france.revolution) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.france.revolution) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

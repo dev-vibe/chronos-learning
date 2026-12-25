@@ -75,18 +75,24 @@ source.wh108.ref2, source.wh108.ref4, source.wh108.ref6, source.wh108.ref7
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh108.story1 | source.wh108.ref4, source.wh108.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh108.story2 | source.wh108.ref2, source.wh108.ref4, source.wh108.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh108.story3 | source.wh108.ref2, source.wh108.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh108.story4 | source.wh108.ref2, source.wh108.ref4, source.wh108.ref5, source.wh108.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh108.story5 | source.wh108.ref4, source.wh108.ref5, source.wh108.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh108.clue1 | source.wh108.ref2, source.wh108.ref4, source.wh108.ref6, source.wh108.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh108.clue2 | source.wh108.ref2, source.wh108.ref4, source.wh108.ref6, source.wh108.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh108.clue3 | source.wh108.ref2, source.wh108.ref4, source.wh108.ref6, source.wh108.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh108.clue4 | source.wh108.ref2, source.wh108.ref4, source.wh108.ref6, source.wh108.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh108.finding | source.wh108.ref2, source.wh108.ref4, source.wh108.ref6, source.wh108.ref7 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh108.story1 | source.wh108.ref4 | Passage — State Capture and Rent-Seeking in Benin, p. 306, paragraphs on the kingdom of Dahomey. Locates Ouidah in southern Benin and identifies royal revenue and the Yovogan’s dealings with local merchants and European slave traders. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh108.story1 | source.wh108.ref5 | Passage — Chapter summary, opening paragraphs on fishing, salt, port administration and neutrality. The examples of 1755 and 1762 document Tegbesu’s intervention, including the canoe bound for the French fort. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh108.story2 | source.wh108.ref2 | Passage — African Kingdoms, pp. 28 and 30 on the 1727 conquest of Whydah and the Yovogan. Pages 37–40 locate Edo and describe pepper, restrictions on exporting men, military needs, cotton, taxation and competing cloth. Page 45 reports sales to Dutch traders by 1730. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh108.story2 | source.wh108.ref4 | Passage — State Capture and Rent-Seeking in Benin, p. 306, paragraphs on the kingdom of Dahomey. Locates Ouidah in southern Benin and identifies royal revenue and the Yovogan’s dealings with local merchants and European slave traders. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh108.story2 | source.wh108.ref6 | Passage — West Bohemian Historical Review VI, 2016, pp. 170–171. Describes the temporary restriction on overseas sales of men, exceptions to protections and the possibility of sales to neighboring peoples. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh108.story3 | source.wh108.ref2 | Passage — African Kingdoms, pp. 28 and 30 on the 1727 conquest of Whydah and the Yovogan. Pages 37–40 locate Edo and describe pepper, restrictions on exporting men, military needs, cotton, taxation and competing cloth. Page 45 reports sales to Dutch traders by 1730. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh108.story3 | source.wh108.ref6 | Passage — West Bohemian Historical Review VI, 2016, pp. 170–171. Describes the temporary restriction on overseas sales of men, exceptions to protections and the possibility of sales to neighboring peoples. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh108.story4 | source.wh108.ref2 | Passage — African Kingdoms, pp. 28 and 30 on the 1727 conquest of Whydah and the Yovogan. Pages 37–40 locate Edo and describe pepper, restrictions on exporting men, military needs, cotton, taxation and competing cloth. Page 45 reports sales to Dutch traders by 1730. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh108.story4 | source.wh108.ref4 | Passage — State Capture and Rent-Seeking in Benin, p. 306, paragraphs on the kingdom of Dahomey. Locates Ouidah in southern Benin and identifies royal revenue and the Yovogan’s dealings with local merchants and European slave traders. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh108.story4 | source.wh108.ref5 | Passage — Chapter summary, opening paragraphs on fishing, salt, port administration and neutrality. The examples of 1755 and 1762 document Tegbesu’s intervention, including the canoe bound for the French fort. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh108.story4 | source.wh108.ref7 | Passage — The Journal of African History 30 (1989), pp. 45–68, opening extract. Distinguishes early royal reliance on raids from later purchases inland and explains how merchants gained permission to trade on their own account. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh108.story5 | source.wh108.ref4 | Passage — State Capture and Rent-Seeking in Benin, p. 306, paragraphs on the kingdom of Dahomey. Locates Ouidah in southern Benin and identifies royal revenue and the Yovogan’s dealings with local merchants and European slave traders. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh108.story5 | source.wh108.ref5 | Passage — Chapter summary, opening paragraphs on fishing, salt, port administration and neutrality. The examples of 1755 and 1762 document Tegbesu’s intervention, including the canoe bound for the French fort. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh108.story5 | source.wh108.ref7 | Passage — The Journal of African History 30 (1989), pp. 45–68, opening extract. Distinguishes early royal reliance on raids from later purchases inland and explains how merchants gained permission to trade on their own account. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -150,6 +156,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 An official at Ouidah watches local merchants meet European buyers at the edge of a busy coastal trading yard. See source.wh108.ref4, source.wh108.ref5.
 
+Readings for the reconstruction · [source.wh108.ref4](<https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5AC99FED8B544B12D36BA09AEC8A8C2D/9781009278539c14_304-341.pdf/the-critical-role-of-informal-trading-with-nigeria.pdf#page=3>) · [source.wh108.ref5](<https://www.cambridge.org/core/books/abs/ouidah/operation-of-the-atlantic-slave-trade/8C586FD8A07B0E31C6AFF7BBFE8BE677>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined meeting at Ouidah in the 1760s. Dahomey’s royal official oversaw dealings between local merchants and European slave traders. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -158,16 +166,29 @@ An imagined meeting at Ouidah in the 1760s. Dahomey’s royal official oversaw d
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh108-hero.png) · Git blob e1ab940f34e8da2241c7e1fe8680a3ff221d3e9d.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 Ouidah, Kingdom of Dahomey, West Africa in the 1760s, a sober imaginative reconstruction at the edge of a busy earthen trading courtyard in the town several kilometres back from the surf. Look out from the deep blue shadow of a palm-thatched veranda. Three-quarter-length figures at eye level. The eye lands on a strongly lit, watchful middle-aged Black Fon royal trading official slightly left of center, in three-quarter profile, wearing a dignified shoulder-draped deep indigo handwoven cloth with a fine narrow ivory stripe, small plain round cloth cap, single string of amber beads, arms relaxed. Follow his gaze a few paces across the yard toward the center where a local Black merchant in a russet woven wrapper gestures in serious negotiation with a European buyer in an unbuttoned muted slate 1760s long coat, pale linen shirt, waistcoat and a dark tricorn hat. One other local trader and one European stand listening just beyond. Vary the personalities, poses and silhouettes. These are officials and merchants in a slave trading port, a quiet charged moment, no smiles or hero worship, no depictions of captives, violence or weaponry. Behind them sunlit adult porters with rope-tied bundles and baskets crossing red earth, ochre plastered compound walls, thatched roofs, a glimpse of whitewashed fort wall through oil palms in humid haze beneath gathering rain clouds. No beach, ships or docks in view. Stark slash of bright afternoon light across the ground, warm flashes of burnt orange and cream against cool shadows. A few blurred dark bundles low at the outer edges. An original composition, no exact replicas or identifiable portraits.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-An official in striped indigo cloth watches a local merchant gesture toward a European buyer as porters cross a sunlit yard. Rights and final visual review are pending.
+Accepted for the illustrated draft. An official in striped indigo cloth watches a local merchant gesture toward a European buyer as porters cross a sunlit yard.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 108](./art/wh108-hero.png) | ![Web copy for World History 108](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh108/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh108.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.west-africa.states-and-atlantic-trade) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.west-africa.states-and-atlantic-trade) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

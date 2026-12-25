@@ -80,17 +80,24 @@ source.wh176.ref1, source.wh176.ref3, source.wh176.ref5
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh176.story1 | source.wh176.ref1, source.wh176.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh176.story2 | source.wh176.ref1, source.wh176.ref3, source.wh176.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh176.story3 | source.wh176.ref1, source.wh176.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh176.story4 | source.wh176.ref9, source.wh176.ref5, source.wh176.ref7, source.wh176.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh176.story5 | source.wh176.ref9, source.wh176.ref5, source.wh176.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh176.clue1 | source.wh176.ref1, source.wh176.ref3, source.wh176.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh176.clue2 | source.wh176.ref1, source.wh176.ref3, source.wh176.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh176.clue3 | source.wh176.ref1, source.wh176.ref3, source.wh176.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh176.finding | source.wh176.ref1, source.wh176.ref3, source.wh176.ref5 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh176.story1 | source.wh176.ref1 | Passage — Description and Primary Source—Excerpt, from the stage direction about glasses to the question about West Berlin. Howard Sargeant’s English translation gives the application requirements and the exact timing exchange used in the activity. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh176.story1 | source.wh176.ref3 | Passage — City of Berlin account from the November 6 draft through the opening of the Bösebrücke bridge. Covers departures via Czechoslovakia, protests, the revised visa rule, the 8 p.m. broadcast, invalidated passports at 9:20 and the estimate of 20,000 crossings in an hour. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh176.story2 | source.wh176.ref1 | Passage — Description and Primary Source—Excerpt, from the stage direction about glasses to the question about West Berlin. Howard Sargeant’s English translation gives the application requirements and the exact timing exchange used in the activity. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh176.story2 | source.wh176.ref3 | Passage — City of Berlin account from the November 6 draft through the opening of the Bösebrücke bridge. Covers departures via Czechoslovakia, protests, the revised visa rule, the 8 p.m. broadcast, invalidated passports at 9:20 and the estimate of 20,000 crossings in an hour. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh176.story2 | source.wh176.ref4 | Passage — German federal government chronology for October 9, 1989, sections Menschenmenge macht SED ratlos and Nu sind se rum! describe the peaceful Leipzig march and its estimated size. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh176.story3 | source.wh176.ref1 | Passage — Description and Primary Source—Excerpt, from the stage direction about glasses to the question about West Berlin. Howard Sargeant’s English translation gives the application requirements and the exact timing exchange used in the activity. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh176.story3 | source.wh176.ref3 | Passage — City of Berlin account from the November 6 draft through the opening of the Bösebrücke bridge. Covers departures via Czechoslovakia, protests, the revised visa rule, the 8 p.m. broadcast, invalidated passports at 9:20 and the estimate of 20,000 crossings in an hour. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh176.story4 | source.wh176.ref9 | Passage — Office of the Historian passages on multiparty elections, efforts to preserve the union, the failed August coup, the December meeting of three republics and Gorbachev’s resignation on December 25. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh176.story4 | source.wh176.ref5 | Passage — Pages 27–28, resolution scheduling the referendum and Act of Declaration of Independence. The act cites the coup, asserts Ukraine’s exclusive legal authority, takes immediate effect and receives 346 votes in favor. The earlier resolution received 321. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh176.story4 | source.wh176.ref7 | Passage — Office of the Historian opening paragraphs place German reunification in October 1990 between the November 1989 border opening and Gorbachev’s December 1991 resignation. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh176.story4 | source.wh176.ref8 | Passage — Office of the Historian paragraphs listing the signatories and East Germany’s departure in September 1990 establish East Germany’s position as a Soviet ally before reunification. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh176.story5 | source.wh176.ref9 | Passage — Office of the Historian passages on multiparty elections, efforts to preserve the union, the failed August coup, the December meeting of three republics and Gorbachev’s resignation on December 25. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh176.story5 | source.wh176.ref5 | Passage — Pages 27–28, resolution scheduling the referendum and Act of Declaration of Independence. The act cites the coup, asserts Ukraine’s exclusive legal authority, takes immediate effect and receives 346 votes in favor. The earlier resolution received 321. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh176.story5 | source.wh176.ref6 | Passage — Verkhovna Rada, December 1, 2016, opening paragraphs identify the 1991 vote as confirmation of the act and report support from over 90 percent of participants. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -154,6 +161,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 An East German spokesman at a 1989 press conference peers down through his glasses at a loose page as journalists raise their hands. See source.wh176.ref1, source.wh176.ref3.
 
+Readings for the reconstruction · [source.wh176.ref1](<https://1989.rrchnm.org/items/show/449.html>) · [source.wh176.ref3](<https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined view of the East Berlin press conference on November 9, 1989, as reporters pressed for details of the new travel rules. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -162,16 +171,29 @@ An imagined view of the East Berlin press conference on November 9, 1989, as rep
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh176-hero.png) · Git blob 405bf74998121183390b1319c3b91a98569a996d.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 East Berlin, early evening November 9, 1989. An imagined reporter's eye view from the packed front rows of an East German press conference. In a pool of warm television light, a stocky middle-aged East German spokesman with short brushed-back graying hair in a boxy charcoal suit, white shirt and dull red tie, wearing large 1980s spectacles, bends to peer through his glasses at one loose sheet of bright paper that he holds just below his face. A brief hesitation, the room is waiting. His lowered eyes and the luminous paper are the sharpest focus, at center. Slim period wired microphones angle up from a long wooden desk with a small clear glass of water. Other seated panelists recede either side into soft ochre shadows against a plain warm wood-paneled wall. In the immediate foreground, two journalists seen from behind, one cropped auburn bob, one dark hair, raising hands to ask a question, framing the center unobstructed, a heavy late-eighties shoulder TV camera hazy at far left. Deep Prussian-blue silhouettes, amber reflected light in the spectacles, ivory paper. Anonymous imagined faces, no identifiable portraits, no replication of an archival photo. No modern objects or banners.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-An East German spokesman in glasses bends over a loose sheet between microphones as two reporters raise their hands. Rights and final visual review are pending.
+Accepted for the illustrated draft. An East German spokesman in glasses bends over a loose sheet between microphones as two reporters raise their hands.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 176](./art/wh176-hero.png) | ![Web copy for World History 176](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh176/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh176.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.cold-war.1989-and-soviet-collapse) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.cold-war.1989-and-soviet-collapse) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

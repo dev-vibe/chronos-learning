@@ -68,17 +68,22 @@ source.wh127.ref1
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh127.story1 | source.wh127.ref1, source.wh127.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh127.story2 | source.wh127.ref1, source.wh127.ref3, source.wh127.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh127.story3 | source.wh127.ref1, source.wh127.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh127.story4 | source.wh127.ref2, source.wh127.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh127.story5 | source.wh127.ref2, source.wh127.ref3, source.wh127.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh127.clue1 | source.wh127.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh127.clue2 | source.wh127.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh127.clue3 | source.wh127.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh127.finding | source.wh127.ref1 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh127.story1 | source.wh127.ref1 | Passage — Longer Selection, first three paragraphs and harvest rules, translated in Sources of Chinese Tradition, vol. 2, pp. 224–226. Household size, equal counting by sex, the three-and-three example, drought relief and the idea of one family under God. The introduction explains the name Great Peace. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh127.story1 | source.wh127.ref4 | Passage — Mark Dincecco and Yuhua Wang, July 2018, pp. 14–16, especially §4.4. Verifies the 1853 capital, wartime failure of land redistribution, Qing fiscal and military problems, local recruitment networks and the recapture of Nanjing in 1864. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh127.story2 | source.wh127.ref1 | Passage — Longer Selection, first three paragraphs and harvest rules, translated in Sources of Chinese Tradition, vol. 2, pp. 224–226. Household size, equal counting by sex, the three-and-three example, drought relief and the idea of one family under God. The introduction explains the name Great Peace. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh127.story2 | source.wh127.ref3 | Passage — Hong Xiuquan, Treaty of Nanjing, Taiping King, Fall of Nanjing and Taiping Rebellion Ends cover the examinations, religious visions, arming of followers in 1850, eleven years in Nanjing, and the scale of loss. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh127.story2 | source.wh127.ref4 | Passage — Mark Dincecco and Yuhua Wang, July 2018, pp. 14–16, especially §4.4. Verifies the 1853 capital, wartime failure of land redistribution, Qing fiscal and military problems, local recruitment networks and the recapture of Nanjing in 1864. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh127.story3 | source.wh127.ref1 | Passage — Longer Selection, first three paragraphs and harvest rules, translated in Sources of Chinese Tradition, vol. 2, pp. 224–226. Household size, equal counting by sex, the three-and-three example, drought relief and the idea of one family under God. The introduction explains the name Great Peace. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh127.story3 | source.wh127.ref4 | Passage — Mark Dincecco and Yuhua Wang, July 2018, pp. 14–16, especially §4.4. Verifies the 1853 capital, wartime failure of land redistribution, Qing fiscal and military problems, local recruitment networks and the recapture of Nanjing in 1864. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh127.story4 | source.wh127.ref2 | Passage — Sections 2, 4.1.1, 4.2.1 and 4.3 document Qing authorization, Hunan recruitment, initial land and naval units, taxes on goods, looting at Nanjing, personal recruitment, and loss of pay on disbandment. Sections 2 and 6 trace the survival of regional forces. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh127.story4 | source.wh127.ref4 | Passage — Mark Dincecco and Yuhua Wang, July 2018, pp. 14–16, especially §4.4. Verifies the 1853 capital, wartime failure of land redistribution, Qing fiscal and military problems, local recruitment networks and the recapture of Nanjing in 1864. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh127.story5 | source.wh127.ref2 | Passage — Sections 2, 4.1.1, 4.2.1 and 4.3 document Qing authorization, Hunan recruitment, initial land and naval units, taxes on goods, looting at Nanjing, personal recruitment, and loss of pay on disbandment. Sections 2 and 6 trace the survival of regional forces. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh127.story5 | source.wh127.ref3 | Passage — Hong Xiuquan, Treaty of Nanjing, Taiping King, Fall of Nanjing and Taiping Rebellion Ends cover the examinations, religious visions, arming of followers in 1850, eleven years in Nanjing, and the scale of loss. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh127.story5 | source.wh127.ref4 | Passage — Mark Dincecco and Yuhua Wang, July 2018, pp. 14–16, especially §4.4. Verifies the 1853 capital, wartime failure of land redistribution, Qing fiscal and military problems, local recruitment networks and the recapture of Nanjing in 1864. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -142,6 +147,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A Taiping land plan lies open beside a patchwork of flooded and dry fields outside Nanjing. See source.wh127.ref1, source.wh127.ref4.
 
+Readings for the reconstruction · [source.wh127.ref1](<https://afe.easia.columbia.edu/main_pop/ps/ps_china-taiping-economic-pgm.htm>) · [source.wh127.ref4](<https://projects.iq.harvard.edu/files/pegroup/files/dinceccowang2018.pdf#page=15>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined view outside Nanjing in the 1850s places the Taiping land plan beside the fields its rules were meant to divide. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -150,17 +157,30 @@ An imagined view outside Nanjing in the 1850s places the Taiping land plan besid
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh127-hero.png) · Git blob 8c80654998c55fbf4f2172f689d4ac7cbef0e5c3.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 A farmer’s-eye view of an imagined spring morning in the 1850s on the lower Yangtze plain just outside Nanjing, China. Paint an intimate still life against an immense working landscape. At center foreground, in a break in deep shade, lies an open thin, right-edge thread-bound Chinese paper booklet representing the Taiping land program, its two broad soft ivory leaves subtly ruffled by a breeze, indistinct vertical traces of ink dissolving into brush marks. The booklet rests on a weathered flat stone ledge beside a low field shelter, at the viewer’s elbow, secured by a small smooth river pebble. Angle the open booklet towards us, its glowing paper spanning a quarter of the whole image width, just below the center of the painting. The eye follows a diagonal from the paper's fold to a narrow crooked earthen bank winding out into a patchwork of silver flooded rice paddies and dry dark umber tilled plots, interleaved as far as the eye can see. Across this bank a small distant local Chinese field worker in weathered indigo cotton jacket and trousers and a broad woven straw hat carries two baskets balanced on a bamboo shoulder pole. Low whitewashed farmhouses with charcoal tile roofs and hazy green hills far beyond, damp morning light reflected in the water. A few cropped willow leaves sweep in from one edge. Dusky blue slate rainclouds part, a shaft of apricot sunlight joins page and paddy. Quiet, human and specific. No modern objects, no European books or bindings, no text overlay, no calligraphy that can be read.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-An open thread-bound booklet rests on a stone ledge. Beyond it, a farmer carries two baskets along a narrow bank between flooded paddies and dry fields. Rights and final visual review are pending.
+Accepted for the illustrated draft. An open thread-bound booklet rests on a stone ledge. Beyond it, a farmer carries two baskets along a narrow bank between flooded paddies and dry fields.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 127](./art/wh127-hero.png) | ![Web copy for World History 127](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh127/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh127.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.china.taiping-and-qing-crisis) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.china.taiping-and-qing-crisis) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

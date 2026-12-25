@@ -71,17 +71,20 @@ source.wh144.ref2, source.wh144.ref3
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh144.story1 | source.wh144.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh144.story2 | source.wh144.ref1, source.wh144.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh144.story3 | source.wh144.ref1, source.wh144.ref2, source.wh144.ref4, source.wh144.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh144.story4 | source.wh144.ref3, source.wh144.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh144.story5 | source.wh144.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh144.clue1 | source.wh144.ref2, source.wh144.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh144.clue2 | source.wh144.ref2, source.wh144.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh144.clue3 | source.wh144.ref2, source.wh144.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh144.finding | source.wh144.ref2, source.wh144.ref3 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh144.story1 | source.wh144.ref2 | Passage — ‘Letter Writing and Censorship’, pp. 2–3, notes 18–26, covers military checks, Howell’s staff, selection and translation of extracts, pepper imagery, Punjabi proverbs and Urdu poetry. Note 25 cites Indian Voices of the Great War, p. 49. ‘Morale and the Experience of Battle’ covers wet trenches, clothing shortages and losses at Neuve Chapelle. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh144.story2 | source.wh144.ref1 | Passage — PDF pp. 7 and 11, ‘Understanding the British Indian Army in 1914’ and ‘Context of the Indian Army in WWI’. The map traces the route through Egypt to Marseille. The text lists support roles, other fronts, the need for trained troops to protect Channel ports and the trench lines. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh144.story2 | source.wh144.ref2 | Passage — ‘Letter Writing and Censorship’, pp. 2–3, notes 18–26, covers military checks, Howell’s staff, selection and translation of extracts, pepper imagery, Punjabi proverbs and Urdu poetry. Note 25 cites Indian Voices of the Great War, p. 49. ‘Morale and the Experience of Battle’ covers wet trenches, clothing shortages and losses at Neuve Chapelle. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh144.story3 | source.wh144.ref1 | Passage — PDF pp. 7 and 11, ‘Understanding the British Indian Army in 1914’ and ‘Context of the Indian Army in WWI’. The map traces the route through Egypt to Marseille. The text lists support roles, other fronts, the need for trained troops to protect Channel ports and the trench lines. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh144.story3 | source.wh144.ref2 | Passage — ‘Letter Writing and Censorship’, pp. 2–3, notes 18–26, covers military checks, Howell’s staff, selection and translation of extracts, pepper imagery, Punjabi proverbs and Urdu poetry. Note 25 cites Indian Voices of the Great War, p. 49. ‘Morale and the Experience of Battle’ covers wet trenches, clothing shortages and losses at Neuve Chapelle. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh144.story3 | source.wh144.ref4 | Passage — ‘Neuve Chapelle’, ‘No breakthrough’ and ‘Shell and political crisis’ give the first day’s capture, late orders and reinforcements, German counterattack, three-day losses, the commander’s explanation and creation of the munitions post. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh144.story3 | source.wh144.ref5 | Passage — Catalogue entry NAM 1978-11-157-4-42 describes moving ammunition and food from Channel ports by rail, horse and motor transport to units at the front. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh144.story4 | source.wh144.ref3 | Passage — PDF p. 93, ART 4032, A Shell Forge at a National Projectile Factory, Hackney Marshes, London, 1918. The artist and image entries describe the changing color of cooling shells, drying paint and Airy’s account of her burned shoes. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh144.story4 | source.wh144.ref4 | Passage — ‘Neuve Chapelle’, ‘No breakthrough’ and ‘Shell and political crisis’ give the first day’s capture, late orders and reinforcements, German counterattack, three-day losses, the commander’s explanation and creation of the munitions post. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh144.story5 | source.wh144.ref2 | Passage — ‘Letter Writing and Censorship’, pp. 2–3, notes 18–26, covers military checks, Howell’s staff, selection and translation of extracts, pepper imagery, Punjabi proverbs and Urdu poetry. Note 25 cites Indian Voices of the Great War, p. 49. ‘Morale and the Experience of Battle’ covers wet trenches, clothing shortages and losses at Neuve Chapelle. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -145,6 +148,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 An Indian soldier bends over a letter in a sheltered corner behind the Western Front, rain on his greatcoat. See source.wh144.ref2.
 
+Readings for the reconstruction · [source.wh144.ref2](<https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/960295/pdf/1914-1918-Online-sepoy_letters_india-2016-01-11.pdf#page=3>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined pause to write home behind the Western Front in northern France, autumn 1914. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -153,16 +158,29 @@ An imagined pause to write home behind the Western Front in northern France, aut
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh144-hero.png) · Git blob f52f88c92363476e25757490409755e55461d9d0.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 An imagined moment of fragile privacy just behind the Western Front in northern France during the First World War, late autumn 1914. Seen intimately across a packing crate inside a rough timber lean-to open to a flooded barnyard. An Indian soldier from Punjab, a young adult Sikh infantryman with brown skin, dark eyes lowered and a short full beard, dressed in plain neatly wrapped khaki service turban and heavy brown khaki wool greatcoat, bends his shoulders protectively over a single cream sheet of letter paper. Rain beads on the raised coat collar, glancing light catching the droplets. His right hand holds a short wooden pencil at the page as his other steadies a curling corner. The sheet is angled away, any writing lost in scumbled glare. A shaft of pearl grey daylight washes across his cheek and draws the eye to his hands. Keep his face, hands and paper grouped in the central area. Dark umber beams to one side and a curtain of fine silver rain to the other. Through the opening, half-lost in wet blue air, a distant horse-drawn supply wagon passes a broken red-brick farm wall. A scene of quiet concentration and homesickness, no fighting, no graphic harm. No flags, no modern details, no recognizable portrait, an original composition.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-An Indian soldier in a khaki turban bends over a letter on a wooden crate. Rain beads on his coat as a horse-drawn wagon passes outside. Rights and final visual review are pending.
+Accepted for the illustrated draft. An Indian soldier in a khaki turban bends over a letter on a wooden crate. Rain beads on his coat as a horse-drawn wagon passes outside.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 144](./art/wh144-hero.png) | ![Web copy for World History 144](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh144/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh144.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.world-war-one.global-industrial-war) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.world-war-one.global-industrial-war) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

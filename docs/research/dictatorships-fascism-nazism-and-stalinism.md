@@ -93,18 +93,25 @@ source.wh150.ref2, source.wh150.ref4, source.wh150.ref5, source.wh150.ref6, sour
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh150.story1 | source.wh150.ref1, source.wh150.ref6, source.wh150.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh150.story2 | source.wh150.ref1, source.wh150.ref3, source.wh150.ref5, source.wh150.ref10, source.wh150.ref11 | See source ledger for passages. Human review pending. |
-| claim.wh150.story3 | source.wh150.ref2, source.wh150.ref3, source.wh150.ref5, source.wh150.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh150.story4 | source.wh150.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh150.story5 | source.wh150.ref4, source.wh150.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh150.clue1 | source.wh150.ref2, source.wh150.ref4, source.wh150.ref5, source.wh150.ref6, source.wh150.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh150.clue2 | source.wh150.ref2, source.wh150.ref4, source.wh150.ref5, source.wh150.ref6, source.wh150.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh150.clue3 | source.wh150.ref2, source.wh150.ref4, source.wh150.ref5, source.wh150.ref6, source.wh150.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh150.clue4 | source.wh150.ref2, source.wh150.ref4, source.wh150.ref5, source.wh150.ref6, source.wh150.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh150.finding | source.wh150.ref2, source.wh150.ref4, source.wh150.ref5, source.wh150.ref6, source.wh150.ref9 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh150.story1 | source.wh150.ref1 | Passage — The account of the March on Rome and the 1925 takeover identifies Mussolini’s appointment and the December change in responsibility to Parliament. For the agenda clause and date of effect see sources 6 and 7. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh150.story1 | source.wh150.ref6 | Passage — Law No. 2263 of December 24, articles 1–2 and 6. The first paragraph of article 6 requires assent for either chamber’s agenda. The following paragraphs specify the three-month interval, secret ballot, amendments and referral to the other chamber. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh150.story1 | source.wh150.ref7 | Passage — The Italian legal database’s entry-into-force note and the original text’s validity date both specify January 13, 1926. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh150.story2 | source.wh150.ref1 | Passage — The account of the March on Rome and the 1925 takeover identifies Mussolini’s appointment and the December change in responsibility to Parliament. For the agenda clause and date of effect see sources 6 and 7. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh150.story2 | source.wh150.ref3 | Passage — The opening account of the October 1922 appointment and “Antisemitic Legislation,” especially item 2, cover the king’s choice of Mussolini and the removal of Jewish public school teachers under laws beginning in 1938. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh150.story2 | source.wh150.ref5 | Passage — “Definition and Beliefs” connects national unity, leadership and suppression of opponents. “Fascism in Germany” explains Nazi racial nationalism, antisemitism and the SA. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh150.story2 | source.wh150.ref10 | Passage — The plaque text and remarks about Matteotti’s address on May 30, 1924 identify his party and his denunciation of electoral fraud and Fascist intimidation. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh150.story2 | source.wh150.ref11 | Passage — “June 10 and after,” opening reconstruction and objects 8.1.1–8.1.6, document the Socialist deputy’s walk toward Parliament, abduction by Fascists and murder on June 10, 1924. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh150.story3 | source.wh150.ref2 | Passage — The sections on Nazi propaganda, the July 1932 Reichstag election and the rise to dictatorship document posters and rallies, about 37 percent of votes, appointment in January 1933, coercion and elimination of rival parties. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh150.story3 | source.wh150.ref3 | Passage — The opening account of the October 1922 appointment and “Antisemitic Legislation,” especially item 2, cover the king’s choice of Mussolini and the removal of Jewish public school teachers under laws beginning in 1938. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh150.story3 | source.wh150.ref5 | Passage — “Definition and Beliefs” connects national unity, leadership and suppression of opponents. “Fascism in Germany” explains Nazi racial nationalism, antisemitism and the SA. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh150.story3 | source.wh150.ref8 | Passage — The April 25, 1933 timeline entry describes the law restricting Jewish enrollment in public education. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh150.story4 | source.wh150.ref4 | Passage — “Stalin and colleagues, 1929” identifies the seven men and Lenin statue at the Kremlin. “Collectivization and Industrialization” explains the 1928 plan and grain for urban workers. “Ukrainian Famine” covers the order of grain deliveries and confiscation of seed. “Repression and Terror” covers mass arrests and show trials. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh150.story5 | source.wh150.ref4 | Passage — “Stalin and colleagues, 1929” identifies the seven men and Lenin statue at the Kremlin. “Collectivization and Industrialization” explains the 1928 plan and grain for urban workers. “Ukrainian Famine” covers the order of grain deliveries and confiscation of seed. “Repression and Terror” covers mass arrests and show trials. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh150.story5 | source.wh150.ref6 | Passage — Law No. 2263 of December 24, articles 1–2 and 6. The first paragraph of article 6 requires assent for either chamber’s agenda. The following paragraphs specify the three-month interval, secret ballot, amendments and referral to the other chamber. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -168,6 +175,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A government clerk brings a parliamentary agenda to Mussolini’s office in Rome in the winter of 1925. See source.wh150.ref1, source.wh150.ref6, source.wh150.ref7.
 
+Readings for the reconstruction · [source.wh150.ref1](<https://encyclopedia.ushmm.org/content/en/article/benito-mussolini-1>) · [source.wh150.ref6](<https://www.gazzettaufficiale.it/eli/gu/1925/12/29/301/sg/pdf>) · [source.wh150.ref7](<https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=025U2263&atto.dataPubblicazioneGazzetta=1925-12-29&bloccoAggiornamentoBreadCrumb=true&classica=true&dataVigenza=&generaTabId=true&qId=&tabID=&tipoDettaglio=originario&title=lbl.dettaglioAtto>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined delivery of Parliament’s proposed agenda to Mussolini’s office in Rome, December 1925. The new law would take effect in January. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -176,17 +185,30 @@ An imagined delivery of Parliament’s proposed agenda to Mussolini’s office i
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh150-hero.png) · Git blob 1d26a6d8821b56cb730cba544ded223b1c44af73.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 An imagined moment in an Italian government office, Rome, last days of December 1925. A parliamentary agenda is carried into the head of government's office. Quiet, unheroic, documentary mood. The viewpoint is from inside the unoccupied office behind the desk looking obliquely toward an open walnut door. One ordinary Italian civil servant, a lean man in his forties with a side part, slight stoop, charcoal wool three-piece suit with a white collar and narrow dark tie, has just come in. Seen at medium distance, framed from thigh up, he is stepping forward and glancing down at the slim ochre cardboard folder he carries at waist height, several loose cream foolscap sheets visible on top, his fingers grasping it from below. His face in three-quarter view and the warm patch of light on these papers are the heart of this composition. Beyond him an empty corridor with patterned stone floor recedes into greenish shadow. Low winter daylight slants through an old tall window on the left across the clerk and onto a dark desk cropped close at the very bottom with a small glass inkwell and pen. Through the window just a hint of Rome’s ochre plaster across the street and terracotta roof tiles under a pearl sky. Rich earthy umber and faded malachite walls, rust and cool lavender light. Stillness and the weight of an ordinary bureaucratic task. Invent the room, avoid exact replicas. No public figures, no portraits, no flags, no symbols, no uniforms, no visual propaganda.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A clerk in a dark suit studies papers in a brown folder as he approaches a desk by a sunlit window. A tiled corridor recedes behind him. Rights and final visual review are pending.
+Accepted for the illustrated draft. A clerk in a dark suit studies papers in a brown folder as he approaches a desk by a sunlit window. A tiled corridor recedes behind him.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 150](./art/wh150-hero.png) | ![Web copy for World History 150](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh150/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh150.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.dictatorships.fascism-nazism-and-stalinism) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.dictatorships.fascism-nazism-and-stalinism) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

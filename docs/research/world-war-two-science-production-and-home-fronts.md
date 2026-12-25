@@ -84,18 +84,21 @@ source.wh155.ref1, source.wh155.ref2, source.wh155.ref5, source.wh155.ref7, sour
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh155.story1 | source.wh155.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh155.story2 | source.wh155.ref4, source.wh155.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh155.story3 | source.wh155.ref1, source.wh155.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh155.story4 | source.wh155.ref9, source.wh155.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh155.story5 | source.wh155.ref1, source.wh155.ref2, source.wh155.ref7, source.wh155.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh155.clue1 | source.wh155.ref1, source.wh155.ref2, source.wh155.ref5, source.wh155.ref7, source.wh155.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh155.clue2 | source.wh155.ref1, source.wh155.ref2, source.wh155.ref5, source.wh155.ref7, source.wh155.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh155.clue3 | source.wh155.ref1, source.wh155.ref2, source.wh155.ref5, source.wh155.ref7, source.wh155.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh155.clue4 | source.wh155.ref1, source.wh155.ref2, source.wh155.ref5, source.wh155.ref7, source.wh155.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh155.finding | source.wh155.ref1, source.wh155.ref2, source.wh155.ref5, source.wh155.ref7, source.wh155.ref8 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh155.story1 | source.wh155.ref1 | Passage — American Chemical Society, closing paragraphs on Jasper Kane and Pfizer. The financial risk, Rubel purchase, refrigeration equipment, opening date, tank capacity, output relative to estimates and share of D-Day supplies. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh155.story2 | source.wh155.ref4 | Passage — University of Oxford, opening paragraph and Matthew Freeman’s account of the shortage during Albert Alexander’s treatment at the Radcliffe Infirmary. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh155.story2 | source.wh155.ref5 | Passage — American Chemical Society, Oxford patient account, October 1941 Washington meeting and War Production Board passages. Initial improvement, shortage, research coordination, priority materials, Albert Elder’s pay-envelope appeal and D-Day target. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh155.story3 | source.wh155.ref1 | Passage — American Chemical Society, closing paragraphs on Jasper Kane and Pfizer. The financial risk, Rubel purchase, refrigeration equipment, opening date, tank capacity, output relative to estimates and share of D-Day supplies. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh155.story3 | source.wh155.ref5 | Passage — American Chemical Society, Oxford patient account, October 1941 Washington meeting and War Production Board passages. Initial improvement, shortage, research coordination, priority materials, Albert Elder’s pay-envelope appeal and D-Day target. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh155.story4 | source.wh155.ref9 | Passage — Imperial War Museums, indexed PDF pages 32–33, ration books and local shops. January 1940, fair shares and shopkeepers crossing off coupons. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh155.story4 | source.wh155.ref6 | Passage — Imperial War Museums, page 1, When, What and Why. Weekly coupon limits, butter, possible shortages in shops, transport risks and competition for cargo space. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh155.story5 | source.wh155.ref1 | Passage — American Chemical Society, closing paragraphs on Jasper Kane and Pfizer. The financial risk, Rubel purchase, refrigeration equipment, opening date, tank capacity, output relative to estimates and share of D-Day supplies. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh155.story5 | source.wh155.ref2 | Passage — United States Holocaust Memorial Museum, opening history and account of underground confinement until spring 1944. Location, air raids, forced construction and weapons work. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh155.story5 | source.wh155.ref7 | Passage — Mittelbau-Dora Memorial, descriptions of tunnel A, the sleeping tunnels and later use. Two tunnels, 46 connecting chambers, four bunk chambers, deaths and forced weapons work. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh155.story5 | source.wh155.ref8 | Passage — Mittelbau-Dora Memorial, opening account of the first transport. Twelve-hour shifts enlarging existing tunnels and underground sleeping quarters near ongoing work. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -159,6 +162,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 At the old ice factory in Brooklyn, workers in overalls cross a catwalk high above a row of immense steel tanks. See source.wh155.ref1.
 
+Readings for the reconstruction · [source.wh155.ref1](<https://www.acs.org/education/whatischemistry/landmarks/penicillin.html>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined shift at the former Rubel Ice Plant in Brooklyn, when it opened as a penicillin factory in March 1944. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -167,16 +172,29 @@ An imagined shift at the former Rubel Ice Plant in Brooklyn, when it opened as a
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh155-hero.png) · Git blob 08bfcc0a0e4cd0cc2fb555fb3fa0a3c4c75e9b21.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 Brooklyn, New York, March 1944. Imagine the vast brick industrial hall of the old Rubel ice factory on Marcy Avenue, recently converted into a medicine plant. Our viewpoint high inside the hall, level with two workers crossing a narrow iron catwalk with railings high above the rounded tops of a receding row of immense cylindrical steel tanks. Capture a moment of camaraderie in motion between the two at center, one looking back at the other. Plain indigo bib overalls, worn work shoes, rolled cotton shirtsleeves, soft cloth work caps. Workers contrasted in scale against the huge tanks plunging out of view below. Far across the old brick hall, towering grids of small windowpanes admit low golden March sunlight, reflected in a few sweeping arcs of paint on blue-gray steel. Riveted roof trusses overhead, deep umber and cool jade shadows, russet rail, silver light. A human story of wartime civilian work. Loose atmospheric reconstruction, no recognizable portraits, no process details or schematics, no modern industrial safety colors.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Two workers in caps and overalls glance at each other as they cross a sunlit catwalk above huge steel tanks. Rights and final visual review are pending.
+Accepted for the illustrated draft. Two workers in caps and overalls glance at each other as they cross a sunlit catwalk above huge steel tanks.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 155](./art/wh155-hero.png) | ![Web copy for World History 155](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh155/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh155.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.world-war-two.science-production-and-home-fronts) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.world-war-two.science-production-and-home-fronts) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

@@ -68,17 +68,20 @@ source.wh63.ref1, source.wh63.ref3
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh63.story1 | source.wh63.ref1, source.wh63.ref2, source.wh63.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh63.story2 | source.wh63.ref2, source.wh63.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh63.story3 | source.wh63.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh63.story4 | source.wh63.ref1, source.wh63.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh63.story5 | source.wh63.ref1, source.wh63.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh63.clue1 | source.wh63.ref1, source.wh63.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh63.clue2 | source.wh63.ref1, source.wh63.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh63.clue3 | source.wh63.ref1, source.wh63.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh63.finding | source.wh63.ref1, source.wh63.ref3 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh63.story1 | source.wh63.ref1 | Passage — Opening four paragraphs describe the 741 and 743 orders, the 749 completion and 752 dedication, and Tōdai-ji’s role as chief temple and training center. Later paragraphs document restorations. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh63.story1 | source.wh63.ref2 | Passage — Key Events for 538, 710, ca. 728 and 743 discuss the Baekje tradition, earlier contacts, Nara’s grid and open edges, the scribe exam and the seated bronze figure. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh63.story1 | source.wh63.ref3 | Passage — The paragraphs on Shōmu’s orders explain the outbreaks and rebellions, prayers for the provinces and his hope for living things. Closing paragraphs give eight casting stages over three years, the hall date of 751, the dedication and Gyōki’s fundraising and lifespan. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh63.story2 | source.wh63.ref2 | Passage — Key Events for 538, 710, ca. 728 and 743 discuss the Baekje tradition, earlier contacts, Nara’s grid and open edges, the scribe exam and the seated bronze figure. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh63.story2 | source.wh63.ref4 | Passage — The introductory commentary quotes the Nihon Shoki gift list and explains its uncertain historicity. The tenth-century object on the page is separate from the traditional gift. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh63.story3 | source.wh63.ref2 | Passage — Key Events for 538, 710, ca. 728 and 743 discuss the Baekje tradition, earlier contacts, Nara’s grid and open edges, the scribe exam and the seated bronze figure. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh63.story4 | source.wh63.ref1 | Passage — Opening four paragraphs describe the 741 and 743 orders, the 749 completion and 752 dedication, and Tōdai-ji’s role as chief temple and training center. Later paragraphs document restorations. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh63.story4 | source.wh63.ref3 | Passage — The paragraphs on Shōmu’s orders explain the outbreaks and rebellions, prayers for the provinces and his hope for living things. Closing paragraphs give eight casting stages over three years, the hall date of 751, the dedication and Gyōki’s fundraising and lifespan. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh63.story5 | source.wh63.ref1 | Passage — Opening four paragraphs describe the 741 and 743 orders, the 749 completion and 752 dedication, and Tōdai-ji’s role as chief temple and training center. Later paragraphs document restorations. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh63.story5 | source.wh63.ref3 | Passage — The paragraphs on Shōmu’s orders explain the outbreaks and rebellions, prayers for the provinces and his hope for living things. Closing paragraphs give eight casting stages over three years, the hall date of 751, the dedication and Gyōki’s fundraising and lifespan. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -142,6 +145,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 At the dedication in Nara, the towering bronze hand of the Great Buddha rises above gathered monks. See source.wh63.ref1, source.wh63.ref2, source.wh63.ref3.
 
+Readings for the reconstruction · [source.wh63.ref1](<https://www.todaiji.or.jp/en/history/>) · [source.wh63.ref2](<https://www.metmuseum.org/ja/toah/ht/06/eaj.html>) · [source.wh63.ref3](<https://www.todaiji.or.jp/en/history/narajidai/>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined view among the monks at the dedication of the Great Buddha in Nara in 752 CE. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -150,15 +155,28 @@ An imagined view among the monks at the dedication of the Great Buddha in Nara i
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh63-hero.png) · Git blob a7eb3246fb1aef1fb93c4243210550c5ddea7333.
 
-> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. 752 CE in Nara, Japan, view from within a crowd of Buddhist monks in ochre and brown robes facing an enormous raised hand of a bronze Buddha, hazy wood columns of a great hall under construction; suggest monumental scale and a bronze sheen from incense smoke and glinting early light; no full sculpture or precise replica.
+```text
+Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. 752 CE in Nara, Japan, view from within a crowd of Buddhist monks in ochre and brown robes facing an enormous raised hand of a bronze Buddha, hazy wood columns of a great hall under construction; suggest monumental scale and a bronze sheen from incense smoke and glinting early light; no full sculpture or precise replica.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Monks look up at the enormous bronze hand of the Great Buddha amid wooden scaffolding and curling incense smoke. Rights and final visual review are pending.
+Accepted for the illustrated draft. Monks look up at the enormous bronze hand of the Great Buddha amid wooden scaffolding and curling incense smoke.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 63](./art/wh63-hero.png) | ![Web copy for World History 63](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh63/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh63.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.japan.buddhism-and-court-state) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.japan.buddhism-and-court-state) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

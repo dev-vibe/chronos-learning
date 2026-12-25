@@ -74,17 +74,24 @@ source.wh147.ref4, source.wh147.ref5, source.wh147.ref6
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh147.story1 | source.wh147.ref2, source.wh147.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh147.story2 | source.wh147.ref1, source.wh147.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh147.story3 | source.wh147.ref2, source.wh147.ref3, source.wh147.ref4, source.wh147.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh147.story4 | source.wh147.ref4, source.wh147.ref5, source.wh147.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh147.story5 | source.wh147.ref2, source.wh147.ref3, source.wh147.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh147.clue1 | source.wh147.ref4, source.wh147.ref5, source.wh147.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh147.clue2 | source.wh147.ref4, source.wh147.ref5, source.wh147.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh147.clue3 | source.wh147.ref4, source.wh147.ref5, source.wh147.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh147.finding | source.wh147.ref4, source.wh147.ref5, source.wh147.ref6 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh147.story1 | source.wh147.ref2 | Passage — Page 10, opening, death estimate and survivor criticism. Dates the arrival at Apia to November 7, reports sick passengers landing, estimates 22% lost and describes objections to Logan’s conduct. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh147.story1 | source.wh147.ref5 | Passage — Question 2, pp. 5–6, gives Suva landing exceptions, 9:35 a.m. on November 7 in Apia, sickness absent from the log, inspection and clearance. Pages 9–11 cover the radio offer, travel time to Pago Pago, Logan’s interpretation and duty to seek aid, Papauta School on November 17, women carrying food and chiefs’ complaints over distribution. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh147.story2 | source.wh147.ref1 | Passage — Introduction and May 1918 entry connect crowded conditions and wartime travel to the spread of influenza, and give the monthly scale of Atlantic troop movements. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh147.story2 | source.wh147.ref2 | Passage — Page 10, opening, death estimate and survivor criticism. Dates the arrival at Apia to November 7, reports sick passengers landing, estimates 22% lost and describes objections to Logan’s conduct. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh147.story3 | source.wh147.ref2 | Passage — Page 10, opening, death estimate and survivor criticism. Dates the arrival at Apia to November 7, reports sick passengers landing, estimates 22% lost and describes objections to Logan’s conduct. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh147.story3 | source.wh147.ref3 | Passage — Paragraphs on New Zealand’s occupation and the governor’s offer of help. The date in this photo caption conflicts with the inquiry, so it is excluded from the chronology. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh147.story3 | source.wh147.ref4 | Passage — The Study, figure caption and paragraphs on American Samoa and Western Samoa. The figure compares 220 and 0 deaths per 1,000. The text describes five days of quarantine, gives 1920 for later arrival, estimates western losses at 19–22% and notes shortages of food and care. The concluding paragraphs caution against attributing all differences to timing. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh147.story3 | source.wh147.ref5 | Passage — Question 2, pp. 5–6, gives Suva landing exceptions, 9:35 a.m. on November 7 in Apia, sickness absent from the log, inspection and clearance. Pages 9–11 cover the radio offer, travel time to Pago Pago, Logan’s interpretation and duty to seek aid, Papauta School on November 17, women carrying food and chiefs’ complaints over distribution. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh147.story4 | source.wh147.ref4 | Passage — The Study, figure caption and paragraphs on American Samoa and Western Samoa. The figure compares 220 and 0 deaths per 1,000. The text describes five days of quarantine, gives 1920 for later arrival, estimates western losses at 19–22% and notes shortages of food and care. The concluding paragraphs caution against attributing all differences to timing. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh147.story4 | source.wh147.ref5 | Passage — Question 2, pp. 5–6, gives Suva landing exceptions, 9:35 a.m. on November 7 in Apia, sickness absent from the log, inspection and clearance. Pages 9–11 cover the radio offer, travel time to Pago Pago, Logan’s interpretation and duty to seek aid, Papauta School on November 17, women carrying food and chiefs’ complaints over distribution. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh147.story4 | source.wh147.ref6 | Passage — American Samoa section describes the US Navy at Pago Pago, residents watching coastal areas, travel by canoe, and no reported influenza deaths in the pandemic period. It dates later arrival to 1926, differing from the 2008 paper. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh147.story5 | source.wh147.ref2 | Passage — Page 10, opening, death estimate and survivor criticism. Dates the arrival at Apia to November 7, reports sick passengers landing, estimates 22% lost and describes objections to Logan’s conduct. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh147.story5 | source.wh147.ref3 | Passage — Paragraphs on New Zealand’s occupation and the governor’s offer of help. The date in this photo caption conflicts with the inquiry, so it is excluded from the chronology. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh147.story5 | source.wh147.ref5 | Passage — Question 2, pp. 5–6, gives Suva landing exceptions, 9:35 a.m. on November 7 in Apia, sickness absent from the log, inspection and clearance. Pages 9–11 cover the radio offer, travel time to Pago Pago, Logan’s interpretation and duty to seek aid, Papauta School on November 17, women carrying food and chiefs’ complaints over distribution. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -148,6 +155,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 The passenger ship Talune approaches Apia’s waterfront with a tender waiting offshore in November 1918. See source.wh147.ref2, source.wh147.ref5.
 
+Readings for the reconstruction · [source.wh147.ref2](<https://nzhistory.govt.nz/page/influenza-samoa>) · [source.wh147.ref5](<https://paperspast.natlib.govt.nz/parliamentary/AJHR1919-I.2.2.4.46>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined view of the Talune entering Apia harbor on November 7, 1918. A small boat waits offshore. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -156,17 +165,30 @@ An imagined view of the Talune entering Apia harbor on November 7, 1918. A small
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh147-hero.png) · Git blob 9d28eab5e07bea71b97765445a64359c5d4a9a67.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 Morning of 7 November 1918, Apia harbor on the Samoan island of Upolu in the South Pacific. An imagined moment of suspended motion. Look across rippling jade water from just above the waves. A wooden harbor tender with two Samoan boatmen waits offshore, center right, clearly silhouetted against a broad slash of warm sunlight on the water. Seen from behind in three-quarter view, one boatman in a rumpled ecru shirt and a rust brown lavalava holds a long wooden oar still across the gunwale, head turned toward the great ship coming in from the left. Leave a luminous space of water between craft. Near the center left see the approaching Talune, a modest late Victorian passenger and cargo steamer with high dark iron bow aimed diagonally toward the viewer, low ivory deckhouses, one muted red funnel capped black, two slim masts with fine rigging, a grey smudge of smoke dissolving into pearl cloud. A few tiny figures at her rail. Across the distance on the right, Apia waterfront with a short wooden pier, low tin roofs and coconut palms backed by rain-brushed folds of green volcanic hills. Long broken reflections of the hull and sky in deep petrol blues, silvery ochres and dusty coral. Quiet anticipation, ordinary people at work. Compose an original, plausible reconstruction with no recognizable individuals, exact replicas, modern vessels or distress.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Two people in a wooden boat watch a black steamship approach a palm-lined waterfront beneath steep green hills. Rights and final visual review are pending.
+Accepted for the illustrated draft. Two people in a wooden boat watch a black steamship approach a palm-lined waterfront beneath steep green hills.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 147](./art/wh147-hero.png) | ![Web copy for World History 147](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh147/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh147.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.disease.influenza-pandemic) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.disease.influenza-pandemic) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

@@ -74,17 +74,25 @@ source.wh160.ref7, source.wh160.ref2, source.wh160.ref5, source.wh160.ref6
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh160.story1 | source.wh160.ref7, source.wh160.ref2, source.wh160.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh160.story2 | source.wh160.ref7, source.wh160.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh160.story3 | source.wh160.ref7, source.wh160.ref2, source.wh160.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh160.story4 | source.wh160.ref7, source.wh160.ref2, source.wh160.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh160.story5 | source.wh160.ref7, source.wh160.ref2, source.wh160.ref5, source.wh160.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh160.clue1 | source.wh160.ref7, source.wh160.ref2, source.wh160.ref5, source.wh160.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh160.clue2 | source.wh160.ref7, source.wh160.ref2, source.wh160.ref5, source.wh160.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh160.clue3 | source.wh160.ref7, source.wh160.ref2, source.wh160.ref5, source.wh160.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh160.finding | source.wh160.ref7, source.wh160.ref2, source.wh160.ref5, source.wh160.ref6 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh160.story1 | source.wh160.ref7 | Passage — The Office of the Historian describes the Second United Front, U.S. airlifts after Japan surrendered, the 1945 talks on a single army, American aid, the Communist victories and the retreat to Taiwan. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh160.story1 | source.wh160.ref2 | Passage — The National Archives, pp. 2 and 5–7, identifies the Chongqing talks, rural support for land reform, inflation, corruption, the loss of mainland cities and the competing claim from Taiwan. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh160.story1 | source.wh160.ref3 | Passage — Bank of China, opening paragraphs and section I. The May 21 Shanghai price of 440 million gold yuan per 100 liters divided by an estimated 3.2 million grains works out to 137.5 yuan per grain. The new currency appeared in August 1948. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh160.story2 | source.wh160.ref7 | Passage — The Office of the Historian describes the Second United Front, U.S. airlifts after Japan surrendered, the 1945 talks on a single army, American aid, the Communist victories and the retreat to Taiwan. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh160.story2 | source.wh160.ref2 | Passage — The National Archives, pp. 2 and 5–7, identifies the Chongqing talks, rural support for land reform, inflation, corruption, the loss of mainland cities and the competing claim from Taiwan. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh160.story3 | source.wh160.ref7 | Passage — The Office of the Historian describes the Second United Front, U.S. airlifts after Japan surrendered, the 1945 talks on a single army, American aid, the Communist victories and the retreat to Taiwan. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh160.story3 | source.wh160.ref2 | Passage — The National Archives, pp. 2 and 5–7, identifies the Chongqing talks, rural support for land reform, inflation, corruption, the loss of mainland cities and the competing claim from Taiwan. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh160.story3 | source.wh160.ref3 | Passage — Bank of China, opening paragraphs and section I. The May 21 Shanghai price of 440 million gold yuan per 100 liters divided by an estimated 3.2 million grains works out to 137.5 yuan per grain. The new currency appeared in August 1948. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh160.story4 | source.wh160.ref7 | Passage — The Office of the Historian describes the Second United Front, U.S. airlifts after Japan surrendered, the 1945 talks on a single army, American aid, the Communist victories and the retreat to Taiwan. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh160.story4 | source.wh160.ref2 | Passage — The National Archives, pp. 2 and 5–7, identifies the Chongqing talks, rural support for land reform, inflation, corruption, the loss of mainland cities and the competing claim from Taiwan. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh160.story4 | source.wh160.ref4 | Passage — Gary J. Bjorge, pp. 22–24 on rents, land seizures, grain taxes, transport teams and recruitment pressure. Pages 91–99 describe the Xuzhou rail junction, attacks on supply routes and villagers carrying rice or wheeling artillery shells. Table 6 documents the scale of civilian transport. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh160.story5 | source.wh160.ref7 | Passage — The Office of the Historian describes the Second United Front, U.S. airlifts after Japan surrendered, the 1945 talks on a single army, American aid, the Communist victories and the retreat to Taiwan. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh160.story5 | source.wh160.ref2 | Passage — The National Archives, pp. 2 and 5–7, identifies the Chongqing talks, rural support for land reform, inflation, corruption, the loss of mainland cities and the competing claim from Taiwan. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh160.story5 | source.wh160.ref5 | Passage — Foreign Relations of the United States, 1949, vol. VIII, document 619, pp. 544–545. The translated proclamation names Mao, the capital Peking (Beijing), the foreign minister and the government’s claim to sole representation. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh160.story5 | source.wh160.ref6 | Passage — Foreign Relations of the United States, 1949, vol. VIII, document 852, p. 720. The ambassador reports that the Republic of China moved its government to Taipeh (Taipei), where its foreign ministry had operated since December 9. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -148,6 +156,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A market seller counting a thick stack of notes beside a small basket of food in a Chinese city in the late 1940s. See source.wh160.ref7, source.wh160.ref2, source.wh160.ref3.
 
+Readings for the reconstruction · [source.wh160.ref7](<https://history.state.gov/milestones/1945-1952/chinese-rev>) · [source.wh160.ref2](<https://cdn.nationalarchives.gov.uk/documents/education/the-chinese-civil-war.pdf#page=7>) · [source.wh160.ref3](<https://www.boc.cn/en/aboutboc/ab7/200809/t20080926_1601861.html>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined rice shop in Shanghai in May 1949. Soaring prices meant that even a thick stack of paper money could buy very little food. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -156,16 +166,29 @@ An imagined rice shop in Shanghai in May 1949. Soaring prices meant that even a 
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh160-hero.png) · Git blob 455630844ee32a7b3a7cb4a2fe83ffe9b517409e.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 A richly observed imagined everyday moment in a Shanghai rice shop open to a busy market lane, May 1949. Seen at the height of the customer’s shoulder across the worn wooden counter. In the very center a Chinese female vendor aged about 45 in a faded indigo cotton side-fastened jacket with sleeves rolled up, black hair pinned low, is carefully counting a surprisingly thick stack of worn muted brown-green paper banknotes held horizontally between her two hands, peeling back the top note with her thumb, her eyes downcast and brow furrowed in concentration. Keep notes impressionistic, short rectangular bills with vague engraved borders, no lettering or exact designs. Right next to her hands on the counter at center-right sits a single SMALL shallow close-woven bamboo basket heaped with luminous white uncooked rice. A few grains glint on dark wood. Make the contrast of so much money and so little rice unmistakable. A waiting customer's cropped soft silhouette in the left foreground in muted russet. At far right larger open sacks of grain and a wooden scoop in shade. Through the opening, a glimpse of backlit pedestrians in plain period clothing, old brick lanes, bicycle wheels, faded awnings. A diagonal slash of low morning sun lights the banknotes, fingers and rice against velvety cool shadow. Restrained, unposed and humane. No modern materials, propaganda motifs, identifiable portraits or text.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A seller in a dark blue jacket counts a thick stack of banknotes beside a tiny woven basket of rice. A customer waits across the wooden counter. Rights and final visual review are pending.
+Accepted for the illustrated draft. A seller in a dark blue jacket counts a thick stack of banknotes beside a tiny woven basket of rice. A customer waits across the wooden counter.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 160](./art/wh160-hero.png) | ![Web copy for World History 160](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh160/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh160.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.china.revolution-and-peoples-republic) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.china.revolution-and-peoples-republic) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

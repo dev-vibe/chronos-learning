@@ -71,17 +71,25 @@ source.wh82.ref1
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh82.story1 | source.wh82.ref1, source.wh82.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh82.story2 | source.wh82.ref1, source.wh82.ref2, source.wh82.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh82.story3 | source.wh82.ref1, source.wh82.ref3, source.wh82.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh82.story4 | source.wh82.ref1, source.wh82.ref3, source.wh82.ref4, source.wh82.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh82.story5 | source.wh82.ref1, source.wh82.ref3, source.wh82.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh82.clue1 | source.wh82.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh82.clue2 | source.wh82.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh82.clue3 | source.wh82.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh82.finding | source.wh82.ref1 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh82.story1 | source.wh82.ref1 | Passage — NCERT, Reshaping India’s Political Map, read via https://philoid.com/ncert/chapter/hees102. Figure 2.3 places Delhi, Daulatabad and Halebidu and overlays Hoysala territory in 1300 with Tughlaq territory in 1335. Rise and Fall of the Delhi Sultanate identifies five dynasties, the forced journey of over 1,000 km, the possible central-location motive and the return. Regional resistance and The Mughals cover Hoysala resistance, the Bahmani state and Panipat in 1526. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh82.story1 | source.wh82.ref3 | Passage — George Michell and Mark Zebrowski, Cambridge University Press, Historical Framework, pp. 5–7 and fig. 1. Malik Kafur recruited troops at Devagiri en route south. The hill fort became a second capital in 1327. Many migrants returned. Rebels took the treasury, reassigned provincial offices and broke with Delhi under Zafar Khan, who became sultan in 1347. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh82.story2 | source.wh82.ref1 | Passage — NCERT, Reshaping India’s Political Map, read via https://philoid.com/ncert/chapter/hees102. Figure 2.3 places Delhi, Daulatabad and Halebidu and overlays Hoysala territory in 1300 with Tughlaq territory in 1335. Rise and Fall of the Delhi Sultanate identifies five dynasties, the forced journey of over 1,000 km, the possible central-location motive and the return. Regional resistance and The Mughals cover Hoysala resistance, the Bahmani state and Panipat in 1526. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh82.story2 | source.wh82.ref2 | Passage — Daniel C. Waugh, University of Washington, first two paragraphs. The Ghurid base in Afghanistan, Aibak’s capture of Delhi in 1192 and the rise of Turkic military commanders who had been enslaved. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh82.story2 | source.wh82.ref5 | Passage — The Metropolitan Museum of Art, Heilbrunn Timeline of Art History, entry for ca. 1206. Aibak became the first sultan, followed by several dynasties through the Mughal conquest in 1526. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh82.story3 | source.wh82.ref1 | Passage — NCERT, Reshaping India’s Political Map, read via https://philoid.com/ncert/chapter/hees102. Figure 2.3 places Delhi, Daulatabad and Halebidu and overlays Hoysala territory in 1300 with Tughlaq territory in 1335. Rise and Fall of the Delhi Sultanate identifies five dynasties, the forced journey of over 1,000 km, the possible central-location motive and the return. Regional resistance and The Mughals cover Hoysala resistance, the Bahmani state and Panipat in 1526. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh82.story3 | source.wh82.ref3 | Passage — George Michell and Mark Zebrowski, Cambridge University Press, Historical Framework, pp. 5–7 and fig. 1. Malik Kafur recruited troops at Devagiri en route south. The hill fort became a second capital in 1327. Many migrants returned. Rebels took the treasury, reassigned provincial offices and broke with Delhi under Zafar Khan, who became sultan in 1347. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh82.story3 | source.wh82.ref4 | Passage — NCERT, p. 129, On horse and on foot. Ibn Battuta describes relay runners with copper bells on rods and the rapid handoff of letters. The time comparison for Sind to Delhi does not measure the route to Daulatabad. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh82.story4 | source.wh82.ref1 | Passage — NCERT, Reshaping India’s Political Map, read via https://philoid.com/ncert/chapter/hees102. Figure 2.3 places Delhi, Daulatabad and Halebidu and overlays Hoysala territory in 1300 with Tughlaq territory in 1335. Rise and Fall of the Delhi Sultanate identifies five dynasties, the forced journey of over 1,000 km, the possible central-location motive and the return. Regional resistance and The Mughals cover Hoysala resistance, the Bahmani state and Panipat in 1526. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh82.story4 | source.wh82.ref3 | Passage — George Michell and Mark Zebrowski, Cambridge University Press, Historical Framework, pp. 5–7 and fig. 1. Malik Kafur recruited troops at Devagiri en route south. The hill fort became a second capital in 1327. Many migrants returned. Rebels took the treasury, reassigned provincial offices and broke with Delhi under Zafar Khan, who became sultan in 1347. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh82.story4 | source.wh82.ref4 | Passage — NCERT, p. 129, On horse and on foot. Ibn Battuta describes relay runners with copper bells on rods and the rapid handoff of letters. The time comparison for Sind to Delhi does not measure the route to Daulatabad. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh82.story4 | source.wh82.ref5 | Passage — The Metropolitan Museum of Art, Heilbrunn Timeline of Art History, entry for ca. 1206. Aibak became the first sultan, followed by several dynasties through the Mughal conquest in 1526. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh82.story5 | source.wh82.ref1 | Passage — NCERT, Reshaping India’s Political Map, read via https://philoid.com/ncert/chapter/hees102. Figure 2.3 places Delhi, Daulatabad and Halebidu and overlays Hoysala territory in 1300 with Tughlaq territory in 1335. Rise and Fall of the Delhi Sultanate identifies five dynasties, the forced journey of over 1,000 km, the possible central-location motive and the return. Regional resistance and The Mughals cover Hoysala resistance, the Bahmani state and Panipat in 1526. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh82.story5 | source.wh82.ref3 | Passage — George Michell and Mark Zebrowski, Cambridge University Press, Historical Framework, pp. 5–7 and fig. 1. Malik Kafur recruited troops at Devagiri en route south. The hill fort became a second capital in 1327. Many migrants returned. Rebels took the treasury, reassigned provincial offices and broke with Delhi under Zafar Khan, who became sultan in 1347. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh82.story5 | source.wh82.ref5 | Passage — The Metropolitan Museum of Art, Heilbrunn Timeline of Art History, entry for ca. 1206. Aibak became the first sultan, followed by several dynasties through the Mughal conquest in 1526. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -145,6 +153,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 An ox cart loaded with household goods approaches the steep fortified hill of Daulatabad. See source.wh82.ref1, source.wh82.ref3.
 
+Readings for the reconstruction · [source.wh82.ref1](<https://www.ncert.nic.in/textbook/pdf/hees102.pdf#page=33>) · [source.wh82.ref3](<https://assets.cambridge.org/97805215/63215/sample/9780521563215wsc00.pdf#page=16>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined household approaches Daulatabad after the long journey south from Delhi in the late 1320s. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -153,19 +163,32 @@ An imagined household approaches Daulatabad after the long journey south from De
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh82-hero.png) · Git blob f259d1d6d9cc6c3d06c02abcd34d1733d68ae035.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 A household arrives at Devagiri, newly renamed Daulatabad in the western Deccan, India, circa 1327. We stand just off a rutted earth track behind and to one side of a single rough teak two-wheeled Indian bullock cart, traveling diagonally from left toward the center right and away from us. In the center left the tall wooden spoked wheel and the household's bundled belongings, a rolled reed sleeping mat, smoke-dark clay water pot and small wooden chest tied down with rough rope. A yoked pair of pale gray humped Indian oxen with curved horns leans forward in the center, drawing the cart toward a bend in the road. A brown-skinned traveler with a cream cotton turban and short plain cotton tunic guides them on foot. A young woman walking beside the cart in a madder-red draped cotton sari with a narrow ochre border, hair half covered, raises her hand to shield her gaze as she looks up at their destination. Suggest the weariness and wonder of a very long journey, faces glimpsed only in profile or from behind. 
 
 Ahead just right of center, looming out of violet haze, a single extraordinary steep conical hill of dark Deccan basalt rises abruptly from the plain, a sheer scarp around the lower rock, a modest line of squared stone defenses at the top and a fortified town of low flat-roofed houses at its foot. Early fourteenth century, before the famous minaret or later palace was built. No towers with pointed roofs, no European castle, no Mughal domes. A broad expanse of austere ochre fields and scattered thorn trees extends on either side. A shaft of late sunlight under a slate blue rain cloud turns the dust beneath the animals' hooves to luminous gold and catches the woman's red cloth. Original imagined reconstruction, no exact replica or portrait.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A woman in red shades her eyes beside an ox cart piled with bedding, a jar and a chest. A fort crowns the steep hill ahead. Rights and final visual review are pending.
+Accepted for the illustrated draft. A woman in red shades her eyes beside an ox cart piled with bedding, a jar and a chest. A fort crowns the steep hill ahead.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 82](./art/wh82-hero.png) | ![Web copy for World History 82](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh82/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh82.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.india.delhi-sultanate) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.india.delhi-sultanate) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

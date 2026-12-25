@@ -80,17 +80,28 @@ source.wh107.ref3, source.wh107.ref5
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh107.story1 | source.wh107.ref2, source.wh107.ref4, source.wh107.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh107.story2 | source.wh107.ref1, source.wh107.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh107.story3 | source.wh107.ref1, source.wh107.ref2, source.wh107.ref4, source.wh107.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh107.story4 | source.wh107.ref2, source.wh107.ref4, source.wh107.ref5, source.wh107.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh107.story5 | source.wh107.ref1, source.wh107.ref2, source.wh107.ref3, source.wh107.ref7, source.wh107.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh107.clue1 | source.wh107.ref3, source.wh107.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh107.clue2 | source.wh107.ref3, source.wh107.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh107.clue3 | source.wh107.ref3, source.wh107.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh107.finding | source.wh107.ref3, source.wh107.ref5 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh107.story1 | source.wh107.ref2 | Passage — Page 3 covers coastal and inland ship money and the 1637 challenge. Pages 8–9 and 13–14 explain the dispute over command of troops for Ireland and Scottish resistance to changes in worship. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh107.story1 | source.wh107.ref4 | Passage — Printed pages 3–7 describe the forced loan, Hampden’s detention, the petition, successive ship writs, St. John’s peacetime argument, the seven-to-five result and the Scottish war. The account is commemorative. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh107.story1 | source.wh107.ref5 | Passage — Introduction on ship money, the Petition of Right and documents 20–22 give the royal question, preliminary opinion, November 1637 defense and Berkeley’s discussion of Hampden’s 20s. Document 36, sections I–II, records the majority’s reasoning, the 1641 reversal and cancellation of proceedings. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh107.story2 | source.wh107.ref1 | Passage — The two paragraphs below the banner interview cover wartime taxes, imprisonment without trial, the petition, dissolution in 1629 and the causes of war in 1642. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh107.story2 | source.wh107.ref4 | Passage — Printed pages 3–7 describe the forced loan, Hampden’s detention, the petition, successive ship writs, St. John’s peacetime argument, the seven-to-five result and the Scottish war. The account is commemorative. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh107.story3 | source.wh107.ref1 | Passage — The two paragraphs below the banner interview cover wartime taxes, imprisonment without trial, the petition, dissolution in 1629 and the causes of war in 1642. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh107.story3 | source.wh107.ref2 | Passage — Page 3 covers coastal and inland ship money and the 1637 challenge. Pages 8–9 and 13–14 explain the dispute over command of troops for Ireland and Scottish resistance to changes in worship. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh107.story3 | source.wh107.ref4 | Passage — Printed pages 3–7 describe the forced loan, Hampden’s detention, the petition, successive ship writs, St. John’s peacetime argument, the seven-to-five result and the Scottish war. The account is commemorative. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh107.story3 | source.wh107.ref5 | Passage — Introduction on ship money, the Petition of Right and documents 20–22 give the royal question, preliminary opinion, November 1637 defense and Berkeley’s discussion of Hampden’s 20s. Document 36, sections I–II, records the majority’s reasoning, the 1641 reversal and cancellation of proceedings. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh107.story4 | source.wh107.ref2 | Passage — Page 3 covers coastal and inland ship money and the 1637 challenge. Pages 8–9 and 13–14 explain the dispute over command of troops for Ireland and Scottish resistance to changes in worship. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh107.story4 | source.wh107.ref4 | Passage — Printed pages 3–7 describe the forced loan, Hampden’s detention, the petition, successive ship writs, St. John’s peacetime argument, the seven-to-five result and the Scottish war. The account is commemorative. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh107.story4 | source.wh107.ref5 | Passage — Introduction on ship money, the Petition of Right and documents 20–22 give the royal question, preliminary opinion, November 1637 defense and Berkeley’s discussion of Hampden’s 20s. Document 36, sections I–II, records the majority’s reasoning, the 1641 reversal and cancellation of proceedings. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh107.story4 | source.wh107.ref6 | Passage — The passage around note 476 on Viscount Saye and Sele distinguishes the 1638 outcome of Hampden’s test case and gives the division of the judges. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh107.story5 | source.wh107.ref1 | Passage — The two paragraphs below the banner interview cover wartime taxes, imprisonment without trial, the petition, dissolution in 1629 and the causes of war in 1642. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh107.story5 | source.wh107.ref2 | Passage — Page 3 covers coastal and inland ship money and the 1637 challenge. Pages 8–9 and 13–14 explain the dispute over command of troops for Ireland and Scottish resistance to changes in worship. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh107.story5 | source.wh107.ref3 | Passage — The University of Chicago Press transcription of section 4 gives both the parliamentary grant requirement and the limits on the duration and manner of collection. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh107.story5 | source.wh107.ref7 | Passage — Opening and “Raising money for war” date the war with France and explain how the Commons kept William III dependent on frequent meetings for war funding. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh107.story5 | source.wh107.ref8 | Passage — “Ancient voting rights in England” sets out county freehold requirements and the differing qualifications in boroughs, explaining why paying taxes alone conferred no vote. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -154,6 +165,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 John Hampden faces the judges in a crowded English courtroom as a clerk unrolls the demand for money. See source.wh107.ref2, source.wh107.ref4, source.wh107.ref5.
 
+Readings for the reconstruction · [source.wh107.ref2](<https://cdn.nationalarchives.gov.uk/documents/education/civil-war-people.pdf#page=3>) · [source.wh107.ref4](<https://www.hsc.edu/documents/alumni/record/2015Jan.pdf#page=6>) · [source.wh107.ref5](<https://constitution.org/1-History/eng/conpur.htm>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined scene at the 1637 ship money hearing. The demand against John Hampden was for twenty shillings. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -162,17 +175,30 @@ An imagined scene at the 1637 ship money hearing. The demand against John Hampde
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh107-hero.png) · Git blob 03ae3314c8cf8f2dd284256bcb8a9a1329af2704.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 The ship money hearing in England, Westminster, November 1637. A fresh imagined moment viewed from just behind the shoulders of the listeners at the crowded oak bar of the Court of Exchequer Chamber. Show the weight of a tiny tax demand. At center-left, standing just behind the oak rail, the mid-40s Buckinghamshire landowner John Hampden seen in three-quarter back profile, bareheaded with ear-length wavy natural chestnut hair, neat moustache and short beard, fitted black wool doublet with a broad soft white linen falling collar. Quiet but resolute, his gaze is trained on the judges slightly above him to the right. In the very center a seated black-robed clerk bends intently forward unrolling a small roll of pale parchment with both hands across the oak desk in the light. Just opposite, at center-right, a row of grave English judges in deep madder red robes, white coifs under close-fitting black caps and linen ruffs behind a raised wooden bench. One leans forward to study the demand. Their colleagues recede into the tobacco-brown darkness. Court observers in dark sober clothing press in at the edges, partly obscuring the view, faces curious, not posing. The parchment glows with luminous creamy impasto, echoed in the collars. A low shaft of winter light from a high leaded window to the left cuts through dusty air and grazes oak paneling and the listeners' faces. Restrained drama, unresolved tension, human scale. Entirely original historical evocation, imagined faces, no portrait likenesses, no exact replica. No powdered wigs, gavels, modern dress or modern furnishings.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Hampden grips a wooden rail as a clerk unrolls a pale document before judges in red robes in a crowded courtroom. Rights and final visual review are pending.
+Accepted for the illustrated draft. Hampden grips a wooden rail as a clerk unrolls a pale document before judges in red robes in a crowded courtroom.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 107](./art/wh107-hero.png) | ![Web copy for World History 107](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh107/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh107.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.states.taxation-war-and-constitutions) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.states.taxation-war-and-constitutions) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

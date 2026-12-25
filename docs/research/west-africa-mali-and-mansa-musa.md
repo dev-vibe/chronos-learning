@@ -71,17 +71,20 @@ source.wh84.ref1, source.wh84.ref2, source.wh84.ref3, source.wh84.ref4
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh84.story1 | source.wh84.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh84.story2 | source.wh84.ref1, source.wh84.ref2, source.wh84.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh84.story3 | source.wh84.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh84.story4 | source.wh84.ref1, source.wh84.ref2, source.wh84.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh84.story5 | source.wh84.ref3, source.wh84.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh84.clue1 | source.wh84.ref1, source.wh84.ref2, source.wh84.ref3, source.wh84.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh84.clue2 | source.wh84.ref1, source.wh84.ref2, source.wh84.ref3, source.wh84.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh84.clue3 | source.wh84.ref1, source.wh84.ref2, source.wh84.ref3, source.wh84.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh84.finding | source.wh84.ref1, source.wh84.ref2, source.wh84.ref3, source.wh84.ref4 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh84.story1 | source.wh84.ref1 | Passage — Boston University African Studies Center, introduction and first three paragraphs of al-Umari’s account, citing Levtzion and Hopkins, pp. 269–273. The official recalls the interpreter, gifts, invitation, whisper, bow, seating and horses. His explanation of Musa’s reluctance is an inference. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh84.story2 | source.wh84.ref1 | Passage — Boston University African Studies Center, introduction and first three paragraphs of al-Umari’s account, citing Levtzion and Hopkins, pp. 269–273. The official recalls the interpreter, gifts, invitation, whisper, bow, seating and horses. His explanation of Musa’s reluctance is an inference. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh84.story2 | source.wh84.ref2 | Passage — Metropolitan Museum of Art, sections on Ghana and the Mali Empire. Caravans, demand for gold for coinage, salt, the Cairo visit and the 1375 depiction of a ruler holding a nugget. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh84.story2 | source.wh84.ref5 | Passage — UC Davis History Project, pp. 12–13, SoE4.4 on the empire’s growth, trade profits, pilgrimage and travel for study. Page 15, SoE4.5, Artifact 2, describes studying with a teacher at Sankore and subjects including astronomy. Page 33 identifies the Sahel. Page 2 describes camel transport of salt slabs. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh84.story3 | source.wh84.ref1 | Passage — Boston University African Studies Center, introduction and first three paragraphs of al-Umari’s account, citing Levtzion and Hopkins, pp. 269–273. The official recalls the interpreter, gifts, invitation, whisper, bow, seating and horses. His explanation of Musa’s reluctance is an inference. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh84.story4 | source.wh84.ref1 | Passage — Boston University African Studies Center, introduction and first three paragraphs of al-Umari’s account, citing Levtzion and Hopkins, pp. 269–273. The official recalls the interpreter, gifts, invitation, whisper, bow, seating and horses. His explanation of Musa’s reluctance is an inference. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh84.story4 | source.wh84.ref2 | Passage — Metropolitan Museum of Art, sections on Ghana and the Mali Empire. Caravans, demand for gold for coinage, salt, the Cairo visit and the 1375 depiction of a ruler holding a nugget. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh84.story4 | source.wh84.ref4 | Passage — UC Davis History Project, Sites of Encounter in the Medieval World, Majorca, p. 26, SoE5.7, Photograph 4/26. Dates production of the atlas on Majorca (Mallorca) to 1375. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh84.story5 | source.wh84.ref3 | Passage — Description and Brief synthesis, paragraphs 1–6. Trade in manuscripts, gold and salt, Sankore and the 15th–16th century peak of learning, earthen mosques, rebuilding and Sidi Yahia’s construction around 1400. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh84.story5 | source.wh84.ref5 | Passage — UC Davis History Project, pp. 12–13, SoE4.4 on the empire’s growth, trade profits, pilgrimage and travel for study. Page 15, SoE4.5, Artifact 2, describes studying with a teacher at Sankore and subjects including astronomy. Page 33 identifies the Sahel. Page 2 describes camel transport of salt slabs. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -145,6 +148,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A formally dressed West African royal party waits at the entrance to a high audience hall in Cairo. See source.wh84.ref1.
 
+Readings for the reconstruction · [source.wh84.ref1](<https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_mali/>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined moment at Cairo’s citadel in 1324 as Mansa Musa and his party prepare to meet the sultan of Egypt. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -153,16 +158,29 @@ An imagined moment at Cairo’s citadel in 1324 as Mansa Musa and his party prep
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh84-hero.png) · Git blob 0dfb72d6da91ec84ef28ba2b4ac3c8b110ffafac.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 Cairo citadel, Egypt in 1324. A formally dressed West African royal party has come all the way from the Mali Empire and is waiting at the threshold of a high Mamluk audience hall. Paint the tense, hushed pause before an important greeting. Look diagonally across the threshold from a few paces behind the party. Central focus, one tall dignified Black West African ruler in sumptuous deep indigo woven robes with restrained gold embroidered edging, ivory cloth head wrap, seen from three-quarter back with a glimpse of his cheek. Beside him a dark-skinned companion in russet turns to him to consult, while a Cairene court official in a long sage robe and white turban extends a hand toward the hall beyond. Two or three attendants in beautiful understated robes recede into cool shadow at left. Balance the intimacy of these figures against the enormous scale of the open portal. Glints on bronze-studded dark timber doors, sandstone and dark red courses around a soaring pointed arch, bands of geometric marble inlay, high shafts of Egyptian sunlight on dusty paving and carpets beyond, tiny figures deep in the chamber. A warm slanting stripe of light across the threshold separates the two parties. Invent plausible details, no identifiable portraits, no exact replica, no European crowns, no weapons, no text.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A king in blue and gold pauses with his companions at tall studded doors. An official gestures toward a seated figure across a sunlit hall. Rights and final visual review are pending.
+Accepted for the illustrated draft. A king in blue and gold pauses with his companions at tall studded doors. An official gestures toward a seated figure across a sunlit hall.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 84](./art/wh84-hero.png) | ![Web copy for World History 84](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh84/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh84.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.west-africa.mali-and-mansa-musa) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.west-africa.mali-and-mansa-musa) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

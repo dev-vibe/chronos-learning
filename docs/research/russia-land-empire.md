@@ -65,17 +65,19 @@ source.wh105.ref4, source.wh105.ref5
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh105.story1 | source.wh105.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh105.story2 | source.wh105.ref4, source.wh105.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh105.story3 | source.wh105.ref4, source.wh105.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh105.story4 | source.wh105.ref4, source.wh105.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh105.story5 | source.wh105.ref4, source.wh105.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh105.clue1 | source.wh105.ref4, source.wh105.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh105.clue2 | source.wh105.ref4, source.wh105.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh105.clue3 | source.wh105.ref4, source.wh105.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh105.finding | source.wh105.ref4, source.wh105.ref5 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh105.story1 | source.wh105.ref4 | Passage — Pages 55–56 cover fur markets and barter. Pages 64–66 describe Sakha land use, the Lena expedition, its supplies and duration, the inventory, packing in forties, coats, hostages and Ineno-Oiun’s capture and payment (notes 13–16). Pages 69–70 describe annual tribute, showing hostages, gifts and sales of surplus. Page 73 covers winter hunting. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh105.story2 | source.wh105.ref4 | Passage — Pages 55–56 cover fur markets and barter. Pages 64–66 describe Sakha land use, the Lena expedition, its supplies and duration, the inventory, packing in forties, coats, hostages and Ineno-Oiun’s capture and payment (notes 13–16). Pages 69–70 describe annual tribute, showing hostages, gifts and sales of surplus. Page 73 covers winter hunting. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh105.story2 | source.wh105.ref5 | Passage — Section 2, printed page 50, traces eastward expansion from the Urals to the Lena and Okhotsk, explains river transport and describes commanders taking family members hostage to secure tribute. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh105.story3 | source.wh105.ref4 | Passage — Pages 55–56 cover fur markets and barter. Pages 64–66 describe Sakha land use, the Lena expedition, its supplies and duration, the inventory, packing in forties, coats, hostages and Ineno-Oiun’s capture and payment (notes 13–16). Pages 69–70 describe annual tribute, showing hostages, gifts and sales of surplus. Page 73 covers winter hunting. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh105.story3 | source.wh105.ref5 | Passage — Section 2, printed page 50, traces eastward expansion from the Urals to the Lena and Okhotsk, explains river transport and describes commanders taking family members hostage to secure tribute. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh105.story4 | source.wh105.ref4 | Passage — Pages 55–56 cover fur markets and barter. Pages 64–66 describe Sakha land use, the Lena expedition, its supplies and duration, the inventory, packing in forties, coats, hostages and Ineno-Oiun’s capture and payment (notes 13–16). Pages 69–70 describe annual tribute, showing hostages, gifts and sales of surplus. Page 73 covers winter hunting. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh105.story4 | source.wh105.ref3 | Passage — Chapter 11, opening two paragraphs, describes Sakha horse husbandry and the shift by some Indigenous hunters from hunting for food to pursuing sable for yasak across northeastern Siberia. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh105.story5 | source.wh105.ref4 | Passage — Pages 55–56 cover fur markets and barter. Pages 64–66 describe Sakha land use, the Lena expedition, its supplies and duration, the inventory, packing in forties, coats, hostages and Ineno-Oiun’s capture and payment (notes 13–16). Pages 69–70 describe annual tribute, showing hostages, gifts and sales of surplus. Page 73 covers winter hunting. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh105.story5 | source.wh105.ref5 | Passage — Section 2, printed page 50, traces eastward expansion from the Urals to the Lena and Okhotsk, explains river transport and describes commanders taking family members hostage to secure tribute. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -139,6 +141,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A Russian clerk counts folded sable pelts inside a rough timber fort on the Lena while Sakha visitors wait. See source.wh105.ref4.
 
+Readings for the reconstruction · [source.wh105.ref4](<https://content.ucpress.edu/chapters/12780.ch02.pdf#page=11>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined count of sable pelts at a Russian fort on the Lena River in the 1630s. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -147,17 +151,30 @@ An imagined count of sable pelts at a Russian fort on the Lena River in the 1630
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh105-hero.png) · Git blob f24c0b4cf673b30f7aedba4ea753463a95f00077.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 Inside a rough timber fort overlooking the Lena River in eastern Siberia in the 1630s, a Russian clerk counts folded sable pelts while two adult Sakha visitors wait. Imagine an intimate view across the corner of the counting table at a seated person's eye height, framed by a shadowed log wall. The three adults in a compact triangle. Just left of centre a seated brown-bearded Russian clerk in plain dull madder-red wool caftan over a linen shirt lifts one small folded supple dark brown sable fur from a neat low stack, looking down intently. A sheet of paper and inkpot lie beside him. At centre right, two Sakha men of distinct ages from the Lena valley, in simple well-made belted tawny hide coats with narrow dark fur edging, one wearing a low rounded fur-trimmed cap. The older man leans in to watch the count, the other looks quietly past the clerk into the shadows. Observe their faces with dignity and individuality. Stillness and tension, no weapons or violence. Light from an open doorway skims the faces, knuckles and soft dark hairs of the fur. Through the opening we glimpse a wooden palisade and a distant sliver of blue-grey river below yellow autumn larches. Quiet expanse of timber and deep cool shadow at the outside edges. All are imagined people, no identifiable portraits, no modern items, no fantasy details or costume spectacle.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A bearded clerk in red lifts a dark pelt from a stack as two Sakha men wait across the table. A river is visible beyond the wooden fort. Rights and final visual review are pending.
+Accepted for the illustrated draft. A bearded clerk in red lifts a dark pelt from a stack as two Sakha men wait across the table. A river is visible beyond the wooden fort.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 105](./art/wh105-hero.png) | ![Web copy for World History 105](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh105/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh105.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.russia.land-empire) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.russia.land-empire) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

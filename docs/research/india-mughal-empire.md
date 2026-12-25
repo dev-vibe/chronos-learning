@@ -71,17 +71,23 @@ source.wh102.ref6, source.wh102.ref4
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh102.story1 | source.wh102.ref6, source.wh102.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh102.story2 | source.wh102.ref2, source.wh102.ref4, source.wh102.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh102.story3 | source.wh102.ref6, source.wh102.ref3, source.wh102.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh102.story4 | source.wh102.ref3, source.wh102.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh102.story5 | source.wh102.ref6, source.wh102.ref3, source.wh102.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh102.clue1 | source.wh102.ref6, source.wh102.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh102.clue2 | source.wh102.ref6, source.wh102.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh102.clue3 | source.wh102.ref6, source.wh102.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh102.finding | source.wh102.ref6, source.wh102.ref4 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh102.story1 | source.wh102.ref6 | Passage — NCERT, Themes in Indian History II, §§5–6, pp. 211–214, on markets, armed landholders, revenue assignments, assessed jama, collected hasil and payment in kind. Section 8, pp. 217–220, identifies Abu’l Fazl, district columns 3 and 4, uneven reporting and prices concentrated near Agra. Timeline p. 221 dates Akbar’s reign. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh102.story1 | source.wh102.ref4 | Passage — H. S. Jarrett translation, printed pp. 61–62, ‘The Tanáb’ and ‘The Bigha’, on dew, deliberate wetting, bamboo, rings and area units. Printed p. 166, Sarkár of Kálinjar, Shádípúr row 62,755 bighas 15 biswas and 2,798,329½ dams, Máudhá row 62,530 bighas 7 biswas and 2,998,062 dams. Activity rounds land to hundreds and cash to tenths of a million. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh102.story2 | source.wh102.ref2 | Passage — NCERT, India, PDF p. 35, paragraph beginning with Todar Mal’s appointment as finance minister, ties crop yield and price surveys to assessment and land surveys. Regional coverage is qualified using refs 1 and 5. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh102.story2 | source.wh102.ref4 | Passage — H. S. Jarrett translation, printed pp. 61–62, ‘The Tanáb’ and ‘The Bigha’, on dew, deliberate wetting, bamboo, rings and area units. Printed p. 166, Sarkár of Kálinjar, Shádípúr row 62,755 bighas 15 biswas and 2,798,329½ dams, Máudhá row 62,530 bighas 7 biswas and 2,998,062 dams. Activity rounds land to hundreds and cash to tenths of a million. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh102.story2 | source.wh102.ref5 | Passage — NCERT, Our Pasts II, chapter 4, pp. 41–43, passages on relations with Rajputs, mansabdars and jagirdars, and ‘Zabt and Zamindars’. These support resistance and marriage alliances, pay through revenue assignments, the ten-year survey, local crop rates and limits of geographic coverage. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh102.story3 | source.wh102.ref6 | Passage — NCERT, Themes in Indian History II, §§5–6, pp. 211–214, on markets, armed landholders, revenue assignments, assessed jama, collected hasil and payment in kind. Section 8, pp. 217–220, identifies Abu’l Fazl, district columns 3 and 4, uneven reporting and prices concentrated near Agra. Timeline p. 221 dates Akbar’s reign. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh102.story3 | source.wh102.ref3 | Passage — OpenStax, World History II, ‘The Mughal Empire’, paragraphs on Akbar before and after Fig. 2.4. Describes local rulers retaining land, Hindu and Muslim appointments, cavalry duties, revenue rights, Jesuit participants in debates and relief during drought or other disasters. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh102.story3 | source.wh102.ref5 | Passage — NCERT, Our Pasts II, chapter 4, pp. 41–43, passages on relations with Rajputs, mansabdars and jagirdars, and ‘Zabt and Zamindars’. These support resistance and marriage alliances, pay through revenue assignments, the ten-year survey, local crop rates and limits of geographic coverage. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh102.story4 | source.wh102.ref3 | Passage — OpenStax, World History II, ‘The Mughal Empire’, paragraphs on Akbar before and after Fig. 2.4. Describes local rulers retaining land, Hindu and Muslim appointments, cavalry duties, revenue rights, Jesuit participants in debates and relief during drought or other disasters. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh102.story4 | source.wh102.ref5 | Passage — NCERT, Our Pasts II, chapter 4, pp. 41–43, passages on relations with Rajputs, mansabdars and jagirdars, and ‘Zabt and Zamindars’. These support resistance and marriage alliances, pay through revenue assignments, the ten-year survey, local crop rates and limits of geographic coverage. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh102.story5 | source.wh102.ref6 | Passage — NCERT, Themes in Indian History II, §§5–6, pp. 211–214, on markets, armed landholders, revenue assignments, assessed jama, collected hasil and payment in kind. Section 8, pp. 217–220, identifies Abu’l Fazl, district columns 3 and 4, uneven reporting and prices concentrated near Agra. Timeline p. 221 dates Akbar’s reign. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh102.story5 | source.wh102.ref3 | Passage — OpenStax, World History II, ‘The Mughal Empire’, paragraphs on Akbar before and after Fig. 2.4. Describes local rulers retaining land, Hindu and Muslim appointments, cavalry duties, revenue rights, Jesuit participants in debates and relief during drought or other disasters. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh102.story5 | source.wh102.ref4 | Passage — H. S. Jarrett translation, printed pp. 61–62, ‘The Tanáb’ and ‘The Bigha’, on dew, deliberate wetting, bamboo, rings and area units. Printed p. 166, Sarkár of Kálinjar, Shádípúr row 62,755 bighas 15 biswas and 2,798,329½ dams, Máudhá row 62,530 bighas 7 biswas and 2,998,062 dams. Activity rounds land to hundreds and cash to tenths of a million. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -145,6 +151,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A surveyor and assistants measure a cultivated field as a scribe records figures under the edge of a shade cloth. See source.wh102.ref6, source.wh102.ref4.
 
+Readings for the reconstruction · [source.wh102.ref6](<https://ncert.nic.in/textbook/pdf/lehs204.pdf#page=18>) · [source.wh102.ref4](<https://admin.pmml.gov.in/uploads/cms/documents/rare_books/1789040741_16680689556215--1662356123033Ain-I-Akbari_%282%29.pdf#page=184>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined field survey in northern India around 1590. Iron rings linked bamboo rods into a long measure. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -153,17 +161,30 @@ An imagined field survey in northern India around 1590. Iron rings linked bamboo
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh102-hero.png) · Git blob e76707d60bafcfb98c7bad65888b51fe0cbff73d.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 Original imagined scene, a Mughal survey of a wheat field near Agra on the flat alluvial plain of northern India around 1590. Seen at the level of the wheat heads from beneath the edge of a simple, warm ochre cotton awning on the right. A shaft of low morning light just catches a line of slender straight yellow bamboo measuring rods joined end to end by small dark iron rings, laid flat on a bare narrow bank beside the green-gold crop. At the center a surveyor in a dusty indigo cross-wrapped cotton jama, cloth sash and pale small wrapped turban bends to check where the measure meets a wooden peg. Further down the same line to his left two barefoot assistants in plain ivory cotton dhotis and close-tied rust and cream headcloths, one kneeling to steady the far end, one standing expectantly. Within the central group at right in half-shadow, a seated scribe in profile with a close turban and madder red cotton wrap coat carefully marks a cream sheet resting on a little lap board with a reed pen. Four people, anonymous, distinct natural South Asian faces and postures, attention on their shared task. Sunlit haze in distant trees, humble mud buildings fading to silver, glints of dew on wheat. Deep cool shadows, gleaming amber rim light on the hands, a palpable stillness. Brushwork broad at the edges. No modern tools, no portraits, no monuments, no palace, no writing visible.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A surveyor kneels beside a wooden peg as two assistants line up a bamboo measure along a wheat field. A scribe writes under a yellow awning. Rights and final visual review are pending.
+Accepted for the illustrated draft. A surveyor kneels beside a wooden peg as two assistants line up a bamboo measure along a wheat field. A scribe writes under a yellow awning.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 102](./art/wh102-hero.png) | ![Web copy for World History 102](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh102/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh102.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.india.mughal-empire) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.india.mughal-empire) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

@@ -81,18 +81,20 @@ source.wh93.ref4, source.wh93.ref5, source.wh93.ref6
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh93.story1 | source.wh93.ref1, source.wh93.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh93.story2 | source.wh93.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh93.story3 | source.wh93.ref2, source.wh93.ref4, source.wh93.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh93.story4 | source.wh93.ref3, source.wh93.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh93.story5 | source.wh93.ref3, source.wh93.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh93.clue1 | source.wh93.ref4, source.wh93.ref5, source.wh93.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh93.clue2 | source.wh93.ref4, source.wh93.ref5, source.wh93.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh93.clue3 | source.wh93.ref4, source.wh93.ref5, source.wh93.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh93.clue4 | source.wh93.ref4, source.wh93.ref5, source.wh93.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh93.finding | source.wh93.ref4, source.wh93.ref5, source.wh93.ref6 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh93.story1 | source.wh93.ref1 | Passage — Opening paragraph and “Silk Trade and Production,” first three paragraphs. Northern Iranian thread, state scales, Italian buyers, Bursa velvet, metal threads and the mid-sixteenth-century disruption. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh93.story1 | source.wh93.ref4 | Passage — Archnet site description, paragraphs 1–3. Bayezid II’s 1490–91 commission, Istanbul beneficiary, two-story arcade, elevated octagonal mosque and adjoining stable yard. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh93.story2 | source.wh93.ref1 | Passage — Opening paragraph and “Silk Trade and Production,” first three paragraphs. Northern Iranian thread, state scales, Italian buyers, Bursa velvet, metal threads and the mid-sixteenth-century disruption. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh93.story3 | source.wh93.ref2 | Passage — Final two paragraphs on the Süleymaniye complex and commercial properties supporting schools and soup kitchens. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh93.story3 | source.wh93.ref4 | Passage — Archnet site description, paragraphs 1–3. Bayezid II’s 1490–91 commission, Istanbul beneficiary, two-story arcade, elevated octagonal mosque and adjoining stable yard. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh93.story3 | source.wh93.ref7 | Passage — Kayhan Orbay, pp. 87–88 on charitable services and leases, discussion of Table I on urban rents as a minor share of income, and pp. 114–15 on rice, honey and other kitchen expenses. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh93.story4 | source.wh93.ref3 | Passage — “Culture and Society,” paragraphs after Figure 4.12 on local religious authority, enslavement, conversion, Janissaries and palace training. “Science and Technology” identifies charitable endowments in Istanbul. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh93.story4 | source.wh93.ref6 | Passage — Discussion around notes 41–43 on Serbian Orthodox authority after 1557 and notes 64–70 on specific cases, limited evidence for regular courts and Christian use of Ottoman judges. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh93.story5 | source.wh93.ref3 | Passage — “Culture and Society,” paragraphs after Figure 4.12 on local religious authority, enslavement, conversion, Janissaries and palace training. “Science and Technology” identifies charitable endowments in Istanbul. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh93.story5 | source.wh93.ref5 | Passage — Gülay Yılmaz, Bursa decree on hiding children and conclusion on selection and transfer, discussion around notes 24–28 and “Runaways,” then “A Closer Look at the Boys from Bursa” and the paragraph before “The Ages of the Boys.” Covers family resistance, willing applicants, red clothing, names and scars. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -156,6 +158,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Travelers lead pack animals under the vaulted gateway of a Bursa inn as workers unload bundles of Iranian silk. See source.wh93.ref1, source.wh93.ref4.
 
+Readings for the reconstruction · [source.wh93.ref1](<https://www.metmuseum.org/fr/essays/silks-from-ottoman-turkey>) · [source.wh93.ref4](<https://next.archnet.org/sites/2759>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined arrival at a Bursa inn around 1530. Workers unload raw silk from Iran beneath two levels of arched galleries. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -164,16 +168,29 @@ An imagined arrival at a Bursa inn around 1530. Workers unload raw silk from Ira
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh93-hero.png) · Git blob a932440afb7d7900a04bdb75e46f3c15cb6cc083.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 Arrival at a busy Ottoman silk merchants’ inn in Bursa in northwest Anatolia about 1530. Seen obliquely from the cool shaded edge of the courtyard at eye height, a beautiful space of buff limestone and courses of red brick with a deep vaulted gateway. Through the arch at left of center, a traveler leads a long-eared mule by a loose rope into the light, a second laden pack animal behind him. The human center of the picture is a moment of shared weight. On the near flank of the first mule two adult porters steady a compact canvas-wrapped, cord-tied bale of Iranian silk as they lift it off a wood pack saddle. A loose fold of sacking reveals soft luminous ivory skeins of undyed silk catching one shaft of late sunshine. Sincere gestures, distinctive profiles of ordinary Anatolian and Iranian men, small wrapped linen turbans, felt caps, belted indigo and faded madder coats, work shirts, baggy trousers, simple leather shoes. Farther right two receding levels of arched galleries, dark timber doors, a few distant traders in shade. Deep umber, plum violet and teal shadows against sunlit ochres. Emphasize the tilt of the bale and the men's attention to their work. An imaginative reconstruction, no recognizable portraits or exact replica.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Two porters lift a rope-bound bale of pale silk from a mule as another loaded animal passes through a brick arch into the inn’s courtyard. Rights and final visual review are pending.
+Accepted for the illustrated draft. Two porters lift a rope-bound bale of pale silk from a mule as another loaded animal passes through a brick arch into the inn’s courtyard.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 93](./art/wh93-hero.png) | ![Web copy for World History 93](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh93/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh93.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.ottomans.imperial-crossroads) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.ottomans.imperial-crossroads) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

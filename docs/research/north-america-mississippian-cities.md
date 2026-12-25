@@ -80,17 +80,23 @@ source.wh73.ref2, source.wh73.ref3, source.wh73.ref6, source.wh73.ref7
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh73.story1 | source.wh73.ref1, source.wh73.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh73.story2 | source.wh73.ref1, source.wh73.ref2, source.wh73.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh73.story3 | source.wh73.ref2, source.wh73.ref6, source.wh73.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh73.story4 | source.wh73.ref3, source.wh73.ref6, source.wh73.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh73.story5 | source.wh73.ref5, source.wh73.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh73.clue1 | source.wh73.ref2, source.wh73.ref3, source.wh73.ref6, source.wh73.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh73.clue2 | source.wh73.ref2, source.wh73.ref3, source.wh73.ref6, source.wh73.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh73.clue3 | source.wh73.ref2, source.wh73.ref3, source.wh73.ref6, source.wh73.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh73.finding | source.wh73.ref2, source.wh73.ref3, source.wh73.ref6, source.wh73.ref7 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh73.story1 | source.wh73.ref1 | Passage — Opening English description, paragraphs 1–2, gives the location near St. Louis, surrounding villages, peak population estimate and 30-meter height of Monks Mound. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh73.story1 | source.wh73.ref4 | Passage — M. Wiant’s photograph caption identifies distinct basketloads of sediment in the east face trench profile. See also McGimsey and Wiant, 1984, figure 8, page 13. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh73.story2 | source.wh73.ref1 | Passage — Opening English description, paragraphs 1–2, gives the location near St. Louis, surrounding villages, peak population estimate and 30-meter height of Monks Mound. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh73.story2 | source.wh73.ref2 | Passage — Second paragraph reports direct radiocarbon dating of charred kernels from homes and shrines and rapid urban expansion beginning around 1050 CE. Summarizes the same research as refs 3 and 6. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh73.story2 | source.wh73.ref5 | Passage — Page 10, description of the central plaza and surrounding neighborhoods, followed by Cahokia Lifeways on rural farm households, stone hoes, pottery and storage pits in house floors and yards. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh73.story3 | source.wh73.ref2 | Passage — Second paragraph reports direct radiocarbon dating of charred kernels from homes and shrines and rapid urban expansion beginning around 1050 CE. Summarizes the same research as refs 3 and 6. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh73.story3 | source.wh73.ref6 | Passage — Opening methods paragraphs explain carbon ratios in food, bones and teeth. Kristin Hedman reports a sharp change around 950–1000 CE in the sample of 108 people. Thomas Emerson places rapid urban growth around 1050 CE. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh73.story3 | source.wh73.ref7 | Passage — Mary L. Simon, results immediately before Table 2, identifies two kernels and one cupule among six additional samples, all three after 900 CE. Considerations for Evaluating Maize Macroremains explains how later plants can enter older deposits. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh73.story4 | source.wh73.ref3 | Passage — Emerson and colleagues, abstract, sentences 3–7, link directly dated plants and dietary isotope evidence to a rapid increase in maize use beginning around 900 CE and propose that cultivation helped sustain urban growth alongside other changes. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh73.story4 | source.wh73.ref6 | Passage — Opening methods paragraphs explain carbon ratios in food, bones and teeth. Kristin Hedman reports a sharp change around 950–1000 CE in the sample of 108 people. Thomas Emerson places rapid urban growth around 1050 CE. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh73.story4 | source.wh73.ref8 | Passage — Opening discussion of competing views on tribute, the crop list under Fritz is not convinced, and the flotation results and maygrass caption under Seeing the cornucopia beyond the corn support dietary diversity and early spring grain harvests. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh73.story5 | source.wh73.ref5 | Passage — Page 10, description of the central plaza and surrounding neighborhoods, followed by Cahokia Lifeways on rural farm households, stone hoes, pottery and storage pits in house floors and yards. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh73.story5 | source.wh73.ref8 | Passage — Opening discussion of competing views on tribute, the crop list under Fritz is not convinced, and the flotation results and maygrass caption under Seeing the cornucopia beyond the corn support dietary diversity and early spring grain harvests. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -154,6 +160,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A basket of earth rests against the slope of Monks Mound, with a wide plaza and houses on the plain below. See source.wh73.ref1, source.wh73.ref4.
 
+Readings for the reconstruction · [source.wh73.ref1](<https://whc.unesco.org/en/list/198/>) · [source.wh73.ref4](<https://www.museum.state.il.us/RiverWeb/landings/Ambot/prehistory/archives/images/technology/pages/pttech60clr2.jpg.html>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined view from Monks Mound at Cahokia. Builders carried earth up the slope one basket at a time. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -162,15 +170,28 @@ An imagined view from Monks Mound at Cahokia. Builders carried earth up the slop
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh73-hero.png) · Git blob b67dd18e5b30dc65923cec60c980f761562f266e.
 
-> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Cahokia 1100 CE by the Mississippi. A half-full woven basket of dark earth on a mound slope, close to the silhouette of an Indigenous Mississippian worker resting, looking across a great flat grassy plaza edged with thatched wood houses. Woodsmoke lingers on a floodplain. Deep summer grasses, soft light. No European materials.
+```text
+Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Cahokia 1100 CE by the Mississippi. A half-full woven basket of dark earth on a mound slope, close to the silhouette of an Indigenous Mississippian worker resting, looking across a great flat grassy plaza edged with thatched wood houses. Woodsmoke lingers on a floodplain. Deep summer grasses, soft light. No European materials.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A basket of earth rests on the slope of Monks Mound above a broad plaza and houses on the plain. Rights and final visual review are pending.
+Accepted for the illustrated draft. A basket of earth rests on the slope of Monks Mound above a broad plaza and houses on the plain.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 73](./art/wh73-hero.png) | ![Web copy for World History 73](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh73/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh73.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.north-america.mississippian-cities) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.north-america.mississippian-cities) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

@@ -84,18 +84,26 @@ source.wh162.ref2, source.wh162.ref3, source.wh162.ref5, source.wh162.ref6
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh162.story1 | source.wh162.ref4, source.wh162.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh162.story2 | source.wh162.ref6, source.wh162.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh162.story3 | source.wh162.ref1, source.wh162.ref2, source.wh162.ref7, source.wh162.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh162.story4 | source.wh162.ref1, source.wh162.ref2, source.wh162.ref4, source.wh162.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh162.story5 | source.wh162.ref3, source.wh162.ref4, source.wh162.ref5, source.wh162.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh162.clue1 | source.wh162.ref2, source.wh162.ref3, source.wh162.ref5, source.wh162.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh162.clue2 | source.wh162.ref2, source.wh162.ref3, source.wh162.ref5, source.wh162.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh162.clue3 | source.wh162.ref2, source.wh162.ref3, source.wh162.ref5, source.wh162.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh162.clue4 | source.wh162.ref2, source.wh162.ref3, source.wh162.ref5, source.wh162.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh162.finding | source.wh162.ref2, source.wh162.ref3, source.wh162.ref5, source.wh162.ref6 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh162.story1 | source.wh162.ref4 | Passage — Opening account of the two years of talks and the signing by Harrison and Nam Il records 18 copies, three languages, ten minutes, the 10 p.m. truce and the difference between a military agreement and a peace treaty. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh162.story1 | source.wh162.ref5 | Passage — Preamble and Article I, paragraphs 1–7, specify a military purpose, the mapped line, the two-kilometer withdrawals and the crossing rule. Article III, paragraph 59, separately provides for eligible displaced civilians returning home. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh162.story2 | source.wh162.ref6 | Passage — Pages 268–269 trace the western front south of Kaesong, the eastern front above the parallel, the decision to follow the front and both constitutions’ territorial claims. The population discussion citing Ri (1954, p. 95) reports flight south from Kaesong and cautions that estimates are uncertain. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh162.story2 | source.wh162.ref7 | Passage — Introduction and “Additional Background Information” describe the temporary 1945 surrender zones, rival governments by 1948, their unification aims and the multinational force under US command. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh162.story3 | source.wh162.ref1 | Passage — Opening campaign summary through the July 1951 stalemate traces North Korea’s goal, the US-led defense, the new aim of unification under a noncommunist government, China’s intervention and the return to Seoul. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh162.story3 | source.wh162.ref2 | Passage — “Outbreak of the War,” “South to the Naktong,” “Inchon” and “North to the Yalu” describe the fall of Seoul, allied command, supplies through Pusan, the September landing and the advance north. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh162.story3 | source.wh162.ref7 | Passage — Introduction and “Additional Background Information” describe the temporary 1945 surrender zones, rival governments by 1948, their unification aims and the multinational force under US command. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh162.story3 | source.wh162.ref8 | Passage — The Korean War passage with notes 25–26 identifies Kim Il Sung’s decision to launch the June 25 invasion after obtaining backing from Stalin and Mao. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh162.story4 | source.wh162.ref1 | Passage — Opening campaign summary through the July 1951 stalemate traces North Korea’s goal, the US-led defense, the new aim of unification under a noncommunist government, China’s intervention and the return to Seoul. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh162.story4 | source.wh162.ref2 | Passage — “Outbreak of the War,” “South to the Naktong,” “Inchon” and “North to the Yalu” describe the fall of Seoul, allied command, supplies through Pusan, the September landing and the advance north. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh162.story4 | source.wh162.ref4 | Passage — Opening account of the two years of talks and the signing by Harrison and Nam Il records 18 copies, three languages, ten minutes, the 10 p.m. truce and the difference between a military agreement and a peace treaty. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh162.story4 | source.wh162.ref6 | Passage — Pages 268–269 trace the western front south of Kaesong, the eastern front above the parallel, the decision to follow the front and both constitutions’ territorial claims. The population discussion citing Ri (1954, p. 95) reports flight south from Kaesong and cautions that estimates are uncertain. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh162.story5 | source.wh162.ref3 | Passage — Sohn JiAe’s September 8, 2015 report, first three paragraphs, distinguishes the September 7–8 Red Cross talks in Panmunjom from the proposed October 20–26 meetings at Mount Geumgangsan and specifies who could accompany participants. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh162.story5 | source.wh162.ref4 | Passage — Opening account of the two years of talks and the signing by Harrison and Nam Il records 18 copies, three languages, ten minutes, the 10 p.m. truce and the difference between a military agreement and a peace treaty. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh162.story5 | source.wh162.ref5 | Passage — Preamble and Article I, paragraphs 1–7, specify a military purpose, the mapped line, the two-kilometer withdrawals and the crossing rule. Article III, paragraph 59, separately provides for eligible displaced civilians returning home. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh162.story5 | source.wh162.ref6 | Passage — Pages 268–269 trace the western front south of Kaesong, the eastern front above the parallel, the decision to follow the front and both constitutions’ territorial claims. The population discussion citing Ri (1954, p. 95) reports flight south from Kaesong and cautions that estimates are uncertain. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -159,6 +167,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Two delegations seated across a long table at Panmunjom with copies of the agreement laid out in front of them. See source.wh162.ref4, source.wh162.ref5.
 
+Readings for the reconstruction · [source.wh162.ref4](<https://www.archives.gov/publications/prologue/2003/summer/korean-war-armistice>) · [source.wh162.ref5](<https://www.archives.gov/milestone-documents/armistice-agreement-restoration-south-korean-state>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined view of the signing at Panmunjom on July 27, 1953. The ceasefire would take effect that night. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -167,16 +177,29 @@ An imagined view of the signing at Panmunjom on July 27, 1953. The ceasefire wou
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh162-hero.png) · Git blob f9fff4315d38b10301f568f7040338a81d2c47e5.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 Panmunjom, Korea, humid July morning 1953, imagined interior of the newly built plain signing hall. View from a seated witness, slightly elevated over an out-of-focus shoulder and dark shape of a press camera along one edge. Two military delegations sit facing one another across a long plain table for documents, their own small writing tables at either end forming a long span. At the heart of the picture two seated senior officers in profile bend quietly over separate open cream pages signing with dark fountain pens. Center left an American UN Command officer in plain olive khaki summer service shirt. Center right a North Korean officer with black hair in olive brown tunic with shoulder boards. Both bareheaded and absorbed. Aides hold more bound copies of the agreement in modest stacks, dark red and green covers, edged in reflected honey light. More Korean and Chinese aides and American personnel seated behind each side. A crowd of indistinct, hushed 1950s observers in the shadows against wood posts and high, bright windows. A broad oblique blade of warm morning light runs across the restrained gestures of hands, pens, and papers against deep smoky teal and umber shade. The distance between the officers is the emotional center. Quiet fatigue and concentration. No handshake or triumph, no modern devices, no flags, no specific portraits. Original imagined composition.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Two uniformed officers sign papers across a long table in a shaft of sunlight. Other delegates sit beside stacks of bound copies as photographers watch. Rights and final visual review are pending.
+Accepted for the illustrated draft. Two uniformed officers sign papers across a long table in a shaft of sunlight. Other delegates sit beside stacks of bound copies as photographers watch.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 162](./art/wh162-hero.png) | ![Web copy for World History 162](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh162/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh162.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.korea.division-and-war) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.korea.division-and-war) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

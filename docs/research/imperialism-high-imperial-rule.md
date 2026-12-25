@@ -74,17 +74,25 @@ source.wh137.ref1, source.wh137.ref2, source.wh137.ref6
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh137.story1 | source.wh137.ref2, source.wh137.ref5, source.wh137.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh137.story2 | source.wh137.ref1, source.wh137.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh137.story3 | source.wh137.ref3, source.wh137.ref4, source.wh137.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh137.story4 | source.wh137.ref2, source.wh137.ref5, source.wh137.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh137.story5 | source.wh137.ref1, source.wh137.ref3, source.wh137.ref4, source.wh137.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh137.clue1 | source.wh137.ref1, source.wh137.ref2, source.wh137.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh137.clue2 | source.wh137.ref1, source.wh137.ref2, source.wh137.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh137.clue3 | source.wh137.ref1, source.wh137.ref2, source.wh137.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh137.finding | source.wh137.ref1, source.wh137.ref2, source.wh137.ref6 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh137.story1 | source.wh137.ref2 | Passage — Roger Casement, Inclosure 1 in No. 3, online page 48. N N demonstrates the first load size, gives the number and frequency of deliveries and explains who received the cloth and salt. Cross-checked with the printed extract in ref. 6. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh137.story1 | source.wh137.ref5 | Passage — Inclosure 1 in No. 3, opening paragraphs. Five workers stop in a smithy, refugees identify the rubber tax as their reason for leaving, and the first speaker had been hammering iron. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh137.story1 | source.wh137.ref6 | Passage — Facsimile, p. 7, left column, N N’s account. The basket comparison, twenty loads, four deliveries per month, ten days of gathering, reduced load size, chief’s receipt of goods, longer searches for vines and loss of time for growing food. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh137.story2 | source.wh137.ref1 | Passage — The US Office of the Historian, sections on recognition and the state’s demise. On 11 September 1885 President Cleveland addressed Leopold as sovereign. Belgium annexed the colony on 15 November 1908 after reports of abuses prompted outrage. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh137.story2 | source.wh137.ref4 | Passage — Sara Lowes and Eduardo Montero, pp. 75–78, especially History of the CFS rubber concessions. Rivalries, free trade promises, air-filled tires, 1892 company grants, profit sharing and armed enforcement of rubber quotas. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh137.story3 | source.wh137.ref3 | Passage — Royal Museum for Central Africa, Indépendance !, pp. 14 and 82. The Colonial Charter and subsequent classifications distinguished people by race and status. The chronology records rubber exploitation under Leopold and Belgian annexation in 1908. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh137.story3 | source.wh137.ref4 | Passage — Sara Lowes and Eduardo Montero, pp. 75–78, especially History of the CFS rubber concessions. Rivalries, free trade promises, air-filled tires, 1892 company grants, profit sharing and armed enforcement of rubber quotas. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh137.story3 | source.wh137.ref6 | Passage — Facsimile, p. 7, left column, N N’s account. The basket comparison, twenty loads, four deliveries per month, ten days of gathering, reduced load size, chief’s receipt of goods, longer searches for vines and loss of time for growing food. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh137.story4 | source.wh137.ref2 | Passage — Roger Casement, Inclosure 1 in No. 3, online page 48. N N demonstrates the first load size, gives the number and frequency of deliveries and explains who received the cloth and salt. Cross-checked with the printed extract in ref. 6. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh137.story4 | source.wh137.ref5 | Passage — Inclosure 1 in No. 3, opening paragraphs. Five workers stop in a smithy, refugees identify the rubber tax as their reason for leaving, and the first speaker had been hammering iron. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh137.story4 | source.wh137.ref6 | Passage — Facsimile, p. 7, left column, N N’s account. The basket comparison, twenty loads, four deliveries per month, ten days of gathering, reduced load size, chief’s receipt of goods, longer searches for vines and loss of time for growing food. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh137.story5 | source.wh137.ref1 | Passage — The US Office of the Historian, sections on recognition and the state’s demise. On 11 September 1885 President Cleveland addressed Leopold as sovereign. Belgium annexed the colony on 15 November 1908 after reports of abuses prompted outrage. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh137.story5 | source.wh137.ref3 | Passage — Royal Museum for Central Africa, Indépendance !, pp. 14 and 82. The Colonial Charter and subsequent classifications distinguished people by race and status. The chronology records rubber exploitation under Leopold and Belgian annexation in 1908. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh137.story5 | source.wh137.ref4 | Passage — Sara Lowes and Eduardo Montero, pp. 75–78, especially History of the CFS rubber concessions. Rivalries, free trade promises, air-filled tires, 1892 company grants, profit sharing and armed enforcement of rubber quotas. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh137.story5 | source.wh137.ref6 | Passage — Facsimile, p. 7, left column, N N’s account. The basket comparison, twenty loads, four deliveries per month, ten days of gathering, reduced load size, chief’s receipt of goods, longer searches for vines and loss of time for growing food. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -148,6 +156,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A Congolese witness holds a tall empty woven basket beside a visitor’s walking stick. See source.wh137.ref2, source.wh137.ref5, source.wh137.ref6.
 
+Readings for the reconstruction · [source.wh137.ref2](<https://bitlit.ru/page/en/roger-casement/correspondence-and-report-from-his-majestys-consul-at-boma-respecting-the-administration-of-the-independent-state-of-the-congo-and-further-corresponde/48>) · [source.wh137.ref5](<https://bitlit.ru/page/en/roger-casement/correspondence-and-report-from-his-majestys-consul-at-boma-respecting-the-administration-of-the-independent-state-of-the-congo-and-further-corresponde/47>) · [source.wh137.ref6](<https://sammlungen.ub.uni-frankfurt.de/download/pdf/5337376.pdf#page=7>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined view of the July 1903 interview. The ironworker used an empty basket to show Roger Casement the size of one rubber load. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -156,16 +166,29 @@ An imagined view of the July 1903 interview. The ironworker used an empty basket
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh137-hero.png) · Git blob 7c74f7035cc83412b5f54fb76c4f7a399f9b5842.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 Congo basin, central Africa, July 1903. A quiet, serious moment of demonstration in the open shade of a village smithy. Paint an imagined reconstruction, no identifiable portrait. At the very center, a Black Congolese adult ironworker in an indigo cotton waist wrap with a muted russet shoulder cloth has crouched behind a single exceptionally tall EMPTY upright woven palm-fiber basket to steady its rim and show the original size of a rubber load. His steady, thoughtful gaze is turned to a visitor. Low seated observer’s perspective, just high enough to clearly see the empty dark oval opening and the contrasting rim lit like honey. Immediately alongside the basket, standing on the same ground, one plain slender dark wooden walking stick whose curved handle is just above the basket's rim. The stick is held upright by a European visitor in a pale linen jacket seated at the right and seen mostly from behind, face obscured. He listens. Strong emphasis on the Congolese speaker, his face, his hand touching the woven edge and the two comparable heights, tightly grouped in the center. Two other adult Congolese workers listen in soft shadow to the left. A small iron hammer at rest in the foreground, rough wooden posts and deep thatch eaves, beyond them a sunlit yard and a haze of lush forest greens. Shafts of warm sun rake across basketry and red earth, subtle lavender reflected light in deep shadows. Human dignity, intimate and unposed. No violence, weapons, uniforms, hats, rubber in basket, lettering or modern objects.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A Congolese ironworker steadies a tall empty basket beside a visitor’s upright walking stick while two men listen under a thatched roof. Rights and final visual review are pending.
+Accepted for the illustrated draft. A Congolese ironworker steadies a tall empty basket beside a visitor’s upright walking stick while two men listen under a thatched roof.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 137](./art/wh137-hero.png) | ![Web copy for World History 137](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh137/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh137.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.imperialism.high-imperial-rule) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.imperialism.high-imperial-rule) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

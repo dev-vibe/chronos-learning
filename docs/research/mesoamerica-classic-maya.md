@@ -90,18 +90,26 @@ source.wh56.ref1, source.wh56.ref2, source.wh56.ref4, source.wh56.ref5, source.w
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh56.story1 | source.wh56.ref1, source.wh56.ref4, source.wh56.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh56.story2 | source.wh56.ref1, source.wh56.ref4, source.wh56.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh56.story3 | source.wh56.ref5, source.wh56.ref6, source.wh56.ref7, source.wh56.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh56.story4 | source.wh56.ref2, source.wh56.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh56.story5 | source.wh56.ref1, source.wh56.ref2, source.wh56.ref9, source.wh56.ref10 | See source ledger for passages. Human review pending. |
-| claim.wh56.clue1 | source.wh56.ref1, source.wh56.ref2, source.wh56.ref4, source.wh56.ref5, source.wh56.ref6, source.wh56.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh56.clue2 | source.wh56.ref1, source.wh56.ref2, source.wh56.ref4, source.wh56.ref5, source.wh56.ref6, source.wh56.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh56.clue3 | source.wh56.ref1, source.wh56.ref2, source.wh56.ref4, source.wh56.ref5, source.wh56.ref6, source.wh56.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh56.clue4 | source.wh56.ref1, source.wh56.ref2, source.wh56.ref4, source.wh56.ref5, source.wh56.ref6, source.wh56.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh56.finding | source.wh56.ref1, source.wh56.ref2, source.wh56.ref4, source.wh56.ref5, source.wh56.ref6, source.wh56.ref9 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh56.story1 | source.wh56.ref1 | Passage — Roberts, North Acropolis stelae and Long Count paragraphs. Tikal’s portraits, units of the calendar and hiatus to 692. The Dos Pilas passage reports the 672 attack. The political interpretation needs qualification. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh56.story1 | source.wh56.ref4 | Passage — Jones and Satterthwaite, Tikal Report 33A, Stela 17, A1–A4 and discussion of Date B, pp. 39–42. The date 9.6.3.9.15 is secure, its dedication date uncertain. Altar 14, chronology and commentary, pp. 62–63, identifies 9.13.0.0.0 for the pair. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh56.story1 | source.wh56.ref5 | Passage — Chase and Chase, p. 33, fig. 27 and accompanying account. Altar 21 lay in the middle of the A Group ballcourt, measures 126 cm across and has 128 glyph blocks. Gives 9.6.8.4.2 and 9.10.0.0.0. The discussion of Tikal Altar 14 in Caracol and the Maya Lowlands gives 9.13.0.0.0 as 692 CE. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh56.story2 | source.wh56.ref1 | Passage — Roberts, North Acropolis stelae and Long Count paragraphs. Tikal’s portraits, units of the calendar and hiatus to 692. The Dos Pilas passage reports the 672 attack. The political interpretation needs qualification. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh56.story2 | source.wh56.ref4 | Passage — Jones and Satterthwaite, Tikal Report 33A, Stela 17, A1–A4 and discussion of Date B, pp. 39–42. The date 9.6.3.9.15 is secure, its dedication date uncertain. Altar 14, chronology and commentary, pp. 62–63, identifies 9.13.0.0.0 for the pair. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh56.story2 | source.wh56.ref6 | Passage — Simon Martin, pp. 1–4, figs. 1–3 and 5. K’an II’s dedication in 633, the parallel accession passages for his father in 553 and the contrast between the Tikal title in Q3 and damage at Q4–R4 in the 562 passage. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh56.story3 | source.wh56.ref5 | Passage — Chase and Chase, p. 33, fig. 27 and accompanying account. Altar 21 lay in the middle of the A Group ballcourt, measures 126 cm across and has 128 glyph blocks. Gives 9.6.8.4.2 and 9.10.0.0.0. The discussion of Tikal Altar 14 in Caracol and the Maya Lowlands gives 9.13.0.0.0 as 692 CE. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh56.story3 | source.wh56.ref6 | Passage — Simon Martin, pp. 1–4, figs. 1–3 and 5. K’an II’s dedication in 633, the parallel accession passages for his father in 553 and the contrast between the Tikal title in Q3 and damage at Q4–R4 in the 562 passage. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh56.story3 | source.wh56.ref7 | Passage — Discussion following fig. 1, paragraphs on Dzibanche and the new reading of Altar 21. Places the move to Calakmul in 636–640 and attributes the 562 victory to forces from Dzibanche and Caracol. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh56.story3 | source.wh56.ref8 | Passage — Adrian S. Z. Chase, p. 22, discussion of K’an II’s link to his father through Altar 21 and objection to identifying a Snake ruler from the damaged Q4 block. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh56.story4 | source.wh56.ref2 | Passage — Moholy-Nagy, 2003, abstract. Compares domestic objects and settlement patterns with inscriptions, notes repeated destruction of monuments and considers political conflict within Tikal. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh56.story4 | source.wh56.ref3 | Passage — Lentz et al., PNAS 111, p. 18513, abstract and opening, for household gardens during 600–850 CE. Page 18517, Temple Reservoir and Perdido discussion, for the dry season and plaza slopes that caught rainwater. Checked the full article at https://www.latinamericanstudies.org/tikal/tikal-sustainability.pdf. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh56.story5 | source.wh56.ref1 | Passage — Roberts, North Acropolis stelae and Long Count paragraphs. Tikal’s portraits, units of the calendar and hiatus to 692. The Dos Pilas passage reports the 672 attack. The political interpretation needs qualification. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh56.story5 | source.wh56.ref2 | Passage — Moholy-Nagy, 2003, abstract. Compares domestic objects and settlement patterns with inscriptions, notes repeated destruction of monuments and considers political conflict within Tikal. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh56.story5 | source.wh56.ref9 | Passage — Moholy-Nagy, 2016, abstract. Royal use of history to assert power, archaeological challenge to citywide decline and the possibility of damage by competing factions. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh56.story5 | source.wh56.ref10 | Passage — Federico Fahsen, interim report, Stairway 2 West, Step 6, fig. 13 and comparison with Stairway 4, Step 3. The parallel accounts place the Tikal attack in 672. Use the year only, as the prose and chronological table disagree on Long Count digits. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -165,6 +173,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 In a clearing, a sculptor sets the final bars of a carved date beside a Maya ruler’s portrait. See source.wh56.ref1, source.wh56.ref4, source.wh56.ref5.
 
+Readings for the reconstruction · [source.wh56.ref1](<https://www.smithsonianmag.com/history/secrets-of-the-maya-deciphering-tikal-2289808/>) · [source.wh56.ref4](<https://latinamericanstudies.org/tikal/altar-pairs.pdf>) · [source.wh56.ref5](<https://caracol.org/wp-content/uploads/2016/05/Monograph3.pdf>)
+
 #### 2. Reference image or reviewed data actually used
 
 Royal portraits and dates survive on stone at Tikal. The sculptor and the scene around the monument are imagined. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -173,15 +183,28 @@ Royal portraits and dates survive on stone at Tikal. The sculptor and the scene 
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh56-hero.png) · Git blob fb73114d02252f9f630490fbdc13fe3580e9eba7.
 
-> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Classic Maya lowlands 700 CE. Indigenous Maya carver in a white cotton loincloth kneels concentrating on low bars and dots on the side of a limestone stela, seen obliquely from behind his shoulder. Indistinct carved portrait of a richly dressed ruler, no legible glyphs. Forest clearing, green and orange.
+```text
+Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Classic Maya lowlands 700 CE. Indigenous Maya carver in a white cotton loincloth kneels concentrating on low bars and dots on the side of a limestone stela, seen obliquely from behind his shoulder. Indistinct carved portrait of a richly dressed ruler, no legible glyphs. Forest clearing, green and orange.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A Maya sculptor works on a stone monument in a forest clearing. Rights and final visual review are pending.
+Accepted for the illustrated draft. A Maya sculptor works on a stone monument in a forest clearing.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 56](./art/wh56-hero.png) | ![Web copy for World History 56](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh56/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh56.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.mesoamerica.classic-maya) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.mesoamerica.classic-maya) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

@@ -78,18 +78,22 @@ source.wh151.ref1, source.wh151.ref5
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh151.story1 | source.wh151.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh151.story2 | source.wh151.ref1, source.wh151.ref2, source.wh151.ref5, source.wh151.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh151.story3 | source.wh151.ref2, source.wh151.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh151.story4 | source.wh151.ref1, source.wh151.ref2, source.wh151.ref3, source.wh151.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh151.story5 | source.wh151.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh151.clue1 | source.wh151.ref1, source.wh151.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh151.clue2 | source.wh151.ref1, source.wh151.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh151.clue3 | source.wh151.ref1, source.wh151.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh151.clue4 | source.wh151.ref1, source.wh151.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh151.finding | source.wh151.ref1, source.wh151.ref5 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh151.story1 | source.wh151.ref1 | Passage — Robert Jabaily, Federal Reserve History. Opening on Proclamation 2039, Boston Post and Associated Press reports, Boston pushcart account, then the bank classifications and March 13–15 reopening totals. The Post reports police observations at Boston doors. It does not count national deposits. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh151.story2 | source.wh151.ref1 | Passage — Robert Jabaily, Federal Reserve History. Opening on Proclamation 2039, Boston Post and Associated Press reports, Boston pushcart account, then the bank classifications and March 13–15 reopening totals. The Post reports police observations at Boston doors. It does not count national deposits. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh151.story2 | source.wh151.ref2 | Passage — Gary Richardson, Federal Reserve History. Opening chronology of the 1929 contraction and banking panics, discussion of the international gold standard and rising interest rates, and the 1930–33 money supply decline. Falling prices increased debt burdens and unemployment. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh151.story2 | source.wh151.ref5 | Passage — Franklin D. Roosevelt, radio address of March 12, 1933, American Presidency Project transcript. Opening explanation of bank loans and currency, late February and early March withdrawals, then government checks and extra cash. His appeal for confidence shows his intention. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh151.story2 | source.wh151.ref6 | Passage — Federal Reserve Bank of St. Louis, Handout A1.4, pages 2–3 of 5. The discussion of trade and the section on money, banking and deflation connect withdrawals, restricted lending, falling purchases, job losses and heavier debt burdens. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh151.story3 | source.wh151.ref2 | Passage — Gary Richardson, Federal Reserve History. Opening chronology of the 1929 contraction and banking panics, discussion of the international gold standard and rising interest rates, and the 1930–33 money supply decline. Falling prices increased debt burdens and unemployment. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh151.story3 | source.wh151.ref6 | Passage — Federal Reserve Bank of St. Louis, Handout A1.4, pages 2–3 of 5. The discussion of trade and the section on money, banking and deflation connect withdrawals, restricted lending, falling purchases, job losses and heavier debt burdens. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh151.story4 | source.wh151.ref1 | Passage — Robert Jabaily, Federal Reserve History. Opening on Proclamation 2039, Boston Post and Associated Press reports, Boston pushcart account, then the bank classifications and March 13–15 reopening totals. The Post reports police observations at Boston doors. It does not count national deposits. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh151.story4 | source.wh151.ref2 | Passage — Gary Richardson, Federal Reserve History. Opening chronology of the 1929 contraction and banking panics, discussion of the international gold standard and rising interest rates, and the 1930–33 money supply decline. Falling prices increased debt burdens and unemployment. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh151.story4 | source.wh151.ref3 | Passage — Library of Congress, introduction. The paragraphs on the June 16, 1933 National Industrial Recovery Act describe the aims of spreading work by limiting hours and launching public works. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh151.story4 | source.wh151.ref5 | Passage — Franklin D. Roosevelt, radio address of March 12, 1933, American Presidency Project transcript. Opening explanation of bank loans and currency, late February and early March withdrawals, then government checks and extra cash. His appeal for confidence shows his intention. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh151.story5 | source.wh151.ref4 | Passage — United States Holocaust Memorial Museum, sections on the 1928, 1930 and 1932 Reichstag elections and Germany’s turn to dictatorship. Vote shares, propaganda, July to November decline, Hindenburg’s advisers, appointment on January 30 and abolition of other parties by July 1933. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -153,6 +157,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Boston police explain a closed bank door to customers holding cash on a March morning in 1933. See source.wh151.ref1.
 
+Readings for the reconstruction · [source.wh151.ref1](<https://www.federalreservehistory.org/essays/bank-holiday-of-1933>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined Boston bank entrance in March 1933. Police reported that some customers found it funny to be sent home with the money they meant to deposit. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -161,16 +167,29 @@ An imagined Boston bank entrance in March 1933. Police reported that some custom
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh151-hero.png) · Git blob 5c821fc816410c0750168e23a7f5969def7828e0.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 Boston, Massachusetts, early March 1933, first morning light on a locked bank door. A small, unexpectedly good-humored moment during the US national bank holiday, an imagined scene with ordinary anonymous Bostonians. Paint the view along the pavement, as if glimpsed from beside a pushcart, at the eye level of a twelve year old. Closed dark bronze double doors with closely spaced grilles and paired brass pulls set into a monumental granite bank facade. At center right in front of these doors a Boston beat officer in a dark navy double-breasted wool overcoat with two rows of brass buttons, small silver shield and period peaked police cap turns toward two customers, open palm angled gently back toward the locked entrance as he explains the closure. At center left facing him in profile, a woman in a russet coat and close-fitting felt hat, with a slightly amused expression, holds a couple of folded pale green US banknotes against her little deposit book just below her chest, still in her possession. The small sliver of bright greenish paper catches the light. A tired man in a brown flat cap leans closer to hear. No exchange of money. Empathy and puzzled amusement in the faces, no shouting or mob. Build a clear triangle of attention between faces and cash. Let the scene breathe wide at both edges, long glancing shafts of cold sunshine on wet paving and carved stone, a few bundled pedestrians, Boston brick commercial buildings and a dark boxy early 1930s sedan dissolving into pearl grey distance at far left. Warm reflected amber and deep petrol blue shadows. Simple expressive masses. Avoid exact likenesses, modern objects, signage, lettering or captions.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A Boston police officer gestures toward closed bronze doors as a woman holding a banknote and a small book smiles and a man leans in to listen. Rights and final visual review are pending.
+Accepted for the illustrated draft. A Boston police officer gestures toward closed bronze doors as a woman holding a banknote and a small book smiles and a man leans in to listen.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 151](./art/wh151-hero.png) | ![Web copy for World History 151](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh151/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh151.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.economy.great-depression) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.economy.great-depression) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

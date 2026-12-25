@@ -99,18 +99,33 @@ source.wh129.ref1, source.wh129.ref2, source.wh129.ref9
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh129.story1 | source.wh129.ref2, source.wh129.ref6, source.wh129.ref7, source.wh129.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh129.story2 | source.wh129.ref1, source.wh129.ref8, source.wh129.ref9, source.wh129.ref10, source.wh129.ref11 | See source ledger for passages. Human review pending. |
-| claim.wh129.story3 | source.wh129.ref2, source.wh129.ref8, source.wh129.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh129.story4 | source.wh129.ref3, source.wh129.ref6, source.wh129.ref7, source.wh129.ref8, source.wh129.ref11, source.wh129.ref12 | See source ledger for passages. Human review pending. |
-| claim.wh129.story5 | source.wh129.ref3, source.wh129.ref4, source.wh129.ref5, source.wh129.ref12, source.wh129.ref13 | See source ledger for passages. Human review pending. |
-| claim.wh129.clue1 | source.wh129.ref1, source.wh129.ref2, source.wh129.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh129.clue2 | source.wh129.ref1, source.wh129.ref2, source.wh129.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh129.clue3 | source.wh129.ref1, source.wh129.ref2, source.wh129.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh129.clue4 | source.wh129.ref1, source.wh129.ref2, source.wh129.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh129.finding | source.wh129.ref1, source.wh129.ref2, source.wh129.ref9 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh129.story1 | source.wh129.ref2 | Passage — Opening exhibit text dates the order, explains the border state exemptions and the role of Union advances, and estimates nearly 200,000 Black soldiers and sailors served. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh129.story1 | source.wh129.ref6 | Passage — Feed Posts 1–3 document the change in recruitment in 1864, over 10,000 Black recruits, the return of at least 98 forced laborers, family escapes and the November expulsion. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh129.story1 | source.wh129.ref7 | Passage — The passages on the November expulsion and its aftermath distinguish shelter from legal freedom. The March 3, 1865 law quoted near the end covers wives and children of men in military or naval service. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh129.story1 | source.wh129.ref8 | Passage — Paragraphs on Kentucky’s loyalty to the Union, emancipation by enlistment and the February 1865 rejection of the Thirteenth Amendment document why freedom came at different times. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh129.story2 | source.wh129.ref1 | Passage — Opening paragraphs of the declaration tie secession to slavery and the trade in goods produced by enslaved people. The grievances include opposition to the expansion of slavery. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh129.story2 | source.wh129.ref8 | Passage — Paragraphs on Kentucky’s loyalty to the Union, emancipation by enlistment and the February 1865 rejection of the Thirteenth Amendment document why freedom came at different times. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh129.story2 | source.wh129.ref9 | Passage — Introduction explains Union war aims. In the transcript, the commander-in-chief clause precedes the list naming Mississippi and excluding New Orleans. The following paragraphs promise military protection and open service in forts and on ships. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh129.story2 | source.wh129.ref10 | Passage — Opening and Secession Convention sections give the January 1861 date, the 83–15 vote and the link between slavery and white wealth. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh129.story2 | source.wh129.ref11 | Passage — Opening description identifies Mississippi among the Confederate states and dates Union victory to 1865. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh129.story3 | source.wh129.ref2 | Passage — Opening exhibit text dates the order, explains the border state exemptions and the role of Union advances, and estimates nearly 200,000 Black soldiers and sailors served. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh129.story3 | source.wh129.ref8 | Passage — Paragraphs on Kentucky’s loyalty to the Union, emancipation by enlistment and the February 1865 rejection of the Thirteenth Amendment document why freedom came at different times. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh129.story3 | source.wh129.ref9 | Passage — Introduction explains Union war aims. In the transcript, the commander-in-chief clause precedes the list naming Mississippi and excluding New Orleans. The following paragraphs promise military protection and open service in forts and on ships. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh129.story4 | source.wh129.ref3 | Passage — Opening paragraphs describe the 1865 Black Codes, postwar amendments and the end of Reconstruction in 1877. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh129.story4 | source.wh129.ref6 | Passage — Feed Posts 1–3 document the change in recruitment in 1864, over 10,000 Black recruits, the return of at least 98 forced laborers, family escapes and the November expulsion. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh129.story4 | source.wh129.ref7 | Passage — The passages on the November expulsion and its aftermath distinguish shelter from legal freedom. The March 3, 1865 law quoted near the end covers wives and children of men in military or naval service. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh129.story4 | source.wh129.ref8 | Passage — Paragraphs on Kentucky’s loyalty to the Union, emancipation by enlistment and the February 1865 rejection of the Thirteenth Amendment document why freedom came at different times. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh129.story4 | source.wh129.ref11 | Passage — Opening description identifies Mississippi among the Confederate states and dates Union victory to 1865. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh129.story4 | source.wh129.ref12 | Passage — Section 1 of Amendments XIII, XIV and XV gives the criminal punishment exception, citizenship and equal protection clauses, and the specific grounds on which governments may not restrict voting. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh129.story5 | source.wh129.ref3 | Passage — Opening paragraphs describe the 1865 Black Codes, postwar amendments and the end of Reconstruction in 1877. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh129.story5 | source.wh129.ref4 | Passage — Opening commentary records ratification in 1870 and Black political participation as voters and officeholders in the South. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh129.story5 | source.wh129.ref5 | Passage — Final four paragraphs discuss Klan threats, congressional enforcement powers and Grant’s intervention in South Carolina in October 1871. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh129.story5 | source.wh129.ref12 | Passage — Section 1 of Amendments XIII, XIV and XV gives the criminal punishment exception, citizenship and equal protection clauses, and the specific grounds on which governments may not restrict voting. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh129.story5 | source.wh129.ref13 | Passage — Account of night raids and federal arrests in South Carolina describes intimidation at home and obstruction by local officers. The closing discussion contrasts the 1874 and 1876 elections. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -174,6 +189,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Black families approach a Union encampment as soldiers make space along a muddy road. See source.wh129.ref2, source.wh129.ref6, source.wh129.ref7, source.wh129.ref8.
 
+Readings for the reconstruction · [source.wh129.ref2](<https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation>) · [source.wh129.ref6](<https://www.nps.gov/articles/000/camp-nelson-national-monument-takeoverthenetwork.htm>) · [source.wh129.ref7](<https://www.nps.gov/cane/african-american-refugees-and-emancipation.htm>) · [source.wh129.ref8](<https://www.nps.gov/cane/union-forever-and-slavery.htm>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined arrival at Camp Nelson, Kentucky, in 1864. Black families sought refuge here even as army officers disagreed about who could stay. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -182,15 +199,28 @@ An imagined arrival at Camp Nelson, Kentucky, in 1864. Black families sought ref
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh129-hero.png) · Git blob b72855671f9b8a82858d06e9bfcdabbb01830f92.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame. A rainy day clearing at Camp Nelson, in the gently rolling Bluegrass country of central Kentucky, USA, late summer 1864 during the American Civil War. An intimate imagined roadside scene looking obliquely across wheel ruts and shining rain puddles at the eye level of a child. Black families escaping slavery approach a Union encampment on foot from the left, moving to the right. Center of gravity is a Black woman in a faded madder red checked long-sleeved work dress with full skirt, small pale headscarf, carrying a cloth bundle tucked under one arm and leading a school-age child by the hand, looking steadily ahead. Beside them an African American man in brown trousers with suspenders, pale homespun shirt and worn brimmed hat carries a rolled quilt over one shoulder. Another family follows further back. Two Union soldiers in navy blue wool sack coats, sky blue trousers, black leather belts and dark blue forage caps step to the right verge of the muddy road to make room, seen at an angle from behind, quiet unposed body language. Powerful sense of movement and uncertainty. Behind the soldiers, creamy white canvas wedge tents, a low wooden barracks and distant wagons on a ridge softened by blue woodsmoke. Wet sycamores frame the left, silver break in storm clouds casts a pool of warm light across the travelers, rich reflected streaks of russet and indigo in the mud. No identifiable historical portraits, no violence, no flags, no heroic poses, no modern objects.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame. A rainy day clearing at Camp Nelson, in the gently rolling Bluegrass country of central Kentucky, USA, late summer 1864 during the American Civil War. An intimate imagined roadside scene looking obliquely across wheel ruts and shining rain puddles at the eye level of a child. Black families escaping slavery approach a Union encampment on foot from the left, moving to the right. Center of gravity is a Black woman in a faded madder red checked long-sleeved work dress with full skirt, small pale headscarf, carrying a cloth bundle tucked under one arm and leading a school-age child by the hand, looking steadily ahead. Beside them an African American man in brown trousers with suspenders, pale homespun shirt and worn brimmed hat carries a rolled quilt over one shoulder. Another family follows further back. Two Union soldiers in navy blue wool sack coats, sky blue trousers, black leather belts and dark blue forage caps step to the right verge of the muddy road to make room, seen at an angle from behind, quiet unposed body language. Powerful sense of movement and uncertainty. Behind the soldiers, creamy white canvas wedge tents, a low wooden barracks and distant wagons on a ridge softened by blue woodsmoke. Wet sycamores frame the left, silver break in storm clouds casts a pool of warm light across the travelers, rich reflected streaks of russet and indigo in the mud. No identifiable historical portraits, no violence, no flags, no heroic poses, no modern objects.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A Black woman in a red checked dress leads a child along a muddy road. A man carries a quilt, and two Union soldiers step aside near rows of tents. Rights and final visual review are pending.
+Accepted for the illustrated draft. A Black woman in a red checked dress leads a child along a muddy road. A man carries a quilt, and two Union soldiers step aside near rows of tents.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 129](./art/wh129-hero.png) | ![Web copy for World History 129](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh129/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh129.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.united-states.civil-war-and-emancipation) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.united-states.civil-war-and-emancipation) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

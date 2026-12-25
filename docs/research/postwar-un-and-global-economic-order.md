@@ -77,17 +77,23 @@ source.wh156.ref1, source.wh156.ref3, source.wh156.ref4
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh156.story1 | source.wh156.ref2, source.wh156.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh156.story2 | source.wh156.ref2, source.wh156.ref5, source.wh156.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh156.story3 | source.wh156.ref1, source.wh156.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh156.story4 | source.wh156.ref1, source.wh156.ref3, source.wh156.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh156.story5 | source.wh156.ref1, source.wh156.ref3, source.wh156.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh156.clue1 | source.wh156.ref1, source.wh156.ref3, source.wh156.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh156.clue2 | source.wh156.ref1, source.wh156.ref3, source.wh156.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh156.clue3 | source.wh156.ref1, source.wh156.ref3, source.wh156.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh156.finding | source.wh156.ref1, source.wh156.ref3, source.wh156.ref4 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh156.story1 | source.wh156.ref2 | Passage — Opening paragraphs locate the July 1944 conference at the Mount Washington Hotel and identify its 44 delegations, wartime setting, reconstruction goals and proposed Bank and Fund. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh156.story1 | source.wh156.ref5 | Passage — Opening loan breakdown and the section on the first Luxembourg loan confirm participation in 1944, the August 1947 purchases of railway equipment and a steel strip mill, and the wider five-year plan to repair bridges and tracks. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh156.story2 | source.wh156.ref2 | Passage — Opening paragraphs locate the July 1944 conference at the Mount Washington Hotel and identify its 44 delegations, wartime setting, reconstruction goals and proposed Bank and Fund. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh156.story2 | source.wh156.ref5 | Passage — Opening loan breakdown and the section on the first Luxembourg loan confirm participation in 1944, the August 1947 purchases of railway equipment and a steel strip mill, and the wider five-year plan to repair bridges and tracks. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh156.story2 | source.wh156.ref6 | Passage — The two institutions’ roles are distinguished in the sections on IMF lending for international payment difficulties and World Bank assistance for long-term development. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh156.story3 | source.wh156.ref1 | Passage — Articles 10–12 and 18 cover Assembly recommendations, voting and limits while the Council handles a dispute. Articles 25, 39 and 41 cover Council decisions and interruptions to trade or rail traffic. This edition includes later amendments. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh156.story3 | source.wh156.ref7 | Passage — The opening of the Permanent Mission’s account dates Luxembourg’s Charter signature in San Francisco to June 26, 1945 and identifies it as the smallest founding member. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh156.story4 | source.wh156.ref1 | Passage — Articles 10–12 and 18 cover Assembly recommendations, voting and limits while the Council handles a dispute. Articles 25, 39 and 41 cover Council decisions and interruptions to trade or rail traffic. This edition includes later amendments. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh156.story4 | source.wh156.ref3 | Passage — The right to veto section distinguishes a permanent member’s negative vote from an abstention. The page describes current membership and voting thresholds. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh156.story4 | source.wh156.ref4 | Passage — Chapter V, Articles 23, 25 and 27 reproduce the original eleven seats, five named permanent members, six elected members, commitment to carry out decisions and seven-vote threshold, with separate provisions for procedural votes. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh156.story5 | source.wh156.ref1 | Passage — Articles 10–12 and 18 cover Assembly recommendations, voting and limits while the Council handles a dispute. Articles 25, 39 and 41 cover Council decisions and interruptions to trade or rail traffic. This edition includes later amendments. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh156.story5 | source.wh156.ref3 | Passage — The right to veto section distinguishes a permanent member’s negative vote from an abstention. The page describes current membership and voting thresholds. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh156.story5 | source.wh156.ref4 | Passage — Chapter V, Articles 23, 25 and 27 reproduce the original eleven seats, five named permanent members, six elected members, commitment to carry out decisions and seven-vote threshold, with separate provisions for procedural votes. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -151,6 +157,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Delegates bend over a marked-up proposal at a long table in a New Hampshire hotel, summer mountains beyond the windows. See source.wh156.ref2, source.wh156.ref5.
 
+Readings for the reconstruction · [source.wh156.ref2](<https://www.worldbank.org/en/archive/history/exhibits/Bretton-Woods-and-the-Birth-of-the-World-Bank>) · [source.wh156.ref5](<https://www.worldbank.org/en/news/press-release/2022/08/27/world-bank-and-luxembourg-mark-75-years-of-shared-history>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined working session at the Mount Washington Hotel in Bretton Woods, New Hampshire, July 1944. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -159,15 +167,28 @@ An imagined working session at the Mount Washington Hotel in Bretton Woods, New 
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh156-hero.png) · Git blob ead6609d7b359d06f5ded31db16d5c76952c94b7.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame. July 1944 in the White Mountains of New Hampshire, an imagined working session inside the Mount Washington Hotel during the Bretton Woods Conference. The viewer sits at one corner of a long polished mahogany table in a gracious turn-of-the-century American resort hotel with tall painted sash windows, cream wood trim and breezy curtains. Seen from slightly above, a pool of sunlight crosses a much-corrected cream paper proposal, its marks only dashes of ink, crossed out lines and blue pencil smudges. A thoughtful Indian delegate in his forties with side-parted dark hair and round wire spectacles in a warm grey summer suit leans in, tip of his pencil on one amendment. A balding older colleague in a dark 1940s suit and wine tie bends forward to read, his brow furrowed. Beside them a younger Chinese delegate in a white shirt and narrow tie follows the discussion over the same page. Closely grouped faces, pencil and shared document form the central focus. Figures wholly fictional, candid and absorbed. Glimpses of other suited participants, scattered manila folders, glass water pitcher and fountain pens fade into shadow at either end. Sunlight pours in across their shoulders from a broad expanse of windows revealing soft blue receding mountain ridges and luminous yellow-green summer woods against high cumulus. Warm reflected light in faces and a sweep of cool lilac shadow on a sleeve. Avoid flags, modern technology or identifiable portraits.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame. July 1944 in the White Mountains of New Hampshire, an imagined working session inside the Mount Washington Hotel during the Bretton Woods Conference. The viewer sits at one corner of a long polished mahogany table in a gracious turn-of-the-century American resort hotel with tall painted sash windows, cream wood trim and breezy curtains. Seen from slightly above, a pool of sunlight crosses a much-corrected cream paper proposal, its marks only dashes of ink, crossed out lines and blue pencil smudges. A thoughtful Indian delegate in his forties with side-parted dark hair and round wire spectacles in a warm grey summer suit leans in, tip of his pencil on one amendment. A balding older colleague in a dark 1940s suit and wine tie bends forward to read, his brow furrowed. Beside them a younger Chinese delegate in a white shirt and narrow tie follows the discussion over the same page. Closely grouped faces, pencil and shared document form the central focus. Figures wholly fictional, candid and absorbed. Glimpses of other suited participants, scattered manila folders, glass water pitcher and fountain pens fade into shadow at either end. Sunlight pours in across their shoulders from a broad expanse of windows revealing soft blue receding mountain ridges and luminous yellow-green summer woods against high cumulus. Warm reflected light in faces and a sweep of cool lilac shadow on a sleeve. Avoid flags, modern technology or identifiable portraits.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Three men lean over a marked-up proposal at a long hotel table. One points with a pencil as sunlight streams in from windows overlooking wooded mountains. Rights and final visual review are pending.
+Accepted for the illustrated draft. Three men lean over a marked-up proposal at a long hotel table. One points with a pencil as sunlight streams in from windows overlooking wooded mountains.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 156](./art/wh156-hero.png) | ![Web copy for World History 156](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh156/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh156.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.postwar.un-and-global-economic-order) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.postwar.un-and-global-economic-order) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

@@ -68,17 +68,19 @@ source.wh111.ref1, source.wh111.ref2
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh111.story1 | source.wh111.ref1, source.wh111.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh111.story2 | source.wh111.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh111.story3 | source.wh111.ref1, source.wh111.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh111.story4 | source.wh111.ref1, source.wh111.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh111.story5 | source.wh111.ref1, source.wh111.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh111.clue1 | source.wh111.ref1, source.wh111.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh111.clue2 | source.wh111.ref1, source.wh111.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh111.clue3 | source.wh111.ref1, source.wh111.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh111.finding | source.wh111.ref1, source.wh111.ref2 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh111.story1 | source.wh111.ref1 | Passage — Page 1, January 13, 1777. The opening describes God-given freedom, the absence of agreement and forced separation. The closing paragraph recalls repeated petitions, compares resistance to Britain, asks for a law including freedom by twenty-one for American-born children and wishes the struggle for liberty success. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh111.story1 | source.wh111.ref4 | Passage — National Constitution Center, Summary, paragraphs 1–2. Identifies Hall as a free Black Bostonian who presented the January petition and reports that the petition failed in 1777. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh111.story2 | source.wh111.ref3 | Passage — OpenStax, World History, Volume 2, sections The Authority of Reason and Natural Rights. Discussion of Locke’s Two Treatises of Government, natural freedom, life, liberty, property and government by consent. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh111.story3 | source.wh111.ref1 | Passage — Page 1, January 13, 1777. The opening describes God-given freedom, the absence of agreement and forced separation. The closing paragraph recalls repeated petitions, compares resistance to Britain, asks for a law including freedom by twenty-one for American-born children and wishes the struggle for liberty success. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh111.story3 | source.wh111.ref3 | Passage — OpenStax, World History, Volume 2, sections The Authority of Reason and Natural Rights. Discussion of Locke’s Two Treatises of Government, natural freedom, life, liberty, property and government by consent. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh111.story4 | source.wh111.ref1 | Passage — Page 1, January 13, 1777. The opening describes God-given freedom, the absence of agreement and forced separation. The closing paragraph recalls repeated petitions, compares resistance to Britain, asks for a law including freedom by twenty-one for American-born children and wishes the struggle for liberty success. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh111.story4 | source.wh111.ref2 | Passage — The Founders’ Constitution, volume 1, chapter 14, document 9, May 25, 1774. Opening on natural freedom and agreement, middle paragraphs on parents’ duties and forced separation, closing request for a law freeing the petitioners and their children at twenty-one. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh111.story5 | source.wh111.ref1 | Passage — Page 1, January 13, 1777. The opening describes God-given freedom, the absence of agreement and forced separation. The closing paragraph recalls repeated petitions, compares resistance to Britain, asks for a law including freedom by twenty-one for American-born children and wishes the struggle for liberty success. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh111.story5 | source.wh111.ref4 | Passage — National Constitution Center, Summary, paragraphs 1–2. Identifies Hall as a free Black Bostonian who presented the January petition and reports that the petition failed in 1777. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -142,6 +144,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Several Black Bostonians gather around a handwritten petition as a reader points to the final lines of the page. See source.wh111.ref1, source.wh111.ref4.
 
+Readings for the reconstruction · [source.wh111.ref1](<https://csac.history.wisc.edu/wp-content/uploads/sites/1026/2025/06/8-PS-Prince-Hall-Petition-13-Jan-1777.pdf#page=1>) · [source.wh111.ref4](<https://constitutioncenter.org/the-constitution/historic-document-library/detail/prince-hall-petition-to-the-massachusetts-legislature>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined reading of the 1777 freedom petition in Boston. Its closing lines asked Massachusetts lawmakers to set a deadline for children’s freedom. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -150,17 +154,30 @@ An imagined reading of the 1777 freedom petition in Boston. Its closing lines as
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh111-hero.png) · Git blob 1a6eb3dfffbfc7fcc6aa60f309ef15dd25293fce.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 Boston, Massachusetts, January 1777, an imagined intimate reading of a freedom petition. Paint from the vantage of a fifth reader just above a worn pine table, looking obliquely down the length of the boards. In the compact central group four Black Bostonians of varied complexions are immersed in debate. The central seated reader, a Black man in his middle years with short curled hair, muted blue wool coat, ochre buttoned waistcoat and ivory linen neckcloth, holds the top of a broad, folded and opened cream rag-paper sheet angled toward his companions. With his other hand he points one precise fingertip to the LAST lines of fine dark cursive brushmarks near the bottom of that sheet, clearly visible to us in the light. His head turns with his lips parted to see the response of an older Black woman opposite in a simple white gathered linen cap, crossed neck kerchief and russet wool gown. She meets his eyes, thoughtful. Two younger Black men in sober late 1770s Massachusetts short wool jackets and linen shirts lean in from behind to follow the writing. Everyone is an individual with quiet agency and intelligence. Keep faces, pointing fingertip and sheet in a close triangle at center. Imagined people only, no portrait of an identifiable person or replica manuscript. Quiet outer thirds: at left hazy snow on red brick chimneys beyond a small-paned sash window, at right dim plaster and a dark wooden chair and heavy cloak. A single low pewter ink pot at the edge of the table. No clutter. Cold silvery winter sunlight sweeps in from the left, registering warm reflected light in the faces, rich umber shadows, a note of deep vermilion. Let the impasto catch on the glancing light of the paper and on the white linen, drawing our gaze to the line under discussion.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A man in a blue coat points to the last lines of a handwritten sheet. A woman in a white cap faces him as two men lean in to read. Rights and final visual review are pending.
+Accepted for the illustrated draft. A man in a blue coat points to the last lines of a handwritten sheet. A woman in a white cap faces him as two men lean in to read.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 111](./art/wh111-hero.png) | ![Web copy for World History 111](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh111/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh111.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.enlightenment.reason-rights-and-limits) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.enlightenment.reason-rights-and-limits) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

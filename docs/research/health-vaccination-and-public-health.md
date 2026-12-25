@@ -77,17 +77,24 @@ source.wh121.ref1, source.wh121.ref2, source.wh121.ref4, source.wh121.ref7
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh121.story1 | source.wh121.ref1, source.wh121.ref5, source.wh121.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh121.story2 | source.wh121.ref1, source.wh121.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh121.story3 | source.wh121.ref1, source.wh121.ref5, source.wh121.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh121.story4 | source.wh121.ref3, source.wh121.ref6, source.wh121.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh121.story5 | source.wh121.ref2, source.wh121.ref3, source.wh121.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh121.clue1 | source.wh121.ref1, source.wh121.ref2, source.wh121.ref4, source.wh121.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh121.clue2 | source.wh121.ref1, source.wh121.ref2, source.wh121.ref4, source.wh121.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh121.clue3 | source.wh121.ref1, source.wh121.ref2, source.wh121.ref4, source.wh121.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh121.finding | source.wh121.ref1, source.wh121.ref2, source.wh121.ref4, source.wh121.ref7 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh121.story1 | source.wh121.ref1 | Passage — WHO’s account of variolation in India and West Africa, the May and July 1796 events involving Nelmes and Phipps, and the wider evidence by 1801. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh121.story1 | source.wh121.ref5 | Passage — Early control efforts gives average mortality and scarring, compares deaths from variolation and naturally acquired smallpox, and recounts the 1796 test and further experiments. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh121.story1 | source.wh121.ref6 | Passage — The Berkeley segment with Owen Gower discusses Blossom, uncertainty over James’s willingness, further cases and the Latin word vacca. Jane Sidell’s pump segment explains the belief in foul air. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh121.story2 | source.wh121.ref1 | Passage — WHO’s account of variolation in India and West Africa, the May and July 1796 events involving Nelmes and Phipps, and the wider evidence by 1801. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh121.story2 | source.wh121.ref5 | Passage — Early control efforts gives average mortality and scarring, compares deaths from variolation and naturally acquired smallpox, and recounts the 1796 test and further experiments. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh121.story3 | source.wh121.ref1 | Passage — WHO’s account of variolation in India and West Africa, the May and July 1796 events involving Nelmes and Phipps, and the wider evidence by 1801. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh121.story3 | source.wh121.ref5 | Passage — Early control efforts gives average mortality and scarring, compares deaths from variolation and naturally acquired smallpox, and recounts the 1796 test and further experiments. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh121.story3 | source.wh121.ref6 | Passage — The Berkeley segment with Owen Gower discusses Blossom, uncertainty over James’s willingness, further cases and the Latin word vacca. Jane Sidell’s pump segment explains the belief in foul air. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh121.story4 | source.wh121.ref3 | Passage — Robert Rawlinson’s February 1850 visit and the two extracts from his 1851 report document the Stinking Ditch behind John Street, household waste in streets and scarce drain connections. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh121.story4 | source.wh121.ref6 | Passage — The Berkeley segment with Owen Gower discusses Blossom, uncertainty over James’s willingness, further cases and the Latin word vacca. Jane Sidell’s pump segment explains the belief in foul air. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh121.story4 | source.wh121.ref7 | Passage — Overview and Symptoms explain transmission through contaminated food or water, the role of human waste and the importance of sanitation. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh121.story5 | source.wh121.ref2 | Passage — Closing two paragraphs describe responsibilities for water and drainage in boroughs such as Sunderland, loans repaid through rates and the limits of the Act. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh121.story5 | source.wh121.ref3 | Passage — Robert Rawlinson’s February 1850 visit and the two extracts from his 1851 report document the Stinking Ditch behind John Street, household waste in streets and scarce drain connections. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh121.story5 | source.wh121.ref4 | Passage — Opening and closing paragraphs identify the 1851 local powers, William Crozier’s October survey, the May 1856 approval for borrowing and Henry Yeld’s evidence of completion by 1860. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -151,6 +158,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 An eight-year-old James Phipps stands in a Gloucestershire farmyard as a milkmaid tends cattle in the middle distance. See source.wh121.ref1, source.wh121.ref5, source.wh121.ref6.
 
+Readings for the reconstruction · [source.wh121.ref1](<https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination>) · [source.wh121.ref5](<https://www.cdc.gov/smallpox/about/history.html>) · [source.wh121.ref6](<https://historicengland.org.uk/campaigns/100-places/science-discovery/cholera-smallpox-immunology/>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined glimpse of eight-year-old James Phipps in a Gloucestershire farmyard in 1796. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -159,17 +168,30 @@ An imagined glimpse of eight-year-old James Phipps in a Gloucestershire farmyard
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh121-hero.png) · Git blob c3372d20e99d7fe8f47c626ebe6b9c67ac0b28ea.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 A quiet moment in a Gloucestershire dairy farmyard near Berkeley in western England in May 1796. Imagine the childhood world of James Phipps, age eight, no identifiable portrait, no medical scene. At the boy's own eye level from within the cool shadow of an open barn looking out, a single slight eight-year-old English country boy stands at 40 percent across the canvas, seen to the waist in three-quarter rear view. He looks right into a patch of morning sun, his cheek and tousled brown hair catching a warm rim of light. He wears a worn russet wool waistcoat over a roomy undyed linen shirt and brown breeches. In the middle distance at 60 percent across, framed in the clear space he gazes into, an adult English milkmaid in a close white linen cap, indigo bodice, full brown ankle-length skirt and linen apron carries a wooden pail beside a dark red-brown Gloucester cow with short upward horns and white stripe along its spine. A second cow further back in shadow. The woman's white cap and the curve of the cow's back are the bright echoes of the boy's shirt. An old timber gate, pale stone dairy with a red tiled roof, apple blossom over a hedgerow, faint blue hills in the distance, dapples of light over wet cobbles and straw. Let the child's small scale and absorbed attention carry the whole painting, no other people. Unposed rural life, deeply observed.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A boy in a russet waistcoat looks out from a shadowed barn at a milkmaid carrying a wooden pail beside a brown cow. Rights and final visual review are pending.
+Accepted for the illustrated draft. A boy in a russet waistcoat looks out from a shadowed barn at a milkmaid carrying a wooden pail beside a brown cow.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 121](./art/wh121-hero.png) | ![Web copy for World History 121](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh121/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh121.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.health.vaccination-and-public-health) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.health.vaccination-and-public-health) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

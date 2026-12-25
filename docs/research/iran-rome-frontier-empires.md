@@ -87,18 +87,32 @@ source.wh54.ref1, source.wh54.ref3
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh54.story1 | source.wh54.ref1, source.wh54.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh54.story2 | source.wh54.ref1, source.wh54.ref2, source.wh54.ref3, source.wh54.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh54.story3 | source.wh54.ref1, source.wh54.ref3, source.wh54.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh54.story4 | source.wh54.ref2, source.wh54.ref3, source.wh54.ref4, source.wh54.ref5, source.wh54.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh54.story5 | source.wh54.ref1, source.wh54.ref2, source.wh54.ref3, source.wh54.ref4, source.wh54.ref6, source.wh54.ref7, source.wh54.ref8, source.wh54.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh54.clue1 | source.wh54.ref1, source.wh54.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh54.clue2 | source.wh54.ref1, source.wh54.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh54.clue3 | source.wh54.ref1, source.wh54.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh54.clue4 | source.wh54.ref1, source.wh54.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh54.finding | source.wh54.ref1, source.wh54.ref3 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh54.story1 | source.wh54.ref1 | Passage — “Unearthing the Synagogue”, first two paragraphs, house conversion, assembly room and ceiling paragraphs. The 1932–33 discovery north of the western gate, renovations dated 244/45, three rows of biblical paintings, 234 whole or fragmentary tiles and both languages. “Visualizing the Synagogue Wall Paintings”, opening two paragraphs, explains the surviving slope. In Drawings & Photos compare Susan Hopkins cleaning the wall paintings (dura-fi1-01), the north wall (dam-377-01) and the reconstructed Damascus ceiling (y-562-01). | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh54.story1 | source.wh54.ref3 | Passage — Opening overview and “Historical Background”, paragraphs on the river plain, ravines, routes, Roman garrison and different places of worship. Siege discussion at the 1932–33 excavation photograph covers the bank, Sasanian tunnels near Tower 19, approximate capture date and survival of painted walls. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh54.story2 | source.wh54.ref1 | Passage — “Unearthing the Synagogue”, first two paragraphs, house conversion, assembly room and ceiling paragraphs. The 1932–33 discovery north of the western gate, renovations dated 244/45, three rows of biblical paintings, 234 whole or fragmentary tiles and both languages. “Visualizing the Synagogue Wall Paintings”, opening two paragraphs, explains the surviving slope. In Drawings & Photos compare Susan Hopkins cleaning the wall paintings (dura-fi1-01), the north wall (dam-377-01) and the reconstructed Damascus ceiling (y-562-01). | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh54.story2 | source.wh54.ref2 | Passage — Pierre Leriche, pp. 589–594. Introduction on the Roman conquest of 165 and siege. In “The Parthian period”, the paragraph on Rostovtzeff’s Caravan Cities weighs earlier growth against administrative documents. It does not rule out trade. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh54.story2 | source.wh54.ref3 | Passage — Opening overview and “Historical Background”, paragraphs on the river plain, ravines, routes, Roman garrison and different places of worship. Siege discussion at the 1932–33 excavation photograph covers the bank, Sasanian tunnels near Tower 19, approximate capture date and survival of painted walls. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh54.story2 | source.wh54.ref7 | Passage — Alireza Shapur Shahbazi, part I, introduction on Ardashir’s victory in 224. “Trade”, opening paragraph on regulated crossings and searches at Nisibis. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh54.story3 | source.wh54.ref1 | Passage — “Unearthing the Synagogue”, first two paragraphs, house conversion, assembly room and ceiling paragraphs. The 1932–33 discovery north of the western gate, renovations dated 244/45, three rows of biblical paintings, 234 whole or fragmentary tiles and both languages. “Visualizing the Synagogue Wall Paintings”, opening two paragraphs, explains the surviving slope. In Drawings & Photos compare Susan Hopkins cleaning the wall paintings (dura-fi1-01), the north wall (dam-377-01) and the reconstructed Damascus ceiling (y-562-01). | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh54.story3 | source.wh54.ref3 | Passage — Opening overview and “Historical Background”, paragraphs on the river plain, ravines, routes, Roman garrison and different places of worship. Siege discussion at the 1932–33 excavation photograph covers the bank, Sasanian tunnels near Tower 19, approximate capture date and survival of painted walls. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh54.story3 | source.wh54.ref4 | Passage — Yale 1933.257, object photograph and dedication commentary. The Greek text asks that Samuel be remembered for his part in the renovations. Aramaic inscriptions give more detail. Photograph © 2011 Yale University Art Gallery. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh54.story4 | source.wh54.ref2 | Passage — Pierre Leriche, pp. 589–594. Introduction on the Roman conquest of 165 and siege. In “The Parthian period”, the paragraph on Rostovtzeff’s Caravan Cities weighs earlier growth against administrative documents. It does not rule out trade. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh54.story4 | source.wh54.ref3 | Passage — Opening overview and “Historical Background”, paragraphs on the river plain, ravines, routes, Roman garrison and different places of worship. Siege discussion at the 1932–33 excavation photograph covers the bank, Sasanian tunnels near Tower 19, approximate capture date and survival of painted walls. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh54.story4 | source.wh54.ref4 | Passage — Yale 1933.257, object photograph and dedication commentary. The Greek text asks that Samuel be remembered for his part in the renovations. Aramaic inscriptions give more detail. Photograph © 2011 Yale University Art Gallery. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh54.story4 | source.wh54.ref5 | Passage — Ted Kaizer, manuscript p. 18, discussion of supplies and notes 79–84. Note 82 identifies the December 225 receipt for soldiers’ barley money as P.Dura 129. The supplier is unspecified here. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh54.story4 | source.wh54.ref6 | Passage — Giulio Iovine, introduction p. 49, table row P.Dura 129 and note 31, gives the year, purpose and Greek language of the receipt. Introduction pp. 17–18, final siege probably in 256/257, with uncertainty about earlier occupation and civilian departures. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh54.story5 | source.wh54.ref1 | Passage — “Unearthing the Synagogue”, first two paragraphs, house conversion, assembly room and ceiling paragraphs. The 1932–33 discovery north of the western gate, renovations dated 244/45, three rows of biblical paintings, 234 whole or fragmentary tiles and both languages. “Visualizing the Synagogue Wall Paintings”, opening two paragraphs, explains the surviving slope. In Drawings & Photos compare Susan Hopkins cleaning the wall paintings (dura-fi1-01), the north wall (dam-377-01) and the reconstructed Damascus ceiling (y-562-01). | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh54.story5 | source.wh54.ref2 | Passage — Pierre Leriche, pp. 589–594. Introduction on the Roman conquest of 165 and siege. In “The Parthian period”, the paragraph on Rostovtzeff’s Caravan Cities weighs earlier growth against administrative documents. It does not rule out trade. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh54.story5 | source.wh54.ref3 | Passage — Opening overview and “Historical Background”, paragraphs on the river plain, ravines, routes, Roman garrison and different places of worship. Siege discussion at the 1932–33 excavation photograph covers the bank, Sasanian tunnels near Tower 19, approximate capture date and survival of painted walls. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh54.story5 | source.wh54.ref4 | Passage — Yale 1933.257, object photograph and dedication commentary. The Greek text asks that Samuel be remembered for his part in the renovations. Aramaic inscriptions give more detail. Photograph © 2011 Yale University Art Gallery. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh54.story5 | source.wh54.ref6 | Passage — Giulio Iovine, introduction p. 49, table row P.Dura 129 and note 31, gives the year, purpose and Greek language of the receipt. Introduction pp. 17–18, final siege probably in 256/257, with uncertainty about earlier occupation and civilian departures. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh54.story5 | source.wh54.ref7 | Passage — Alireza Shapur Shahbazi, part I, introduction on Ardashir’s victory in 224. “Trade”, opening paragraph on regulated crossings and searches at Nisibis. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh54.story5 | source.wh54.ref8 | Passage — Erich Kettenhofen, discussion of the peace of 561/562, treaty articles 3–5. Merchants could trade in designated towns including Nisibis. Envoys and couriers had different rules. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh54.story5 | source.wh54.ref9 | Passage — Ruth Altheim-Stiehl, “Sasanian occupation of Egypt”, opening paragraph on the last Sasanian war and the peace under Kavad II in 628. Territorial withdrawals took longer. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -162,6 +176,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Excavators uncover the painted upper bodies of figures emerging from a sloping bank of earth inside the city wall. See source.wh54.ref1, source.wh54.ref3.
 
+Readings for the reconstruction · [source.wh54.ref1](<https://duraeuropos.artgallery.yale.edu/Synagogue>) · [source.wh54.ref3](<https://duraeuropos.artgallery.yale.edu/>)
+
 #### 2. Reference image or reviewed data actually used
 
 Draft reconstruction of the 1932–33 dig at Dura. The team found the synagogue inside the bank of earth. This view imagines the moment the colors came into sight. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -170,15 +186,28 @@ Draft reconstruction of the 1932–33 dig at Dura. The team found the synagogue 
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh54-hero.png) · Git blob 34b17595068603025ff6e44d0383f1bf63b01fe8.
 
-> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. 1930s archaeological excavation in Dura Europos by the Euphrates, Syrian worker in headcloth from behind kneels over a steep bank of sand and clears a fragment of red and ochre painted plaster from below the earth, dawn light grazing excavation wall, painted figures just hinted by pigment, no exact mural.
+```text
+Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. 1930s archaeological excavation in Dura Europos by the Euphrates, Syrian worker in headcloth from behind kneels over a steep bank of sand and clears a fragment of red and ochre painted plaster from below the earth, dawn light grazing excavation wall, painted figures just hinted by pigment, no exact mural.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A patch of painted plaster emerges from a sloping bank of earth at the edge of an excavation trench. Rights and final visual review are pending.
+Accepted for the illustrated draft. A patch of painted plaster emerges from a sloping bank of earth at the edge of an excavation trench.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 54](./art/wh54-hero.png) | ![Web copy for World History 54](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh54/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh54.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.iran-rome.frontier-empires) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.iran-rome.frontier-empires) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

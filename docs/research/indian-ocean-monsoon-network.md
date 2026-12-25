@@ -87,18 +87,23 @@ source.wh62.ref1, source.wh62.ref3, source.wh62.ref5, source.wh62.ref6
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh62.story1 | source.wh62.ref1, source.wh62.ref4, source.wh62.ref5, source.wh62.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh62.story2 | source.wh62.ref1, source.wh62.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh62.story3 | source.wh62.ref2, source.wh62.ref5, source.wh62.ref7, source.wh62.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh62.story4 | source.wh62.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh62.story5 | source.wh62.ref3, source.wh62.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh62.clue1 | source.wh62.ref1, source.wh62.ref3, source.wh62.ref5, source.wh62.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh62.clue2 | source.wh62.ref1, source.wh62.ref3, source.wh62.ref5, source.wh62.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh62.clue3 | source.wh62.ref1, source.wh62.ref3, source.wh62.ref5, source.wh62.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh62.clue4 | source.wh62.ref1, source.wh62.ref3, source.wh62.ref5, source.wh62.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh62.finding | source.wh62.ref1, source.wh62.ref3, source.wh62.ref5, source.wh62.ref6 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh62.story1 | source.wh62.ref1 | Passage — Kan Shuyi, National Heritage Board of Singapore, article beginning on PDF p. 14, discovery, ship construction and caption for the incised bowl. Belitung location, sewn planks and tentative 826 reading. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh62.story1 | source.wh62.ref4 | Passage — ISEAS, Changsha Ceramics catalogue, no. 171, p. 504. Hunan kilns, rim diameter, landscape, drawing of the exterior inscription and its reading as a date in 826. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh62.story1 | source.wh62.ref5 | Passage — J. Keith Wilson and Michael Flecker, Smithsonian, pp. 35–37, opening and Absolute and Relative Dates. No voyage records, partly legible inscription near the foot, earliest possible date and arguments for later sailing. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh62.story1 | source.wh62.ref7 | Passage — John Guy, Smithsonian, pp. 19–20 and fig. 12. Srivijaya and the straits, Tang China, the Belitung wreck and tens of thousands of painted bowls from Changsha. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh62.story2 | source.wh62.ref1 | Passage — Kan Shuyi, National Heritage Board of Singapore, article beginning on PDF p. 14, discovery, ship construction and caption for the incised bowl. Belitung location, sewn planks and tentative 826 reading. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh62.story2 | source.wh62.ref6 | Passage — Michael Flecker, Smithsonian, pp. 101–103, Hull Planks and Frames. Fig. 80 and p. 110 on bowl impressions, stacks and spiral packing in jars. Pp. 114–119 on construction traditions, fibers, destination and possible crew. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh62.story3 | source.wh62.ref2 | Passage — Smithsonian, Asian Empires, opening paragraph and comparison of the Iraqi bowl and Chinese dish. Tang and Abbasid trade through Southeast Asia. Similar decoration cannot identify a destination. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh62.story3 | source.wh62.ref5 | Passage — J. Keith Wilson and Michael Flecker, Smithsonian, pp. 35–37, opening and Absolute and Relative Dates. No voyage records, partly legible inscription near the foot, earliest possible date and arguments for later sailing. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh62.story3 | source.wh62.ref7 | Passage — John Guy, Smithsonian, pp. 19–20 and fig. 12. Srivijaya and the straits, Tang China, the Belitung wreck and tens of thousands of painted bowls from Changsha. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh62.story3 | source.wh62.ref8 | Passage — Hsieh Ming-liang, Smithsonian, pp. 137–138 on Jia Dan’s route via the Strait of Malacca. P. 142 on Siraf, transfer to smaller ships and Changsha ceramics at Samarra, Abbasid capital from 836 to 892. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh62.story4 | source.wh62.ref3 | Passage — OpenStax, §2.1, The Sultanate of Gujarat, first two paragraphs and discussion after Fig. 2.8. Seasonal direction on the East Africa–western India crossing, waits and settlement. Later setting used as regional background. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh62.story5 | source.wh62.ref3 | Passage — OpenStax, §2.1, The Sultanate of Gujarat, first two paragraphs and discussion after Fig. 2.8. Seasonal direction on the East Africa–western India crossing, waits and settlement. Later setting used as regional background. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh62.story5 | source.wh62.ref9 | Passage — Ophira Gamliel, University of Glasgow, Revisiting the Kollam Copper Plates, manuscript pp. 3–4. The 849 grant, merchant guilds, witness scripts and uncertainty about the precise nature of the settlement. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -162,6 +167,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Light ripples over nested bowls beside the stitches of a wreck off Belitung. See source.wh62.ref1, source.wh62.ref4, source.wh62.ref5, source.wh62.ref7.
 
+Readings for the reconstruction · [source.wh62.ref1](<https://www.nhb.gov.sg/~/media/nhb/files/resources/publications/muse%20sg/bemuse_v5_issue2-vol5_issue2_cheongsam.pdf#page=14>) · [source.wh62.ref4](<https://www.iseas.edu.sg/wp-content/uploads/2016/05/19_liu_kat_b_504to567.pdf#page=1>) · [source.wh62.ref5](<https://archive.asia.si.edu/Shipwrecked/downloads/03WilsonFlecker.pdf>) · [source.wh62.ref7](<https://archive.asia.si.edu/Shipwrecked/downloads/02Guy.pdf>)
+
 #### 2. Reference image or reviewed data actually used
 
 Divers found stacks of Chinese bowls on the Belitung wreck, some packed inside large jars. The underwater view is imagined. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -170,15 +177,28 @@ Divers found stacks of Chinese bowls on the Belitung wreck, some packed inside l
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh62-hero.png) · Git blob 6f746e05445efdced51dd330820f3f6bdd55f63c.
 
-> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Submerged in tropical water off Belitung. Dim turquoise rays of sun reveal a stack of pale earth-glazed Tang stoneware bowls below a decomposing plank of a ninth-century ship with coir stitches holding timber edges together, underwater close up, sediment and battered pottery. Imaginative archaeological vignette.
+```text
+Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Submerged in tropical water off Belitung. Dim turquoise rays of sun reveal a stack of pale earth-glazed Tang stoneware bowls below a decomposing plank of a ninth-century ship with coir stitches holding timber edges together, underwater close up, sediment and battered pottery. Imaginative archaeological vignette.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Sunlight filters through water onto a stack of pale bowls beside the wreck’s wooden planks. Rights and final visual review are pending.
+Accepted for the illustrated draft. Sunlight filters through water onto a stack of pale bowls beside the wreck’s wooden planks.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 62](./art/wh62-hero.png) | ![Web copy for World History 62](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh62/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh62.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.indian-ocean.monsoon-network) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.indian-ocean.monsoon-network) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

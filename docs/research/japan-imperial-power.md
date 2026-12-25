@@ -87,18 +87,24 @@ source.wh141.ref2, source.wh141.ref4, source.wh141.ref5, source.wh141.ref7, sour
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh141.story1 | source.wh141.ref2, source.wh141.ref6, source.wh141.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh141.story2 | source.wh141.ref1, source.wh141.ref2, source.wh141.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh141.story3 | source.wh141.ref1, source.wh141.ref2, source.wh141.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh141.story4 | source.wh141.ref2, source.wh141.ref5, source.wh141.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh141.story5 | source.wh141.ref2, source.wh141.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh141.clue1 | source.wh141.ref2, source.wh141.ref4, source.wh141.ref5, source.wh141.ref7, source.wh141.ref8, source.wh141.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh141.clue2 | source.wh141.ref2, source.wh141.ref4, source.wh141.ref5, source.wh141.ref7, source.wh141.ref8, source.wh141.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh141.clue3 | source.wh141.ref2, source.wh141.ref4, source.wh141.ref5, source.wh141.ref7, source.wh141.ref8, source.wh141.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh141.clue4 | source.wh141.ref2, source.wh141.ref4, source.wh141.ref5, source.wh141.ref7, source.wh141.ref8, source.wh141.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh141.finding | source.wh141.ref2, source.wh141.ref4, source.wh141.ref5, source.wh141.ref7, source.wh141.ref8, source.wh141.ref9 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh141.story1 | source.wh141.ref2 | Passage — National Institute of Korean History, chapter 8, pp. 197–198 and 212–214, and chapter 9, p. 218. Qing and Japanese intervention in 1894, palace attack, forced protectorate agreement, named envoys, Gojong’s removal, military resistance, annexation and the August 1910 police ban. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh141.story1 | source.wh141.ref6 | Passage — National Institute of Korean History, New History of Korea, vol. 43, I.3.3, Korean text, notes 191–193 and summary of A Plea for Korea. The Courrier published the entire appeal on June 30. Yi Wijong addressed international journalists in French on July 8. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh141.story1 | source.wh141.ref7 | Passage — National Institute of Korean History, New History of Korea, vol. 43, I.3.2, Korean text, notes 182–185. The Dutch foreign minister cited Japan’s control of diplomacy. The appeal circulated to delegates disputed the emperor’s consent and alleged the use of force. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh141.story2 | source.wh141.ref1 | Passage — US Office of the Historian, paragraphs on Port Arthur, the Russian Baltic fleet’s voyage around Africa and India, and the negotiations in Portsmouth. These establish the war’s course and the two negotiating governments. See ref 4 for the precise promise. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh141.story2 | source.wh141.ref2 | Passage — National Institute of Korean History, chapter 8, pp. 197–198 and 212–214, and chapter 9, p. 218. Qing and Japanese intervention in 1894, palace attack, forced protectorate agreement, named envoys, Gojong’s removal, military resistance, annexation and the August 1910 police ban. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh141.story2 | source.wh141.ref3 | Passage — Taiwan Ministry of Foreign Affairs, History timeline, entry for 1895 on PDF page 11. The Qing government ceded Taiwan to Japan under the Treaty of Shimonoseki. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh141.story3 | source.wh141.ref1 | Passage — US Office of the Historian, paragraphs on Port Arthur, the Russian Baltic fleet’s voyage around Africa and India, and the negotiations in Portsmouth. These establish the war’s course and the two negotiating governments. See ref 4 for the precise promise. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh141.story3 | source.wh141.ref2 | Passage — National Institute of Korean History, chapter 8, pp. 197–198 and 212–214, and chapter 9, p. 218. Qing and Japanese intervention in 1894, palace attack, forced protectorate agreement, named envoys, Gojong’s removal, military resistance, annexation and the August 1910 police ban. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh141.story3 | source.wh141.ref4 | Passage — Foreign Relations of the United States, 1905, document 915, preamble and Article II, pp. 824–825. Each government names two representatives. Russia recognizes Japan’s predominant interests in Korea and undertakes to stay out of its way. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh141.story4 | source.wh141.ref2 | Passage — National Institute of Korean History, chapter 8, pp. 197–198 and 212–214, and chapter 9, p. 218. Qing and Japanese intervention in 1894, palace attack, forced protectorate agreement, named envoys, Gojong’s removal, military resistance, annexation and the August 1910 police ban. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh141.story4 | source.wh141.ref5 | Passage — Foreign Relations of the United States, 1905, document 597, pp. 612–613. Enclosure 1, Articles I–II and signatures, gives Japan control over diplomacy and names the two officials. Enclosure 2, Japan’s November 22 declaration, asserts agreement by both governments. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh141.story4 | source.wh141.ref7 | Passage — National Institute of Korean History, New History of Korea, vol. 43, I.3.2, Korean text, notes 182–185. The Dutch foreign minister cited Japan’s control of diplomacy. The appeal circulated to delegates disputed the emperor’s consent and alleged the use of force. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh141.story5 | source.wh141.ref2 | Passage — National Institute of Korean History, chapter 8, pp. 197–198 and 212–214, and chapter 9, p. 218. Qing and Japanese intervention in 1894, palace attack, forced protectorate agreement, named envoys, Gojong’s removal, military resistance, annexation and the August 1910 police ban. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh141.story5 | source.wh141.ref6 | Passage — National Institute of Korean History, New History of Korea, vol. 43, I.3.3, Korean text, notes 191–193 and summary of A Plea for Korea. The Courrier published the entire appeal on June 30. Yi Wijong addressed international journalists in French on July 8. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -162,6 +168,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Three Korean envoys stand together in formal dark clothes outside a European meeting hall in 1907. See source.wh141.ref2, source.wh141.ref6, source.wh141.ref7.
 
+Readings for the reconstruction · [source.wh141.ref2](<https://contents.history.go.kr/resources/common/pdf/A%2520History%2520of%2520Korea_The%2520Understanding%2520Korea%2520Series.pdf#page=109>) · [source.wh141.ref6](<https://contents.history.go.kr/mobile/nh/view.do?levelId=nh_043_0020_0030_0030>) · [source.wh141.ref7](<https://contents.history.go.kr/mobile/nh/view.do?levelId=nh_043_0020_0030_0020>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined moment outside the peace conference in The Hague, 1907. Korea’s three envoys took their appeal to the press. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -170,16 +178,29 @@ An imagined moment outside the peace conference in The Hague, 1907. Korea’s th
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh141-hero.png) · Git blob abe2df3f71c06175b5357cccf62b311b6de8f1ae.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 In the courtyard outside a Dutch red-brick Gothic meeting hall at The Hague, Netherlands, June 1907. Viewed across a few rain-damp paving stones in angled morning light, three Korean diplomatic envoys standing close in quiet, intent conversation, set apart from a sparse procession of European delegates in Edwardian morning dress disappearing up a few stone steps at the right into a deep arched doorway. Give the central group a strong triangular rhythm, their faces expressive and distinctive in profile and three-quarter view. Two Korean men around 40 to 47, one with a short neat mustache and one with a dark goatee, and a young clean-shaven Korean man in his early twenties with short parted black hair glancing towards the entrance. All three are bareheaded in formal charcoal and black 1907 Western frock coats, white high collars, dark neckties, waistcoats. One holds a cream sheet of folded paper, the dramatic focal light catches that paper and glints off a white cuff as his companions lean in. Group at medium distance, framed from just above the knee, heads entirely inside middle band. Wide atmospheric space either side, sunlit gables in the distance left, interrupted apricot reflections on blue-gray paving, ivy green shadows and iron lantern, brick umbers and smoky ultramarine. A dignified historical evocation of an excluded delegation, imagined features, no recognizable portraits or literal architectural replica, no flags, no modern items, no physical confrontation.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Two Korean envoys study a folded paper while a third looks toward men entering a brick hall through an arched doorway. Rights and final visual review are pending.
+Accepted for the illustrated draft. Two Korean envoys study a folded paper while a third looks toward men entering a brick hall through an arched doorway.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 141](./art/wh141-hero.png) | ![Web copy for World History 141](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh141/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh141.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.japan.imperial-power) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.japan.imperial-power) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

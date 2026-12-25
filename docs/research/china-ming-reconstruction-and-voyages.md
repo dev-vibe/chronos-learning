@@ -68,17 +68,22 @@ source.wh88.ref1, source.wh88.ref2, source.wh88.ref4
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh88.story1 | source.wh88.ref1, source.wh88.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh88.story2 | source.wh88.ref2, source.wh88.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh88.story3 | source.wh88.ref2, source.wh88.ref3, source.wh88.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh88.story4 | source.wh88.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh88.story5 | source.wh88.ref1, source.wh88.ref2, source.wh88.ref3, source.wh88.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh88.clue1 | source.wh88.ref1, source.wh88.ref2, source.wh88.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh88.clue2 | source.wh88.ref1, source.wh88.ref2, source.wh88.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh88.clue3 | source.wh88.ref1, source.wh88.ref2, source.wh88.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh88.finding | source.wh88.ref1, source.wh88.ref2, source.wh88.ref4 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh88.story1 | source.wh88.ref1 | Passage — Metropolitan Museum of Art, object 47.18.21. Overview paragraphs 1–4 identify the 1414 Bengal gift, Yongle’s seizure of power, court praise linking his rule to the qilin, and the artist’s changes to spots and keepers. Artwork Details gives the silk medium and later date. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh88.story1 | source.wh88.ref2 | Passage — OpenStax, World History Volume 2, ‘China’s Dynastic Exchanges’ through Figure 2.20 and the following paragraph. Hongwu’s 1371 ban and smuggling, Yongle’s gift missions, monsoon sailing, settled merchants, returning diplomats, the gift’s African origin and passage through Bengal, and objections to expense. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh88.story2 | source.wh88.ref2 | Passage — OpenStax, World History Volume 2, ‘China’s Dynastic Exchanges’ through Figure 2.20 and the following paragraph. Hongwu’s 1371 ban and smuggling, Yongle’s gift missions, monsoon sailing, settled merchants, returning diplomats, the gift’s African origin and passage through Bengal, and objections to expense. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh88.story2 | source.wh88.ref4 | Passage — Columbia University, Asia for Educators. ‘The Emperor and His Ambitions’ links tribute to trade. ‘Preparing the Fleet’ describes earlier commerce. ‘The Seven Voyages’ dates the fifth voyage to 1417–19 via Aden and Malindi and the last to 1431–33. ‘The Fateful Decision’ covers the Grand Canal, northern defense, smuggling and court criticism of spending. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh88.story3 | source.wh88.ref2 | Passage — OpenStax, World History Volume 2, ‘China’s Dynastic Exchanges’ through Figure 2.20 and the following paragraph. Hongwu’s 1371 ban and smuggling, Yongle’s gift missions, monsoon sailing, settled merchants, returning diplomats, the gift’s African origin and passage through Bengal, and objections to expense. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh88.story3 | source.wh88.ref3 | Passage — Library of Congress, Worlds Revealed. Discussion of the February and August wind charts and the early trade described in the Periplus explains the seasonal reversal in the western Indian Ocean and merchants’ use of these winds long before Zheng He. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh88.story3 | source.wh88.ref4 | Passage — Columbia University, Asia for Educators. ‘The Emperor and His Ambitions’ links tribute to trade. ‘Preparing the Fleet’ describes earlier commerce. ‘The Seven Voyages’ dates the fifth voyage to 1417–19 via Aden and Malindi and the last to 1431–33. ‘The Fateful Decision’ covers the Grand Canal, northern defense, smuggling and court criticism of spending. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh88.story4 | source.wh88.ref1 | Passage — Metropolitan Museum of Art, object 47.18.21. Overview paragraphs 1–4 identify the 1414 Bengal gift, Yongle’s seizure of power, court praise linking his rule to the qilin, and the artist’s changes to spots and keepers. Artwork Details gives the silk medium and later date. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh88.story5 | source.wh88.ref1 | Passage — Metropolitan Museum of Art, object 47.18.21. Overview paragraphs 1–4 identify the 1414 Bengal gift, Yongle’s seizure of power, court praise linking his rule to the qilin, and the artist’s changes to spots and keepers. Artwork Details gives the silk medium and later date. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh88.story5 | source.wh88.ref2 | Passage — OpenStax, World History Volume 2, ‘China’s Dynastic Exchanges’ through Figure 2.20 and the following paragraph. Hongwu’s 1371 ban and smuggling, Yongle’s gift missions, monsoon sailing, settled merchants, returning diplomats, the gift’s African origin and passage through Bengal, and objections to expense. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh88.story5 | source.wh88.ref3 | Passage — Library of Congress, Worlds Revealed. Discussion of the February and August wind charts and the early trade described in the Periplus explains the seasonal reversal in the western Indian Ocean and merchants’ use of these winds long before Zheng He. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh88.story5 | source.wh88.ref4 | Passage — Columbia University, Asia for Educators. ‘The Emperor and His Ambitions’ links tribute to trade. ‘Preparing the Fleet’ describes earlier commerce. ‘The Seven Voyages’ dates the fifth voyage to 1417–19 via Aden and Malindi and the last to 1431–33. ‘The Fateful Decision’ covers the Grand Canal, northern defense, smuggling and court criticism of spending. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -142,6 +147,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A towering giraffe bends toward its attendant as people at the Ming court lean forward to see its spotted coat. See source.wh88.ref1, source.wh88.ref2.
 
+Readings for the reconstruction · [source.wh88.ref1](<https://www.metmuseum.org/art/collection/search/51649>) · [source.wh88.ref2](<https://openstax.org/books/world-history-volume-2/pages/2-3-exchange-in-east-asia>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined moment at the Ming court in 1414, when the ruler of Bengal sent the Yongle emperor a giraffe. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -150,16 +157,29 @@ An imagined moment at the Ming court in 1414, when the ruler of Bengal sent the 
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh88-hero.png) · Git blob 85fa84906a26a02cb235611f342a6f539e9dbdd1.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 China, 1414. The ruler of Bengal’s gift arrives at the early Ming court. Imagine the moment of first curiosity seen across a quiet stone courtyard, with a long low colonnade of cinnabar timber and dark green tiled eaves receding into warm mist. One real towering East African giraffe is the heart of the painting, its ochre and cream spotted flank catching raking golden sunlight from the left, long neck reaching diagonally down from the right and gentle face in profile at the very center. Natural anatomically convincing posture. Its muzzle almost touches a leafy twig held up by its attentive South Asian keeper from Bengal in an indigo cotton tunic, pale sash and simple wrapped cloth turban. Left of him a tight group of three adult Chinese Ming officials in subdued scarlet and peacock-blue belted round-collared silk robes and black gauze hats with short horizontal wings lean forward beyond a low stone railing, studying the animal's unusual coat. Seen from just behind the observers at human eye level, their angles of gaze converge on the giraffe and the green twig. Allow the animal’s legs and keeper’s hem to extend beyond the lower edge if necessary. Spare shadowed space at sides, few figures, alert faces, emphatic contrasts of light, sunlit dust, long cool cast shadows. Original imagined encounter, no identifiable historical portraits, no modern elements, no fantasy animals, no copying a historical picture.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A giraffe bends to take leaves from a keeper in blue as three Ming officials lean over a stone railing. Rights and final visual review are pending.
+Accepted for the illustrated draft. A giraffe bends to take leaves from a keeper in blue as three Ming officials lean over a stone railing.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 88](./art/wh88-hero.png) | ![Web copy for World History 88](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh88/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh88.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.china.ming-reconstruction-and-voyages) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.china.ming-reconstruction-and-voyages) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

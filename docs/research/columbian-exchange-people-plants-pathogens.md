@@ -81,18 +81,31 @@ source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref4, source.w
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh95.story1 | source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref4, source.wh95.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh95.story2 | source.wh95.ref2, source.wh95.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh95.story3 | source.wh95.ref1, source.wh95.ref3, source.wh95.ref5, source.wh95.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh95.story4 | source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref5, source.wh95.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh95.story5 | source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref6, source.wh95.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh95.clue1 | source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref4, source.wh95.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh95.clue2 | source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref4, source.wh95.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh95.clue3 | source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref4, source.wh95.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh95.clue4 | source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref4, source.wh95.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh95.finding | source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref4, source.wh95.ref6 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh95.story1 | source.wh95.ref1 | Passage — OpenStax U.S. History §2.4, Labor Systems and Figures 2.15–2.16 with adjacent paragraphs. Spanish claims to Indigenous labor and land, crop directions, cane in 1493, mills and inadvertent transmission of infections. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh95.story1 | source.wh95.ref2 | Passage — HOSLAC, opening discussion of epidemics, war and enslavement and the eastward movement of food plants, plus Ear of Maize (1556). Supports maize reaching Europe and Africa and overlapping harms of colonization. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh95.story1 | source.wh95.ref3 | Passage — OpenStax World History Volume 2 §5.4, Slavery and the Triangular Trade, opening paragraphs and discussion of cutting and crushing cane. Taíno losses, forced Atlantic crossings, profit, plantation labor and the roughly one-day milling window. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh95.story1 | source.wh95.ref4 | Passage — National Park Service, Background, pp. 22–23. Describes Ancestral Pueblo flour grinding, sealed pottery storage below floors, seed reserves, and the development of maize over millennia. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh95.story1 | source.wh95.ref7 | Passage — Landscape Teaching Unit 7.1, Student Handout 2.2, pp. 15–16. General process of wood gathering, crushing, boiling juice and crystallizing sugar before spoilage. This later comparison supports the process only. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh95.story2 | source.wh95.ref2 | Passage — HOSLAC, opening discussion of epidemics, war and enslavement and the eastward movement of food plants, plus Ear of Maize (1556). Supports maize reaching Europe and Africa and overlapping harms of colonization. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh95.story2 | source.wh95.ref4 | Passage — National Park Service, Background, pp. 22–23. Describes Ancestral Pueblo flour grinding, sealed pottery storage below floors, seed reserves, and the development of maize over millennia. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh95.story3 | source.wh95.ref1 | Passage — OpenStax U.S. History §2.4, Labor Systems and Figures 2.15–2.16 with adjacent paragraphs. Spanish claims to Indigenous labor and land, crop directions, cane in 1493, mills and inadvertent transmission of infections. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh95.story3 | source.wh95.ref3 | Passage — OpenStax World History Volume 2 §5.4, Slavery and the Triangular Trade, opening paragraphs and discussion of cutting and crushing cane. Taíno losses, forced Atlantic crossings, profit, plantation labor and the roughly one-day milling window. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh95.story3 | source.wh95.ref5 | Passage — Dominican Republic’s submission to UNESCO, Description, Ingenio de Diego Caballero. Sixteenth-century hydraulic mill with a channel from the Nigua River and five furnace-and-pan stations. Criteria (ii) and (iv) address Indigenous and African labor. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh95.story3 | source.wh95.ref7 | Passage — Landscape Teaching Unit 7.1, Student Handout 2.2, pp. 15–16. General process of wood gathering, crushing, boiling juice and crystallizing sugar before spoilage. This later comparison supports the process only. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh95.story4 | source.wh95.ref1 | Passage — OpenStax U.S. History §2.4, Labor Systems and Figures 2.15–2.16 with adjacent paragraphs. Spanish claims to Indigenous labor and land, crop directions, cane in 1493, mills and inadvertent transmission of infections. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh95.story4 | source.wh95.ref2 | Passage — HOSLAC, opening discussion of epidemics, war and enslavement and the eastward movement of food plants, plus Ear of Maize (1556). Supports maize reaching Europe and Africa and overlapping harms of colonization. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh95.story4 | source.wh95.ref3 | Passage — OpenStax World History Volume 2 §5.4, Slavery and the Triangular Trade, opening paragraphs and discussion of cutting and crushing cane. Taíno losses, forced Atlantic crossings, profit, plantation labor and the roughly one-day milling window. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh95.story4 | source.wh95.ref5 | Passage — Dominican Republic’s submission to UNESCO, Description, Ingenio de Diego Caballero. Sixteenth-century hydraulic mill with a channel from the Nigua River and five furnace-and-pan stations. Criteria (ii) and (iv) address Indigenous and African labor. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh95.story4 | source.wh95.ref6 | Passage — CUNY Dominican Studies Institute, introduction and pp. 20–22, 41. Dating of the December 1521 uprising, forced crossings via Iberia and directly from Africa, Diego Colón’s ownership and Oviedo’s account of rebels joining allies. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh95.story5 | source.wh95.ref1 | Passage — OpenStax U.S. History §2.4, Labor Systems and Figures 2.15–2.16 with adjacent paragraphs. Spanish claims to Indigenous labor and land, crop directions, cane in 1493, mills and inadvertent transmission of infections. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh95.story5 | source.wh95.ref2 | Passage — HOSLAC, opening discussion of epidemics, war and enslavement and the eastward movement of food plants, plus Ear of Maize (1556). Supports maize reaching Europe and Africa and overlapping harms of colonization. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh95.story5 | source.wh95.ref3 | Passage — OpenStax World History Volume 2 §5.4, Slavery and the Triangular Trade, opening paragraphs and discussion of cutting and crushing cane. Taíno losses, forced Atlantic crossings, profit, plantation labor and the roughly one-day milling window. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh95.story5 | source.wh95.ref6 | Passage — CUNY Dominican Studies Institute, introduction and pp. 20–22, 41. Dating of the December 1521 uprising, forced crossings via Iberia and directly from Africa, Diego Colón’s ownership and Oviedo’s account of rebels joining allies. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh95.story5 | source.wh95.ref7 | Passage — Landscape Teaching Unit 7.1, Student Handout 2.2, pp. 15–16. General process of wood gathering, crushing, boiling juice and crystallizing sugar before spoilage. This later comparison supports the process only. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -156,6 +169,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A Caribbean cane harvest converges on a mill while cut stalks lie bundled at the edge of the field. See source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref4, source.wh95.ref7.
 
+Readings for the reconstruction · [source.wh95.ref1](<https://openstax.org/books/us-history/pages/2-4-new-worlds-in-the-americas-labor-commerce-and-the-columbian-exchange>) · [source.wh95.ref2](<https://sites.usnh.edu/hoslac/columbian-exchange-1492-1800/>) · [source.wh95.ref3](<https://openstax.org/books/world-history-volume-2/pages/5-4-the-atlantic-slave-trade>) · [source.wh95.ref4](<https://www.nps.gov/azru/learn/education/upload/Updated_Lesson4Corn.pdf>) · [source.wh95.ref7](<https://whfua.history.ucla.edu/units/seven/landscape/07_landscape1.pdf>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined harvest on Hispaniola around 1550. Enslaved workers hurry cut cane to a water-powered mill before it spoils. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -164,17 +179,30 @@ An imagined harvest on Hispaniola around 1550. Enslaved workers hurry cut cane t
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh95-hero.png) · Git blob d04a1fbbbbbb4dcc7857d5c98d3e5f3bf68a154b.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 An imagined moment of a sugarcane harvest at the edge of a field on Hispaniola in the Spanish Caribbean, about 1550, overlooking the Nigua river valley. View low from beside freshly cut cane: in the near foreground, the pale circular ends of long jointed green ochre cane stalks tied in heavy bundles with plant fibre. Their diagonals draw the eye toward the human heart of the composition. Mid-distance at center, two enslaved adult African field workers in plain loose unbleached linen, one wearing a faded indigo headcloth, a woman and a man, lifting a bundle together, weight felt in their stances, visibly tired, intent on coordinating the lift. Others bear cut stalks along an earth track toward the dark opening of a low stone and brick sugar mill under a weathered clay tile roof just right of center. A wooden waterwheel beside a small channel partly visible in shadow, woodsmoke drifting from a boiling house behind. Dense wall of blue-green sugarcane leaves to the left, palms, silvery stream glinting and steep humid blue hills beyond. Late amber light through a break in bruised violet rainclouds catches the cut stalks and worn cloth, alternating deep cool shadow with glancing light. Grave, unsentimental attention to the people and the urgency and strain of forced labor. No posed portraits or identifiable individuals, no graphic harm. No windmill, no industrial machinery, no modern objects.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Two workers lift a bundle of cut sugarcane while others carry stalks toward a stone mill with a wooden waterwheel. Rights and final visual review are pending.
+Accepted for the illustrated draft. Two workers lift a bundle of cut sugarcane while others carry stalks toward a stone mill with a wooden waterwheel.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 95](./art/wh95-hero.png) | ![Web copy for World History 95](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh95/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh95.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.columbian-exchange.people-plants-pathogens) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.columbian-exchange.people-plants-pathogens) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

@@ -74,17 +74,25 @@ source.wh152.ref1, source.wh152.ref2, source.wh152.ref3, source.wh152.ref5
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh152.story1 | source.wh152.ref1, source.wh152.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh152.story2 | source.wh152.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh152.story3 | source.wh152.ref1, source.wh152.ref2, source.wh152.ref3, source.wh152.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh152.story4 | source.wh152.ref1, source.wh152.ref3, source.wh152.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh152.story5 | source.wh152.ref1, source.wh152.ref2, source.wh152.ref3, source.wh152.ref5, source.wh152.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh152.clue1 | source.wh152.ref1, source.wh152.ref2, source.wh152.ref3, source.wh152.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh152.clue2 | source.wh152.ref1, source.wh152.ref2, source.wh152.ref3, source.wh152.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh152.clue3 | source.wh152.ref1, source.wh152.ref2, source.wh152.ref3, source.wh152.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh152.finding | source.wh152.ref1, source.wh152.ref2, source.wh152.ref3, source.wh152.ref5 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh152.story1 | source.wh152.ref1 | Passage — Opening and December 13 account, then interview logistics. Xia’s age, the family and neighbors killed, her surviving sister, 2016 trip with her granddaughter, Mandarin interview and list of over 400 questions. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh152.story1 | source.wh152.ref5 | Passage — Exhibit announcement and paragraphs on Cheng Fang’s interview. Five days of filming in October 2016, hundreds of responses in Mandarin, and the interactive exhibit in Nanjing in December 2017. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh152.story2 | source.wh152.ref2 | Passage — “Japanese Territorial Expansion” and “Japan at War with China” trace the 1931 invasion, Japanese control of Manchukuo, the League’s response and the widening war in 1937. Key Fact 2 dates Pearl Harbor and US entry. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh152.story3 | source.wh152.ref1 | Passage — Opening and December 13 account, then interview logistics. Xia’s age, the family and neighbors killed, her surviving sister, 2016 trip with her granddaughter, Mandarin interview and list of over 400 questions. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh152.story3 | source.wh152.ref2 | Passage — “Japanese Territorial Expansion” and “Japan at War with China” trace the 1931 invasion, Japanese control of Manchukuo, the League’s response and the widening war in 1937. Key Fact 2 dates Pearl Harbor and US entry. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh152.story3 | source.wh152.ref3 | Passage — Rana Mitter, “Origins of the War in Asia” and “Pearl Harbor and the US Response.” July 7 clash outside Beijing, inland retreat of the Nationalist government, Communist resistance in the northwest, prolonged war through 1945 and the attack in Hawaii. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh152.story3 | source.wh152.ref4 | Passage — First four paragraphs trace the November capture of Shanghai and the advance inland to the capital. They identify disarmed soldiers and civilians among the victims. The following paragraphs document shelters in the International Safety Zone. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh152.story4 | source.wh152.ref1 | Passage — Opening and December 13 account, then interview logistics. Xia’s age, the family and neighbors killed, her surviving sister, 2016 trip with her granddaughter, Mandarin interview and list of over 400 questions. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh152.story4 | source.wh152.ref3 | Passage — Rana Mitter, “Origins of the War in Asia” and “Pearl Harbor and the US Response.” July 7 clash outside Beijing, inland retreat of the Nationalist government, Communist resistance in the northwest, prolonged war through 1945 and the attack in Hawaii. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh152.story4 | source.wh152.ref4 | Passage — First four paragraphs trace the November capture of Shanghai and the advance inland to the capital. They identify disarmed soldiers and civilians among the victims. The following paragraphs document shelters in the International Safety Zone. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh152.story5 | source.wh152.ref1 | Passage — Opening and December 13 account, then interview logistics. Xia’s age, the family and neighbors killed, her surviving sister, 2016 trip with her granddaughter, Mandarin interview and list of over 400 questions. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh152.story5 | source.wh152.ref2 | Passage — “Japanese Territorial Expansion” and “Japan at War with China” trace the 1931 invasion, Japanese control of Manchukuo, the League’s response and the widening war in 1937. Key Fact 2 dates Pearl Harbor and US entry. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh152.story5 | source.wh152.ref3 | Passage — Rana Mitter, “Origins of the War in Asia” and “Pearl Harbor and the US Response.” July 7 clash outside Beijing, inland retreat of the Nationalist government, Communist resistance in the northwest, prolonged war through 1945 and the attack in Hawaii. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh152.story5 | source.wh152.ref5 | Passage — Exhibit announcement and paragraphs on Cheng Fang’s interview. Five days of filming in October 2016, hundreds of responses in Mandarin, and the interactive exhibit in Nanjing in December 2017. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh152.story5 | source.wh152.ref6 | Passage — Stephen Smith’s account following the photo of the student demonstration describes children watching Xia’s recorded answers and their guide trying to move the group along. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -148,6 +156,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 An older Chinese woman sits in a recording studio surrounded by a curved bank of cameras, lit softly for an interview. See source.wh152.ref1, source.wh152.ref5.
 
+Readings for the reconstruction · [source.wh152.ref1](<https://sfi.usc.edu/news/2016/10/12485-nanjing-massacre-survivor-films-interview-new-dimensions-testimony>) · [source.wh152.ref5](<https://sfi.usc.edu/news/2017/12/20506-first-mandarin-language-new-dimensions-testimony-exhibit-premieres-nanjing>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined view of the Los Angeles studio where Xia Shuqin recorded her interview in 2016. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -156,17 +166,30 @@ An imagined view of the Los Angeles studio where Xia Shuqin recorded her intervi
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh152-hero.png) · Git blob 6cfb50811ed6dd40eda090d702c43779b0ca3c38.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 A quiet Los Angeles oral history recording studio, October 2016. The viewer sits just behind and to one side of an older Chinese woman who has come from Nanjing to give testimony. She sits upright in a simple armchair in the middle of a round light stage, facing slightly right, viewed in three-quarter back view with the slightest sliver of cheek visible, short softly waved silver hair, a muted mulberry knit cardigan and hands resting gently in her lap. She occupies about half the image height. Ahead and to either side of her a sweeping, clearly curved bank of small black digital video cameras with glints of glass lenses, each pointing inwards towards her, mounted at eye level on a circular metal rail with slender supports and sparse bundled cables. Soft broad diffused light from high left touches her hair, shoulder and hands in pale warm gold against cool deep petrol-blue and slate in the studio. A few out-of-focus cropped camera backs low at the extreme sides frame the scene. Make the sitter and her dignified stillness the unmistakable focus, the softly receding repeated lenses a secondary visual rhythm. A respectful imaginative reconstruction of an interview setting, no likeness of a particular individual, no recognizable features or replica of an actual photograph. No other people, flashbacks, violence, projections, lettering, or symbolic overlays.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Seen from behind, a silver-haired woman in a burgundy cardigan sits facing a curved row of cameras in a softly lit studio. Rights and final visual review are pending.
+Accepted for the illustrated draft. Seen from behind, a silver-haired woman in a burgundy cardigan sits facing a curved row of cameras in a softly lit studio.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 152](./art/wh152-hero.png) | ![Web copy for World History 152](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh152/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh152.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.japan.empire-and-war-in-china) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.japan.empire-and-war-in-china) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

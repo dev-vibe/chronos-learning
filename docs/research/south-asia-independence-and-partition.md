@@ -65,17 +65,19 @@ source.wh166.ref1
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh166.story1 | source.wh166.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh166.story2 | source.wh166.ref2, source.wh166.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh166.story3 | source.wh166.ref2, source.wh166.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh166.story4 | source.wh166.ref1, source.wh166.ref2, source.wh166.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh166.story5 | source.wh166.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh166.clue1 | source.wh166.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh166.clue2 | source.wh166.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh166.clue3 | source.wh166.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh166.finding | source.wh166.ref1 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh166.story1 | source.wh166.ref1 | Passage — The opening exhibition text and the Centre for South Asian Studies roof photograph (c. 1947) document overcrowding. The November 1947 Eastern Punjab Railway report lists four Lahore-bound trains. The exhibits on escorts and attacks cover the danger. Remnants of a Lost Home identifies the utensils and gives Sudershana Kumari’s family history. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh166.story2 | source.wh166.ref2 | Passage — Self-government and Partition cover the political deadlock and Pakistan’s geography. Bloodbath records the directions of flight and attacks in Punjab. End of Empire dates independence. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh166.story2 | source.wh166.ref3 | Passage — Background covers the parties’ positions, minority safeguards and boundary commissions. Punjab recounts violence before independence and the 17 August decision in Gurdaspur. Bengal and Assam documents the different pace of migration, the April 1948 agreement and later displacement. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh166.story3 | source.wh166.ref2 | Passage — Self-government and Partition cover the political deadlock and Pakistan’s geography. Bloodbath records the directions of flight and attacks in Punjab. End of Empire dates independence. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh166.story3 | source.wh166.ref3 | Passage — Background covers the parties’ positions, minority safeguards and boundary commissions. Punjab recounts violence before independence and the 17 August decision in Gurdaspur. Bengal and Assam documents the different pace of migration, the April 1948 agreement and later displacement. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh166.story4 | source.wh166.ref1 | Passage — The opening exhibition text and the Centre for South Asian Studies roof photograph (c. 1947) document overcrowding. The November 1947 Eastern Punjab Railway report lists four Lahore-bound trains. The exhibits on escorts and attacks cover the danger. Remnants of a Lost Home identifies the utensils and gives Sudershana Kumari’s family history. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh166.story4 | source.wh166.ref2 | Passage — Self-government and Partition cover the political deadlock and Pakistan’s geography. Bloodbath records the directions of flight and attacks in Punjab. End of Empire dates independence. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh166.story4 | source.wh166.ref3 | Passage — Background covers the parties’ positions, minority safeguards and boundary commissions. Punjab recounts violence before independence and the 17 August decision in Gurdaspur. Bengal and Assam documents the different pace of migration, the April 1948 agreement and later displacement. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh166.story5 | source.wh166.ref1 | Passage — The opening exhibition text and the Centre for South Asian Studies roof photograph (c. 1947) document overcrowding. The November 1947 Eastern Punjab Railway report lists four Lahore-bound trains. The exhibits on escorts and attacks cover the danger. Remnants of a Lost Home identifies the utensils and gives Sudershana Kumari’s family history. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -139,6 +141,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A station platform in Punjab in 1947 with families holding small bundles beside a packed train, viewed from the height of a child. See source.wh166.ref1.
 
+Readings for the reconstruction · [source.wh166.ref1](<https://artsandculture.google.com/story/the-railways-and-partition-partition-museum/WgVBowz-A3aTIw?hl=en>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined platform in Punjab during Partition in 1947. Families wait with bundles and a trunk beside a crowded train. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -147,15 +151,28 @@ An imagined platform in Punjab during Partition in 1947. Families wait with bund
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh166-hero.png) · Git blob bf7ddc8fc8c64c157c7c52a9f8c122fc76c3bdaf.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame. Original interpretive scene of the 1947 Partition of British India in Punjab, a railway station platform in late summer. Seen through a gap in the crowd from the eye height of a seven-year-old, looking slightly upward along a packed stationary steam-era colonial passenger train of long worn reddish-brown wooden carriages with open square windows, packed with people, and more passengers seated in clusters on the curved carriage roof, receding from upper right into the hazy left distance. A simple, intimate gesture in the center, a Punjabi woman in faded indigo cotton salwar kameez and pale marigold dupatta over her hair bends low to take the hand of a fully dressed child who clutches a little cloth bundle, both poised to approach the crowded carriage door. Behind and beside them other Punjabi families wait carrying small tied bundles and a low tin trunk, men in cream kurtas and some wrapped turbans, women in restrained madder red and teal with head scarves. Keep the scene human and dignified with quiet urgency, oblique faces, no one posing. An iron canopy column frames the far left, low sunlight across dust and cloth, broad cool shadows. No flags, modern items, graphic harm, soldiers, dramatic spectacle, identifiable historical subjects, or attempt to duplicate an archival photograph.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame. Original interpretive scene of the 1947 Partition of British India in Punjab, a railway station platform in late summer. Seen through a gap in the crowd from the eye height of a seven-year-old, looking slightly upward along a packed stationary steam-era colonial passenger train of long worn reddish-brown wooden carriages with open square windows, packed with people, and more passengers seated in clusters on the curved carriage roof, receding from upper right into the hazy left distance. A simple, intimate gesture in the center, a Punjabi woman in faded indigo cotton salwar kameez and pale marigold dupatta over her hair bends low to take the hand of a fully dressed child who clutches a little cloth bundle, both poised to approach the crowded carriage door. Behind and beside them other Punjabi families wait carrying small tied bundles and a low tin trunk, men in cream kurtas and some wrapped turbans, women in restrained madder red and teal with head scarves. Keep the scene human and dignified with quiet urgency, oblique faces, no one posing. An iron canopy column frames the far left, low sunlight across dust and cloth, broad cool shadows. No flags, modern items, graphic harm, soldiers, dramatic spectacle, identifiable historical subjects, or attempt to duplicate an archival photograph.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A woman in a yellow scarf holds a child’s hand beside a crowded red train. The child carries a bundle. Passengers sit along the roof. Rights and final visual review are pending.
+Accepted for the illustrated draft. A woman in a yellow scarf holds a child’s hand beside a crowded red train. The child carries a bundle. Passengers sit along the roof.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 166](./art/wh166-hero.png) | ![Web copy for World History 166](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh166/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh166.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.south-asia.independence-and-partition) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.south-asia.independence-and-partition) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

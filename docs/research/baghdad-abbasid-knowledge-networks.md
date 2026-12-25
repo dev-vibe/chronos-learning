@@ -65,17 +65,21 @@ source.wh67.ref1
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh67.story1 | source.wh67.ref1, source.wh67.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh67.story2 | source.wh67.ref1, source.wh67.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh67.story3 | source.wh67.ref1, source.wh67.ref2, source.wh67.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh67.story4 | source.wh67.ref1, source.wh67.ref2, source.wh67.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh67.story5 | source.wh67.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh67.clue1 | source.wh67.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh67.clue2 | source.wh67.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh67.clue3 | source.wh67.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh67.finding | source.wh67.ref1 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh67.story1 | source.wh67.ref1 | Passage — MS A 30.1, opening entry for On the Usefulness of the Parts, describes seventeen books, the Greek edition, book XVI, the lost Syriac intermediary, Hubaysh’s translation and Hunayn’s revision. Illustrations and Physical Description identify the summary excerpt and the credit on fol. 209a, line 8, black and red ink, and a probable seventeenth-century date. The opening entry also identifies the Paris parallel. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh67.story1 | source.wh67.ref3 | Passage — Uwe Vagelpohl, chapter 6, Background and Ḥunayn’s translation ethos. Covers paid translation in ninth-century Baghdad, Christian physicians, Syriac-speaking clients, professional incentives to read Galen and the request for simpler phrasing in the separate work On Plethora. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh67.story2 | source.wh67.ref1 | Passage — MS A 30.1, opening entry for On the Usefulness of the Parts, describes seventeen books, the Greek edition, book XVI, the lost Syriac intermediary, Hubaysh’s translation and Hunayn’s revision. Illustrations and Physical Description identify the summary excerpt and the credit on fol. 209a, line 8, black and red ink, and a probable seventeenth-century date. The opening entry also identifies the Paris parallel. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh67.story2 | source.wh67.ref3 | Passage — Uwe Vagelpohl, chapter 6, Background and Ḥunayn’s translation ethos. Covers paid translation in ninth-century Baghdad, Christian physicians, Syriac-speaking clients, professional incentives to read Galen and the request for simpler phrasing in the separate work On Plethora. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh67.story3 | source.wh67.ref1 | Passage — MS A 30.1, opening entry for On the Usefulness of the Parts, describes seventeen books, the Greek edition, book XVI, the lost Syriac intermediary, Hubaysh’s translation and Hunayn’s revision. Illustrations and Physical Description identify the summary excerpt and the credit on fol. 209a, line 8, black and red ink, and a probable seventeenth-century date. The opening entry also identifies the Paris parallel. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh67.story3 | source.wh67.ref2 | Passage — Sections 1–2 describe Abbasid Baghdad, its foundation in 762 and translation for caliphs. Section 4 describes Hunayn, his son and associates translating Greek philosophy into Syriac and Arabic. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh67.story3 | source.wh67.ref3 | Passage — Uwe Vagelpohl, chapter 6, Background and Ḥunayn’s translation ethos. Covers paid translation in ninth-century Baghdad, Christian physicians, Syriac-speaking clients, professional incentives to read Galen and the request for simpler phrasing in the separate work On Plethora. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh67.story4 | source.wh67.ref1 | Passage — MS A 30.1, opening entry for On the Usefulness of the Parts, describes seventeen books, the Greek edition, book XVI, the lost Syriac intermediary, Hubaysh’s translation and Hunayn’s revision. Illustrations and Physical Description identify the summary excerpt and the credit on fol. 209a, line 8, black and red ink, and a probable seventeenth-century date. The opening entry also identifies the Paris parallel. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh67.story4 | source.wh67.ref2 | Passage — Sections 1–2 describe Abbasid Baghdad, its foundation in 762 and translation for caliphs. Section 4 describes Hunayn, his son and associates translating Greek philosophy into Syriac and Arabic. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh67.story4 | source.wh67.ref3 | Passage — Uwe Vagelpohl, chapter 6, Background and Ḥunayn’s translation ethos. Covers paid translation in ninth-century Baghdad, Christian physicians, Syriac-speaking clients, professional incentives to read Galen and the request for simpler phrasing in the separate work On Plethora. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh67.story5 | source.wh67.ref1 | Passage — MS A 30.1, opening entry for On the Usefulness of the Parts, describes seventeen books, the Greek edition, book XVI, the lost Syriac intermediary, Hubaysh’s translation and Hunayn’s revision. Illustrations and Physical Description identify the summary excerpt and the credit on fol. 209a, line 8, black and red ink, and a probable seventeenth-century date. The opening entry also identifies the Paris parallel. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -139,6 +143,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A physician and his nephew lean over pages in two different scripts, a pen poised between them. See source.wh67.ref1, source.wh67.ref3.
 
+Readings for the reconstruction · [source.wh67.ref1](<https://www.nlm.nih.gov/hmd/arabic/galen.html>) · [source.wh67.ref3](<https://www.ncbi.nlm.nih.gov/books/NBK519309/>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined moment in ninth-century Baghdad as Hunayn and Hubaysh compare versions of Galen’s work. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -147,15 +153,28 @@ An imagined moment in ninth-century Baghdad as Hunayn and Hubaysh compare versio
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh67-hero.png) · Git blob 39e0adaad8ffdf96c524b6b4fb4227167e7109eb.
 
-> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. 9th century Abbasid Baghdad. Arab Christian physician and his young adult nephew, both West Asian, lean over two manuscripts, a reed pen suspended between them. Oblique papers merge into abstract marks of ink, no writing visible. Light from small high window.
+```text
+Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. 9th century Abbasid Baghdad. Arab Christian physician and his young adult nephew, both West Asian, lean over two manuscripts, a reed pen suspended between them. Oblique papers merge into abstract marks of ink, no writing visible. Light from small high window.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A physician and his nephew lean over pages in two scripts, a pen poised between them. Rights and final visual review are pending.
+Accepted for the illustrated draft. A physician and his nephew lean over pages in two scripts, a pen poised between them.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 67](./art/wh67-hero.png) | ![Web copy for World History 67](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh67/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh67.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.baghdad.abbasid-knowledge-networks) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.baghdad.abbasid-knowledge-networks) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

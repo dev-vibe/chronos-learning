@@ -68,17 +68,23 @@ source.wh66.ref1
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh66.story1 | source.wh66.ref1, source.wh66.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh66.story2 | source.wh66.ref2, source.wh66.ref3, source.wh66.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh66.story3 | source.wh66.ref1, source.wh66.ref2, source.wh66.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh66.story4 | source.wh66.ref1, source.wh66.ref3, source.wh66.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh66.story5 | source.wh66.ref1, source.wh66.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh66.clue1 | source.wh66.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh66.clue2 | source.wh66.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh66.clue3 | source.wh66.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh66.finding | source.wh66.ref1 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh66.story1 | source.wh66.ref1 | Passage — J. F. P. Hopkins translation, edited excerpt from pp. 78–87. The opening paragraphs of “Ghana and the Customs of its Inhabitants” describe wells, vegetable gardens, twelve mosques, the royal court and houses between the towns. The salt and gold paragraphs give the entry and exit rates per load and distinguish royal nuggets from gold dust. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh66.story1 | source.wh66.ref3 | Passage — Chapter 4, “The Soninke People of the Ghana Empire,” printed p. 67. Places the Soninke in the Sahel, dates al-Bakri’s work to 1067–68 and explains his reliance on traders’ reports and earlier texts while writing in Spain. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh66.story2 | source.wh66.ref2 | Passage — “Gold Trade and the Kingdom of Ancient Ghana” describes annual camel caravans from the eighth century, the Soninke polity, Saharan salt, demand for gold to mint coins and Bambuk gold. “Gold Trade and the Mali Empire” identifies Ghana’s control of Audaghost by 1050 and the later shift in routes. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh66.story2 | source.wh66.ref3 | Passage — Chapter 4, “The Soninke People of the Ghana Empire,” printed p. 67. Places the Soninke in the Sahel, dates al-Bakri’s work to 1067–68 and explains his reliance on traders’ reports and earlier texts while writing in Spain. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh66.story2 | source.wh66.ref4 | Passage — “Aspirational Kingdoms of Ghana (Wagadu), Gao, and the Mercantile Cities in the Niger Bend” discusses the competing locations for Ghana’s center, trade through Koumbi Saleh, water on its routes and the Bambuk goldfields. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh66.story3 | source.wh66.ref1 | Passage — J. F. P. Hopkins translation, edited excerpt from pp. 78–87. The opening paragraphs of “Ghana and the Customs of its Inhabitants” describe wells, vegetable gardens, twelve mosques, the royal court and houses between the towns. The salt and gold paragraphs give the entry and exit rates per load and distinguish royal nuggets from gold dust. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh66.story3 | source.wh66.ref2 | Passage — “Gold Trade and the Kingdom of Ancient Ghana” describes annual camel caravans from the eighth century, the Soninke polity, Saharan salt, demand for gold to mint coins and Bambuk gold. “Gold Trade and the Mali Empire” identifies Ghana’s control of Audaghost by 1050 and the later shift in routes. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh66.story3 | source.wh66.ref4 | Passage — “Aspirational Kingdoms of Ghana (Wagadu), Gao, and the Mercantile Cities in the Niger Bend” discusses the competing locations for Ghana’s center, trade through Koumbi Saleh, water on its routes and the Bambuk goldfields. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh66.story4 | source.wh66.ref1 | Passage — J. F. P. Hopkins translation, edited excerpt from pp. 78–87. The opening paragraphs of “Ghana and the Customs of its Inhabitants” describe wells, vegetable gardens, twelve mosques, the royal court and houses between the towns. The salt and gold paragraphs give the entry and exit rates per load and distinguish royal nuggets from gold dust. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh66.story4 | source.wh66.ref3 | Passage — Chapter 4, “The Soninke People of the Ghana Empire,” printed p. 67. Places the Soninke in the Sahel, dates al-Bakri’s work to 1067–68 and explains his reliance on traders’ reports and earlier texts while writing in Spain. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh66.story4 | source.wh66.ref4 | Passage — “Aspirational Kingdoms of Ghana (Wagadu), Gao, and the Mercantile Cities in the Niger Bend” discusses the competing locations for Ghana’s center, trade through Koumbi Saleh, water on its routes and the Bambuk goldfields. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh66.story5 | source.wh66.ref1 | Passage — J. F. P. Hopkins translation, edited excerpt from pp. 78–87. The opening paragraphs of “Ghana and the Customs of its Inhabitants” describe wells, vegetable gardens, twelve mosques, the royal court and houses between the towns. The salt and gold paragraphs give the entry and exit rates per load and distinguish royal nuggets from gold dust. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh66.story5 | source.wh66.ref2 | Passage — “Gold Trade and the Kingdom of Ancient Ghana” describes annual camel caravans from the eighth century, the Soninke polity, Saharan salt, demand for gold to mint coins and Bambuk gold. “Gold Trade and the Mali Empire” identifies Ghana’s control of Audaghost by 1050 and the later shift in routes. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -142,6 +148,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A donkey carrying blocks of salt stops near a well as a merchant counts out a fee. See source.wh66.ref1, source.wh66.ref3.
 
+Readings for the reconstruction · [source.wh66.ref1](<https://jjcweb.jjay.cuny.edu/history/worldspring09/paperdemo/albakriunderline.html>) · [source.wh66.ref3](<https://sahistory.org.za/sites/default/files/archive-files3/david_c._conrad_empires_of_medieval_west_africabook4me.org_.pdf#page=68>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined stop in Ghana’s western Sahel around 1068. Al-Bakri reckoned the salt fee by the donkey-load. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -150,15 +158,28 @@ An imagined stop in Ghana’s western Sahel around 1068. Al-Bakri reckoned the s
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh66-hero.png) · Git blob 5e4f2ff9bf81c81ed7580406a9457804ae212c82.
 
-> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Medieval West African Sahel near Ghana kingdom around 1050 CE. A loaded donkey with tied blocks of pale rock salt stops at a well in reddish dust. Two local West African traders in loose woven cloth count out a toll in the center, no modern currency. Silvery grey sky.
+```text
+Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Medieval West African Sahel near Ghana kingdom around 1050 CE. A loaded donkey with tied blocks of pale rock salt stops at a well in reddish dust. Two local West African traders in loose woven cloth count out a toll in the center, no modern currency. Silvery grey sky.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A merchant counts out a fee beside a well while a donkey waits with blocks of salt strapped to its back. Rights and final visual review are pending.
+Accepted for the illustrated draft. A merchant counts out a fee beside a well while a donkey waits with blocks of salt strapped to its back.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 66](./art/wh66-hero.png) | ![Web copy for World History 66](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh66/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh66.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.west-africa.ghana-and-sahara) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.west-africa.ghana-and-sahara) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

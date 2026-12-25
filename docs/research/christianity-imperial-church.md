@@ -89,17 +89,26 @@ source.wh57.ref1, source.wh57.ref3, source.wh57.ref4, source.wh57.ref10, source.
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh57.story1 | source.wh57.ref1, source.wh57.ref4, source.wh57.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh57.story2 | source.wh57.ref1, source.wh57.ref4, source.wh57.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh57.story3 | source.wh57.ref2, source.wh57.ref7, source.wh57.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh57.story4 | source.wh57.ref2, source.wh57.ref9 | See source ledger for passages. Human review pending. |
-| claim.wh57.story5 | source.wh57.ref1, source.wh57.ref2, source.wh57.ref3, source.wh57.ref10, source.wh57.ref11 | See source ledger for passages. Human review pending. |
-| claim.wh57.clue1 | source.wh57.ref1, source.wh57.ref3, source.wh57.ref4, source.wh57.ref10, source.wh57.ref11 | See source ledger for passages. Human review pending. |
-| claim.wh57.clue2 | source.wh57.ref1, source.wh57.ref3, source.wh57.ref4, source.wh57.ref10, source.wh57.ref11 | See source ledger for passages. Human review pending. |
-| claim.wh57.clue3 | source.wh57.ref1, source.wh57.ref3, source.wh57.ref4, source.wh57.ref10, source.wh57.ref11 | See source ledger for passages. Human review pending. |
-| claim.wh57.finding | source.wh57.ref1, source.wh57.ref3, source.wh57.ref4, source.wh57.ref10, source.wh57.ref11 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh57.story1 | source.wh57.ref1 | Passage — Eusebius, Church History 10.5.4–8, Milan and religious choice, §§9–12, return of property even if bought or received as a gift, petitions for compensation, §14, public notice. Compare Lactantius, ch. 48. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh57.story1 | source.wh57.ref4 | Passage — Ch. 12, destruction of the church within sight of the palace at Nicomedia. Ch. 48, Licinius orders the property instructions addressed to the provincial governor made public there. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh57.story1 | source.wh57.ref5 | Passage — Erika Manders, Religious Violence in the Ancient World, Cambridge University Press, ch. 8, summary, opening sentences. The order to demolish churches at the outset of the persecution in 303. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh57.story2 | source.wh57.ref1 | Passage — Eusebius, Church History 10.5.4–8, Milan and religious choice, §§9–12, return of property even if bought or received as a gift, petitions for compensation, §14, public notice. Compare Lactantius, ch. 48. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh57.story2 | source.wh57.ref4 | Passage — Ch. 12, destruction of the church within sight of the palace at Nicomedia. Ch. 48, Licinius orders the property instructions addressed to the provincial governor made public there. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh57.story2 | source.wh57.ref6 | Passage — Eusebius, Church History 8.17.6–10, especially §9. Conditional permission for Christian gatherings and meeting places. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh57.story3 | source.wh57.ref2 | Passage — Date, Summoned by, Key Participants, Key Issues and Key Events. Constantine convened the bishops in 325. Most signed the creed and refusal risked exile. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh57.story3 | source.wh57.ref7 | Passage — Chs. 6–7, the emperor’s invitations and provision of horses, travelers from Egypt and Spain. Ch. 12, reported appeal for unity. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh57.story3 | source.wh57.ref8 | Passage — Williams College, opening sentence of event description. Identifies ancient Nicaea as İznik in present-day Türkiye. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh57.story4 | source.wh57.ref2 | Passage — Date, Summoned by, Key Participants, Key Issues and Key Events. Constantine convened the bishops in 325. Most signed the creed and refusal risked exile. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh57.story4 | source.wh57.ref9 | Passage — Introduction and §§1–4. Arius describes Bishop Alexander’s view, affirms the Son existed before time and also argues the Son had a beginning. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh57.story5 | source.wh57.ref1 | Passage — Eusebius, Church History 10.5.4–8, Milan and religious choice, §§9–12, return of property even if bought or received as a gift, petitions for compensation, §14, public notice. Compare Lactantius, ch. 48. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh57.story5 | source.wh57.ref2 | Passage — Date, Summoned by, Key Participants, Key Issues and Key Events. Constantine convened the bishops in 325. Most signed the creed and refusal risked exile. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh57.story5 | source.wh57.ref3 | Passage — The 325 text, article on the Son and closing condemnations. The Son shares the Father’s being and the council rejects the claim that there was a time without him. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh57.story5 | source.wh57.ref10 | Passage — Salutation and §1, the recipients of two statements of faith. §§7–10, the council’s version and debate about the language of shared being. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh57.story5 | source.wh57.ref11 | Passage — Sirmium, 359, in Athanasius, De Synodis 8 and Socrates, Church History 2.37.18–24. The closing paragraph rejects the term for essence and speaks of likeness in every respect. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -163,6 +172,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A congregation returns to a modest meeting house as a Roman official unrolls an order outside. See source.wh57.ref1, source.wh57.ref4, source.wh57.ref5.
 
+Readings for the reconstruction · [source.wh57.ref1](<https://www.fourthcentury.com/edict-of-milan-a-d-313/>) · [source.wh57.ref4](<https://www.newadvent.org/fathers/0705.htm>) · [source.wh57.ref5](<https://www.cambridge.org/core/books/abs/religious-violence-in-the-ancient-world/great-persecution-and-imperial-ideology-patterns-of-communication-on-tetrarchic-coinage/041672BD52E5CC96AFCCB3F3567F8AD2>)
+
 #### 2. Reference image or reviewed data actually used
 
 Ancient writers preserved the order to return Christian meeting places in 313. The painter imagined this doorway, the official and the returning congregation. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -171,15 +182,28 @@ Ancient writers preserved the order to return Christian meeting places in 313. T
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh57-hero.png) · Git blob 7c0d52efff35ab7a15d8be9e6ce2561ab76e3c1e.
 
-> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Early fourth century Roman eastern Mediterranean, a family in long plain tunics hesitates at a doorway to a modest courtyard home while a civil official unrolls a scroll facing away. Dappled early sun. No church regalia or modern symbols.
+```text
+Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Early fourth century Roman eastern Mediterranean, a family in long plain tunics hesitates at a doorway to a modest courtyard home while a civil official unrolls a scroll facing away. Dappled early sun. No church regalia or modern symbols.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Two adults and two children stand in a doorway while an official holds an open scroll in the courtyard. Rights and final visual review are pending.
+Accepted for the illustrated draft. Two adults and two children stand in a doorway while an official holds an open scroll in the courtyard.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 57](./art/wh57-hero.png) | ![Web copy for World History 57](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh57/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh57.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.christianity.imperial-church) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.christianity.imperial-church) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

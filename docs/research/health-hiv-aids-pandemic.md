@@ -77,17 +77,24 @@ source.wh177.ref3, source.wh177.ref5
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh177.story1 | source.wh177.ref3, source.wh177.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh177.story2 | source.wh177.ref1, source.wh177.ref2, source.wh177.ref5, source.wh177.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh177.story3 | source.wh177.ref2, source.wh177.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh177.story4 | source.wh177.ref1, source.wh177.ref3, source.wh177.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh177.story5 | source.wh177.ref3, source.wh177.ref4, source.wh177.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh177.clue1 | source.wh177.ref3, source.wh177.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh177.clue2 | source.wh177.ref3, source.wh177.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh177.clue3 | source.wh177.ref3, source.wh177.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh177.finding | source.wh177.ref3, source.wh177.ref5 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh177.story1 | source.wh177.ref3 | Passage — Constitutional Court Art Collection, case description and final paragraph. Covers the five-year offer, pilot restrictions, right to health care and extension of services. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh177.story1 | source.wh177.ref5 | Passage — Constitutional Court, case CCT 8/02, 5 July 2002. Paragraphs 1–3 and note 1 give the context and filing. Paragraphs 15–19 describe the pilot plan, supply rule and Mthathi’s statement. Paragraphs 66–73 and 88 distinguish cost from capacity. Paragraph 135 orders wider provision and training. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh177.story2 | source.wh177.ref1 | Passage — Director’s Overview and fact sheet, OAR-7 and OAR-8. The illustrated US timeline marks the 1981 report, wider access to combination therapy in 1996 and a subsequent decline in deaths. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh177.story2 | source.wh177.ref2 | Passage — National Library of Medicine, Ryan White at his new school and ACT UP Women’s Committee. Covers school exclusion, the court case, the New York protest and the meeting with the article’s author. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh177.story2 | source.wh177.ref5 | Passage — Constitutional Court, case CCT 8/02, 5 July 2002. Paragraphs 1–3 and note 1 give the context and filing. Paragraphs 15–19 describe the pilot plan, supply rule and Mthathi’s statement. Paragraphs 66–73 and 88 distinguish cost from capacity. Paragraph 135 orders wider provision and training. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh177.story2 | source.wh177.ref6 | Passage — HIV.gov, 5 June 1981 entry. Describes the first US report, five previously healthy men in Los Angeles, their lung illness and other evidence of weakened immune defenses. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh177.story3 | source.wh177.ref2 | Passage — National Library of Medicine, Ryan White at his new school and ACT UP Women’s Committee. Covers school exclusion, the court case, the New York protest and the meeting with the article’s author. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh177.story3 | source.wh177.ref7 | Passage — Coming Up!, March 1988, page 5, account of the demonstration preserved by UC Berkeley. Reports the chanting, cold weather and leaflets outside the magazine offices. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh177.story4 | source.wh177.ref1 | Passage — Director’s Overview and fact sheet, OAR-7 and OAR-8. The illustrated US timeline marks the 1981 report, wider access to combination therapy in 1996 and a subsequent decline in deaths. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh177.story4 | source.wh177.ref3 | Passage — Constitutional Court Art Collection, case description and final paragraph. Covers the five-year offer, pilot restrictions, right to health care and extension of services. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh177.story4 | source.wh177.ref5 | Passage — Constitutional Court, case CCT 8/02, 5 July 2002. Paragraphs 1–3 and note 1 give the context and filing. Paragraphs 15–19 describe the pilot plan, supply rule and Mthathi’s statement. Paragraphs 66–73 and 88 distinguish cost from capacity. Paragraph 135 orders wider provision and training. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh177.story5 | source.wh177.ref3 | Passage — Constitutional Court Art Collection, case description and final paragraph. Covers the five-year offer, pilot restrictions, right to health care and extension of services. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh177.story5 | source.wh177.ref4 | Passage — WHO Africa, Abuja, 6 December 2005, opening three paragraphs. Recommends free care at the point of service and explains how fees could deter people from starting or continuing care. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh177.story5 | source.wh177.ref5 | Passage — Constitutional Court, case CCT 8/02, 5 July 2002. Paragraphs 1–3 and note 1 give the context and filing. Paragraphs 15–19 describe the pilot plan, supply rule and Mthathi’s statement. Paragraphs 66–73 and 88 distinguish cost from capacity. Paragraph 135 orders wider provision and training. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -151,6 +158,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Campaigners outside a South African courthouse in 2002 waiting for news, one passing a folded newspaper to a neighbor. See source.wh177.ref3, source.wh177.ref5.
 
+Readings for the reconstruction · [source.wh177.ref3](<https://ccac.concourttrust.org.za/related-constitutional-court-case/minister-of-health-and-others-v-treatment-action-campaign-and-others-2002-not-arvs-but-nevirapine>) · [source.wh177.ref5](<https://www.saflii.org/za/cases/ZACC/2002/15.pdf>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined moment outside South Africa’s Constitutional Court in 2002 as campaigners wait for news about access to HIV medicine. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -159,16 +168,29 @@ An imagined moment outside South Africa’s Constitutional Court in 2002 as camp
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh177-hero.png) · Git blob 9f68c5332eda05079262bbf06ba6e7acff8b43ad.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 An imagined July morning, Johannesburg, South Africa, 2002. We are standing among a handful of Treatment Action Campaign supporters quietly waiting for news outside the temporary courthouse in an ordinary late-20th-century office park. At the exact center of the picture a Black South African woman in her forties with cropped natural hair, indigo denim jacket, small red ribbon pin, is passing a folded cream newsprint paper diagonally to a younger Black South African woman with short braids and a soft ochre cardigan over a plain white T-shirt. Each holds one end of that same paper. Glancing across at one another, serious, absorbed, dignified. A shaft of clear Highveld winter sun picks out the paper, their fingers and the planes of their faces; marks on the folded newspaper only broken grey strokes. Medium-wide waist-up candid view, framed at both margins by loosely suggested shoulders in blue-grey shadow. Beyond, another supporter in a wool cap looks towards low steps and dark glass doors, muted brick, rectangular windows, bare branches and cool blue sky. No monumental architecture, no modern Constitution Hill court, no phones, no signs, no slogans. Anonymous invented individuals, no portraits of actual figures, no recreation of an existing photograph.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A woman in a denim jacket with a red ribbon passes a folded newspaper to a woman in a mustard cardigan near the courthouse steps. Rights and final visual review are pending.
+Accepted for the illustrated draft. A woman in a denim jacket with a red ribbon passes a folded newspaper to a woman in a mustard cardigan near the courthouse steps.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 177](./art/wh177-hero.png) | ![Web copy for World History 177](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh177/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh177.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.health.hiv-aids-pandemic) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.health.hiv-aids-pandemic) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

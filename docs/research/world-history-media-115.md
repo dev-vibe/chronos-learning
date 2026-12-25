@@ -24,11 +24,17 @@ Keep a separate conversation for each lesson across research, writing, illustrat
 - [51 · Aksum and the Red Sea](./africa-aksum-red-sea.md) compares three coin photographs with the record of a find across the sea.
 - [52 · Paper and numbers](./knowledge-paper-numbers-and-administration.md) gives a worked example of a number encoded in syllables and a second example to try.
 
+## Illustrated draft approval
+
+Carlin replied “approved” on December 25, 2026 to the [112 illustrated drafts](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This covers the stories, opening paintings, evidence activities and Knowledge Cards in the table below. The three earlier examples keep their own records.
+
+The approval applies to the illustrated drafts. Media provenance, independent historical review, rights, verified delivery and the owner’s signed-in release check are separate. The combined preview branch remains unmerged.
+
 ## Current review build
 
 The [112 lesson numbers](./world-history-openings.json) select the new paintings. Each draft has a reading activity and a separate payoff in its story, followed by the two original checks. A full source, claim and image record accompanies each lesson. The investigation uses text to put the evidence on the page. The opening painting is an illustration, so no conclusion needs to depend on a detail the artist invented.
 
-This preview branch uses the checked-in masters in `docs/research/art`. Run `npm run review:art` on a clean checkout before checking content. The preview build does that automatically. The script assembles the new drafts in isolated catalogs with the repository media builder and takes the fallback format from its quality selection. It makes no uploads. Source-image rights, independent review of claims, final image approval, Blob release and hosted publication checks remain open.
+This preview branch uses the checked-in masters in `docs/research/art`. Run `npm run review:art` on a clean checkout before checking content. The preview build does that automatically. The script assembles the new drafts in isolated catalogs with the repository media builder and takes the fallback format from its quality selection. It makes no uploads. The review check writes image digests to `tmp/illustrated-image-checks.json` and the remaining release checks to `tmp/illustrated-release-checks.json`.
 
 Run `npm run review:check` after preparing the images. The walkthrough uses a simulated DOM and local progress. It checks the visible investigation title, submits the selection and a written answer, finishes each lesson and reads the saved state from a second gateway. Visual checks on phones and computers and signed-in card review are separate.
 

@@ -77,17 +77,24 @@ source.wh136.ref1, source.wh136.ref2, source.wh136.ref4, source.wh136.ref6
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh136.story1 | source.wh136.ref1, source.wh136.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh136.story2 | source.wh136.ref1, source.wh136.ref3, source.wh136.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh136.story3 | source.wh136.ref1, source.wh136.ref5, source.wh136.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh136.story4 | source.wh136.ref1, source.wh136.ref2, source.wh136.ref4, source.wh136.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh136.story5 | source.wh136.ref1, source.wh136.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh136.clue1 | source.wh136.ref1, source.wh136.ref2, source.wh136.ref4, source.wh136.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh136.clue2 | source.wh136.ref1, source.wh136.ref2, source.wh136.ref4, source.wh136.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh136.clue3 | source.wh136.ref1, source.wh136.ref2, source.wh136.ref4, source.wh136.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh136.finding | source.wh136.ref1, source.wh136.ref2, source.wh136.ref4, source.wh136.ref6 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh136.story1 | source.wh136.ref1 | Passage — Thomas A. Edison Papers, Rutgers University, pp. 423–426, John Lieb’s recollection and Dynamo Room illustration and text. Documents the independent iron frame, concrete footings, six assemblies, approximate weights and lamp ratings, crane, colored indicators, manual controls and test lamps. Page 426 and notes 9 and 11 cover digging delays, customer connections, the summer trial offer and September 4 opening. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh136.story1 | source.wh136.ref5 | Passage — American Society of Mechanical Engineers, landmark 48, 1882 entry. Explains the elephant nickname, direct coupling to a steam engine without belts, six generators and commercial opening. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh136.story2 | source.wh136.ref1 | Passage — Thomas A. Edison Papers, Rutgers University, pp. 423–426, John Lieb’s recollection and Dynamo Room illustration and text. Documents the independent iron frame, concrete footings, six assemblies, approximate weights and lamp ratings, crane, colored indicators, manual controls and test lamps. Page 426 and notes 9 and 11 cover digging delays, customer connections, the summer trial offer and September 4 opening. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh136.story2 | source.wh136.ref3 | Passage — Thomas Edison National Historical Park, US National Park Service, opening paragraph on the system of electric lighting and the role of Pearl Street and Edison’s companies in early utility service. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh136.story2 | source.wh136.ref5 | Passage — American Society of Mechanical Engineers, landmark 48, 1882 entry. Explains the elephant nickname, direct coupling to a steam engine without belts, six generators and commercial opening. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh136.story3 | source.wh136.ref1 | Passage — Thomas A. Edison Papers, Rutgers University, pp. 423–426, John Lieb’s recollection and Dynamo Room illustration and text. Documents the independent iron frame, concrete footings, six assemblies, approximate weights and lamp ratings, crane, colored indicators, manual controls and test lamps. Page 426 and notes 9 and 11 cover digging delays, customer connections, the summer trial offer and September 4 opening. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh136.story3 | source.wh136.ref5 | Passage — American Society of Mechanical Engineers, landmark 48, 1882 entry. Explains the elephant nickname, direct coupling to a steam engine without belts, six generators and commercial opening. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh136.story3 | source.wh136.ref7 | Passage — The Henry Ford, object 30.1505.1, Artifact Details, Material. Lists steel and cast iron for this preserved engine only. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh136.story4 | source.wh136.ref1 | Passage — Thomas A. Edison Papers, Rutgers University, pp. 423–426, John Lieb’s recollection and Dynamo Room illustration and text. Documents the independent iron frame, concrete footings, six assemblies, approximate weights and lamp ratings, crane, colored indicators, manual controls and test lamps. Page 426 and notes 9 and 11 cover digging delays, customer connections, the summer trial offer and September 4 opening. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh136.story4 | source.wh136.ref2 | Passage — Thomas A. Edison Papers, Rutgers University, opening paragraphs on four firms and combined employment. Electric Tube Company, pp. 664–665, documents manufacture of insulated conductors and installation in trenches serving the New York district. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh136.story4 | source.wh136.ref4 | Passage — Science Museum Group, description of the 1882 tube later used in Brisbane. The entry identifies the same type at Pearl Street and describes copper rods, cardboard spacers, bituminous insulation, iron casing and junction boxes. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh136.story4 | source.wh136.ref6 | Passage — Thomas A. Edison, December 27, 1881, specification and description of figures 1–2. Explains outgoing and return conductors, pasteboard spacers and asphalt insulation preventing electrical contact between rods or with the outer metal pipe. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh136.story5 | source.wh136.ref1 | Passage — Thomas A. Edison Papers, Rutgers University, pp. 423–426, John Lieb’s recollection and Dynamo Room illustration and text. Documents the independent iron frame, concrete footings, six assemblies, approximate weights and lamp ratings, crane, colored indicators, manual controls and test lamps. Page 426 and notes 9 and 11 cover digging delays, customer connections, the summer trial offer and September 4 opening. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh136.story5 | source.wh136.ref5 | Passage — American Society of Mechanical Engineers, landmark 48, 1882 entry. Explains the elephant nickname, direct coupling to a steam engine without belts, six generators and commercial opening. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -151,6 +158,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A crew maneuvers a huge generator between new support columns inside the Pearl Street station. See source.wh136.ref1, source.wh136.ref5.
 
+Readings for the reconstruction · [source.wh136.ref1](<https://edison.rutgers.edu/images/archive/innovations/EL/PearlStreetHeadnote.pdf#page=4>) · [source.wh136.ref5](<https://www.asme.org/about-asme/engineering-history/landmarks/48-edison-jumbo-engine-driver-dynamo>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined installation at Pearl Street, New York, in 1882. The new floor had to carry six generators and their engines. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -159,15 +168,28 @@ An imagined installation at Pearl Street, New York, in 1882. The new floor had t
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh136-hero.png) · Git blob 400dae6ecb02da356a73aafe424b6b0e0b7a8078.
 
-> Lower Manhattan, New York City, early summer 1882. Inside the narrow second-floor machine room at 257 Pearl Street, a crew maneuvers an enormous early Edison Jumbo electrical generator between newly fitted iron support columns. An imagined fleeting moment of teamwork as it just clears the column. Close, oblique low view from beside a timber skid. In the center a lean mechanic in rolled-up ivory shirtsleeves, charcoal waistcoat and dark wool trousers braces his boots on the planks and holds out one hand to signal a halt, studying the inch of clearance. To his left two more adult New York riggers in faded blue shirts with braces and small work caps pull taut guide ropes, balancing the huge suspended weight just above the skids. Taut dark chain slings rise from the heavy bedplate to a traveling hoist beam above. The very early dynamo is a broad heavy, chestnut-black rectangular cast iron machine slightly taller than a man, rounded corners, stacked long parallel horizontal cylindrical field magnets, short projecting horizontal shaft with copper collar on near end. Daylight streams through tall many-paned side windows, catches copper and dust in warm amber slashes across a cool slate-blue interior. Dark vertical columns framing the narrow view. Low ceiling, pale plastered brick, timber plank floor, tightly packed industrial space in an adapted commercial building. Original interpretation, no recognizable people, no modern equipment or hard hats. Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Lower Manhattan, New York City, early summer 1882. Inside the narrow second-floor machine room at 257 Pearl Street, a crew maneuvers an enormous early Edison Jumbo electrical generator between newly fitted iron support columns. An imagined fleeting moment of teamwork as it just clears the column. Close, oblique low view from beside a timber skid. In the center a lean mechanic in rolled-up ivory shirtsleeves, charcoal waistcoat and dark wool trousers braces his boots on the planks and holds out one hand to signal a halt, studying the inch of clearance. To his left two more adult New York riggers in faded blue shirts with braces and small work caps pull taut guide ropes, balancing the huge suspended weight just above the skids. Taut dark chain slings rise from the heavy bedplate to a traveling hoist beam above. The very early dynamo is a broad heavy, chestnut-black rectangular cast iron machine slightly taller than a man, rounded corners, stacked long parallel horizontal cylindrical field magnets, short projecting horizontal shaft with copper collar on near end. Daylight streams through tall many-paned side windows, catches copper and dust in warm amber slashes across a cool slate-blue interior. Dark vertical columns framing the narrow view. Low ceiling, pale plastered brick, timber plank floor, tightly packed industrial space in an adapted commercial building. Original interpretation, no recognizable people, no modern equipment or hard hats. Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Two workers pull a rope as a third guides a chain-slung generator past an iron column in a sunlit machine room. Rights and final visual review are pending.
+Accepted for the illustrated draft. Two workers pull a rope as a third guides a chain-slung generator past an iron column in a sunlit machine room.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 136](./art/wh136-hero.png) | ![Web copy for World History 136](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh136/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh136.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.industry.steel-electricity-and-corporations) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.industry.steel-electricity-and-corporations) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

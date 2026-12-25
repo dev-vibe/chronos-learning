@@ -75,18 +75,22 @@ source.wh154.ref2, source.wh154.ref3, source.wh154.ref5
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh154.story1 | source.wh154.ref2, source.wh154.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh154.story2 | source.wh154.ref1, source.wh154.ref2, source.wh154.ref3, source.wh154.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh154.story3 | source.wh154.ref2, source.wh154.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh154.story4 | source.wh154.ref2, source.wh154.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh154.story5 | source.wh154.ref2, source.wh154.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh154.clue1 | source.wh154.ref2, source.wh154.ref3, source.wh154.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh154.clue2 | source.wh154.ref2, source.wh154.ref3, source.wh154.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh154.clue3 | source.wh154.ref2, source.wh154.ref3, source.wh154.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh154.clue4 | source.wh154.ref2, source.wh154.ref3, source.wh154.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh154.finding | source.wh154.ref2, source.wh154.ref3, source.wh154.ref5 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh154.story1 | source.wh154.ref2 | Passage — “Background” dates Japan’s invasion of British Burma. The map locates Kohima north of Imphal. “Japanese offensive,” “Battle plan” and “Kohima surrounded” cover the China route, supply bases and March 29 road closure. “Relief of Imphal,” “Logistics” and “Casualties” document the Indian airlift, evacuations, June relief and hunger among the attackers. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh154.story1 | source.wh154.ref3 | Passage — “The bigger picture” identifies a painting of the 81st receiving supplies by air in difficult terrain. “True grit” lists four West African colonies and identifies artist Hugh Micklem’s headquarters service. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh154.story2 | source.wh154.ref1 | Passage — Introduction and “The globalization of the conflict” link the 1941 invasion of the Soviet Union and Pearl Harbor attack to the widening Allied coalition. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh154.story2 | source.wh154.ref2 | Passage — “Background” dates Japan’s invasion of British Burma. The map locates Kohima north of Imphal. “Japanese offensive,” “Battle plan” and “Kohima surrounded” cover the China route, supply bases and March 29 road closure. “Relief of Imphal,” “Logistics” and “Casualties” document the Indian airlift, evacuations, June relief and hunger among the attackers. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh154.story2 | source.wh154.ref3 | Passage — “The bigger picture” identifies a painting of the 81st receiving supplies by air in difficult terrain. “True grit” lists four West African colonies and identifies artist Hugh Micklem’s headquarters service. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh154.story2 | source.wh154.ref4 | Passage — Entries for July 7, 1937 and September 1, 1939 establish that war in China preceded Germany’s invasion of Poland. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh154.story3 | source.wh154.ref2 | Passage — “Background” dates Japan’s invasion of British Burma. The map locates Kohima north of Imphal. “Japanese offensive,” “Battle plan” and “Kohima surrounded” cover the China route, supply bases and March 29 road closure. “Relief of Imphal,” “Logistics” and “Casualties” document the Indian airlift, evacuations, June relief and hunger among the attackers. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh154.story3 | source.wh154.ref5 | Passage — “The Imphal–Kohima Road” identifies the two units at Milestone 109. Pages 110–113 cover the road closure, six airfields, food and mail through June 30, and Indian soldiers on both sides. Figure 3 shows men of the 5th Indian Division preparing to fly to Imphal. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh154.story4 | source.wh154.ref2 | Passage — “Background” dates Japan’s invasion of British Burma. The map locates Kohima north of Imphal. “Japanese offensive,” “Battle plan” and “Kohima surrounded” cover the China route, supply bases and March 29 road closure. “Relief of Imphal,” “Logistics” and “Casualties” document the Indian airlift, evacuations, June relief and hunger among the attackers. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh154.story4 | source.wh154.ref5 | Passage — “The Imphal–Kohima Road” identifies the two units at Milestone 109. Pages 110–113 cover the road closure, six airfields, food and mail through June 30, and Indian soldiers on both sides. Figure 3 shows men of the 5th Indian Division preparing to fly to Imphal. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh154.story5 | source.wh154.ref2 | Passage — “Background” dates Japan’s invasion of British Burma. The map locates Kohima north of Imphal. “Japanese offensive,” “Battle plan” and “Kohima surrounded” cover the China route, supply bases and March 29 road closure. “Relief of Imphal,” “Logistics” and “Casualties” document the Indian airlift, evacuations, June relief and hunger among the attackers. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh154.story5 | source.wh154.ref5 | Passage — “The Imphal–Kohima Road” identifies the two units at Milestone 109. Pages 110–113 cover the road closure, six airfields, food and mail through June 30, and Indian soldiers on both sides. Figure 3 shows men of the 5th Indian Division preparing to fly to Imphal. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -150,6 +154,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Supply parachutes open above West African soldiers in the Arakan region of Burma during 1944. See source.wh154.ref2, source.wh154.ref3.
 
+Readings for the reconstruction · [source.wh154.ref2](<https://www.nam.ac.uk/explore/battle-imphal>) · [source.wh154.ref3](<https://www.nam.ac.uk/explore/royal-west-african-frontier-force-burma-1944>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined supply drop to the 81st West African Division in the Arakan hills of Burma, 1944. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -158,16 +164,29 @@ An imagined supply drop to the 81st West African Division in the Arakan hills of
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh154-hero.png) · Git blob 4d955ee47f902248fcae5bee9d87b299b4acb8f9.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 Original imagined scene of a supply drop to the 81st West African Division in the Arakan, western Burma, in 1944. View from low among damp jungle grasses at the edge of a broad clearing. In the central foreground slightly to the right, two adult Black West African soldiers in worn muted jungle-green cotton shirts with rolled sleeves, British canvas web belts and tropical slouch hats seen close in three-quarter profile, one crouching at a large landed canvas-wrapped supply bale, his companion turning his head up into the light to follow the next load. Warm bronze light on deep brown skin. Fine shroud lines trail to a pool of crumpled parachute silk amid reeds on the far right. The real centre of attention above and just left of the pair is an ivory-coloured round WWII supply parachute, translucent and softly ribbed, cords taut to a single small olive-drab package suspended visibly below it against blue-grey mist. Two far smaller cargo parachutes recede into the distance above forested ridges. No people hanging from them. Strong diagonal from cool, dark overhanging bamboo leaves toward a glowing break in a heavy cloud bank. Quiet concentration, physical work and a sense of enormous space, no battle or casualties. Anonymous people, entirely invented composition, no replica.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-One West African soldier watches a bundle descend under a pale parachute while another loosens the straps of a package in the grass. Rights and final visual review are pending.
+Accepted for the illustrated draft. One West African soldier watches a bundle descend under a pale parachute while another loosens the straps of a package in the grass.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 154](./art/wh154-hero.png) | ![Web copy for World History 154](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh154/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh154.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.world-war-two.global-war) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.world-war-two.global-war) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

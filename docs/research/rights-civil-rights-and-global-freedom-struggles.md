@@ -81,18 +81,23 @@ source.wh164.ref1, source.wh164.ref2, source.wh164.ref4, source.wh164.ref6, sour
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh164.story1 | source.wh164.ref3, source.wh164.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh164.story2 | source.wh164.ref1, source.wh164.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh164.story3 | source.wh164.ref1, source.wh164.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh164.story4 | source.wh164.ref2, source.wh164.ref3, source.wh164.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh164.story5 | source.wh164.ref2, source.wh164.ref3, source.wh164.ref4, source.wh164.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh164.clue1 | source.wh164.ref1, source.wh164.ref2, source.wh164.ref4, source.wh164.ref6, source.wh164.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh164.clue2 | source.wh164.ref1, source.wh164.ref2, source.wh164.ref4, source.wh164.ref6, source.wh164.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh164.clue3 | source.wh164.ref1, source.wh164.ref2, source.wh164.ref4, source.wh164.ref6, source.wh164.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh164.clue4 | source.wh164.ref1, source.wh164.ref2, source.wh164.ref4, source.wh164.ref6, source.wh164.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh164.finding | source.wh164.ref1, source.wh164.ref2, source.wh164.ref4, source.wh164.ref6, source.wh164.ref7 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh164.story1 | source.wh164.ref3 | Passage — ‘Moree – Kamilaroi Country’, Moree War Memorial Hall, records Neville Kelly’s motion at the public meeting, the return with children, local families’ participation and the mayor’s agreement. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh164.story1 | source.wh164.ref4 | Passage — Australian heritage assessment, pp. 4–5, reproduces the ordinance and gives the specific Wednesday school exception and first admission. The longer account on pp. 11–12 describes Bob Brown’s phone call, the new refusal and the mayor’s proposal. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh164.story2 | source.wh164.ref1 | Passage — Paragraphs on Morgan and Boynton and the May 4 departure explain the rulings and the test. The May 14–17 account describes Nash’s argument and the Nashville volunteers. The May 29 paragraph gives the November 1 effective date. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh164.story2 | source.wh164.ref6 | Passage — Opening three paragraphs identify segregated waiting areas and lunch counters, the attack outside Anniston, growth from 13 riders to over 400 and the federal requirement for November 1. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh164.story3 | source.wh164.ref1 | Passage — Paragraphs on Morgan and Boynton and the May 4 departure explain the rulings and the test. The May 14–17 account describes Nash’s argument and the Nashville volunteers. The May 29 paragraph gives the November 1 effective date. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh164.story3 | source.wh164.ref6 | Passage — Opening three paragraphs identify segregated waiting areas and lunch counters, the attack outside Anniston, growth from 13 riders to over 400 and the federal requirement for November 1. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh164.story4 | source.wh164.ref2 | Passage — ‘Freedom Ride’ identifies the American inspiration, Charles Perkins and the Sydney students. ‘Moree Baths and Swimming Pool Complex’ describes the council’s ban, the hours of protest, press coverage and repeal. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh164.story4 | source.wh164.ref3 | Passage — ‘Moree – Kamilaroi Country’, Moree War Memorial Hall, records Neville Kelly’s motion at the public meeting, the return with children, local families’ participation and the mayor’s agreement. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh164.story4 | source.wh164.ref4 | Passage — Australian heritage assessment, pp. 4–5, reproduces the ordinance and gives the specific Wednesday school exception and first admission. The longer account on pp. 11–12 describes Bob Brown’s phone call, the new refusal and the mayor’s proposal. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh164.story5 | source.wh164.ref2 | Passage — ‘Freedom Ride’ identifies the American inspiration, Charles Perkins and the Sydney students. ‘Moree Baths and Swimming Pool Complex’ describes the council’s ban, the hours of protest, press coverage and repeal. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh164.story5 | source.wh164.ref3 | Passage — ‘Moree – Kamilaroi Country’, Moree War Memorial Hall, records Neville Kelly’s motion at the public meeting, the return with children, local families’ participation and the mayor’s agreement. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh164.story5 | source.wh164.ref4 | Passage — Australian heritage assessment, pp. 4–5, reproduces the ordinance and gives the specific Wednesday school exception and first admission. The longer account on pp. 11–12 describes Bob Brown’s phone call, the new refusal and the mayor’s proposal. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh164.story5 | source.wh164.ref5 | Passage — 1965 diary, pages 18–21. Curthoys counts nine children, describes lining up behind them, eggs and tomatoes, singing during negotiations and the proposed motion to rescind the ban. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -156,6 +161,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 At the entrance to Moree Baths in 1965, Aboriginal children with towels stand beside parents and students, a glimpse of bright blue water past the gate. See source.wh164.ref3, source.wh164.ref4.
 
+Readings for the reconstruction · [source.wh164.ref3](<https://www.environment.nsw.gov.au/topics/heritage/blue-plaques/1965-freedom-ride>) · [source.wh164.ref4](<https://www.dcceew.gov.au/sites/default/files/documents/moree-baths.pdf>)
+
 #### 2. Reference image or reviewed data actually used
 
 An artist’s reconstruction of Aboriginal families and Freedom Riders at Moree Baths, New South Wales, in February 1965. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -164,16 +171,29 @@ An artist’s reconstruction of Aboriginal families and Freedom Riders at Moree 
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh164-hero.png) · Git blob 4964e4f879a767f1fb8636eb62503849ab620784.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 Moree Baths municipal swimming pool, northern New South Wales, inland Australia, on a hot summer afternoon in February 1965, a moment at the entrance during the Australian Freedom Ride. A sensitive, imagined historical scene, no identifiable real portraits or exact replicas. See from the height of a child in line at the shaded entry, looking obliquely along the queue into sunlight beyond a simple waist-high steel entrance gate. At the very center two local Aboriginal Australian children about 9 and 11, in three-quarter profile, one boy with short dark hair, the other a girl with dark hair tied back wearing a gingham summer dress, both fully dressed in ordinary 1960s cotton summer clothes, carrying folded swimming towels with bold sun-faded orange and cream stripes. They stand with quiet determination looking past the rail towards a sliver of dazzling blue pool water in the center-right distance. Beside them, a local Aboriginal mother in a short sleeve floral dress stands near her daughter's shoulder, looking towards the entrance, with other local families, then young university activists in pale button shirts and simple skirts or trousers standing in line behind the children to the left. Unposed, dignified, intimate, ordinary faces, a palpable pause. Low midcentury municipal entry with a ticket window, brick pier and deep flat awning, hot ochre dust, sun bouncing off concrete and eucalyptus foliage beyond. The visual story rests on the distance between the warm rough towel in the shade and a small flashing glimpse of cool blue water beyond the rail. No modern objects, no visible signage, no confrontation, no spectacle.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Two Aboriginal children hold striped towels beside a woman at the pool entrance. Students line up behind them, with blue water visible beyond the rail. Rights and final visual review are pending.
+Accepted for the illustrated draft. Two Aboriginal children hold striped towels beside a woman at the pool entrance. Students line up behind them, with blue water visible beyond the rail.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 164](./art/wh164-hero.png) | ![Web copy for World History 164](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh164/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh164.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.rights.civil-rights-and-global-freedom-struggles) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.rights.civil-rights-and-global-freedom-struggles) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

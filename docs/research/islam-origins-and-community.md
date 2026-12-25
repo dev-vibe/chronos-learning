@@ -81,18 +81,25 @@ source.wh60.ref1, source.wh60.ref2, source.wh60.ref3
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh60.story1 | source.wh60.ref1, source.wh60.ref3, source.wh60.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh60.story2 | source.wh60.ref1, source.wh60.ref3, source.wh60.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh60.story3 | source.wh60.ref1, source.wh60.ref3, source.wh60.ref4, source.wh60.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh60.story4 | source.wh60.ref1, source.wh60.ref3, source.wh60.ref5, source.wh60.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh60.story5 | source.wh60.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh60.clue1 | source.wh60.ref1, source.wh60.ref2, source.wh60.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh60.clue2 | source.wh60.ref1, source.wh60.ref2, source.wh60.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh60.clue3 | source.wh60.ref1, source.wh60.ref2, source.wh60.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh60.clue4 | source.wh60.ref1, source.wh60.ref2, source.wh60.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh60.finding | source.wh60.ref1, source.wh60.ref2, source.wh60.ref3 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh60.story1 | source.wh60.ref1 | Passage — The Metropolitan Museum of Art, Divine Revelations, The Hijra and Spreading the Message of Islam. The traditional account of Gabriel, the opposition to Muhammad, the move in 622 and year one. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh60.story1 | source.wh60.ref3 | Passage — John Tolan, Princeton University Press, Introduction, pp. 4–8. Scripture and later biography, Gabriel at Hira, Khadija, care for the poor, refuge across the Red Sea, the location of Yathrib, the Hijra and the conquest in 630. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh60.story1 | source.wh60.ref5 | Passage — Jonathan E. Brockopp, Cambridge University Press, Introduction, pp. 7–10, Muhammad in Medina. The settlements, Helpers, Jewish groups and expulsions, fighting with Mecca, direction of prayer before conquest, treaty of 628 and takeover in 630. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh60.story2 | source.wh60.ref1 | Passage — The Metropolitan Museum of Art, Divine Revelations, The Hijra and Spreading the Message of Islam. The traditional account of Gabriel, the opposition to Muhammad, the move in 622 and year one. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh60.story2 | source.wh60.ref3 | Passage — John Tolan, Princeton University Press, Introduction, pp. 4–8. Scripture and later biography, Gabriel at Hira, Khadija, care for the poor, refuge across the Red Sea, the location of Yathrib, the Hijra and the conquest in 630. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh60.story2 | source.wh60.ref6 | Passage — Ilkka Lindstedt, Aga Khan University Institute for the Study of Muslim Civilisations, Description, opening two paragraphs. The Kaaba attracted pilgrims from different religious communities. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh60.story3 | source.wh60.ref1 | Passage — The Metropolitan Museum of Art, Divine Revelations, The Hijra and Spreading the Message of Islam. The traditional account of Gabriel, the opposition to Muhammad, the move in 622 and year one. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh60.story3 | source.wh60.ref3 | Passage — John Tolan, Princeton University Press, Introduction, pp. 4–8. Scripture and later biography, Gabriel at Hira, Khadija, care for the poor, refuge across the Red Sea, the location of Yathrib, the Hijra and the conquest in 630. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh60.story3 | source.wh60.ref4 | Passage — Cleveland State University Pressbooks, adaptation of R. B. Serjeant’s translation. The introduction discusses transmission in Ibn Ishaq’s biography and debated composition. Clauses A.1–2, B.4, C.2, E.5, F.4 and G.2 identify groups, distinct religions, dispute settlement and shared defense. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh60.story3 | source.wh60.ref5 | Passage — Jonathan E. Brockopp, Cambridge University Press, Introduction, pp. 7–10, Muhammad in Medina. The settlements, Helpers, Jewish groups and expulsions, fighting with Mecca, direction of prayer before conquest, treaty of 628 and takeover in 630. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh60.story4 | source.wh60.ref1 | Passage — The Metropolitan Museum of Art, Divine Revelations, The Hijra and Spreading the Message of Islam. The traditional account of Gabriel, the opposition to Muhammad, the move in 622 and year one. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh60.story4 | source.wh60.ref3 | Passage — John Tolan, Princeton University Press, Introduction, pp. 4–8. Scripture and later biography, Gabriel at Hira, Khadija, care for the poor, refuge across the Red Sea, the location of Yathrib, the Hijra and the conquest in 630. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh60.story4 | source.wh60.ref5 | Passage — Jonathan E. Brockopp, Cambridge University Press, Introduction, pp. 7–10, Muhammad in Medina. The settlements, Helpers, Jewish groups and expulsions, fighting with Mecca, direction of prayer before conquest, treaty of 628 and takeover in 630. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh60.story4 | source.wh60.ref7 | Passage — Linda Komaroff, The Metropolitan Museum of Art, pp. 1–2, discussion of prayer before Gallery 1. Worshippers face the Kaaba in Mecca. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh60.story5 | source.wh60.ref2 | Passage — About the Birmingham Qur’an manuscript lists MINGANA Islamic Arabic 1572a, two leaves, four pages, exact verse ranges, Fedeli’s identification of Hijazi script and a possible match with BnF Arabe 328c. The parchment and ink gives Oxford result OxA-29418 for the animal’s death, 568–645 CE at 95.4% probability. The inks were not age-tested. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -156,6 +163,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A line of pack animals approaches the date palms of Medina at dawn, seen from across a rocky plain with no identifiable figures. See source.wh60.ref1, source.wh60.ref3, source.wh60.ref5.
 
+Readings for the reconstruction · [source.wh60.ref1](<https://www.metmuseum.org/it/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-one/the-prophet-muhammad-and-the-origins-of-islam>) · [source.wh60.ref3](<https://assets.press.princeton.edu/chapters/i13520.pdf>) · [source.wh60.ref5](<https://assets.cambridge.org/97805217/13726/excerpt/9780521713726_excerpt.pdf>)
+
 #### 2. Reference image or reviewed data actually used
 
 Accounts of the Hijra describe the journey north to an oasis. The painter imagined the pack animals, the dawn light and the view across the plain. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -164,15 +173,28 @@ Accounts of the Hijra describe the journey north to an oasis. The painter imagin
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh60-hero.png) · Git blob 9a16719dddafe4d99eb619b9352a6bc291d5b3bd.
 
-> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Arabian peninsula in early 7th century CE. A thin line of distant pack camels approaches a dark stand of date palms at the oasis of Medina across a black basalt plain. Peach glow breaking at dawn. No identifiable humans, no religious figures, no later buildings.
+```text
+Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Arabian peninsula in early 7th century CE. A thin line of distant pack camels approaches a dark stand of date palms at the oasis of Medina across a black basalt plain. Peach glow breaking at dawn. No identifiable humans, no religious figures, no later buildings.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A line of pack animals crosses a rocky plain toward the date palms of Medina at dawn. Rights and final visual review are pending.
+Accepted for the illustrated draft. A line of pack animals crosses a rocky plain toward the date palms of Medina at dawn.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 60](./art/wh60-hero.png) | ![Web copy for World History 60](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh60/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh60.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.islam.origins-and-community) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.islam.origins-and-community) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

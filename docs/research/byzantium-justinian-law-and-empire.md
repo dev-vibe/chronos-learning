@@ -80,17 +80,23 @@ source.wh58.ref5, source.wh58.ref6, source.wh58.ref7, source.wh58.ref8
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh58.story1 | source.wh58.ref1, source.wh58.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh58.story2 | source.wh58.ref1, source.wh58.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh58.story3 | source.wh58.ref2, source.wh58.ref5, source.wh58.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh58.story4 | source.wh58.ref3, source.wh58.ref7, source.wh58.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh58.story5 | source.wh58.ref3, source.wh58.ref7, source.wh58.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh58.clue1 | source.wh58.ref5, source.wh58.ref6, source.wh58.ref7, source.wh58.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh58.clue2 | source.wh58.ref5, source.wh58.ref6, source.wh58.ref7, source.wh58.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh58.clue3 | source.wh58.ref5, source.wh58.ref6, source.wh58.ref7, source.wh58.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh58.finding | source.wh58.ref5, source.wh58.ref6, source.wh58.ref7, source.wh58.ref8 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh58.story1 | source.wh58.ref1 | Passage — Emma Wegner, opening five paragraphs. The name, Nika fire, inauguration on December 27, 537, span, arches and higher dome of 562. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh58.story1 | source.wh58.ref4 | Passage — Columbia University, Procopius, Buildings I.1.23 ff., on four piers, arches, windows and triangles, notes 96–98. The Rebuilding of St. Sophia includes Agathias V.9.2–5 on brick and mortar and the steeper dome, Theophanes AM 6051 on damage and notes 106 and 110 on the dates. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh58.story2 | source.wh58.ref1 | Passage — Emma Wegner, opening five paragraphs. The name, Nika fire, inauguration on December 27, 537, span, arches and higher dome of 562. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh58.story2 | source.wh58.ref4 | Passage — Columbia University, Procopius, Buildings I.1.23 ff., on four piers, arches, windows and triangles, notes 96–98. The Rebuilding of St. Sophia includes Agathias V.9.2–5 on brick and mortar and the steeper dome, Theophanes AM 6051 on damage and notes 106 and 110 on the dates. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh58.story3 | source.wh58.ref2 | Passage — Mark Cartwright, A New Law Code and Content, especially the Digestum entry. Editing earlier opinions, organization by subject and intended court use. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh58.story3 | source.wh58.ref5 | Passage — Université Grenoble Alpes, Justinian, December 16, 533, preamble and §§1, 5–7, 9. Tribonian’s commission, fifty books of selections, division by subject and the names of collaborators. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh58.story3 | source.wh58.ref6 | Passage — Université Grenoble Alpes, Digest 12.1.3, Pomponius, Ad Sabinum 27. A loan of goods requires repayment in goods of the same kind and quality even without an explicit quality term. The example contrasts inferior new wine with old. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh58.story4 | source.wh58.ref3 | Passage — Will Wyeth, introduction, Justinian & the Vandals and The Gothic War & Totila. North African expedition of 533–534, Italian campaign and competing demands of the Sasanian war. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh58.story4 | source.wh58.ref7 | Passage — ToposText, H. B. Dewing translation. II.14.7–9 and VI.22.17–21 on the eastern command, V.14.14 and VII.17–20 on the gates and famine, VII.24.1–34 on repairs, food and keys, VII.36.7–16 on unpaid guards, VIII.33 on Narses and the keys. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh58.story4 | source.wh58.ref8 | Passage — Brian Croke, Classica Cracoviensia 26 (2023), pp. 41–42, 53–54, 67–71, 78–79 and 126–127. The invitation into Rome in 536, Persian war in 540, Gothic capture in December 546, imperial return in 547 and the next Gothic capture. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh58.story5 | source.wh58.ref3 | Passage — Will Wyeth, introduction, Justinian & the Vandals and The Gothic War & Totila. North African expedition of 533–534, Italian campaign and competing demands of the Sasanian war. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh58.story5 | source.wh58.ref7 | Passage — ToposText, H. B. Dewing translation. II.14.7–9 and VI.22.17–21 on the eastern command, V.14.14 and VII.17–20 on the gates and famine, VII.24.1–34 on repairs, food and keys, VII.36.7–16 on unpaid guards, VIII.33 on Narses and the keys. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh58.story5 | source.wh58.ref8 | Passage — Brian Croke, Classica Cracoviensia 26 (2023), pp. 41–42, 53–54, 67–71, 78–79 and 126–127. The invitation into Rome in 536, Persian war in 540, Gothic capture in December 546, imperial return in 547 and the next Gothic capture. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -154,6 +160,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Workmen on scaffolds appear tiny beneath the new dome of Hagia Sophia as daylight enters the unfinished church. See source.wh58.ref1, source.wh58.ref4.
 
+Readings for the reconstruction · [source.wh58.ref1](<https://www.metmuseum.org/essays/hagia-sophia-532-37>) · [source.wh58.ref4](<https://projects.mcah.columbia.edu/courses/medmil/pages/non-mma-pages/text_links/procopius>)
+
 #### 2. Reference image or reviewed data actually used
 
 Much of Justinian’s church survives, though its first dome partly collapsed in 558. The painter imagines the workers and their positions high inside the brickwork. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -162,15 +170,28 @@ Much of Justinian’s church survives, though its first dome partly collapsed in
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh58-hero.png) · Git blob cd447db74d452bbd907e599f343666c346ec7b08.
 
-> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. 537 CE Eastern Roman Constantinople. Look up inside a vast unfinished domed basilica inspired by the original low dome of Justinian's Hagia Sophia. Small builders on rough timber scaffolding at center, sunlight penetrating a ring of windows through suspended golden dust. No later additions, no lettering or figural mosaics.
+```text
+Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. 537 CE Eastern Roman Constantinople. Look up inside a vast unfinished domed basilica inspired by the original low dome of Justinian's Hagia Sophia. Small builders on rough timber scaffolding at center, sunlight penetrating a ring of windows through suspended golden dust. No later additions, no lettering or figural mosaics.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Workers stand high on scaffolding inside a vast curving brick dome lit by daylight. Rights and final visual review are pending.
+Accepted for the illustrated draft. Workers stand high on scaffolding inside a vast curving brick dome lit by daylight.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 58](./art/wh58-hero.png) | ![Web copy for World History 58](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh58/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh58.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.byzantium.justinian-law-and-empire) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.byzantium.justinian-law-and-empire) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

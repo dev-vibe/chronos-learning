@@ -71,17 +71,19 @@ source.wh91.ref1, source.wh91.ref4, source.wh91.ref5
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh91.story1 | source.wh91.ref1 | See source ledger for passages. Human review pending. |
-| claim.wh91.story2 | source.wh91.ref2, source.wh91.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh91.story3 | source.wh91.ref1, source.wh91.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh91.story4 | source.wh91.ref1, source.wh91.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh91.story5 | source.wh91.ref1, source.wh91.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh91.clue1 | source.wh91.ref1, source.wh91.ref4, source.wh91.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh91.clue2 | source.wh91.ref1, source.wh91.ref4, source.wh91.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh91.clue3 | source.wh91.ref1, source.wh91.ref4, source.wh91.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh91.finding | source.wh91.ref1, source.wh91.ref4, source.wh91.ref5 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh91.story1 | source.wh91.ref1 | Passage — §2.2, figure 2.14 and the maritime law paragraphs under “The Rise of the Malacca Sultanate” locate the port and describe the captain’s priority and Indian textiles. “European Malacca,” paragraphs on the 1511 assault and aftermath, covers prisoners, the fort, Nina Chatu and Muslim trade in Aceh and Johor. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh91.story2 | source.wh91.ref2 | Passage — “Swahili Coast,” from the description of independent trading cities to the final paragraph before “Mutapa.” Covers da Gama’s arrival, established routes, Portuguese attacks and seizures, limits on patrols and northward shifts in trade. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh91.story2 | source.wh91.ref3 | Passage — “Da Gama in India,” opening paragraphs on Mombasa, Malindi and the April 1498 crossing. Identifies the two rulers’ rivalry and the pilot’s role on the monsoon passage. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh91.story3 | source.wh91.ref1 | Passage — §2.2, figure 2.14 and the maritime law paragraphs under “The Rise of the Malacca Sultanate” locate the port and describe the captain’s priority and Indian textiles. “European Malacca,” paragraphs on the 1511 assault and aftermath, covers prisoners, the fort, Nina Chatu and Muslim trade in Aceh and Johor. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh91.story3 | source.wh91.ref4 | Passage — Sanjay Subrahmanyam, Archipel 82 (2011), pp. 142–143, notes 15–17. Identifies Nina Chatau as Setu Nayinar, records his appointment, trade in textiles and rice and partnership on a spice voyage. Contrasts Pires’s January 1512 complaint with his estimate after the merchant’s death. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh91.story4 | source.wh91.ref1 | Passage — §2.2, figure 2.14 and the maritime law paragraphs under “The Rise of the Malacca Sultanate” locate the port and describe the captain’s priority and Indian textiles. “European Malacca,” paragraphs on the 1511 assault and aftermath, covers prisoners, the fort, Nina Chatu and Muslim trade in Aceh and Johor. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh91.story4 | source.wh91.ref5 | Passage — Mazelan Anuar, Singapore Infopedia, opening two paragraphs. Sultan Mahmud fled Melaka and his son established his court on the Johor River, moving to Kota Batu in 1535. Aceh and Johor competed for power in the strait. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh91.story5 | source.wh91.ref1 | Passage — §2.2, figure 2.14 and the maritime law paragraphs under “The Rise of the Malacca Sultanate” locate the port and describe the captain’s priority and Indian textiles. “European Malacca,” paragraphs on the 1511 assault and aftermath, covers prisoners, the fort, Nina Chatu and Muslim trade in Aceh and Johor. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh91.story5 | source.wh91.ref2 | Passage — “Swahili Coast,” from the description of independent trading cities to the final paragraph before “Mutapa.” Covers da Gama’s arrival, established routes, Portuguese attacks and seizures, limits on patrols and northward shifts in trade. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -145,6 +147,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A trading vessel changes course outside Malacca as work goes on at a new Portuguese waterfront fort. See source.wh91.ref1.
 
+Readings for the reconstruction · [source.wh91.ref1](<https://openstax.org/books/world-history-volume-2/pages/2-2-the-malacca-sultanate>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined turn away from Malacca as workers build the Portuguese fort in 1511. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -153,15 +157,28 @@ An imagined turn away from Malacca as workers build the Portuguese fort in 1511.
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh91-hero.png) · Git blob 960e3ef0f7c68c9549621dbd9d73d02f80357f2f.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame. Malacca, on the sheltered west coast of the Malay peninsula, late in 1511 after the Portuguese conquest. In a decisive instant a Malay trading boat heels gently and turns LEFT toward open water, with the curved sweep of foam tracing its change of course away from the port. Seen from a slightly higher point on another boat, the whole warm dark hardwood vessel is near center-left, an arched sheer with raised pointed ends, single tan woven mat oblong tanja sail tilted between two long bamboo spars, the light shining through patches. An adult Southeast Asian helmsman in a faded red headcloth and indigo waist wrap braces on a long steering oar at the stern while two crewmen work a rope, beside bales of cotton cloth lashed in place. Just beyond them at center-right across a band of jade water, work goes on at a new Portuguese waterfront fort, an unfinished square tower of rough yellow-red laterite masonry on the riverbank with timber scaffolding, small workers and stacks of stone. Behind it a low green hill and coconut palms, wooden houses on piles with steep thatched roofs fading into humid distance. A haze of other distant ships to the far left. Glowing sun after rain, silver on water under violet cloud. Emphasize the silent space opening between the ship and the shore. Imagined reconstruction with anonymous figures, no portraits, no exact replicas or modern features.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame. Malacca, on the sheltered west coast of the Malay peninsula, late in 1511 after the Portuguese conquest. In a decisive instant a Malay trading boat heels gently and turns LEFT toward open water, with the curved sweep of foam tracing its change of course away from the port. Seen from a slightly higher point on another boat, the whole warm dark hardwood vessel is near center-left, an arched sheer with raised pointed ends, single tan woven mat oblong tanja sail tilted between two long bamboo spars, the light shining through patches. An adult Southeast Asian helmsman in a faded red headcloth and indigo waist wrap braces on a long steering oar at the stern while two crewmen work a rope, beside bales of cotton cloth lashed in place. Just beyond them at center-right across a band of jade water, work goes on at a new Portuguese waterfront fort, an unfinished square tower of rough yellow-red laterite masonry on the riverbank with timber scaffolding, small workers and stacks of stone. Behind it a low green hill and coconut palms, wooden houses on piles with steep thatched roofs fading into humid distance. A haze of other distant ships to the far left. Glowing sun after rain, silver on water under violet cloud. Emphasize the silent space opening between the ship and the shore. Imagined reconstruction with anonymous figures, no portraits, no exact replicas or modern features.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Three sailors steer a boat loaded with cloth bales away from a scaffolded stone tower. A curved wake trails the steering oar. Rights and final visual review are pending.
+Accepted for the illustrated draft. Three sailors steer a boat loaded with cloth bales away from a scaffolded stone tower. A curved wake trails the steering oar.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 91](./art/wh91-hero.png) | ![Web copy for World History 91](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh91/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh91.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.oceans.african-and-asian-route-building) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.oceans.african-and-asian-route-building) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

@@ -92,17 +92,29 @@ source.wh130.ref1, source.wh130.ref2, source.wh130.ref3, source.wh130.ref5, sour
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh130.story1 | source.wh130.ref2, source.wh130.ref4, source.wh130.ref5, source.wh130.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh130.story2 | source.wh130.ref4, source.wh130.ref6, source.wh130.ref7, source.wh130.ref12 | See source ledger for passages. Human review pending. |
-| claim.wh130.story3 | source.wh130.ref2, source.wh130.ref4, source.wh130.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh130.story4 | source.wh130.ref1, source.wh130.ref3, source.wh130.ref6, source.wh130.ref10, source.wh130.ref11 | See source ledger for passages. Human review pending. |
-| claim.wh130.story5 | source.wh130.ref2, source.wh130.ref5, source.wh130.ref8 | See source ledger for passages. Human review pending. |
-| claim.wh130.clue1 | source.wh130.ref1, source.wh130.ref2, source.wh130.ref3, source.wh130.ref5, source.wh130.ref8, source.wh130.ref9, source.wh130.ref11 | See source ledger for passages. Human review pending. |
-| claim.wh130.clue2 | source.wh130.ref1, source.wh130.ref2, source.wh130.ref3, source.wh130.ref5, source.wh130.ref8, source.wh130.ref9, source.wh130.ref11 | See source ledger for passages. Human review pending. |
-| claim.wh130.clue3 | source.wh130.ref1, source.wh130.ref2, source.wh130.ref3, source.wh130.ref5, source.wh130.ref8, source.wh130.ref9, source.wh130.ref11 | See source ledger for passages. Human review pending. |
-| claim.wh130.finding | source.wh130.ref1, source.wh130.ref2, source.wh130.ref3, source.wh130.ref5, source.wh130.ref8, source.wh130.ref9, source.wh130.ref11 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh130.story1 | source.wh130.ref2 | Passage — ‘Fossil fuels overwhelm Earth’s natural carbon cycle’ covers ancient plant carbon, the graph from 1750 and uptake by land and sea. The heat discussion explains absorption and re-emission. The ice-core passage gives the preindustrial baseline. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh130.story1 | source.wh130.ref4 | Passage — US Energy Information Administration, opening explanation and coal example. One carbon atom joins two oxygen atoms. Their combined mass ratio of 44 to 12 gives 11 grams of CO₂ per 3 grams of carbon fully oxidized. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh130.story1 | source.wh130.ref5 | Passage — NOAA NCEI, Rubino et al., CO₂ file. Using age_ice, age_CO2 and CO2ppm, sample DSS 014 gives 1692, 1752 and 278.0 ± 0.6 ppm. DE08 239 gives 1882, 1913 and 301.3 ± 0.6 ppm. Gas dates are estimates. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh130.story1 | source.wh130.ref6 | Passage — Amgueddfa Cymru, account of coal formation and mining tools, ‘The Power of Steam’, ‘Coal Power Everywhere’ and the Cardiff docks discussion. Includes the Lewis Merthyr miner with drams around 1890 and Cardiff’s 1862 and 1913 export figures. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh130.story2 | source.wh130.ref4 | Passage — US Energy Information Administration, opening explanation and coal example. One carbon atom joins two oxygen atoms. Their combined mass ratio of 44 to 12 gives 11 grams of CO₂ per 3 grams of carbon fully oxidized. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh130.story2 | source.wh130.ref6 | Passage — Amgueddfa Cymru, account of coal formation and mining tools, ‘The Power of Steam’, ‘Coal Power Everywhere’ and the Cardiff docks discussion. Includes the Lewis Merthyr miner with drams around 1890 and Cardiff’s 1862 and 1913 export figures. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh130.story2 | source.wh130.ref7 | Passage — US National Register documentation, description and operating diagram for the 1907 locomotive. Hand firing, boiler, expanding steam, pistons and driving wheels support the general mechanism only. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh130.story2 | source.wh130.ref12 | Passage — Amgueddfa Cymru, ‘Docks and coal, coal and docks’. Steam locomotives hauled coal from the South Wales coalfield to the docks in the late Victorian period. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh130.story3 | source.wh130.ref2 | Passage — ‘Fossil fuels overwhelm Earth’s natural carbon cycle’ covers ancient plant carbon, the graph from 1750 and uptake by land and sea. The heat discussion explains absorption and re-emission. The ice-core passage gives the preindustrial baseline. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh130.story3 | source.wh130.ref4 | Passage — US Energy Information Administration, opening explanation and coal example. One carbon atom joins two oxygen atoms. Their combined mass ratio of 44 to 12 gives 11 grams of CO₂ per 3 grams of carbon fully oxidized. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh130.story3 | source.wh130.ref6 | Passage — Amgueddfa Cymru, account of coal formation and mining tools, ‘The Power of Steam’, ‘Coal Power Everywhere’ and the Cardiff docks discussion. Includes the Lewis Merthyr miner with drams around 1890 and Cardiff’s 1862 and 1913 export figures. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh130.story4 | source.wh130.ref1 | Passage — Our World in Data, ‘Global fossil fuel consumption’ and its source note. The global coal, oil and gas series begins in 1800 and draws on Smil’s historical estimates. Coal dominates its opening years. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh130.story4 | source.wh130.ref3 | Passage — Our World in Data, table and chart description. The two categories begin in 1850 and are measured in tonnes of CO₂ per year. No early numerical values inferred from the chart. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh130.story4 | source.wh130.ref6 | Passage — Amgueddfa Cymru, account of coal formation and mining tools, ‘The Power of Steam’, ‘Coal Power Everywhere’ and the Cardiff docks discussion. Includes the Lewis Merthyr miner with drams around 1890 and Cardiff’s 1862 and 1913 export figures. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh130.story4 | source.wh130.ref10 | Passage — NASA Earth Observatory, ‘Changes in the Carbon Cycle’ and land-use discussion. Removing forests for crops reduces storage. Fire releases carbon dioxide and vegetation regrowth removes it. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh130.story4 | source.wh130.ref11 | Passage — Friedlingstein et al., abstract, cumulative emissions discussion and Appendix C on modeling land-use change. Energy statistics and reconstructions of land clearance support separate estimates with substantial land-use uncertainty. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh130.story5 | source.wh130.ref2 | Passage — ‘Fossil fuels overwhelm Earth’s natural carbon cycle’ covers ancient plant carbon, the graph from 1750 and uptake by land and sea. The heat discussion explains absorption and re-emission. The ice-core passage gives the preindustrial baseline. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh130.story5 | source.wh130.ref5 | Passage — NOAA NCEI, Rubino et al., CO₂ file. Using age_ice, age_CO2 and CO2ppm, sample DSS 014 gives 1692, 1752 and 278.0 ± 0.6 ppm. DE08 239 gives 1882, 1913 and 301.3 ± 0.6 ppm. Gas dates are estimates. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh130.story5 | source.wh130.ref8 | Passage — Rubino et al., Earth System Science Data (2019), discussion of rapid snow accumulation and bubble closure near Figures 2a and 3a. The authors describe modeled mean gas ages and the spread around each date. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -166,6 +178,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A miner raises a lump of coal beneath a shaft of light, with a loaded wagon behind him. See source.wh130.ref2, source.wh130.ref4, source.wh130.ref5, source.wh130.ref6.
 
+Readings for the reconstruction · [source.wh130.ref2](<https://www.climate.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide>) · [source.wh130.ref4](<https://www.eia.gov/tools/faqs/faq.php?id=82>) · [source.wh130.ref5](<https://www.ncei.noaa.gov/pub/data/paleo/icecore/antarctica/law/law2018co2.txt>) · [source.wh130.ref6](<https://museum.wales/media/59735/COAL-AND-WALES--An-Introduction-3.pdf>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined scene at a South Wales mine around 1890. Miners called small coal wagons like this one drams. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -174,16 +188,29 @@ An imagined scene at a South Wales mine around 1890. Miners called small coal wa
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh130-hero.png) · Git blob 23ada8919c0956b036c418c994be6eacc637cbac.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 An imagined quiet moment just outside a hillside drift coal mine in South Wales, Britain around 1890. The viewer is down beside the little tram rails, looking across a wet yard under a rough timber shelter. A single adult Welsh coal miner in worn charcoal cloth cap, blue-grey collarless loose linen shirt with sleeves rolled to the elbows and battered brown waistcoat stands slightly left of centre, waist up, three quarter profile, head tipped down, concentrating. He raises a single angular fist-sized chunk of glossy black coal in one coal-blackened hand at chest height, straight into a narrow, diagonal shaft of pale golden daylight through a gap in the shelter. Catch the silver-blue fractured facets of that coal against the warm light and the grit in his palm. His face and the glinting rock are close together in the centre. Just behind his raised hand on the right, clearly visible in the middle distance, stands a waist-high squat rectangular wooden mine wagon banded with iron on little iron wheels and rails, heaped with similarly angular black coal. Subtle glints in the wet ground, a dark pit entrance to the left, a hazy glimpse of green Welsh valley and distant colliery smoke to far right. Keep the left and right edges broad and loose in the shadow. An intimate industrial landscape with the feeling of a real working day. No modern tools, no hardhat or electric light, no posing for the viewer.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A miner in a cloth cap studies a piece of coal in a sunbeam beside a wooden wagon heaped with coal. Rights and final visual review are pending.
+Accepted for the illustrated draft. A miner in a cloth cap studies a piece of coal in a sunbeam beside a wooden wagon heaped with coal.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 130](./art/wh130-hero.png) | ![Web copy for World History 130](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh130/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh130.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.environment.fossil-energy-and-planetary-change) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.environment.fossil-energy-and-planetary-change) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

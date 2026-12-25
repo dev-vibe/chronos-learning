@@ -81,18 +81,24 @@ source.wh115.ref2, source.wh115.ref4, source.wh115.ref7
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh115.story1 | source.wh115.ref2, source.wh115.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh115.story2 | source.wh115.ref1, source.wh115.ref2, source.wh115.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh115.story3 | source.wh115.ref2, source.wh115.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh115.story4 | source.wh115.ref2, source.wh115.ref3, source.wh115.ref4, source.wh115.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh115.story5 | source.wh115.ref2, source.wh115.ref3, source.wh115.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh115.clue1 | source.wh115.ref2, source.wh115.ref4, source.wh115.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh115.clue2 | source.wh115.ref2, source.wh115.ref4, source.wh115.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh115.clue3 | source.wh115.ref2, source.wh115.ref4, source.wh115.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh115.clue4 | source.wh115.ref2, source.wh115.ref4, source.wh115.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh115.finding | source.wh115.ref2, source.wh115.ref4, source.wh115.ref7 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh115.story1 | source.wh115.ref2 | Passage — “East India Company” describes local recruitment. “New cartridges” and “Outbreak” identify the rumor and the 85 freed at Meerut. “Trouble spreads” and “Confined to Bengal” cover Delhi and divided loyalties. “Rulers join the rising” and “Religious and social revolt” cover Awadh and the pressure to grow export crops. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh115.story1 | source.wh115.ref4 | Passage — Chapter 6, printed pp. 169–170 on Enfield ammunition and pp. 185–189 on Meerut, especially notes 75–78 and 93–94. Craigie’s April warning, the colonel’s count of the men by religion, testimony about locally made blank carbine cartridges, the sentences and the hour of shackling on May 9. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh115.story2 | source.wh115.ref1 | Passage — Opening two paragraphs link 17th-century trading posts, victories at Plassey and Buxar, and control over revenue in eastern India. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh115.story2 | source.wh115.ref2 | Passage — “East India Company” describes local recruitment. “New cartridges” and “Outbreak” identify the rumor and the 85 freed at Meerut. “Trouble spreads” and “Confined to Bengal” cover Delhi and divided loyalties. “Rulers join the rising” and “Religious and social revolt” cover Awadh and the pressure to grow export crops. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh115.story2 | source.wh115.ref6 | Passage — Printed p. 14, paragraphs on the grant of the Diwani in 1765. Bengal revenue could fund purchases of cloth and support the company’s soldiers. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh115.story3 | source.wh115.ref2 | Passage — “East India Company” describes local recruitment. “New cartridges” and “Outbreak” identify the rumor and the 85 freed at Meerut. “Trouble spreads” and “Confined to Bengal” cover Delhi and divided loyalties. “Rulers join the rising” and “Religious and social revolt” cover Awadh and the pressure to grow export crops. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh115.story3 | source.wh115.ref5 | Passage — Opening chronology and the Shah Mal account cover Meerut, Delhi and village supplies. Sections 2.2–2.3 document the exile of Wajid Ali Shah, loss of court jobs and news exchanged between village families and army camps. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh115.story4 | source.wh115.ref2 | Passage — “East India Company” describes local recruitment. “New cartridges” and “Outbreak” identify the rumor and the 85 freed at Meerut. “Trouble spreads” and “Confined to Bengal” cover Delhi and divided loyalties. “Rulers join the rising” and “Religious and social revolt” cover Awadh and the pressure to grow export crops. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh115.story4 | source.wh115.ref3 | Passage — “Indian Rising” and “End of Company rule” describe brutal suppression and the 1858 transfer of administration, territory and troops to the Crown. “Did you know?” describes the biting drill. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh115.story4 | source.wh115.ref4 | Passage — Chapter 6, printed pp. 169–170 on Enfield ammunition and pp. 185–189 on Meerut, especially notes 75–78 and 93–94. Craigie’s April warning, the colonel’s count of the men by religion, testimony about locally made blank carbine cartridges, the sentences and the hour of shackling on May 9. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh115.story4 | source.wh115.ref5 | Passage — Opening chronology and the Shah Mal account cover Meerut, Delhi and village supplies. Sections 2.2–2.3 document the exile of Wajid Ali Shah, loss of court jobs and news exchanged between village families and army camps. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh115.story5 | source.wh115.ref2 | Passage — “East India Company” describes local recruitment. “New cartridges” and “Outbreak” identify the rumor and the 85 freed at Meerut. “Trouble spreads” and “Confined to Bengal” cover Delhi and divided loyalties. “Rulers join the rising” and “Religious and social revolt” cover Awadh and the pressure to grow export crops. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh115.story5 | source.wh115.ref3 | Passage — “Indian Rising” and “End of Company rule” describe brutal suppression and the 1858 transfer of administration, territory and troops to the Crown. “Did you know?” describes the biting drill. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh115.story5 | source.wh115.ref5 | Passage — Opening chronology and the Shah Mal account cover Meerut, Delhi and village supplies. Sections 2.2–2.3 document the exile of Wajid Ali Shah, loss of court jobs and news exchanged between village families and army camps. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -156,6 +162,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Mounted soldiers and comrades on foot converge on the prison at Meerut in May 1857. See source.wh115.ref2, source.wh115.ref4.
 
+Readings for the reconstruction · [source.wh115.ref2](<https://www.nam.ac.uk/explore/why-did-indian-mutiny-happen>) · [source.wh115.ref4](<https://theses.gla.ac.uk/1742/1/2001davidphd.pdf>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined view from inside Meerut jail as Indian soldiers come to free their comrades on May 10, 1857. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -164,17 +172,30 @@ An imagined view from inside Meerut jail as Indian soldiers come to free their c
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh115-hero.png) · Git blob 27fd78ddb7aa4a76bf890af5649c37141a05c1fe.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 
 The comrades come for the prisoners. Imagine Meerut jail in the plains of northern India, evening of 10 May 1857. Unusual viewpoint looking OUT through a plain jail entrance from the deep cool shade of its passage into burning evening dust. Dark iron-studded timber door drawn back near the far left edge, ochre limewash over thin red brick masonry framing far edges, NO ornate palace, the lintel above the top of picture. In the sunlight just beyond the threshold in middle distance, a North Indian trooper of the 3rd Bengal Light Cavalry checks his bay horse short, turning it in three-quarter profile, leans in the saddle and gestures urgently to the opening. A second mounted comrade just behind him. On foot, two fellow Indian soldiers converge from the right in quick midstride heading into the entrance. Show the connection through their eyelines and expressive posture, urgency, mutual help, no staged victory tableau. Keep the lead rider, horse's head, and leading foot soldier's face close together at the center. Spare silhouettes of a few other men receding in sunlit dust. Mid-19th-century North Indian men with varied facial hair, ordinary individuals, small wrapped cotton turbans and informal off-duty dress mixing off-white cotton shirts, loose white trousers and a faded French-grey blue short cavalry jacket, worn leather tack. Ground is dry packed earth. Low whitewashed buildings and hazy spreading neem tree in the distance. Copper glints along the horse's flank and bridle, shadows of indigo, grays and deep russet, intense buttery lights breaking over warm skin and white cotton, diagonal streaks of shadow across threshold. No guns aimed, no injuries, no flames, no modern objects, no flags. An original imagined scene, no likenesses of named historical people, no copied artworks.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A rider on a brown horse reaches toward an open wooden gate as two men run in from the dusty road. Rights and final visual review are pending.
+Accepted for the illustrated draft. A rider on a brown horse reaches toward an open wooden gate as two men run in from the dusty road.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 115](./art/wh115-hero.png) | ![Web copy for World History 115](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh115/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh115.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.india.company-rule-and-rebellion) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.india.company-rule-and-rebellion) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

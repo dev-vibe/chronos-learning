@@ -71,17 +71,21 @@ source.wh106.ref1, source.wh106.ref2, source.wh106.ref5
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh106.story1 | source.wh106.ref1, source.wh106.ref4, source.wh106.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh106.story2 | source.wh106.ref1, source.wh106.ref3, source.wh106.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh106.story3 | source.wh106.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh106.story4 | source.wh106.ref2, source.wh106.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh106.story5 | source.wh106.ref1, source.wh106.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh106.clue1 | source.wh106.ref1, source.wh106.ref2, source.wh106.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh106.clue2 | source.wh106.ref1, source.wh106.ref2, source.wh106.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh106.clue3 | source.wh106.ref1, source.wh106.ref2, source.wh106.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh106.finding | source.wh106.ref1, source.wh106.ref2, source.wh106.ref5 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh106.story1 | source.wh106.ref1 | Passage — Letter L-068, Royal Society Early Letters H3.54, paragraphs beginning “The papers” and “Having steeped”. Hooke describes restoring his instruments, comparing samples and observing changes in speed and direction. The date note differs from the transcription. See ref. 5. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh106.story1 | source.wh106.ref4 | Passage — Lens on Leeuwenhoek. Opening account of Grew and Hooke, then the meeting records of 1, 8 and 15 November 1677 (Old Style) for the water samples, waiting times, shapes and witnesses. Hooke’s Microscopium, pp. 82–84, quoted below them, gives his doubts about instrument, season and place. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh106.story1 | source.wh106.ref5 | Passage — Royal Netherlands Academy of Arts and Sciences, pp. 22–24, manuscript description, remarks, text and note 12. The editors head the letter 11 February 1678 and report a manuscript date of 1 December 1677. Hooke compares motions, abundance and relative size. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh106.story2 | source.wh106.ref1 | Passage — Letter L-068, Royal Society Early Letters H3.54, paragraphs beginning “The papers” and “Having steeped”. Hooke describes restoring his instruments, comparing samples and observing changes in speed and direction. The date note differs from the transcription. See ref. 5. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh106.story2 | source.wh106.ref3 | Passage — Mark Cartwright, World History Encyclopedia. “The Search for Spices” and “A Maritime Route to Asia” cover Indian pepper and shipping around the Cape. The closing discussion describes Dutch attacks on Portuguese ports and spice imports into Europe. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh106.story2 | source.wh106.ref4 | Passage — Lens on Leeuwenhoek. Opening account of Grew and Hooke, then the meeting records of 1, 8 and 15 November 1677 (Old Style) for the water samples, waiting times, shapes and witnesses. Hooke’s Microscopium, pp. 82–84, quoted below them, gives his doubts about instrument, season and place. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh106.story3 | source.wh106.ref4 | Passage — Lens on Leeuwenhoek. Opening account of Grew and Hooke, then the meeting records of 1, 8 and 15 November 1677 (Old Style) for the water samples, waiting times, shapes and witnesses. Hooke’s Microscopium, pp. 82–84, quoted below them, gives his doubts about instrument, season and place. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh106.story4 | source.wh106.ref2 | Passage — Birch, History of the Royal Society, vol. III, December 1677 entry beginning “Mr. HOOKE then shewed two microscopical experiments”. The first and second experiments distinguish the compound and single microscopes and describe the experience of novice observers. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh106.story4 | source.wh106.ref4 | Passage — Lens on Leeuwenhoek. Opening account of Grew and Hooke, then the meeting records of 1, 8 and 15 November 1677 (Old Style) for the water samples, waiting times, shapes and witnesses. Hooke’s Microscopium, pp. 82–84, quoted below them, gives his doubts about instrument, season and place. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh106.story5 | source.wh106.ref1 | Passage — Letter L-068, Royal Society Early Letters H3.54, paragraphs beginning “The papers” and “Having steeped”. Hooke describes restoring his instruments, comparing samples and observing changes in speed and direction. The date note differs from the transcription. See ref. 5. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh106.story5 | source.wh106.ref5 | Passage — Royal Netherlands Academy of Arts and Sciences, pp. 22–24, manuscript description, remarks, text and note 12. The editors head the letter 11 February 1678 and report a manuscript date of 1 December 1677. Hooke compares motions, abundance and relative size. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -145,6 +149,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 Robert Hooke leans aside to let a second observer look through a small microscope at a meeting in London. See source.wh106.ref1, source.wh106.ref4, source.wh106.ref5.
 
+Readings for the reconstruction · [source.wh106.ref1](<https://www.lensonleeuwenhoek.net/content/hooke-wrote-letter-68-how-he-verified-l-observations-little-animals-in-pepper>) · [source.wh106.ref4](<https://www.lensonleeuwenhoek.net/content/hookes-three-tries>) · [source.wh106.ref5](<https://pure.knaw.nl/portal/files/1786699160/2024-Leeuwenhoek_Collected_Letters-Vol._20-Def.pdf#page=48>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined view of Robert Hooke sharing his microscope at a Royal Society meeting in London, December 1677. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -153,16 +159,29 @@ An imagined view of Robert Hooke sharing his microscope at a Royal Society meeti
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh106-hero.png) · Git blob 473efa5eea3aa11513ff4d6ead592f5069202467.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 A brief, intimate moment at a Royal Society demonstration of pepper water in London, England, in December 1677. View from just above a polished oak tabletop at the level of a very small early microscope. The demonstration is changing hands. Just to left of center an invented representation of the experimenter Robert Hooke, slight, about 42, in sober dark russet with loose chestnut curls falling to his shoulders and white linen neckcloth, leans aside, one open hand motioning to the instrument, watching the other man's reaction. Just right of center, a second English gentleman wearing a deep ink blue wool coat, linen cuffs and long dark Restoration curls bends very low with one eye right up against a small microscope. Show this second man in clear three-quarter profile, his brow furrowed in intense concentration, braced with one hand on the table. Make a bright triangular composition of the two faces and the glint of amber brass between them. Plausible hand-crafted early compound microscope, small angled leather-wrapped cylinder about a handspan long with brass rings, one eyepiece at its upper end, supported by a slender upright rod and a tiny clamp over a round wooden foot. A slim glass tube below the lens. No modern equipment or binoculars. Edge of a folded blank letter, a small blue and white glazed dish of whole black peppercorns and a handblown bottle of pale water catch the light on the near table. From the far left a tall leaded casement admits cold winter daylight, bouncing warm gold off the oak. A pair of other curious fellows lean forward from the surrounding darkness in a plain paneled room. Let the lateral edges dissolve into loose, broad, audacious sweeps of paint. An imagined scene, no exact replicas, no known portrait likenesses, no diagram or enlarged inset.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-Hooke gestures toward a brass-trimmed microscope as a man in blue bends to look. Two men lean in behind them. A dish of peppercorns sits on the table. Rights and final visual review are pending.
+Accepted for the illustrated draft. Hooke gestures toward a brass-trimmed microscope as a man in blue bends to look. Two men lean in behind them. A dish of peppercorns sits on the table.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 106](./art/wh106-hero.png) | ![Web copy for World History 106](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh106/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh106.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.science.experimental-networks) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.science.experimental-networks) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

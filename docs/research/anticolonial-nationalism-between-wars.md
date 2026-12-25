@@ -74,17 +74,22 @@ source.wh149.ref1, source.wh149.ref2, source.wh149.ref3, source.wh149.ref4, sour
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh149.story1 | source.wh149.ref1, source.wh149.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh149.story2 | source.wh149.ref1, source.wh149.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh149.story3 | source.wh149.ref1, source.wh149.ref4, source.wh149.ref6 | See source ledger for passages. Human review pending. |
-| claim.wh149.story4 | source.wh149.ref2, source.wh149.ref3, source.wh149.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh149.story5 | source.wh149.ref2, source.wh149.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh149.clue1 | source.wh149.ref1, source.wh149.ref2, source.wh149.ref3, source.wh149.ref4, source.wh149.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh149.clue2 | source.wh149.ref1, source.wh149.ref2, source.wh149.ref3, source.wh149.ref4, source.wh149.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh149.clue3 | source.wh149.ref1, source.wh149.ref2, source.wh149.ref3, source.wh149.ref4, source.wh149.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh149.finding | source.wh149.ref1, source.wh149.ref2, source.wh149.ref3, source.wh149.ref4, source.wh149.ref5 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh149.story1 | source.wh149.ref1 | Passage — Christopher S. Rose, sections 2.3 and 3, especially the passages on taking pack animals from villages, the petition drive, exile to Malta, rural attacks and their disputed motives, Paris, the British inquiry and the 1922 settlement. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh149.story1 | source.wh149.ref4 | Passage — Misako Ikeda, “The revolution of 1919,” opening paragraphs on the request for London travel, the planned Paris appeal, British objections to the delegates’ status, signatures authorizing the Wafd and the protests after the arrests. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh149.story2 | source.wh149.ref1 | Passage — Christopher S. Rose, sections 2.3 and 3, especially the passages on taking pack animals from villages, the petition drive, exile to Malta, rural attacks and their disputed motives, Paris, the British inquiry and the 1922 settlement. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh149.story2 | source.wh149.ref4 | Passage — Misako Ikeda, “The revolution of 1919,” opening paragraphs on the request for London travel, the planned Paris appeal, British objections to the delegates’ status, signatures authorizing the Wafd and the protests after the arrests. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh149.story3 | source.wh149.ref1 | Passage — Christopher S. Rose, sections 2.3 and 3, especially the passages on taking pack animals from villages, the petition drive, exile to Malta, rural attacks and their disputed motives, Paris, the British inquiry and the 1922 settlement. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh149.story3 | source.wh149.ref4 | Passage — Misako Ikeda, “The revolution of 1919,” opening paragraphs on the request for London travel, the planned Paris appeal, British objections to the delegates’ status, signatures authorizing the Wafd and the protests after the arrests. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh149.story3 | source.wh149.ref6 | Passage — National Army Museum, opening account of the canal’s construction and the shorter military and trade routes to India and East Asia. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh149.story4 | source.wh149.ref2 | Passage — Salt Tax, Gandhi Begins Salt March, Gandhi Arrested and Aftermath cover the monopoly, route, salt in the mud, protests in Bombay and Karachi, arrests, Naidu at Dharasana and the London talks. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh149.story4 | source.wh149.ref3 | Passage — Gandhi Heritage Portal chronology for March 12 and April 6, 1930, records departure and the breach of the salt law. The May 5 arrest and 1931 entries establish the order of imprisonment, release and talks. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh149.story4 | source.wh149.ref5 | Passage — Gandhi’s letter, Living Gandhi Archive at Bucknell University, closing passage on the salt monopoly, its impact on poor people and his hope that thousands would risk punishment if he were arrested. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh149.story5 | source.wh149.ref2 | Passage — Salt Tax, Gandhi Begins Salt March, Gandhi Arrested and Aftermath cover the monopoly, route, salt in the mud, protests in Bombay and Karachi, arrests, Naidu at Dharasana and the London talks. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh149.story5 | source.wh149.ref3 | Passage — Gandhi Heritage Portal chronology for March 12 and April 6, 1930, records departure and the breach of the salt law. The May 5 arrest and 1931 entries establish the order of imprisonment, release and talks. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -148,6 +153,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 An organizer unfolds a petition in a village beside the Nile while neighbors gather around. See source.wh149.ref1, source.wh149.ref4.
 
+Readings for the reconstruction · [source.wh149.ref1](<https://encyclopedia.1914-1918-online.net/article/egypt/?format=pdf#page=11>) · [source.wh149.ref4](<https://www.cambridge.org/core/journals/international-journal-of-asian-studies/article/independence-and-constitutionalism-in-egypt-19191922/C25EE14B78C807566CE80F368F728DBF>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined gathering beside the Nile during the Wafd’s petition campaign for Egyptian independence, 1918–19. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -156,16 +163,29 @@ An imagined gathering beside the Nile during the Wafd’s petition campaign for 
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh149-hero.png) · Git blob 736d9bb67e8350a197e02ef6a017fe0cd57e4a3c.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 A quiet, tense, intimate moment of choice in an Egyptian farming village beside the Nile in the winter of 1918–19. From within a small gathering, an onlooker’s view over a softly shadowed shoulder. In the center a young Egyptian organizer with a dark red tarboosh, neat moustache and dark suit stands in three-quarter view, unfolding a single modest cream-colored petition at chest level toward his neighbors. Across from him a weathered farmer with a white wrapped turban and indigo cotton galabeya leans to look, his expression thoughtful, an older woman in a simple dark draped head shawl looks intently at the organizer. Other villagers in earth-toned robes listen. The sun catches the folds of the partly opened paper and the farmer’s brow in a single clear shaft of warm afternoon light beneath a sycamore, setting their faces aglow against deep blue-purple shade. The viewer sees the back of the paper, no decipherable marks. At the edges, the framing ochre mud-brick wall of a village lane gives way to a glorious strip of Nile water, a small distant triangular felucca sail, winter-green fields and silvery date palms in river haze. Warm ochre and ultramarine, restrained vermilion accent. Candid unposed natural gestures, a moment caught mid-discussion. Imagined anonymous individuals, no famous likeness, no modern details, no flags, no pyramids.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A man in a red fez holds an unfolded sheet as neighbors gather under a tree. A sailboat crosses the river behind them. Rights and final visual review are pending.
+Accepted for the illustrated draft. A man in a red fez holds an unfolded sheet as neighbors gather under a tree. A sailboat crosses the river behind them.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 149](./art/wh149-hero.png) | ![Web copy for World History 149](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh149/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh149.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.anticolonial.nationalism-between-wars) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.anticolonial.nationalism-between-wars) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

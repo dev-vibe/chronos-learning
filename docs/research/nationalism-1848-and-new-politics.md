@@ -81,18 +81,23 @@ source.wh125.ref1, source.wh125.ref2, source.wh125.ref4
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh125.story1 | source.wh125.ref1, source.wh125.ref3, source.wh125.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh125.story2 | source.wh125.ref2, source.wh125.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh125.story3 | source.wh125.ref2 | See source ledger for passages. Human review pending. |
-| claim.wh125.story4 | source.wh125.ref3, source.wh125.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh125.story5 | source.wh125.ref1, source.wh125.ref3, source.wh125.ref4, source.wh125.ref6, source.wh125.ref7 | See source ledger for passages. Human review pending. |
-| claim.wh125.clue1 | source.wh125.ref1, source.wh125.ref2, source.wh125.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh125.clue2 | source.wh125.ref1, source.wh125.ref2, source.wh125.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh125.clue3 | source.wh125.ref1, source.wh125.ref2, source.wh125.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh125.clue4 | source.wh125.ref1, source.wh125.ref2, source.wh125.ref4 | See source ledger for passages. Human review pending. |
-| claim.wh125.finding | source.wh125.ref1, source.wh125.ref2, source.wh125.ref4 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh125.story1 | source.wh125.ref1 | Passage — Abstract, both paragraphs, and wood engraving. Simson’s April 3 visit, earlier public support for unity and restored royal control. The image shows a seated uniformed ruler above the standing delegates and an outstretched hand. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh125.story1 | source.wh125.ref3 | Passage — Abstract, paragraphs 1–3. March fighting, proclamation of unity, black, red and gold armband, and identification of Prince William as the king’s brother and successor. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh125.story1 | source.wh125.ref4 | Passage — Opening paragraph and account following the gallery. Simson’s presidency, April 3 evasive response, April 14 joint appeal of 28 states, the king’s understanding of divine right and final refusal on April 28. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh125.story2 | source.wh125.ref2 | Passage — Alexandre Sumpf, Contexte historique, paragraphs 1–4, and Analyse des images, paragraphs 2–4. February revolution, right to work, government wages, recruitment, electoral change, June closure and suppression, Champ de Mars earthworks and work squads. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh125.story2 | source.wh125.ref5 | Passage — Opening overview, The German National Assembly in Frankfurt am Main, Creation of parliamentary groups and Fundamental rights and the Imperial Constitution. Elections, May meeting, competing plans and the emperor’s and legislature’s proposed powers. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh125.story3 | source.wh125.ref2 | Passage — Alexandre Sumpf, Contexte historique, paragraphs 1–4, and Analyse des images, paragraphs 2–4. February revolution, right to work, government wages, recruitment, electoral change, June closure and suppression, Champ de Mars earthworks and work squads. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh125.story4 | source.wh125.ref3 | Passage — Abstract, paragraphs 1–3. March fighting, proclamation of unity, black, red and gold armband, and identification of Prince William as the king’s brother and successor. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh125.story4 | source.wh125.ref5 | Passage — Opening overview, The German National Assembly in Frankfurt am Main, Creation of parliamentary groups and Fundamental rights and the Imperial Constitution. Elections, May meeting, competing plans and the emperor’s and legislature’s proposed powers. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh125.story5 | source.wh125.ref1 | Passage — Abstract, both paragraphs, and wood engraving. Simson’s April 3 visit, earlier public support for unity and restored royal control. The image shows a seated uniformed ruler above the standing delegates and an outstretched hand. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh125.story5 | source.wh125.ref3 | Passage — Abstract, paragraphs 1–3. March fighting, proclamation of unity, black, red and gold armband, and identification of Prince William as the king’s brother and successor. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh125.story5 | source.wh125.ref4 | Passage — Opening paragraph and account following the gallery. Simson’s presidency, April 3 evasive response, April 14 joint appeal of 28 states, the king’s understanding of divine right and final refusal on April 28. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh125.story5 | source.wh125.ref6 | Passage — First five paragraphs following the gallery. Move to Stuttgart, soldiers blocking the remaining assembly on June 18 and Prince William’s command of troops in the Palatinate. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh125.story5 | source.wh125.ref7 | Passage — Wissenschaftliche Dienste, Nr. 04/21, page 1 final paragraphs and page 2 opening paragraphs. Simson’s repeat mission to Versailles, William’s December 1870 response citing princely consent, parliamentary ratification and the January 1871 proclamation. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -156,6 +161,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 An elected delegation faces the standing Prussian king in a high-ceilinged room, April 1849. See source.wh125.ref1, source.wh125.ref3, source.wh125.ref4.
 
+Readings for the reconstruction · [source.wh125.ref1](<https://germanhistorydocs.org/en/from-vormaerz-to-prussian-dominance-1815-1866/ghdi%3Aimage-318>) · [source.wh125.ref3](<https://germanhistorydocs.org/en/from-vormaerz-to-prussian-dominance-1815-1866/an-announcement-by-frederick-william-iv-march-21-1848>) · [source.wh125.ref4](<https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/schlaglichter-einer-revolution/april-1849/>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined greeting at the royal palace in Berlin on April 3, 1849. Eduard Simson leads the delegation from Frankfurt. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -164,15 +171,28 @@ An imagined greeting at the royal palace in Berlin on April 3, 1849. Eduard Sims
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh125-hero.png) · Git blob 5b34319b31f715481e9da7a5e1d2d66848ec2aa5.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame. Berlin Royal Palace, Prussia, noon on 3 April 1849. Imagine the first greeting of the Frankfurt parliament deputation, before the speech, in the grand high-ceilinged Baroque Knights Hall. Paint the charged instant from just behind the left shoulder of a delegate. A close-knit group of German civilian men in immaculate 1849 black formal tailcoats and contrasting ivory waistcoats, high white cravats, some with contemporary sideburns, stand bareheaded to the left. Near center left their young middle-aged spokesman steps forward making one modest open palm gesture as he meets the gaze of the standing Prussian king near center right across a short but distinct sliver of sunlit parquet. The stocky middle-aged king with receding hairline and short sideburns stands upright alone at the low step in dark Prussian blue military tunic, red collar, diagonal pale orange silk sash and silver breast star. An empty carved ceremonial seat behind him and two uniformed courtiers well back in shadow. A high bank of luminous windows at left, deep red silk canopy with gilded tassels high on right, silvery glints off a distant display of fine silver urns, spatially grand vertical fluted moldings. Cold spring sunlight falling across the faces, pearl-grey and honey-gold reflections against decisive black shapes. Intimate human tension, restrained gestures. A verbal offer only, no visible crown, no exchange of objects, no posed group, no likenesses of identifiable individuals, no exact copy of any engraving.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame. Berlin Royal Palace, Prussia, noon on 3 April 1849. Imagine the first greeting of the Frankfurt parliament deputation, before the speech, in the grand high-ceilinged Baroque Knights Hall. Paint the charged instant from just behind the left shoulder of a delegate. A close-knit group of German civilian men in immaculate 1849 black formal tailcoats and contrasting ivory waistcoats, high white cravats, some with contemporary sideburns, stand bareheaded to the left. Near center left their young middle-aged spokesman steps forward making one modest open palm gesture as he meets the gaze of the standing Prussian king near center right across a short but distinct sliver of sunlit parquet. The stocky middle-aged king with receding hairline and short sideburns stands upright alone at the low step in dark Prussian blue military tunic, red collar, diagonal pale orange silk sash and silver breast star. An empty carved ceremonial seat behind him and two uniformed courtiers well back in shadow. A high bank of luminous windows at left, deep red silk canopy with gilded tassels high on right, silvery glints off a distant display of fine silver urns, spatially grand vertical fluted moldings. Cold spring sunlight falling across the faces, pearl-grey and honey-gold reflections against decisive black shapes. Intimate human tension, restrained gestures. A verbal offer only, no visible crown, no exchange of objects, no posed group, no likenesses of identifiable individuals, no exact copy of any engraving.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A delegate in a black coat extends an open hand toward the uniformed Prussian king standing beside a gilded throne in a sunlit hall. Rights and final visual review are pending.
+Accepted for the illustrated draft. A delegate in a black coat extends an open hand toward the uniformed Prussian king standing beside a gilded throne in a sunlit hall.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 125](./art/wh125-hero.png) | ![Web copy for World History 125](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh125/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh125.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.nationalism.1848-and-new-politics) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.nationalism.1848-and-new-politics) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.

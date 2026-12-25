@@ -67,16 +67,23 @@ source.wh161.ref1, source.wh161.ref4, source.wh161.ref5
 
 ## Central claim support
 
-| Claim | Supporting sources | Review |
-| --- | --- | --- |
-| claim.wh161.story1 | source.wh161.ref1, source.wh161.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh161.story2 | source.wh161.ref2, source.wh161.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh161.story3 | source.wh161.ref1, source.wh161.ref2, source.wh161.ref3, source.wh161.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh161.story4 | source.wh161.ref1, source.wh161.ref3, source.wh161.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh161.story5 | source.wh161.ref2, source.wh161.ref3 | See source ledger for passages. Human review pending. |
-| claim.wh161.clue1 | source.wh161.ref1, source.wh161.ref4, source.wh161.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh161.clue2 | source.wh161.ref1, source.wh161.ref4, source.wh161.ref5 | See source ledger for passages. Human review pending. |
-| claim.wh161.finding | source.wh161.ref1, source.wh161.ref4, source.wh161.ref5 | See source ledger for passages. Human review pending. |
+| Claim | Source | Passage or object | Review |
+| --- | --- | --- | --- |
+| claim.wh161.story1 | source.wh161.ref1 | Passage — “Marshall plan, currency reform and blockade” dates the currency change and the first American landing. “Operation ‘Vittles’ and ‘Plainfare’” covers cargo, population, help from East Berlin, reserves, three airports and the missed-landing rule. “On the way to continuous duty” describes Berlin freight handlers. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh161.story1 | source.wh161.ref5 | Passage — Anthony Speir, Military History Journal 11.2. “Immediate steps” describes three agreed air corridors. “Coal” explains domestic fuel and electricity generation and records a December delivery in bags at Gatow. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh161.story2 | source.wh161.ref2 | Passage — “The Superpowers Divided” discusses security fears and competing aid plans. “Western and Eastern Blocs” explains German reunification plans, the blockade, NATO and the Warsaw Pact. The nuclear rivalry discussion dates the first Soviet test to 1949 and explains fear of retaliation. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh161.story2 | source.wh161.ref3 | Passage — Office of the Historian, opening paragraphs and the discussion of General Clay’s report and the 1945 air agreements. Covers Berlin’s location, currency dispute, June 24 closures, the political cost of leaving and the danger of armed confrontation. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh161.story3 | source.wh161.ref1 | Passage — “Marshall plan, currency reform and blockade” dates the currency change and the first American landing. “Operation ‘Vittles’ and ‘Plainfare’” covers cargo, population, help from East Berlin, reserves, three airports and the missed-landing rule. “On the way to continuous duty” describes Berlin freight handlers. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh161.story3 | source.wh161.ref2 | Passage — “The Superpowers Divided” discusses security fears and competing aid plans. “Western and Eastern Blocs” explains German reunification plans, the blockade, NATO and the Warsaw Pact. The nuclear rivalry discussion dates the first Soviet test to 1949 and explains fear of retaliation. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh161.story3 | source.wh161.ref3 | Passage — Office of the Historian, opening paragraphs and the discussion of General Clay’s report and the 1945 air agreements. Covers Berlin’s location, currency dispute, June 24 closures, the political cost of leaving and the danger of armed confrontation. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh161.story3 | source.wh161.ref5 | Passage — Anthony Speir, Military History Journal 11.2. “Immediate steps” describes three agreed air corridors. “Coal” explains domestic fuel and electricity generation and records a December delivery in bags at Gatow. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh161.story4 | source.wh161.ref1 | Passage — “Marshall plan, currency reform and blockade” dates the currency change and the first American landing. “Operation ‘Vittles’ and ‘Plainfare’” covers cargo, population, help from East Berlin, reserves, three airports and the missed-landing rule. “On the way to continuous duty” describes Berlin freight handlers. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh161.story4 | source.wh161.ref3 | Passage — Office of the Historian, opening paragraphs and the discussion of General Clay’s report and the 1945 air agreements. Covers Berlin’s location, currency dispute, June 24 closures, the political cost of leaving and the danger of armed confrontation. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh161.story4 | source.wh161.ref5 | Passage — Anthony Speir, Military History Journal 11.2. “Immediate steps” describes three agreed air corridors. “Coal” explains domestic fuel and electricity generation and records a December delivery in bags at Gatow. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh161.story5 | source.wh161.ref2 | Passage — “The Superpowers Divided” discusses security fears and competing aid plans. “Western and Eastern Blocs” explains German reunification plans, the blockade, NATO and the Warsaw Pact. The nuclear rivalry discussion dates the first Soviet test to 1949 and explains fear of retaliation. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+| claim.wh161.story5 | source.wh161.ref3 | Passage — Office of the Historian, opening paragraphs and the discussion of General Clay’s report and the 1945 air agreements. Covers Berlin’s location, currency dispute, June 24 closures, the political cost of leaving and the danger of armed confrontation. | Chronos AI lesson researcher, close-reviewed 2026-12-25. Independent review pending. |
+
+The claim ledger above also lists the evidence exercise and its supporting sources.
 
 ## Content triage
 
@@ -140,6 +147,8 @@ The approved prototype is preserved in the sign-off record below. This draft add
 
 A transport plane low over the roofs near Tempelhof, framed by two Berliners hauling a cart of coal through a cold street. See source.wh161.ref1, source.wh161.ref5.
 
+Readings for the reconstruction · [source.wh161.ref1](<https://www.thf-berlin.de/en/history-of-location/symbol-of-freedom/airlift>) · [source.wh161.ref5](<https://samilitaryhistory.org/vol112ts.html>)
+
 #### 2. Reference image or reviewed data actually used
 
 An imagined street near Tempelhof Airport in the winter of 1948. Airlift crews brought in coal for homes and power stations. The painting illustrates the setting. The activity uses the source ledger independently of this image.
@@ -148,16 +157,29 @@ An imagined street near Tempelhof Airport in the winter of 1948. Airlift crews b
 
 OpenAI ImageGen, 2026-12-25. [Original](./art/wh161-hero.png) · Git blob 998490f0f962f46ef3cd2e0cf43389232f05064a.
 
-> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+```text
+Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
 Imagine a West Berlin neighborhood near Tempelhof airport during the Berlin Airlift, December 1948. Low perspective from an icy curb across a cobbled street. Through a gap between battered apartment blocks we see one silvery American four-engine Douglas C-54 cargo plane on final approach above the roofline, front three-quarter view from below, four propellers in soft spinning haze, wheels lowered, banking very slightly against a dazzling pale apricot winter sky. Center the plane at 50% across, 32% down. Under that plane, between two adults we see the cargo that counts. A rough low two-wheeled wooden handcart heaped with chunky black coal glinting with broken blue highlights. A wiry man in worn brown coat and flat cap leaning into the shafts at the right pulling, a sturdy woman in wool overcoat with a small madder-red tied headscarf at the left pushing from behind and glancing up. Frame the plane between their two heads. Capture the weight of the load in their steps. Small remnants of dirty snow and thawing puddles pick up golden reflections. Tall soot-grey stucco tenements, broken roof tiles, chimneys, a leafless linden and modest piles of salvaged brick along the far edges dissolve in ultramarine shadow. Restrained and intimate, ordinary civilians, anonymous faces, an original imagined scene. No Berlin Wall, no modern cars, no other aircraft.
+```
 
-#### 4. Draft image
+#### 4. Accepted final image
 
-A woman in a red headscarf looks up at a low four-engine plane as she and a man haul a wooden cart of coal along a snowy Berlin street. Rights and final visual review are pending.
+Accepted for the illustrated draft. A woman in a red headscarf looks up at a low four-engine plane as she and a man haul a wooden cart of coal along a snowy Berlin street.
+
+| Generated master | Web copy from the approved preview |
+| --- | --- |
+| ![Generated illustration for World History 161](./art/wh161-hero.png) | ![Web copy for World History 161](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/images/wh161/hero.jpg) |
+
+Reviewer/date/status · Carlin approved the illustrated draft on 2026-12-25. Independent rights and provenance review remains open.
+
+Preserved relationship · The web copy is resized directly from the master. The illustration supplies a setting for the reading. Evidence for the activity comes from the records in the source ledger.
+
+SHA-256 · The review build records the master, web copy and fallback digests for media.wh161.hero in `tmp/illustrated-image-checks.json`. Run `npm run review:art && npm run review:check` to reproduce the checks.
 
 ## Final sign-off
 
 - Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
 - Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.cold-war.nuclear-bipolar-order) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
-- Final media, rights and release checks remain open. The lesson is still a draft.
+- Carlin approved the [illustrated draft](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/learn/lesson.cold-war.nuclear-bipolar-order) on 2026-12-25. Owner response “approved” to the [112-lesson review](https://chronos-learning-cqtcgaoti-dev-vibes-projects.vercel.app/review.html?batch=new) at [976374cf](https://github.com/dev-vibe/chronos-learning/commit/976374cfe3d911734e45a15693930b285dd52e08). This includes the revised story, painting, evidence activity and Knowledge Card.
+- Independent historical and rights checks, verified media delivery and release review remain open. The lesson stays in draft.
 - Publication and the owner’s hosted check are pending.
