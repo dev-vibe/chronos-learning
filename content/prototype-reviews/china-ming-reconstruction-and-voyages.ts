@@ -9,13 +9,14 @@ export const wh88Review: LessonPrototypeReview = {
       "sectionId": "section.wh88.story1",
       "kind": "reconstruction",
       "purpose": "A towering giraffe bends toward its attendant as people at the Ming court lean forward to see its spotted coat.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh88.hero"
     },
     {
       "sectionId": "section.wh88.story4",
       "kind": "evidence",
-      "purpose": "Compare the keeper and animal in a later painting with the museum’s history of the gift. Map the gift’s route separately from the fleet’s.",
-      "status": "planned"
+      "purpose": "“Did the giraffe sail on the fifth voyage?” uses a native reading activity in module.wh88.evidence. A museum needs your help. Should its label say Zheng He brought Bengal’s giraffe home from Africa on his fifth voyage? Test that label. Trace the animal’s journey in words, then trace the fleet’s. Which clue makes the label impossible?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

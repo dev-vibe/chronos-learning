@@ -9,13 +9,14 @@ export const wh76Review: LessonPrototypeReview = {
       "sectionId": "section.wh76.story1",
       "kind": "reconstruction",
       "purpose": "A pair of workers lift a timber frame at daybreak, before traders spread goods on their stalls at the fair.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh76.hero"
     },
     {
-      "sectionId": "section.wh76.story2",
+      "sectionId": "section.wh76.story4",
       "kind": "evidence",
-      "purpose": "Compare the Boldon fair entry with Lorris clauses 2 and 15 and St Omer clause 5. Identify who qualifies for the exemption in each place.",
-      "status": "planned"
+      "purpose": "“Which two demands can you challenge?” uses a native reading activity in module.wh76.evidence. Which two demands below break a written rule? Find the words that protect each person.\n\n1. A Boldon booth builder must help put up a stall.\n2. A Lorris resident must pay to measure grain she grew.\n3. A Lorris family must take the king’s wine to a city other than Orléans.\n4. A member of St Omer’s guild who lives outside town must pay a toll at Gravelines.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

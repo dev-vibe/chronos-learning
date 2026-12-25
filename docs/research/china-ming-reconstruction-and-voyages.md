@@ -16,48 +16,69 @@ Connects East Asian state choices to existing ocean networks before European exp
 
 ## Source ledger
 
-**source.wh88.ref1** · [Unidentified artist - Giraffe with Two Keepers - China - Qing dynasty (1644–1911)](<https://www.metmuseum.org/art/collection/search/51649>) · Metropolitan Museum of Art  
-Object overview and attribution, seventeenth century or later  
-Bengal’s gift and its auspicious interpretation. Later image, not eyewitness art.
+**source.wh88.ref1** · [Unidentified artist - Giraffe with Two Keepers - China - Qing dynasty (1644–1911)](<https://www.metmuseum.org/art/collection/search/51649>) · 2026-12-25  
+Research and paraphrase only. Metropolitan Museum of Art, object 47.18.21. Overview paragraphs 1–4 identify the 1414 Bengal gift, Yongle’s seizure of power, court praise linking his rule to the qilin, and the artist’s changes to spots and keepers. Artwork Details gives the silk medium and later date.
 
-**source.wh88.ref2** · [2.3 Exchange in East Asia](<https://openstax.org/books/world-history-volume-2/pages/2-3-exchange-in-east-asia>) · OpenStax, World History II  
-§2.3 Hongwu, Yongle, Figure 2.20 and final expedition  
-Existing ports, tribute and expense. Court motives varied.
+**source.wh88.ref2** · [2.3 Exchange in East Asia](<https://openstax.org/books/world-history-volume-2/pages/2-3-exchange-in-east-asia>) · 2026-12-25  
+Research and paraphrase only. OpenStax, World History Volume 2, ‘China’s Dynastic Exchanges’ through Figure 2.20 and the following paragraph. Hongwu’s 1371 ban and smuggling, Yongle’s gift missions, monsoon sailing, settled merchants, returning diplomats, the gift’s African origin and passage through Bengal, and objections to expense.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh88.ref3** · [Winds of (Ex)Change in the Indian Ocean](<https://blogs.loc.gov/maps/2022/04/winds-of-exchange-in-the-indian-ocean/>) · 2026-12-25  
+Research and paraphrase only. Library of Congress, Worlds Revealed. Discussion of the February and August wind charts and the early trade described in the Periplus explains the seasonal reversal in the western Indian Ocean and merchants’ use of these winds long before Zheng He.
+
+**source.wh88.ref4** · [The Ming Voyages](<https://afe.easia.columbia.edu/special/china_1000ce_mingvoyages.htm>) · 2026-12-25  
+Research and paraphrase only. Columbia University, Asia for Educators. ‘The Emperor and His Ambitions’ links tribute to trade. ‘Preparing the Fleet’ describes earlier commerce. ‘The Seven Voyages’ dates the fifth voyage to 1417–19 via Aden and Malindi and the last to 1431–33. ‘The Fateful Decision’ covers the Grand Canal, northern defense, smuggling and court criticism of spending.
 
 ## Claim ledger
 
 **claim.wh88.story1** · interpretation · moderate  
-In 1414 the ruler of Bengal sent a giraffe to the emperor of China.  
-source.wh88.ref1
-
-**claim.wh88.story2** · interpretation · moderate  
-Less than fifty years earlier the Ming had driven the Mongol rulers out of their capital in China.  
-source.wh88.ref2
-
-**claim.wh88.story3** · interpretation · moderate  
-A later emperor sent out great fleets under Admiral Zheng He.  
-source.wh88.ref2
-
-**claim.wh88.story4** · interpretation · moderate  
-To people at court the giraffe looked like a qilin, a marvelous creature said to appear in the time of an especially good ruler.  
+In 1414 the ruler of Bengal presented an African giraffe to the Yongle emperor of China.  
 source.wh88.ref1, source.wh88.ref2
 
+**claim.wh88.story2** · interpretation · moderate  
+In 1371 the Hongwu emperor banned private foreign trade as he tried to channel exchange through his court.  
+source.wh88.ref2, source.wh88.ref4
+
+**claim.wh88.story3** · interpretation · moderate  
+On the expedition that left China in 1405, Zheng He’s fleet visited ports in Southeast Asia where Chinese merchants already lived.  
+source.wh88.ref2, source.wh88.ref3, source.wh88.ref4
+
+**claim.wh88.story4** · interpretation · moderate  
+Ming courtiers celebrated the giraffe as a qilin whose arrival signaled that Yongle was a wise ruler.  
+source.wh88.ref1
+
 **claim.wh88.story5** · interpretation · moderate  
-Sending sailors and supplies across an ocean cost the Ming government a fortune.  
-source.wh88.ref2
+Zheng He’s seventh expedition ended in 1433 amid court disagreements over spending on the voyages.  
+source.wh88.ref1, source.wh88.ref2, source.wh88.ref3, source.wh88.ref4
+
+**claim.wh88.clue1** · interpretation · moderate  
+The painted keepers — A Chinese silk painting shows two Central Asian keepers beside a giraffe with six-sided spots. The Met dates this version to the 1600s or later. Earlier versions showed South Asian keepers.  
+source.wh88.ref1, source.wh88.ref2, source.wh88.ref4
+
+**claim.wh88.clue2** · interpretation · moderate  
+The gift — The animal came from Africa. The ruler of Bengal sent it on to China, where the emperor received it in 1414.  
+source.wh88.ref1, source.wh88.ref2, source.wh88.ref4
+
+**claim.wh88.clue3** · interpretation · moderate  
+The fifth voyage — In 1417 the fleet left China. It sailed as far as Aden in Arabia and ports on Africa’s east coast, including Malindi. The voyage ended in 1419.  
+source.wh88.ref1, source.wh88.ref2, source.wh88.ref4
+
+**claim.wh88.finding** · interpretation · moderate  
+The fleet left three years too late! The giraffe had already arrived in China by way of Bengal. The fifth voyage reached East Africa, but it could never have carried this gift home. The painter changed the keepers centuries later. Their clothes give us no reason to add Central Asia to the route. These clues leave the ship’s name a mystery.  
+source.wh88.ref1, source.wh88.ref2, source.wh88.ref4
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh88.story1 | source.wh88.ref1 | Passage — Object overview and attribution, seventeenth century or later | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh88.story2 | source.wh88.ref2 | Passage — §2.3 Hongwu, Yongle, Figure 2.20 and final expedition | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh88.story3 | source.wh88.ref2 | Passage — §2.3 Hongwu, Yongle, Figure 2.20 and final expedition | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh88.story4 | source.wh88.ref1 | Passage — Object overview and attribution, seventeenth century or later | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh88.story4 | source.wh88.ref2 | Passage — §2.3 Hongwu, Yongle, Figure 2.20 and final expedition | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh88.story5 | source.wh88.ref2 | Passage — §2.3 Hongwu, Yongle, Figure 2.20 and final expedition | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh88.story1 | source.wh88.ref1, source.wh88.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh88.story2 | source.wh88.ref2, source.wh88.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh88.story3 | source.wh88.ref2, source.wh88.ref3, source.wh88.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh88.story4 | source.wh88.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh88.story5 | source.wh88.ref1, source.wh88.ref2, source.wh88.ref3, source.wh88.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh88.clue1 | source.wh88.ref1, source.wh88.ref2, source.wh88.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh88.clue2 | source.wh88.ref1, source.wh88.ref2, source.wh88.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh88.clue3 | source.wh88.ref1, source.wh88.ref2, source.wh88.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh88.finding | source.wh88.ref1, source.wh88.ref2, source.wh88.ref4 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -81,30 +102,60 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · An extraordinary arrival** · prose  
-In 1414 the ruler of Bengal sent a giraffe to the emperor of China.
+Follow an African animal to China and ask why it mattered who received it.
 
 **2 · A new ruling family** · prose  
-Less than fifty years earlier the Ming had driven the Mongol rulers out of their capital in China.
+Explain how the first Ming emperor tried to control overseas trade.
 
 **3 · An admiral goes abroad** · prose  
-A later emperor sent out great fleets under Admiral Zheng He.
+Distinguish the emperor’s reasons for sending fleets from the knowledge merchants already had.
 
-**4 · What the court saw** · prose  
-To people at court the giraffe looked like a qilin, a marvelous creature said to appear in the time of an especially good ruler.
+**4 · What the court saw** · prose · knowledge · prose  
+Show why calling the giraffe a qilin offered a powerful way to praise Yongle.
 
 **5 · The cost of the fleets** · prose  
-Sending sailors and supplies across an ocean cost the Ming government a fortune.
+Weigh the cost of the voyages and explain how merchants could keep sailing after them.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 Merchants already knew ports and seasonal winds before the emperor began paying for voyages.
+
+## Knowledge Card
+
+**Giraffe with Two Keepers** · Artists kept the story of Bengal’s gift alive for centuries, changing details as they retold it.
+
+- Bengal sent the giraffe to China in 1414.
+- Courtiers compared it to a legendary qilin.
+- The Met’s version was painted on silk in the 1600s or later.
+- Its two Central Asian keepers replace South Asian figures in earlier versions.
 
 ## Prototype review
 
-A towering giraffe bends toward its attendant as people at the Ming court lean forward to see its spotted coat.
+The approved prototype is preserved in the sign-off record below. This draft adds “Did the giraffe sail on the fifth voyage?” to section 4. “Did the giraffe sail on the fifth voyage?” uses a native reading activity in module.wh88.evidence. A museum needs your help. Should its label say Zheng He brought Bengal’s giraffe home from Africa on his fifth voyage? Test that label. Trace the animal’s journey in words, then trace the fleet’s. Which clue makes the label impossible?
 
-Compare the keeper and animal in a later painting with the museum’s history of the gift. Map the gift’s route separately from the fleet’s.
+**Evidence limits** · The ship carrying the 1414 gift and its precise itinerary remain open. The fifth-voyage label is a puzzle, not a historical quotation. The feeding scene and opening questions imagine the practical challenge. The later silk painting is evidence of commemoration. Expense was one concern among several, and continued sailing did not mean unrestricted trade.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh88.hero · Giraffe with Two Keepers
+
+#### 1. Reasoning and source basis
+
+A towering giraffe bends toward its attendant as people at the Ming court lean forward to see its spotted coat. See source.wh88.ref1, source.wh88.ref2.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined moment at the Ming court in 1414, when the ruler of Bengal sent the Yongle emperor a giraffe. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh88-hero.png) · Git blob 85fa84906a26a02cb235611f342a6f539e9dbdd1.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+China, 1414. The ruler of Bengal’s gift arrives at the early Ming court. Imagine the moment of first curiosity seen across a quiet stone courtyard, with a long low colonnade of cinnabar timber and dark green tiled eaves receding into warm mist. One real towering East African giraffe is the heart of the painting, its ochre and cream spotted flank catching raking golden sunlight from the left, long neck reaching diagonally down from the right and gentle face in profile at the very center. Natural anatomically convincing posture. Its muzzle almost touches a leafy twig held up by its attentive South Asian keeper from Bengal in an indigo cotton tunic, pale sash and simple wrapped cloth turban. Left of him a tight group of three adult Chinese Ming officials in subdued scarlet and peacock-blue belted round-collared silk robes and black gauze hats with short horizontal wings lean forward beyond a low stone railing, studying the animal's unusual coat. Seen from just behind the observers at human eye level, their angles of gaze converge on the giraffe and the green twig. Allow the animal’s legs and keeper’s hem to extend beyond the lower edge if necessary. Spare shadowed space at sides, few figures, alert faces, emphatic contrasts of light, sunlit dust, long cool cast shadows. Original imagined encounter, no identifiable historical portraits, no modern elements, no fantasy animals, no copying a historical picture.
+
+#### 4. Draft image
+
+A giraffe bends to take leaves from a keeper in blue as three Ming officials lean over a stone railing. Rights and final visual review are pending.
 
 ## Final sign-off
 

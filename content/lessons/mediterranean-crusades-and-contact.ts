@@ -1,4 +1,5 @@
 import type { AuthoredContentModule } from '../assemble';
+import { mediaLocator } from '../shared/media-locator';
 
 export const wh79Content: AuthoredContentModule = {
   "lessons": [
@@ -22,17 +23,18 @@ export const wh79Content: AuthoredContentModule = {
         {
           "id": "section.wh79.story1",
           "heading": "A child in a letter",
-          "purpose": "The people writing to a Jewish community in Egypt had been raising money to get captives out of Jerusalem.",
+          "purpose": "Put the reader in the position of someone asked to help a child far away.",
           "modules": [
             {
               "id": "module.wh79.story1",
               "type": "prose",
-              "body": "The people writing to a Jewish community in Egypt had been raising money to get captives out of Jerusalem. Some people were free. A boy named Abu Sa’d was still being held. His name survives because someone thought the readers of that letter, hundreds of miles away, might be able to help.",
+              "body": "Imagine unfolding a letter in Fustat, a city in Egypt, in the summer of 1100. Your Jewish community has already sent money to help free people taken prisoner in Jerusalem. Now the writers need more.\n\nOne name stands out. Abu Sa’d was a boy of about eight or ten. The writers had already spent a large sum trying to free him. His captors still held him.\n\nHow much more could you spare? The people who had made it out needed help, too.",
               "claimIds": [
                 "claim.wh79.story1"
               ],
               "sourceIds": [
-                "source.wh79.ref2"
+                "source.wh79.ref2",
+                "source.wh79.ref5"
               ]
             }
           ]
@@ -40,18 +42,19 @@ export const wh79Content: AuthoredContentModule = {
         {
           "id": "section.wh79.story2",
           "heading": "The capture of Jerusalem",
-          "purpose": "In 1095 the pope called on western Christians to go east to fight.",
+          "purpose": "Trace the boy’s captivity back to the religious campaign that brought an army to Jerusalem.",
           "modules": [
             {
               "id": "module.wh79.story2",
               "type": "prose",
-              "body": "In 1095 the pope called on western Christians to go east to fight. Many believed that taking part in this armed religious journey, later called a [[crusade]], would help save their souls. In 1099 the crusading army broke into Jerusalem. The fighters killed many Muslim and Jewish inhabitants and took others captive.",
+              "body": "In 1095, Pope Urban II had called on Christians in western Europe to march east and fight for holy places under Muslim rule. Those who joined this armed pilgrimage, now called a [[crusade]], were promised forgiveness for their sins.\n\nFor five weeks in 1099, the army surrounded Jerusalem. An attack with ladders failed. Builders put together a tower that fighters could move up to the city wall. On July 15, crusaders broke in. They killed many Muslim and Jewish residents and took others prisoner.",
               "claimIds": [
                 "claim.wh79.story2"
               ],
               "sourceIds": [
                 "source.wh79.ref1",
                 "source.wh79.ref2",
+                "source.wh79.ref3",
                 "source.wh79.ref4"
               ]
             }
@@ -60,18 +63,19 @@ export const wh79Content: AuthoredContentModule = {
         {
           "id": "section.wh79.story3",
           "heading": "Different news of the conquest",
-          "purpose": "A Christian writer named Fulcher of Chartres celebrated the victory and described terrible violence in the city.",
+          "purpose": "Compare what mattered to a writer celebrating victory with what mattered to people trying to free prisoners.",
           "modules": [
             {
               "id": "module.wh79.story3",
               "type": "prose",
-              "body": "A Christian writer named Fulcher of Chartres celebrated the victory and described terrible violence in the city. The letter sent to Fustat in Egypt in 1100 takes us into the months that followed. Jewish survivors and their helpers had to find out who was alive, who held them and how much their freedom would cost.",
+              "body": "In his history of the campaign, the Christian writer Fulcher of Chartres tells how the attackers turned two beams from the city’s defenses into a bridge from their tower to the wall. He saw God’s help in that lucky break. He also described the killing that followed as people fled through narrow streets.\n\nThe writers of the letter to Fustat had other questions. Who had survived? Who held the prisoners? What would the captors accept as ransom, the payment they demanded to set someone free?",
               "claimIds": [
                 "claim.wh79.story3"
               ],
               "sourceIds": [
                 "source.wh79.ref1",
-                "source.wh79.ref2"
+                "source.wh79.ref2",
+                "source.wh79.ref5"
               ]
             }
           ]
@@ -79,17 +83,66 @@ export const wh79Content: AuthoredContentModule = {
         {
           "id": "section.wh79.story4",
           "heading": "Merchants arrive at Acre",
-          "purpose": "A Muslim traveler named Ibn Jubayr reached Acre, a busy port under Christian rule.",
+          "purpose": "Show how merchants and officials could do business across religious and political boundaries during wartime.",
           "modules": [
             {
               "id": "module.wh79.story4",
               "type": "prose",
-              "body": "Now move forward to 1184. A Muslim traveler named Ibn Jubayr reached Acre, a busy port under Christian rule. Merchants unloaded their goods at a building where travelers could stay upstairs. Below, Christian officials who spoke and wrote Arabic checked the goods coming in. Knowing the language of the people across the frontier helped keep business moving.",
+              "body": "In 1184, a Muslim traveler named Ibn Jubayr arrived in Acre, a port on the eastern Mediterranean under Christian rule. Ships met caravans there. The streets were so crowded, he wrote, that it was hard to find room for a foot.\n\nAt the customs house, merchants put down their goods and lodged upstairs. Ibn Jubayr saw Christian clerks at the door who spoke and wrote Arabic. They could ask Arabic-speaking traders what they carried and record the answers. Taxes on trade gave rulers on both sides a reason to let merchants through.",
               "claimIds": [
                 "claim.wh79.story4"
               ],
               "sourceIds": [
+                "source.wh79.ref3",
+                "source.wh79.ref4"
+              ]
+            },
+            {
+              "id": "module.wh79.evidence",
+              "type": "knowledge",
+              "eyebrow": "Evidence",
+              "title": "Two payments, one mixed-up label",
+              "body": "Imagine you’re checking this draft museum label, “When crusaders entered Jerusalem, people fled through the streets, paid a tax and traveled safely to Acre.” Use the three records to find where the label goes wrong. What kind of payment belongs in the story of Jerusalem?",
+              "items": [
+                {
+                  "label": "Fulcher’s history · Jerusalem, 1099",
+                  "detail": "When a crusader banner appeared on the wall, people ran through the city. Armed men pursued them."
+                },
+                {
+                  "label": "Appeal to Fustat · 1100",
+                  "detail": "The writers reported that a few captives escaped. Most of the freed prisoners they described had someone pay for their release."
+                },
+                {
+                  "label": "Ibn Jubayr’s travels · 1184",
+                  "detail": "Muslim merchants traveled from Damascus to Acre. Ibn Jubayr described travelers paying a tax to cross Christian territory in safety."
+                }
+              ],
+              "sourceIds": [
+                "source.wh79.ref1",
+                "source.wh79.ref2",
                 "source.wh79.ref3"
+              ],
+              "claimIds": [
+                "claim.wh79.clue1",
+                "claim.wh79.clue2",
+                "claim.wh79.clue3",
+                "claim.wh79.finding"
+              ]
+            },
+            {
+              "id": "module.wh79.finding",
+              "type": "prose",
+              "body": "Stop the label after “streets.” The tax comes from a merchant route out of Damascus 85 years later. For Jerusalem, the letter gives us a different ending. Some survivors were taken captive, and helpers paid ransom to get them out. The records give us no reason to put those survivors on the road to Acre.",
+              "sourceIds": [
+                "source.wh79.ref1",
+                "source.wh79.ref2",
+                "source.wh79.ref3"
+              ],
+              "claimIds": [
+                "claim.wh79.clue1",
+                "claim.wh79.clue2",
+                "claim.wh79.clue3",
+                "claim.wh79.finding"
               ]
             }
           ]
@@ -97,19 +150,20 @@ export const wh79Content: AuthoredContentModule = {
         {
           "id": "section.wh79.story5",
           "heading": "Different reasons to negotiate",
-          "purpose": "The crusaders lost the port of Acre in 1291.",
+          "purpose": "Distinguish a merchant’s freedom to travel from the risks facing a captive and those trying to help.",
           "modules": [
             {
               "id": "module.wh79.story5",
               "type": "prose",
-              "body": "War continued in the region. In 1291 the crusaders lost Acre, one of their last great ports on the mainland. During the long years of fighting, people had still crossed the lines to bargain. A merchant could hope to make money on the next shipment. For the people seeking Abu Sa’d, a successful bargain could bring a child home.",
+              "body": "Fighting continued long after Ibn Jubayr’s visit. In 1291 the crusaders lost Acre, one of their last major ports on the mainland.\n\nA merchant could weigh a tax against the profit from a trip. The people helping Abu Sa’d faced a harder choice. Every coin spent on ransom was one less for food or medicine for those already free. The letter leaves us wondering whether the boy ever joined them.",
               "claimIds": [
                 "claim.wh79.story5"
               ],
               "sourceIds": [
                 "source.wh79.ref2",
                 "source.wh79.ref3",
-                "source.wh79.ref4"
+                "source.wh79.ref4",
+                "source.wh79.ref5"
               ]
             }
           ]
@@ -151,6 +205,7 @@ export const wh79Content: AuthoredContentModule = {
           "sourceIds": [
             "source.wh79.ref1",
             "source.wh79.ref2",
+            "source.wh79.ref3",
             "source.wh79.ref4"
           ]
         }
@@ -168,74 +223,137 @@ export const wh79Content: AuthoredContentModule = {
         "claim.wh79.story2",
         "claim.wh79.story3",
         "claim.wh79.story4",
-        "claim.wh79.story5"
+        "claim.wh79.story5",
+        "claim.wh79.clue1",
+        "claim.wh79.clue2",
+        "claim.wh79.clue3",
+        "claim.wh79.finding"
       ],
       "sourceIds": [
-        "source.wh79.ref1",
         "source.wh79.ref2",
+        "source.wh79.ref5",
+        "source.wh79.ref1",
         "source.wh79.ref3",
         "source.wh79.ref4"
       ],
-      "mediaIds": [],
+      "mediaIds": [
+        "media.wh79.hero"
+      ],
       "promptIds": [
         "prompt.wh79.read",
         "prompt.wh79.apply"
-      ]
+      ],
+      "heroMediaId": "media.wh79.hero",
+      "heroLabel": "Historical reconstruction",
+      "heroCaption": "An imagined reader in Fustat, Egypt, unfolds the appeal of 1100 for help freeing captives from Jerusalem."
     }
   ],
   "claims": [
     {
       "id": "claim.wh79.story1",
-      "statement": "The people writing to a Jewish community in Egypt had been raising money to get captives out of Jerusalem.",
+      "statement": "A letter to the Jews of Fustat in 1100 named Abu Sa’d among those still in captivity after the conquest of Jerusalem.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
-        "source.wh79.ref2"
+        "source.wh79.ref2",
+        "source.wh79.ref5"
       ],
       "reviewStatus": "editorial-review-required"
     },
     {
       "id": "claim.wh79.story2",
-      "statement": "In 1095 the pope called on western Christians to go east to fight.",
+      "statement": "Crusaders captured Jerusalem on July 15, 1099, after a siege lasting five weeks.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
         "source.wh79.ref1",
         "source.wh79.ref2",
+        "source.wh79.ref3",
         "source.wh79.ref4"
       ],
       "reviewStatus": "editorial-review-required"
     },
     {
       "id": "claim.wh79.story3",
-      "statement": "A Christian writer named Fulcher of Chartres celebrated the victory and described terrible violence in the city.",
+      "statement": "Fulcher of Chartres celebrated the crusaders’ entry into Jerusalem in the same account in which he described the killing of people fleeing the attackers.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
         "source.wh79.ref1",
-        "source.wh79.ref2"
+        "source.wh79.ref2",
+        "source.wh79.ref5"
       ],
       "reviewStatus": "editorial-review-required"
     },
     {
       "id": "claim.wh79.story4",
-      "statement": "A Muslim traveler named Ibn Jubayr reached Acre, a busy port under Christian rule.",
+      "statement": "In 1184 Ibn Jubayr reported that Christian customs clerks at Acre spoke and wrote Arabic.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
-        "source.wh79.ref3"
+        "source.wh79.ref3",
+        "source.wh79.ref4"
       ],
       "reviewStatus": "editorial-review-required"
     },
     {
       "id": "claim.wh79.story5",
-      "statement": "The crusaders lost the port of Acre in 1291.",
+      "statement": "Crusaders lost control of Acre in 1291.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
         "source.wh79.ref2",
         "source.wh79.ref3",
-        "source.wh79.ref4"
+        "source.wh79.ref4",
+        "source.wh79.ref5"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh79.clue1",
+      "statement": "Fulcher’s history · Jerusalem, 1099 — When a crusader banner appeared on the wall, people ran through the city. Armed men pursued them.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh79.ref1",
+        "source.wh79.ref2",
+        "source.wh79.ref3"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh79.clue2",
+      "statement": "Appeal to Fustat · 1100 — The writers reported that a few captives escaped. Most of the freed prisoners they described had someone pay for their release.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh79.ref1",
+        "source.wh79.ref2",
+        "source.wh79.ref3"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh79.clue3",
+      "statement": "Ibn Jubayr’s travels · 1184 — Muslim merchants traveled from Damascus to Acre. Ibn Jubayr described travelers paying a tax to cross Christian territory in safety.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh79.ref1",
+        "source.wh79.ref2",
+        "source.wh79.ref3"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh79.finding",
+      "statement": "Stop the label after “streets.” The tax comes from a merchant route out of Damascus 85 years later. For Jerusalem, the letter gives us a different ending. Some survivors were taken captive, and helpers paid ransom to get them out. The records give us no reason to put those survivors on the road to Acre.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh79.ref1",
+        "source.wh79.ref2",
+        "source.wh79.ref3"
       ],
       "reviewStatus": "editorial-review-required"
     }
@@ -246,8 +364,8 @@ export const wh79Content: AuthoredContentModule = {
       "title": "The Capture of Jerusalem, 1099",
       "publisher": "Fordham Medieval Sourcebook",
       "url": "https://sourcebooks.fordham.edu/source/fulk2.asp",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. Fulcher of Chartres, chapters 27–28. Latin framing of siege and sack. Do not rely on the editorial eyewitness attribution.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Chapter 27, from the failed ladder attack to the pursuit through the streets. Fulcher credits divine aid, describes the siege tower and bridge, and celebrates the attackers while reporting the killing of civilians. His account supplies a perspective on the battle, without establishing his presence there.",
       "reviewStatus": "review-required"
     },
     {
@@ -255,8 +373,8 @@ export const wh79Content: AuthoredContentModule = {
       "title": "Letter on the Capture of Jerusalem | Posen Library",
       "publisher": "Posen Library",
       "url": "https://www.posenlibrary.com/entry/letter-capture-jerusalem",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. Letter of 1100, introduction and paragraph naming Abu Sa’d. Near-contemporary appeal to Jews in Fustat. A fundraising report with secondhand details.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Introduction and passage on Abu Sa’d in the translation by Amir Ashur and Benjamin Outhwaite. The appeal to Fustat gives an approximate age, reports an exchange secondhand and says money had already been spent. The final paragraphs list costs for transport, provisions, guards and care, and give a customary ransom for three prisoners.",
       "reviewStatus": "review-required"
     },
     {
@@ -264,8 +382,8 @@ export const wh79Content: AuthoredContentModule = {
       "title": "Ibn Jubayr, Le commerce dans les États latins d’Orient",
       "publisher": "Nathan, French translation",
       "url": "https://lequintrec.nathan.fr/9782091728278/download/ch02_73_textes_1.pdf#page=15",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. Document 5, p. 85, customs house in Acre. Ibn Jubayr’s 1184 passage. A particular route and later period.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Document 5, textbook p. 85, PDF p. 15. Ibn Jubayr describes Muslim traders on the Damascus–Acre route, taxes on both sides, Arabic-speaking Christian clerks and upstairs lodging at the customs house in 1184. The lesson on textbook pp. 78–79 explains the armed pilgrimage and promise of forgiveness.",
       "reviewStatus": "review-required"
     },
     {
@@ -273,9 +391,18 @@ export const wh79Content: AuthoredContentModule = {
       "title": "The Crusades (1095–1291)",
       "publisher": "Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/essays/the-crusades-1095-1291",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. Opening on Urban II and closing on Acre. Corroboration of the two endpoints.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. ‘The First Crusade’ places Urban II’s call in 1095 and dates the fall of Jerusalem after five weeks of siege. ‘Second and Third Crusade’ discusses Ibn Jubayr’s account of travel during hostilities. ‘Later Crusades’ records the loss of Acre in 1291.",
       "reviewStatus": "review-required"
+    },
+    {
+      "id": "source.wh79.ref5",
+      "title": "Princeton Geniza Project, Letter T-S 10J5.6 + T-S 20.113",
+      "publisher": "Princeton Geniza Project, Letter T-S 10J5.6 + T-S 20.113",
+      "url": "https://geniza.princeton.edu/en/documents/1560/",
+      "reviewStatus": "review-required",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Document 1560, description and first lines of the recto. The writers acknowledge an earlier donation from Fustat and seek further help. The catalogue dates the appeal to summer 1100 and describes the cost of caring for people after release."
     }
   ],
   "prompts": [
@@ -315,6 +442,60 @@ export const wh79Content: AuthoredContentModule = {
       "question": "Imagine a merchant in Acre wants to hire someone who can speak and write Arabic. Why could that help even under Christian rule?",
       "hint": "Look again at “Merchants arrive at Acre”. Think about the people arriving with goods.",
       "explanation": "A clerk could discuss cargo with Arabic-speaking traders and write down what they brought."
+    }
+  ],
+  "cards": [
+    {
+      "id": "card.wh79.story",
+      "title": "The letter to Fustat",
+      "category": "artifact",
+      "cardClass": "witness",
+      "date": {
+        "startYear": 1095,
+        "endYear": 1291,
+        "display": "1095–1291 CE",
+        "approximate": false
+      },
+      "place": "Jerusalem, Fustat in Egypt and Acre",
+      "significance": "A list of expenses shows what it took to help a person reach safety even after a captor agreed to let them go.",
+      "revealTitle": "The letter to Fustat",
+      "revealBody": "A man helping a group of freed prisoners borrowed money in his own name. He needed to pay camel drivers, feed the travelers and hire guards for the road.",
+      "depictionLabel": "Reconstruction · The letter to Fustat",
+      "facts": [
+        "In 1100 the writers appealed to the Jewish community of Fustat in Egypt.",
+        "The writers acknowledged money that donors had already sent.",
+        "They put the usual ransom for three Jewish prisoners at 100 dinars.",
+        "They also had to find medicine and clothing for survivors."
+      ],
+      "lessonIds": [
+        "lesson.mediterranean.crusades-and-contact"
+      ],
+      "sourceIds": [
+        "source.wh79.ref2",
+        "source.wh79.ref5",
+        "source.wh79.ref1",
+        "source.wh79.ref3",
+        "source.wh79.ref4"
+      ],
+      "mediaId": "media.wh79.hero",
+      "unlockLessonId": "lesson.mediterranean.crusades-and-contact",
+      "recallPrompt": "Why would a letter about freeing prisoners mention the cost of hiring camel drivers?"
+    }
+  ],
+  "media": [
+    {
+      "id": "media.wh79.hero",
+      "locator": mediaLocator('media.wh79.hero'),
+      "alt": "A man in a white turban and blue robe smooths a creased letter beside three coins and an open purse. Sunlight falls across the page.",
+      "depictionMode": "evidence-based-reconstruction",
+      "depictionLabel": "The letter to Fustat",
+      "rightsLabel": "Chronos · AI-assisted historical reconstruction",
+      "sourceIds": [
+        "source.wh79.ref2",
+        "source.wh79.ref5"
+      ],
+      "reviewStatus": "provenance-review-required",
+      "visualBriefRef": "docs/research/mediterranean-crusades-and-contact.md#image-lifecycle"
     }
   ]
 };

@@ -9,13 +9,14 @@ export const wh83Review: LessonPrototypeReview = {
       "sectionId": "section.wh83.story1",
       "kind": "reconstruction",
       "purpose": "A rider at a relay station reaches for the reins of a rested horse while an attendant waters the tired one.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh83.hero"
     },
     {
-      "sectionId": "section.wh83.story3",
+      "sectionId": "section.wh83.story4",
       "kind": "evidence",
-      "purpose": "Set the relay station’s supplies beside an Iranian object with Chinese motifs. Ask what had to move for each to work.",
-      "status": "planned"
+      "purpose": "“Did the bird fly all the way?” uses a native reading activity in module.wh83.evidence. Trace two journeys. Which two had to reach Iran from China? Choose from the letter, the first horse, the bird design and the tile maker.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

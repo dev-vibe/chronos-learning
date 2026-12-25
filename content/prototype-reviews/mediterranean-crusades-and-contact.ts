@@ -9,13 +9,14 @@ export const wh79Review: LessonPrototypeReview = {
       "sectionId": "section.wh79.story1",
       "kind": "reconstruction",
       "purpose": "A reader in Fustat spreads out a much-traveled letter seeking money to free captives in Jerusalem.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh79.hero"
     },
     {
-      "sectionId": "section.wh79.story3",
+      "sectionId": "section.wh79.story4",
       "kind": "evidence",
-      "purpose": "Set the chronicle beside the fundraising letter of 1100. Add Ibn Jubayr’s later visit as evidence for a different city and generation.",
-      "status": "planned"
+      "purpose": "“Two payments, one mixed-up label” uses a native reading activity in module.wh79.evidence. Imagine you’re checking this draft museum label, “When crusaders entered Jerusalem, people fled through the streets, paid a tax and traveled safely to Acre.” Use the three records to find where the label goes wrong. What kind of payment belongs in the story of Jerusalem?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

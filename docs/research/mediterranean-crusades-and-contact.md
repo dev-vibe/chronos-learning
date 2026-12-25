@@ -16,60 +16,72 @@ Explains consequential conflict while resisting a two-sided civilizational scrip
 
 ## Source ledger
 
-**source.wh79.ref1** · [The Capture of Jerusalem, 1099](<https://sourcebooks.fordham.edu/source/fulk2.asp>) · Fordham Medieval Sourcebook  
-Fulcher of Chartres, chapters 27–28  
-Latin framing of siege and sack. Do not rely on the editorial eyewitness attribution.
+**source.wh79.ref1** · [The Capture of Jerusalem, 1099](<https://sourcebooks.fordham.edu/source/fulk2.asp>) · 2026-12-25  
+Research and paraphrase only. Chapter 27, from the failed ladder attack to the pursuit through the streets. Fulcher credits divine aid, describes the siege tower and bridge, and celebrates the attackers while reporting the killing of civilians. His account supplies a perspective on the battle, without establishing his presence there.
 
-**source.wh79.ref2** · [Letter on the Capture of Jerusalem | Posen Library](<https://www.posenlibrary.com/entry/letter-capture-jerusalem>) · Posen Library  
-Letter of 1100, introduction and paragraph naming Abu Sa’d  
-Near-contemporary appeal to Jews in Fustat. A fundraising report with secondhand details.
+**source.wh79.ref2** · [Letter on the Capture of Jerusalem | Posen Library](<https://www.posenlibrary.com/entry/letter-capture-jerusalem>) · 2026-12-25  
+Research and paraphrase only. Introduction and passage on Abu Sa’d in the translation by Amir Ashur and Benjamin Outhwaite. The appeal to Fustat gives an approximate age, reports an exchange secondhand and says money had already been spent. The final paragraphs list costs for transport, provisions, guards and care, and give a customary ransom for three prisoners.
 
-**source.wh79.ref3** · [Ibn Jubayr, Le commerce dans les États latins d’Orient](<https://lequintrec.nathan.fr/9782091728278/download/ch02_73_textes_1.pdf#page=15>) · Nathan, French translation  
-Document 5, p. 85, customs house in Acre  
-Ibn Jubayr’s 1184 passage. A particular route and later period.
+**source.wh79.ref3** · [Ibn Jubayr, Le commerce dans les États latins d’Orient](<https://lequintrec.nathan.fr/9782091728278/download/ch02_73_textes_1.pdf#page=15>) · 2026-12-25  
+Research and paraphrase only. Document 5, textbook p. 85, PDF p. 15. Ibn Jubayr describes Muslim traders on the Damascus–Acre route, taxes on both sides, Arabic-speaking Christian clerks and upstairs lodging at the customs house in 1184. The lesson on textbook pp. 78–79 explains the armed pilgrimage and promise of forgiveness.
 
-**source.wh79.ref4** · [The Crusades (1095–1291)](<https://www.metmuseum.org/essays/the-crusades-1095-1291>) · Metropolitan Museum of Art  
-Opening on Urban II and closing on Acre  
-Corroboration of the two endpoints.
+**source.wh79.ref4** · [The Crusades (1095–1291)](<https://www.metmuseum.org/essays/the-crusades-1095-1291>) · 2026-12-25  
+Research and paraphrase only. ‘The First Crusade’ places Urban II’s call in 1095 and dates the fall of Jerusalem after five weeks of siege. ‘Second and Third Crusade’ discusses Ibn Jubayr’s account of travel during hostilities. ‘Later Crusades’ records the loss of Acre in 1291.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh79.ref5** · [Princeton Geniza Project, Letter T-S 10J5.6 + T-S 20.113](<https://geniza.princeton.edu/en/documents/1560/>) · 2026-12-25  
+Research and paraphrase only. Document 1560, description and first lines of the recto. The writers acknowledge an earlier donation from Fustat and seek further help. The catalogue dates the appeal to summer 1100 and describes the cost of caring for people after release.
 
 ## Claim ledger
 
 **claim.wh79.story1** · interpretation · moderate  
-The people writing to a Jewish community in Egypt had been raising money to get captives out of Jerusalem.  
-source.wh79.ref2
+A letter to the Jews of Fustat in 1100 named Abu Sa’d among those still in captivity after the conquest of Jerusalem.  
+source.wh79.ref2, source.wh79.ref5
 
 **claim.wh79.story2** · interpretation · moderate  
-In 1095 the pope called on western Christians to go east to fight.  
-source.wh79.ref1, source.wh79.ref2, source.wh79.ref4
+Crusaders captured Jerusalem on July 15, 1099, after a siege lasting five weeks.  
+source.wh79.ref1, source.wh79.ref2, source.wh79.ref3, source.wh79.ref4
 
 **claim.wh79.story3** · interpretation · moderate  
-A Christian writer named Fulcher of Chartres celebrated the victory and described terrible violence in the city.  
-source.wh79.ref1, source.wh79.ref2
+Fulcher of Chartres celebrated the crusaders’ entry into Jerusalem in the same account in which he described the killing of people fleeing the attackers.  
+source.wh79.ref1, source.wh79.ref2, source.wh79.ref5
 
 **claim.wh79.story4** · interpretation · moderate  
-A Muslim traveler named Ibn Jubayr reached Acre, a busy port under Christian rule.  
-source.wh79.ref3
+In 1184 Ibn Jubayr reported that Christian customs clerks at Acre spoke and wrote Arabic.  
+source.wh79.ref3, source.wh79.ref4
 
 **claim.wh79.story5** · interpretation · moderate  
-The crusaders lost the port of Acre in 1291.  
-source.wh79.ref2, source.wh79.ref3, source.wh79.ref4
+Crusaders lost control of Acre in 1291.  
+source.wh79.ref2, source.wh79.ref3, source.wh79.ref4, source.wh79.ref5
+
+**claim.wh79.clue1** · interpretation · moderate  
+Fulcher’s history · Jerusalem, 1099 — When a crusader banner appeared on the wall, people ran through the city. Armed men pursued them.  
+source.wh79.ref1, source.wh79.ref2, source.wh79.ref3
+
+**claim.wh79.clue2** · interpretation · moderate  
+Appeal to Fustat · 1100 — The writers reported that a few captives escaped. Most of the freed prisoners they described had someone pay for their release.  
+source.wh79.ref1, source.wh79.ref2, source.wh79.ref3
+
+**claim.wh79.clue3** · interpretation · moderate  
+Ibn Jubayr’s travels · 1184 — Muslim merchants traveled from Damascus to Acre. Ibn Jubayr described travelers paying a tax to cross Christian territory in safety.  
+source.wh79.ref1, source.wh79.ref2, source.wh79.ref3
+
+**claim.wh79.finding** · interpretation · moderate  
+Stop the label after “streets.” The tax comes from a merchant route out of Damascus 85 years later. For Jerusalem, the letter gives us a different ending. Some survivors were taken captive, and helpers paid ransom to get them out. The records give us no reason to put those survivors on the road to Acre.  
+source.wh79.ref1, source.wh79.ref2, source.wh79.ref3
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh79.story1 | source.wh79.ref2 | Passage — Letter of 1100, introduction and paragraph naming Abu Sa’d | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh79.story2 | source.wh79.ref1 | Passage — Fulcher of Chartres, chapters 27–28 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh79.story2 | source.wh79.ref2 | Passage — Letter of 1100, introduction and paragraph naming Abu Sa’d | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh79.story2 | source.wh79.ref4 | Passage — Opening on Urban II and closing on Acre | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh79.story3 | source.wh79.ref1 | Passage — Fulcher of Chartres, chapters 27–28 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh79.story3 | source.wh79.ref2 | Passage — Letter of 1100, introduction and paragraph naming Abu Sa’d | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh79.story4 | source.wh79.ref3 | Passage — Document 5, p. 85, customs house in Acre | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh79.story5 | source.wh79.ref2 | Passage — Letter of 1100, introduction and paragraph naming Abu Sa’d | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh79.story5 | source.wh79.ref3 | Passage — Document 5, p. 85, customs house in Acre | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh79.story5 | source.wh79.ref4 | Passage — Opening on Urban II and closing on Acre | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh79.story1 | source.wh79.ref2, source.wh79.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh79.story2 | source.wh79.ref1, source.wh79.ref2, source.wh79.ref3, source.wh79.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh79.story3 | source.wh79.ref1, source.wh79.ref2, source.wh79.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh79.story4 | source.wh79.ref3, source.wh79.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh79.story5 | source.wh79.ref2, source.wh79.ref3, source.wh79.ref4, source.wh79.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh79.clue1 | source.wh79.ref1, source.wh79.ref2, source.wh79.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh79.clue2 | source.wh79.ref1, source.wh79.ref2, source.wh79.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh79.clue3 | source.wh79.ref1, source.wh79.ref2, source.wh79.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh79.finding | source.wh79.ref1, source.wh79.ref2, source.wh79.ref3 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -93,30 +105,61 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · A child in a letter** · prose  
-The people writing to a Jewish community in Egypt had been raising money to get captives out of Jerusalem.
+Put the reader in the position of someone asked to help a child far away.
 
 **2 · The capture of Jerusalem** · prose  
-In 1095 the pope called on western Christians to go east to fight.
+Trace the boy’s captivity back to the religious campaign that brought an army to Jerusalem.
 
 **3 · Different news of the conquest** · prose  
-A Christian writer named Fulcher of Chartres celebrated the victory and described terrible violence in the city.
+Compare what mattered to a writer celebrating victory with what mattered to people trying to free prisoners.
 
-**4 · Merchants arrive at Acre** · prose  
-A Muslim traveler named Ibn Jubayr reached Acre, a busy port under Christian rule.
+**4 · Merchants arrive at Acre** · prose · knowledge · prose  
+Show how merchants and officials could do business across religious and political boundaries during wartime.
 
 **5 · Different reasons to negotiate** · prose  
-The crusaders lost the port of Acre in 1291.
+Distinguish a merchant’s freedom to travel from the risks facing a captive and those trying to help.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 A clerk could discuss cargo with Arabic-speaking traders and write down what they brought.
+
+## Knowledge Card
+
+**The letter to Fustat** · A list of expenses shows what it took to help a person reach safety even after a captor agreed to let them go.
+
+- In 1100 the writers appealed to the Jewish community of Fustat in Egypt.
+- The writers acknowledged money that donors had already sent.
+- They put the usual ransom for three Jewish prisoners at 100 dinars.
+- They also had to find medicine and clothing for survivors.
 
 ## Prototype review
 
-A reader in Fustat spreads out a much-traveled letter seeking money to free captives in Jerusalem.
+The approved prototype is preserved in the sign-off record below. This draft adds “Two payments, one mixed-up label” to section 4. “Two payments, one mixed-up label” uses a native reading activity in module.wh79.evidence. Imagine you’re checking this draft museum label, “When crusaders entered Jerusalem, people fled through the streets, paid a tax and traveled safely to Acre.” Use the three records to find where the label goes wrong. What kind of payment belongs in the story of Jerusalem?
 
-Set the chronicle beside the fundraising letter of 1100. Add Ibn Jubayr’s later visit as evidence for a different city and generation.
+**Evidence limits** · The Posen introduction gives Alexandria as the place of dispatch. Princeton identifies the senders with Ashqelon. The lesson uses the shared destination, Fustat. Abu Sa’d’s reported speech is secondhand and the letter leaves his fate open. Fulcher is not treated as an eyewitness or a source for a death toll. Ibn Jubayr describes specific routes in a later generation. The painted reader, room and coins are imagined.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh79.hero · The letter to Fustat
+
+#### 1. Reasoning and source basis
+
+A reader in Fustat spreads out a much-traveled letter seeking money to free captives in Jerusalem. See source.wh79.ref2, source.wh79.ref5.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined reader in Fustat, Egypt, unfolds the appeal of 1100 for help freeing captives from Jerusalem. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh79-hero.png) · Git blob aeb942f81f6f1c10b52631f710edbe1679aeeca5.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+
+Fustat, Egypt, circa 1100 CE in the Fatimid era. An intimate imagined scene in a Jewish household. A letter has come from Alexandria with an appeal for money to ransom people taken captive in Jerusalem. View diagonally down from beside the reader at a low dark wooden writing table. A middle-aged Egyptian Jewish man with a short graying dark beard in a plain ivory linen turban, washed indigo outer robe and flax tunic leans forward in quiet concern. See his intent downturned face in three-quarter profile just left of center as he spreads open one long hand-sized-width creased sheet of pale rag paper on the table, one hand gently flattening a fold, the other holding a curling corner. This much-traveled letter catches the strongest light in the center and is tilted toward him. Suggest dense faded ink lines only through broken indistinct brush marks. A few small dull gold dinars beside a worn purse near the page imply the choice he faces. A glazed turquoise ceramic inkpot on the edge of the table, woven rush floor mat. Across an open doorway to the right lies a sunlit courtyard of warm worn plaster and brick with a water jar and the luminous shadow of a palm frond. Subdued lapis shadows and amber light. An ordinary moment freighted with a hard decision. Anonymous imagined person and surroundings, no literal reproduction of a manuscript, no modern elements, no weapons, no religious emblems, no readable script, no montage.
+
+#### 4. Draft image
+
+A man in a white turban and blue robe smooths a creased letter beside three coins and an open purse. Sunlight falls across the page. Rights and final visual review are pending.
 
 ## Final sign-off
 

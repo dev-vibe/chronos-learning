@@ -9,13 +9,14 @@ export const wh81Review: LessonPrototypeReview = {
       "sectionId": "section.wh81.story1",
       "kind": "reconstruction",
       "purpose": "A messenger carries a rolled petition along a path through rice fields below a wooded temple compound.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh81.hero"
     },
     {
-      "sectionId": "section.wh81.story2",
+      "sectionId": "section.wh81.story4",
       "kind": "evidence",
-      "purpose": "Trace the two appeals on a sketch of who answered to whom, then inspect the opening of the second defense.",
-      "status": "planned"
+      "purpose": "“Which complaint goes with the defense?” uses a native reading activity in module.wh81.evidence. Trace two routes from Ategawa. Match each complaint to either Enman’in or Rokuhara. Then decide which one belongs in the same case file as the steward’s reply.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

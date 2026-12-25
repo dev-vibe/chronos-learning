@@ -16,47 +16,63 @@ Makes network consequences visible and supports careful causal reasoning about d
 
 ## Source ledger
 
-**source.wh87.ref1** · [The source of the Black Death in fourteenth-century central Eurasia](<https://pmc.ncbi.nlm.nih.gov/articles/PMC9217749/>) · Nature via PMC, Spyrou and colleagues  
-Figures 1 and 2b, cemetery dates and genome placement  
-Ancestral relationship among sampled strains. Unsampled routes remain possible.
+**source.wh87.ref1** · [The source of the Black Death in fourteenth-century central Eurasia](<https://pmc.ncbi.nlm.nih.gov/articles/PMC9217749/>) · 2026-12-25  
+Research and paraphrase only. Spyrou et al., Fig. 1a–d for locations, dates, three infections and Sanmaq’s inscription. Extended Data Fig. 1d–e distinguishes these stones from sampled burials. Supplementary Information 2 gives the Syriac texts. Methods documents seven teeth. Fig. 2b–c and accompanying text place the valley strain at the split into branches 1–4, two DNA changes from five European genomes. Discussion covers trade and the eight-year gap to 1346.
 
-**source.wh87.ref2** · [Palaeoecological data indicates land-use changes across Europe linked to spatial heterogeneity in mortality during the Black Death pandemic](<https://pmc.ncbi.nlm.nih.gov/articles/PMC8913360/>) · Nature Ecology & Evolution via PMC, Izdebski and colleagues  
-Regional testing against Sweden and Poland  
-Independent landscape evidence of varied disruption. Land use is an indirect measure.
-
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh87.ref2** · [Palaeoecological data indicates land-use changes across Europe linked to spatial heterogeneity in mortality during the Black Death pandemic](<https://pmc.ncbi.nlm.nih.gov/articles/PMC8913360/>) · 2026-12-25  
+Research and paraphrase only. Izdebski et al., ‘Validity test using Sweden and Poland’ and Fig. 3 compare cereal pollen and historical records. Figs. 4–5 and accompanying text discuss regional variation and shifts to herding. Discussion of cereal imports traces Black Sea grain to Italy in 1347–1348.
 
 ## Claim ledger
 
 **claim.wh87.story1** · interpretation · moderate  
-In a cemetery near Lake Issyk Kul in Central Asia, a strange thing happened to the dates on the gravestones.  
+At Kara-Djigach, Sanmaq’s gravestone records a death from pestilence in the Year of the Tiger, dated to 1338.  
 source.wh87.ref1
 
 **claim.wh87.story2** · interpretation · moderate  
-Researchers recovered DNA from plague bacteria in teeth from burials near Lake Issyk Kul.  
+Teeth from three people buried at Kara-Djigach contained DNA from the bacterium that causes plague.  
 source.wh87.ref1
 
 **claim.wh87.story3** · interpretation · moderate  
-Small differences in DNA let scientists sort the bacteria into branches of a family tree.  
+The Kara-Djigach plague strain lies at the common branching point of four lineages, including the one found in European Black Death burials.  
 source.wh87.ref1
 
 **claim.wh87.story4** · interpretation · moderate  
-Merchants carried goods across Central Asia.  
-source.wh87.ref1
+The outbreak at Kara-Djigach in 1338 preceded recorded plague outbreaks around the Black Sea in 1346 by eight years.  
+source.wh87.ref1, source.wh87.ref2
 
 **claim.wh87.story5** · interpretation · moderate  
-Across Europe, pollen from grain crops settled into lake mud year after year.  
+Pollen records indicate a decline in grain growing in southern Sweden’s uplands while cultivation continued in parts of Poland.  
 source.wh87.ref2
+
+**claim.wh87.clue1** · interpretation · moderate  
+The stone — Sanmaq’s name appears on a stone from the sudden rise in burials in 1338–1339.  
+source.wh87.ref1
+
+**claim.wh87.clue2** · interpretation · moderate  
+The seven people — Five came from Kara-Djigach and two from Burana. The researchers checked the stones. Sanmaq’s marker belonged to none of the seven.  
+source.wh87.ref1
+
+**claim.wh87.clue3** · interpretation · moderate  
+The branch — The plague DNA reconstructed from two Kara-Djigach burials differed by just two DNA letters from the version found in five European Black Death victims.  
+source.wh87.ref1
+
+**claim.wh87.finding** · interpretation · moderate  
+Move the claim from one man to his community. Plague DNA from other people buried at Kara-Djigach links the local outbreak to the Black Death in Europe. The date makes plague a plausible cause of Sanmaq’s death, but his own tooth was never part of the study.  
+source.wh87.ref1
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh87.story1 | source.wh87.ref1 | Passage — Figures 1 and 2b, cemetery dates and genome placement | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh87.story2 | source.wh87.ref1 | Passage — Figures 1 and 2b, cemetery dates and genome placement | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh87.story3 | source.wh87.ref1 | Passage — Figures 1 and 2b, cemetery dates and genome placement | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh87.story4 | source.wh87.ref1 | Passage — Figures 1 and 2b, cemetery dates and genome placement | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh87.story5 | source.wh87.ref2 | Passage — Regional testing against Sweden and Poland | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh87.story1 | source.wh87.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh87.story2 | source.wh87.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh87.story3 | source.wh87.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh87.story4 | source.wh87.ref1, source.wh87.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh87.story5 | source.wh87.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh87.clue1 | source.wh87.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh87.clue2 | source.wh87.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh87.clue3 | source.wh87.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh87.finding | source.wh87.ref1 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -80,30 +96,60 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · Two crowded years** · prose  
-In a cemetery near Lake Issyk Kul in Central Asia, a strange thing happened to the dates on the gravestones.
+Use one man’s gravestone to spot a crisis in his community.
 
 **2 · A name for the illness** · prose  
-Researchers recovered DNA from plague bacteria in teeth from burials near Lake Issyk Kul.
+Work out what ancient teeth can add to the words on a stone.
 
 **3 · A family tree for plague** · prose  
-Small differences in DNA let scientists sort the bacteria into branches of a family tree.
+Follow small differences in bacterial DNA from Central Asia to Europe.
 
-**4 · Gaps along the roads** · prose  
-Merchants carried goods across Central Asia.
+**4 · Gaps along the roads** · prose · knowledge · prose  
+Identify the missing evidence between two outbreaks eight years apart.
 
 **5 · The record in the lakes** · prose  
-Across Europe, pollen from grain crops settled into lake mud year after year.
+Compare what happened to farming in two parts of Europe after the Black Death.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 A date and a close match might put the disease at another stop along a possible route.
+
+## Knowledge Card
+
+**Sanmaq’s gravestone** · A name and a date put one life inside an outbreak that scientists could trace across continents.
+
+- The stone names the Year of the Tiger, 1338.
+- The Syriac words on his stone give pestilence as the cause of death.
+- Researchers found plague DNA in three other people’s teeth at Kara-Djigach.
+- Reports of plague around the Black Sea date to 1346.
 
 ## Prototype review
 
-A stonecutter leans close to incise a line of Syriac on a gravestone in the foothills of the Tian Shan.
+The approved prototype is preserved in the sign-off record below. This draft adds “Whose tooth was it?” to section 4. “Whose tooth was it?” uses a native reading activity in module.wh87.evidence. Check a proposed museum label for Sanmaq’s stone. “DNA from Sanmaq’s tooth links his death to the Black Death in Europe.” Find the mistake and rewrite the label using the strongest evidence you have.
 
-Pair the burial spike in Figure 1 with a branch on Figure 2b, then compare pollen patterns from Sweden and Poland.
+**Evidence limits** · The stonecutter is imagined. Sanmaq’s personal diagnosis, the first human infection and the exact route west remain uncertain. The 1342 grave is hypothetical. Pollen records land use and can only indirectly suggest population losses.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh87.hero · Sanmaq’s gravestone
+
+#### 1. Reasoning and source basis
+
+A stonecutter leans close to incise a line of Syriac on a gravestone in the foothills of the Tian Shan. See source.wh87.ref1.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined stonecutter at work in the Chüy Valley, in the foothills of the Tian Shan, around 1338. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh87-hero.png) · Git blob 6494b25b5363c25f7ecf02a6c1b221984780e0cc.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+An imagined quiet moment in 1338 in the Chüy Valley at Kara-Djigach, Central Asia, today Kyrgyzstan. Near ground level, looking across an oval river cobble gravestone toward a seated Turkic Central Asian stonecutter with worn indigo wrap coat, belted, sleeves pushed up, plain soft brown felt cap, dark short beard. His intent face bends down very close as his left hand guides a small iron chisel, right hand holding a modest hammer poised just above. See the exact place where the chisel meets the stone, with a few light chips. The broad gray fieldstone the size of a small cushion lies almost flat, tipped on the earth, with a small simple incised flared equal-armed cross of a medieval East Syriac Christian community, a few shallow clustered marks around it suggesting the start of a line of Syriac from an oblique angle, all indistinct. His face, hands and the flat gravestone are one closely grouped triangle in the middle. A pair of other low scattered rounded stones nearly lost in windblown tawny grasses. In the distance beyond the grass, poplars, a few earth homes, then the high blue and snow-streaked Tian Shan range under towering gray clouds. One blade of late sun grazing his cheek and lighting the stone dust. Convey tender respect for ordinary work and remembrance. No modern grave markers, no tall crosses, no monuments, no portraits, no illness shown.
+
+#### 4. Draft image
+
+A stonecutter in a blue coat holds a hammer over a chisel beside a cross on a rounded stone. Snowy peaks rise beyond the grassland. Rights and final visual review are pending.
 
 ## Final sign-off
 

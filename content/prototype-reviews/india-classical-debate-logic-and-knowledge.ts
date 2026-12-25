@@ -9,13 +9,14 @@ export const wh53Review: LessonPrototypeReview = {
       "sectionId": "section.wh53.story1",
       "kind": "reconstruction",
       "purpose": "Two students point toward a faint gray plume above a hill, with a kitchen fire visible beside them.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh53.hero"
     },
     {
       "sectionId": "section.wh53.story4",
       "kind": "evidence",
-      "purpose": "Lay out the five moves in the mountain argument. Contrast mist mistaken for smoke with a genuine counterexample to a general rule.",
-      "status": "planned"
+      "purpose": "“Why did the river rise?” uses a native reading activity in module.wh53.evidence. Around 450 CE, a Nyāya writer named Vātsyāyana discussed a puzzle about a river. Try it with your friend. Where can you keep the clue but throw out the rule, at the hill or at the river?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

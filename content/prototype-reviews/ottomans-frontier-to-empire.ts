@@ -9,13 +9,14 @@ export const wh85Review: LessonPrototypeReview = {
       "sectionId": "section.wh85.story1",
       "kind": "reconstruction",
       "purpose": "Sailors strain on ropes as a wooden vessel crosses the ridge above the Golden Horn during the siege of 1453.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh85.hero"
     },
     {
-      "sectionId": "section.wh85.story1",
+      "sectionId": "section.wh85.story4",
       "kind": "evidence",
-      "purpose": "Mark the Golden Horn and the land walls, then trace the new threat behind the barrier.",
-      "status": "planned"
+      "purpose": "“Would a second chain help?” uses a native reading activity in module.wh85.evidence. Imagine a second barrier at the mouth of the Golden Horn. Trace both journeys with your right index finger. Which ships would have to cross both chains, and which could avoid them entirely?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

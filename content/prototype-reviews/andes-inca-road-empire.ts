@@ -9,13 +9,14 @@ export const wh89Review: LessonPrototypeReview = {
       "sectionId": "section.wh89.story1",
       "kind": "reconstruction",
       "purpose": "Workers at an Inca storehouse lower dried potatoes into a large pot while a llama train waits on a mountain road.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh89.hero"
     },
     {
       "sectionId": "section.wh89.story4",
       "kind": "evidence",
-      "purpose": "Inspect the Smithsonian storage cutaway. Find the vessel and vents, then trace a possible route between regions on the imperial map.",
-      "status": "planned"
+      "purpose": "“Which doorway for the maize?” uses a native reading activity in module.wh89.evidence. Imagine taking maize to Huánuco Pampa, high in Peru. Trace a possible route from a field to a storehouse. Would you look for a round building or a rectangular one? Find one clue that helps preserve food but can’t settle the choice.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

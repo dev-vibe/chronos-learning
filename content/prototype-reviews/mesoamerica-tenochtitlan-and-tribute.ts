@@ -9,13 +9,14 @@ export const wh86Review: LessonPrototypeReview = {
       "sectionId": "section.wh86.story1",
       "kind": "reconstruction",
       "purpose": "At dawn, a low canoe loaded with produce passes a raised garden plot on its way toward the island capital.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh86.hero"
     },
     {
-      "sectionId": "section.wh86.story3",
+      "sectionId": "section.wh86.story4",
       "kind": "evidence",
-      "purpose": "Inspect Codex Mendoza folio 32r for the arrangement of goods and place signs, then use the tribute account to separate obligation from purchase.",
-      "status": "planned"
+      "purpose": "“How many shields do three pictures make?” uses a native reading activity in module.wh86.evidence. A reader labels folio 32r “Three shields bought at market.” Check both the number and the word “bought.” What label would you give the page?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

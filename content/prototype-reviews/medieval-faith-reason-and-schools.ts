@@ -9,13 +9,14 @@ export const wh78Review: LessonPrototypeReview = {
       "sectionId": "section.wh78.story1",
       "kind": "reconstruction",
       "purpose": "Students crowd around a teacher in a Paris schoolroom while a clerk brings in a folded notice from the bishop.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh78.hero"
     },
     {
       "sectionId": "section.wh78.story4",
       "kind": "evidence",
-      "purpose": "Sort three propositions. The world depends on a creator. Time began. Human reasoning can prove that time began. Track why agreement on one leaves the others open.",
-      "status": "planned"
+      "purpose": "“The footprint that was always there” uses a native reading activity in module.wh78.evidence. Sort three claims as Aquinas would. Which could reason establish? Which did he take on faith? Which did he reject? Use these clues from his essay.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

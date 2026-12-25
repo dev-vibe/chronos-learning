@@ -12,7 +12,7 @@ Carlin approved these 115 prototypes on December 24, 2026. Each row pairs a plan
 - **Diagram**. Derive geometry, comparisons and dates from verified material. Supply the same relationships in accessible text.
 - **Text**. Verify the passage and its context. Distinguish paraphrase from quotation and identify the speaker and intended audience where known.
 
-These are proposed methods. Record final assets and rights in the individual notes before registration. The first three lessons below have six draft images in the catalog and two source activities rendered as text. 12 additional illustrated drafts are in this review build. See the [lesson numbers](./world-history-openings.json) and individual notes for the evidence activities and provenance. The table below preserves the original proposals. Run `npm run review:art` before local checks in a clean checkout. The preview build does this automatically. Publication checks remain open.
+These are proposed methods. Record final assets and rights in the individual notes before registration. The first three lessons below have six draft images in the catalog and two source activities rendered as text. 25 additional illustrated drafts are in this review build. See the [lesson numbers](./world-history-openings.json) and individual notes for the evidence activities and provenance. The table below preserves the original proposals. Run `npm run review:art` before local checks in a clean checkout. The preview build does this automatically. Publication checks remain open.
 
 ## Working on one lesson
 

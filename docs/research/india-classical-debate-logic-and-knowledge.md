@@ -16,49 +16,66 @@ Restores a sustained, institutionally supported culture of public debate and log
 
 ## Source ledger
 
-**source.wh53.ref1** · [Nyaya | Internet Encyclopedia of Philosophy](<https://iep.utm.edu/nyaya/>) · Internet Encyclopedia of Philosophy  
-Inference, five-step mountain proof and kitchen example  
-Distinguishes a sign on the hill from the general link. A synthesis across centuries.
+**source.wh53.ref1** · [Nyaya | Internet Encyclopedia of Philosophy](<https://iep.utm.edu/nyaya/>) · 2026-12-25  
+Research and paraphrase only. Introduction dates Vātsyāyana to about 450 CE. Section 1.b.i–iii distinguishes the sign from its link to the conclusion and gives the five steps, kitchen, hill and lake. Section 2.a surveys disputes about a lasting self.
 
-**source.wh53.ref2** · [Logic in Classical Indian Philosophy](<https://plato.stanford.edu/entries/logic-India/>) · Stanford Encyclopedia of Philosophy  
-Early classification of inferences, fire from smoke and lion from roar  
-Establishes multiple uses in debate. Shared examples alone do not settle school differences.
+**source.wh53.ref2** · [Logic in Classical Indian Philosophy](<https://plato.stanford.edu/entries/logic-India/>) · 2026-12-25  
+Research and paraphrase only. Section 3.1.3 dates the early Nyāya debate text and identifies smoke and fire in the Buddhist Hetu-vidyā. Section 3.2 discusses Nyāya Sūtra 1.1.32–39. Sections 4 and 4.1 date Dignāga, identify chapters 2 and 3 of Pramāṇa-samuccaya and explain the paired examples.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh53.ref3** · [Nyāya Sūtra 2.1.37–38 with Vātsyāyana’s commentary, in Cārvāka/Lokāyata, Indian Council of Philosophical Research, 1990](<https://ignca.gov.in/Asi_data/78783.pdf#page=99>) · 2026-12-25  
+Research and paraphrase only. Printed pp. 76–78, Critical Examination of Inference. The commentary on 2.1.37 raises an embankment as another cause of high water. The reply under 2.1.38 considers speed, foam, fruit, leaves and wood.
 
 ## Claim ledger
 
 **claim.wh53.story1** · interpretation · moderate  
-The Nyaya hill example asks whether smoke on a hill gives a reason to infer a fire that is out of sight.  
+In a traditional Nyāya example, smoke on a hill is a sign of fire there.  
 source.wh53.ref1
 
 **claim.wh53.story2** · interpretation · moderate  
-Teachers in ancient India used puzzles like this one to train people to argue carefully.  
+Nyāya and Buddhist thinkers debated whether people have an enduring self.  
 source.wh53.ref1, source.wh53.ref2
 
 **claim.wh53.story3** · interpretation · moderate  
-One tradition, called Nyāya, taught a method that takes a listener through an argument step by step.  
-source.wh53.ref1
+The Nyāya Sūtra describes a five-part argument that begins with a claim and a reason.  
+source.wh53.ref1, source.wh53.ref2
 
 **claim.wh53.story4** · interpretation · moderate  
-Say you get a better look and both agree it’s smoke.  
-source.wh53.ref1
+The kitchen hearth illustrates the link between smoke and fire in the Nyāya hill argument.  
+source.wh53.ref1, source.wh53.ref2
 
 **claim.wh53.story5** · interpretation · moderate  
-The Buddhist thinker Dignāga distinguished working something out for yourself from explaining it to another person.  
+The Buddhist thinker Dignāga devoted separate chapters to reasoning for oneself and expressing an argument for someone else.  
 source.wh53.ref1, source.wh53.ref2
+
+**claim.wh53.clue1** · interpretation · moderate  
+The hill — Your rule says smoke means fire. Up close, the gray curl turns out to be mist.  
+source.wh53.ref1, source.wh53.ref3
+
+**claim.wh53.clue2** · interpretation · moderate  
+The river — Your friend’s rule says a rise in the river means it rained upstream. The river has risen. Yet it’s been dry all week upstream, and a new dam downstream is holding back the water.  
+source.wh53.ref1, source.wh53.ref3
+
+**claim.wh53.clue3** · interpretation · moderate  
+A second look — Vātsyāyana asks how fast the water is rushing past. Is it sweeping along foam, leaves, bits of wood and even fallen fruit?  
+source.wh53.ref1, source.wh53.ref3
+
+**claim.wh53.finding** · interpretation · moderate  
+The river breaks your friend’s rule. A dam can raise the water without a drop of rain. That’s why Vātsyāyana looked for more clues in the current. On the hill, the rule about smoke hasn’t had a fair test yet. In that case, all you saw was mist.  
+source.wh53.ref1, source.wh53.ref3
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh53.story1 | source.wh53.ref1 | Passage — Inference, five-step mountain proof and kitchen example | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh53.story2 | source.wh53.ref1 | Passage — Inference, five-step mountain proof and kitchen example | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh53.story2 | source.wh53.ref2 | Passage — Early classification of inferences, fire from smoke and lion from roar | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh53.story3 | source.wh53.ref1 | Passage — Inference, five-step mountain proof and kitchen example | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh53.story4 | source.wh53.ref1 | Passage — Inference, five-step mountain proof and kitchen example | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh53.story5 | source.wh53.ref1 | Passage — Inference, five-step mountain proof and kitchen example | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh53.story5 | source.wh53.ref2 | Passage — Early classification of inferences, fire from smoke and lion from roar | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh53.story1 | source.wh53.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh53.story2 | source.wh53.ref1, source.wh53.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh53.story3 | source.wh53.ref1, source.wh53.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh53.story4 | source.wh53.ref1, source.wh53.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh53.story5 | source.wh53.ref1, source.wh53.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh53.clue1 | source.wh53.ref1, source.wh53.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh53.clue2 | source.wh53.ref1, source.wh53.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh53.clue3 | source.wh53.ref1, source.wh53.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh53.finding | source.wh53.ref1, source.wh53.ref3 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -82,30 +99,59 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · Smoke above a hill** · prose  
-The Nyaya hill example asks whether smoke on a hill gives a reason to infer a fire that is out of sight.
+Ask how two people looking at the same hill could disagree about a hidden fire.
 
 **2 · A problem for debaters** · prose  
-Teachers in ancient India used puzzles like this one to train people to argue carefully.
+Connect a shared puzzle to a larger disagreement about what makes someone the same person over time.
 
 **3 · Checking the first step** · prose  
-One tradition, called Nyāya, taught a method that takes a listener through an argument step by step.
+Let the listener question whether the sign is really present.
 
-**4 · A fire in the kitchen** · prose  
-Say you get a better look and both agree it’s smoke.
+**4 · A fire in the kitchen** · prose · knowledge · prose  
+Use a familiar example to connect the visible sign to a hidden cause and complete the five moves.
 
 **5 · Convincing someone else** · prose  
-The Buddhist thinker Dignāga distinguished working something out for yourself from explaining it to another person.
+Use Dignāga’s paired examples to test the hill argument from a listener’s point of view.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 A broken water pipe or someone using a hose could leave the same wet street.
+
+## Knowledge Card
+
+**Smoke on the Hill** · An Indian puzzle about a hidden fire shows how a listener can test a reason.
+
+- A Nyāya argument can begin and end with the same claim.
+- A kitchen fire gives two people a familiar example of smoke rising from burning wood.
+- Vātsyāyana paid attention to the fruit and leaves rushing past in a swollen river.
+- Dignāga asked speakers to give a contrasting example as well as a matching one.
 
 ## Prototype review
 
-Two students point toward a faint gray plume above a hill, with a kitchen fire visible beside them.
+The approved prototype is preserved in the sign-off record below. This draft adds “Why did the river rise?” to section 4. “Why did the river rise?” uses a native reading activity in module.wh53.evidence. Around 450 CE, a Nyāya writer named Vātsyāyana discussed a puzzle about a river. Try it with your friend. Where can you keep the clue but throw out the rule, at the hill or at the river?
 
-Lay out the five moves in the mountain argument. Contrast mist mistaken for smoke with a genuine counterexample to a general rule.
+**Evidence limits** · The friends, mist and week of dry weather are imagined. The five parts come from the Nyāya Sūtra. The hill and kitchen are a traditional illustration with no date attached. Dignāga’s reconstructed example concerns sound. The lesson applies his paired examples to the hill without attributing that wording to him. The river details illustrate Vātsyāyana’s proposed test and cannot guarantee a weather report.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh53.hero · Smoke on the Hill
+
+#### 1. Reasoning and source basis
+
+Two students point toward a faint gray plume above a hill, with a kitchen fire visible beside them. See source.wh53.ref1.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined scene from the Nyāya puzzle. The students can see the kitchen fire up close. The hill hides what’s making the distant plume. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh53-hero.png) · Git blob 700bc910f9e59eff9bd602305fbc4ea1a486b064.
+
+> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Classical India, c. 5th century CE. From a shadowy rural cooking courtyard two Indian students in simple cotton wraps seen obliquely from behind follow a grey wisp of smoke above a distant hill, one pointing it out. Earthen hearth with a small visible fire under a blackened pot just beside them at left. Atmospheric forest, late monsoon light. Thin plume isolated against luminous cloud. Quiet mystery.
+
+#### 4. Draft image
+
+One student points toward a thin plume of smoke on a hill while the other looks on. A fire burns under a pot nearby. Rights and final visual review are pending.
 
 ## Final sign-off
 

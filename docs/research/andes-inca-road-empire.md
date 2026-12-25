@@ -16,49 +16,89 @@ Explains high-capacity governance without alphabetic writing or wheeled transpor
 
 ## Source ledger
 
-**source.wh89.ref1** · [Preservation and Storage](<https://americanindian.si.edu/nk360/inka-water/preservation/preservation>) · Smithsonian National Museum of the American Indian  
-Colcas, Storage and Airflow panels  
-Dried potatoes, vessels and storage design. Teaching model, not a shipment log.
+**source.wh89.ref1** · [Preservation and Storage](<https://americanindian.si.edu/nk360/inka-water/preservation/preservation>) · 2026-12-25  
+Research and paraphrase only. Smithsonian National Museum of the American Indian, Explore a Colca. Storage illustrates chuño in ceramic vessels. Airflow and Colca Center explain ventilation and clusters of hundreds along the road. The introduction describes relief during poor harvests.
 
-**source.wh89.ref2** · [8.3 The Age of Empires in the Americas](<https://openstax.org/books/world-history-volume-1/pages/8-3-the-age-of-empires-in-the-americas>) · OpenStax, World History I  
-§8.3 Inca provinces and Figure 8.35  
-Labor, roads, army provisioning and famine relief. Empire-wide overview.
+**source.wh89.ref2** · [8.3 The Age of Empires in the Americas](<https://openstax.org/books/world-history-volume-1/pages/8-3-the-age-of-empires-in-the-americas>) · 2026-12-25  
+Research and paraphrase only. OpenStax, World History, Volume 1. Inca expansion after Figure 8.33, household labor, military provisions and famine relief immediately before Figure 8.35, and roads, mountain stairs, bridges and deliveries before Figure 8.37.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh89.ref3** · [La papa, tesoro de los Andes. De la agricultura a la cultura](<https://cipotato.org/wp-content/uploads/2014/05/la_papa_tesoro_de_los_andess.pdf#page=56>) · 2026-12-25  
+Research and paraphrase only. International Potato Center, Luis G. Lumbreras, La conquista de la altura, printed p. 55. Describes a traditional chuño process involving night freezing, soaking, treading, sun and frost, with storage for months or years.
+
+**source.wh89.ref4** · [What Grows Where?](<https://americanindian.si.edu/nk360/inka-water/pdf/SQ3-Food-Microclimates-Graphic.pdf>) · 2026-12-25  
+Research and paraphrase only. Smithsonian National Museum of the American Indian, Colca Canyon graphic and caption, p. 1. Corn and potatoes for freeze-drying at different heights and the value of a second harvest when frost or drought strikes.
+
+**source.wh89.ref5** · [The Chaski: Official Messengers of the Inka Empire](<https://americanindian.si.edu/nk360/inka/pdf/inka-teachers-guide.pdf>) · 2026-12-25  
+Research and paraphrase only. Smithsonian National Museum of the American Indian, Why would the Inka build such a large road system?, printed p. 1. Labor obligations, expansion of older roads and llama caravans carrying potatoes and maize.
+
+**source.wh89.ref6** · [How were food and supplies stored for the Inka empire?](<https://americanindian.si.edu/inkaroad/engineering/question/how-were-food-and-supplies-stored-inka-empire.html>) · 2026-12-25  
+Research and paraphrase only. Smithsonian National Museum of the American Indian, opening paragraph. Rows of stone storehouses, thatch roofs, varied contents and arrangements to keep stores cool and dry.
+
+**source.wh89.ref7** · [How did the Inka Road help feed the empire?](<https://americanindian.si.edu/inkaroad/engineering/question/how-did-inka-road-help-feed-empire.html>) · 2026-12-25  
+Research and paraphrase only. Smithsonian National Museum of the American Indian, opening paragraph. Food moved along roads to the capital or to communities with poor harvests.
+
+**source.wh89.ref8** · [Huánuco Viejo: An Inca Administrative Center](<https://www.latinamericanstudies.org/incas/huanuco.pdf#page=13>) · 2026-12-25  
+Research and paraphrase only. Craig Morris and Donald E. Thompson, American Antiquity 35 (1970), pp. 356–358, figures 10–11. Shelled maize in jars in circular buildings and straw bundles of root crops in rectangular ones. Local village redistribution was likely limited here.
+
+**source.wh89.ref9** · [Huánuco Pampa: imágenes y memorias en la planicie del Inca](<https://qhapaqnan.cultura.pe/sites/default/files/mi/archivo/HuanucoPampa.pdf#page=17>) · 2026-12-25  
+Research and paraphrase only. Peru’s Ministry of Culture, Qhapaq Ñan project, pp. 30–31, passage from Morris (1981). Charred remains of maize in circular buildings and tubers in rectangular buildings. The section El Proyecto Qhapaq Ñan del Ministerio de Cultura describes the high plateau.
 
 ## Claim ledger
 
 **claim.wh89.story1** · interpretation · moderate  
-High in the Andes, the Inca kept potatoes in pots inside buildings designed to let air move through them.  
-source.wh89.ref1
+Andean producers used nighttime frost, pressure and outdoor drying to make potatoes that could keep for months.  
+source.wh89.ref1, source.wh89.ref2, source.wh89.ref3
 
 **claim.wh89.story2** · interpretation · moderate  
-In the 1400s Inca rulers built an empire along the mountains of western South America.  
-source.wh89.ref1, source.wh89.ref2
+Farmers in the Andes grew crops at different elevations, reducing the risk that a single frost would ruin every harvest.  
+source.wh89.ref3, source.wh89.ref4
 
 **claim.wh89.story3** · interpretation · moderate  
-Inca authorities drew on labor owed by communities for road work and storage.  
-source.wh89.ref2
+Inca subjects owed labor that included building bridges and roads and delivering food to state storehouses.  
+source.wh89.ref2, source.wh89.ref5
 
 **claim.wh89.story4** · interpretation · moderate  
-Air circulating through an Inca storehouse helped keep stored food dry.  
-source.wh89.ref1, source.wh89.ref2
+Inca builders used natural airflow to help preserve goods in state storehouses along the road network.  
+source.wh89.ref1, source.wh89.ref2, source.wh89.ref3, source.wh89.ref6
 
 **claim.wh89.story5** · interpretation · moderate  
-If a nearby harvest failed, officials could send stored food to hungry families.  
-source.wh89.ref2
+Inca authorities drew on food reserves both to supply armies and to relieve shortages after poor harvests.  
+source.wh89.ref1, source.wh89.ref2, source.wh89.ref7
+
+**claim.wh89.clue1** · interpretation · moderate  
+Mountain fields — Maize grew on warmer terraces. Higher up, farmers grew potatoes for drying.  
+source.wh89.ref1, source.wh89.ref4, source.wh89.ref8, source.wh89.ref9
+
+**claim.wh89.clue2** · interpretation · moderate  
+Air vents — The Smithsonian’s model shows how air moved through a storehouse to help keep its contents fresh.  
+source.wh89.ref1, source.wh89.ref4, source.wh89.ref8, source.wh89.ref9
+
+**claim.wh89.clue3** · interpretation · moderate  
+Round buildings — At Huánuco Pampa, archaeologists found charred maize in round storehouses. Workers there usually kept the loose kernels in large jars.  
+source.wh89.ref1, source.wh89.ref4, source.wh89.ref8, source.wh89.ref9
+
+**claim.wh89.clue4** · interpretation · moderate  
+Rectangular buildings — Archaeologists found remains of crops such as potatoes in these buildings. Workers had wrapped the crops in straw and tied the bundles with rope.  
+source.wh89.ref1, source.wh89.ref4, source.wh89.ref8, source.wh89.ref9
+
+**claim.wh89.finding** · interpretation · moderate  
+Take the maize uphill from the warmer terraces and try a round storehouse. The burned kernels are the strongest clue. Moving air could help either crop, and even a jar could hold different foods in different places. The finds tell us what happened at this site.  
+source.wh89.ref1, source.wh89.ref4, source.wh89.ref8, source.wh89.ref9
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh89.story1 | source.wh89.ref1 | Passage — Colcas, Storage and Airflow panels | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh89.story2 | source.wh89.ref1 | Passage — Colcas, Storage and Airflow panels | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh89.story2 | source.wh89.ref2 | Passage — §8.3 Inca provinces and Figure 8.35 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh89.story3 | source.wh89.ref2 | Passage — §8.3 Inca provinces and Figure 8.35 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh89.story4 | source.wh89.ref1 | Passage — Colcas, Storage and Airflow panels | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh89.story4 | source.wh89.ref2 | Passage — §8.3 Inca provinces and Figure 8.35 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh89.story5 | source.wh89.ref2 | Passage — §8.3 Inca provinces and Figure 8.35 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh89.story1 | source.wh89.ref1, source.wh89.ref2, source.wh89.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh89.story2 | source.wh89.ref3, source.wh89.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh89.story3 | source.wh89.ref2, source.wh89.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh89.story4 | source.wh89.ref1, source.wh89.ref2, source.wh89.ref3, source.wh89.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh89.story5 | source.wh89.ref1, source.wh89.ref2, source.wh89.ref7 | See source ledger for passages. Human review pending. |
+| claim.wh89.clue1 | source.wh89.ref1, source.wh89.ref4, source.wh89.ref8, source.wh89.ref9 | See source ledger for passages. Human review pending. |
+| claim.wh89.clue2 | source.wh89.ref1, source.wh89.ref4, source.wh89.ref8, source.wh89.ref9 | See source ledger for passages. Human review pending. |
+| claim.wh89.clue3 | source.wh89.ref1, source.wh89.ref4, source.wh89.ref8, source.wh89.ref9 | See source ledger for passages. Human review pending. |
+| claim.wh89.clue4 | source.wh89.ref1, source.wh89.ref4, source.wh89.ref8, source.wh89.ref9 | See source ledger for passages. Human review pending. |
+| claim.wh89.finding | source.wh89.ref1, source.wh89.ref4, source.wh89.ref8, source.wh89.ref9 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -82,30 +122,60 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · Potatoes for a long journey** · prose  
-High in the Andes, the Inca kept potatoes in pots inside buildings designed to let air move through them.
+Discover how Andean families turned a freezing night into a way to save a harvest.
 
 **2 · Many climates close together** · prose  
-In the 1400s Inca rulers built an empire along the mountains of western South America.
+Trace how a change in height gave people another harvest to draw on.
 
 **3 · Work owed to the Inca** · prose  
-Inca authorities drew on labor owed by communities for road work and storage.
+Connect a household’s labor obligation to the movement of food along imperial roads.
 
-**4 · Inside a mountain storehouse** · prose  
-Air circulating through an Inca storehouse helped keep stored food dry.
+**4 · Inside a mountain storehouse** · prose · knowledge · prose  
+See how a roadside supply could outlast the journey of the people who brought it.
 
 **5 · Two claims on the food** · prose  
-If a nearby harvest failed, officials could send stored food to hungry families.
+Weigh what a nearby supply of food meant for the families who helped stock it.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 Officials could give the stored harvest to the soldiers even though local families needed it too.
+
+## Knowledge Card
+
+**The Inca colca** · A colca let Inca officials decide months after harvest where a crop would go.
+
+- Andean families used freezing nights to help make chuño.
+- Llamas carried potatoes and maize along Inca roads.
+- Some provincial centers had hundreds of colcas.
+- At Huánuco Pampa, workers packed potatoes between layers of straw.
 
 ## Prototype review
 
-Workers at an Inca storehouse lower dried potatoes into a large pot while a llama train waits on a mountain road.
+The approved prototype is preserved in the sign-off record below. This draft adds “Which doorway for the maize?” to section 4. “Which doorway for the maize?” uses a native reading activity in module.wh89.evidence. Imagine taking maize to Huánuco Pampa, high in Peru. Trace a possible route from a field to a storehouse. Would you look for a round building or a rectangular one? Find one clue that helps preserve food but can’t settle the choice.
 
-Inspect the Smithsonian storage cutaway. Find the vessel and vents, then trace a possible route between regions on the imperial map.
+**Evidence limits** · The painting and delivery are imagined. The Smithsonian model illustrates one possible method. The traditional chuño process varies. Excavated straw bundles and jars at Huánuco Pampa show local practice only. The shortage and allocation dilemma is hypothetical and cannot establish which group benefited in any given year.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh89.hero · The Inca colca
+
+#### 1. Reasoning and source basis
+
+Workers at an Inca storehouse lower dried potatoes into a large pot while a llama train waits on a mountain road. See source.wh89.ref1, source.wh89.ref2, source.wh89.ref3.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined delivery of chuño to an Inca storehouse in the Peruvian Andes around 1500. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh89-hero.png) · Git blob c55b65aa6337f5892891aca6e0b6b9e4c29ad974.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+A candid moment in the Peruvian Andes under Inca rule around 1500 CE. Look from the shade beside a rough flagstone colca under a thatched eave across its sunlit threshold, past two Indigenous Andean adult workers to a train of three pack llamas waiting on a narrow stone road. The heart of the painting is the little spill of dry, irregular, pale and earth-grey wrinkled freeze-dried potatoes (chuño) tumbling from a small tilted rush basket into a single large open belly-shaped reddish clay jar. Two workers bend to their task from opposite sides of the jar with their heads and hands in the middle of the canvas. A woman tipping the basket wears a dark undyed ankle-length wrap dress pinned at the shoulders and a faded madder red woven mantle, black hair gathered behind. Her companion steadies the jar with both hands, wearing a sleeveless ochre knee-length woven tunic with narrow dark hem stripes and simple woven headband. Unposed and absorbed in their work. Outside just behind them to the right a white llama in profile lifts its elegant neck against blue Andean peaks, woven bags balanced on its back, two brown llamas following. A curve of road recedes past rows of modest stone granaries with straw roofs into a luminous steep valley with mountain terraces and distant rain. Low sun strikes the basket rim and each little potato, strong cool violet shadows. No modern objects, European dress, wheels or horses. Imagined reconstruction, no known people or exact replicas.
+
+#### 4. Draft image
+
+One worker tips dried potatoes from a basket into a clay jar as another steadies it. Three loaded llamas wait on a mountain road. Rights and final visual review are pending.
 
 ## Final sign-off
 

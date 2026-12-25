@@ -1,4 +1,5 @@
 import type { AuthoredContentModule } from '../assemble';
+import { mediaLocator } from '../shared/media-locator';
 
 export const wh83Content: AuthoredContentModule = {
   "lessons": [
@@ -22,16 +23,17 @@ export const wh83Content: AuthoredContentModule = {
         {
           "id": "section.wh83.story1",
           "heading": "An order changes horses",
-          "purpose": "The next town is days away, and your horse is tiring.",
+          "purpose": "Follow an urgent letter west from China.",
           "modules": [
             {
               "id": "module.wh83.story1",
               "type": "prose",
-              "body": "Imagine riding across the grasslands with an urgent order from a Mongol ruler. The next town is days away, and your horse is tiring. Then you see a station where another horse is waiting. You can leave the exhausted animal behind, take the fresh one and keep going.",
+              "body": "Imagine riding across the grasslands of Asia around 1290. In your pouch is an order from the Mongol ruler in Beijing, China. Your horse stumbles. You pull up at a watering trough. By the time the horse takes its first long drink, you have another set of reins in your hand.\n\nA letter like yours could reach Tabriz in northwestern Iran, some 5,000 miles away, in about a month. Whose work made that speed possible?",
               "claimIds": [
                 "claim.wh83.story1"
               ],
               "sourceIds": [
+                "source.wh83.ref1",
                 "source.wh83.ref2"
               ]
             }
@@ -40,17 +42,20 @@ export const wh83Content: AuthoredContentModule = {
         {
           "id": "section.wh83.story2",
           "heading": "Building an empire by force",
-          "purpose": "In the early 1200s Genghis Khan brought the Mongols together under his rule.",
+          "purpose": "Trace the cost of Mongol expansion to people in Baghdad.",
           "modules": [
             {
               "id": "module.wh83.story2",
               "type": "prose",
-              "body": "In the early 1200s Genghis Khan brought the Mongols together under his rule. He and his successors sent armies far beyond the grasslands of their homeland. In 1258 his grandson Hülegü led the force that took Baghdad. The conquerors killed many inhabitants and ended the rule of the Abbasid caliphs in the city.",
+              "body": "Go back to 1206, when Mongol nobles gathered to recognize the leader who had united them. They gave him the title Genghis Khan. His armies and those of his children and grandchildren conquered lands far beyond Mongolia.\n\nIn 1258 his grandson Hülegü led an army against Baghdad, in present-day Iraq. People from the countryside had fled inside the city for safety. When Baghdad fell, the attackers killed many of them along with city residents. They wrecked houses and schools. Baghdad had been home to the Abbasid caliphs for centuries. Their rule in the city ended that year.",
               "claimIds": [
                 "claim.wh83.story2"
               ],
               "sourceIds": [
-                "source.wh83.ref1"
+                "source.wh83.ref1",
+                "source.wh83.ref3",
+                "source.wh83.ref4",
+                "source.wh83.ref5"
               ]
             }
           ]
@@ -58,16 +63,17 @@ export const wh83Content: AuthoredContentModule = {
         {
           "id": "section.wh83.story3",
           "heading": "Keeping distant rulers in touch",
-          "purpose": "An empire reaching from East Asia into lands around Baghdad needed more than fast horses.",
+          "purpose": "Find the work behind a fast delivery.",
           "modules": [
             {
               "id": "module.wh83.story3",
               "type": "prose",
-              "body": "An empire reaching from East Asia into lands around Baghdad needed more than fast horses. It needed people to feed them and keep them ready. The Mongols organized a [[relay]], a chain of stations spaced along important routes. Official messengers could find food and shelter as well as fresh mounts.",
+              "body": "Different branches of Genghis Khan’s family soon ruled different parts of the empire. How could the rulers in China and Iran keep in touch?\n\nThe Mongols organized a [[relay]] for official mail. On major routes, stations stood roughly 20 miles apart. Workers had to feed and water horses and keep fresh ones ready. They also provided meals and a place to sleep. A messenger could swap a tired horse for a rested one at stop after stop. The order kept moving while the first horse rested.",
               "claimIds": [
                 "claim.wh83.story3"
               ],
               "sourceIds": [
+                "source.wh83.ref1",
                 "source.wh83.ref2"
               ]
             }
@@ -76,17 +82,66 @@ export const wh83Content: AuthoredContentModule = {
         {
           "id": "section.wh83.story4",
           "heading": "Merchants use the stations",
-          "purpose": "Mongol rulers wanted goods from places far apart.",
+          "purpose": "Decide what a trader could afford to pack.",
           "modules": [
             {
               "id": "module.wh83.story4",
               "type": "prose",
-              "body": "Mongol rulers wanted goods from places far apart. Some merchants gained access to the same network. A trader who could count on a meal and a place to sleep along the road had fewer supplies to carry from the start. A good route could bring customers within reach who once seemed impossibly far away.",
+              "body": "Now imagine packing for the road west. You have room for one more bundle. Do you take another roll of silk to sell or enough food for several extra days?\n\nMongol rulers encouraged trade. Some merchants could get meals and shelter at the same stations the messengers used. If you knew where you could get more food, you could risk packing the silk. On a road without stations, you might have to leave it behind.",
               "claimIds": [
                 "claim.wh83.story4"
               ],
               "sourceIds": [
-                "source.wh83.ref2"
+                "source.wh83.ref2",
+                "source.wh83.ref6"
+              ]
+            },
+            {
+              "id": "module.wh83.evidence",
+              "type": "knowledge",
+              "eyebrow": "Evidence",
+              "title": "Did the bird fly all the way?",
+              "body": "Trace two journeys. Which two had to reach Iran from China? Choose from the letter, the first horse, the bird design and the tile maker.",
+              "items": [
+                {
+                  "label": "The postal road",
+                  "detail": "Imagine an imperial letter sent from Beijing that arrives in Tabriz. Stations on major roads offered horses and food."
+                },
+                {
+                  "label": "The Iranian tile",
+                  "detail": "On a tile made in Iran in the late 1200s, a phoenix flies upward, trailing long blue and turquoise feathers. Its design follows Chinese models."
+                },
+                {
+                  "label": "The merchant’s pack",
+                  "detail": "Traders brought Chinese designs to Iran on cloth and on pictures painted on paper or silk."
+                }
+              ],
+              "sourceIds": [
+                "source.wh83.ref1",
+                "source.wh83.ref2",
+                "source.wh83.ref6"
+              ],
+              "claimIds": [
+                "claim.wh83.clue1",
+                "claim.wh83.clue2",
+                "claim.wh83.clue3",
+                "claim.wh83.finding"
+              ]
+            },
+            {
+              "id": "module.wh83.finding",
+              "type": "prose",
+              "body": "The letter and the bird design. A fresh horse could carry the letter after the first horse stopped. A picture could bring the bird to a tile maker who had never left Iran. The tile alone can’t tell us who carried the design or what they carried it on.",
+              "sourceIds": [
+                "source.wh83.ref1",
+                "source.wh83.ref2",
+                "source.wh83.ref6"
+              ],
+              "claimIds": [
+                "claim.wh83.clue1",
+                "claim.wh83.clue2",
+                "claim.wh83.clue3",
+                "claim.wh83.finding"
               ]
             }
           ]
@@ -94,17 +149,19 @@ export const wh83Content: AuthoredContentModule = {
         {
           "id": "section.wh83.story5",
           "heading": "Patterns travel to Iran",
-          "purpose": "Artists in Mongol Iran began using designs familiar in China.",
+          "purpose": "Distinguish the journey of a design from the journeys of skilled workers.",
           "modules": [
             {
               "id": "module.wh83.story5",
               "type": "prose",
-              "body": "Artists in Mongol Iran began using designs familiar in China. Ideas could travel on the objects merchants carried. Skilled people traveled too, sometimes because conquerors ordered them to work far from home. A beautiful object could be the result of a meeting between craftspeople who had very little choice about where they met.",
+              "body": "Imagine unrolling that silk in an Iranian market. A potter who sees a bird woven into it could try shaping the same feathers on a tile. A design could travel thousands of miles while the weaver stayed home.\n\nSome weavers had little choice about leaving. Mongol armies captured whole groups of skilled workers in northern China and across the eastern part of the Persian world. The conquerors sent them to distant cities in Mongolia and Central Asia. They took their weaving skills and patterns with them. For a merchant, the road might lead to a new customer. For a captive, it led away from home.",
               "claimIds": [
                 "claim.wh83.story5"
               ],
               "sourceIds": [
-                "source.wh83.ref1"
+                "source.wh83.ref1",
+                "source.wh83.ref6",
+                "source.wh83.ref7"
               ]
             }
           ]
@@ -144,6 +201,7 @@ export const wh83Content: AuthoredContentModule = {
             "claim.wh83.story3"
           ],
           "sourceIds": [
+            "source.wh83.ref1",
             "source.wh83.ref2"
           ]
         }
@@ -161,67 +219,137 @@ export const wh83Content: AuthoredContentModule = {
         "claim.wh83.story2",
         "claim.wh83.story3",
         "claim.wh83.story4",
-        "claim.wh83.story5"
+        "claim.wh83.story5",
+        "claim.wh83.clue1",
+        "claim.wh83.clue2",
+        "claim.wh83.clue3",
+        "claim.wh83.finding"
       ],
       "sourceIds": [
         "source.wh83.ref1",
-        "source.wh83.ref2"
+        "source.wh83.ref2",
+        "source.wh83.ref3",
+        "source.wh83.ref4",
+        "source.wh83.ref5",
+        "source.wh83.ref6",
+        "source.wh83.ref7"
       ],
-      "mediaIds": [],
+      "mediaIds": [
+        "media.wh83.hero"
+      ],
       "promptIds": [
         "prompt.wh83.read",
         "prompt.wh83.apply"
-      ]
+      ],
+      "heroMediaId": "media.wh83.hero",
+      "heroLabel": "Historical reconstruction",
+      "heroCaption": "An imagined stop on the Mongol postal road around 1290. A worker waters one horse as the messenger takes another."
     }
   ],
   "claims": [
     {
       "id": "claim.wh83.story1",
-      "statement": "The next town is days away, and your horse is tiring.",
+      "statement": "A Mongol imperial letter could travel roughly 5,000 miles from Beijing to Tabriz in about a month.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
+        "source.wh83.ref1",
         "source.wh83.ref2"
       ],
       "reviewStatus": "editorial-review-required"
     },
     {
       "id": "claim.wh83.story2",
-      "statement": "In the early 1200s Genghis Khan brought the Mongols together under his rule.",
+      "statement": "In 1258 Hülegü’s army captured Baghdad and killed many residents and refugees.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
-        "source.wh83.ref1"
+        "source.wh83.ref1",
+        "source.wh83.ref3",
+        "source.wh83.ref4",
+        "source.wh83.ref5"
       ],
       "reviewStatus": "editorial-review-required"
     },
     {
       "id": "claim.wh83.story3",
-      "statement": "An empire reaching from East Asia into lands around Baghdad needed more than fast horses.",
+      "statement": "Mongol postal stations supplied horses, food and lodging to couriers carrying official mail.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
+        "source.wh83.ref1",
         "source.wh83.ref2"
       ],
       "reviewStatus": "editorial-review-required"
     },
     {
       "id": "claim.wh83.story4",
-      "statement": "Mongol rulers wanted goods from places far apart.",
+      "statement": "Some merchants could rest and obtain supplies at Mongol postal stations.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
-        "source.wh83.ref2"
+        "source.wh83.ref2",
+        "source.wh83.ref6"
       ],
       "reviewStatus": "editorial-review-required"
     },
     {
       "id": "claim.wh83.story5",
-      "statement": "Artists in Mongol Iran began using designs familiar in China.",
+      "statement": "Mongol conquerors forcibly resettled groups of weavers from northern China and the eastern Iranian world in Mongolia and Central Asia.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
-        "source.wh83.ref1"
+        "source.wh83.ref1",
+        "source.wh83.ref6",
+        "source.wh83.ref7"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh83.clue1",
+      "statement": "The postal road — Imagine an imperial letter sent from Beijing that arrives in Tabriz. Stations on major roads offered horses and food.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh83.ref1",
+        "source.wh83.ref2",
+        "source.wh83.ref6"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh83.clue2",
+      "statement": "The Iranian tile — On a tile made in Iran in the late 1200s, a phoenix flies upward, trailing long blue and turquoise feathers. Its design follows Chinese models.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh83.ref1",
+        "source.wh83.ref2",
+        "source.wh83.ref6"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh83.clue3",
+      "statement": "The merchant’s pack — Traders brought Chinese designs to Iran on cloth and on pictures painted on paper or silk.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh83.ref1",
+        "source.wh83.ref2",
+        "source.wh83.ref6"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh83.finding",
+      "statement": "The letter and the bird design. A fresh horse could carry the letter after the first horse stopped. A picture could bring the bird to a tile maker who had never left Iran. The tile alone can’t tell us who carried the design or what they carried it on.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh83.ref1",
+        "source.wh83.ref2",
+        "source.wh83.ref6"
       ],
       "reviewStatus": "editorial-review-required"
     }
@@ -232,8 +360,8 @@ export const wh83Content: AuthoredContentModule = {
       "title": "The Legacy of Genghis Khan",
       "publisher": "Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/essays/the-legacy-of-genghis-khan",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. Hülegü’s conquests and transfer of craftsmen. Baghdad and artistic exchange. Objects alone cannot give an artisan’s route.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Paragraphs on the four branches, Dadu and the Great Khan’s envoy give an approximate Beijing–Tabriz distance and possible travel time. Closing paragraphs cover Hülegü’s capture of Baghdad and the movement of artisans and designs.",
       "reviewStatus": "review-required"
     },
     {
@@ -241,9 +369,54 @@ export const wh83Content: AuthoredContentModule = {
       "title": "Mongols in World History",
       "publisher": "Columbia University, Asia for Educators",
       "url": "https://afe.easia.columbia.edu/mongols/history/history4_a.htm",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. Merchants and postal stations. Supplies and original purpose of relays. General account, not an access register.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Opening two paragraphs of The Status of Merchants describe the postal network’s official purpose, approximate 20-mile spacing on major routes, horses, meals, lodging and merchant use.",
       "reviewStatus": "review-required"
+    },
+    {
+      "id": "source.wh83.ref3",
+      "title": "Mongol Unity under Chinggis Khan",
+      "publisher": "Mongol Unity under Chinggis Khan",
+      "url": "https://afe.easia.columbia.edu/mongols/figures/figu_geng_unity.htm",
+      "reviewStatus": "review-required",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Paragraph on the 1206 assembly describes the nobles giving their leader his title after unification."
+    },
+    {
+      "id": "source.wh83.ref4",
+      "title": "Iraq iii. From the Mongols to the Safavids",
+      "publisher": "Iraq iii. From the Mongols to the Safavids",
+      "url": "https://www.iranicaonline.org/articles/iraq-iii-mongols-to-safavids/",
+      "reviewStatus": "review-required",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. The fall of Baghdad and its subsequent administration, first paragraph, identifies residents and rural refugees among those killed and lists ruined houses and madrasas."
+    },
+    {
+      "id": "source.wh83.ref5",
+      "title": "Baghdad i. The Iranian Connection Before the Mongol Invasion",
+      "publisher": "Baghdad i. The Iranian Connection Before the Mongol Invasion",
+      "url": "https://www.iranicaonline.org/articles/baghdad/baghdad-iranian-connection-i-pr-mongol/",
+      "reviewStatus": "review-required",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Opening paragraph dates Baghdad’s role as home of the Abbasid caliphs from 762 until the sack in 1258, with a ninth-century interruption."
+    },
+    {
+      "id": "source.wh83.ref6",
+      "title": "Tile with Image of a Phoenix (Image 43)",
+      "publisher": "Tile with Image of a Phoenix (Image 43)",
+      "url": "https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-seven/chapter-one/featured-works-of-art/image-43",
+      "reviewStatus": "review-required",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Object 12.49.4. The date and origin, thematic discussion, visual analysis and context support the Iranian tile’s Chinese model, raised feathers, metallic luster, link to the simurgh and Prince Zal, and circulation of designs on textiles and paper."
+    },
+    {
+      "id": "source.wh83.ref7",
+      "title": "When Silk Was Gold: Central Asian and Chinese Textiles",
+      "publisher": "When Silk Was Gold: Central Asian and Chinese Textiles",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/When_Silk_Was_Gold_Central_Asian_and_Chinese_Textiles.pdf",
+      "reviewStatus": "review-required",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Discussion of Central Asian silk weaving immediately before catalogue entries 35 and 36 describes captured craftspeople resettled from northern China and the eastern Iranian world, bringing techniques and designs to Mongolia and Central Asia."
     }
   ],
   "prompts": [
@@ -283,6 +456,62 @@ export const wh83Content: AuthoredContentModule = {
       "question": "Imagine a merchant has to use a road with no stations. What might leave less room for goods to sell?",
       "hint": "Look again at “Merchants use the stations”. Think about what a station could supply on the way.",
       "explanation": "Carrying extra food and supplies for the journey could take space away from goods."
+    }
+  ],
+  "cards": [
+    {
+      "id": "card.wh83.story",
+      "title": "The phoenix tile",
+      "category": "artifact",
+      "cardClass": "witness",
+      "date": {
+        "startYear": 1206,
+        "endYear": 1368,
+        "display": "1206–1368 CE",
+        "approximate": false
+      },
+      "place": "The Mongol Empire, from East Asia to Baghdad and Iran",
+      "significance": "Artists in Iran used a Chinese bird design to picture a creature from their own stories.",
+      "revealTitle": "The phoenix tile",
+      "revealBody": "A Persian reader might recognize the simurgh, the magical bird that saved Prince Zal in the Book of Kings. A shape that traveled across Asia could tell a story people in Iran already knew.",
+      "depictionLabel": "Reconstruction · The phoenix tile",
+      "facts": [
+        "Artists made the tile in Iran in the late 1200s.",
+        "The bird rises above the surface of the tile.",
+        "Blue and turquoise feathers trail behind it.",
+        "Firing gave parts of the tile a golden shine."
+      ],
+      "lessonIds": [
+        "lesson.mongols.conquest-and-exchange"
+      ],
+      "sourceIds": [
+        "source.wh83.ref1",
+        "source.wh83.ref2",
+        "source.wh83.ref3",
+        "source.wh83.ref4",
+        "source.wh83.ref5",
+        "source.wh83.ref6",
+        "source.wh83.ref7"
+      ],
+      "mediaId": "media.wh83.hero",
+      "unlockLessonId": "lesson.mongols.conquest-and-exchange",
+      "recallPrompt": "What Persian story might someone remember on seeing a bird with feathers drawn in a Chinese style?"
+    }
+  ],
+  "media": [
+    {
+      "id": "media.wh83.hero",
+      "locator": mediaLocator('media.wh83.hero'),
+      "alt": "A courier in red grasps the reins of a saddled gray horse while a worker pours water into a trough for a brown horse.",
+      "depictionMode": "evidence-based-reconstruction",
+      "depictionLabel": "The phoenix tile",
+      "rightsLabel": "Chronos · AI-assisted historical reconstruction",
+      "sourceIds": [
+        "source.wh83.ref1",
+        "source.wh83.ref2"
+      ],
+      "reviewStatus": "provenance-review-required",
+      "visualBriefRef": "docs/research/mongols-conquest-and-exchange.md#image-lifecycle"
     }
   ]
 };

@@ -16,56 +16,72 @@ Explains West African power in regional and interregional terms.
 
 ## Source ledger
 
-**source.wh84.ref1** · [Kingdom of Mali](<https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_mali/>) · Boston University African Studies Center  
-Al-Umari’s report of the audience, first two paragraphs  
-Etiquette told through an official and a later interviewer. Dialogue is mediated.
+**source.wh84.ref1** · [Kingdom of Mali](<https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_mali/>) · 2026-12-25  
+Research and paraphrase only. Boston University African Studies Center, introduction and first three paragraphs of al-Umari’s account, citing Levtzion and Hopkins, pp. 269–273. The official recalls the interpreter, gifts, invitation, whisper, bow, seating and horses. His explanation of Musa’s reluctance is an inference.
 
-**source.wh84.ref2** · [The Trans-Saharan Gold Trade (7th–14th Century)](<https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century>) · Metropolitan Museum of Art  
-Musa’s visit and 1375 map passage  
-Gold routes and reputation abroad. Exact quantities are uncertain.
+**source.wh84.ref2** · [The Trans-Saharan Gold Trade (7th–14th Century)](<https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century>) · 2026-12-25  
+Research and paraphrase only. Metropolitan Museum of Art, sections on Ghana and the Mali Empire. Caravans, demand for gold for coinage, salt, the Cairo visit and the 1375 depiction of a ruler holding a nugget.
 
-**source.wh84.ref3** · [Timbuktu - UNESCO World Heritage Centre](<https://whc.unesco.org/en/list/119>) · UNESCO World Heritage Centre  
-Brief synthesis, Sankore and the three mosques  
-Learning in the fifteenth and sixteenth centuries. Buildings were restored.
+**source.wh84.ref3** · [Timbuktu - UNESCO World Heritage Centre](<https://whc.unesco.org/en/list/119>) · 2026-12-25  
+Research and paraphrase only. Description and Brief synthesis, paragraphs 1–6. Trade in manuscripts, gold and salt, Sankore and the 15th–16th century peak of learning, earthen mosques, rebuilding and Sidi Yahia’s construction around 1400.
 
-**source.wh84.ref4** · [Investigating the Catalan Atlas](<https://chssp.ucdavis.edu/sites/g/files/dgvnsk8426/files/inline-files/Majorca.pdf#page=26>) · UC Davis History Project  
-Production in Majorca in 1375  
-Map attribution and place of origin.
+**source.wh84.ref4** · [Investigating the Catalan Atlas](<https://chssp.ucdavis.edu/sites/g/files/dgvnsk8426/files/inline-files/Majorca.pdf#page=26>) · 2026-12-25  
+Research and paraphrase only. UC Davis History Project, Sites of Encounter in the Medieval World, Majorca, p. 26, SoE5.7, Photograph 4/26. Dates production of the atlas on Majorca (Mallorca) to 1375.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh84.ref5** · [Sites of Encounter in the Medieval World, Lesson 4 – Mali](<https://chssp.ucdavis.edu/sites/g/files/dgvnsk8426/files/inline-files/Mali.pdf#page=15>) · 2026-12-25  
+Research and paraphrase only. UC Davis History Project, pp. 12–13, SoE4.4 on the empire’s growth, trade profits, pilgrimage and travel for study. Page 15, SoE4.5, Artifact 2, describes studying with a teacher at Sankore and subjects including astronomy. Page 33 identifies the Sahel. Page 2 describes camel transport of salt slabs.
 
 ## Claim ledger
 
 **claim.wh84.story1** · interpretation · moderate  
-In Cairo in 1324, a visitor faced an awkward decision.  
+An Egyptian official recalled that Mansa Musa initially resisted meeting Egypt’s sultan in Cairo in 1324.  
 source.wh84.ref1
 
 **claim.wh84.story2** · interpretation · moderate  
-Musa had traveled from West Africa.  
-source.wh84.ref2
+Mali’s rulers profited from the West African gold trade across the Sahara.  
+source.wh84.ref1, source.wh84.ref2, source.wh84.ref5
 
 **claim.wh84.story3** · interpretation · moderate  
-According to an Egyptian official who told the story years later, Musa found a way through the difficulty.  
+In the account recorded by al-Umari, Musa declared that his bow was for God and the sultan seated him at his side.  
 source.wh84.ref1
 
 **claim.wh84.story4** · interpretation · moderate  
-People remembered the gold Musa brought with him too.  
-source.wh84.ref2, source.wh84.ref4
+The Catalan Atlas, made on Mallorca in 1375, depicts Mali’s ruler holding a gold nugget.  
+source.wh84.ref1, source.wh84.ref2, source.wh84.ref4
 
 **claim.wh84.story5** · interpretation · moderate  
-The roads across the Sahara also connected people who wanted to study.  
-source.wh84.ref3
+In the 1400s and 1500s, Timbuktu was a center of Islamic study and trade in handwritten books.  
+source.wh84.ref3, source.wh84.ref5
+
+**claim.wh84.clue1** · interpretation · moderate  
+The surviving mosques — Of Timbuktu’s three great earthen mosques, Sidi Yahia was built around 1400. Builders have repaired all three many times.  
+source.wh84.ref1, source.wh84.ref2, source.wh84.ref3, source.wh84.ref4
+
+**claim.wh84.clue2** · interpretation · moderate  
+The official’s memory — The official said Musa spoke to him through an interpreter in 1324, even though Musa spoke Arabic well.  
+source.wh84.ref1, source.wh84.ref2, source.wh84.ref3, source.wh84.ref4
+
+**claim.wh84.clue3** · interpretation · moderate  
+The gold nugget — The map showing the king with gold in his hand belongs to the Catalan Atlas, made in 1375.  
+source.wh84.ref1, source.wh84.ref2, source.wh84.ref3, source.wh84.ref4
+
+**claim.wh84.finding** · interpretation · moderate  
+Musa chose to use an interpreter. The official never tells us why. The map came 51 years after the Cairo visit, enough time for a reputation to travel. Builders began work on Sidi Yahia Mosque roughly 25 years after the map appeared.  
+source.wh84.ref1, source.wh84.ref2, source.wh84.ref3, source.wh84.ref4
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh84.story1 | source.wh84.ref1 | Passage — Al-Umari’s report of the audience, first two paragraphs | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh84.story2 | source.wh84.ref2 | Passage — Musa’s visit and 1375 map passage | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh84.story3 | source.wh84.ref1 | Passage — Al-Umari’s report of the audience, first two paragraphs | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh84.story4 | source.wh84.ref2 | Passage — Musa’s visit and 1375 map passage | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh84.story4 | source.wh84.ref4 | Passage — Production in Majorca in 1375 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh84.story5 | source.wh84.ref3 | Passage — Brief synthesis, Sankore and the three mosques | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh84.story1 | source.wh84.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh84.story2 | source.wh84.ref1, source.wh84.ref2, source.wh84.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh84.story3 | source.wh84.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh84.story4 | source.wh84.ref1, source.wh84.ref2, source.wh84.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh84.story5 | source.wh84.ref3, source.wh84.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh84.clue1 | source.wh84.ref1, source.wh84.ref2, source.wh84.ref3, source.wh84.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh84.clue2 | source.wh84.ref1, source.wh84.ref2, source.wh84.ref3, source.wh84.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh84.clue3 | source.wh84.ref1, source.wh84.ref2, source.wh84.ref3, source.wh84.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh84.finding | source.wh84.ref1, source.wh84.ref2, source.wh84.ref3, source.wh84.ref4 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -89,30 +105,60 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · Two rulers and a bow** · prose  
-In Cairo in 1324, a visitor faced an awkward decision.
+Show why a greeting in Cairo could put Musa’s standing as a king at risk.
 
 **2 · Gold across the Sahara** · prose  
-Musa had traveled from West Africa.
+Connect the gold trade that enriched Mali to the journey Musa wanted to make.
 
 **3 · A solution in Cairo** · prose  
-According to an Egyptian official who told the story years later, Musa found a way through the difficulty.
+Follow the compromise and distinguish what the official heard from what he could only guess.
 
-**4 · Mali on a distant map** · prose  
-People remembered the gold Musa brought with him too.
+**4 · Mali on a distant map** · prose · knowledge · prose  
+Read the atlas as evidence of the reputation Mali gained abroad.
 
 **5 · Teachers and students in Timbuktu** · prose  
-The roads across the Sahara also connected people who wanted to study.
+Show why a traveler might seek out a teacher or a book in Timbuktu generations after Musa.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 Students studying near a mosque would show why people came to learn from teachers.
+
+## Knowledge Card
+
+**Mansa Musa in Cairo** · A ruler traveling to Mecca had to protect his standing as king while honoring his faith.
+
+- Musa stopped in Cairo in 1324 on his way to Mecca.
+- An Egyptian official remembered Musa using an interpreter despite speaking Arabic.
+- The official could not understand the whisper that came just before the bow.
+- The sultan later sent saddled horses to Musa and his senior courtiers.
 
 ## Prototype review
 
-A formally dressed West African royal party waits at the entrance to a high audience hall in Cairo.
+The approved prototype is preserved in the sign-off record below. This draft adds “Catch three slips in a museum label” to section 4. “Catch three slips in a museum label” uses a native reading activity in module.wh84.evidence. A draft label reads, “Musa spoke no Arabic. A map made the year he visited Cairo shows his gold. All three of Timbuktu’s famous mosques already stood then.” Use one clue to fix each sentence.
 
-Compare the interpreter in the Cairo account, the gold in the 1375 map portrait and the surviving mosques in Timbuktu.
+**Evidence limits** · The official’s memory reached al-Umari years later. Musa’s private motives and the whispered words are unknown. The atlas reflects a reputation, with no direct link established to the Cairo visit. No exact gold totals, founding date for Sankore or claim that Musa built all three mosques. The painting imagines the clothing, architecture and placement of the party.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh84.hero · Mansa Musa in Cairo
+
+#### 1. Reasoning and source basis
+
+A formally dressed West African royal party waits at the entrance to a high audience hall in Cairo. See source.wh84.ref1.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined moment at Cairo’s citadel in 1324 as Mansa Musa and his party prepare to meet the sultan of Egypt. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh84-hero.png) · Git blob 0dfb72d6da91ec84ef28ba2b4ac3c8b110ffafac.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+Cairo citadel, Egypt in 1324. A formally dressed West African royal party has come all the way from the Mali Empire and is waiting at the threshold of a high Mamluk audience hall. Paint the tense, hushed pause before an important greeting. Look diagonally across the threshold from a few paces behind the party. Central focus, one tall dignified Black West African ruler in sumptuous deep indigo woven robes with restrained gold embroidered edging, ivory cloth head wrap, seen from three-quarter back with a glimpse of his cheek. Beside him a dark-skinned companion in russet turns to him to consult, while a Cairene court official in a long sage robe and white turban extends a hand toward the hall beyond. Two or three attendants in beautiful understated robes recede into cool shadow at left. Balance the intimacy of these figures against the enormous scale of the open portal. Glints on bronze-studded dark timber doors, sandstone and dark red courses around a soaring pointed arch, bands of geometric marble inlay, high shafts of Egyptian sunlight on dusty paving and carpets beyond, tiny figures deep in the chamber. A warm slanting stripe of light across the threshold separates the two parties. Invent plausible details, no identifiable portraits, no exact replica, no European crowns, no weapons, no text.
+
+#### 4. Draft image
+
+A king in blue and gold pauses with his companions at tall studded doors. An official gestures toward a seated figure across a sunlit hall. Rights and final visual review are pending.
 
 ## Final sign-off
 

@@ -9,13 +9,14 @@ export const wh84Review: LessonPrototypeReview = {
       "sectionId": "section.wh84.story1",
       "kind": "reconstruction",
       "purpose": "A formally dressed West African royal party waits at the entrance to a high audience hall in Cairo.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh84.hero"
     },
     {
-      "sectionId": "section.wh84.story1",
+      "sectionId": "section.wh84.story4",
       "kind": "evidence",
-      "purpose": "Compare the interpreter in the Cairo account, the gold in the 1375 map portrait and the surviving mosques in Timbuktu.",
-      "status": "planned"
+      "purpose": "“Catch three slips in a museum label” uses a native reading activity in module.wh84.evidence. A draft label reads, “Musa spoke no Arabic. A map made the year he visited Cairo shows his gold. All three of Timbuktu’s famous mosques already stood then.” Use one clue to fix each sentence.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

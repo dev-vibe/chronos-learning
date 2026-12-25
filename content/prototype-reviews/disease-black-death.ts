@@ -9,13 +9,14 @@ export const wh87Review: LessonPrototypeReview = {
       "sectionId": "section.wh87.story1",
       "kind": "reconstruction",
       "purpose": "A stonecutter leans close to incise a line of Syriac on a gravestone in the foothills of the Tian Shan.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh87.hero"
     },
     {
-      "sectionId": "section.wh87.story3",
+      "sectionId": "section.wh87.story4",
       "kind": "evidence",
-      "purpose": "Pair the burial spike in Figure 1 with a branch on Figure 2b, then compare pollen patterns from Sweden and Poland.",
-      "status": "planned"
+      "purpose": "“Whose tooth was it?” uses a native reading activity in module.wh87.evidence. Check a proposed museum label for Sanmaq’s stone. “DNA from Sanmaq’s tooth links his death to the Black Death in Europe.” Find the mistake and rewrite the label using the strongest evidence you have.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

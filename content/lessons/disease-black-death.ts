@@ -1,4 +1,5 @@
 import type { AuthoredContentModule } from '../assemble';
+import { mediaLocator } from '../shared/media-locator';
 
 export const wh87Content: AuthoredContentModule = {
   "lessons": [
@@ -22,12 +23,12 @@ export const wh87Content: AuthoredContentModule = {
         {
           "id": "section.wh87.story1",
           "heading": "Two crowded years",
-          "purpose": "In a cemetery near Lake Issyk Kul in Central Asia, a strange thing happened to the dates on the gravestones.",
+          "purpose": "Use one man’s gravestone to spot a crisis in his community.",
           "modules": [
             {
               "id": "module.wh87.story1",
               "type": "prose",
-              "body": "In a cemetery near Lake Issyk Kul in Central Asia, a strange thing happened to the dates on the gravestones. Many more stones than usual bore dates that fell in just two years, 1338 and 1339. Some families had even left a word for what killed their relatives. It meant something like [[pestilence]], a deadly outbreak of disease.",
+              "body": "Imagine a stonecutter tapping out a man’s name beside a cross. The name was Sanmaq. His gravestone, carved in Syriac, gives the date in two ways. One counts years, and the other names an animal. Sanmaq died in the Year of the Tiger, in 1338.\n\nHis stone came from Kara-Djigach, west of Lake Issyk-Kul in what is now Kyrgyzstan. There and at nearby Burana, an extraordinary number of gravestones bear dates from 1338 and 1339. Sanmaq’s stone even gives a cause of death, [[pestilence]].",
               "claimIds": [
                 "claim.wh87.story1"
               ],
@@ -40,12 +41,12 @@ export const wh87Content: AuthoredContentModule = {
         {
           "id": "section.wh87.story2",
           "heading": "A name for the illness",
-          "purpose": "Researchers recovered DNA from plague bacteria in teeth from burials near Lake Issyk Kul.",
+          "purpose": "Work out what ancient teeth can add to the words on a stone.",
           "modules": [
             {
               "id": "module.wh87.story2",
               "type": "prose",
-              "body": "Several diseases could fit that description. Centuries later, scientists found a much more precise record inside the teeth of people buried there. Tiny traces of DNA belonged to the bacteria that cause plague. Now the researchers could compare the illness at the lake with outbreaks in other places.",
+              "body": "Which disease had struck the valley? Several deadly illnesses could fit that one word.\n\nNearly seven centuries later, scientists examined teeth from seven people buried in the two cemeteries. Inside three teeth, all from Kara-Djigach, they found fragments of DNA belonging to the bacteria that cause plague.\n\nThat settled one question about Sanmaq’s community. A much bigger question remained. How closely was this outbreak related to one that struck thousands of miles away?",
               "claimIds": [
                 "claim.wh87.story2"
               ],
@@ -58,12 +59,12 @@ export const wh87Content: AuthoredContentModule = {
         {
           "id": "section.wh87.story3",
           "heading": "A family tree for plague",
-          "purpose": "Small differences in DNA let scientists sort the bacteria into branches of a family tree.",
+          "purpose": "Follow small differences in bacterial DNA from Central Asia to Europe.",
           "modules": [
             {
               "id": "module.wh87.story3",
               "type": "prose",
-              "body": "Small differences in DNA let scientists sort the bacteria into branches of a family tree. The plague at the lake sat right where several branches split apart. One led to victims of the Black Death, the terrible wave of plague that swept through Europe in the late 1340s.",
+              "body": "As bacteria multiply, tiny changes sometimes creep into their DNA. Later generations can inherit those changes. Scientists use the pattern of shared changes to draw a family tree.\n\nThey compared plague DNA from the valley with plague DNA from people buried in Europe, including London. The valley bacteria sat at a fork where four branches began. One led to the bacteria behind the Black Death, the wave of plague that swept through Europe in the late 1340s.",
               "claimIds": [
                 "claim.wh87.story3"
               ],
@@ -76,17 +77,62 @@ export const wh87Content: AuthoredContentModule = {
         {
           "id": "section.wh87.story4",
           "heading": "Gaps along the roads",
-          "purpose": "Merchants carried goods across Central Asia.",
+          "purpose": "Identify the missing evidence between two outbreaks eight years apart.",
           "modules": [
             {
               "id": "module.wh87.story4",
               "type": "prose",
-              "body": "Merchants carried goods across Central Asia. Ships linked Black Sea ports to the Mediterranean. Disease could travel those routes too. A family tree gives us relatives, though, and what we need to trace a journey is a series of stops. We still lack many of the graves in between.",
+              "body": "Eight years separate Sanmaq’s death from reports of plague around the Black Sea in 1346. How did the disease get so far west?\n\nMerchants traded across Central Asia. Farther west, ships carried grain from Black Sea ports to Italy. Plague could travel with that traffic. But which road did it take to the Black Sea? The family tree gives no directions.\n\nImagine finding a grave halfway along one road, dated to 1342. A close match in plague DNA could put the disease there during those missing years.",
               "claimIds": [
                 "claim.wh87.story4"
               ],
               "sourceIds": [
+                "source.wh87.ref1",
+                "source.wh87.ref2"
+              ]
+            },
+            {
+              "id": "module.wh87.evidence",
+              "type": "knowledge",
+              "eyebrow": "Evidence",
+              "title": "Whose tooth was it?",
+              "body": "Check a proposed museum label for Sanmaq’s stone. “DNA from Sanmaq’s tooth links his death to the Black Death in Europe.” Find the mistake and rewrite the label using the strongest evidence you have.",
+              "items": [
+                {
+                  "label": "The stone",
+                  "detail": "Sanmaq’s name appears on a stone from the sudden rise in burials in 1338–1339."
+                },
+                {
+                  "label": "The seven people",
+                  "detail": "Five came from Kara-Djigach and two from Burana. The researchers checked the stones. Sanmaq’s marker belonged to none of the seven."
+                },
+                {
+                  "label": "The branch",
+                  "detail": "The plague DNA reconstructed from two Kara-Djigach burials differed by just two DNA letters from the version found in five European Black Death victims."
+                }
+              ],
+              "sourceIds": [
                 "source.wh87.ref1"
+              ],
+              "claimIds": [
+                "claim.wh87.clue1",
+                "claim.wh87.clue2",
+                "claim.wh87.clue3",
+                "claim.wh87.finding"
+              ]
+            },
+            {
+              "id": "module.wh87.finding",
+              "type": "prose",
+              "body": "Move the claim from one man to his community. Plague DNA from other people buried at Kara-Djigach links the local outbreak to the Black Death in Europe. The date makes plague a plausible cause of Sanmaq’s death, but his own tooth was never part of the study.",
+              "sourceIds": [
+                "source.wh87.ref1"
+              ],
+              "claimIds": [
+                "claim.wh87.clue1",
+                "claim.wh87.clue2",
+                "claim.wh87.clue3",
+                "claim.wh87.finding"
               ]
             }
           ]
@@ -94,12 +140,12 @@ export const wh87Content: AuthoredContentModule = {
         {
           "id": "section.wh87.story5",
           "heading": "The record in the lakes",
-          "purpose": "Across Europe, pollen from grain crops settled into lake mud year after year.",
+          "purpose": "Compare what happened to farming in two parts of Europe after the Black Death.",
           "modules": [
             {
               "id": "module.wh87.story5",
               "type": "prose",
-              "body": "Across Europe, pollen from grain crops settled into lake mud year after year. In parts of Sweden, far less grain grew after the plague struck. In parts of Poland cultivation continued. When whole families died, fields could go untended. War could also empty a farm. The pollen can tell us where farming changed most sharply, even when we have no count of the dead.",
+              "body": "What happened when it was time to sow the next crop? A family that had lost several people might have to leave a field empty.\n\nEach year, pollen from flowering grain settled into lakes. Layers of mud preserved it. After the Black Death, the record shows a steep drop in grain growing in the uplands of southern Sweden. In parts of Poland, farmers kept growing grain.\n\nFarmers could also switch to raising animals. A drop in grain pollen tells us about fields. We still need other records to count the people who died.",
               "claimIds": [
                 "claim.wh87.story5"
               ],
@@ -161,23 +207,32 @@ export const wh87Content: AuthoredContentModule = {
         "claim.wh87.story2",
         "claim.wh87.story3",
         "claim.wh87.story4",
-        "claim.wh87.story5"
+        "claim.wh87.story5",
+        "claim.wh87.clue1",
+        "claim.wh87.clue2",
+        "claim.wh87.clue3",
+        "claim.wh87.finding"
       ],
       "sourceIds": [
         "source.wh87.ref1",
         "source.wh87.ref2"
       ],
-      "mediaIds": [],
+      "mediaIds": [
+        "media.wh87.hero"
+      ],
       "promptIds": [
         "prompt.wh87.read",
         "prompt.wh87.apply"
-      ]
+      ],
+      "heroMediaId": "media.wh87.hero",
+      "heroLabel": "Historical reconstruction",
+      "heroCaption": "An imagined stonecutter at work in the Chüy Valley, in the foothills of the Tian Shan, around 1338."
     }
   ],
   "claims": [
     {
       "id": "claim.wh87.story1",
-      "statement": "In a cemetery near Lake Issyk Kul in Central Asia, a strange thing happened to the dates on the gravestones.",
+      "statement": "At Kara-Djigach, Sanmaq’s gravestone records a death from pestilence in the Year of the Tiger, dated to 1338.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -187,7 +242,7 @@ export const wh87Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh87.story2",
-      "statement": "Researchers recovered DNA from plague bacteria in teeth from burials near Lake Issyk Kul.",
+      "statement": "Teeth from three people buried at Kara-Djigach contained DNA from the bacterium that causes plague.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -197,7 +252,7 @@ export const wh87Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh87.story3",
-      "statement": "Small differences in DNA let scientists sort the bacteria into branches of a family tree.",
+      "statement": "The Kara-Djigach plague strain lies at the common branching point of four lineages, including the one found in European Black Death burials.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -207,7 +262,28 @@ export const wh87Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh87.story4",
-      "statement": "Merchants carried goods across Central Asia.",
+      "statement": "The outbreak at Kara-Djigach in 1338 preceded recorded plague outbreaks around the Black Sea in 1346 by eight years.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh87.ref1",
+        "source.wh87.ref2"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh87.story5",
+      "statement": "Pollen records indicate a decline in grain growing in southern Sweden’s uplands while cultivation continued in parts of Poland.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh87.ref2"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh87.clue1",
+      "statement": "The stone — Sanmaq’s name appears on a stone from the sudden rise in burials in 1338–1339.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -216,12 +292,32 @@ export const wh87Content: AuthoredContentModule = {
       "reviewStatus": "editorial-review-required"
     },
     {
-      "id": "claim.wh87.story5",
-      "statement": "Across Europe, pollen from grain crops settled into lake mud year after year.",
+      "id": "claim.wh87.clue2",
+      "statement": "The seven people — Five came from Kara-Djigach and two from Burana. The researchers checked the stones. Sanmaq’s marker belonged to none of the seven.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
-        "source.wh87.ref2"
+        "source.wh87.ref1"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh87.clue3",
+      "statement": "The branch — The plague DNA reconstructed from two Kara-Djigach burials differed by just two DNA letters from the version found in five European Black Death victims.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh87.ref1"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh87.finding",
+      "statement": "Move the claim from one man to his community. Plague DNA from other people buried at Kara-Djigach links the local outbreak to the Black Death in Europe. The date makes plague a plausible cause of Sanmaq’s death, but his own tooth was never part of the study.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh87.ref1"
       ],
       "reviewStatus": "editorial-review-required"
     }
@@ -232,8 +328,8 @@ export const wh87Content: AuthoredContentModule = {
       "title": "The source of the Black Death in fourteenth-century central Eurasia",
       "publisher": "Nature via PMC, Spyrou and colleagues",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9217749/",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. Figures 1 and 2b, cemetery dates and genome placement. Ancestral relationship among sampled strains. Unsampled routes remain possible.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Spyrou et al., Fig. 1a–d for locations, dates, three infections and Sanmaq’s inscription. Extended Data Fig. 1d–e distinguishes these stones from sampled burials. Supplementary Information 2 gives the Syriac texts. Methods documents seven teeth. Fig. 2b–c and accompanying text place the valley strain at the split into branches 1–4, two DNA changes from five European genomes. Discussion covers trade and the eight-year gap to 1346.",
       "reviewStatus": "review-required"
     },
     {
@@ -241,8 +337,8 @@ export const wh87Content: AuthoredContentModule = {
       "title": "Palaeoecological data indicates land-use changes across Europe linked to spatial heterogeneity in mortality during the Black Death pandemic",
       "publisher": "Nature Ecology & Evolution via PMC, Izdebski and colleagues",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8913360/",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. Regional testing against Sweden and Poland. Independent landscape evidence of varied disruption. Land use is an indirect measure.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Izdebski et al., ‘Validity test using Sweden and Poland’ and Fig. 3 compare cereal pollen and historical records. Figs. 4–5 and accompanying text discuss regional variation and shifts to herding. Discussion of cereal imports traces Black Sea grain to Italy in 1347–1348.",
       "reviewStatus": "review-required"
     }
   ],
@@ -283,6 +379,56 @@ export const wh87Content: AuthoredContentModule = {
       "question": "How could a dated grave with plague DNA between the lake and Europe help trace a possible route?",
       "hint": "Look again at “Gaps along the roads”. It could help fill a gap because…",
       "explanation": "A date and a close match might put the disease at another stop along a possible route."
+    }
+  ],
+  "cards": [
+    {
+      "id": "card.wh87.story",
+      "title": "Sanmaq’s gravestone",
+      "category": "artifact",
+      "cardClass": "witness",
+      "date": {
+        "startYear": 1330,
+        "endYear": 1353,
+        "display": "c. 1330–1353 CE",
+        "approximate": true
+      },
+      "place": "Central Asia and Europe",
+      "significance": "A name and a date put one life inside an outbreak that scientists could trace across continents.",
+      "revealTitle": "Sanmaq’s gravestone",
+      "revealBody": "With the dates visible, you can place Sanmaq among the many people buried during two unusually deadly years. His inscription preserves a name that the study of other people’s teeth could never have supplied.",
+      "depictionLabel": "Reconstruction · Sanmaq’s gravestone",
+      "facts": [
+        "The stone names the Year of the Tiger, 1338.",
+        "The Syriac words on his stone give pestilence as the cause of death.",
+        "Researchers found plague DNA in three other people’s teeth at Kara-Djigach.",
+        "Reports of plague around the Black Sea date to 1346."
+      ],
+      "lessonIds": [
+        "lesson.disease.black-death"
+      ],
+      "sourceIds": [
+        "source.wh87.ref1",
+        "source.wh87.ref2"
+      ],
+      "mediaId": "media.wh87.hero",
+      "unlockLessonId": "lesson.disease.black-death",
+      "recallPrompt": "If you covered up the dates on Sanmaq’s stone, what clue would you lose about the other graves?"
+    }
+  ],
+  "media": [
+    {
+      "id": "media.wh87.hero",
+      "locator": mediaLocator('media.wh87.hero'),
+      "alt": "A stonecutter in a blue coat holds a hammer over a chisel beside a cross on a rounded stone. Snowy peaks rise beyond the grassland.",
+      "depictionMode": "evidence-based-reconstruction",
+      "depictionLabel": "Sanmaq’s gravestone",
+      "rightsLabel": "Chronos · AI-assisted historical reconstruction",
+      "sourceIds": [
+        "source.wh87.ref1"
+      ],
+      "reviewStatus": "provenance-review-required",
+      "visualBriefRef": "docs/research/disease-black-death.md#image-lifecycle"
     }
   ]
 };
