@@ -147,4 +147,12 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'At Dreros, people put a limit on a judge’s power in writing. Would you keep their rule?',
     reasoningSkill: 'Compare a story, a public rule and an argument that anyone could check against the sky.',
   },
+  'lesson.mesoamerica.teotihuacan-metropolis': {
+    "retrieve": {
+      "lessonId": "lesson.mesoamerica.olmec-world",
+      "prompt": "Where did the jade buried at La Venta probably come from?"
+    },
+    "extend": "Trace the shells from two coasts to one home and compare their journey with the trip the jade made to La Venta.",
+    "reasoningSkill": "Use what people left in a floor and what they buried below a drain to tell where they worked and how far goods traveled."
+  },
 };
