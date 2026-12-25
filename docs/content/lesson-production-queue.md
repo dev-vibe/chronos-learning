@@ -107,7 +107,7 @@ Carlin authorized a readiness review across the existing World History roster on
 | 380 | `lesson.india.maurya-and-ashoka` — The Mauryan Empire and Ashoka | 43 | Read an edict beside the consequences of conquest. Ask what a ruler could change by inscription. | — | `Ready` | — |
 | 390 | `lesson.china.qin-unification` — Qin Unification and Its Costs | 44 | Weigh common standards against the labor and coercion required to impose them. | — | `Ready` | — |
 | 400 | `lesson.china.han-state-and-silk-roads` — The Han State and Early Silk Roads | 45 | Connect a frontier decision to the movement of people, goods and ideas. | — | `Ready` | — |
-| 410 | `lesson.china.han-confucian-imperial-synthesis` — Han Synthesis: Classics, Statecraft, and Empire | 46 | Show how rulers and scholars chose texts that shaped education and government. | — | `Ready` | — |
+| 410 | `lesson.china.han-confucian-imperial-synthesis` — Han Synthesis: Classics, Statecraft, and Empire | 46 | Show how rulers and scholars chose texts that shaped education and government. | — | `Active` | — |
 | 420 | `lesson.rome.mediterranean-empire` — Rome's Mediterranean Empire | 47 | Compare the obligations and opportunities of people living in two parts of the empire. | — | `Ready` | — |
 | 430 | `lesson.mesoamerica.teotihuacan-metropolis` — Teotihuacan: A Mesoamerican Metropolis | 48 | Use apartment compounds and trade goods to infer how a city worked and where the evidence runs out. | — | `Ready` | — |
 | 440 | `lesson.christianity.jesus-and-early-movement` — Jesus and the Early Christian Movement | 49 | Distinguish the setting of Roman Judea, the testimony of early texts and the beliefs of different communities. | — | `Ready` | — |
