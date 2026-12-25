@@ -9,13 +9,14 @@ export const wh67Review: LessonPrototypeReview = {
       "sectionId": "section.wh67.story1",
       "kind": "reconstruction",
       "purpose": "A physician and his nephew lean over pages in two different scripts, a pen poised between them.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh67.hero"
     },
     {
       "sectionId": "section.wh67.story3",
       "kind": "evidence",
-      "purpose": "Rebuild the chain from the medical library catalogue. Use one color for surviving manuscripts and another for work known through testimony.",
-      "status": "planned"
+      "purpose": "“A missing book and a missing name” uses a native reading activity in module.wh67.evidence. Use these clues from the US National Library of Medicine to put the three languages in order. Give each a blue mark if its text survives and a gold mark if we know it only from an account. Whose work would you miss if you went by the name on the Arabic page alone?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

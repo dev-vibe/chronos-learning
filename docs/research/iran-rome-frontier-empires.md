@@ -16,37 +16,74 @@ Creates the missing prerequisite for Byzantium and early Islamic expansion.
 
 ## Source ledger
 
-**source.wh54.ref1** · [Synagogue | Dura-Europos: Excavating Antiquity](<https://duraeuropos.artgallery.yale.edu/Synagogue>) · Yale University Art Gallery  
-Synagogue, discovery in the western embankment and ceiling tiles  
-Excavation position and languages. Art styles cross political boundaries.
+**source.wh54.ref1** · [Synagogue | Dura-Europos: Excavating Antiquity](<https://duraeuropos.artgallery.yale.edu/Synagogue>) · 2026-12-25  
+Research and paraphrase only. “Unearthing the Synagogue”, first two paragraphs, house conversion, assembly room and ceiling paragraphs. The 1932–33 discovery north of the western gate, renovations dated 244/45, three rows of biblical paintings, 234 whole or fragmentary tiles and both languages. “Visualizing the Synagogue Wall Paintings”, opening two paragraphs, explains the surviving slope. In Drawings & Photos compare Susan Hopkins cleaning the wall paintings (dura-fi1-01), the north wall (dam-377-01) and the reconstructed Damascus ceiling (y-562-01).
 
-**source.wh54.ref2** · [DURA EUROPOS i. Archaeology and History - Encyclopaedia Iranica](<https://www.iranicaonline.org/articles/dura-europos/dura-europos-i-archaeology-and-history/>) · Encyclopaedia Iranica  
-Roman occupation, caravan hypothesis and Sasanian siege  
-Weighs documents against the caravan-city model. The exact fall year is approximate.
+**source.wh54.ref2** · [DURA EUROPOS i. Archaeology and History - Encyclopaedia Iranica](<https://www.iranicaonline.org/articles/dura-europos/dura-europos-i-archaeology-and-history/>) · 2026-12-25  
+Research and paraphrase only. Pierre Leriche, pp. 589–594. Introduction on the Roman conquest of 165 and siege. In “The Parthian period”, the paragraph on Rostovtzeff’s Caravan Cities weighs earlier growth against administrative documents. It does not rule out trade.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh54.ref3** · [Dura-Europos: Excavating Antiquity · Yale University Art Gallery](<https://duraeuropos.artgallery.yale.edu/>) · 2026-12-25  
+Research and paraphrase only. Opening overview and “Historical Background”, paragraphs on the river plain, ravines, routes, Roman garrison and different places of worship. Siege discussion at the 1932–33 excavation photograph covers the bank, Sasanian tunnels near Tower 19, approximate capture date and survival of painted walls.
+
+**source.wh54.ref4** · [Ceiling Tile with Greek Inscription in Wreath · NYU Institute for the Study of the Ancient World](<https://isaw.nyu.edu/exhibitions/edge-of-empires/highlights/greek-inscription-wreath>) · 2026-12-25  
+Research and paraphrase only. Yale 1933.257, object photograph and dedication commentary. The Greek text asks that Samuel be remembered for his part in the renovations. Aramaic inscriptions give more detail. Photograph © 2011 Yale University Art Gallery.
+
+**source.wh54.ref5** · [Empire, Community and Culture on the Middle Euphrates · Durham University](<https://durham-repository.worktribe.com/OutputFile/1357259#page=18>) · 2026-12-25  
+Research and paraphrase only. Ted Kaizer, manuscript p. 18, discussion of supplies and notes 79–84. Note 82 identifies the December 225 receipt for soldiers’ barley money as P.Dura 129. The supplier is unspecified here.
+
+**source.wh54.ref6** · [Latin Military Papyri of Dura-Europos (P.Dura 55–145) · Cambridge University Press](<https://api.pageplace.de/preview/DT0400.9781009192651_A49234465/preview-9781009192651_A49234465.pdf#page=69>) · 2026-12-25  
+Research and paraphrase only. Giulio Iovine, introduction p. 49, table row P.Dura 129 and note 31, gives the year, purpose and Greek language of the receipt. Introduction pp. 17–18, final siege probably in 256/257, with uncertainty about earlier occupation and civilian departures.
+
+**source.wh54.ref7** · [Byzantine-Iranian Relations · Encyclopaedia Iranica](<https://www.iranicaonline.org/articles/byzantine-iranian-relations/>) · 2026-12-25  
+Research and paraphrase only. Alireza Shapur Shahbazi, part I, introduction on Ardashir’s victory in 224. “Trade”, opening paragraph on regulated crossings and searches at Nisibis.
+
+**source.wh54.ref8** · [Justinian I · Encyclopaedia Iranica](<https://www.iranicaonline.org/articles/justinian-i-flavius-petrus-sabbatius-justinianus/>) · 2026-12-25  
+Research and paraphrase only. Erich Kettenhofen, discussion of the peace of 561/562, treaty articles 3–5. Merchants could trade in designated towns including Nisibis. Envoys and couriers had different rules.
+
+**source.wh54.ref9** · [Egypt iv. Relations in the Sasanian Period · Encyclopaedia Iranica](<https://www.iranicaonline.org/articles/egypt-iv/>) · 2026-12-25  
+Research and paraphrase only. Ruth Altheim-Stiehl, “Sasanian occupation of Egypt”, opening paragraph on the last Sasanian war and the peace under Kavad II in 628. Territorial withdrawals took longer.
 
 ## Claim ledger
 
 **claim.wh54.story1** · interpretation · moderate  
-Excavators digging beside a city gate on the Euphrates River came upon a room full of paintings.  
-source.wh54.ref1
+Distinguish the painted room beside the gate from the city wall itself.  
+source.wh54.ref1, source.wh54.ref3
 
 **claim.wh54.story2** · interpretation · moderate  
-In the third century CE the Roman army held this city, Dura-Europos, in what is now Syria.  
-source.wh54.ref2
+Locate the exposed western approach and introduce the rival rulers.  
+source.wh54.ref1, source.wh54.ref2, source.wh54.ref3, source.wh54.ref7
 
 **claim.wh54.story3** · interpretation · moderate  
-Among the pictures of fruit, flowers and animals are words written in Aramaic and in Greek.  
-source.wh54.ref1
+Use a named dedication to show how one community recorded its work in two languages.  
+source.wh54.ref1, source.wh54.ref3, source.wh54.ref4
 
 **claim.wh54.story4** · interpretation · moderate  
-The river and the roads make it tempting to picture great caravans of merchants passing through Dura all the time.  
-source.wh54.ref2
+Compare what a crossroads suggests with the purchase a military document actually records.  
+source.wh54.ref2, source.wh54.ref3, source.wh54.ref4, source.wh54.ref5, source.wh54.ref6
 
 **claim.wh54.story5** · interpretation · moderate  
-When a Sasanian army threatened Dura, the defenders needed to strengthen the western wall.  
-source.wh54.ref1, source.wh54.ref2
+Explain the defensive bank, then distinguish Dura’s fall from the long history of rivalry and negotiated trade.  
+source.wh54.ref1, source.wh54.ref2, source.wh54.ref3, source.wh54.ref4, source.wh54.ref6, source.wh54.ref7, source.wh54.ref8, source.wh54.ref9
+
+**claim.wh54.clue1** · interpretation · moderate  
+West wall — Start on the left, closest to the city wall. Almost the whole wall of the room survived.  
+source.wh54.ref1, source.wh54.ref3
+
+**claim.wh54.clue2** · interpretation · moderate  
+Side walls — Move toward the right. On both side walls the painted scenes break off along a sloping line.  
+source.wh54.ref1, source.wh54.ref3
+
+**claim.wh54.clue3** · interpretation · moderate  
+East wall — Only the bottom of this wall survived. Where should your finger finish?  
+source.wh54.ref1, source.wh54.ref3
+
+**claim.wh54.clue4** · interpretation · moderate  
+Ceiling — The dig turned up 234 tiles, some whole and some in pieces. Could you trace the same line from those finds alone?  
+source.wh54.ref1, source.wh54.ref3
+
+**claim.wh54.finding** · interpretation · moderate  
+Your finger starts high in the west and ends low in the east. The tiles tell us what people put overhead. The paintings still in place show where the bank ended. It was deepest beside the city wall. The earth that failed to save Dura saved the paintings underneath it.  
+source.wh54.ref1, source.wh54.ref3
 
 ## Central claim support
 
@@ -80,31 +117,60 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 
 ## Section/component storyboard
 
-**1 · Paintings inside a wall** · prose  
-Excavators digging beside a city gate on the Euphrates River came upon a room full of paintings.
+**1 · The buried synagogue** · prose  
+Distinguish the painted room beside the gate from the city wall itself.
 
 **2 · A city between empires** · prose  
-In the third century CE the Roman army held this city, Dura-Europos, in what is now Syria.
+Locate the exposed western approach and introduce the rival rulers.
 
 **3 · Two languages overhead** · prose  
-Among the pictures of fruit, flowers and animals are words written in Aramaic and in Greek.
+Use a named dedication to show how one community recorded its work in two languages.
 
 **4 · Supplies for the soldiers** · prose  
-The river and the roads make it tempting to picture great caravans of merchants passing through Dura all the time.
+Compare what a crossroads suggests with the purchase a military document actually records.
 
-**5 · The siege of Dura** · prose  
-When a Sasanian army threatened Dura, the defenders needed to strengthen the western wall.
+**5 · The siege of Dura** · prose · knowledge · prose  
+Explain the defensive bank, then distinguish Dura’s fall from the long history of rivalry and negotiated trade.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 The ceiling tiles have writing in Greek and Aramaic, so both languages had a place in the building.
+
+## Knowledge Card
+
+**The Synagogue at Dura** · Earth piled against a city wall preserved a Jewish gathering place where people wrote in two languages.
+
+- A Greek inscription inside a painted wreath names Samuel.
+- Other ceiling tiles carry Aramaic writing.
+- Roman soldiers buried the synagogue as they strengthened the city wall against a Sasanian attack.
+- Almost the entire west wall of the room survived. Across the room, only the foot of the east wall remained.
 
 ## Prototype review
 
-Excavators uncover the painted upper bodies of figures emerging from a sloping bank of earth inside the city wall.
+The approved prototype is preserved in the sign-off record below. This draft adds “How high did the earth reach?” to section 5. “How high did the earth reach?” uses a native reading activity in module.wh54.evidence. Picture the room with the city wall on your left. Use these clues from the Yale excavation to trace the top of the surviving paintings in the air. Which end of the room lay deepest under the earth?
 
-Put the Yale excavation view beside the ceiling tiles. Trace which part of the building the bank covered.
+**Evidence limits** · The date of the final siege is approximate. A receipt for barley money cannot establish the volume of long-distance trade. A bilingual ceiling does not prove that everyone read both languages. The text comparison uses the recorded wall heights and the recovered tile count. The ceiling shown in Damascus is reconstructed. Yale’s photograph of Susan Hopkins cleaning the wall is a visual reference only (https://duraeuropos.artgallery.yale.edu/sites/default/files/styles/max_width_320/public/2025-03/dura-fi1-01.jpeg?itok=ugG11LTm). The proposed photo pairing still needs reproduction clearance. No photograph or ancient inscription is reproduced.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh54.hero · The Synagogue at Dura
+
+#### 1. Reasoning and source basis
+
+Excavators uncover the painted upper bodies of figures emerging from a sloping bank of earth inside the city wall. See source.wh54.ref1, source.wh54.ref3.
+
+#### 2. Reference image or reviewed data actually used
+
+Draft reconstruction of the 1932–33 dig at Dura. The team found the synagogue inside the bank of earth. This view imagines the moment the colors came into sight. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh54-hero.png) · Git blob 34b17595068603025ff6e44d0383f1bf63b01fe8.
+
+> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. 1930s archaeological excavation in Dura Europos by the Euphrates, Syrian worker in headcloth from behind kneels over a steep bank of sand and clears a fragment of red and ochre painted plaster from below the earth, dawn light grazing excavation wall, painted figures just hinted by pigment, no exact mural.
+
+#### 4. Draft image
+
+A patch of painted plaster emerges from a sloping bank of earth at the edge of an excavation trench. Rights and final visual review are pending.
 
 ## Final sign-off
 

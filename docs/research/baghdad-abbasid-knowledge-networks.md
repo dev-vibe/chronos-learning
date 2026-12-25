@@ -16,36 +16,51 @@ Explains how knowledge moved and changed across languages rather than assigning 
 
 ## Source ledger
 
-**source.wh67.ref1** · [Islamic Medical Manuscripts: Catalogue - Galen](<https://www.nlm.nih.gov/hmd/arabic/galen.html>) · US National Library of Medicine  
-Galen, On the Usefulness of the Parts, opening and end of book XIV  
-Names the translation sequence and later addition. The Syriac version has been lost.
+**source.wh67.ref1** · [Islamic Medical Manuscripts: Catalogue - Galen](<https://www.nlm.nih.gov/hmd/arabic/galen.html>) · 2026-12-25  
+Research and paraphrase only. MS A 30.1, opening entry for On the Usefulness of the Parts, describes seventeen books, the Greek edition, book XVI, the lost Syriac intermediary, Hubaysh’s translation and Hunayn’s revision. Illustrations and Physical Description identify the summary excerpt and the credit on fol. 209a, line 8, black and red ink, and a probable seventeenth-century date. The opening entry also identifies the Paris parallel.
 
-**source.wh67.ref2** · [Greek Sources in Arabic and Islamic Philosophy](<https://plato.stanford.edu/archives/spr2024/entries/arabic-islamic-greek/>) · Stanford Encyclopedia of Philosophy  
-Section 4, Hunayn, his son and associates  
-Other translation and revision projects. Attribution and survival vary by work.
+**source.wh67.ref2** · [Greek Sources in Arabic and Islamic Philosophy](<https://plato.stanford.edu/archives/spr2024/entries/arabic-islamic-greek/>) · 2026-12-25  
+Research and paraphrase only. Sections 1–2 describe Abbasid Baghdad, its foundation in 762 and translation for caliphs. Section 4 describes Hunayn, his son and associates translating Greek philosophy into Syriac and Arabic.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh67.ref3** · [The user-friendly Galen](<https://www.ncbi.nlm.nih.gov/books/NBK519309/>) · 2026-12-25  
+Research and paraphrase only. Uwe Vagelpohl, chapter 6, Background and Ḥunayn’s translation ethos. Covers paid translation in ninth-century Baghdad, Christian physicians, Syriac-speaking clients, professional incentives to read Galen and the request for simpler phrasing in the separate work On Plethora.
 
 ## Claim ledger
 
 **claim.wh67.story1** · interpretation · moderate  
-A doctor named Hunayn handed his nephew a difficult job.  
-source.wh67.ref1
+A name on a page raises a puzzle about who deserves credit.  
+source.wh67.ref1, source.wh67.ref3
 
 **claim.wh67.story2** · interpretation · moderate  
-Centuries earlier, a Greek-speaking doctor named Galen had written seventeen books on what the parts of the body do.  
-source.wh67.ref1
+A medical student faces a language barrier that more copies alone cannot solve.  
+source.wh67.ref1, source.wh67.ref3
 
 **claim.wh67.story3** · interpretation · moderate  
-Hunayn knew Greek and Syriac, a language used by many Christian scholars in the region.  
-source.wh67.ref1
+Follow the work from Galen to Hunayn to Hubaysh and back to Hunayn.  
+source.wh67.ref1, source.wh67.ref2, source.wh67.ref3
 
 **claim.wh67.story4** · interpretation · moderate  
-Baghdad was the capital of the Abbasid caliphs.  
-source.wh67.ref2
+Connect the people paying for translations with the skills needed to check one.  
+source.wh67.ref1, source.wh67.ref2, source.wh67.ref3
 
 **claim.wh67.story5** · interpretation · moderate  
-A surviving copy of Galen’s work includes an added summary near the end of book fourteen.  
+Return to the page that credits Hunayn and discover another contribution.  
+source.wh67.ref1
+
+**claim.wh67.clue1** · interpretation · moderate  
+Arabic · Leaf 209, front, line 8 — In a copy written in black ink with red headings, this line credits Hunayn as the Arabic translator.  
+source.wh67.ref1
+
+**claim.wh67.clue2** · interpretation · moderate  
+Greek · A printed edition — Scholars published Galen’s Greek text in two volumes in 1907–09.  
+source.wh67.ref1
+
+**claim.wh67.clue3** · interpretation · moderate  
+Syriac · The catalogue’s account — The catalogue says Hubaysh worked from a version his uncle had made. That version is now lost.  
+source.wh67.ref1
+
+**claim.wh67.finding** · interpretation · moderate  
+Greek gets blue, Syriac gets gold and Arabic gets blue. The name on leaf 209 leaves out Hubaysh’s step from Syriac to Arabic. Hunayn translated the Greek into Syriac and later revised his nephew’s Arabic.  
 source.wh67.ref1
 
 ## Central claim support
@@ -80,30 +95,59 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · A doctor checks a translation** · prose  
-A doctor named Hunayn handed his nephew a difficult job.
+A name on a page raises a puzzle about who deserves credit.
 
 **2 · Seventeen books about the body** · prose  
-Centuries earlier, a Greek-speaking doctor named Galen had written seventeen books on what the parts of the body do.
+A medical student faces a language barrier that more copies alone cannot solve.
 
-**3 · Three languages for one work** · prose  
-Hunayn knew Greek and Syriac, a language used by many Christian scholars in the region.
+**3 · Three languages for one work** · prose · knowledge · prose  
+Follow the work from Galen to Hunayn to Hubaysh and back to Hunayn.
 
 **4 · Who paid for the work?** · prose  
-Baghdad was the capital of the Abbasid caliphs.
+Connect the people paying for translations with the skills needed to check one.
 
 **5 · A reader adds a summary** · prose  
-A surviving copy of Galen’s work includes an added summary near the end of book fourteen.
+Return to the page that credits Hunayn and discover another contribution.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 A doctor might catch a word that sounds right but describes the wrong part of the body.
+
+## Knowledge Card
+
+**Whose name belongs on the page?** · A single line credits Hunayn. Following the book across three languages brings his nephew Hubaysh back into the story.
+
+- Galen devoted book sixteen to nerves, veins and arteries.
+- Many of Hunayn’s clients were doctors whose first language was Syriac.
+- One patron asked Hunayn to rewrite a different translation in simpler language.
+- Two Arabic copies preserve a passage from the same summary of Galen’s work.
 
 ## Prototype review
 
-A physician and his nephew lean over pages in two different scripts, a pen poised between them.
+The approved prototype is preserved in the sign-off record below. This draft adds “A missing book and a missing name” to section 3. “A missing book and a missing name” uses a native reading activity in module.wh67.evidence. Use these clues from the US National Library of Medicine to put the three languages in order. Give each a blue mark if its text survives and a gold mark if we know it only from an account. Whose work would you miss if you went by the name on the Arabic page alone?
 
-Rebuild the chain from the medical library catalogue. Use one color for surviving manuscripts and another for work known through testimony.
+**Evidence limits** · The National Library of Medicine dates its copy approximately from physical evidence. The reason for the single credit and the identity of the person who inserted the summary excerpt remain uncertain. The student and the tube example are hypothetical. No patron is assigned to this particular project.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh67.hero · Whose name belongs on the page?
+
+#### 1. Reasoning and source basis
+
+A physician and his nephew lean over pages in two different scripts, a pen poised between them. See source.wh67.ref1, source.wh67.ref3.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined moment in ninth-century Baghdad as Hunayn and Hubaysh compare versions of Galen’s work. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh67-hero.png) · Git blob 39e0adaad8ffdf96c524b6b4fb4227167e7109eb.
+
+> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. 9th century Abbasid Baghdad. Arab Christian physician and his young adult nephew, both West Asian, lean over two manuscripts, a reed pen suspended between them. Oblique papers merge into abstract marks of ink, no writing visible. Light from small high window.
+
+#### 4. Draft image
+
+A physician and his nephew lean over pages in two scripts, a pen poised between them. Rights and final visual review are pending.
 
 ## Final sign-off
 

@@ -16,37 +16,67 @@ A high-leverage case of empire and exchange across East and Central Asia.
 
 ## Source ledger
 
-**source.wh64.ref1** · [Internationalism in the Tang Dynasty (618–907) - The Metropolitan Museum of Art](<https://www.metmuseum.org/it/essays/internationalism-in-the-tang-dynasty-618-906>) · Metropolitan Museum of Art  
-Tribute, dress and Sogdian dance discussion  
-Court exchange and fashion. Some entertainers traveled as gifts and had limited choice.
+**source.wh64.ref2** · [Tang Dynasty (618–907) - The Metropolitan Museum of Art](<https://www.metmuseum.org/essays/tang-dynasty-618-906>) · 2026-12-25  
+Research and paraphrase only. Paragraphs on capital residents, recruitment by examination, Du Fu and the survival of a weakened court after the rebellion.
 
-**source.wh64.ref2** · [Tang Dynasty (618–907) - The Metropolitan Museum of Art](<https://www.metmuseum.org/essays/tang-dynasty-618-906>) · Metropolitan Museum of Art  
-Chang’an, examinations and eighth-century poets through An Lushan  
-Military and literary setting. Related essays from one museum require independent corroboration for precise claims.
+**source.wh64.ref9** · [Heather Colburn Clydesdale, Internationalism in the Tang Dynasty (618–907) · The Metropolitan Museum of Art](<https://www.metmuseum.org/essays/internationalism-in-the-tang-dynasty-618-906>) · 2026-12-25  
+Research and paraphrase only. Opening discussion of tribute names Samarkand indigo, Tibetan wool and performers. The following passages cover military protection of trade, elite clothing in tomb art, the Sogdian dance and Xuanzang’s return.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh64.ref3** · [Julie Bellemare and Judith A. Lerner, The Sogdians Abroad · Smithsonian](<https://sogdians.si.edu/the-sogdians-abroad/>) · 2026-12-25  
+Research and paraphrase only. Opening poem by Bo Juyi (Bai Juyi) and commentary after figure 1 describe the spinning dancer, comparison to a wheel and court officials learning the dance. Poetic exaggeration supplies the image.
+
+**source.wh64.ref4** · [Horse groom · The Metropolitan Museum of Art](<https://www.metmuseum.org/art/collection/search/42383>) · 2026-12-25  
+Research and paraphrase only. Object description of the Tang earthenware groom, late seventh to first half of the eighth century. The short coat and trousers inside knee-high boots support a close observation of riding dress.
+
+**source.wh64.ref5** · [Inaba Minoru, Arab Soldiers in China at the Time of the An-Shi Rebellion · Memoirs of the Toyo Bunko 68](<https://toyo-bunko.repo.nii.ac.jp/record/3149/files/Memoirs68_Inaba.pdf>) · 2026-12-25  
+Research and paraphrase only. Section 1, opening paragraph lists An Lushan’s simultaneous commissions at Pinglu, Fanyang and Hedong, his revolt in 755 and the emperor’s flight the next year. The activity turns those appointments into an imagined map exercise.
+
+**source.wh64.ref6** · [Richard von Glahn, The Economic History of China · Cambridge University Press](<https://www.cambridge.org/core/books/abs/economic-history-of-china/economic-transformation-in-the-tangsong-transition-755-to-1127/55D49F02EE80100AC5A4D9FA3CC04FA1>) · 2026-12-25  
+Research and paraphrase only. Chapter 6, opening summary dates the capture of Chang’an to 756 and defeat of the rebellion to 763, and identifies Uyghur aid and the survival of regional military power.
+
+**source.wh64.ref7** · [Paul Rouzer, Du Fu’s View in Springtime, Couplet Three · Columbia University, Asia for Educators](<https://video.afe.easia.columbia.edu/playlist/tang-poets-du-fu/view-in-springtime-couplet-three/>) · 2026-12-25  
+Research and paraphrase only. Translation and commentary on lines 5–6 explain beacon signals between troops and the high value of family letters. The lesson paraphrases the contrast.
+
+**source.wh64.ref8** · [Selected Poems by Du Fu · Columbia University, Asia for Educators](<https://afe.easia.columbia.edu/ps/china/dufu_selected.pdf>) · 2026-12-25  
+Research and paraphrase only. Study question 3 places Du Fu in Chang’an as a prisoner of the rebels when he wrote the spring poem.
 
 ## Claim ledger
 
 **claim.wh64.story1** · interpretation · moderate  
-A dancer could spin so fast that the watching crowd had trouble following the movement.  
-source.wh64.ref1
+The Sogdian Whirl became so popular at the Tang court that officials learned the steps themselves.  
+source.wh64.ref9, source.wh64.ref3
 
 **claim.wh64.story2** · interpretation · moderate  
-Chang’an was the capital of a vast empire.  
-source.wh64.ref1, source.wh64.ref2
+Trade, Buddhist journeys and gifts between rulers brought people to Chang’an for different reasons.  
+source.wh64.ref9, source.wh64.ref2
 
 **claim.wh64.story3** · interpretation · moderate  
-People who spent long hours on horseback had good reasons to wear high boots and short tunics.  
-source.wh64.ref1
+Tang tomb art shows how riding clothes from farther west became fashionable among wealthy people in China.  
+source.wh64.ref9, source.wh64.ref4
 
 **claim.wh64.story4** · interpretation · moderate  
-Some men studied for difficult exams in hopes of winning jobs as officials.  
-source.wh64.ref2
+Defending distant borders put large armies under the orders of commanders far from Chang’an.  
+source.wh64.ref9, source.wh64.ref2, source.wh64.ref5, source.wh64.ref6
 
 **claim.wh64.story5** · interpretation · moderate  
-In 755 one of those commanders, An Lushan, turned his army against the court.  
-source.wh64.ref2
+An Lushan used his frontier troops to attack the Tang court, and the war left northern commanders with lasting power.  
+source.wh64.ref2, source.wh64.ref5, source.wh64.ref6, source.wh64.ref7, source.wh64.ref8
+
+**claim.wh64.clue1** · interpretation · moderate  
+Pinglu — An Lushan  
+source.wh64.ref5
+
+**claim.wh64.clue2** · interpretation · moderate  
+Fanyang — An Lushan  
+source.wh64.ref5
+
+**claim.wh64.clue3** · interpretation · moderate  
+Hedong — An Lushan  
+source.wh64.ref5
+
+**claim.wh64.finding** · interpretation · moderate  
+One name fills all three jobs. The map divides the land into three parts, but one man could give orders to the soldiers in all three.  
+source.wh64.ref5
 
 ## Central claim support
 
@@ -81,30 +111,59 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · A dance from the west** · prose  
-A dancer could spin so fast that the watching crowd had trouble following the movement.
+The Sogdian Whirl became so popular at the Tang court that officials learned the steps themselves.
 
 **2 · Visitors to Chang’an** · prose  
-Chang’an was the capital of a vast empire.
+Trade, Buddhist journeys and gifts between rulers brought people to Chang’an for different reasons.
 
 **3 · Clothes fit for riding** · prose  
-People who spent long hours on horseback had good reasons to wear high boots and short tunics.
+Tang tomb art shows how riding clothes from farther west became fashionable among wealthy people in China.
 
-**4 · Serving the emperor** · prose  
-Some men studied for difficult exams in hopes of winning jobs as officials.
+**4 · Serving the emperor** · prose · knowledge · prose  
+Defending distant borders put large armies under the orders of commanders far from Chang’an.
 
 **5 · A commander turns rebel** · prose  
-In 755 one of those commanders, An Lushan, turned his army against the court.
+An Lushan used his frontier troops to attack the Tang court, and the war left northern commanders with lasting power.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 A wealthy person living in Chang’an might simply have liked the fashion.
+
+## Knowledge Card
+
+**Chang’an under the Tang** · The roads to the Tang capital helped a dance catch on at court. Guarding the empire gave distant generals the power to challenge its rulers.
+
+- Bai Juyi described a dancer whirling so fast that a carriage wheel seemed slow.
+- Wealthy men and women in Tang China wore high boots and short tunics.
+- An Lushan commanded three frontier districts when he rebelled in 755.
+- Du Fu imagined a letter from home worth a fortune in gold during the war.
 
 ## Prototype review
 
-A Central Asian performer whirls in a flaring tunic while musicians keep time in a crowded Chang’an courtyard.
+The approved prototype is preserved in the sign-off record below. This draft adds “Three commands, how many commanders?” to section 4. “Three commands, how many commanders?” uses a native reading activity in module.wh64.evidence. Imagine a map with three frontier districts marked on it. Their names are Pinglu, Fanyang and Hedong. A friend says, “If one commander disobeys the emperor, the other two can stop him.” What would you check before you trusted that plan?
 
-Pair the evidence for imported riding dress with a map of roads and frontier commands. Ask how the same routes carried fashions and military news.
+**Evidence limits** · Bai Juyi’s poem imagines court fashion. It cannot measure the dancer’s speed or tell us whether any particular performer traveled willingly. Tomb art favours wealthy patrons. The three commands explain An Lushan’s military reach, while the reasons he rebelled lie beyond this lesson. The map exercise and messenger dilemma are hypothetical.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh64.hero · Chang’an under the Tang
+
+#### 1. Reasoning and source basis
+
+A Central Asian performer whirls in a flaring tunic while musicians keep time in a crowded Chang’an courtyard. See source.wh64.ref9, source.wh64.ref3.
+
+#### 2. Reference image or reviewed data actually used
+
+A Tang poet compared the speed of a dancer to a turning wheel. This performance in Chang’an is imagined. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh64-hero.png) · Git blob 378beace586aea9df238d6e2a38d42b6d433497d.
+
+> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. 8th-century Chang'an during the Tang. In a crowded Chinese courtyard a Sogdian dancer whirls, sleeves and flaring vermilion Central Asian tunic tracing an arc across the light. Seated musicians with drums and pear-shaped lute keep time under grey tiled eaves, audience dressed in Tang silks.
+
+#### 4. Draft image
+
+A dancer spins in a courtyard while musicians play for the crowd. Rights and final visual review are pending.
 
 ## Final sign-off
 

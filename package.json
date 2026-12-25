@@ -27,7 +27,10 @@
     "test:domain": "vitest run tests/domain tests/content tests/legacy tests/lesson",
     "test:hero-delivery": "node scripts/verify-hero-delivery.mjs",
     "test": "vitest run",
-    "typecheck:chronos": "tsc --noEmit -p tsconfig.chronos.json"
+    "typecheck:chronos": "tsc --noEmit -p tsconfig.chronos.json",
+    "review:art": "node scripts/media/review-openings.mjs",
+    "predev": "npm run review:art",
+    "prebuild": "npm run review:art"
   },
   "dependencies": {
     "@fontsource/inter": "^5.2.8",

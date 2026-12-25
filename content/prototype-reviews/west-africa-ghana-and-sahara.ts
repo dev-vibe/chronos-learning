@@ -9,13 +9,14 @@ export const wh66Review: LessonPrototypeReview = {
       "sectionId": "section.wh66.story1",
       "kind": "reconstruction",
       "purpose": "A donkey carrying blocks of salt stops near a well as a merchant counts out a fee.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh66.hero"
     },
     {
-      "sectionId": "section.wh66.story1",
+      "sectionId": "section.wh66.story4",
       "kind": "evidence",
-      "purpose": "Read the salt rates beside the passage about the royal claim to nuggets. Which income relies on a road, and which on a rule about gold?",
-      "status": "planned"
+      "purpose": "“Two donkeys and a nugget” uses a native reading activity in module.wh66.evidence. Two loaded donkeys enter Ghana together. One leaves its salt with a local buyer. The other carries its salt out of Ghana. That day a miner in Ghana finds a gold nugget. Under al-Bakri’s rules, what could the king collect? What would he lose if both donkeys went around Ghana instead?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

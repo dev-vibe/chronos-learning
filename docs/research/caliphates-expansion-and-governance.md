@@ -16,37 +16,55 @@ Explains rapid political change without reducing it to battle or conversion.
 
 ## Source ledger
 
-**source.wh65.ref1** · [The Globe-trotting Coin - The Metropolitan Museum of Art](<https://www.metmuseum.org/zh/perspectives/globetrotting-coin>) · Metropolitan Museum of Art  
-99.35.2386, obverse, reverse and administrative reforms  
-Official imagery and language of a Syrian dinar. No measure of local conversion.
+**source.wh65.ref1** · [The Globe-trotting Coin - The Metropolitan Museum of Art](<https://www.metmuseum.org/zh/perspectives/globetrotting-coin>) · 2026-12-25  
+Research and paraphrase only. Fatima Quraishi, opening discussion of the Byzantine solidus and paragraphs on Met 99.35.2386. Gold purity explains continued circulation in Syria. The Syrian dinar dates to AH 79 and links Arabic inscriptions with Abd al-Malik’s reforms.
 
-**source.wh65.ref2** · [On the Road to Heaven: Taxation, Conversions, and the Coptic-Muslim Socioeconomic Gap in Medieval Egypt | The Journal of Economic History | Cambridge Core](<https://www.cambridge.org/core/journals/journal-of-economic-history/article/on-the-road-to-heaven-taxation-conversions-and-the-copticmuslim-socioeconomic-gap-in-medieval-egypt/3407860149F95ACC44E489D1D7F526FB>) · Journal of Economic History  
-Opening Egyptian order and discussion of rival readings of papyri  
-Tax incentive hypothesis, regional evidence and uncertainty over chronology.
+**source.wh65.ref2** · [On the Road to Heaven: Taxation, Conversions, and the Coptic-Muslim Socioeconomic Gap in Medieval Egypt | The Journal of Economic History | Cambridge Core](<https://www.cambridge.org/core/journals/journal-of-economic-history/article/on-the-road-to-heaven-taxation-conversions-and-the-copticmuslim-socioeconomic-gap-in-medieval-egypt/3407860149F95ACC44E489D1D7F526FB>) · 2026-12-25  
+Research and paraphrase only. Mohamed Saleh, opening epigraph and introduction, pp. 394–397. The letter dated March 3, 644 reports a governor’s order and Athanasios’s worry. The introduction covers the conquest, liability of free adult Coptic men, proposed effects of exemption and competing readings of papyri on conversion dates.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh65.ref3** · [The Birth of Islam](<https://www.metmuseum.org/essays/the-birth-of-islam>) · 2026-12-25  
+Research and paraphrase only. Suzan Yalman, paragraphs on Muhammad’s death and the conquests. The first four caliphs led the Muslim community after 632 and their armies took Syria and Egypt from Byzantium.
+
+**source.wh65.ref4** · [Dinar, dated 79 AH/698–99 CE](<https://www.metmuseum.org/art/collection/search/453447>) · 2026-12-25  
+Research and paraphrase only. Met object 99.35.2386, overview and Artwork Details. The gold reform dates to 696–97. The entry identifies the profession of faith, the coin’s Syrian origin, its 2.1 cm diameter and its date.
 
 ## Claim ledger
 
 **claim.wh65.story1** · interpretation · moderate  
-Turn over a little gold coin made in Syria in 698 or 699 CE.  
-source.wh65.ref1
+Use two kinds of gold money to ask whose beliefs a coin reveals.  
+source.wh65.ref1, source.wh65.ref4
 
 **claim.wh65.story2** · interpretation · moderate  
-After Muhammad died in 632, leaders called caliphs took charge of the growing Muslim community.  
-source.wh65.ref1, source.wh65.ref2
+Explain how a mainly Christian population came under Muslim rule in the 640s.  
+source.wh65.ref2, source.wh65.ref3
 
 **claim.wh65.story3** · interpretation · moderate  
-Decades after those conquests, the caliph Abd al-Malik made changes that people could notice even if they lived far from his court.  
-source.wh65.ref1
+Connect the caliph’s choice of language and design to a trader’s reasons for taking gold.  
+source.wh65.ref1, source.wh65.ref4
 
 **claim.wh65.story4** · interpretation · moderate  
-In Egypt, people still had to work out how much of their money would go to the government.  
+Identify the pressure a yearly charge could put on a household.  
 source.wh65.ref2
 
 **claim.wh65.story5** · interpretation · moderate  
-Historians have studied old tax papers to see how much that mattered.  
-source.wh65.ref2
+Weigh a possible reason for conversion against what the surviving records can establish.  
+source.wh65.ref1, source.wh65.ref2
+
+**claim.wh65.clue1** · interpretation · moderate  
+A letter from Hermopolis — On March 3, 644 CE, Athanasios wrote to his assistant Shenoute that the governor had ordered a tax collected from individuals.  
+source.wh65.ref1, source.wh65.ref2, source.wh65.ref4
+
+**claim.wh65.clue2** · interpretation · moderate  
+A gold dinar from Syria — The coin bears the year 79 in the Islamic calendar. That year overlapped 698 and 699 CE.  
+source.wh65.ref1, source.wh65.ref2, source.wh65.ref4
+
+**claim.wh65.clue3** · interpretation · moderate  
+A change at the mint — Caliph Abd al-Malik introduced gold coins with writing in place of figures in 696 or 697 CE.  
+source.wh65.ref1, source.wh65.ref2, source.wh65.ref4
+
+**claim.wh65.finding** · interpretation · moderate  
+Change the label. The governor ordered the tax more than fifty years before this coin existed. The dinar shows the caliph’s later choice of design. A better label would be “Two ways rulers reached into people’s purses.”  
+source.wh65.ref1, source.wh65.ref2, source.wh65.ref4
 
 ## Central claim support
 
@@ -81,30 +99,59 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · Words on a gold coin** · prose  
-Turn over a little gold coin made in Syria in 698 or 699 CE.
+Use two kinds of gold money to ask whose beliefs a coin reveals.
 
-**2 · Armies leave Arabia** · prose  
-After Muhammad died in 632, leaders called caliphs took charge of the growing Muslim community.
+**2 · Armies leave Arabia** · prose · knowledge · prose  
+Explain how a mainly Christian population came under Muslim rule in the 640s.
 
 **3 · A ruler changes the money** · prose  
-Decades after those conquests, the caliph Abd al-Malik made changes that people could notice even if they lived far from his court.
+Connect the caliph’s choice of language and design to a trader’s reasons for taking gold.
 
 **4 · Taxes in Egypt** · prose  
-In Egypt, people still had to work out how much of their money would go to the government.
+Identify the pressure a yearly charge could put on a household.
 
 **5 · Choosing a religion** · prose  
-Historians have studied old tax papers to see how much that mattered.
+Weigh a possible reason for conversion against what the surviving records can establish.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 She could take the coin in payment and spend it even if she worshipped differently from the ruler.
+
+## Knowledge Card
+
+**Whose faith is on the coin?** · A new ruler could change what people owed and what their money looked like while families kept their faith for generations.
+
+- Arab armies took Egypt from the Byzantine Empire in the 640s.
+- Athanasios, a Coptic Christian, headed the district of Hermopolis.
+- Byzantine gold stayed in use in Syria after the conquest.
+- A Syrian dinar made in 698 or 699 carries Arabic writing on both sides.
 
 ## Prototype review
 
-A money changer holds a newly minted gold dinar over a palmful of older portrait coins in Syria.
+The approved prototype is preserved in the sign-off record below. This draft adds “Could this dinar have paid the tax that year?” to section 2. “Could this dinar have paid the tax that year?” uses a native reading activity in module.wh65.evidence. Decide whether to keep this museum label or replace it. “An Egyptian taxpayer could have used this dinar the year the governor issued the order.” Compare the dates. Who ordered the tax, and who chose the coin design?
 
-Compare the mint date of Met 99.35.2386 with the tax order quoted in the Egyptian study. Whose decision does each record?
+**Evidence limits** · The money changer, cloth purchase and neighbors are imagined examples. The letter date follows Saleh’s epigraph. It reports an order, not a payment. Neither the coin nor the letter establishes private motives or rates of conversion. The proposed effect of taxation in Egypt cannot be assumed for other provinces.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh65.hero · Whose faith is on the coin?
+
+#### 1. Reasoning and source basis
+
+A money changer holds a newly minted gold dinar over a palmful of older portrait coins in Syria. See source.wh65.ref1, source.wh65.ref4.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined exchange in Syria around 699 CE. The new dinar carried Arabic writing on both sides. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh65-hero.png) · Git blob 3c1a4009f4fa5ed9c7d0c6f00096c8e4aeea6849.
+
+> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Syria around 700 CE. Close side view in a sunlit early Islamic market of Syrian money changer studying a coin against a palmful of older gold coins; oblique edges and glints only, no exact replica or writing, loose weave linen, faces absorbed.
+
+#### 4. Draft image
+
+A money changer holds a new gold dinar above older coins bearing portraits in the other hand. Rights and final visual review are pending.
 
 ## Final sign-off
 

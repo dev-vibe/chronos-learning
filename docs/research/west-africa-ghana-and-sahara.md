@@ -16,37 +16,55 @@ Explains West African state formation through trade without treating outside con
 
 ## Source ledger
 
-**source.wh66.ref1** · [Al-Bakri on West Africa](<https://jjcweb.jjay.cuny.edu/history/worldspring09/paperdemo/albakriunderline.html>) · John Jay College, CUNY, after J. F. P. Hopkins  
-Extract from pp. 78–87, two towns and donkey-load rates  
-Translated geographical account. Reported prices and royal claims, no audited receipts.
+**source.wh66.ref1** · [Al-Bakri on West Africa](<https://jjcweb.jjay.cuny.edu/history/worldspring09/paperdemo/albakriunderline.html>) · 2026-12-25  
+Research and paraphrase only. J. F. P. Hopkins translation, edited excerpt from pp. 78–87. The opening paragraphs of “Ghana and the Customs of its Inhabitants” describe wells, vegetable gardens, twelve mosques, the royal court and houses between the towns. The salt and gold paragraphs give the entry and exit rates per load and distinguish royal nuggets from gold dust.
 
-**source.wh66.ref2** · [The Trans-Saharan Gold Trade (7th–14th Century) - The Metropolitan Museum of Art](<https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century>) · Metropolitan Museum of Art  
-Gold Trade and the Kingdom of Ancient Ghana  
-Places the Soninke polity in the wider exchange. Uses the same medieval account for court details.
+**source.wh66.ref2** · [The Trans-Saharan Gold Trade (7th–14th Century) - The Metropolitan Museum of Art](<https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century>) · 2026-12-25  
+Research and paraphrase only. “Gold Trade and the Kingdom of Ancient Ghana” describes annual camel caravans from the eighth century, the Soninke polity, Saharan salt, demand for gold to mint coins and Bambuk gold. “Gold Trade and the Mali Empire” identifies Ghana’s control of Audaghost by 1050 and the later shift in routes.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh66.ref3** · [David C. Conrad, Empires of Medieval West Africa: Ghana, Mali, and Songhay](<https://sahistory.org.za/sites/default/files/archive-files3/david_c._conrad_empires_of_medieval_west_africabook4me.org_.pdf#page=68>) · 2026-12-25  
+Research and paraphrase only. Chapter 4, “The Soninke People of the Ghana Empire,” printed p. 67. Places the Soninke in the Sahel, dates al-Bakri’s work to 1067–68 and explains his reliance on traders’ reports and earlier texts while writing in Spain.
+
+**source.wh66.ref4** · [Reconnecting the Forest, Savanna, and Sahel in West Africa: The Sociopolitical Implications of a Long-Networked Past](<https://link.springer.com/article/10.1007/s10814-024-09201-w>) · 2026-12-25  
+Research and paraphrase only. “Aspirational Kingdoms of Ghana (Wagadu), Gao, and the Mercantile Cities in the Niger Bend” discusses the competing locations for Ghana’s center, trade through Koumbi Saleh, water on its routes and the Bambuk goldfields.
 
 ## Claim ledger
 
 **claim.wh66.story1** · interpretation · moderate  
-A merchant bringing a donkey loaded with salt into the kingdom of Ghana owed the king one gold dinar.  
-source.wh66.ref1
+Al-Bakri reported that Ghana’s king charged one gold dinar per donkey-load of salt entering the kingdom and two more when it left.  
+source.wh66.ref1, source.wh66.ref3
 
 **claim.wh66.story2** · interpretation · moderate  
-Ancient Ghana lay hundreds of miles northwest of the modern country with that name.  
-source.wh66.ref2
+Ghana’s Soninke rulers controlled trading stops between Saharan salt sources and West African goldfields.  
+source.wh66.ref2, source.wh66.ref3, source.wh66.ref4
 
 **claim.wh66.story3** · interpretation · moderate  
-A merchant could buy salt in the desert and sell it to people farther south who needed it for food.  
-source.wh66.ref1, source.wh66.ref2
+Access to water influenced which routes merchants could take and where rulers could collect fees.  
+source.wh66.ref1, source.wh66.ref2, source.wh66.ref4
 
 **claim.wh66.story4** · interpretation · moderate  
-Al-Bakri described the capital as two towns.  
-source.wh66.ref1
+Al-Bakri’s secondhand description of Ghana’s capital connects wells and gardens with a pair of closely linked towns.  
+source.wh66.ref1, source.wh66.ref3, source.wh66.ref4
 
 **claim.wh66.story5** · interpretation · moderate  
-According to al-Bakri, people traded gold dust while the king claimed the big nuggets for himself.  
+The king’s reported claim to gold nuggets worked differently from his fees on passing salt loads.  
 source.wh66.ref1, source.wh66.ref2
+
+**claim.wh66.clue1** · interpretation · moderate  
+Salt arriving — The king charges one gold dinar for each donkey-load entering Ghana.  
+source.wh66.ref1
+
+**claim.wh66.clue2** · interpretation · moderate  
+Salt leaving — Each load carried out costs another two dinars. An empty donkey owes no salt fee.  
+source.wh66.ref1
+
+**claim.wh66.clue3** · interpretation · moderate  
+Gold from a local mine — The king claims nuggets found in his lands. People can keep the gold dust.  
+source.wh66.ref1
+
+**claim.wh66.finding** · interpretation · moderate  
+The king could claim four dinars and a nugget. Both loads owe the entry fee, but only one owes the exit fee. The detour costs the king all four dinars. His claim to the nugget still stands because it depends on where the miner found it and what form the gold took.  
+source.wh66.ref1
 
 ## Central claim support
 
@@ -82,30 +100,59 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · Paying for the same salt twice** · prose  
-A merchant bringing a donkey loaded with salt into the kingdom of Ghana owed the king one gold dinar.
+Al-Bakri reported that Ghana’s king charged one gold dinar per donkey-load of salt entering the kingdom and two more when it left.
 
 **2 · Between desert and grassland** · prose  
-Ancient Ghana lay hundreds of miles northwest of the modern country with that name.
+Ghana’s Soninke rulers controlled trading stops between Saharan salt sources and West African goldfields.
 
 **3 · The value of a well** · prose  
-A merchant could buy salt in the desert and sell it to people farther south who needed it for food.
+Access to water influenced which routes merchants could take and where rulers could collect fees.
 
-**4 · Two towns near each other** · prose  
-Al-Bakri described the capital as two towns.
+**4 · Two towns near each other** · prose · knowledge · prose  
+Al-Bakri’s secondhand description of Ghana’s capital connects wells and gardens with a pair of closely linked towns.
 
 **5 · Gold dust and nuggets** · prose  
-According to al-Bakri, people traded gold dust while the king claimed the big nuggets for himself.
+The king’s reported claim to gold nuggets worked differently from his fees on passing salt loads.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 Merchants might use a different road and avoid the stop where the king collected fees.
+
+## Knowledge Card
+
+**Paying for the same salt twice** · How could Ghana’s king earn gold from salt someone else dug up?
+
+- Ancient Ghana lay far northwest of the modern country of Ghana.
+- Caravans carried Saharan salt south and West African gold north.
+- Al-Bakri described wells that supplied drinking water and watered vegetable gardens.
+- The king reportedly claimed gold nuggets while people could trade gold dust.
 
 ## Prototype review
 
-A donkey carrying blocks of salt stops near a well as a merchant counts out a fee.
+The approved prototype is preserved in the sign-off record below. This draft adds “Two donkeys and a nugget” to section 4. “Two donkeys and a nugget” uses a native reading activity in module.wh66.evidence. Two loaded donkeys enter Ghana together. One leaves its salt with a local buyer. The other carries its salt out of Ghana. That day a miner in Ghana finds a gold nugget. Under al-Bakri’s rules, what could the king collect? What would he lose if both donkeys went around Ghana instead?
 
-Read the salt rates beside the passage about the royal claim to nuggets. Which income relies on a road, and which on a rule about gold?
+**Evidence limits** · The merchant’s two offers, the decision about water and the two-donkey puzzle are hypothetical. Al-Bakri’s reported rules cannot establish actual collections or the precise location of a toll. Follow Conrad on al-Bakri’s sources and the archaeological review on the disputed capital location despite the Met essay’s suggestion of a visit to Kumbi Saleh. Saharan salt had local alternatives.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh66.hero · Paying for the same salt twice
+
+#### 1. Reasoning and source basis
+
+A donkey carrying blocks of salt stops near a well as a merchant counts out a fee. See source.wh66.ref1, source.wh66.ref3.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined stop in Ghana’s western Sahel around 1068. Al-Bakri reckoned the salt fee by the donkey-load. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh66-hero.png) · Git blob 5e4f2ff9bf81c81ed7580406a9457804ae212c82.
+
+> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Medieval West African Sahel near Ghana kingdom around 1050 CE. A loaded donkey with tied blocks of pale rock salt stops at a well in reddish dust. Two local West African traders in loose woven cloth count out a toll in the center, no modern currency. Silvery grey sky.
+
+#### 4. Draft image
+
+A merchant counts out a fee beside a well while a donkey waits with blocks of salt strapped to its back. Rights and final visual review are pending.
 
 ## Final sign-off
 

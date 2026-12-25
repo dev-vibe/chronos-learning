@@ -9,13 +9,14 @@ export const wh64Review: LessonPrototypeReview = {
       "sectionId": "section.wh64.story1",
       "kind": "reconstruction",
       "purpose": "A Central Asian performer whirls in a flaring tunic while musicians keep time in a crowded Chang’an courtyard.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh64.hero"
     },
     {
       "sectionId": "section.wh64.story4",
       "kind": "evidence",
-      "purpose": "Pair the evidence for imported riding dress with a map of roads and frontier commands. Ask how the same routes carried fashions and military news.",
-      "status": "planned"
+      "purpose": "“Three commands, how many commanders?” uses a native reading activity in module.wh64.evidence. Imagine a map with three frontier districts marked on it. Their names are Pinglu, Fanyang and Hedong. A friend says, “If one commander disobeys the emperor, the other two can stop him.” What would you check before you trusted that plan?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

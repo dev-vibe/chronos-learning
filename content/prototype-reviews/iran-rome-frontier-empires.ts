@@ -9,13 +9,14 @@ export const wh54Review: LessonPrototypeReview = {
       "sectionId": "section.wh54.story1",
       "kind": "reconstruction",
       "purpose": "Excavators uncover the painted upper bodies of figures emerging from a sloping bank of earth inside the city wall.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh54.hero"
     },
     {
       "sectionId": "section.wh54.story5",
       "kind": "evidence",
-      "purpose": "Put the Yale excavation view beside the ceiling tiles. Trace which part of the building the bank covered.",
-      "status": "planned"
+      "purpose": "“How high did the earth reach?” uses a native reading activity in module.wh54.evidence. Picture the room with the city wall on your left. Use these clues from the Yale excavation to trace the top of the surviving paintings in the air. Which end of the room lay deepest under the earth?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

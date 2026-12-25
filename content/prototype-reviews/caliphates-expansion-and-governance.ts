@@ -9,13 +9,14 @@ export const wh65Review: LessonPrototypeReview = {
       "sectionId": "section.wh65.story1",
       "kind": "reconstruction",
       "purpose": "A money changer holds a newly minted gold dinar over a palmful of older portrait coins in Syria.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh65.hero"
     },
     {
       "sectionId": "section.wh65.story2",
       "kind": "evidence",
-      "purpose": "Compare the mint date of Met 99.35.2386 with the tax order quoted in the Egyptian study. Whose decision does each record?",
-      "status": "planned"
+      "purpose": "“Could this dinar have paid the tax that year?” uses a native reading activity in module.wh65.evidence. Decide whether to keep this museum label or replace it. “An Egyptian taxpayer could have used this dinar the year the governor issued the order.” Compare the dates. Who ordered the tax, and who chose the coin design?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

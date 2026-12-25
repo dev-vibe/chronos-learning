@@ -16,37 +16,55 @@ Provides prerequisite context for later warrior rule and Japanese cultural produ
 
 ## Source ledger
 
-**source.wh63.ref1** · [History - 東大寺](<https://www.todaiji.or.jp/en/history/>) · Tōdai-ji  
-Origins, edicts of 741 and 743, completion in 749 and dedication in 752  
-Temple institutional chronology. The present building has undergone rebuilding.
+**source.wh63.ref1** · [History - 東大寺](<https://www.todaiji.or.jp/en/history/>) · 2026-12-25  
+Research and paraphrase only. Opening four paragraphs describe the 741 and 743 orders, the 749 completion and 752 dedication, and Tōdai-ji’s role as chief temple and training center. Later paragraphs document restorations.
 
-**source.wh63.ref2** · [Japan, 500–1000 A.D. | Chronology | Heilbrunn Timeline of Art History | The Metropolitan Museum of Art](<https://www.metmuseum.org/ja/toah/ht/06/eaj.html>) · Metropolitan Museum of Art  
-Baekje tradition, 710 Nara and 712 Kojiki entries  
-Transmission, court writing and city plan. A diplomatic account marks one channel.
+**source.wh63.ref2** · [Japan, 500–1000 A.D. | Chronology | Heilbrunn Timeline of Art History | The Metropolitan Museum of Art](<https://www.metmuseum.org/ja/toah/ht/06/eaj.html>) · 2026-12-25  
+Research and paraphrase only. Key Events for 538, 710, ca. 728 and 743 discuss the Baekje tradition, earlier contacts, Nara’s grid and open edges, the scribe exam and the seated bronze figure.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh63.ref3** · [8th century | Tōdai-ji](<https://www.todaiji.or.jp/en/history/narajidai/>) · 2026-12-25  
+Research and paraphrase only. The paragraphs on Shōmu’s orders explain the outbreaks and rebellions, prayers for the provinces and his hope for living things. Closing paragraphs give eight casting stages over three years, the hall date of 751, the dedication and Gyōki’s fundraising and lifespan.
+
+**source.wh63.ref4** · [Statuette of Buddha Sitting on Engraved Throne | The Metropolitan Museum of Art](<https://www.metmuseum.org/art/collection/search/57573>) · 2026-12-25  
+Research and paraphrase only. The introductory commentary quotes the Nihon Shoki gift list and explains its uncertain historicity. The tenth-century object on the page is separate from the traditional gift.
 
 ## Claim ledger
 
 **claim.wh63.story1** · interpretation · moderate  
-In 752 CE people gathered at a temple in Nara, the capital of Japan, to dedicate an enormous bronze Buddha.  
-source.wh63.ref1
+Gyōki gathered donations for the Great Buddha but missed its dedication.  
+source.wh63.ref1, source.wh63.ref2, source.wh63.ref3
 
 **claim.wh63.story2** · interpretation · moderate  
-Generations earlier, according to an old account, a ruler of Baekje on the Korean peninsula sent gifts to Japan.  
-source.wh63.ref2
+An account of royal gifts preserves one of several routes by which people in Japan learned about Buddhism.  
+source.wh63.ref2, source.wh63.ref4
 
 **claim.wh63.story3** · interpretation · moderate  
-When Japanese rulers established their capital at Nara in 710, they looked across the sea again.  
+Nara’s planners borrowed a street grid from Tang China and made their own choices at the city limits.  
 source.wh63.ref2
 
 **claim.wh63.story4** · interpretation · moderate  
-In 741 Emperor Shōmu called for monasteries across Japan.  
-source.wh63.ref1
+Shōmu gave religious communities across Japan a shared task after years of disease and rebellion.  
+source.wh63.ref1, source.wh63.ref3
 
 **claim.wh63.story5** · interpretation · moderate  
-Two years later Shōmu ordered the Great Buddha itself.  
-source.wh63.ref1
+The years between the bronze casting and the ceremony explain Gyōki’s absence.  
+source.wh63.ref1, source.wh63.ref3
+
+**claim.wh63.clue1** · interpretation · moderate  
+The dedication — The ceremony took place the year after builders finished the hall in 751.  
+source.wh63.ref1, source.wh63.ref3
+
+**claim.wh63.clue2** · interpretation · moderate  
+The order — Shōmu announced the statue two years after his order for provincial monasteries.  
+source.wh63.ref1, source.wh63.ref3
+
+**claim.wh63.clue3** · interpretation · moderate  
+The last casting — The bronze figure was complete two years before its hall was ready.  
+source.wh63.ref1, source.wh63.ref3
+
+**claim.wh63.finding** · interpretation · moderate  
+Shōmu ordered the statue in 743. The metalworkers finished casting it in 749. The dedication followed in 752. You could keep 752 on the label if you changed “cast” to “dedicated.”  
+source.wh63.ref1, source.wh63.ref3
 
 ## Central claim support
 
@@ -80,30 +98,59 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · A great bronze Buddha** · prose  
-In 752 CE people gathered at a temple in Nara, the capital of Japan, to dedicate an enormous bronze Buddha.
+Gyōki gathered donations for the Great Buddha but missed its dedication.
 
 **2 · Gifts from across the sea** · prose  
-Generations earlier, according to an old account, a ruler of Baekje on the Korean peninsula sent gifts to Japan.
+An account of royal gifts preserves one of several routes by which people in Japan learned about Buddhism.
 
 **3 · Planning a new capital** · prose  
-When Japanese rulers established their capital at Nara in 710, they looked across the sea again.
+Nara’s planners borrowed a street grid from Tang China and made their own choices at the city limits.
 
-**4 · Temples in the provinces** · prose  
-In 741 Emperor Shōmu called for monasteries across Japan.
+**4 · Temples in the provinces** · prose · knowledge · prose  
+Shōmu gave religious communities across Japan a shared task after years of disease and rebellion.
 
 **5 · The work behind the ceremony** · prose  
-Two years later Shōmu ordered the Great Buddha itself.
+The years between the bronze casting and the ceremony explain Gyōki’s absence.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 The cities shared a street grid, but Nara lacked the great wall around Chang’an.
+
+## Knowledge Card
+
+**The Great Buddha of Nara** · A monk far from the capital could take part in Shōmu’s plans without ever seeing the Great Buddha.
+
+- Nara borrowed Chang’an’s street grid and left out its outer wall.
+- Palace scribes had to pass a test in Chinese characters.
+- Shōmu ordered provincial monasteries in 741 and the Great Buddha in 743.
+- Gyōki died in 749, three years before the dedication.
 
 ## Prototype review
 
-At the dedication in Nara, the towering bronze hand of the Great Buddha rises above gathered monks.
+The approved prototype is preserved in the sign-off record below. This draft adds “Three dates for one Buddha” to section 4. “Three dates for one Buddha” uses a native reading activity in module.wh63.evidence. A museum label says the Great Buddha was cast in 752. Check it against Tōdai-ji’s history. Match 743, 749 and 752 to the three events below. Which date belongs on the label?
 
-Match three dates in Tōdai-ji’s own history to the court order, completion of the image and dedication. Separate the work from the celebration.
+**Evidence limits** · The royal gift is a tradition. The sources do not establish whether Gyōki saw the finished casting in 749 or what individual contributors believed. The painting imagines the gathering before later restorations.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh63.hero · The Great Buddha of Nara
+
+#### 1. Reasoning and source basis
+
+At the dedication in Nara, the towering bronze hand of the Great Buddha rises above gathered monks. See source.wh63.ref1, source.wh63.ref2, source.wh63.ref3.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined view among the monks at the dedication of the Great Buddha in Nara in 752 CE. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh63-hero.png) · Git blob a7eb3246fb1aef1fb93c4243210550c5ddea7333.
+
+> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. 752 CE in Nara, Japan, view from within a crowd of Buddhist monks in ochre and brown robes facing an enormous raised hand of a bronze Buddha, hazy wood columns of a great hall under construction; suggest monumental scale and a bronze sheen from incense smoke and glinting early light; no full sculpture or precise replica.
+
+#### 4. Draft image
+
+Monks look up at the enormous bronze hand of the Great Buddha amid wooden scaffolding and curling incense smoke. Rights and final visual review are pending.
 
 ## Final sign-off
 

@@ -9,13 +9,14 @@ export const wh63Review: LessonPrototypeReview = {
       "sectionId": "section.wh63.story1",
       "kind": "reconstruction",
       "purpose": "At the dedication in Nara, the towering bronze hand of the Great Buddha rises above gathered monks.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh63.hero"
     },
     {
       "sectionId": "section.wh63.story4",
       "kind": "evidence",
-      "purpose": "Match three dates in Tōdai-ji’s own history to the court order, completion of the image and dedication. Separate the work from the celebration.",
-      "status": "planned"
+      "purpose": "“Three dates for one Buddha” uses a native reading activity in module.wh63.evidence. A museum label says the Great Buddha was cast in 752. Check it against Tōdai-ji’s history. Match 743, 749 and 752 to the three events below. Which date belongs on the label?",
+      "status": "not-needed"
     }
   ],
   "productReview": {
