@@ -420,8 +420,8 @@ export const wh63Content: AuthoredContentModule = {
     {
       "id": "card.wh63.story",
       "title": "The Great Buddha of Nara",
-      "category": "event",
-      "cardClass": "witness",
+      "category": "artifact",
+      "cardClass": "masterwork",
       "date": {
         "startYear": 600,
         "endYear": 900,
@@ -450,7 +450,7 @@ export const wh63Content: AuthoredContentModule = {
       ],
       "mediaId": "media.wh63.hero",
       "unlockLessonId": "lesson.japan.buddhism-and-court-state",
-      "recallPrompt": "Imagine a visitor says Nara’s builders copied every detail of Chang’an. What would you point out on the two city plans?"
+      "recallPrompt": "Why would the guest list at the dedication leave out someone who helped make the statue possible?"
     }
   ],
   "media": [

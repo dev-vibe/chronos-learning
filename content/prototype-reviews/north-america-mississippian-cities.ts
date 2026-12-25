@@ -9,13 +9,14 @@ export const wh73Review: LessonPrototypeReview = {
       "sectionId": "section.wh73.story1",
       "kind": "reconstruction",
       "purpose": "A basket of earth rests against the slope of Monks Mound, with a wide plaza and houses on the plain below.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh73.hero"
     },
     {
       "sectionId": "section.wh73.story4",
       "kind": "evidence",
-      "purpose": "Compare dates on charred kernels with estimates from dietary studies and the later growth of the urban center. Use charts and field plans without displaying human remains.",
-      "status": "planned"
+      "purpose": "“Fix the museum label” uses a native reading activity in module.wh73.evidence. Imagine a museum label that reads, “Six pieces of corn prove people here ate it often before Cahokia grew into a city.” Check the count. Then choose the two clues that tell you whether the timing is right.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

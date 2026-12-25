@@ -31,23 +31,23 @@ Research and paraphrase only. Met object 99.35.2386, overview and Artwork Detail
 ## Claim ledger
 
 **claim.wh65.story1** · interpretation · moderate  
-Use two kinds of gold money to ask whose beliefs a coin reveals.  
+A Syrian dinar bears a declaration of faith in Arabic on a coin without a ruler’s portrait.  
 source.wh65.ref1, source.wh65.ref4
 
 **claim.wh65.story2** · interpretation · moderate  
-Explain how a mainly Christian population came under Muslim rule in the 640s.  
+Egypt came under Arab rule in the 640s while most inhabitants remained Christian.  
 source.wh65.ref2, source.wh65.ref3
 
 **claim.wh65.story3** · interpretation · moderate  
-Connect the caliph’s choice of language and design to a trader’s reasons for taking gold.  
+People continued to use Byzantine gold in Syria after the conquest.  
 source.wh65.ref1, source.wh65.ref4
 
 **claim.wh65.story4** · interpretation · moderate  
-Identify the pressure a yearly charge could put on a household.  
+The Coptic Christian official Athanasios administered Hermopolis.  
 source.wh65.ref2
 
 **claim.wh65.story5** · interpretation · moderate  
-Weigh a possible reason for conversion against what the surviving records can establish.  
+Financial incentives alone cannot establish why an individual converted.  
 source.wh65.ref1, source.wh65.ref2
 
 **claim.wh65.clue1** · interpretation · moderate  
@@ -68,14 +68,17 @@ source.wh65.ref1, source.wh65.ref2, source.wh65.ref4
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh65.story1 | source.wh65.ref1 | Passage — 99.35.2386, obverse, reverse and administrative reforms | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh65.story2 | source.wh65.ref1 | Passage — 99.35.2386, obverse, reverse and administrative reforms | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh65.story2 | source.wh65.ref2 | Passage — Opening Egyptian order and discussion of rival readings of papyri | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh65.story3 | source.wh65.ref1 | Passage — 99.35.2386, obverse, reverse and administrative reforms | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh65.story4 | source.wh65.ref2 | Passage — Opening Egyptian order and discussion of rival readings of papyri | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh65.story5 | source.wh65.ref2 | Passage — Opening Egyptian order and discussion of rival readings of papyri | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh65.story1 | source.wh65.ref1, source.wh65.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh65.story2 | source.wh65.ref2, source.wh65.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh65.story3 | source.wh65.ref1, source.wh65.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh65.story4 | source.wh65.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh65.story5 | source.wh65.ref1, source.wh65.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh65.clue1 | source.wh65.ref1, source.wh65.ref2, source.wh65.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh65.clue2 | source.wh65.ref1, source.wh65.ref2, source.wh65.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh65.clue3 | source.wh65.ref1, source.wh65.ref2, source.wh65.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh65.finding | source.wh65.ref1, source.wh65.ref2, source.wh65.ref4 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 

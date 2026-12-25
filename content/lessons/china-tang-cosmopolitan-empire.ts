@@ -464,8 +464,8 @@ export const wh64Content: AuthoredContentModule = {
     {
       "id": "card.wh64.story",
       "title": "Chang’an under the Tang",
-      "category": "event",
-      "cardClass": "witness",
+      "category": "place",
+      "cardClass": "turning-point",
       "date": {
         "startYear": 618,
         "endYear": 907,
@@ -498,7 +498,7 @@ export const wh64Content: AuthoredContentModule = {
       ],
       "mediaId": "media.wh64.hero",
       "unlockLessonId": "lesson.china.tang-cosmopolitan-empire",
-      "recallPrompt": "Imagine finding a picture of someone in Chang’an wearing riding boots. Why might it be a mistake to call that person a traveler from Central Asia?"
+      "recallPrompt": "How could the emperor lose three commands to one rebel?"
     }
   ],
   "media": [

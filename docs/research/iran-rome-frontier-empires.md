@@ -46,23 +46,23 @@ Research and paraphrase only. Ruth Altheim-Stiehl, “Sasanian occupation of Egy
 ## Claim ledger
 
 **claim.wh54.story1** · interpretation · moderate  
-Distinguish the painted room beside the gate from the city wall itself.  
+The painted room excavated beside Dura’s city wall was a synagogue.  
 source.wh54.ref1, source.wh54.ref3
 
 **claim.wh54.story2** · interpretation · moderate  
-Locate the exposed western approach and introduce the rival rulers.  
+Roman troops occupied Dura on the Euphrates after its capture in 165 CE.  
 source.wh54.ref1, source.wh54.ref2, source.wh54.ref3, source.wh54.ref7
 
 **claim.wh54.story3** · interpretation · moderate  
-Use a named dedication to show how one community recorded its work in two languages.  
+Synagogue tiles bear writing in Greek and Aramaic.  
 source.wh54.ref1, source.wh54.ref3, source.wh54.ref4
 
 **claim.wh54.story4** · interpretation · moderate  
-Compare what a crossroads suggests with the purchase a military document actually records.  
+Military supply records offer a different explanation for goods reaching Dura than long-distance caravan trade.  
 source.wh54.ref2, source.wh54.ref3, source.wh54.ref4, source.wh54.ref5, source.wh54.ref6
 
 **claim.wh54.story5** · interpretation · moderate  
-Explain the defensive bank, then distinguish Dura’s fall from the long history of rivalry and negotiated trade.  
+Earth piled up to defend the city against a Sasanian siege preserved paintings in the synagogue.  
 source.wh54.ref1, source.wh54.ref2, source.wh54.ref3, source.wh54.ref4, source.wh54.ref6, source.wh54.ref7, source.wh54.ref8, source.wh54.ref9
 
 **claim.wh54.clue1** · interpretation · moderate  
@@ -87,14 +87,18 @@ source.wh54.ref1, source.wh54.ref3
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh54.story1 | source.wh54.ref1 | Passage — Synagogue, discovery in the western embankment and ceiling tiles | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh54.story2 | source.wh54.ref2 | Passage — Roman occupation, caravan hypothesis and Sasanian siege | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh54.story3 | source.wh54.ref1 | Passage — Synagogue, discovery in the western embankment and ceiling tiles | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh54.story4 | source.wh54.ref2 | Passage — Roman occupation, caravan hypothesis and Sasanian siege | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh54.story5 | source.wh54.ref1 | Passage — Synagogue, discovery in the western embankment and ceiling tiles | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh54.story5 | source.wh54.ref2 | Passage — Roman occupation, caravan hypothesis and Sasanian siege | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh54.story1 | source.wh54.ref1, source.wh54.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh54.story2 | source.wh54.ref1, source.wh54.ref2, source.wh54.ref3, source.wh54.ref7 | See source ledger for passages. Human review pending. |
+| claim.wh54.story3 | source.wh54.ref1, source.wh54.ref3, source.wh54.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh54.story4 | source.wh54.ref2, source.wh54.ref3, source.wh54.ref4, source.wh54.ref5, source.wh54.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh54.story5 | source.wh54.ref1, source.wh54.ref2, source.wh54.ref3, source.wh54.ref4, source.wh54.ref6, source.wh54.ref7, source.wh54.ref8, source.wh54.ref9 | See source ledger for passages. Human review pending. |
+| claim.wh54.clue1 | source.wh54.ref1, source.wh54.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh54.clue2 | source.wh54.ref1, source.wh54.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh54.clue3 | source.wh54.ref1, source.wh54.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh54.clue4 | source.wh54.ref1, source.wh54.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh54.finding | source.wh54.ref1, source.wh54.ref3 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 

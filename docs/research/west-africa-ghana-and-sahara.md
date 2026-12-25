@@ -68,15 +68,17 @@ source.wh66.ref1
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh66.story1 | source.wh66.ref1 | Passage — Extract from pp. 78–87, two towns and donkey-load rates | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh66.story2 | source.wh66.ref2 | Passage — Gold Trade and the Kingdom of Ancient Ghana | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh66.story3 | source.wh66.ref1 | Passage — Extract from pp. 78–87, two towns and donkey-load rates | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh66.story3 | source.wh66.ref2 | Passage — Gold Trade and the Kingdom of Ancient Ghana | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh66.story4 | source.wh66.ref1 | Passage — Extract from pp. 78–87, two towns and donkey-load rates | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh66.story5 | source.wh66.ref1 | Passage — Extract from pp. 78–87, two towns and donkey-load rates | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh66.story5 | source.wh66.ref2 | Passage — Gold Trade and the Kingdom of Ancient Ghana | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh66.story1 | source.wh66.ref1, source.wh66.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh66.story2 | source.wh66.ref2, source.wh66.ref3, source.wh66.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh66.story3 | source.wh66.ref1, source.wh66.ref2, source.wh66.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh66.story4 | source.wh66.ref1, source.wh66.ref3, source.wh66.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh66.story5 | source.wh66.ref1, source.wh66.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh66.clue1 | source.wh66.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh66.clue2 | source.wh66.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh66.clue3 | source.wh66.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh66.finding | source.wh66.ref1 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 

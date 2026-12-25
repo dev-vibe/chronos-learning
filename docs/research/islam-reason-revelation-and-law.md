@@ -16,47 +16,66 @@ Turns the translation story into a genuine dialectical process whose debates tra
 
 ## Source ledger
 
-**source.wh69.ref1** · [al-Ghazali](<https://plato.stanford.edu/entries/al-ghazali/>) · Stanford Encyclopedia of Philosophy  
-Discussion 17, first position and cotton example  
-Separates regular succession from necessary causation and discusses competing interpretations.
+**source.wh69.ref1** · [al-Ghazali](<https://plato.stanford.edu/entries/al-ghazali/>) · 2026-12-25  
+Research and paraphrase only. Introduction and §§1, 3 cover Greek learning in Arabic, al-Ghazali’s education in Tus, teaching in Baghdad and twenty challenges to philosophical proofs. §§7.2–7.4 discuss the first position in Discussion 17 (cotton and observation, pp. 166–167), alternative worlds, miracles and two accounts of divine action.
 
-**source.wh69.ref2** · [Ibn Rushd, The Decisive Treatise, Determining the Connection Between the Law and Wisdom](<https://iberian-connections.yale.edu/wp-content/uploads/2019/08/Averroes-DecisiveTreatise.pdf#page=1>) · Yale University, Arabic philosophy translation  
-Opening paragraphs 1–2  
-Ibn Rushd’s legal framing and reflection on creation. His defense of inquiry has conditions.
+**source.wh69.ref2** · [Ibn Rushd, The Decisive Treatise, Determining the Connection Between the Law and Wisdom](<https://iberian-connections.yale.edu/wp-content/uploads/2019/08/Averroes-DecisiveTreatise.pdf#page=1>) · 2026-12-25  
+Research and paraphrase only. Charles E. Butterworth translation, pp. 1–2, ¶¶1–3. The legal question, the maker and the work, Qur’anic examples of camels and the sky, and reasoning as a duty. Page 5, ¶10 gives qualifications for readers and the argument about withholding water.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh69.ref3** · [Ibn Rushd [Averroes]](<https://plato.stanford.edu/entries/ibn-rushd/>) · 2026-12-25  
+Research and paraphrase only. Stanford Encyclopedia of Philosophy, opening and §§1.1–1.2. Ibn Rushd (1126–1198), a judge from Córdoba, wrote separate works defending philosophical study and answering al-Ghazali’s book, then influential in Andalusia.
 
 ## Claim ledger
 
 **claim.wh69.story1** · interpretation · moderate  
-Bring a flame close to a tuft of dry cotton in your imagination.  
+Al-Ghazali used burning cotton to examine the limits of observation.  
 source.wh69.ref1
 
 **claim.wh69.story2** · interpretation · moderate  
-By al-Ghazali’s time, around 1100, readers of Arabic could study works by the ancient Greek thinker Aristotle.  
+Al-Ghazali taught in Baghdad and assessed the arguments of philosophers.  
 source.wh69.ref1
 
 **claim.wh69.story3** · interpretation · moderate  
-Al-Ghazali asked readers to slow the scene down.  
+Seeing cotton burn does not settle whether fire must always burn cotton.  
 source.wh69.ref1
 
 **claim.wh69.story4** · interpretation · moderate  
-Later in the twelfth century a Muslim judge in Spain, Ibn Rushd, asked a question about religious law.  
-source.wh69.ref2
+Ibn Rushd argued for philosophical study on religious grounds.  
+source.wh69.ref2, source.wh69.ref3
 
 **claim.wh69.story5** · interpretation · moderate  
-Al-Ghazali could expect it to burn every bit as confidently as someone who disagreed with him.  
+Al-Ghazali distinguished confidence about what usually happens from the claim that nothing else is possible.  
 source.wh69.ref1
+
+**claim.wh69.clue1** · interpretation · moderate  
+Al-Ghazali · Discussion 17 — The cotton crumbles into ash whether God brings about the change directly or works through other causes.  
+source.wh69.ref1, source.wh69.ref2
+
+**claim.wh69.clue2** · interpretation · moderate  
+Ibn Rushd · Opening question — The judge asks what the law says about studying philosophy and logic. He finds a reason in the Qur’an to encourage careful inquiry.  
+source.wh69.ref1, source.wh69.ref2
+
+**claim.wh69.clue3** · interpretation · moderate  
+Loose clue · A drink of water — Imagine refusing a thirsty person a drink because someone else once choked on water.  
+source.wh69.ref1, source.wh69.ref2
+
+**claim.wh69.finding** · interpretation · moderate  
+Al-Ghazali challenges the claim that watching the cotton proves the fire acted alone. Either explanation leaves the same ash. The water belongs to Ibn Rushd’s argument against a ban. The drink stands for wisdom in old books. If one reader gets confused, why deny another reader the chance to learn?  
+source.wh69.ref1, source.wh69.ref2
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh69.story1 | source.wh69.ref1 | Passage — Discussion 17, first position and cotton example | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh69.story2 | source.wh69.ref1 | Passage — Discussion 17, first position and cotton example | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh69.story3 | source.wh69.ref1 | Passage — Discussion 17, first position and cotton example | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh69.story4 | source.wh69.ref2 | Passage — Opening paragraphs 1–2 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh69.story5 | source.wh69.ref1 | Passage — Discussion 17, first position and cotton example | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh69.story1 | source.wh69.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh69.story2 | source.wh69.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh69.story3 | source.wh69.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh69.story4 | source.wh69.ref2, source.wh69.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh69.story5 | source.wh69.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh69.clue1 | source.wh69.ref1, source.wh69.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh69.clue2 | source.wh69.ref1, source.wh69.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh69.clue3 | source.wh69.ref1, source.wh69.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh69.finding | source.wh69.ref1, source.wh69.ref2 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -80,30 +99,59 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · A puzzle about cotton** · prose  
-Bring a flame close to a tuft of dry cotton in your imagination.
+Use a prediction everyone can make to frame a harder question about proof.
 
 **2 · Reading the Greek philosophers** · prose  
-By al-Ghazali’s time, around 1100, readers of Arabic could study works by the ancient Greek thinker Aristotle.
+Explain why al-Ghazali tested the arguments of philosophers whose methods he valued.
 
 **3 · What an observer sees** · prose  
-Al-Ghazali asked readers to slow the scene down.
+Distinguish visible changes in the cotton from a claim about what caused them.
 
-**4 · A judge defends philosophy** · prose  
-Later in the twelfth century a Muslim judge in Spain, Ibn Rushd, asked a question about religious law.
+**4 · A judge defends philosophy** · prose · knowledge · prose  
+Trace Ibn Rushd’s argument from a passage in the Qur’an to a duty to study.
 
 **5 · Two kinds of certainty** · prose  
-Al-Ghazali could expect it to burn every bit as confidently as someone who disagreed with him.
+Return to the cotton to separate confidence in a prediction from certainty about necessity.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 A careful study of how the stars move could teach the student about their maker.
+
+## Knowledge Card
+
+**What can a flame prove?** · Al-Ghazali and Ibn Rushd used reason to explore what people could know about nature and what their faith called on them to study.
+
+- Al-Ghazali tested the arguments behind twenty philosophical teachings.
+- Burning cotton appears in the seventeenth discussion of The Incoherence of the Philosophers.
+- Ibn Rushd titled his reply The Incoherence of the Incoherence.
+- In the Decisive Treatise, Ibn Rushd used the example of a thirsty person to defend access to books.
 
 ## Prototype review
 
-A small flame touches white cotton in an earthenware dish beside a scholar’s inkstand.
+The approved prototype is preserved in the sign-off record below. This draft adds “Who needs a drink of water?” to section 4. “Who needs a drink of water?” uses a native reading activity in module.wh69.evidence. One of these writers challenged a claim about what fire can do alone. The other challenged a ban on studying old books. Match each writer to his argument. Then place the water clue with one of them. What does the water stand for?
 
-Compare the seventeenth discussion of The Incoherence with the opening legal question of the Decisive Treatise. Identify the claim each writer actually challenges.
+**Evidence limits** · The cotton is a thought experiment. The repeated trials, page and lamp are imagined examples. The water clue adapts Ibn Rushd’s analogy. Scholars differ on which account of causation al-Ghazali endorsed. Keep the direct rebuttal separate from the legal argument in the Decisive Treatise.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh69.hero · What can a flame prove?
+
+#### 1. Reasoning and source basis
+
+A small flame touches white cotton in an earthenware dish beside a scholar’s inkstand. See source.wh69.ref1.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined scene from al-Ghazali’s thought experiment. What could a witness learn from watching cotton burn? The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh69-hero.png) · Git blob fd3349444a757eb04c460d94acd2346c05b84d95.
+
+> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Macro still life of a wisp of raw white cotton in a shallow earthenware dish about to catch the flame of a taper, next to a simple small bronze inkwell and a cut reed pen. Scholarly room in late 11th century Iran; mysterious dark shadows and amber reflections.
+
+#### 4. Draft image
+
+A small flame touches white cotton in an earthenware dish beside an inkstand. Rights and final visual review are pending.
 
 ## Final sign-off
 

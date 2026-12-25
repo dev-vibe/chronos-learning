@@ -268,7 +268,7 @@ export const wh54Content: AuthoredContentModule = {
   "claims": [
     {
       "id": "claim.wh54.story1",
-      "statement": "Distinguish the painted room beside the gate from the city wall itself.",
+      "statement": "The painted room excavated beside Dura’s city wall was a synagogue.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -279,7 +279,7 @@ export const wh54Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh54.story2",
-      "statement": "Locate the exposed western approach and introduce the rival rulers.",
+      "statement": "Roman troops occupied Dura on the Euphrates after its capture in 165 CE.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -292,7 +292,7 @@ export const wh54Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh54.story3",
-      "statement": "Use a named dedication to show how one community recorded its work in two languages.",
+      "statement": "Synagogue tiles bear writing in Greek and Aramaic.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -304,7 +304,7 @@ export const wh54Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh54.story4",
-      "statement": "Compare what a crossroads suggests with the purchase a military document actually records.",
+      "statement": "Military supply records offer a different explanation for goods reaching Dura than long-distance caravan trade.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -318,7 +318,7 @@ export const wh54Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh54.story5",
-      "statement": "Explain the defensive bank, then distinguish Dura’s fall from the long history of rivalry and negotiated trade.",
+      "statement": "Earth piled up to defend the city against a Sasanian siege preserved paintings in the synagogue.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -515,7 +515,7 @@ export const wh54Content: AuthoredContentModule = {
     {
       "id": "card.wh54.story",
       "title": "The Synagogue at Dura",
-      "category": "event",
+      "category": "place",
       "cardClass": "witness",
       "date": {
         "startYear": 224,
@@ -550,7 +550,7 @@ export const wh54Content: AuthoredContentModule = {
       ],
       "mediaId": "media.wh54.hero",
       "unlockLessonId": "lesson.iran-rome.frontier-empires",
-      "recallPrompt": "Where in the synagogue could you show a visitor that people wrote in more than one language?"
+      "recallPrompt": "Why did a wall closest to the fighting keep more of its paintings?"
     }
   ],
   "media": [

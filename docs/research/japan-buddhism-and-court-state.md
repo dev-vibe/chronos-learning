@@ -68,13 +68,17 @@ source.wh63.ref1, source.wh63.ref3
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh63.story1 | source.wh63.ref1 | Passage — Origins, edicts of 741 and 743, completion in 749 and dedication in 752 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh63.story2 | source.wh63.ref2 | Passage — Baekje tradition, 710 Nara and 712 Kojiki entries | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh63.story3 | source.wh63.ref2 | Passage — Baekje tradition, 710 Nara and 712 Kojiki entries | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh63.story4 | source.wh63.ref1 | Passage — Origins, edicts of 741 and 743, completion in 749 and dedication in 752 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh63.story5 | source.wh63.ref1 | Passage — Origins, edicts of 741 and 743, completion in 749 and dedication in 752 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh63.story1 | source.wh63.ref1, source.wh63.ref2, source.wh63.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh63.story2 | source.wh63.ref2, source.wh63.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh63.story3 | source.wh63.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh63.story4 | source.wh63.ref1, source.wh63.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh63.story5 | source.wh63.ref1, source.wh63.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh63.clue1 | source.wh63.ref1, source.wh63.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh63.clue2 | source.wh63.ref1, source.wh63.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh63.clue3 | source.wh63.ref1, source.wh63.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh63.finding | source.wh63.ref1, source.wh63.ref3 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 

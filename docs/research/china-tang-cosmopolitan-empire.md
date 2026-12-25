@@ -80,14 +80,17 @@ source.wh64.ref5
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh64.story1 | source.wh64.ref1 | Passage — Tribute, dress and Sogdian dance discussion | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh64.story2 | source.wh64.ref1 | Passage — Tribute, dress and Sogdian dance discussion | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh64.story2 | source.wh64.ref2 | Passage — Chang’an, examinations and eighth-century poets through An Lushan | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh64.story3 | source.wh64.ref1 | Passage — Tribute, dress and Sogdian dance discussion | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh64.story4 | source.wh64.ref2 | Passage — Chang’an, examinations and eighth-century poets through An Lushan | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh64.story5 | source.wh64.ref2 | Passage — Chang’an, examinations and eighth-century poets through An Lushan | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh64.story1 | source.wh64.ref9, source.wh64.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh64.story2 | source.wh64.ref9, source.wh64.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh64.story3 | source.wh64.ref9, source.wh64.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh64.story4 | source.wh64.ref9, source.wh64.ref2, source.wh64.ref5, source.wh64.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh64.story5 | source.wh64.ref2, source.wh64.ref5, source.wh64.ref6, source.wh64.ref7, source.wh64.ref8 | See source ledger for passages. Human review pending. |
+| claim.wh64.clue1 | source.wh64.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh64.clue2 | source.wh64.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh64.clue3 | source.wh64.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh64.finding | source.wh64.ref5 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 

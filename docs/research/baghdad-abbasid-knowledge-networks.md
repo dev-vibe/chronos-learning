@@ -28,23 +28,23 @@ Research and paraphrase only. Uwe Vagelpohl, chapter 6, Background and Ḥunayn�
 ## Claim ledger
 
 **claim.wh67.story1** · interpretation · moderate  
-A name on a page raises a puzzle about who deserves credit.  
+Hunayn checked medical translations in ninth-century Baghdad.  
 source.wh67.ref1, source.wh67.ref3
 
 **claim.wh67.story2** · interpretation · moderate  
-A medical student faces a language barrier that more copies alone cannot solve.  
+Galen wrote medical works in Greek centuries before the Abbasids.  
 source.wh67.ref1, source.wh67.ref3
 
 **claim.wh67.story3** · interpretation · moderate  
-Follow the work from Galen to Hunayn to Hubaysh and back to Hunayn.  
+Translation involved different roles for Hunayn and Hubaysh.  
 source.wh67.ref1, source.wh67.ref2, source.wh67.ref3
 
 **claim.wh67.story4** · interpretation · moderate  
-Connect the people paying for translations with the skills needed to check one.  
+Abbasid patrons paid for translations of medical and scholarly texts.  
 source.wh67.ref1, source.wh67.ref2, source.wh67.ref3
 
 **claim.wh67.story5** · interpretation · moderate  
-Return to the page that credits Hunayn and discover another contribution.  
+A further contribution appears after book fourteen of the manuscript.  
 source.wh67.ref1
 
 **claim.wh67.clue1** · interpretation · moderate  
@@ -65,13 +65,17 @@ source.wh67.ref1
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh67.story1 | source.wh67.ref1 | Passage — Galen, On the Usefulness of the Parts, opening and end of book XIV | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh67.story2 | source.wh67.ref1 | Passage — Galen, On the Usefulness of the Parts, opening and end of book XIV | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh67.story3 | source.wh67.ref1 | Passage — Galen, On the Usefulness of the Parts, opening and end of book XIV | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh67.story4 | source.wh67.ref2 | Passage — Section 4, Hunayn, his son and associates | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh67.story5 | source.wh67.ref1 | Passage — Galen, On the Usefulness of the Parts, opening and end of book XIV | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh67.story1 | source.wh67.ref1, source.wh67.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh67.story2 | source.wh67.ref1, source.wh67.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh67.story3 | source.wh67.ref1, source.wh67.ref2, source.wh67.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh67.story4 | source.wh67.ref1, source.wh67.ref2, source.wh67.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh67.story5 | source.wh67.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh67.clue1 | source.wh67.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh67.clue2 | source.wh67.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh67.clue3 | source.wh67.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh67.finding | source.wh67.ref1 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 

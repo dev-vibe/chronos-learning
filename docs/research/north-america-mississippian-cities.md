@@ -16,53 +16,81 @@ Adds a consequential North American city tradition often absent from broad surve
 
 ## Source ledger
 
-**source.wh73.ref1** · [Cahokia Mounds State Historic Site - UNESCO World Heritage Centre](<https://whc.unesco.org/en/list/198/>) · UNESCO World Heritage Centre  
-Site description, Monks Mound and satellite communities  
-Scale and settlement pattern. A maximum footprint gives no exact number of workers.
+**source.wh73.ref1** · [Cahokia Mounds State Historic Site - UNESCO World Heritage Centre](<https://whc.unesco.org/en/list/198/>) · 2026-12-25  
+Research and paraphrase only. Opening English description, paragraphs 1–2, gives the location near St. Louis, surrounding villages, peak population estimate and 30-meter height of Monks Mound.
 
-**source.wh73.ref2** · [News - New Thoughts on Corn Cultivation at Cahokia - Archaeology Magazine](<https://archaeology.org/news/2020/05/19/200519-illinois-cahokia-maize/>) · Archaeology, Archaeological Institute of America  
-Report on directly dated kernels and dietary analysis  
-Summarizes the Illinois team’s study. No independent replication.
+**source.wh73.ref2** · [News - New Thoughts on Corn Cultivation at Cahokia - Archaeology Magazine](<https://archaeology.org/news/2020/05/19/200519-illinois-cahokia-maize/>) · 2026-12-25  
+Research and paraphrase only. Second paragraph reports direct radiocarbon dating of charred kernels from homes and shrines and rapid urban expansion beginning around 1050 CE. Summarizes the same research as refs 3 and 6.
 
-**source.wh73.ref3** · [Isotopic Confirmation of the Timing and Intensity of Maize Consumption in Greater Cahokia | American Antiquity | Cambridge Core](<https://www.cambridge.org/core/journals/american-antiquity/article/abs/isotopic-confirmation-of-the-timing-and-intensity-of-maize-consumption-in-greater-cahokia/18D70835505B14A03E28D7FAB039B665>) · American Antiquity, Cambridge University Press  
-Timing and intensity study overview  
-Underlying study lead for the revised chronology. Verify full regional tables before narrowing dates.
+**source.wh73.ref3** · [Isotopic Confirmation of the Timing and Intensity of Maize Consumption in Greater Cahokia | American Antiquity | Cambridge Core](<https://www.cambridge.org/core/journals/american-antiquity/article/abs/isotopic-confirmation-of-the-timing-and-intensity-of-maize-consumption-in-greater-cahokia/18D70835505B14A03E28D7FAB039B665>) · 2026-12-25  
+Research and paraphrase only. Emerson and colleagues, abstract, sentences 3–7, link directly dated plants and dietary isotope evidence to a rapid increase in maize use beginning around 900 CE and propose that cultivation helped sustain urban growth alongside other changes.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh73.ref4** · [Illinois State Museum, RiverWeb Technology Archives – Monks Mound, Trench 1](<https://www.museum.state.il.us/RiverWeb/landings/Ambot/prehistory/archives/images/technology/pages/pttech60clr2.jpg.html>) · 2026-12-25  
+Research and paraphrase only. M. Wiant’s photograph caption identifies distinct basketloads of sediment in the east face trench profile. See also McGimsey and Wiant, 1984, figure 8, page 13.
+
+**source.wh73.ref5** · [Discover Illinois Archaeology – Cahokia Lifeways](<https://iladvancearchaeo.org/wp-content/uploads/2025/07/Discover-Illinois-Archaeology-2009.pdf#page=10>) · 2026-12-25  
+Research and paraphrase only. Page 10, description of the central plaza and surrounding neighborhoods, followed by Cahokia Lifeways on rural farm households, stone hoes, pottery and storage pits in house floors and yards.
+
+**source.wh73.ref6** · [Cahokia’s rise parallels onset of corn agriculture – University of Illinois News Bureau](<https://news.illinois.edu/cahokias-rise-parallels-onset-of-corn-agriculture/>) · 2026-12-25  
+Research and paraphrase only. Opening methods paragraphs explain carbon ratios in food, bones and teeth. Kristin Hedman reports a sharp change around 950–1000 CE in the sample of 108 people. Thomas Emerson places rapid urban growth around 1050 CE.
+
+**source.wh73.ref7** · [Reevaluating the Evidence for Middle Woodland Maize from the Holding Site – American Antiquity](<https://www.cambridge.org/core/journals/american-antiquity/article/reevaluating-the-evidence-for-middle-woodland-maize-from-the-holding-site/4B6927141786E14A3A2520304E48A8F5>) · 2026-12-25  
+Research and paraphrase only. Mary L. Simon, results immediately before Table 2, identifies two kernels and one cupule among six additional samples, all three after 900 CE. Considerations for Evaluating Maize Macroremains explains how later plants can enter older deposits.
+
+**source.wh73.ref8** · [Women shaped cuisine, culture of ancient Cahokia – Washington University in St. Louis](<https://source.washu.edu/2019/03/feedingcahokia/>) · 2026-12-25  
+Research and paraphrase only. Opening discussion of competing views on tribute, the crop list under Fritz is not convinced, and the flotation results and maygrass caption under Seeing the cornucopia beyond the corn support dietary diversity and early spring grain harvests.
 
 ## Claim ledger
 
 **claim.wh73.story1** · interpretation · moderate  
-Monks Mound at Cahokia rises about thirty meters above the broad Mississippi River plain.  
-source.wh73.ref1
+Individual loads of earth are still visible inside Cahokia’s largest mound.  
+source.wh73.ref1, source.wh73.ref4
 
 **claim.wh73.story2** · interpretation · moderate  
-Around a thousand years ago, Cahokia grew into a great city near present-day St. Louis.  
-source.wh73.ref1
+Cahokia grew rapidly around 1050 CE within a network of farming settlements.  
+source.wh73.ref1, source.wh73.ref2, source.wh73.ref5
 
 **claim.wh73.story3** · interpretation · moderate  
-One way to follow the food is to look for maize, the grain we also call corn.  
-source.wh73.ref2
+Dating charred kernels directly helps distinguish the age of the corn from the age of the place where it was found.  
+source.wh73.ref2, source.wh73.ref6, source.wh73.ref7
 
 **claim.wh73.story4** · interpretation · moderate  
-Researchers comparing dates for maize kernels with chemical traces in human remains identified a sharp rise in maize consumption around 900–1000 CE.  
-source.wh73.ref2, source.wh73.ref3
+Chemical evidence of diet and dated kernels point to a sharp rise in corn consumption in the region around 900–1000 CE.  
+source.wh73.ref3, source.wh73.ref6, source.wh73.ref8
 
 **claim.wh73.story5** · interpretation · moderate  
-When people turned out to build a mound, crops still needed care.  
-source.wh73.ref1, source.wh73.ref2
+Stored food and the work of farming households helped support builders, though the terms of exchange remain uncertain.  
+source.wh73.ref5, source.wh73.ref8
+
+**claim.wh73.clue1** · interpretation · moderate  
+Six finds at the Holding site — In this part of Illinois, six plant fragments looked like corn. Chemical tests ruled out three. The two kernels and one piece of cob that passed the test all dated to after 900 CE.  
+source.wh73.ref2, source.wh73.ref3, source.wh73.ref6, source.wh73.ref7
+
+**claim.wh73.clue2** · interpretation · moderate  
+Meals over time — In a study of 108 people from the Cahokia area, the chemical sign of corn in the diet rose sharply around 950–1000 CE.  
+source.wh73.ref2, source.wh73.ref3, source.wh73.ref6, source.wh73.ref7
+
+**claim.wh73.clue3** · interpretation · moderate  
+A growing city — Cahokia’s rapid growth from village to city began around 1050 CE.  
+source.wh73.ref2, source.wh73.ref3, source.wh73.ref6, source.wh73.ref7
+
+**claim.wh73.finding** · interpretation · moderate  
+Only three pieces were corn. “After 900” alone leaves you guessing whether they came before or after 1050. The diet study puts the jump in corn eating around 950–1000, roughly 50 to 100 years before the city’s growth spurt. The label got the order right.  
+source.wh73.ref2, source.wh73.ref3, source.wh73.ref6, source.wh73.ref7
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh73.story1 | source.wh73.ref1 | Passage — Site description, Monks Mound and satellite communities | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh73.story2 | source.wh73.ref1 | Passage — Site description, Monks Mound and satellite communities | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh73.story3 | source.wh73.ref2 | Passage — Report on directly dated kernels and dietary analysis | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh73.story4 | source.wh73.ref2 | Passage — Report on directly dated kernels and dietary analysis | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh73.story4 | source.wh73.ref3 | Passage — Abstract, first two sentences on the rise of maize consumption | Chronos AI research pass, abstract close-reviewed 2026-12-24. The study supports this limited comparison. Detailed results require a full-text check. |
-| claim.wh73.story5 | source.wh73.ref1 | Passage — Site description, Monks Mound and satellite communities | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh73.story5 | source.wh73.ref2 | Passage — Report on directly dated kernels and dietary analysis | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh73.story1 | source.wh73.ref1, source.wh73.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh73.story2 | source.wh73.ref1, source.wh73.ref2, source.wh73.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh73.story3 | source.wh73.ref2, source.wh73.ref6, source.wh73.ref7 | See source ledger for passages. Human review pending. |
+| claim.wh73.story4 | source.wh73.ref3, source.wh73.ref6, source.wh73.ref8 | See source ledger for passages. Human review pending. |
+| claim.wh73.story5 | source.wh73.ref5, source.wh73.ref8 | See source ledger for passages. Human review pending. |
+| claim.wh73.clue1 | source.wh73.ref2, source.wh73.ref3, source.wh73.ref6, source.wh73.ref7 | See source ledger for passages. Human review pending. |
+| claim.wh73.clue2 | source.wh73.ref2, source.wh73.ref3, source.wh73.ref6, source.wh73.ref7 | See source ledger for passages. Human review pending. |
+| claim.wh73.clue3 | source.wh73.ref2, source.wh73.ref3, source.wh73.ref6, source.wh73.ref7 | See source ledger for passages. Human review pending. |
+| claim.wh73.finding | source.wh73.ref2, source.wh73.ref3, source.wh73.ref6, source.wh73.ref7 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -86,30 +114,59 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · A hill built by hand** · prose  
-Monks Mound at Cahokia rises about thirty meters above the broad Mississippi River plain.
+Individual loads of earth are still visible inside Cahokia’s largest mound.
 
 **2 · The city around the mound** · prose  
-Around a thousand years ago, Cahokia grew into a great city near present-day St. Louis.
+Cahokia grew rapidly around 1050 CE within a network of farming settlements.
 
 **3 · A kernel survives a fire** · prose  
-One way to follow the food is to look for maize, the grain we also call corn.
+Dating charred kernels directly helps distinguish the age of the corn from the age of the place where it was found.
 
-**4 · From crop to daily meal** · prose  
-Researchers comparing dates for maize kernels with chemical traces in human remains identified a sharp rise in maize consumption around 900–1000 CE.
+**4 · From crop to daily meal** · prose · knowledge · prose  
+Chemical evidence of diet and dated kernels point to a sharp rise in corn consumption in the region around 900–1000 CE.
 
 **5 · Feeding the mound builders** · prose  
-When people turned out to build a mound, crops still needed care.
+Stored food and the work of farming households helped support builders, though the terms of exchange remain uncertain.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 Families might have to look for more food instead of carrying earth, and workers would need other meals.
+
+## Knowledge Card
+
+**Mississippian Cities and Cahokia** · Who fed the people who built Monks Mound?
+
+- Archaeologists could still see separate basketloads of earth inside Monks Mound.
+- Cahokia grew from a village into a city of thousands beginning around 1050 CE.
+- Of six suspected corn fragments tested at the Holding site, only three were corn.
+- Maygrass offered grain in spring while other crops were still months from harvest.
 
 ## Prototype review
 
-A basket of earth rests against the slope of Monks Mound, with a wide plaza and houses on the plain below.
+The approved prototype is preserved in the sign-off record below. This draft adds “Fix the museum label” to section 4. “Fix the museum label” uses a native reading activity in module.wh73.evidence. Imagine a museum label that reads, “Six pieces of corn prove people here ate it often before Cahokia grew into a city.” Check the count. Then choose the two clues that tell you whether the timing is right.
 
-Compare dates on charred kernels with estimates from dietary studies and the later growth of the urban center. Use charts and field plans without displaying human remains.
+**Evidence limits** · The diet dates are regional estimates from a single research team. The Holding site retest is a separate study. The spring meal and museum label are imagined. Evidence of storage and food consumption cannot establish how individual builders obtained meals or whether leaders collected tribute. Proposed image text follows the approved scene and awaits comparison with the existing artwork.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh73.hero · Mississippian Cities and Cahokia
+
+#### 1. Reasoning and source basis
+
+A basket of earth rests against the slope of Monks Mound, with a wide plaza and houses on the plain below. See source.wh73.ref1, source.wh73.ref4.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined view from Monks Mound at Cahokia. Builders carried earth up the slope one basket at a time. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh73-hero.png) · Git blob b67dd18e5b30dc65923cec60c980f761562f266e.
+
+> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Cahokia 1100 CE by the Mississippi. A half-full woven basket of dark earth on a mound slope, close to the silhouette of an Indigenous Mississippian worker resting, looking across a great flat grassy plaza edged with thatched wood houses. Woodsmoke lingers on a floodplain. Deep summer grasses, soft light. No European materials.
+
+#### 4. Draft image
+
+A basket of earth rests on the slope of Monks Mound above a broad plaza and houses on the plain. Rights and final visual review are pending.
 
 ## Final sign-off
 

@@ -16,48 +16,74 @@ Adds an explanatory urban and environmental case with strong archaeological evid
 
 ## Source ledger
 
-**source.wh70.ref1** · [Prasat Kravan - APSARA National Authority](<https://apsaraauthority.gov.kh/2021/08/12/prasat-kravan/>) · APSARA National Authority, Cambodia  
-Prasat Kravan, 921 dedication and restoration record  
-Patron, causeway and brickwork. Some bricks are replacements.
+**source.wh70.ref1** · [Prasat Kravan - APSARA National Authority](<https://apsaraauthority.gov.kh/2021/08/12/prasat-kravan/>) · 2026-12-25  
+Research and paraphrase only. Opening and History, paragraphs 1–4. A court dignitary commissioned the temple. The door inscription dates the statue dedication to 921. Five brick towers share a terrace, a small causeway crosses the western moat and the central sanctuary has an eight-armed Vishnu relief.
 
-**source.wh70.ref2** · [Uncovering archaeological landscapes at Angkor using lidar](<https://pmc.ncbi.nlm.nih.gov/articles/PMC3732978/>) · PNAS  
-Figure 2, settlement grid, ponds and coil-shaped features  
-Identifies topographic patterns. Several functions remain unresolved.
+**source.wh70.ref2** · [Uncovering archaeological landscapes at Angkor using lidar](<https://pmc.ncbi.nlm.nih.gov/articles/PMC3732978/>) · 2026-12-25  
+Research and paraphrase only. Evans et al., PNAS (2013), abstract and figure 2. The survey used airborne laser measurements to map ground elevation beneath vegetation. The paired views at Angkor Wat distinguish the surface with trees from the terrain beneath them.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh70.ref3** · [Residential patterning at Angkor Wat](<https://scholarsbank.uoregon.edu/bitstreams/666856db-a0f5-4a3b-90be-7d9c3100fe11/download>) · 2026-12-25  
+Research and paraphrase only. Stark et al., Antiquity (2015), pp. 1444–47, figures 4–5 and Fieldwork and Stratigraphy. Shared dry-season water, estimated pond count, 2010 ground survey, 2012 lidar, 2013 sampling of hollows, soot on pots, water jars and a stove fragment in trench 3. Pages 1450–52 discuss cooking on sampled mounds, perishable houses and uncertain occupants.
+
+**source.wh70.ref4** · [The water management network of Angkor, Cambodia](<https://angkordatabase.asia/libs/docs/publications/water-management-in-angkor/The_water_management_network_of_Angkor_C.pdf>) · 2026-12-25  
+Research and paraphrase only. Fletcher et al., Antiquity (2008), pp. 662–63, Characteristics of the network and The tripartite structure of the network. Centuries of additions, monsoon flow control, water storage, and raised channel banks doubling as roads.
 
 ## Claim ledger
 
 **claim.wh70.story1** · interpretation · moderate  
-Cross the narrow raised road over the moat at Prasat Kravan and five reddish brick towers come into view, standing in a row.  
+A doorway at Prasat Kravan records a ceremony in 921 CE.  
 source.wh70.ref1
 
 **claim.wh70.story2** · interpretation · moderate  
-Khmer kings and officials left behind so many extraordinary temples that it’s easy to picture Angkor as a city of shrines.  
-source.wh70.ref1, source.wh70.ref2
+The buildings that survived give us an incomplete picture of the Khmer capital.  
+source.wh70.ref2, source.wh70.ref3
 
 **claim.wh70.story3** · interpretation · moderate  
-Researchers flew over Angkor sending pulses of laser light toward the ground.  
-source.wh70.ref2
+Airborne lasers helped archaeologists trace small changes in ground height across the forest.  
+source.wh70.ref2, source.wh70.ref3
 
 **claim.wh70.story4** · interpretation · moderate  
-On the map, small patches of raised ground line up beside ponds.  
-source.wh70.ref2
+Repeated groups of mounds and ponds suggested places to look for homes, and excavations turned up traces of cooking.  
+source.wh70.ref2, source.wh70.ref3
 
 **claim.wh70.story5** · interpretation · moderate  
-Clogged channels and damaged banks could interrupt the supply of water in Angkor.  
-source.wh70.ref2
+Generations of people at Angkor shaped the land to cope with heavy monsoon rains and months of dry weather.  
+source.wh70.ref4
+
+**claim.wh70.clue1** · interpretation · moderate  
+A · Around Prasat Kravan — A moat surrounds the terrace that holds the five towers.  
+source.wh70.ref1, source.wh70.ref2, source.wh70.ref3
+
+**claim.wh70.clue2** · interpretation · moderate  
+B · Inside Angkor Wat — Low mounds repeat across several blocks. Most mounds the team tested showed signs of activities like cooking or building a house.  
+source.wh70.ref1, source.wh70.ref2, source.wh70.ref3
+
+**claim.wh70.clue3** · interpretation · moderate  
+C · West of Prasat Kravan — A narrow raised strip runs from the outer bank of the moat to the temple terrace.  
+source.wh70.ref1, source.wh70.ref2, source.wh70.ref3
+
+**claim.wh70.clue4** · interpretation · moderate  
+D · Beside the mounds — At Angkor Wat, hollows appear again and again beside the high spots. Researchers took soil samples to check for signs of standing water.  
+source.wh70.ref1, source.wh70.ref2, source.wh70.ref3
+
+**claim.wh70.finding** · interpretation · moderate  
+Waves go on A and D, the moat and likely ponds. B and C both rise above the water. Give C the footprint because it joins two banks. Give B the pot because the cooking traces support the case for homes. Height alone could have sent you digging for a kitchen in the middle of a road!  
+source.wh70.ref1, source.wh70.ref2, source.wh70.ref3
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh70.story1 | source.wh70.ref1 | Passage — Prasat Kravan, 921 dedication and restoration record | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh70.story2 | source.wh70.ref1 | Passage — Prasat Kravan, 921 dedication and restoration record | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh70.story2 | source.wh70.ref2 | Passage — Figure 2, settlement grid, ponds and coil-shaped features | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh70.story3 | source.wh70.ref2 | Passage — Figure 2, settlement grid, ponds and coil-shaped features | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh70.story4 | source.wh70.ref2 | Passage — Figure 2, settlement grid, ponds and coil-shaped features | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh70.story5 | source.wh70.ref2 | Passage — Figure 2, settlement grid, ponds and coil-shaped features | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh70.story1 | source.wh70.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh70.story2 | source.wh70.ref2, source.wh70.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh70.story3 | source.wh70.ref2, source.wh70.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh70.story4 | source.wh70.ref2, source.wh70.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh70.story5 | source.wh70.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh70.clue1 | source.wh70.ref1, source.wh70.ref2, source.wh70.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh70.clue2 | source.wh70.ref1, source.wh70.ref2, source.wh70.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh70.clue3 | source.wh70.ref1, source.wh70.ref2, source.wh70.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh70.clue4 | source.wh70.ref1, source.wh70.ref2, source.wh70.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh70.finding | source.wh70.ref1, source.wh70.ref2, source.wh70.ref3 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -81,30 +107,59 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · Five towers on an island** · prose  
-Cross the narrow raised road over the moat at Prasat Kravan and five reddish brick towers come into view, standing in a row.
+A doorway at Prasat Kravan records a ceremony in 921 CE, but where did the temple’s builders go home to eat?
 
 **2 · Houses beyond the temples** · prose  
-Khmer kings and officials left behind so many extraordinary temples that it’s easy to picture Angkor as a city of shrines.
+The buildings that survived give us an incomplete picture of the Khmer capital.
 
 **3 · A map through the trees** · prose  
-Researchers flew over Angkor sending pulses of laser light toward the ground.
+Airborne lasers helped archaeologists trace small changes in ground height across the forest.
 
-**4 · Neighborhoods built around water** · prose  
-On the map, small patches of raised ground line up beside ponds.
+**4 · Neighborhoods built around water** · prose · knowledge · prose  
+Repeated groups of mounds and ponds suggested places to look for homes, and excavations turned up traces of cooking.
 
 **5 · Keeping the city working** · prose  
-Clogged channels and damaged banks could interrupt the supply of water in Angkor.
+Generations of people at Angkor shaped the land to cope with heavy monsoon rains and months of dry weather.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 A nearby pond would save families from carrying heavy water such a long way.
+
+## Knowledge Card
+
+**A kitchen beneath the trees** · How can a piece of a cooking pot help put a vanished neighborhood back on the map?
+
+- At Prasat Kravan, artists carved an eight-armed Vishnu directly into brick.
+- Angkor Wat’s grounds may once have held 250 to 300 ponds.
+- In one trench, excavators found part of a clay stove.
+- A raised bank could guide water and carry foot traffic.
 
 ## Prototype review
 
-Rainwater catches the reflection of five brick towers as people cross the narrow causeway to Prasat Kravan.
+The approved prototype is preserved in the sign-off record below. This draft adds “Two high spots, one likely kitchen” to section 4. “Two high spots, one likely kitchen” uses a native reading activity in module.wh70.evidence. Give each feature a map symbol. Use a wave for water, a footprint for a crossing and a pot for a likely home. You can use a symbol twice. Which two features rise above water but need different symbols?
 
-Compare the moat and causeway recorded by Cambodia’s conservation authority with the wider surveys in figure 2. Mark likely homes and water features separately.
+**Evidence limits** · The excavation evidence comes from Angkor Wat, a later temple. It identifies no particular household or occupation and cannot locate the homes of Prasat Kravan’s builders. Pond counts are estimates. The broken bank is hypothetical. Proposed image text follows the approved intention and awaits a visual check.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh70.hero · A kitchen beneath the trees
+
+#### 1. Reasoning and source basis
+
+Rainwater catches the reflection of five brick towers as people cross the narrow causeway to Prasat Kravan. See source.wh70.ref1.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined crossing of the moat at Prasat Kravan in tenth-century Angkor. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh70-hero.png) · Git blob 4cc152f44f440b4d9c2ba570c9471ba62ed48d64.
+
+> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. 10th century Khmer country, Cambodia. Reflection of a row of five brick towers inspired by Prasat Kravan in a broken sheet of rainwater under storm clouds. Local Khmer workers in draped sampot crossing a low earth causeway. Towers only a loose impression in rippling water, no architectural reconstruction.
+
+#### 4. Draft image
+
+People cross a narrow causeway toward five brick towers reflected in the water at Prasat Kravan. Rights and final visual review are pending.
 
 ## Final sign-off
 

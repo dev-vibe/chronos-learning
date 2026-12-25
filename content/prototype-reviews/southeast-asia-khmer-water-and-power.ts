@@ -9,13 +9,14 @@ export const wh70Review: LessonPrototypeReview = {
       "sectionId": "section.wh70.story1",
       "kind": "reconstruction",
       "purpose": "Rainwater catches the reflection of five brick towers as people cross the narrow causeway to Prasat Kravan.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh70.hero"
     },
     {
       "sectionId": "section.wh70.story4",
       "kind": "evidence",
-      "purpose": "Compare the moat and causeway recorded by Cambodia’s conservation authority with the wider surveys in figure 2. Mark likely homes and water features separately.",
-      "status": "planned"
+      "purpose": "“Two high spots, one likely kitchen” uses a native reading activity in module.wh70.evidence. Give each feature a map symbol. Use a wave for water, a footprint for a crossing and a pot for a likely home. You can use a symbol twice. Which two features rise above water but need different symbols?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

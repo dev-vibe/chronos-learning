@@ -9,13 +9,14 @@ export const wh74Review: LessonPrototypeReview = {
       "sectionId": "section.wh74.story1",
       "kind": "reconstruction",
       "purpose": "A shopkeeper leans across a counter to hand a merchant a folded receipt beside coils of heavy coins.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh74.hero"
     },
     {
-      "sectionId": "section.wh74.story3",
+      "sectionId": "section.wh74.story4",
       "kind": "evidence",
-      "purpose": "Trace an illustrative deposit, payment and redemption. Identify who owes whom after each step. Compare merchant and state promises.",
-      "status": "planned"
+      "purpose": "“One deposit, two customers” uses a native reading activity in module.wh74.evidence. In this imaginary market, two people come to collect the same coins. Follow the receipt. Who should leave with the money, and whose promise would matter if the paper were an early government note?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

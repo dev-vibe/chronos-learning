@@ -9,13 +9,14 @@ export const wh75Review: LessonPrototypeReview = {
       "sectionId": "section.wh75.story1",
       "kind": "reconstruction",
       "purpose": "A student at a wooden desk compares a short passage with the longer notes beside it, a brush poised above paper.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh75.hero"
     },
     {
       "sectionId": "section.wh75.story5",
       "kind": "evidence",
-      "purpose": "Set the Great Learning’s invitation to investigate beside the later examination reading list. Separate what a teacher hoped for from what an examiner could observe.",
-      "status": "planned"
+      "purpose": "“Two papers, one bag of grain” uses a native reading activity in module.wh75.evidence. Imagine two students turn in equally fine answers about sharing food. One has practiced being fair. The other has practiced sounding fair. Can you tell which is which? Decide what each clue lets you judge.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

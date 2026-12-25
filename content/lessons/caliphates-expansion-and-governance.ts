@@ -242,7 +242,7 @@ export const wh65Content: AuthoredContentModule = {
   "claims": [
     {
       "id": "claim.wh65.story1",
-      "statement": "Use two kinds of gold money to ask whose beliefs a coin reveals.",
+      "statement": "A Syrian dinar bears a declaration of faith in Arabic on a coin without a ruler’s portrait.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -253,7 +253,7 @@ export const wh65Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh65.story2",
-      "statement": "Explain how a mainly Christian population came under Muslim rule in the 640s.",
+      "statement": "Egypt came under Arab rule in the 640s while most inhabitants remained Christian.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -264,7 +264,7 @@ export const wh65Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh65.story3",
-      "statement": "Connect the caliph’s choice of language and design to a trader’s reasons for taking gold.",
+      "statement": "People continued to use Byzantine gold in Syria after the conquest.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -275,7 +275,7 @@ export const wh65Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh65.story4",
-      "statement": "Identify the pressure a yearly charge could put on a household.",
+      "statement": "The Coptic Christian official Athanasios administered Hermopolis.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -285,7 +285,7 @@ export const wh65Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh65.story5",
-      "statement": "Weigh a possible reason for conversion against what the surviving records can establish.",
+      "statement": "Financial incentives alone cannot establish why an individual converted.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -424,7 +424,7 @@ export const wh65Content: AuthoredContentModule = {
     {
       "id": "card.wh65.story",
       "title": "Whose faith is on the coin?",
-      "category": "event",
+      "category": "artifact",
       "cardClass": "witness",
       "date": {
         "startYear": 632,
@@ -454,7 +454,7 @@ export const wh65Content: AuthoredContentModule = {
       ],
       "mediaId": "media.wh65.hero",
       "unlockLessonId": "lesson.caliphates.expansion-and-governance",
-      "recallPrompt": "Imagine a Christian trader in Egypt receives a dinar bearing words of Muslim faith. Why might she still want the coin?"
+      "recallPrompt": "Whose beliefs can you learn about by reading a dinar?"
     }
   ],
   "media": [

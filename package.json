@@ -30,7 +30,8 @@
     "typecheck:chronos": "tsc --noEmit -p tsconfig.chronos.json",
     "review:art": "node scripts/media/review-openings.mjs",
     "predev": "npm run review:art",
-    "prebuild": "npm run review:art"
+    "prebuild": "npm run review:art && npm run review:check",
+    "review:check": "npm run validate:content && npm run typecheck:chronos && tsx scripts/lesson/check-illustrated.ts && npm run lesson:check-questions -- --all"
   },
   "dependencies": {
     "@fontsource/inter": "^5.2.8",

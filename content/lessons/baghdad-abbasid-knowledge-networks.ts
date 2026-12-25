@@ -240,7 +240,7 @@ export const wh67Content: AuthoredContentModule = {
   "claims": [
     {
       "id": "claim.wh67.story1",
-      "statement": "A name on a page raises a puzzle about who deserves credit.",
+      "statement": "Hunayn checked medical translations in ninth-century Baghdad.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -251,7 +251,7 @@ export const wh67Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh67.story2",
-      "statement": "A medical student faces a language barrier that more copies alone cannot solve.",
+      "statement": "Galen wrote medical works in Greek centuries before the Abbasids.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -262,7 +262,7 @@ export const wh67Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh67.story3",
-      "statement": "Follow the work from Galen to Hunayn to Hubaysh and back to Hunayn.",
+      "statement": "Translation involved different roles for Hunayn and Hubaysh.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -274,7 +274,7 @@ export const wh67Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh67.story4",
-      "statement": "Connect the people paying for translations with the skills needed to check one.",
+      "statement": "Abbasid patrons paid for translations of medical and scholarly texts.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -286,7 +286,7 @@ export const wh67Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh67.story5",
-      "statement": "Return to the page that credits Hunayn and discover another contribution.",
+      "statement": "A further contribution appears after book fourteen of the manuscript.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -407,8 +407,8 @@ export const wh67Content: AuthoredContentModule = {
     {
       "id": "card.wh67.story",
       "title": "Whose name belongs on the page?",
-      "category": "event",
-      "cardClass": "witness",
+      "category": "artifact",
+      "cardClass": "legacy",
       "date": {
         "startYear": 750,
         "endYear": 1000,
@@ -436,7 +436,7 @@ export const wh67Content: AuthoredContentModule = {
       ],
       "mediaId": "media.wh67.hero",
       "unlockLessonId": "lesson.baghdad.abbasid-knowledge-networks",
-      "recallPrompt": "Imagine you can pay for one more person to help translate a medical book. Why might you choose a doctor who knows both languages?"
+      "recallPrompt": "Whose work might disappear when a book has room for only one translator’s name?"
     }
   ],
   "media": [

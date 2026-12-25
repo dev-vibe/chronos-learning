@@ -421,8 +421,8 @@ export const wh66Content: AuthoredContentModule = {
     {
       "id": "card.wh66.story",
       "title": "Paying for the same salt twice",
-      "category": "event",
-      "cardClass": "witness",
+      "category": "idea",
+      "cardClass": "foundation",
       "date": {
         "startYear": 700,
         "endYear": 1100,
@@ -451,7 +451,7 @@ export const wh66Content: AuthoredContentModule = {
       ],
       "mediaId": "media.wh66.hero",
       "unlockLessonId": "lesson.west-africa.ghana-and-sahara",
-      "recallPrompt": "Imagine the main well on a busy road dries up. Why might the king collect less money even if people still want just as much salt?"
+      "recallPrompt": "What did Ghana’s king gain if a load of salt passed straight through his kingdom?"
     }
   ],
   "media": [

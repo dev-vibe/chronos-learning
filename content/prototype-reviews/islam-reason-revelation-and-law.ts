@@ -9,13 +9,14 @@ export const wh69Review: LessonPrototypeReview = {
       "sectionId": "section.wh69.story1",
       "kind": "reconstruction",
       "purpose": "A small flame touches white cotton in an earthenware dish beside a scholar’s inkstand.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh69.hero"
     },
     {
-      "sectionId": "section.wh69.story3",
+      "sectionId": "section.wh69.story4",
       "kind": "evidence",
-      "purpose": "Compare the seventeenth discussion of The Incoherence with the opening legal question of the Decisive Treatise. Identify the claim each writer actually challenges.",
-      "status": "planned"
+      "purpose": "“Who needs a drink of water?” uses a native reading activity in module.wh69.evidence. One of these writers challenged a claim about what fire can do alone. The other challenged a ban on studying old books. Match each writer to his argument. Then place the water clue with one of them. What does the water stand for?",
+      "status": "not-needed"
     }
   ],
   "productReview": {
