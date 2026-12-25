@@ -147,4 +147,12 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'At Dreros, people put a limit on a judge’s power in writing. Would you keep their rule?',
     reasoningSkill: 'Compare a story, a public rule and an argument that anyone could check against the sky.',
   },
+  'lesson.india.vedic-upanishadic-inquiry': {
+    "retrieve": {
+      "lessonId": "lesson.animals.domestication-and-pastoralism",
+      "prompt": "Why did the herders at Ganj Dareh keep so many female goats alive?"
+    },
+    "extend": "Tell the cattle story from the pupil’s point of view. Where would you have to stop because the pupil was away with the herd?",
+    "reasoningSkill": "Trace a decision back to the desire that set it in motion."
+  },
 };
