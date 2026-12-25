@@ -1,6 +1,6 @@
 # Buddhist and Jain Challenges research and editorial note
 
-> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+> Carlin approved the research direction on 2026-12-24. The prototype was approved the same day. See the product decision below. Earlier decision fields below preserve the original proposal.
 
 ## Owner decision card (Stage 3B)
 
@@ -114,7 +114,7 @@ Follow-up research and disposition: None requested yet. Reopen the audit if the 
 
 ## Direction approval
 
-Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+Carlin approved the research direction on 2026-12-24. The prototype was approved the same day. See the product decision below.
 
 [Approved packet](https://github.com/dev-vibe/chronos-learning/blob/ec0a31f91f217b08ea6cb6df01bdd1ea312ecd65/docs/research/buddhist-and-jain-challenges.md)
 
@@ -184,7 +184,7 @@ Completion versus mastery: Both attempts count. Look for the reasoning in this e
 
 ## Prototype review
 
-Owner decision pending. Media intentions only.
+Prototype approved. Media intentions await implementation.
 
 Opening painting — Paint the instant before a bare foot comes down on a sunlit trail. At ground level a file of tiny ants crosses the path. Above them a traveler in plain cloth checks his stride. Let a long morning shadow cut across the trail. An imagined danger from the story, with no injury shown.
 
@@ -257,4 +257,6 @@ Codex • 2026-12-24. Checked in the combined Learn preview. Final media and chi
 | Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
 | Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
 
-Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.
+### Product decision
+
+Carlin approved all 16 playable prototypes on 2026-12-24, including this lesson at [the reviewed revision](https://github.com/dev-vibe/chronos-learning/commit/65329d1334c5ab156be12aa2d73500b12d8480a5). Final media and publication work are authorized. The hosted release check is still pending. The card remains optional.
