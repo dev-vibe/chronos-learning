@@ -110,33 +110,33 @@ Carlin authorized a readiness review across the existing World History roster on
 | 410 | `lesson.china.han-confucian-imperial-synthesis` — Han Synthesis: Classics, Statecraft, and Empire | 46 | Show how rulers and scholars chose texts that shaped education and government. | — | `Ready` | — |
 | 420 | `lesson.rome.mediterranean-empire` — Rome's Mediterranean Empire | 47 | Compare the obligations and opportunities of people living in two parts of the empire. | — | `Ready` | — |
 | 430 | `lesson.mesoamerica.teotihuacan-metropolis` — Teotihuacan: A Mesoamerican Metropolis | 48 | Use apartment compounds and trade goods to infer how a city worked and where the evidence runs out. | — | `Ready` | — |
-| 440 | `lesson.christianity.jesus-and-early-movement` — Jesus and the Early Christian Movement | 49 | Distinguish the setting of Roman Judea, the testimony of early texts and the beliefs of different communities. | — | `Ready` | — |
+| 440 | `lesson.christianity.jesus-and-early-movement` — Jesus and the Early Christian Movement | 49 | Distinguish the setting of Roman Judea, the testimony of early texts and the beliefs of different communities. | — | `Active` | — |
 | 450 | `lesson.judaism.rabbinic-argument-and-diaspora` — Rabbinic Argument and Life After the Temple | 50 | Trace a disagreement through the institutions that sustained Jewish life after the Temple. | After lesson 30 merges. | `Ready` | — |
-| 460 | `lesson.africa.aksum-red-sea` — Aksum and the Red Sea World | 51 | Use coins and port connections to explain how Aksum exercised power across the Red Sea. | — | `Ready` | — |
-| 470 | `lesson.knowledge.paper-numbers-and-administration` — Paper, Numbers, and Durable Knowledge | 52 | Trace paper and place value along separate timelines before comparing how institutions carried knowledge. | — | `Ready` | — |
-| 480 | `lesson.india.classical-debate-logic-and-knowledge` — Debate, Logic, and Knowledge in Classical India | 53 | Follow one disputed claim through competing tests of reliable knowledge. | — | `Ready` | — |
-| 490 | `lesson.iran-rome.frontier-empires` — Sasanian Iran and the Roman East | 54 | Examine a frontier community where imperial rivalry and trade operated together. | — | `Ready` | — |
-| 500 | `lesson.rome.crisis-and-reconfiguration` — Roman Crisis and Regional Reconfiguration | 55 | Explain the different paths of eastern and western Roman government and what outlasted a change of ruler. | — | `Ready` | — |
-| 510 | `lesson.mesoamerica.classic-maya` — Classic Maya Cities and Knowledge | 56 | Compare inscriptions and archaeology from different courts to show how political outcomes varied. | — | `Ready` | — |
-| 520 | `lesson.christianity.imperial-church` — Christianity and Imperial Power | 57 | Compare legal toleration, imperial patronage and doctrinal disputes as separate developments. | — | `Ready` | — |
+| 460 | `lesson.africa.aksum-red-sea` — Aksum and the Red Sea World | 51 | Use coins and port connections to explain how Aksum exercised power across the Red Sea. | — | `Active` | — |
+| 470 | `lesson.knowledge.paper-numbers-and-administration` — Paper, Numbers, and Durable Knowledge | 52 | Trace paper and place value along separate timelines before comparing how institutions carried knowledge. | — | `Active` | — |
+| 480 | `lesson.india.classical-debate-logic-and-knowledge` — Debate, Logic, and Knowledge in Classical India | 53 | Follow one disputed claim through competing tests of reliable knowledge. | — | `Active` | — |
+| 490 | `lesson.iran-rome.frontier-empires` — Sasanian Iran and the Roman East | 54 | Examine a frontier community where imperial rivalry and trade operated together. | — | `Active` | — |
+| 500 | `lesson.rome.crisis-and-reconfiguration` — Roman Crisis and Regional Reconfiguration | 55 | Explain the different paths of eastern and western Roman government and what outlasted a change of ruler. | — | `Active` | — |
+| 510 | `lesson.mesoamerica.classic-maya` — Classic Maya Cities and Knowledge | 56 | Compare inscriptions and archaeology from different courts to show how political outcomes varied. | — | `Active` | — |
+| 520 | `lesson.christianity.imperial-church` — Christianity and Imperial Power | 57 | Compare legal toleration, imperial patronage and doctrinal disputes as separate developments. | — | `Active` | — |
 
 ### Chapter 5 · Religious empires and regional change
 
 | Production order | Lesson | Spine position | Teaching focus | Production dependencies or review needed | Status | PR / optional references |
 | ---: | --- | ---: | --- | --- | --- | --- |
-| 530 | `lesson.byzantium.justinian-law-and-empire` — Justinian's Byzantium: Law, Building, and War | 58 | Trace the ambitions of Justinian through law, building and the costs of reconquest. | — | `Ready` | — |
+| 530 | `lesson.byzantium.justinian-law-and-empire` — Justinian's Byzantium: Law, Building, and War | 58 | Trace the ambitions of Justinian through law, building and the costs of reconquest. | — | `Active` | — |
 | 540 | `lesson.disease.first-plague-pandemic` — The First Plague Pandemic | 59 | Distinguish what survives of the pathogen from estimates of its effects. | Compare evidence for the pathogen and its spread with competing mortality and social impact estimates. Identify what can be said for specific regions. | `Blocked` | — |
-| 550 | `lesson.islam.origins-and-community` — The Origins of Islam | 60 | Distinguish early sources, revelation in Islamic tradition and later accounts of the first community. | — | `Ready` | — |
+| 550 | `lesson.islam.origins-and-community` — The Origins of Islam | 60 | Distinguish early sources, revelation in Islamic tradition and later accounts of the first community. | — | `Active` | — |
 | 560 | `lesson.india.bhakti-sufi-devotional-worlds` — Bhakti, Sufi, and Devotional Worlds | 61 | Trace devotional ideas beyond formal schools into local language and practice. | Choose dated devotional voices and places. Check what evidence of contact supports comparison across traditions and whether the long span fits a single lesson. | `Blocked` | — |
-| 570 | `lesson.indian-ocean.monsoon-network` — The Monsoon Indian Ocean | 62 | Follow a voyage timed by seasonal winds and ask who depended on the return trip. | — | `Ready` | — |
-| 580 | `lesson.japan.buddhism-and-court-state` — Buddhism and the Japanese Court State | 63 | Show how writing and Buddhist institutions traveled and changed at the Japanese court. | — | `Ready` | — |
-| 590 | `lesson.china.tang-cosmopolitan-empire` — Tang China and a Cosmopolitan Empire | 64 | Connect the movement of people into Tang cities with the opportunities and tensions of empire. | — | `Ready` | — |
-| 600 | `lesson.caliphates.expansion-and-governance` — Caliphates: Expansion, Rule, and Diversity | 65 | Distinguish political conquest, taxation and the pace of religious change. | — | `Ready` | — |
-| 610 | `lesson.west-africa.ghana-and-sahara` — Ghana and Trans-Saharan Exchange | 66 | Explain how Sahelian rulers used their position in the gold and salt trade. | — | `Ready` | — |
-| 620 | `lesson.baghdad.abbasid-knowledge-networks` — Baghdad and Abbasid Knowledge Networks | 67 | Trace a translation through its patrons, translators and readers across connected institutions. | — | `Ready` | — |
-| 630 | `lesson.north-atlantic.viking-mobility` — Viking-Age Mobility and Exchange | 68 | Use one crossing to distinguish trade, settlement, raiding and enslavement. Establish the earlier North Atlantic contact needed in 94. | — | `Ready` | — |
-| 640 | `lesson.islam.reason-revelation-and-law` — Reason, Revelation, and Law in Islamic Worlds | 69 | Follow a disputed question from translation into arguments about reason, law and revelation. | — | `Ready` | — |
-| 650 | `lesson.southeast-asia.khmer-water-and-power` — Khmer States, Water, and Angkor | 70 | Read Angkor’s water landscape alongside evidence for government and worship. | — | `Ready` | — |
+| 570 | `lesson.indian-ocean.monsoon-network` — The Monsoon Indian Ocean | 62 | Follow a voyage timed by seasonal winds and ask who depended on the return trip. | — | `Active` | — |
+| 580 | `lesson.japan.buddhism-and-court-state` — Buddhism and the Japanese Court State | 63 | Show how writing and Buddhist institutions traveled and changed at the Japanese court. | — | `Active` | — |
+| 590 | `lesson.china.tang-cosmopolitan-empire` — Tang China and a Cosmopolitan Empire | 64 | Connect the movement of people into Tang cities with the opportunities and tensions of empire. | — | `Active` | — |
+| 600 | `lesson.caliphates.expansion-and-governance` — Caliphates: Expansion, Rule, and Diversity | 65 | Distinguish political conquest, taxation and the pace of religious change. | — | `Active` | — |
+| 610 | `lesson.west-africa.ghana-and-sahara` — Ghana and Trans-Saharan Exchange | 66 | Explain how Sahelian rulers used their position in the gold and salt trade. | — | `Active` | — |
+| 620 | `lesson.baghdad.abbasid-knowledge-networks` — Baghdad and Abbasid Knowledge Networks | 67 | Trace a translation through its patrons, translators and readers across connected institutions. | — | `Active` | — |
+| 630 | `lesson.north-atlantic.viking-mobility` — Viking-Age Mobility and Exchange | 68 | Use one crossing to distinguish trade, settlement, raiding and enslavement. Establish the earlier North Atlantic contact needed in 94. | — | `Active` | — |
+| 640 | `lesson.islam.reason-revelation-and-law` — Reason, Revelation, and Law in Islamic Worlds | 69 | Follow a disputed question from translation into arguments about reason, law and revelation. | — | `Active` | — |
+| 650 | `lesson.southeast-asia.khmer-water-and-power` — Khmer States, Water, and Angkor | 70 | Read Angkor’s water landscape alongside evidence for government and worship. | — | `Active` | — |
 | 660 | `lesson.pacific.polynesian-voyaging` — Polynesian Voyaging and Settlement | 71 | Explain how voyagers navigated and settled distant islands. | Check island-specific settlement ranges and route uncertainty, especially for Aotearoa. Distinguish evidence of arrival from evidence of navigation. | `Blocked` | — |
 
 ### Chapter 6 · Post-classical networks and crises
@@ -144,146 +144,146 @@ Carlin authorized a readiness review across the existing World History roster on
 | Production order | Lesson | Spine position | Teaching focus | Production dependencies or review needed | Status | PR / optional references |
 | ---: | --- | ---: | --- | --- | --- | --- |
 | 670 | `lesson.persianate.poetry-philosophy-and-statecraft` — Persianate Philosophy, Poetry, and Statecraft | 72 | Show how ideas traveled through a shared literary language across political borders. | Select a traceable text or institution across regions. Resolve overlap with 61, 67 and 69 and identify the distinct handoff to 90. | `Blocked` | — |
-| 680 | `lesson.north-america.mississippian-cities` — Mississippian Cities and Cahokia | 73 | Use the scale of Cahokia’s mounds and food supply to ask how people sustained a city. | — | `Ready` | — |
-| 690 | `lesson.china.song-commercial-revolution` — Song China's Commercial Revolution | 74 | Connect urban trade and state finance through a payment made on paper. | — | `Ready` | — |
-| 700 | `lesson.china.song-neo-confucian-renewal` — Song Neo-Confucian Renewal | 75 | Show how a response to rival teachings changed what students studied and how they were examined. | — | `Ready` | — |
-| 710 | `lesson.europe.lords-churches-and-towns` — Lords, Churches, and Growing Towns | 76 | Follow one local obligation from farm to town. Check how it varied elsewhere in Europe. | — | `Ready` | — |
+| 680 | `lesson.north-america.mississippian-cities` — Mississippian Cities and Cahokia | 73 | Use the scale of Cahokia’s mounds and food supply to ask how people sustained a city. | — | `Active` | — |
+| 690 | `lesson.china.song-commercial-revolution` — Song China's Commercial Revolution | 74 | Connect urban trade and state finance through a payment made on paper. | — | `Active` | — |
+| 700 | `lesson.china.song-neo-confucian-renewal` — Song Neo-Confucian Renewal | 75 | Show how a response to rival teachings changed what students studied and how they were examined. | — | `Active` | — |
+| 710 | `lesson.europe.lords-churches-and-towns` — Lords, Churches, and Growing Towns | 76 | Follow one local obligation from farm to town. Check how it varied elsewhere in Europe. | — | `Active` | — |
 | 720 | `lesson.east-africa.swahili-coast` — The Swahili Coast and Indian Ocean Cities | 77 | Connect coastal communities to the longer language history in 25 while showing local agency in ocean trade. | After lesson 25 merges. | `Ready` | — |
-| 730 | `lesson.medieval.faith-reason-and-schools` — Faith, Reason, and the Medieval Schools | 78 | Follow an argument across languages and into a university dispute. | — | `Ready` | — |
-| 740 | `lesson.mediterranean.crusades-and-contact` — The Crusades and Mediterranean Contact | 79 | Compare accounts from different communities of conquest, religious war and continued exchange. | — | `Ready` | — |
+| 730 | `lesson.medieval.faith-reason-and-schools` — Faith, Reason, and the Medieval Schools | 78 | Follow an argument across languages and into a university dispute. | — | `Active` | — |
+| 740 | `lesson.mediterranean.crusades-and-contact` — The Crusades and Mediterranean Contact | 79 | Compare accounts from different communities of conquest, religious war and continued exchange. | — | `Active` | — |
 | 750 | `lesson.southern-africa.great-zimbabwe` — Great Zimbabwe and Southern African Exchange | 80 | Use material evidence of local authority and exchange. Revisit the regional diversity introduced in 25. | After lesson 25 merges. | `Ready` | — |
-| 760 | `lesson.japan.warrior-rule` — Warrior Rule in Medieval Japan | 81 | Trace a land dispute through the competing claims of court and warrior authorities. | — | `Ready` | — |
-| 770 | `lesson.india.delhi-sultanate` — The Delhi Sultanate | 82 | Examine how military newcomers built durable rule amid regional opposition. | — | `Ready` | — |
-| 780 | `lesson.mongols.conquest-and-exchange` — The Mongol Empire: Conquest and Exchange | 83 | Explain how conquest could destroy communities and reshape the routes between them. | — | `Ready` | — |
-| 790 | `lesson.west-africa.mali-and-mansa-musa` — Mali, Mansa Musa, and a Scholarly Sahel | 84 | Follow the connections between gold, pilgrimage, state power and scholarship in the Sahel. | — | `Ready` | — |
-| 800 | `lesson.ottomans.frontier-to-empire` — The Ottoman Rise | 85 | Trace how frontier rulers built the forces and alliances used to take Constantinople. | — | `Ready` | — |
-| 810 | `lesson.mesoamerica.tenochtitlan-and-tribute` — Tenochtitlan and the Mexica Tribute Empire | 86 | Ask who supplied an island capital and what tribute meant to an allied or subject town. | — | `Ready` | — |
-| 820 | `lesson.disease.black-death` — The Black Death Across Connected Worlds | 87 | Compare evidence for disease routes and local mortality. Mark uncertainties in proposed origins. | — | `Ready` | — |
-| 830 | `lesson.china.ming-reconstruction-and-voyages` — Ming Reconstruction and Zheng He's Voyages | 88 | Place Zheng He’s voyages in existing trading networks and explain the choices behind them. | — | `Ready` | — |
-| 840 | `lesson.andes.inca-road-empire` — The Inca Road Empire | 89 | Follow a shipment between Andean storehouses to show how roads and labor supported rule. | — | `Ready` | — |
+| 760 | `lesson.japan.warrior-rule` — Warrior Rule in Medieval Japan | 81 | Trace a land dispute through the competing claims of court and warrior authorities. | — | `Active` | — |
+| 770 | `lesson.india.delhi-sultanate` — The Delhi Sultanate | 82 | Examine how military newcomers built durable rule amid regional opposition. | — | `Active` | — |
+| 780 | `lesson.mongols.conquest-and-exchange` — The Mongol Empire: Conquest and Exchange | 83 | Explain how conquest could destroy communities and reshape the routes between them. | — | `Active` | — |
+| 790 | `lesson.west-africa.mali-and-mansa-musa` — Mali, Mansa Musa, and a Scholarly Sahel | 84 | Follow the connections between gold, pilgrimage, state power and scholarship in the Sahel. | — | `Active` | — |
+| 800 | `lesson.ottomans.frontier-to-empire` — The Ottoman Rise | 85 | Trace how frontier rulers built the forces and alliances used to take Constantinople. | — | `Active` | — |
+| 810 | `lesson.mesoamerica.tenochtitlan-and-tribute` — Tenochtitlan and the Mexica Tribute Empire | 86 | Ask who supplied an island capital and what tribute meant to an allied or subject town. | — | `Active` | — |
+| 820 | `lesson.disease.black-death` — The Black Death Across Connected Worlds | 87 | Compare evidence for disease routes and local mortality. Mark uncertainties in proposed origins. | — | `Active` | — |
+| 830 | `lesson.china.ming-reconstruction-and-voyages` — Ming Reconstruction and Zheng He's Voyages | 88 | Place Zheng He’s voyages in existing trading networks and explain the choices behind them. | — | `Active` | — |
+| 840 | `lesson.andes.inca-road-empire` — The Inca Road Empire | 89 | Follow a shipment between Andean storehouses to show how roads and labor supported rule. | — | `Active` | — |
 
 ### Chapter 7 · Oceanic contact and early modern empires
 
 | Production order | Lesson | Spine position | Teaching focus | Production dependencies or review needed | Status | PR / optional references |
 | ---: | --- | ---: | --- | --- | --- | --- |
 | 850 | `lesson.europe.renaissance-and-humanism` — Renaissance Humanism and Patronage | 90 | Trace one borrowed work through its intermediaries, urban readers and patrons. | After lesson 72 merges. | `Ready` | — |
-| 860 | `lesson.oceans.african-and-asian-route-building` — Portuguese Route Building in African and Asian Seas | 91 | Follow a fortified trading post into a network where local merchants already held power. | — | `Ready` | — |
-| 870 | `lesson.printing.print-revolution` — Printing and a New Information Scale | 92 | Distinguish earlier East Asian printing practices from changes in European production and readership. | — | `Ready` | — |
-| 880 | `lesson.ottomans.imperial-crossroads` — The Ottoman Imperial Crossroads | 93 | Examine how officials governed different communities and managed imperial routes after 1453. | — | `Ready` | — |
+| 860 | `lesson.oceans.african-and-asian-route-building` — Portuguese Route Building in African and Asian Seas | 91 | Follow a fortified trading post into a network where local merchants already held power. | — | `Active` | — |
+| 870 | `lesson.printing.print-revolution` — Printing and a New Information Scale | 92 | Distinguish earlier East Asian printing practices from changes in European production and readership. | — | `Active` | — |
+| 880 | `lesson.ottomans.imperial-crossroads` — The Ottoman Imperial Crossroads | 93 | Examine how officials governed different communities and managed imperial routes after 1453. | — | `Active` | — |
 | 890 | `lesson.atlantic.columbus-and-sustained-contact` — Columbus’s Voyages and Sustained Atlantic Contact | 94 | Explain what made Atlantic contact sustained after earlier Norse voyages. Include Indigenous choices and consequences. | After lesson 68 merges. | `Ready` | — |
-| 900 | `lesson.columbian-exchange.people-plants-pathogens` — The Columbian Exchange | 95 | Trace two exchanges across the Atlantic and compare their unequal effects. | — | `Ready` | — |
-| 910 | `lesson.atlantic.slavery-system` — The Atlantic Slave Trade Becomes a System | 96 | Begin with global precedents and African political contexts. Explain the distinctive scale, hereditary racialization and plantation demand of the Atlantic system. Reserve life under that system for 110. | — | `Ready` | — |
-| 920 | `lesson.science.observation-and-cosmos` — A New Cosmos from Observation and Calculation | 97 | Connect a disputed observation to its instruments, mathematical inheritances and the people who could test it. | — | `Ready` | — |
-| 930 | `lesson.iran.safavid-state` — Safavid Iran and a Shi'a State | 98 | Connect Safavid religious institutions, art and imperial rivalry. | — | `Ready` | — |
-| 940 | `lesson.christianity.reformations` — Christian Reformations and Religious Conflict | 99 | Compare how print, church reform and state power changed one dispute. | — | `Ready` | — |
-| 950 | `lesson.americas.conquest-mexico` — Allies, Disease, and the Conquest of Mexico | 100 | Compare Indigenous and Spanish accounts of alliances, disease and siege. Explain the stakes for different allies. | — | `Ready` | — |
-| 960 | `lesson.americas.conquest-andes` — Civil War, Disease, and the Conquest of the Inca Empire | 101 | Distinguish the succession struggle, epidemic disruption, invasion and continued Indigenous resistance. | — | `Ready` | — |
-| 970 | `lesson.india.mughal-empire` — The Mughal Empire and Akbar's Court | 102 | Follow a tax demand from the Mughal court to local intermediaries. | — | `Ready` | — |
-| 980 | `lesson.global.silver-and-manila-galleons` — Silver, Manila, and the First Global Trade Circuit | 103 | Define the geographic reach of the silver circuit and test the title’s claim of priority against earlier networks. | — | `Ready` | — |
-| 990 | `lesson.japan.tokugawa-order` — Tokugawa Order and Controlled Connections | 104 | Show how officials managed specific connections and who retained access to trade. | — | `Ready` | — |
+| 900 | `lesson.columbian-exchange.people-plants-pathogens` — The Columbian Exchange | 95 | Trace two exchanges across the Atlantic and compare their unequal effects. | — | `Active` | — |
+| 910 | `lesson.atlantic.slavery-system` — The Atlantic Slave Trade Becomes a System | 96 | Begin with global precedents and African political contexts. Explain the distinctive scale, hereditary racialization and plantation demand of the Atlantic system. Reserve life under that system for 110. | — | `Active` | — |
+| 920 | `lesson.science.observation-and-cosmos` — A New Cosmos from Observation and Calculation | 97 | Connect a disputed observation to its instruments, mathematical inheritances and the people who could test it. | — | `Active` | — |
+| 930 | `lesson.iran.safavid-state` — Safavid Iran and a Shi'a State | 98 | Connect Safavid religious institutions, art and imperial rivalry. | — | `Active` | — |
+| 940 | `lesson.christianity.reformations` — Christian Reformations and Religious Conflict | 99 | Compare how print, church reform and state power changed one dispute. | — | `Active` | — |
+| 950 | `lesson.americas.conquest-mexico` — Allies, Disease, and the Conquest of Mexico | 100 | Compare Indigenous and Spanish accounts of alliances, disease and siege. Explain the stakes for different allies. | — | `Active` | — |
+| 960 | `lesson.americas.conquest-andes` — Civil War, Disease, and the Conquest of the Inca Empire | 101 | Distinguish the succession struggle, epidemic disruption, invasion and continued Indigenous resistance. | — | `Active` | — |
+| 970 | `lesson.india.mughal-empire` — The Mughal Empire and Akbar's Court | 102 | Follow a tax demand from the Mughal court to local intermediaries. | — | `Active` | — |
+| 980 | `lesson.global.silver-and-manila-galleons` — Silver, Manila, and the First Global Trade Circuit | 103 | Define the geographic reach of the silver circuit and test the title’s claim of priority against earlier networks. | — | `Active` | — |
+| 990 | `lesson.japan.tokugawa-order` — Tokugawa Order and Controlled Connections | 104 | Show how officials managed specific connections and who retained access to trade. | — | `Active` | — |
 
 ### Chapter 8 · States, science and Atlantic economies
 
 | Production order | Lesson | Spine position | Teaching focus | Production dependencies or review needed | Status | PR / optional references |
 | ---: | --- | ---: | --- | --- | --- | --- |
-| 1000 | `lesson.russia.land-empire` — Russia Becomes a Eurasian Land Empire | 105 | Trace a fur obligation across Siberia and account for the communities drawn into imperial rule. | — | `Ready` | — |
-| 1010 | `lesson.science.experimental-networks` — Experimental Science and Knowledge Networks | 106 | Trace a claim from collection through experiment and correspondence. Identify whose work and access mattered. | — | `Ready` | — |
-| 1020 | `lesson.states.taxation-war-and-constitutions` — Taxation, War, and Constitutional States | 107 | Ask who could approve the taxes needed for war and what happened when they refused. | — | `Ready` | — |
-| 1030 | `lesson.west-africa.states-and-atlantic-trade` — West African States in an Atlantic Age | 108 | Compare the choices of two West African states facing Atlantic demand for captives. | — | `Ready` | — |
-| 1040 | `lesson.china.qing-expansion` — Qing Expansion and a Multiethnic Empire | 109 | Trace the terms of rule on a Qing frontier and how communities negotiated them. | — | `Ready` | — |
+| 1000 | `lesson.russia.land-empire` — Russia Becomes a Eurasian Land Empire | 105 | Trace a fur obligation across Siberia and account for the communities drawn into imperial rule. | — | `Active` | — |
+| 1010 | `lesson.science.experimental-networks` — Experimental Science and Knowledge Networks | 106 | Trace a claim from collection through experiment and correspondence. Identify whose work and access mattered. | — | `Active` | — |
+| 1020 | `lesson.states.taxation-war-and-constitutions` — Taxation, War, and Constitutional States | 107 | Ask who could approve the taxes needed for war and what happened when they refused. | — | `Active` | — |
+| 1030 | `lesson.west-africa.states-and-atlantic-trade` — West African States in an Atlantic Age | 108 | Compare the choices of two West African states facing Atlantic demand for captives. | — | `Active` | — |
+| 1040 | `lesson.china.qing-expansion` — Qing Expansion and a Multiethnic Empire | 109 | Trace the terms of rule on a Qing frontier and how communities negotiated them. | — | `Active` | — |
 | 1050 | `lesson.atlantic.plantations-and-middle-passage` — Plantations, the Middle Passage, and Resistance | 110 | Center captivity, the Middle Passage, plantation regimes, diaspora, survival and revolt. Build on the system explained in 96. | After lesson 96 merges. | `Ready` | — |
-| 1060 | `lesson.enlightenment.reason-rights-and-limits` — Enlightenment Arguments: Reason, Rights, and Limits | 111 | Test a claim about universal rights against an exclusion and a contemporary challenge. | — | `Ready` | — |
-| 1070 | `lesson.global.seven-years-war` — The Seven Years' War: A Global Imperial Conflict | 112 | Follow a wartime decision across two theaters and into the struggle over who should pay. | — | `Ready` | — |
-| 1080 | `lesson.america.revolution-and-constitution` — The American Revolution and a Contested Constitution | 113 | Compare constitutional bargaining with consequences for enslaved people and Indigenous sovereignty. | — | `Ready` | — |
+| 1060 | `lesson.enlightenment.reason-rights-and-limits` — Enlightenment Arguments: Reason, Rights, and Limits | 111 | Test a claim about universal rights against an exclusion and a contemporary challenge. | — | `Active` | — |
+| 1070 | `lesson.global.seven-years-war` — The Seven Years' War: A Global Imperial Conflict | 112 | Follow a wartime decision across two theaters and into the struggle over who should pay. | — | `Active` | — |
+| 1080 | `lesson.america.revolution-and-constitution` — The American Revolution and a Contested Constitution | 113 | Compare constitutional bargaining with consequences for enslaved people and Indigenous sovereignty. | — | `Active` | — |
 | 1090 | `lesson.pacific.encounters-and-settler-claims` — Pacific Encounters and Settler Claims | 114 | Pair voyaging records with Indigenous diplomacy. Distinguish navigation, encounter and claims to land. | After lesson 71 merges. | `Ready` | — |
 
 ### Chapter 9 · Revolutions, industry and emancipation
 
 | Production order | Lesson | Spine position | Teaching focus | Production dependencies or review needed | Status | PR / optional references |
 | ---: | --- | ---: | --- | --- | --- | --- |
-| 1100 | `lesson.india.company-rule-and-rebellion` — Company Rule and Rebellion in India | 115 | Connect company revenue, rebellion and the transfer of rule to the Crown. | — | `Ready` | — |
-| 1110 | `lesson.industry.coal-steam-and-factories` — Coal, Steam, and Factories | 116 | Explain why coal, capital, labor and textile production came together in particular places. | — | `Ready` | — |
+| 1100 | `lesson.india.company-rule-and-rebellion` — Company Rule and Rebellion in India | 115 | Connect company revenue, rebellion and the transfer of rule to the Crown. | — | `Active` | — |
+| 1110 | `lesson.industry.coal-steam-and-factories` — Coal, Steam, and Factories | 116 | Explain why coal, capital, labor and textile production came together in particular places. | — | `Active` | — |
 | 1120 | `lesson.abolition.emancipation-and-afterlives` — Abolition, Emancipation, and Their Afterlives | 117 | Connect Quaker and evangelical Protestant organizing with Black abolitionism, enslaved resistance and revolution, allied traditions and state enforcement. Track coercion after emancipation. | After lessons 96 and 110 merge. | `Ready` | — |
-| 1130 | `lesson.settler-empires.land-and-dispossession` — Settler Empires: Land and Dispossession | 118 | Compare treaties, dispossession and resistance in two settings. Identify who could enforce each claim. | — | `Ready` | — |
-| 1140 | `lesson.france.revolution` — The French Revolution | 119 | Connect the fiscal crisis to rival claims about who spoke for France. | — | `Ready` | — |
-| 1150 | `lesson.haiti.revolution-and-emancipation` — The Haitian Revolution and Emancipation | 120 | Follow enslaved revolutionaries from the struggle for freedom to an independent state. | — | `Ready` | — |
-| 1160 | `lesson.health.vaccination-and-public-health` — Vaccination and Public Health | 121 | Compare the evidence and public cooperation required by two public health measures. | — | `Ready` | — |
-| 1170 | `lesson.napoleon.war-law-and-empire` — Napoleon: War, Law, and Empire | 122 | Trace a legal reform and a cost of occupation in a conquered territory. | — | `Ready` | — |
-| 1180 | `lesson.industry.factory-labor-and-capital` — Factory Labor and Industrial Capital | 123 | Use the factory clock to examine wages, discipline, family work and organization. | — | `Ready` | — |
-| 1190 | `lesson.latin-america.independence` — Independence and New States in Latin America | 124 | Compare who gained political authority and who remained excluded after independence. | — | `Ready` | — |
-| 1200 | `lesson.nationalism.1848-and-new-politics` — 1848 and New National Politics | 125 | Use 1848 to test competing political aims and compare outcomes before and after the revolutions. | — | `Ready` | — |
-| 1210 | `lesson.china.opium-war-and-treaty-system` — The Opium War and the Treaty System | 126 | Trace how commercial pressure and military force changed control of a treaty port. | — | `Ready` | — |
-| 1220 | `lesson.china.taiping-and-qing-crisis` — The Taiping War and the Qing Crisis | 127 | Explain how a civil war challenged Qing rule and changed the power of local armies. | — | `Ready` | — |
-| 1230 | `lesson.japan.meiji-transformation` — The Meiji Transformation | 128 | Follow the political costs of forced opening into institutional and industrial reform. | — | `Ready` | — |
-| 1240 | `lesson.united-states.civil-war-and-emancipation` — Civil War, Emancipation, and Reconstruction | 129 | Connect slavery and secession to wartime emancipation and contested citizenship. | — | `Ready` | — |
+| 1130 | `lesson.settler-empires.land-and-dispossession` — Settler Empires: Land and Dispossession | 118 | Compare treaties, dispossession and resistance in two settings. Identify who could enforce each claim. | — | `Active` | — |
+| 1140 | `lesson.france.revolution` — The French Revolution | 119 | Connect the fiscal crisis to rival claims about who spoke for France. | — | `Active` | — |
+| 1150 | `lesson.haiti.revolution-and-emancipation` — The Haitian Revolution and Emancipation | 120 | Follow enslaved revolutionaries from the struggle for freedom to an independent state. | — | `Active` | — |
+| 1160 | `lesson.health.vaccination-and-public-health` — Vaccination and Public Health | 121 | Compare the evidence and public cooperation required by two public health measures. | — | `Active` | — |
+| 1170 | `lesson.napoleon.war-law-and-empire` — Napoleon: War, Law, and Empire | 122 | Trace a legal reform and a cost of occupation in a conquered territory. | — | `Active` | — |
+| 1180 | `lesson.industry.factory-labor-and-capital` — Factory Labor and Industrial Capital | 123 | Use the factory clock to examine wages, discipline, family work and organization. | — | `Active` | — |
+| 1190 | `lesson.latin-america.independence` — Independence and New States in Latin America | 124 | Compare who gained political authority and who remained excluded after independence. | — | `Active` | — |
+| 1200 | `lesson.nationalism.1848-and-new-politics` — 1848 and New National Politics | 125 | Use 1848 to test competing political aims and compare outcomes before and after the revolutions. | — | `Active` | — |
+| 1210 | `lesson.china.opium-war-and-treaty-system` — The Opium War and the Treaty System | 126 | Trace how commercial pressure and military force changed control of a treaty port. | — | `Active` | — |
+| 1220 | `lesson.china.taiping-and-qing-crisis` — The Taiping War and the Qing Crisis | 127 | Explain how a civil war challenged Qing rule and changed the power of local armies. | — | `Active` | — |
+| 1230 | `lesson.japan.meiji-transformation` — The Meiji Transformation | 128 | Follow the political costs of forced opening into institutional and industrial reform. | — | `Active` | — |
+| 1240 | `lesson.united-states.civil-war-and-emancipation` — Civil War, Emancipation, and Reconstruction | 129 | Connect slavery and secession to wartime emancipation and contested citizenship. | — | `Active` | — |
 
 ### Chapter 10 · Mass society and high imperialism
 
 | Production order | Lesson | Spine position | Teaching focus | Production dependencies or review needed | Status | PR / optional references |
 | ---: | --- | ---: | --- | --- | --- | --- |
-| 1250 | `lesson.environment.fossil-energy-and-planetary-change` — Fossil Energy and Planetary Change | 130 | Trace the growth of fossil energy from extraction to measurable environmental consequences. | — | `Ready` | — |
-| 1260 | `lesson.rights.womens-movements` — Women's Movements and Political Rights | 131 | Compare campaigns over education, property or voting rights in different settings. | — | `Ready` | — |
-| 1270 | `lesson.networks.rail-telegraph-and-canals` — Railways, Telegraphs, and Canals | 132 | Track a message and a shipment along the same route to show who gained time and access. | — | `Ready` | — |
-| 1280 | `lesson.society.urbanization-and-mass-migration` — Urbanization and Mass Migration | 133 | Follow a migrant household through work, exclusion and ties to home. | — | `Ready` | — |
-| 1290 | `lesson.science.evolution-germs-and-modern-medicine` — Evolution, Germs, and Modern Medicine | 134 | Distinguish evolution, germ theory and medical practice. Show how evidence differed from political misuse. | — | `Ready` | — |
-| 1300 | `lesson.politics.labor-socialism-and-mass-parties` — Labor, Socialism, and Mass Parties | 135 | Compare what a union and a political party could do about the same workplace problem. | — | `Ready` | — |
-| 1310 | `lesson.industry.steel-electricity-and-corporations` — Steel, Electricity, and Corporate Industry | 136 | Trace how new materials, research and large companies changed the scale of production. | — | `Ready` | — |
-| 1320 | `lesson.imperialism.high-imperial-rule` — High Imperialism and Colonial Rule | 137 | Trace how technology, extraction and racial ideology interacted with rival states and local choices. | — | `Ready` | — |
-| 1330 | `lesson.imperialism.african-resistance-and-state-change` — African Resistance and State Change | 138 | Compare African diplomacy, resistance and political reorganization under colonial pressure. | — | `Ready` | — |
-| 1340 | `lesson.latin-america.export-economies-and-revolution` — Latin American Export Economies and Revolution | 139 | Link commodity exports and unequal power to demands for political change. | — | `Ready` | — |
-| 1350 | `lesson.asia.empire-and-resistance` — Asian Empires, Reform, and Resistance | 140 | Compare responses to imperial pressure across Asia. Keep the Chinese Republic case distinct for 142. | — | `Ready` | — |
-| 1360 | `lesson.japan.imperial-power` — Japan Becomes an Imperial Power | 141 | Show how Japan acquired colonies and what annexation meant for people in Korea. | — | `Ready` | — |
-| 1370 | `lesson.china.reform-republic-and-new-culture` — Reform, Republic, and New Culture in China | 142 | Trace competing projects for rebuilding China from Qing reform through the New Culture debates. | — | `Ready` | — |
+| 1250 | `lesson.environment.fossil-energy-and-planetary-change` — Fossil Energy and Planetary Change | 130 | Trace the growth of fossil energy from extraction to measurable environmental consequences. | — | `Active` | — |
+| 1260 | `lesson.rights.womens-movements` — Women's Movements and Political Rights | 131 | Compare campaigns over education, property or voting rights in different settings. | — | `Active` | — |
+| 1270 | `lesson.networks.rail-telegraph-and-canals` — Railways, Telegraphs, and Canals | 132 | Track a message and a shipment along the same route to show who gained time and access. | — | `Active` | — |
+| 1280 | `lesson.society.urbanization-and-mass-migration` — Urbanization and Mass Migration | 133 | Follow a migrant household through work, exclusion and ties to home. | — | `Active` | — |
+| 1290 | `lesson.science.evolution-germs-and-modern-medicine` — Evolution, Germs, and Modern Medicine | 134 | Distinguish evolution, germ theory and medical practice. Show how evidence differed from political misuse. | — | `Active` | — |
+| 1300 | `lesson.politics.labor-socialism-and-mass-parties` — Labor, Socialism, and Mass Parties | 135 | Compare what a union and a political party could do about the same workplace problem. | — | `Active` | — |
+| 1310 | `lesson.industry.steel-electricity-and-corporations` — Steel, Electricity, and Corporate Industry | 136 | Trace how new materials, research and large companies changed the scale of production. | — | `Active` | — |
+| 1320 | `lesson.imperialism.high-imperial-rule` — High Imperialism and Colonial Rule | 137 | Trace how technology, extraction and racial ideology interacted with rival states and local choices. | — | `Active` | — |
+| 1330 | `lesson.imperialism.african-resistance-and-state-change` — African Resistance and State Change | 138 | Compare African diplomacy, resistance and political reorganization under colonial pressure. | — | `Active` | — |
+| 1340 | `lesson.latin-america.export-economies-and-revolution` — Latin American Export Economies and Revolution | 139 | Link commodity exports and unequal power to demands for political change. | — | `Active` | — |
+| 1350 | `lesson.asia.empire-and-resistance` — Asian Empires, Reform, and Resistance | 140 | Compare responses to imperial pressure across Asia. Keep the Chinese Republic case distinct for 142. | — | `Active` | — |
+| 1360 | `lesson.japan.imperial-power` — Japan Becomes an Imperial Power | 141 | Show how Japan acquired colonies and what annexation meant for people in Korea. | — | `Active` | — |
+| 1370 | `lesson.china.reform-republic-and-new-culture` — Reform, Republic, and New Culture in China | 142 | Trace competing projects for rebuilding China from Qing reform through the New Culture debates. | — | `Active` | — |
 
 ### Chapter 11 · World wars and competing orders
 
 | Production order | Lesson | Spine position | Teaching focus | Production dependencies or review needed | Status | PR / optional references |
 | ---: | --- | ---: | --- | --- | --- | --- |
-| 1380 | `lesson.world-war-one.causes-and-crisis` — Why the First World War Began | 143 | Distinguish the trigger at Sarajevo from earlier tensions and the decisions that widened war. | — | `Ready` | — |
-| 1390 | `lesson.world-war-one.global-industrial-war` — The First World War as Global Industrial War | 144 | Connect a front to the people, colonial resources and industrial systems that sustained it. | — | `Ready` | — |
-| 1400 | `lesson.ottoman.genocide-and-collapse` — Armenian Genocide and Ottoman Collapse | 145 | Pair Armenian testimony with records of deportation and killing. Select evidence suitable for young readers. | — | `Ready` | — |
-| 1410 | `lesson.russia.revolution-and-soviet-state` — The Russian Revolution and the Soviet State | 146 | Follow wartime demands through revolution, civil war and the creation of the Soviet state. | — | `Ready` | — |
-| 1420 | `lesson.disease.influenza-pandemic` — The Influenza Pandemic | 147 | Compare wartime mobility, public health responses and unequal losses. | — | `Ready` | — |
-| 1430 | `lesson.postwar.versailles-mandates-and-league` — Versailles, Mandates, and the League | 148 | Test a claim of self-determination against a border settlement and a mandate. | — | `Ready` | — |
-| 1440 | `lesson.anticolonial.nationalism-between-wars` — Anticolonial Nationalism Between the Wars | 149 | Compare different ways anticolonial movements made claims on the postwar settlement. | — | `Ready` | — |
-| 1450 | `lesson.dictatorships.fascism-nazism-and-stalinism` — Fascism, Nazism, and Stalinism | 150 | Compare specific tools of rule while distinguishing ideologies, institutions, targets and outcomes. | — | `Ready` | — |
-| 1460 | `lesson.economy.great-depression` — The Great Depression | 151 | Trace the movement of a financial shock from banks to work and government. | — | `Ready` | — |
-| 1470 | `lesson.japan.empire-and-war-in-china` — Japanese Empire and War in China | 152 | Begin the war in East Asia on its own timeline. Use careful survivor-centered evidence for Nanjing. | — | `Ready` | — |
-| 1480 | `lesson.holocaust.persecution-to-genocide` — The Holocaust: Persecution to Genocide | 153 | Pair survivor testimony with records of persecution and murder. Preserve individual lives and agency. | — | `Ready` | — |
-| 1490 | `lesson.world-war-two.global-war` — The Second World War as a Global War | 154 | Link decisions across theaters and show what occupation and resistance meant for civilians. | — | `Ready` | — |
-| 1500 | `lesson.world-war-two.science-production-and-home-fronts` — Science, Production, and Home Fronts | 155 | Connect military outcomes to production, rationing, research and forced labor. | — | `Ready` | — |
-| 1510 | `lesson.postwar.un-and-global-economic-order` — The United Nations and a Postwar Economic Order | 156 | Compare the powers promised to postwar institutions with the limits built into them. | — | `Ready` | — |
+| 1380 | `lesson.world-war-one.causes-and-crisis` — Why the First World War Began | 143 | Distinguish the trigger at Sarajevo from earlier tensions and the decisions that widened war. | — | `Active` | — |
+| 1390 | `lesson.world-war-one.global-industrial-war` — The First World War as Global Industrial War | 144 | Connect a front to the people, colonial resources and industrial systems that sustained it. | — | `Active` | — |
+| 1400 | `lesson.ottoman.genocide-and-collapse` — Armenian Genocide and Ottoman Collapse | 145 | Pair Armenian testimony with records of deportation and killing. Select evidence suitable for young readers. | — | `Active` | — |
+| 1410 | `lesson.russia.revolution-and-soviet-state` — The Russian Revolution and the Soviet State | 146 | Follow wartime demands through revolution, civil war and the creation of the Soviet state. | — | `Active` | — |
+| 1420 | `lesson.disease.influenza-pandemic` — The Influenza Pandemic | 147 | Compare wartime mobility, public health responses and unequal losses. | — | `Active` | — |
+| 1430 | `lesson.postwar.versailles-mandates-and-league` — Versailles, Mandates, and the League | 148 | Test a claim of self-determination against a border settlement and a mandate. | — | `Active` | — |
+| 1440 | `lesson.anticolonial.nationalism-between-wars` — Anticolonial Nationalism Between the Wars | 149 | Compare different ways anticolonial movements made claims on the postwar settlement. | — | `Active` | — |
+| 1450 | `lesson.dictatorships.fascism-nazism-and-stalinism` — Fascism, Nazism, and Stalinism | 150 | Compare specific tools of rule while distinguishing ideologies, institutions, targets and outcomes. | — | `Active` | — |
+| 1460 | `lesson.economy.great-depression` — The Great Depression | 151 | Trace the movement of a financial shock from banks to work and government. | — | `Active` | — |
+| 1470 | `lesson.japan.empire-and-war-in-china` — Japanese Empire and War in China | 152 | Begin the war in East Asia on its own timeline. Use careful survivor-centered evidence for Nanjing. | — | `Active` | — |
+| 1480 | `lesson.holocaust.persecution-to-genocide` — The Holocaust: Persecution to Genocide | 153 | Pair survivor testimony with records of persecution and murder. Preserve individual lives and agency. | — | `Active` | — |
+| 1490 | `lesson.world-war-two.global-war` — The Second World War as a Global War | 154 | Link decisions across theaters and show what occupation and resistance meant for civilians. | — | `Active` | — |
+| 1500 | `lesson.world-war-two.science-production-and-home-fronts` — Science, Production, and Home Fronts | 155 | Connect military outcomes to production, rationing, research and forced labor. | — | `Active` | — |
+| 1510 | `lesson.postwar.un-and-global-economic-order` — The United Nations and a Postwar Economic Order | 156 | Compare the powers promised to postwar institutions with the limits built into them. | — | `Active` | — |
 | 1520 | `lesson.nuclear.hiroshima-nagasaki-and-nuclear-age` — Hiroshima, Nagasaki, and the Nuclear Age | 157 | Examine the bombings, civilian harm and decisions at the end of the war. | Review the August timeline, civilian testimony and competing explanations of surrender. Separate documented decisions from counterfactual claims and check age suitability. | `Blocked` | — |
 
 ### Chapter 12 · Decolonization and an interdependent world
 
 | Production order | Lesson | Spine position | Teaching focus | Production dependencies or review needed | Status | PR / optional references |
 | ---: | --- | ---: | --- | --- | --- | --- |
-| 1530 | `lesson.food.green-revolution` — The Green Revolution and the Politics of Food | 158 | Compare crop yields with costs to farmers, water supplies and land. | — | `Ready` | — |
-| 1540 | `lesson.digital.computers-networks-and-web` — Computers, Networks, and the World Wide Web | 159 | Distinguish computing, network connections and the web through the problems each solved. | — | `Ready` | — |
-| 1550 | `lesson.china.revolution-and-peoples-republic` — The Chinese Revolution and the People's Republic | 160 | Trace how the civil war shaped the political settlement on the mainland and in Taiwan. | — | `Ready` | — |
-| 1560 | `lesson.cold-war.nuclear-bipolar-order` — The Cold War and a Nuclear Bipolar Order | 161 | Connect a local political choice to competing aid, alliance and security systems. | — | `Ready` | — |
-| 1570 | `lesson.korea.division-and-war` — Korea: Division and War | 162 | Begin with Korea’s division and track how local choices and outside intervention shaped the war. | — | `Ready` | — |
-| 1580 | `lesson.decolonization.asia-africa-and-caribbean` — Decolonization Across Asia, Africa, and the Caribbean | 163 | Compare negotiated independence and armed struggle, leaving space for the cases in 165 and 166. | — | `Ready` | — |
-| 1590 | `lesson.rights.civil-rights-and-global-freedom-struggles` — Civil Rights and Global Freedom Struggles | 164 | Follow a tactic or argument across two rights movements and show how local aims differed. | — | `Ready` | — |
-| 1600 | `lesson.cold-war.vietnam-and-third-world` — Vietnam, Decolonization, and Cold War | 165 | Follow Vietnamese struggles over independence and division into regional war. | — | `Ready` | — |
-| 1610 | `lesson.south-asia.independence-and-partition` — Independence and Partition in South Asia | 166 | Pair political decisions about Partition with evidence of migration and loss. | — | `Ready` | — |
+| 1530 | `lesson.food.green-revolution` — The Green Revolution and the Politics of Food | 158 | Compare crop yields with costs to farmers, water supplies and land. | — | `Active` | — |
+| 1540 | `lesson.digital.computers-networks-and-web` — Computers, Networks, and the World Wide Web | 159 | Distinguish computing, network connections and the web through the problems each solved. | — | `Active` | — |
+| 1550 | `lesson.china.revolution-and-peoples-republic` — The Chinese Revolution and the People's Republic | 160 | Trace how the civil war shaped the political settlement on the mainland and in Taiwan. | — | `Active` | — |
+| 1560 | `lesson.cold-war.nuclear-bipolar-order` — The Cold War and a Nuclear Bipolar Order | 161 | Connect a local political choice to competing aid, alliance and security systems. | — | `Active` | — |
+| 1570 | `lesson.korea.division-and-war` — Korea: Division and War | 162 | Begin with Korea’s division and track how local choices and outside intervention shaped the war. | — | `Active` | — |
+| 1580 | `lesson.decolonization.asia-africa-and-caribbean` — Decolonization Across Asia, Africa, and the Caribbean | 163 | Compare negotiated independence and armed struggle, leaving space for the cases in 165 and 166. | — | `Active` | — |
+| 1590 | `lesson.rights.civil-rights-and-global-freedom-struggles` — Civil Rights and Global Freedom Struggles | 164 | Follow a tactic or argument across two rights movements and show how local aims differed. | — | `Active` | — |
+| 1600 | `lesson.cold-war.vietnam-and-third-world` — Vietnam, Decolonization, and Cold War | 165 | Follow Vietnamese struggles over independence and division into regional war. | — | `Active` | — |
+| 1610 | `lesson.south-asia.independence-and-partition` — Independence and Partition in South Asia | 166 | Pair political decisions about Partition with evidence of migration and loss. | — | `Active` | — |
 | 1620 | `lesson.israel-palestine.1948-war-and-displacement` — The 1948 War, Israel, and Palestinian Displacement | 167 | Connect partition and war to statehood, displacement and conflicting memories. | Review terminology, maps and accounts of partition, Israeli independence, regional war, Palestinian flight and expulsion, the Nakba and the refugee crisis. Check how the different memories are presented. | `Blocked` | — |
-| 1630 | `lesson.south-africa.apartheid-ends` — Ending Apartheid in South Africa | 168 | Connect resistance and international pressure to negotiations and the transition to elections. | — | `Ready` | — |
-| 1640 | `lesson.china.maoist-transformation-and-cultural-revolution` — Maoist Transformation and the Cultural Revolution | 169 | Distinguish the aims and consequences of successive campaigns using evidence from ordinary lives. | — | `Ready` | — |
-| 1650 | `lesson.environment.modern-environmentalism` — Modern Environmentalism and Climate Evidence | 170 | Follow environmental measurements into public argument and collective action. | — | `Ready` | — |
+| 1630 | `lesson.south-africa.apartheid-ends` — Ending Apartheid in South Africa | 168 | Connect resistance and international pressure to negotiations and the transition to elections. | — | `Active` | — |
+| 1640 | `lesson.china.maoist-transformation-and-cultural-revolution` — Maoist Transformation and the Cultural Revolution | 169 | Distinguish the aims and consequences of successive campaigns using evidence from ordinary lives. | — | `Active` | — |
+| 1650 | `lesson.environment.modern-environmentalism` — Modern Environmentalism and Climate Evidence | 170 | Follow environmental measurements into public argument and collective action. | — | `Active` | — |
 | 1660 | `lesson.middle-east.wars-oil-and-regional-order` — Middle East Wars, Oil, and Regional Order | 171 | Link regional struggles to energy markets and international intervention. | Set boundaries with 167 and 175. Review the maps, identities and period terminology, and select cases that distinguish regional decisions from superpower and oil politics. | `Blocked` | — |
-| 1670 | `lesson.space.space-race-and-earth-view` — The Space Race and the View of Earth | 172 | Connect a milestone in space exploration to military competition and scientific discovery. | — | `Ready` | — |
-| 1680 | `lesson.cold-war.cuban-missile-crisis` — The Cuban Missile Crisis | 173 | Reconstruct the choices open to Cuban, Soviet and US decision makers as the crisis unfolded. | — | `Ready` | — |
-| 1690 | `lesson.globalization.production-finance-and-inequality` — Globalization: Production, Finance, and Inequality | 174 | Trace one product through production and finance to see who carried the risks. | — | `Ready` | — |
+| 1670 | `lesson.space.space-race-and-earth-view` — The Space Race and the View of Earth | 172 | Connect a milestone in space exploration to military competition and scientific discovery. | — | `Active` | — |
+| 1680 | `lesson.cold-war.cuban-missile-crisis` — The Cuban Missile Crisis | 173 | Reconstruct the choices open to Cuban, Soviet and US decision makers as the crisis unfolded. | — | `Active` | — |
+| 1690 | `lesson.globalization.production-finance-and-inequality` — Globalization: Production, Finance, and Inequality | 174 | Trace one product through production and finance to see who carried the risks. | — | `Active` | — |
 | 1700 | `lesson.iran.revolution-and-political-islam` — The Iranian Revolution and Political Islam | 175 | Follow the changing alliances of the Iranian Revolution and the creation of the Islamic Republic. | After lesson 171 merges. | `Ready` | — |
-| 1710 | `lesson.cold-war.1989-and-soviet-collapse` — 1989 and the Soviet Collapse | 176 | Distinguish the events of 1989 from the later dissolution of the Soviet Union. | — | `Ready` | — |
-| 1720 | `lesson.health.hiv-aids-pandemic` — The HIV/AIDS Pandemic | 177 | Connect stigma and activism to who could gain access to treatment. | — | `Ready` | — |
-| 1730 | `lesson.climate.climate-crisis-and-global-response` — The Climate Crisis and Global Response | 178 | Distinguish attribution, exposure and policy responses. Respect the roster’s 2025 endpoint. | — | `Ready` | — |
+| 1710 | `lesson.cold-war.1989-and-soviet-collapse` — 1989 and the Soviet Collapse | 176 | Distinguish the events of 1989 from the later dissolution of the Soviet Union. | — | `Active` | — |
+| 1720 | `lesson.health.hiv-aids-pandemic` — The HIV/AIDS Pandemic | 177 | Connect stigma and activism to who could gain access to treatment. | — | `Active` | — |
+| 1730 | `lesson.climate.climate-crisis-and-global-response` — The Climate Crisis and Global Response | 178 | Distinguish attribution, exposure and policy responses. Respect the roster’s 2025 endpoint. | — | `Active` | — |
 | 1740 | `lesson.genocide.rwanda-balkans-and-response` — Rwanda, the Balkans, and International Response | 179 | Compare international commitments with responses to mass violence. | Review the comparison of Rwanda and the former Yugoslavia. Distinguish perpetrators, victims, legal findings and international responses. Select age-appropriate testimony. | `Blocked` | — |
 | 1750 | `lesson.digital.platforms-divides-and-ai` — Platforms, Digital Divides, and AI | 180 | Ask how access to digital tools shifts power over information. | Decide which developments have enough historical distance to include. Resolve the scope of gene editing alongside platforms and AI, and set a dated evidence cutoff. | `Blocked` | — |
 | 1760 | `lesson.security.september-11-and-war-on-terror` — September 11 and the War on Terror | 181 | Trace the consequences of attacks and government choices across regions. | Separate the attacks from the distinct decisions and stated grounds for war in Afghanistan and Iraq. Review regional perspectives, civilian harm and the 2021 endpoint. | `Blocked` | — |
-| 1770 | `lesson.economy.global-financial-crisis` — The Global Financial Crisis | 182 | Trace how housing credit and banking ties spread losses across borders. | — | `Ready` | — |
+| 1770 | `lesson.economy.global-financial-crisis` — The Global Financial Crisis | 182 | Trace how housing credit and banking ties spread losses across borders. | — | `Active` | — |
 | 1780 | `lesson.middle-east.arab-uprisings` — Arab Uprisings and Diverging Outcomes | 183 | Compare how similar protests led to different outcomes. | Choose contrasting national cases and check the end date. Assess the evidence for shared pressures, state responses and the role of digital media. | `Blocked` | — |
 | 1790 | `lesson.health.covid-pandemic` — The COVID-19 Pandemic | 184 | Show how incomplete evidence and unequal access shaped a shared crisis. | Check the 2019–23 boundary and distinguish evidence available at the time from later findings. Review regional comparisons, uneven access and unresolved questions. | `Blocked` | — |
 | 1800 | `lesson.history.new-evidence-changes-the-past` — New Evidence Changes How We Know the Past | 185 | Return to the opening question of how we know about the distant past. | Choose documented cases of a historical interpretation changing with evidence. Check what each method established, how uncertainty survived and how the comparison returns to lesson 1. | `Blocked` | — |
