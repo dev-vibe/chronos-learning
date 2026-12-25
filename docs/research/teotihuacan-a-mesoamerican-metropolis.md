@@ -1,6 +1,6 @@
 # Teotihuacan: A Mesoamerican Metropolis research and editorial note
 
-> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+> Carlin approved the research direction on 2026-12-24. The prototype was approved the same day. See the product decision below. Earlier decision fields below preserve the original proposal.
 
 ## Owner decision card (Stage 3B)
 
@@ -97,7 +97,7 @@ Searched c. 1976–2026 plus earlier survey hypotheses, using “Teotihuacan pop
 
 ## Direction approval
 
-Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+Carlin approved the research direction on 2026-12-24. The prototype was approved the same day. See the product decision below.
 
 [Approved packet](https://github.com/dev-vibe/chronos-learning/blob/62c737ca0d4431bce258c3fdc000fe45a24ea4e1/docs/research/teotihuacan-a-mesoamerican-metropolis.md)
 
@@ -166,7 +166,7 @@ Completion versus mastery: Both attempts count. Look for the reasoning in this e
 
 ## Prototype review
 
-Owner decision pending. Media intentions only.
+Prototype approved. Media intentions await implementation.
 
 Opening painting — Reconstruct a view north along the main avenue from a raised platform on a clear morning. In the foreground a carrier shifts a load on their back as companions step down into the sunlight. Beyond them the crowds dwindle to specks beside the Pyramid of the Sun on the right. The Pyramid of the Moon rises straight ahead against the mountain. Let the low roofs stretching away on both sides show how far the city spreads.
 
@@ -239,4 +239,6 @@ Codex • 2026-12-24. Checked in the combined Learn preview. Final media and chi
 | Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
 | Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
 
-Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.
+### Product decision
+
+Carlin approved all 16 playable prototypes on 2026-12-24, including this lesson at [the reviewed revision](https://github.com/dev-vibe/chronos-learning/commit/559ba47366a60901bf350510b8c585a5d2aecf8c). Final media and publication work are authorized. The hosted release check is still pending. The card remains optional.
