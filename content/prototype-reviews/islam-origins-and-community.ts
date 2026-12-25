@@ -9,13 +9,14 @@ export const wh60Review: LessonPrototypeReview = {
       "sectionId": "section.wh60.story1",
       "kind": "reconstruction",
       "purpose": "A line of pack animals approaches the date palms of Medina at dawn, seen from across a rocky plain with no identifiable figures.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh60.hero"
     },
     {
       "sectionId": "section.wh60.story3",
       "kind": "evidence",
-      "purpose": "Place the hijra on a timeline beside the wide date range for Birmingham’s parchment. Read the shelf mark and identify the three surahs represented.",
-      "status": "planned"
+      "purpose": "“Could the scribe have written after 645?” uses a native reading activity in module.wh60.evidence. Read the shelf mark, the library’s code for this early copy of the Qur’an. Identify the three surahs, or chapters, that survive in part. Place the Hijra between the two ends of the lab’s date range. How many years separate it from the later date? Decide whether that date also sets a limit on when the scribe could have written.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

@@ -9,13 +9,14 @@ export const wh119Review: LessonPrototypeReview = {
       "sectionId": "section.wh119.story1",
       "kind": "reconstruction",
       "purpose": "Deputies crowd a high-walled indoor tennis court in Versailles, hands raised toward the men reading the oath.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh119.hero"
     },
     {
       "sectionId": "section.wh119.story2",
       "kind": "evidence",
-      "purpose": "Read the oath's promise alongside the decision to convene the Estates General. Which problem had the deputies taken upon themselves to solve?",
-      "status": "planned"
+      "purpose": "“When could the deputies go home?” uses a native reading activity in module.wh119.evidence. Imagine that a new tax covers every coin the king needs by June 21. Could the deputies go home for good and still keep their promise? Find the words that decide the case.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

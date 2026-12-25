@@ -9,13 +9,14 @@ export const wh121Review: LessonPrototypeReview = {
       "sectionId": "section.wh121.story1",
       "kind": "reconstruction",
       "purpose": "An eight-year-old James Phipps stands in a Gloucestershire farmyard as a milkmaid tends cattle in the middle distance.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh121.hero"
     },
     {
-      "sectionId": "section.wh121.story3",
+      "sectionId": "section.wh121.story4",
       "kind": "evidence",
-      "purpose": "Compare the sequence in the Phipps account with the duties and financing of a local health board. Decide what evidence would show a town was safer.",
-      "status": "planned"
+      "purpose": "“Find the missing result” uses a native reading activity in module.wh121.evidence. Match each clue to one of three questions. What could officials pay for? What got built? Who stayed well? Then decide which answer is still missing for Sunderland.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

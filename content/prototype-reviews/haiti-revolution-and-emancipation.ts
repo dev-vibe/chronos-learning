@@ -9,13 +9,14 @@ export const wh120Review: LessonPrototypeReview = {
       "sectionId": "section.wh120.story1",
       "kind": "reconstruction",
       "purpose": "Haitian soldiers and civilians face Jean-Jacques Dessalines in the open air at Gonaïves on the first day of 1804.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh120.hero"
     },
     {
       "sectionId": "section.wh120.story4",
       "kind": "evidence",
-      "purpose": "Compare the opening of Dessalines's declaration with the changing position of the United States. Identify the danger each government feared.",
-      "status": "planned"
+      "purpose": "“What could cross the sea?” uses a native reading activity in module.wh120.evidence. Match a danger to each leader. Who feared a return to slavery? Who feared an uprising? Which clue tells you whether Dessalines wanted to send fighters to other islands?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

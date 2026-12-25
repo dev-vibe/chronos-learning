@@ -16,49 +16,76 @@ A foundational political rupture whose contradictions shaped later citizenship a
 
 ## Source ledger
 
-**source.wh119.ref1** · [Jeu de Paume Oath, 1789 | Château de Versailles](<https://en.chateauversailles.fr/discover/history/key-dates/jeu-paume-oath-1789>) · Château de Versailles  
-Oath of the Real Tennis Room, June 20  
-Venue, financial crisis and pledge. Commemorative interpretation.
+**source.wh119.ref1** · [Jeu de Paume Oath, 1789 | Château de Versailles](<https://en.chateauversailles.fr/discover/history/key-dates/jeu-paume-oath-1789>) · 2026-12-25  
+Research and paraphrase only. The Oath of the Real Tennis Room gives the June 17 and June 20 sequence, the guards, the change of venue and the condition in the oath.
 
-**source.wh119.ref2** · [French Revolution](<https://www.worldhistory.org/French_Revolution/>) · World History Encyclopedia  
-State debt, June 17–20, August 4 and the Terror  
-Broader sequence and rights. Narrative synthesis, no single motive for the crowd.
+**source.wh119.ref2** · [French Revolution](<https://www.worldhistory.org/French_Revolution/>) · 2026-12-25  
+Research and paraphrase only. Causes and Rise of the Third Estate cover wartime debts, exemptions, population, voting, July unrest and August measures. A People’s Monarchy, Birth of a Republic and Reign of Terror cover the flight, war, palace attack and executions.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh119.ref3** · [Joseph Martin-Dauch | Assemblée nationale](<https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=12172>) · 2026-12-25  
+Research and paraphrase only. Robert and Cougny’s biographical entry records the deputy’s election, lone objection, the reaction, Bailly’s intervention and the signature as an opponent in the minutes.
+
+**source.wh119.ref4** · [Jean-Sylvain Bailly | Assemblée nationale](<https://www.assemblee-nationale.fr/13/evenements/images/patrimoine-2010/kakemonos/bailly.pdf>) · 2026-12-25  
+Research and paraphrase only. Heritage Days profile, page 1, covers Bailly’s astronomy, Paris seat, reading of the oath, Assembly presidency, mayoralty, constitutional monarchism and execution during the Terror.
+
+**source.wh119.ref5** · [Summoning of the Estates General, 1789 | Château de Versailles](<https://en.chateauversailles.fr/discover/history/key-dates/summoning-estates-general-1789>) · 2026-12-25  
+Research and paraphrase only. Opening section and the account of May 5 explain the three estates’ taxing powers and Necker’s proposal to cover the deficit with taxes.
+
+**source.wh119.ref6** · [Le Serment du jeu de Paume | Assemblée nationale](<https://www2.assemblee-nationale.fr/14/evenements/2016/33emes-journees-europeennes-du-patrimoine/les-actes-fondateurs-de-la-democratie/le-serment-du-jeu-de-paume>) · 2026-12-25  
+Research and paraphrase only. The first two paragraphs trace the Third Estate and part of the clergy forming the Assembly and give the pledge to reconvene wherever necessary.
+
+**source.wh119.ref7** · [The Declaration of the Rights of Man and of the Citizen | Élysée](<https://www.elysee.fr/en/french-presidency/the-declaration-of-the-rights-of-man-and-of-the-citizen>) · 2026-12-25  
+Research and paraphrase only. The introduction dates the vote to August 1789. Article 1 states the principle of equal rights at birth.
+
+**source.wh119.ref8** · [220ème anniversaire de la République | Assemblée nationale](<https://www.assemblee-nationale.fr/14/evenements/220-ans-republique.asp>) · 2026-12-25  
+Research and paraphrase only. The account of the constitutional monarchy and September 1792 distinguishes the king’s continued role under a legislature from abolition of royalty and the Convention’s declaration of a republic.
 
 ## Claim ledger
 
 **claim.wh119.story1** · interpretation · moderate  
-On June 20, 1789, a crowd of men looking for somewhere to meet squeezed into an indoor tennis court at Versailles.  
-source.wh119.ref1
+On June 20, 1789, Jean-Sylvain Bailly read the Tennis Court Oath to deputies gathered at Versailles.  
+source.wh119.ref1, source.wh119.ref3, source.wh119.ref4
 
 **claim.wh119.story2** · interpretation · moderate  
-France owed enormous debts.  
-source.wh119.ref1, source.wh119.ref2
+Under voting by estate, the clergy and nobles together could outvote the Third Estate two to one.  
+source.wh119.ref2, source.wh119.ref5
 
 **claim.wh119.story3** · interpretation · moderate  
-On June 17 representatives of the Third Estate took a daring step.  
-source.wh119.ref1, source.wh119.ref2
+Joseph Martin-Dauch, a deputy of the Third Estate, signed the June 20 meeting record as an opponent of the oath.  
+source.wh119.ref1, source.wh119.ref2, source.wh119.ref3, source.wh119.ref6
 
 **claim.wh119.story4** · interpretation · moderate  
-Royal soldiers gathered near Paris.  
-source.wh119.ref2
+Peasant attacks on landlords’ estates helped push the Assembly to challenge feudal privileges in August 1789.  
+source.wh119.ref2, source.wh119.ref7
 
 **claim.wh119.story5** · interpretation · moderate  
-Only in 1792, amid war and growing distrust of Louis, did revolutionaries end the monarchy and declare a republic.  
-source.wh119.ref2
+France’s 1791 constitution kept Louis XVI on the throne, and the National Convention abolished the monarchy in September 1792.  
+source.wh119.ref2, source.wh119.ref4, source.wh119.ref8
+
+**claim.wh119.clue1** · interpretation · moderate  
+May 5 · The king’s meeting — At the opening of the Estates General, finance minister Jacques Necker said new taxes could cover the gap between what the government collected and what it spent.  
+source.wh119.ref1, source.wh119.ref5, source.wh119.ref6
+
+**claim.wh119.clue2** · interpretation · moderate  
+June 20 · The oath — The deputies promised to meet wherever necessary until they had firmly established a constitution for the kingdom.  
+source.wh119.ref1, source.wh119.ref5, source.wh119.ref6
+
+**claim.wh119.finding** · interpretation · moderate  
+They still had work to do. The tax would have closed the gap Necker described. But the word “until” tied the end of their meetings to a different task. The deputies had taken it upon themselves to settle the rules for governing France, even if the king could pay his bills.  
+source.wh119.ref1, source.wh119.ref5, source.wh119.ref6
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh119.story1 | source.wh119.ref1 | Passage — Oath of the Real Tennis Room, June 20 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh119.story2 | source.wh119.ref1 | Passage — Oath of the Real Tennis Room, June 20 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh119.story2 | source.wh119.ref2 | Passage — State debt, June 17–20, August 4 and the Terror | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh119.story3 | source.wh119.ref1 | Passage — Oath of the Real Tennis Room, June 20 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh119.story3 | source.wh119.ref2 | Passage — State debt, June 17–20, August 4 and the Terror | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh119.story4 | source.wh119.ref2 | Passage — State debt, June 17–20, August 4 and the Terror | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh119.story5 | source.wh119.ref2 | Passage — State debt, June 17–20, August 4 and the Terror | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh119.story1 | source.wh119.ref1, source.wh119.ref3, source.wh119.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh119.story2 | source.wh119.ref2, source.wh119.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh119.story3 | source.wh119.ref1, source.wh119.ref2, source.wh119.ref3, source.wh119.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh119.story4 | source.wh119.ref2, source.wh119.ref7 | See source ledger for passages. Human review pending. |
+| claim.wh119.story5 | source.wh119.ref2, source.wh119.ref4, source.wh119.ref8 | See source ledger for passages. Human review pending. |
+| claim.wh119.clue1 | source.wh119.ref1, source.wh119.ref5, source.wh119.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh119.clue2 | source.wh119.ref1, source.wh119.ref5, source.wh119.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh119.finding | source.wh119.ref1, source.wh119.ref5, source.wh119.ref6 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -82,30 +109,61 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · A meeting on a tennis court** · prose  
-On June 20, 1789, a crowd of men looking for somewhere to meet squeezed into an indoor tennis court at Versailles.
+Meet the astronomer who read the oath and the deputy who objected.
 
-**2 · Three groups come to Versailles** · prose  
-France owed enormous debts.
+**2 · Three groups come to Versailles** · prose · knowledge · prose  
+Work out how the two smallest estates could outvote the largest.
 
 **3 · Who spoke for France** · prose  
-On June 17 representatives of the Third Estate took a daring step.
+Connect the deputies’ claim to represent the nation with how they treated a lone objection.
 
 **4 · The fight in the streets** · prose  
-Royal soldiers gathered near Paris.
+Trace how people outside the Assembly shaped its decisions.
 
 **5 · The fall of the king** · prose  
-Only in 1792, amid war and growing distrust of Louis, did revolutionaries end the monarchy and declare a republic.
+Explain how France kept a king under a constitution before becoming a republic.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 The oath demanded rules for government. They could have kept a king under those rules, yet France became a republic.
+
+## Knowledge Card
+
+**Jean-Sylvain Bailly** · Bailly helped the Assembly claim a voice for the nation while defending one deputy’s right to object.
+
+- Bailly studied the orbit of Halley’s comet.
+- He represented the Third Estate of Paris.
+- He was the National Assembly’s first president.
+- He served as mayor of Paris from 1789 to 1791.
 
 ## Prototype review
 
-Deputies crowd a high-walled indoor tennis court in Versailles, hands raised toward the men reading the oath.
+The approved prototype is preserved in the sign-off record below. This draft adds “When could the deputies go home?” to section 2. “When could the deputies go home?” uses a native reading activity in module.wh119.evidence. Imagine that a new tax covers every coin the king needs by June 21. Could the deputies go home for good and still keep their promise? Find the words that decide the case.
 
-Read the oath's promise alongside the decision to convene the Estates General. Which problem had the deputies taken upon themselves to solve?
+**Evidence limits** · The opening question frames a dilemma, not Bailly’s recorded thoughts. The dissent comes from a later parliamentary biography. The painting imagines the gestures and positions. The tax solution is hypothetical. The pledge allowed several forms of government. The August declaration expressed a principle, not universal access to the vote. The story follows the break with monarchy through the Terror within the wider 1789–1799 period.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh119.hero · Jean-Sylvain Bailly
+
+#### 1. Reasoning and source basis
+
+Deputies crowd a high-walled indoor tennis court in Versailles, hands raised toward the men reading the oath. See source.wh119.ref1, source.wh119.ref3, source.wh119.ref4.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined view of deputies taking the Tennis Court Oath at Versailles on June 20, 1789. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh119-hero.png) · Git blob c252ff7b0eea2e412790ee4273e0e573ca15744d.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+
+Versailles, France, June 20, 1789. Original imagined oblique view from the crush of deputies inside a plain long high-walled indoor real tennis court. View over two dark out-of-focus shoulders, just high enough to see a sea of faces stretching away below high rectangular windows and limewashed walls. At center, a slim middle-aged French deputy in an ink-black late 1780s frock coat and white neckcloth, grey hair tied back with a ribbon, elevated a little above the crowd, turned in three-quarter profile into the light, reads a single glowing sheet of cream paper with another deputy assisting at his elbow. Around him a few dozen intent men turn to hear, many with an open right hand lifted toward the readers to take the oath, varied natural gestures and spacing. One man listens in stillness, arms folded to his chest. French men of different ages, some powdered tied hair, some natural brown hair, mostly dark wool coats and linen stocks, an occasional priest in sober black. A raking shaft of cool summer daylight scumbles the plaster, catches the angled sheet, cheekbones and raised palms in warm ochre against deep blue-black and umber. Focus on urgent human faces, intimate resolve and a little doubt, no military display. All figures imagined, no identifiable portraits. No imitation of a specific artwork. No statues, modern equipment, flags or palace decor.
+
+#### 4. Draft image
+
+Light from high windows falls on a deputy reading a sheet of paper. Men crowd around him with hands raised while one stands with folded arms. Rights and final visual review are pending.
 
 ## Final sign-off
 

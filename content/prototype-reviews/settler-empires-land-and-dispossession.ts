@@ -9,13 +9,14 @@ export const wh118Review: LessonPrototypeReview = {
       "sectionId": "section.wh118.story1",
       "kind": "reconstruction",
       "purpose": "A column of British soldiers pauses at the water’s edge on the Mangatāwhiri Stream in 1863.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh118.hero"
     },
     {
-      "sectionId": "section.wh118.story2",
+      "sectionId": "section.wh118.story4",
       "kind": "evidence",
-      "purpose": "Place the New Echota preamble beside the Cherokee protest, then locate the stream in the Waikato account.",
-      "status": "planned"
+      "purpose": "“Two captions under review” uses a native reading activity in module.wh118.evidence. A museum has drafted two captions. A says “All Cherokee people agreed to leave.” B says “British soldiers climbed a steep bank.” Which caption does the evidence contradict? Which tells a true but incomplete story? Use two clues for each.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

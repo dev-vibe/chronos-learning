@@ -16,47 +16,83 @@ Provides essential context while distinguishing devotional tradition from histor
 
 ## Source ledger
 
-**source.wh60.ref1** · [The Prophet Muhammad and the Origins of Islam](<https://www.metmuseum.org/it/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-one/the-prophet-muhammad-and-the-origins-of-islam>) · Metropolitan Museum of Art  
-Mecca and The Hijra  
-Gives the conventional narrative. Report religious experience as tradition.
+**source.wh60.ref1** · [The Prophet Muhammad and the Origins of Islam](<https://www.metmuseum.org/it/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-one/the-prophet-muhammad-and-the-origins-of-islam>) · 2026-12-25  
+Research and paraphrase only. The Metropolitan Museum of Art, Divine Revelations, The Hijra and Spreading the Message of Islam. The traditional account of Gabriel, the opposition to Muhammad, the move in 622 and year one.
 
-**source.wh60.ref2** · [Frequently Asked Questions - University of Birmingham](<https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran/faqs>) · University of Birmingham  
-Mingana Islamic Arabic 1572a, The parchment and ink  
-Two leaves with passages from surahs 18–20. The 568–645 CE interval dates animal skin.
+**source.wh60.ref2** · [Frequently Asked Questions - University of Birmingham](<https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran/faqs>) · 2026-12-25  
+Research and paraphrase only. About the Birmingham Qur’an manuscript lists MINGANA Islamic Arabic 1572a, two leaves, four pages, exact verse ranges, Fedeli’s identification of Hijazi script and a possible match with BnF Arabe 328c. The parchment and ink gives Oxford result OxA-29418 for the animal’s death, 568–645 CE at 95.4% probability. The inks were not age-tested.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh60.ref3** · [Faces of Muhammad: Western Perceptions of the Prophet of Islam from the Middle Ages to Today](<https://assets.press.princeton.edu/chapters/i13520.pdf>) · 2026-12-25  
+Research and paraphrase only. John Tolan, Princeton University Press, Introduction, pp. 4–8. Scripture and later biography, Gabriel at Hira, Khadija, care for the poor, refuge across the Red Sea, the location of Yathrib, the Hijra and the conquest in 630.
+
+**source.wh60.ref4** · [The Constitution of Medina](<https://pressbooks.ulib.csuohio.edu/premodernmiddleeast/wp-content/uploads/sites/153/2023/06/Constitution-ol-Medina.pdf>) · 2026-12-25  
+Research and paraphrase only. Cleveland State University Pressbooks, adaptation of R. B. Serjeant’s translation. The introduction discusses transmission in Ibn Ishaq’s biography and debated composition. Clauses A.1–2, B.4, C.2, E.5, F.4 and G.2 identify groups, distinct religions, dispute settlement and shared defense.
+
+**source.wh60.ref5** · [The Cambridge Companion to Muhammad](<https://assets.cambridge.org/97805217/13726/excerpt/9780521713726_excerpt.pdf>) · 2026-12-25  
+Research and paraphrase only. Jonathan E. Brockopp, Cambridge University Press, Introduction, pp. 7–10, Muhammad in Medina. The settlements, Helpers, Jewish groups and expulsions, fighting with Mecca, direction of prayer before conquest, treaty of 628 and takeover in 630.
+
+**source.wh60.ref6** · [The Religious Groups of Mecca and Medina in the Sixth and Seventh Centuries CE](<https://ecommons.aku.edu/uk_ismc_series_ops/12/>) · 2026-12-25  
+Research and paraphrase only. Ilkka Lindstedt, Aga Khan University Institute for the Study of Muslim Civilisations, Description, opening two paragraphs. The Kaaba attracted pilgrims from different religious communities.
+
+**source.wh60.ref7** · [Islamic Art in the Metropolitan Museum: The Historical Context](<https://resources.metmuseum.org/resources/metpublications/pdf/Islamic_art_in_the_Metropolitan_Museum_the_historical_context.pdf>) · 2026-12-25  
+Research and paraphrase only. Linda Komaroff, The Metropolitan Museum of Art, pp. 1–2, discussion of prayer before Gallery 1. Worshippers face the Kaaba in Mecca.
 
 ## Claim ledger
 
 **claim.wh60.story1** · interpretation · moderate  
-The calendar Muslims use to mark religious occasions counts its years from a journey.  
-source.wh60.ref1
+Year one of the Islamic calendar is the year Muhammad and his followers migrated from Mecca to Medina in 622 CE.  
+source.wh60.ref1, source.wh60.ref3, source.wh60.ref5
 
 **claim.wh60.story2** · interpretation · moderate  
-Mecca drew worshippers to a sanctuary called the Kaaba.  
-source.wh60.ref1
+Islamic tradition places Muhammad’s first revelations through the angel Gabriel near Mecca around 610 CE.  
+source.wh60.ref1, source.wh60.ref3, source.wh60.ref6
 
 **claim.wh60.story3** · interpretation · moderate  
-As Muhammad gained followers, powerful people in Mecca opposed his teaching.  
-source.wh60.ref1
+An agreement preserved in a later biography directs the parties to bring disputes that threaten the peace to God and Muhammad.  
+source.wh60.ref1, source.wh60.ref3, source.wh60.ref4, source.wh60.ref5
 
 **claim.wh60.story4** · interpretation · moderate  
-Muhammad and his followers returned to Mecca in 630.  
-source.wh60.ref1
+Muhammad negotiated a pilgrimage treaty with the Meccans in 628 and took control of Mecca in 630.  
+source.wh60.ref1, source.wh60.ref3, source.wh60.ref5, source.wh60.ref7
 
 **claim.wh60.story5** · interpretation · moderate  
-Muslims know the revelations Muhammad received as the Qur’an.  
+The University of Birmingham’s Qur’an fragment consists of two parchment leaves bearing four written pages in Hijazi script.  
 source.wh60.ref2
+
+**claim.wh60.clue1** · interpretation · moderate  
+Birmingham shelf mark — MINGANA Islamic Arabic 1572a. Two leaves of parchment made from animal skin, with writing in ink.  
+source.wh60.ref1, source.wh60.ref2, source.wh60.ref3
+
+**claim.wh60.clue2** · interpretation · moderate  
+Surahs and verses — 18 Al-Kahf, verses 17–31. 19 Maryam, verses 91–98. 20 Ta-Ha, verses 1–40.  
+source.wh60.ref1, source.wh60.ref2, source.wh60.ref3
+
+**claim.wh60.clue3** · interpretation · moderate  
+568–645 CE — Oxford’s radiocarbon test gives a 95.4% probability that the animal died within this range.  
+source.wh60.ref1, source.wh60.ref2, source.wh60.ref3
+
+**claim.wh60.clue4** · interpretation · moderate  
+622 CE — Muhammad and his followers moved to Medina.  
+source.wh60.ref1, source.wh60.ref2, source.wh60.ref3
+
+**claim.wh60.finding** · interpretation · moderate  
+Yes, the scribe could have written after 645. The Hijra falls 23 years before the end of the range. Even if the animal died before the Hijra, someone could have saved the prepared skin for decades. The lab dated the skin. The ink has no measured date.  
+source.wh60.ref1, source.wh60.ref2, source.wh60.ref3
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh60.story1 | source.wh60.ref1 | Passage — Mecca and The Hijra | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh60.story2 | source.wh60.ref1 | Passage — Mecca and The Hijra | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh60.story3 | source.wh60.ref1 | Passage — Mecca and The Hijra | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh60.story4 | source.wh60.ref1 | Passage — Mecca and The Hijra | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh60.story5 | source.wh60.ref2 | Passage — Mingana Islamic Arabic 1572a, The parchment and ink | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh60.story1 | source.wh60.ref1, source.wh60.ref3, source.wh60.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh60.story2 | source.wh60.ref1, source.wh60.ref3, source.wh60.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh60.story3 | source.wh60.ref1, source.wh60.ref3, source.wh60.ref4, source.wh60.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh60.story4 | source.wh60.ref1, source.wh60.ref3, source.wh60.ref5, source.wh60.ref7 | See source ledger for passages. Human review pending. |
+| claim.wh60.story5 | source.wh60.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh60.clue1 | source.wh60.ref1, source.wh60.ref2, source.wh60.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh60.clue2 | source.wh60.ref1, source.wh60.ref2, source.wh60.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh60.clue3 | source.wh60.ref1, source.wh60.ref2, source.wh60.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh60.clue4 | source.wh60.ref1, source.wh60.ref2, source.wh60.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh60.finding | source.wh60.ref1, source.wh60.ref2, source.wh60.ref3 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -80,30 +116,59 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · The start of a calendar** · prose  
-The calendar Muslims use to mark religious occasions counts its years from a journey.
+Introduce the two journeys and the choice of a starting year.
 
 **2 · Muhammad’s message in Mecca** · prose  
-Mecca drew worshippers to a sanctuary called the Kaaba.
+Connect the teaching of one God with the setting in which Muhammad began to preach.
 
-**3 · A new home in Medina** · prose  
-As Muhammad gained followers, powerful people in Mecca opposed his teaching.
+**3 · A new home in Medina** · prose · knowledge · prose  
+Use the terms of an agreement to show what Muhammad and the community could do in Medina.
 
 **4 · The return to Mecca** · prose  
-Muhammad and his followers returned to Mecca in 630.
+Trace the community’s changing position through conflict, a pilgrimage treaty and the takeover of Mecca.
 
-**5 · Two early pages survive** · prose  
-Muslims know the revelations Muhammad received as the Qur’an.
+**5 · Two leaves, four pages** · prose  
+Distinguish the physical evidence for an early copy of the Qur’an from accounts of Muhammad’s life.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 In Medina the community could make agreements and organize its own defense years before the return.
+
+## Knowledge Card
+
+**The Hijra** · At Medina, Muhammad took on the work of settling disputes among neighbors.
+
+- Yathrib was an earlier name for Medina.
+- The oasis lay about 350 kilometers north of Mecca.
+- Local believers who welcomed the migrants became known as the Helpers.
+- Muslim and Jewish allies could keep their own religions under the agreement.
 
 ## Prototype review
 
-A line of pack animals approaches the date palms of Medina at dawn, seen from across a rocky plain with no identifiable figures.
+The approved prototype is preserved in the sign-off record below. This draft adds “Could the scribe have written after 645?” to section 3. “Could the scribe have written after 645?” uses a native reading activity in module.wh60.evidence. Read the shelf mark, the library’s code for this early copy of the Qur’an. Identify the three surahs, or chapters, that survive in part. Place the Hijra between the two ends of the lab’s date range. How many years separate it from the later date? Decide whether that date also sets a limit on when the scribe could have written.
 
-Place the hijra on a timeline beside the wide date range for Birmingham’s parchment. Read the shelf mark and identify the three surahs represented.
+**Evidence limits** · The revelations are described as Islamic tradition. The Medina agreement survives in later biography and may combine clauses from different dates. Its promises did not prevent conflict. The 628 treaty distinguishes pilgrimage from the 630 takeover. Birmingham records two leaves with four written pages. The radiocarbon interval concerns the animal’s death, and writing after 645 is a possibility in the exercise, not a proposed date. The possible Paris match supplies no exact date or named scribe. Keep the view distant with no depiction of Muhammad.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh60.hero · The Hijra
+
+#### 1. Reasoning and source basis
+
+A line of pack animals approaches the date palms of Medina at dawn, seen from across a rocky plain with no identifiable figures. See source.wh60.ref1, source.wh60.ref3, source.wh60.ref5.
+
+#### 2. Reference image or reviewed data actually used
+
+Accounts of the Hijra describe the journey north to an oasis. The painter imagined the pack animals, the dawn light and the view across the plain. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh60-hero.png) · Git blob 9a16719dddafe4d99eb619b9352a6bc291d5b3bd.
+
+> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. Arabian peninsula in early 7th century CE. A thin line of distant pack camels approaches a dark stand of date palms at the oasis of Medina across a black basalt plain. Peach glow breaking at dawn. No identifiable humans, no religious figures, no later buildings.
+
+#### 4. Draft image
+
+A line of pack animals crosses a rocky plain toward the date palms of Medina at dawn. Rights and final visual review are pending.
 
 ## Final sign-off
 

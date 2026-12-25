@@ -1,4 +1,5 @@
 import type { AuthoredContentModule } from '../assemble';
+import { mediaLocator } from '../shared/media-locator';
 
 export const wh118Content: AuthoredContentModule = {
   "lessons": [
@@ -22,17 +23,20 @@ export const wh118Content: AuthoredContentModule = {
         {
           "id": "section.wh118.story1",
           "heading": "The line at the stream",
-          "purpose": "In July 1863 British troops crossed the Mangatāwhiri Stream in Aotearoa New Zealand.",
+          "purpose": "Introduce two ways of understanding the same crossing.",
           "modules": [
             {
               "id": "module.wh118.story1",
               "type": "prose",
-              "body": "In July 1863 British troops crossed the Mangatāwhiri Stream in Aotearoa New Zealand. The Māori King movement had declared that water a boundary soldiers must respect. Within days the armies were fighting. Across the Pacific, another people had faced a similar question a generation earlier. Who had the right to decide when land could change hands?",
+              "body": "The boats came overland. During the night, crews carried them down to the Mangatāwhiri Stream in Aotearoa New Zealand. At dawn on 12 July 1863, sailors took British soldiers downstream to a landing so steep that the men struggled to climb the bank.\n\nTheir commander described that climb in his report. For Waikato-Tainui, that crossing marked the start of an invasion. Who had the right to decide whether those boats could cross?",
               "claimIds": [
                 "claim.wh118.story1"
               ],
               "sourceIds": [
-                "source.wh118.ref4"
+                "source.wh118.ref4",
+                "source.wh118.ref6",
+                "source.wh118.ref7",
+                "source.wh118.ref11"
               ]
             }
           ]
@@ -40,12 +44,12 @@ export const wh118Content: AuthoredContentModule = {
         {
           "id": "section.wh118.story2",
           "heading": "Signatures at New Echota",
-          "purpose": "In 1835 a group of Cherokee people signed the Treaty of New Echota.",
+          "purpose": "Show why Cherokee people facing pressure to leave disagreed over who could make a deal.",
           "modules": [
             {
               "id": "module.wh118.story2",
               "type": "prose",
-              "body": "In 1835 a group of Cherokee people signed the Treaty of New Echota. The agreement gave up Cherokee lands in the southeastern United States in return for land farther west and other payments. To American officials, Cherokee signatures gave the deal authority. Principal Chief John Ross and most of the Cherokee people objected. They said the signers had never received permission to speak for the Cherokee nation.",
+              "body": "A generation earlier, across the Pacific, settlers were taking Cherokee property in the southeastern United States. Some Cherokee leaders believed they could no longer prevent the U.S. government from forcing their people west.\n\nIn December 1835, a small group met U.S. officials in New Echota, the Cherokee capital in Georgia. There they signed the Treaty of New Echota. It gave up all Cherokee lands east of the Mississippi River in return for land farther west and money.\n\nPrincipal Chief John Ross and most Cherokee people objected. The Cherokee Nation had never given the signers permission to make that decision for everyone.",
               "claimIds": [
                 "claim.wh118.story2"
               ],
@@ -59,18 +63,19 @@ export const wh118Content: AuthoredContentModule = {
         {
           "id": "section.wh118.story3",
           "heading": "An agreement enforced by troops",
-          "purpose": "The United States Senate approved the treaty despite the opposition.",
+          "purpose": "Trace what the decision to enforce the treaty meant for families and for John Ross.",
           "modules": [
             {
               "id": "module.wh118.story3",
               "type": "prose",
-              "body": "The United States Senate approved the treaty despite the opposition. In 1838 the United States sent soldiers to force Cherokee families from their homes. Families who had rejected the agreement were rounded up for the journey west too. The power to decide whose signature counted had become the power to decide where thousands of people would live.",
+              "body": "The U.S. Senate approved the treaty by a single vote. In 1838 soldiers forced Cherokee families into fenced camps. One woman, Ooloo-Cha, recalled that the soldiers wouldn’t let her family take even a change of clothes.\n\nPeople fell sick and died in the camps. Ross had fought to stop removal. Now he asked to help organize the very journey he had opposed, so Cherokee leaders could care for their people on the way to what is now Oklahoma. He took charge of thirteen groups on the Trail of Tears.",
               "claimIds": [
                 "claim.wh118.story3"
               ],
               "sourceIds": [
                 "source.wh118.ref2",
-                "source.wh118.ref3"
+                "source.wh118.ref3",
+                "source.wh118.ref8"
               ]
             }
           ]
@@ -78,17 +83,78 @@ export const wh118Content: AuthoredContentModule = {
         {
           "id": "section.wh118.story4",
           "heading": "Defending land in Waikato",
-          "purpose": "In New Zealand, settlers were pressing to acquire Māori land.",
+          "purpose": "Explain why crossing the stream challenged Māori authority over land and water.",
           "modules": [
             {
               "id": "module.wh118.story4",
               "type": "prose",
-              "body": "In New Zealand, settlers were pressing to acquire Māori land. The [[Kīngitanga]], or Māori King movement, brought communities together to resist further sales and defend their authority. In Waikato the movement marked a line that troops must stay behind. When British forces crossed the stream, they planned to establish military posts farther into the region.",
+              "body": "In Waikato, European settlers wanted land that Māori communities refused to sell. In 1858, communities united under a king to defend their land and their right to govern it. The [[Kīngitanga]], or Māori King movement, made the Mangatāwhiri Stream an aukati, a boundary British troops must stay behind.\n\nBeyond it lay the Waikato River. The British commander planned to build military posts along that river. Taking soldiers across the stream meant challenging the movement’s right to decide who could enter. Within days, defenders fought the invaders at Koheroa.",
               "claimIds": [
                 "claim.wh118.story4"
               ],
               "sourceIds": [
-                "source.wh118.ref4"
+                "source.wh118.ref4",
+                "source.wh118.ref6",
+                "source.wh118.ref7",
+                "source.wh118.ref9"
+              ]
+            },
+            {
+              "id": "module.wh118.evidence",
+              "type": "knowledge",
+              "eyebrow": "Evidence",
+              "title": "Two captions under review",
+              "body": "A museum has drafted two captions. A says “All Cherokee people agreed to leave.” B says “British soldiers climbed a steep bank.” Which caption does the evidence contradict? Which tells a true but incomplete story? Use two clues for each.",
+              "items": [
+                {
+                  "label": "A · Treaty preamble, 1835",
+                  "detail": "The U.S. commissioners announced that they would count anyone who stayed away from the council as agreeing to whatever it decided."
+                },
+                {
+                  "label": "A · Cherokee protest, 1836",
+                  "detail": "John Ross, council members and more than 2,000 citizens signed a petition asking the U.S. government to reject the treaty and deal with the Nation’s own officials."
+                },
+                {
+                  "label": "B · British report, 1863",
+                  "detail": "The commander described travelling about half a mile downstream before his troops struggled up the steep bank."
+                },
+                {
+                  "label": "B · The boundary",
+                  "detail": "The landing was across the Mangatāwhiri, the line the Māori King movement had told troops to stay behind. Waikato-Tainui trace the invasion to that crossing."
+                }
+              ],
+              "sourceIds": [
+                "source.wh118.ref1",
+                "source.wh118.ref2",
+                "source.wh118.ref4",
+                "source.wh118.ref6",
+                "source.wh118.ref7"
+              ],
+              "claimIds": [
+                "claim.wh118.clue1",
+                "claim.wh118.clue2",
+                "claim.wh118.clue3",
+                "claim.wh118.clue4",
+                "claim.wh118.finding"
+              ]
+            },
+            {
+              "id": "module.wh118.finding",
+              "type": "prose",
+              "body": "Replace A. The protest shows widespread opposition. Counting people who stayed home as agreeing tells us the commissioners’ rule, but it cannot tell us what those people wanted. Expand B. The soldiers climbed a steep bank as they crossed a boundary and invaded Waikato.",
+              "sourceIds": [
+                "source.wh118.ref1",
+                "source.wh118.ref2",
+                "source.wh118.ref4",
+                "source.wh118.ref6",
+                "source.wh118.ref7"
+              ],
+              "claimIds": [
+                "claim.wh118.clue1",
+                "claim.wh118.clue2",
+                "claim.wh118.clue3",
+                "claim.wh118.clue4",
+                "claim.wh118.finding"
               ]
             }
           ]
@@ -96,18 +162,24 @@ export const wh118Content: AuthoredContentModule = {
         {
           "id": "section.wh118.story5",
           "heading": "A law for taking land",
-          "purpose": "The colonial government passed a law in 1863 allowing it to seize land from groups it called rebels.",
+          "purpose": "Test the colonial government’s charge of rebellion against the land it took and the decisions that followed.",
           "modules": [
             {
               "id": "module.wh118.story5",
               "type": "prose",
-              "body": "The colonial government passed a law in 1863 allowing it to seize land from groups it called rebels. Large areas of Māori land were taken. In one country officials pointed to an agreement. In the other they pointed to a charge of rebellion. In both, soldiers helped governments impose decisions that people defending their homes had rejected.",
+              "body": "In December 1863, months after the invasion began, the colonial government passed the New Zealand Settlements Act. It allowed officials to take land from Māori they called rebels. Yet the government took land even from communities that stayed out of the fighting.\n\nWaikato-Tainui lost about 1.2 million acres in the confiscations, known as raupatu. Officials shut them out of decisions about their ancestral river. Over time, settlers built farms and towns along its banks and drained wetlands.\n\nIn Georgia, U.S. officials pointed to signatures. In Waikato, officials accused people of rebellion. In both places, soldiers helped governments take land over the objections of the people who lived there.",
               "claimIds": [
                 "claim.wh118.story5"
               ],
               "sourceIds": [
+                "source.wh118.ref1",
+                "source.wh118.ref2",
+                "source.wh118.ref3",
                 "source.wh118.ref4",
-                "source.wh118.ref5"
+                "source.wh118.ref5",
+                "source.wh118.ref7",
+                "source.wh118.ref9",
+                "source.wh118.ref10"
               ]
             }
           ]
@@ -147,7 +219,10 @@ export const wh118Content: AuthoredContentModule = {
             "claim.wh118.story4"
           ],
           "sourceIds": [
-            "source.wh118.ref4"
+            "source.wh118.ref4",
+            "source.wh118.ref6",
+            "source.wh118.ref7",
+            "source.wh118.ref9"
           ]
         }
       ],
@@ -164,36 +239,55 @@ export const wh118Content: AuthoredContentModule = {
         "claim.wh118.story2",
         "claim.wh118.story3",
         "claim.wh118.story4",
-        "claim.wh118.story5"
+        "claim.wh118.story5",
+        "claim.wh118.clue1",
+        "claim.wh118.clue2",
+        "claim.wh118.clue3",
+        "claim.wh118.clue4",
+        "claim.wh118.finding"
       ],
       "sourceIds": [
+        "source.wh118.ref4",
+        "source.wh118.ref6",
+        "source.wh118.ref7",
+        "source.wh118.ref11",
         "source.wh118.ref1",
         "source.wh118.ref2",
         "source.wh118.ref3",
-        "source.wh118.ref4",
-        "source.wh118.ref5"
+        "source.wh118.ref8",
+        "source.wh118.ref9",
+        "source.wh118.ref5",
+        "source.wh118.ref10"
       ],
-      "mediaIds": [],
+      "mediaIds": [
+        "media.wh118.hero"
+      ],
       "promptIds": [
         "prompt.wh118.read",
         "prompt.wh118.apply"
-      ]
+      ],
+      "heroMediaId": "media.wh118.hero",
+      "heroLabel": "Historical reconstruction",
+      "heroCaption": "An imagined pause at the Mangatāwhiri Stream before British troops crossed into Waikato on 12 July 1863."
     }
   ],
   "claims": [
     {
       "id": "claim.wh118.story1",
-      "statement": "In July 1863 British troops crossed the Mangatāwhiri Stream in Aotearoa New Zealand.",
+      "statement": "At daybreak on 12 July 1863 British troops crossed the Mangatāwhiri Stream and invaded Waikato.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
-        "source.wh118.ref4"
+        "source.wh118.ref4",
+        "source.wh118.ref6",
+        "source.wh118.ref7",
+        "source.wh118.ref11"
       ],
       "reviewStatus": "editorial-review-required"
     },
     {
       "id": "claim.wh118.story2",
-      "statement": "In 1835 a group of Cherokee people signed the Treaty of New Echota.",
+      "statement": "In December 1835 a small group signed the Treaty of New Echota without authority to represent the Cherokee Nation.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -204,33 +298,113 @@ export const wh118Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh118.story3",
-      "statement": "The United States Senate approved the treaty despite the opposition.",
+      "statement": "In 1838 U.S. troops forced Cherokee families from their homes into camps ahead of removal west.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
         "source.wh118.ref2",
-        "source.wh118.ref3"
+        "source.wh118.ref3",
+        "source.wh118.ref8"
       ],
       "reviewStatus": "editorial-review-required"
     },
     {
       "id": "claim.wh118.story4",
-      "statement": "In New Zealand, settlers were pressing to acquire Māori land.",
+      "statement": "The Kīngitanga declared the Mangatāwhiri Stream an aukati, a boundary British troops were to respect.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
-        "source.wh118.ref4"
+        "source.wh118.ref4",
+        "source.wh118.ref6",
+        "source.wh118.ref7",
+        "source.wh118.ref9"
       ],
       "reviewStatus": "editorial-review-required"
     },
     {
       "id": "claim.wh118.story5",
-      "statement": "The colonial government passed a law in 1863 allowing it to seize land from groups it called rebels.",
+      "statement": "Under the New Zealand Settlements Act 1863, the colonial government confiscated land in lower Waikato, including areas occupied by neutral communities.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
+        "source.wh118.ref1",
+        "source.wh118.ref2",
+        "source.wh118.ref3",
         "source.wh118.ref4",
-        "source.wh118.ref5"
+        "source.wh118.ref5",
+        "source.wh118.ref7",
+        "source.wh118.ref9",
+        "source.wh118.ref10"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh118.clue1",
+      "statement": "A · Treaty preamble, 1835 — The U.S. commissioners announced that they would count anyone who stayed away from the council as agreeing to whatever it decided.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh118.ref1",
+        "source.wh118.ref2",
+        "source.wh118.ref4",
+        "source.wh118.ref6",
+        "source.wh118.ref7"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh118.clue2",
+      "statement": "A · Cherokee protest, 1836 — John Ross, council members and more than 2,000 citizens signed a petition asking the U.S. government to reject the treaty and deal with the Nation’s own officials.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh118.ref1",
+        "source.wh118.ref2",
+        "source.wh118.ref4",
+        "source.wh118.ref6",
+        "source.wh118.ref7"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh118.clue3",
+      "statement": "B · British report, 1863 — The commander described travelling about half a mile downstream before his troops struggled up the steep bank.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh118.ref1",
+        "source.wh118.ref2",
+        "source.wh118.ref4",
+        "source.wh118.ref6",
+        "source.wh118.ref7"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh118.clue4",
+      "statement": "B · The boundary — The landing was across the Mangatāwhiri, the line the Māori King movement had told troops to stay behind. Waikato-Tainui trace the invasion to that crossing.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh118.ref1",
+        "source.wh118.ref2",
+        "source.wh118.ref4",
+        "source.wh118.ref6",
+        "source.wh118.ref7"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh118.finding",
+      "statement": "Replace A. The protest shows widespread opposition. Counting people who stayed home as agreeing tells us the commissioners’ rule, but it cannot tell us what those people wanted. Expand B. The soldiers climbed a steep bank as they crossed a boundary and invaded Waikato.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh118.ref1",
+        "source.wh118.ref2",
+        "source.wh118.ref4",
+        "source.wh118.ref6",
+        "source.wh118.ref7"
       ],
       "reviewStatus": "editorial-review-required"
     }
@@ -241,8 +415,8 @@ export const wh118Content: AuthoredContentModule = {
       "title": "Treaty of New Echota 1835",
       "publisher": "Smithsonian National Museum of the American Indian",
       "url": "https://americanindian.si.edu/nationtonation/pdf/Treaty-of-New-Echota-1835.pdf#page=2",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. Treaty of New Echota, opening and preamble. Official claim of consent. The text cannot establish a community mandate.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Kappler, pp. 439–441. The last preamble paragraph on p. 440 explains the commissioners’ rule for absent people. Articles 1–2 describe the eastern lands, money and western territory.",
       "reviewStatus": "review-required"
     },
     {
@@ -250,8 +424,8 @@ export const wh118Content: AuthoredContentModule = {
       "title": "Resisting Cherokee Removal | American Indian Removal",
       "publisher": "Smithsonian National Museum of the American Indian",
       "url": "https://americanindian.si.edu/nk360/removal-cherokee/resisting-removal.html",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. John Ross and the National Party. Records dissent and Senate ratification. Cherokee positions differed.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Sections on the Treaty of New Echota and 1836 Protest Petition identify the signers’ lack of authority, the split over removal, the narrow Senate vote and the petition signed by Ross, council members and 2,174 citizens.",
       "reviewStatus": "review-required"
     },
     {
@@ -259,8 +433,8 @@ export const wh118Content: AuthoredContentModule = {
       "title": "Records Pertaining to Cherokee Removal, 1836-1839 | National Archives",
       "publisher": "US National Archives",
       "url": "https://www.archives.gov/research/native-americans/cherokee-removal",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. Opening history of removal orders. Army mandate and removals. Counts incomplete.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. The introductory paragraph links the treaty deadline with the 1838 military orders to remove people to Indian Territory, now Oklahoma. It warns that the record of people involved is incomplete.",
       "reviewStatus": "review-required"
     },
     {
@@ -268,8 +442,8 @@ export const wh118Content: AuthoredContentModule = {
       "title": "British forces invade Waikato | NZ History",
       "publisher": "Manatū Taonga, NZ History",
       "url": "https://nzhistory.govt.nz/british-forces-invade-the-waikato",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. Crossing the Mangatāwhiri and Kīngitanga. Invasion and refusal to sell. Official retrospective account.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. The entry for 12 July 1863 identifies the aukati, the movement’s founding and refusal to sell, the planned Waikato River posts and the first fighting at Koheroa.",
       "reviewStatus": "review-required"
     },
     {
@@ -277,9 +451,63 @@ export const wh118Content: AuthoredContentModule = {
       "title": "Raupatu | NZ History",
       "publisher": "Manatū Taonga, NZ History",
       "url": "https://nzhistory.govt.nz/politics/the-maori-king-movement-1860-94/raupatu-confiscations",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. Land confiscation, 1863 Act and ultimatum. Government justification and scope. Distinguish claims from legal legitimacy.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Page 4, Land confiscation, opening three paragraphs. The government invoked rebellion under the 1863 Act, yet confiscations in lower Waikato included land occupied by neutral groups.",
       "reviewStatus": "review-required"
+    },
+    {
+      "id": "source.wh118.ref6",
+      "title": "New Zealand Gazette, 22 July 1863 — Cameron’s dispatch from Queen’s Redoubt",
+      "publisher": "New Zealand Gazette, 22 July 1863 — Cameron’s dispatch from Queen’s Redoubt",
+      "url": "https://library.victoria.ac.nz/databases/nzgazettearchive/pubs/gazettes/1863/1863%20ISSUE%20031.pdf#page=8",
+      "reviewStatus": "review-required",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Dispatch of 13 July, pp. 288–289. Cameron describes the overnight carrying of boats, naval crews, the daybreak crossing, half-mile journey downstream, steep landing and intended fortification."
+    },
+    {
+      "id": "source.wh118.ref7",
+      "title": "Te Hiitori o Te Raupatu | Waikato-Tainui",
+      "publisher": "Waikato-Tainui",
+      "url": "https://waikatotainui.com/about-us/history/",
+      "reviewStatus": "review-required",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. The opening account describes invasion, resistance, retreat and approximately 1.2 million acres confiscated. The 1858 timeline entry records the installation of the first Māori King."
+    },
+    {
+      "id": "source.wh118.ref8",
+      "title": "Forced Cherokee Removal | American Indian Removal",
+      "publisher": "American Indian Removal",
+      "url": "https://americanindian.si.edu/nk360/removal-cherokee/forced-removal.html",
+      "reviewStatus": "review-required",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Persistence includes Ooloo-Cha’s account of leaving without spare clothes, the 1838 roundups and deaths in camps. Tribal Self-Removal describes Ross’s request to oversee the thirteen remaining groups."
+    },
+    {
+      "id": "source.wh118.ref9",
+      "title": "Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010",
+      "publisher": "Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010",
+      "url": "https://waikatotainui.com/wp-content/uploads/2020/12/WaikatoTainui-Raupatu-Claims-Waikato-River-Settlement-Act-2010.pdf#page=6",
+      "reviewStatus": "review-required",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Preamble, paragraphs 1–10. Tribal authority over the ancestral river, military river transport, subsequent confiscation, exclusion from river decisions and later drainage of wetlands."
+    },
+    {
+      "id": "source.wh118.ref10",
+      "title": "Land confiscation law passed | NZ History",
+      "publisher": "NZ History",
+      "url": "https://nzhistory.govt.nz/land-confiscation-law-passed",
+      "reviewStatus": "review-required",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. The entry dated 3 December 1863 identifies the Act’s use of rebellion to justify confiscation for settlement and explicitly notes losses among neutral and pro-government Māori."
+    },
+    {
+      "id": "source.wh118.ref11",
+      "title": "British logistics in the New Zealand wars 1845–66",
+      "publisher": "British logistics in the New Zealand wars 1845–66",
+      "url": "https://mro.massey.ac.nz/server/api/core/bitstreams/be341167-ea4b-4209-a827-232c6fe110d6/content#page=44",
+      "reviewStatus": "review-required",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Pages 33–34 describe British infantry in dark blue campaign frocks in 1860–66, often carrying possessions in blankets rolled over one shoulder. These inform the imagined clothing in the painting."
     }
   ],
   "prompts": [
@@ -319,6 +547,68 @@ export const wh118Content: AuthoredContentModule = {
       "question": "Why would a map showing only a stream miss what the soldiers did in Waikato? Use the story to explain in one or two sentences.",
       "hint": "Look again at “Defending land in Waikato”. For the Māori King movement the stream was…",
       "explanation": "The movement had made the stream a boundary. Crossing it challenged Māori authority over the land."
+    }
+  ],
+  "cards": [
+    {
+      "id": "card.wh118.story",
+      "title": "The Mangatāwhiri Stream",
+      "category": "place",
+      "cardClass": "turning-point",
+      "date": {
+        "startYear": 1780,
+        "endYear": 1900,
+        "display": "c. 1780–1900 CE",
+        "approximate": true
+      },
+      "place": "Cherokee homelands and Waikato in Aotearoa New Zealand",
+      "significance": "The invasion of Waikato began at a boundary the Māori King movement had set to defend its authority.",
+      "revealTitle": "The Mangatāwhiri Stream",
+      "revealBody": "Crews carried boats to the stream. Beyond it, the British commander intended to establish military posts on the Waikato River. Control of the river would help the army move soldiers and supplies deeper into Waikato.",
+      "depictionLabel": "Reconstruction · The Mangatāwhiri Stream",
+      "facts": [
+        "The Kīngitanga called the boundary an aukati.",
+        "Sailors ferried British troops at daybreak on 12 July 1863.",
+        "The first battle followed at Koheroa within days.",
+        "Waikato-Tainui record the confiscation of about 1.2 million acres."
+      ],
+      "lessonIds": [
+        "lesson.settler-empires.land-and-dispossession"
+      ],
+      "sourceIds": [
+        "source.wh118.ref4",
+        "source.wh118.ref6",
+        "source.wh118.ref7",
+        "source.wh118.ref11",
+        "source.wh118.ref1",
+        "source.wh118.ref2",
+        "source.wh118.ref3",
+        "source.wh118.ref8",
+        "source.wh118.ref9",
+        "source.wh118.ref5",
+        "source.wh118.ref10"
+      ],
+      "mediaId": "media.wh118.hero",
+      "unlockLessonId": "lesson.settler-empires.land-and-dispossession",
+      "recallPrompt": "What did the crews carry overland at night, and what did their commander plan to build beyond the stream?"
+    }
+  ],
+  "media": [
+    {
+      "id": "media.wh118.hero",
+      "locator": mediaLocator('media.wh118.hero'),
+      "alt": "British soldiers in dark uniforms wait on a muddy bank as a sailor steadies a wooden boat in the dawn light.",
+      "depictionMode": "evidence-based-reconstruction",
+      "depictionLabel": "The Mangatāwhiri Stream",
+      "rightsLabel": "Chronos · AI-assisted historical reconstruction",
+      "sourceIds": [
+        "source.wh118.ref4",
+        "source.wh118.ref6",
+        "source.wh118.ref7",
+        "source.wh118.ref11"
+      ],
+      "reviewStatus": "provenance-review-required",
+      "visualBriefRef": "docs/research/settler-empires-land-and-dispossession.md#image-lifecycle"
     }
   ]
 };

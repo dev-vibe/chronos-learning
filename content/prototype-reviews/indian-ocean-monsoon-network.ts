@@ -9,13 +9,14 @@ export const wh62Review: LessonPrototypeReview = {
       "sectionId": "section.wh62.story1",
       "kind": "reconstruction",
       "purpose": "Light ripples over nested bowls beside the stitches of a wreck off Belitung.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh62.hero"
     },
     {
       "sectionId": "section.wh62.story4",
       "kind": "evidence",
-      "purpose": "Set the bowl and hull evidence beside a two-season wind diagram. Use a different line for the example voyage and the actual wreck site.",
-      "status": "planned"
+      "purpose": "“Which crew waits longer?” uses a native reading activity in module.wh62.evidence. Trace the two wind arrows with your finger. Two imaginary crews have sold their goods in India. Pick the wind that helps them get home to East Africa. If both set sail on January 1, count how many months each crew waits.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

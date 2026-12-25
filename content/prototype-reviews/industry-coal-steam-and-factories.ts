@@ -9,13 +9,14 @@ export const wh116Review: LessonPrototypeReview = {
       "sectionId": "section.wh116.story1",
       "kind": "reconstruction",
       "purpose": "A canal boat loaded with coal approaches the brick walls of a steam-powered cotton mill in Ancoats.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh116.hero"
     },
     {
-      "sectionId": "section.wh116.story2",
+      "sectionId": "section.wh116.story4",
       "kind": "evidence",
-      "purpose": "Trace the jobs of boiler maker, machine builder and spinner on the Pollard Street foundry drawing and neighborhood account.",
-      "status": "planned"
+      "purpose": "“Which workshop gets the order?” uses a native reading activity in module.wh116.evidence. Imagine a mill with a working boiler and steam engine, a roomful of raw cotton and an empty spinning floor. Who should get the next order, a boiler maker, a machine builder or a spinner? Use these records from different years to decide what each could supply.",
+      "status": "not-needed"
     }
   ],
   "productReview": {
