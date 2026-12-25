@@ -12,7 +12,7 @@ Builds on #148 Versailles, Mandates, and the League. Next in the timeline — Fa
 
 Builds the causal bridge from world war to post-1945 decolonization.
 
-**Direction approved by Carlin on 2026-12-24** · “approve all” · [Research and direction](https://github.com/dev-vibe/chronos-learning/blob/dd70471d1219f0c0dabb5974067238b7b67fd8bb/docs/research/world-history-directions/149-anticolonial-nationalism-between-wars.md). The draft is for preview only. The playable version has not been approved.
+**Direction approved by Carlin on 2026-12-24** · “approve all” · [Research and direction](https://github.com/dev-vibe/chronos-learning/blob/dd70471d1219f0c0dabb5974067238b7b67fd8bb/docs/research/world-history-directions/149-anticolonial-nationalism-between-wars.md).
 
 ## Source ledger
 
@@ -108,4 +108,11 @@ An organizer unfolds a petition in a village beside the Nile while neighbors gat
 
 Compare the permission Egypt's delegates sought with the warning Gandhi sent the viceroy. Identify the action someone far from a capital could take in each movement.
 
-All visuals are intentions. No final images, knowledge cards, release or learner progress changes. Independent editorial review, reader checks and product approval are tracked in the combined preview.
+The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+
+## Final sign-off
+
+- Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
+- Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.anticolonial.nationalism-between-wars) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
+- Final media, rights and release checks remain open. The lesson is still a draft.
+- Publication and the owner’s hosted check are pending.

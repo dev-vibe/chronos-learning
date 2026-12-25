@@ -19,6 +19,9 @@ export const wh84Review: LessonPrototypeReview = {
     }
   ],
   "productReview": {
-    "state": "pending"
+    "state": "approved",
+    "reviewedBy": "Carlin",
+    "reviewedOn": "2026-12-24",
+    "notes": "Owner response “approved” to the 115 playable World History drafts in PR #147 at ad9ded1805bfb1f8b5a6d092a456922da84817b3. Publication checks remain open."
   }
 };

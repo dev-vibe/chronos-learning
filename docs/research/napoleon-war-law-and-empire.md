@@ -12,7 +12,7 @@ Builds on #119 The French Revolution. Next in the timeline — Factory Labor and
 
 Explains how revolutionary reforms and conquest spread together.
 
-**Direction approved by Carlin on 2026-12-24** · “approve all” · [Research and direction](https://github.com/dev-vibe/chronos-learning/blob/dd70471d1219f0c0dabb5974067238b7b67fd8bb/docs/research/world-history-directions/122-napoleon-war-law-and-empire.md). The draft is for preview only. The playable version has not been approved.
+**Direction approved by Carlin on 2026-12-24** · “approve all” · [Research and direction](https://github.com/dev-vibe/chronos-learning/blob/dd70471d1219f0c0dabb5974067238b7b67fd8bb/docs/research/world-history-directions/122-napoleon-war-law-and-empire.md).
 
 ## Source ledger
 
@@ -106,4 +106,11 @@ A tailor measures cloth for soldiers’ coats in Magdeburg as French troops pass
 
 Compare Articles 5, 6 and 10–12 of the 1807 constitution. Circle who gained a right and who took on a cost.
 
-All visuals are intentions. No final images, knowledge cards, release or learner progress changes. Independent editorial review, reader checks and product approval are tracked in the combined preview.
+The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+
+## Final sign-off
+
+- Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
+- Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.napoleon.war-law-and-empire) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
+- Final media, rights and release checks remain open. The lesson is still a draft.
+- Publication and the owner’s hosted check are pending.

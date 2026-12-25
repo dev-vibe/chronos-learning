@@ -12,7 +12,7 @@ Builds on #93 The Ottoman Imperial Crossroads. Next in the timeline — Christia
 
 Explains a durable political-religious transformation in West Asia.
 
-**Direction approved by Carlin on 2026-12-24** · “approve all” · [Research and direction](https://github.com/dev-vibe/chronos-learning/blob/dd70471d1219f0c0dabb5974067238b7b67fd8bb/docs/research/world-history-directions/098-iran-safavid-state.md). The draft is for preview only. The playable version has not been approved.
+**Direction approved by Carlin on 2026-12-24** · “approve all” · [Research and direction](https://github.com/dev-vibe/chronos-learning/blob/dd70471d1219f0c0dabb5974067238b7b67fd8bb/docs/research/world-history-directions/098-iran-safavid-state.md).
 
 ## Source ledger
 
@@ -109,4 +109,11 @@ A silk seller emerges from the painted bazaar gateway onto the broad square of I
 
 Orient the four sides of the square and inspect the subject of the bazaar murals. Distinguish the Uzbeks shown there from the Ottomans.
 
-All visuals are intentions. No final images, knowledge cards, release or learner progress changes. Independent editorial review, reader checks and product approval are tracked in the combined preview.
+The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+
+## Final sign-off
+
+- Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
+- Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.iran.safavid-state) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
+- Final media, rights and release checks remain open. The lesson is still a draft.
+- Publication and the owner’s hosted check are pending.

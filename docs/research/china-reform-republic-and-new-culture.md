@@ -12,7 +12,7 @@ Builds on #109 Qing Expansion and a Multiethnic Empire · #126 The Opium War and
 
 Provides the missing intellectual and institutional bridge between Qing crisis and the competing revolutionary projects that shaped modern China.
 
-**Direction approved by Carlin on 2026-12-24** · “approve all” · [Research and direction](https://github.com/dev-vibe/chronos-learning/blob/dd70471d1219f0c0dabb5974067238b7b67fd8bb/docs/research/world-history-directions/142-china-reform-republic-and-new-culture.md). The draft is for preview only. The playable version has not been approved.
+**Direction approved by Carlin on 2026-12-24** · “approve all” · [Research and direction](https://github.com/dev-vibe/chronos-learning/blob/dd70471d1219f0c0dabb5974067238b7b67fd8bb/docs/research/world-history-directions/142-china-reform-republic-and-new-culture.md).
 
 ## Source ledger
 
@@ -114,4 +114,11 @@ A young reader holds an open issue of New Youth beside other students in a sunli
 
 Compare the Qing edict's use of tradition in 140 with Chen's argument in Our Final Awakening. Where did each place the power to make changes?
 
-All visuals are intentions. No final images, knowledge cards, release or learner progress changes. Independent editorial review, reader checks and product approval are tracked in the combined preview.
+The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+
+## Final sign-off
+
+- Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
+- Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.china.reform-republic-and-new-culture) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
+- Final media, rights and release checks remain open. The lesson is still a draft.
+- Publication and the owner’s hosted check are pending.

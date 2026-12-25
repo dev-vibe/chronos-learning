@@ -12,7 +12,7 @@ Builds on #116 Coal, Steam, and Factories. Next in the timeline — Urbanization
 
 Shows how distance shrank for commerce, empire, migration, and war.
 
-**Direction approved by Carlin on 2026-12-24** · “approve all” · [Research and direction](https://github.com/dev-vibe/chronos-learning/blob/dd70471d1219f0c0dabb5974067238b7b67fd8bb/docs/research/world-history-directions/132-networks-rail-telegraph-and-canals.md). The draft is for preview only. The playable version has not been approved.
+**Direction approved by Carlin on 2026-12-24** · “approve all” · [Research and direction](https://github.com/dev-vibe/chronos-learning/blob/dd70471d1219f0c0dabb5974067238b7b67fd8bb/docs/research/world-history-directions/132-networks-rail-telegraph-and-canals.md).
 
 ## Source ledger
 
@@ -117,4 +117,11 @@ Cable workers haul a heavy dark line from the surf onto a Cornish beach in 1870.
 
 Compare the cable company's route map with the 1874 postal correspondence catalog entry. Which medium could carry a physical parcel?
 
-All visuals are intentions. No final images, knowledge cards, release or learner progress changes. Independent editorial review, reader checks and product approval are tracked in the combined preview.
+The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+
+## Final sign-off
+
+- Research direction approved by Carlin on 2026-12-24 in [the batch decision](https://github.com/dev-vibe/chronos-learning/pull/146).
+- Prototype approved by Carlin on 2026-12-24. Owner response “approved” to the [playable lesson](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/learn/lesson.networks.rail-telegraph-and-canals) in [PR #147 at ad9ded18](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3).
+- Final media, rights and release checks remain open. The lesson is still a draft.
+- Publication and the owner’s hosted check are pending.

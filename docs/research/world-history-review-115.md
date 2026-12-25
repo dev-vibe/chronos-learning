@@ -1,12 +1,12 @@
 # World History prototype review
 
-This draft branch combines 115 lessons for one review. Do not merge the branch as a release. The owner approved research directions on December 24, 2026. Approval of these prototypes is pending. The 17 editorial holds and 10 dependencies are unchanged.
+This draft branch combines 115 lessons for one review. Do not merge the branch as a release. The owner approved research directions on December 24, 2026. Carlin approved all 115 playable prototypes on December 24, 2026. The response “approved” applies to the [reviewed commit](https://github.com/dev-vibe/chronos-learning/commit/ad9ded1805bfb1f8b5a6d092a456922da84817b3) in PR #147. The lessons remain drafts during media production. The 17 editorial holds and 10 dependencies are unchanged.
 
 ## What was checked
 
 An AI reader retold each draft before seeing the questions, then interpreted the prompts before seeing the choices. For the first 15 items the choice export also exposed hints and word boxes. Another AI reviewer read feedback independently. An editor checked wording and historical reasoning. The table records the original reader impressions, which can include misunderstandings. They are not historical claims. The final column identifies fields revised during editing. These are formative AI checks. No child participated. Recheck revisions with fresh readers before release.
 
-Prototype validation, question lint and TypeScript were run locally. Each new route was opened in Chromium at one of four combinations of phone and desktop sizes with light and dark themes. Tests checked the title, prototype annotations, initial completion lock, an incorrect attempt, a retry, a written response and completion after reload. These checks do not establish historical accuracy, mastery or accessibility. Human source and rights review, final artwork, card production and release review are still open.
+Prototype validation, question lint and TypeScript were run locally. Each new route was opened in Chromium at one of four combinations of phone and desktop sizes with light and dark themes. Tests checked the title, prototype annotations, initial completion lock, an incorrect attempt, a retry, a written response and completion after reload. These checks do not establish historical accuracy, mastery or accessibility. The owner’s prototype review is complete. Final assets, provenance, source validation and release checks remain open.
 
 ## Initial readings and edits
 
