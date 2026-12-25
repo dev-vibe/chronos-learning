@@ -9,13 +9,14 @@ export const wh111Review: LessonPrototypeReview = {
       "sectionId": "section.wh111.story1",
       "kind": "reconstruction",
       "purpose": "Several Black Bostonians gather around a handwritten petition as a reader points to the final lines of the page.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh111.hero"
     },
     {
-      "sectionId": "section.wh111.story1",
+      "sectionId": "section.wh111.story4",
       "kind": "evidence",
-      "purpose": "Find the shift from a universal principle to a proposed law in the closing paragraphs. Compare the earlier petition in 1774.",
-      "status": "planned"
+      "purpose": "“Which clue gives away the year?” uses a native reading activity in module.wh111.evidence. Imagine you find three undated notes comparing the two petitions. Find the one note that belongs only to 1777. Then pick the note that turns a belief about freedom into a rule a lawmaker could put to a vote.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

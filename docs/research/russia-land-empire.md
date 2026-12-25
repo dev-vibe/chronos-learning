@@ -16,53 +16,66 @@ Adds a major route of imperial expansion distinct from oceanic empires.
 
 ## Source ledger
 
-**source.wh105.ref1** · [Siberian expansion and the Beketov expedition](<https://content.ucpress.edu/chapters/12780.ch02.pdf#page=16>) · University of California Press  
-Chapter 2, Beketov report of 6 September 1633, notes 13–14  
-Itemized tribute, battles and hostages. Commander reporting his achievements.
+**source.wh105.ref3** · [Evolving Language Contact and Multilingualism in Northeastern Russia](<https://www.asc.ohio-state.edu/kantarovich.3/russia_in_asia.pdf#page=1>) · 2026-12-25  
+Research and paraphrase only. Chapter 11, opening two paragraphs, describes Sakha horse husbandry and the shift by some Indigenous hunters from hunting for food to pursuing sable for yasak across northeastern Siberia.
 
-**source.wh105.ref2** · [The Siberian “Soft Gold” Rush](<https://laits.utexas.edu/cairo/files/ExplorersTradersImmigrantsFull.pdf#page=72>) · University of Texas at Austin  
-Forts, yasak and relatives held hostage  
-Recurring coercion and resistance. Regional survey uses dated terminology.
+**source.wh105.ref4** · [The World Hunt, chapter 2, “The Hunt for Furs in Siberia”](<https://content.ucpress.edu/chapters/12780.ch02.pdf#page=11>) · 2026-12-25  
+Research and paraphrase only. Pages 55–56 cover fur markets and barter. Pages 64–66 describe Sakha land use, the Lena expedition, its supplies and duration, the inventory, packing in forties, coats, hostages and Ineno-Oiun’s capture and payment (notes 13–16). Pages 69–70 describe annual tribute, showing hostages, gifts and sales of surplus. Page 73 covers winter hunting.
 
-**source.wh105.ref3** · [Evolving Language Contact and Multilingualism in Northeastern Russia](<https://www.asc.ohio-state.edu/kantarovich.3/russia_in_asia.pdf#page=1>) · Jessica Kantarovich, Russia in Asia  
-Chapter 11, opening account of sable hunting  
-Time diverted from subsistence and language contact. Regional interpretation.
-
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh105.ref5** · [Explorers, Traders & Immigrants, “The Siberian ‘Soft Gold’ Rush”](<https://laits.utexas.edu/cairo/files/ExplorersTradersImmigrantsFull.pdf#page=66>) · 2026-12-25  
+Research and paraphrase only. Section 2, printed page 50, traces eastward expansion from the Urals to the Lena and Okhotsk, explains river transport and describes commanders taking family members hostage to secure tribute.
 
 ## Claim ledger
 
 **claim.wh105.story1** · interpretation · moderate  
-In September 1633 a Russian commander sent the tsar a report from Siberia.  
-source.wh105.ref1
+Petr Beketov’s report of 6 September 1633 counted 2,471 sable pelts among the tribute collected on his Lena expedition.  
+source.wh105.ref4
 
 **claim.wh105.story2** · interpretation · moderate  
-In the enormous forests east of the Ural Mountains, rivers gave Russian forces a way to travel and carry supplies.  
-source.wh105.ref1, source.wh105.ref2
+In the early 1630s Russian forces established a fort on the Lena in a region where Sakha clans controlled hunting grounds and pasture.  
+source.wh105.ref4, source.wh105.ref5
 
 **claim.wh105.story3** · interpretation · moderate  
-The soft dark fur of the sable sold for high prices in distant markets.  
-source.wh105.ref1, source.wh105.ref2
+Russian commanders in Siberia held some family members hostage to enforce payment of annual fur tribute.  
+source.wh105.ref4, source.wh105.ref5
 
 **claim.wh105.story4** · interpretation · moderate  
-A sable is a small animal in a very large forest.  
-source.wh105.ref3
+In northeastern Siberia some Indigenous hunters shifted time from hunting for food to catching sable for tribute.  
+source.wh105.ref4, source.wh105.ref3
 
 **claim.wh105.story5** · interpretation · moderate  
-Beketov describes questioning a captured leader about why he had resisted the tsar.  
-source.wh105.ref1
+Beketov reported that the captured Sakha leader Ineno-Oiun said his people had never heard of the tsar.  
+source.wh105.ref4, source.wh105.ref5
+
+**claim.wh105.clue1** · interpretation · moderate  
+The bundles — Beketov recorded 61 groups of 40 sable skins, plus 31 more. He listed 25 sable coats separately.  
+source.wh105.ref4, source.wh105.ref5
+
+**claim.wh105.clue2** · interpretation · moderate  
+The prisoners — The same report describes battles with Sakha leaders and hostages taken by the expedition.  
+source.wh105.ref4, source.wh105.ref5
+
+**claim.wh105.clue3** · interpretation · moderate  
+The handover — At Siberian forts, governors were supposed to show people bringing tribute that the hostages were well before accepting the furs.  
+source.wh105.ref4, source.wh105.ref5
+
+**claim.wh105.finding** · interpretation · moderate  
+Keep the number. The bundles held 2,440 skins, and the extra 31 bring the count to 2,471. Replace “willingly sold” with “paid as tribute.” For Beketov, the tally showed how much he had won for the tsar. A family might count the days a relative spent in captivity. The tally can’t tell us how many.  
+source.wh105.ref4, source.wh105.ref5
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh105.story1 | source.wh105.ref1 | Passage — Chapter 2, Beketov report of 6 September 1633, notes 13–14 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh105.story2 | source.wh105.ref1 | Passage — Chapter 2, Beketov report of 6 September 1633, notes 13–14 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh105.story2 | source.wh105.ref2 | Passage — Forts, yasak and relatives held hostage | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh105.story3 | source.wh105.ref1 | Passage — Chapter 2, Beketov report of 6 September 1633, notes 13–14 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh105.story3 | source.wh105.ref2 | Passage — Forts, yasak and relatives held hostage | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh105.story4 | source.wh105.ref3 | Passage — Chapter 11, opening account of sable hunting | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh105.story5 | source.wh105.ref1 | Passage — Chapter 2, Beketov report of 6 September 1633, notes 13–14 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh105.story1 | source.wh105.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh105.story2 | source.wh105.ref4, source.wh105.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh105.story3 | source.wh105.ref4, source.wh105.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh105.story4 | source.wh105.ref4, source.wh105.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh105.story5 | source.wh105.ref4, source.wh105.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh105.clue1 | source.wh105.ref4, source.wh105.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh105.clue2 | source.wh105.ref4, source.wh105.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh105.clue3 | source.wh105.ref4, source.wh105.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh105.finding | source.wh105.ref4, source.wh105.ref5 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -86,30 +99,61 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · The commander's extraordinary list** · prose  
-In September 1633 a Russian commander sent the tsar a report from Siberia.
+Find the puzzle in a commander’s inventory.
 
 **2 · A river into Sakha country** · prose  
-In the enormous forests east of the Ural Mountains, rivers gave Russian forces a way to travel and carry supplies.
+Follow the river routes that took Russian soldiers into Sakha territory.
 
 **3 · A price for peace** · prose  
-The soft dark fur of the sable sold for high prices in distant markets.
+Distinguish a voluntary bargain from a yearly demand enforced by threats.
 
-**4 · What it cost to hunt** · prose  
-A sable is a small animal in a very large forest.
+**4 · What it cost to hunt** · prose · knowledge · prose  
+Weigh the competing demands on a hunter’s winter days.
 
 **5 · An order meets resistance** · prose  
-Beketov describes questioning a captured leader about why he had resisted the tsar.
+Examine the limits of Russian power through a Sakha leader’s reported reply.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 Ask whether the hunter could refuse the deal or had to make a yearly payment under threat.
+
+## Knowledge Card
+
+**Beketov’s fur tally** · One commander’s report links Russia’s expansion across Siberia to the price families paid for a distant ruler’s demand for fur.
+
+- Beketov’s expedition set out with a year’s supplies and lasted two and a half years.
+- Packers often pressed forty pelts between two boards.
+- A single sable coat could take forty to fifty skins.
+- Ineno-Oiun’s first tribute payment was twenty sable pelts.
 
 ## Prototype review
 
-A Russian clerk counts folded sable pelts inside a rough timber fort on the Lena while Sakha visitors wait.
+The approved prototype is preserved in the sign-off record below. This draft adds “What can the count prove?” to section 4. “What can the count prove?” uses a native reading activity in module.wh105.evidence. Test a proposed museum label. It says families willingly sold Beketov 2,471 sable pelts. Check the number, then decide which words you would change. What loss might a family add to the label?
 
-Read the 1633 tally alongside the report of hostages. Identify what the commander counted as a success and what a family might count as a loss.
+**Evidence limits** · Beketov addressed the tsar. His account gives us Ineno-Oiun’s reported response. It cannot establish his exact words or lasting allegiance. The tally covers several peoples on the expedition. The axe and the hunter’s choice are illustrative. Hostage procedures and food pressures are regional evidence. The sources differ on the fort’s founding year, so the story uses the early 1630s.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh105.hero · Beketov’s fur tally
+
+#### 1. Reasoning and source basis
+
+A Russian clerk counts folded sable pelts inside a rough timber fort on the Lena while Sakha visitors wait. See source.wh105.ref4.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined count of sable pelts at a Russian fort on the Lena River in the 1630s. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh105-hero.png) · Git blob f24c0b4cf673b30f7aedba4ea753463a95f00077.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+
+Inside a rough timber fort overlooking the Lena River in eastern Siberia in the 1630s, a Russian clerk counts folded sable pelts while two adult Sakha visitors wait. Imagine an intimate view across the corner of the counting table at a seated person's eye height, framed by a shadowed log wall. The three adults in a compact triangle. Just left of centre a seated brown-bearded Russian clerk in plain dull madder-red wool caftan over a linen shirt lifts one small folded supple dark brown sable fur from a neat low stack, looking down intently. A sheet of paper and inkpot lie beside him. At centre right, two Sakha men of distinct ages from the Lena valley, in simple well-made belted tawny hide coats with narrow dark fur edging, one wearing a low rounded fur-trimmed cap. The older man leans in to watch the count, the other looks quietly past the clerk into the shadows. Observe their faces with dignity and individuality. Stillness and tension, no weapons or violence. Light from an open doorway skims the faces, knuckles and soft dark hairs of the fur. Through the opening we glimpse a wooden palisade and a distant sliver of blue-grey river below yellow autumn larches. Quiet expanse of timber and deep cool shadow at the outside edges. All are imagined people, no identifiable portraits, no modern items, no fantasy details or costume spectacle.
+
+#### 4. Draft image
+
+A bearded clerk in red lifts a dark pelt from a stack as two Sakha men wait across the table. A river is visible beyond the wooden fort. Rights and final visual review are pending.
 
 ## Final sign-off
 

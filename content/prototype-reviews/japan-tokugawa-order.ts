@@ -9,13 +9,14 @@ export const wh104Review: LessonPrototypeReview = {
       "sectionId": "section.wh104.story1",
       "kind": "reconstruction",
       "purpose": "A Japanese porcelain painter draws the blue intertwined VOC letters in the center of a plate.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh104.hero"
     },
     {
       "sectionId": "section.wh104.story4",
       "kind": "evidence",
-      "purpose": "Set clauses 1 and 10 beside the museum’s dish. Separate rules for leaving, buying and selling.",
-      "status": "planned"
+      "purpose": "“Which deal can go ahead?” uses a native reading activity in module.wh104.evidence. You have three proposals to check. A captain wants to sail a Japanese ship full of plates to another country. A samurai wants to buy imported silk straight from a Chinese merchant in Nagasaki. A Japanese supplier wants to sell plates to the Dutch at Deshima. Match each proposal to a clue. Which two must you stop?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

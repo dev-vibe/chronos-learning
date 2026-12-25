@@ -9,13 +9,14 @@ export const wh113Review: LessonPrototypeReview = {
       "sectionId": "section.wh113.story1",
       "kind": "reconstruction",
       "purpose": "Lenape and American delegates meet at Fort Pitt with a folded treaty resting between them.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh113.hero"
     },
     {
       "sectionId": "section.wh113.story4",
       "kind": "evidence",
-      "purpose": "Place Article VI of the Delaware treaty next to Article I, sections 2 and 8 of the original Constitution. Mark a possibility, a counting rule and a federal power.",
-      "status": "planned"
+      "purpose": "“A seat or a visit?” uses a native reading activity in module.wh113.evidence. Imagine finding a record of Lenape delegates speaking to Congress. Does that prove they held seats as lawmakers? Sort the clues into a possibility, a counting rule and a federal power. Which clue tells you what to look for next?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

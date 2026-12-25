@@ -9,13 +9,14 @@ export const wh102Review: LessonPrototypeReview = {
       "sectionId": "section.wh102.story1",
       "kind": "reconstruction",
       "purpose": "A surveyor and assistants measure a cultivated field as a scribe records figures under the edge of a shade cloth.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh102.hero"
     },
     {
-      "sectionId": "section.wh102.story2",
+      "sectionId": "section.wh102.story4",
       "kind": "evidence",
-      "purpose": "Compare the measured area and cash assessment columns in the Ain-i Akbari material. Identify the missing figure for actual money received.",
-      "status": "planned"
+      "purpose": "“Which place paid more?” uses a native reading activity in module.wh102.evidence. Compare two entries from the Kalinjar district in the Ain-i Akbari. Which place had more measured land? Which faced the bigger tax bill? Can you tell which paid more? The figures are rounded.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

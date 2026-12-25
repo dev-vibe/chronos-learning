@@ -16,52 +16,81 @@ Creates a causal prerequisite for Enlightenment argument and Atlantic revolution
 
 ## Source ledger
 
-**source.wh107.ref1** · [1628 Petition of Right - UK Parliament](<https://www.parliament.uk/about/living-heritage/evolutionofparliament/2015-parliament-in-the-making/get-involved1/2015-banners-exhibition/maria-amidu/1628-petition-of-right-gallery/>) · UK Parliament  
-War finance and the 1628 petition  
-Refusal, forced payment and imprisonment. Institutional retrospective.
+**source.wh107.ref1** · [1628 Petition of Right - UK Parliament](<https://www.parliament.uk/about/living-heritage/evolutionofparliament/2015-parliament-in-the-making/get-involved1/2015-banners-exhibition/maria-amidu/1628-petition-of-right-gallery/>) · 2026-12-25  
+Research and paraphrase only. The two paragraphs below the banner interview cover wartime taxes, imprisonment without trial, the petition, dissolution in 1629 and the causes of war in 1642.
 
-**source.wh107.ref2** · [Civil War People](<https://cdn.nationalarchives.gov.uk/documents/education/civil-war-people.pdf#page=3>) · UK National Archives  
-Civil War People, ship money background and competing perspectives  
-Inland extension, 1637 case and political context. Teaching selection.
+**source.wh107.ref2** · [Civil War People](<https://cdn.nationalarchives.gov.uk/documents/education/civil-war-people.pdf#page=3>) · 2026-12-25  
+Research and paraphrase only. Page 3 covers coastal and inland ship money and the 1637 challenge. Pages 8–9 and 13–14 explain the dispute over command of troops for Ireland and Scottish resistance to changes in worship.
 
-**source.wh107.ref3** · [Bill of Rights, 1689, section 4](<https://press-pubs.uchicago.edu/founders/documents/a1_7_1s1.html>) · University of Chicago Press, Founders’ Constitution  
-Bill of Rights, 16 December 1689, section 4  
-The legal limit on raising money. Text alone cannot show practice after enactment.
+**source.wh107.ref3** · [Bill of Rights, 1689, section 4](<https://press-pubs.uchicago.edu/founders/documents/a1_7_1s1.html>) · 2026-12-25  
+Research and paraphrase only. The University of Chicago Press transcription of section 4 gives both the parliamentary grant requirement and the limits on the duration and manner of collection.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh107.ref4** · [Angus Kirk McClellan, Remembering John Hampden — The Record of Hampden-Sydney College, January 2015](<https://www.hsc.edu/documents/alumni/record/2015Jan.pdf#page=6>) · 2026-12-25  
+Research and paraphrase only. Printed pages 3–7 describe the forced loan, Hampden’s detention, the petition, successive ship writs, St. John’s peacetime argument, the seven-to-five result and the Scottish war. The account is commemorative.
+
+**source.wh107.ref5** · [S. R. Gardiner, ed., The Constitutional Documents of the Puritan Revolution, 1625–1660](<https://constitution.org/1-History/eng/conpur.htm>) · 2026-12-25  
+Research and paraphrase only. Introduction on ship money, the Petition of Right and documents 20–22 give the royal question, preliminary opinion, November 1637 defense and Berkeley’s discussion of Hampden’s 20s. Document 36, sections I–II, records the majority’s reasoning, the 1641 reversal and cancellation of proceedings.
+
+**source.wh107.ref6** · [Roger John Matthews, The Temples of Stowe (c. 1603–1642) and their Extended Family — University of Kent](<https://kar.kent.ac.uk/106479/1/198matthews2024marfinal.pdf#page=107>) · 2026-12-25  
+Research and paraphrase only. The passage around note 476 on Viscount Saye and Sele distinguishes the 1638 outcome of Hampden’s test case and gives the division of the judges.
+
+**source.wh107.ref7** · [The Financial Revolution — UK Parliament](<https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/overview/financialrevolution/>) · 2026-12-25  
+Research and paraphrase only. Opening and “Raising money for war” date the war with France and explain how the Commons kept William III dependent on frequent meetings for war funding.
+
+**source.wh107.ref8** · [The History of the Parliamentary Franchise — House of Commons Library, Research Paper 13/14](<https://researchbriefings.files.parliament.uk/documents/RP13-14/RP13-14.pdf#page=10>) · 2026-12-25  
+Research and paraphrase only. “Ancient voting rights in England” sets out county freehold requirements and the differing qualifications in boroughs, explaining why paying taxes alone conferred no vote.
 
 ## Claim ledger
 
 **claim.wh107.story1** · interpretation · moderate  
-John Hampden lived far from the English coast.  
-source.wh107.ref2
+In November 1637 John Hampden’s lawyers challenged a demand for twenty shillings in ship money on his Buckinghamshire land.  
+source.wh107.ref2, source.wh107.ref4, source.wh107.ref5
 
 **claim.wh107.story2** · interpretation · moderate  
-In the 1620s Charles needed money for war.  
-source.wh107.ref1
+In 1627 Charles I had Hampden imprisoned for refusing a forced loan.  
+source.wh107.ref1, source.wh107.ref4
 
 **claim.wh107.story3** · interpretation · moderate  
-In 1628 Parliament presented the Petition of Right.  
-source.wh107.ref1, source.wh107.ref2
+After accepting the Petition of Right in 1628, Charles extended ship money to inland counties in 1635.  
+source.wh107.ref1, source.wh107.ref2, source.wh107.ref4, source.wh107.ref5
 
 **claim.wh107.story4** · interpretation · moderate  
-The judges narrowly sided with the king.  
-source.wh107.ref2
+In 1638 seven of the twelve judges upheld the demand for ship money against Hampden.  
+source.wh107.ref2, source.wh107.ref4, source.wh107.ref5, source.wh107.ref6
 
 **claim.wh107.story5** · interpretation · moderate  
-In 1689, long after Hampden's defeat, England's Bill of Rights laid down a rule for the crown.  
-source.wh107.ref3
+Section 4 of England’s Bill of Rights of 1689 forbade the crown to collect a tax beyond the period granted by Parliament.  
+source.wh107.ref1, source.wh107.ref2, source.wh107.ref3, source.wh107.ref7, source.wh107.ref8
+
+**claim.wh107.clue1** · interpretation · moderate  
+The king’s argument, 1637 — Charles asked whether he could require ships for as long as he thought necessary if the kingdom was in danger. The judges initially told him he could.  
+source.wh107.ref3, source.wh107.ref5
+
+**claim.wh107.clue2** · interpretation · moderate  
+The Bill of Rights, 1689 — Section 4 calls it illegal for the crown to raise money on its own authority “without grant of parliament”. A grant means Parliament’s permission.  
+source.wh107.ref3, source.wh107.ref5
+
+**claim.wh107.clue3** · interpretation · moderate  
+The next three words — Section 4 goes on to forbid collecting money “for longer time” than Parliament allowed.  
+source.wh107.ref3, source.wh107.ref5
+
+**claim.wh107.finding** · interpretation · moderate  
+Challenge both. Bill A never had a grant. Bill B had one, but it expired on Saturday. Even one more day counts as “longer time”. The king’s own judgment about how long the danger would last could no longer set the deadline.  
+source.wh107.ref3, source.wh107.ref5
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh107.story1 | source.wh107.ref2 | Passage — Civil War People, ship money background and competing perspectives | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh107.story2 | source.wh107.ref1 | Passage — War finance and the 1628 petition | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh107.story3 | source.wh107.ref1 | Passage — War finance and the 1628 petition | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh107.story3 | source.wh107.ref2 | Passage — Civil War People, ship money background and competing perspectives | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh107.story4 | source.wh107.ref2 | Passage — Civil War People, ship money background and competing perspectives | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh107.story5 | source.wh107.ref3 | Passage — Bill of Rights, 16 December 1689, section 4 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh107.story1 | source.wh107.ref2, source.wh107.ref4, source.wh107.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh107.story2 | source.wh107.ref1, source.wh107.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh107.story3 | source.wh107.ref1, source.wh107.ref2, source.wh107.ref4, source.wh107.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh107.story4 | source.wh107.ref2, source.wh107.ref4, source.wh107.ref5, source.wh107.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh107.story5 | source.wh107.ref1, source.wh107.ref2, source.wh107.ref3, source.wh107.ref7, source.wh107.ref8 | See source ledger for passages. Human review pending. |
+| claim.wh107.clue1 | source.wh107.ref3, source.wh107.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh107.clue2 | source.wh107.ref3, source.wh107.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh107.clue3 | source.wh107.ref3, source.wh107.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh107.finding | source.wh107.ref3, source.wh107.ref5 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -85,30 +114,61 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · An inland bill for ships** · prose  
-John Hampden lived far from the English coast.
+Introduce the question of royal authority through one landowner’s unpaid bill.
 
 **2 · A king short of cash** · prose  
-In the 1620s Charles needed money for war.
+Show the personal risk of refusing to finance a king’s war.
 
 **3 · Parliament makes a demand** · prose  
-In 1628 Parliament presented the Petition of Right.
+Explain how an old duty to defend the coast reopened the dispute over taxes.
 
-**4 · Hampden loses his case** · prose  
-The judges narrowly sided with the king.
+**4 · Hampden loses his case** · prose · knowledge · prose  
+Explain how control over emergencies could give the king a regular income.
 
 **5 · A limit on royal taxes** · prose  
-In 1689, long after Hampden's defeat, England's Bill of Rights laid down a rule for the crown.
+Connect Parliament’s power to set an end date with its continuing role in paying for war.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 The crown has to get Parliament to approve another year of the tax.
+
+## Knowledge Card
+
+**John Hampden’s twenty shillings** · A dispute over one man’s share of naval costs exposed how the king could raise money without a parliamentary vote.
+
+- Hampden had already gone to prison for refusing a forced loan in 1627.
+- The disputed twenty shillings were assessed on land in Buckinghamshire, far from the coast.
+- The court divided seven to five in 1638.
+- The 1641 act named Hampden and ordered the court records of the proceedings cancelled.
 
 ## Prototype review
 
-John Hampden faces the judges in a crowded English courtroom as a clerk unrolls the demand for money.
+The approved prototype is preserved in the sign-off record below. This draft adds “The extra day” to section 4. “The extra day” uses a native reading activity in module.wh107.evidence. Imagine a collector brings two bills after 1689. Bill A is a new tax for ships, ordered by the king alone. Bill B continues a tax Parliament approved through Saturday. The collector wants one last payment for Sunday. Which bills can you challenge? Find the words that decide each case.
 
-Compare the 1637 ship money challenge with section 4 of the Bill of Rights. Check whether changing the length of a tax mattered as much as starting one.
+**Evidence limits** · The twenty shillings were the sum at issue in this case. Judges who found for Hampden differed in their reasons. The painting imagines his presence and the arrangement of the court. The two bills are fictional tests of English law. Section 4 establishes a rule and cannot by itself establish compliance.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh107.hero · John Hampden’s twenty shillings
+
+#### 1. Reasoning and source basis
+
+John Hampden faces the judges in a crowded English courtroom as a clerk unrolls the demand for money. See source.wh107.ref2, source.wh107.ref4, source.wh107.ref5.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined scene at the 1637 ship money hearing. The demand against John Hampden was for twenty shillings. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh107-hero.png) · Git blob 03ae3314c8cf8f2dd284256bcb8a9a1329af2704.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+
+The ship money hearing in England, Westminster, November 1637. A fresh imagined moment viewed from just behind the shoulders of the listeners at the crowded oak bar of the Court of Exchequer Chamber. Show the weight of a tiny tax demand. At center-left, standing just behind the oak rail, the mid-40s Buckinghamshire landowner John Hampden seen in three-quarter back profile, bareheaded with ear-length wavy natural chestnut hair, neat moustache and short beard, fitted black wool doublet with a broad soft white linen falling collar. Quiet but resolute, his gaze is trained on the judges slightly above him to the right. In the very center a seated black-robed clerk bends intently forward unrolling a small roll of pale parchment with both hands across the oak desk in the light. Just opposite, at center-right, a row of grave English judges in deep madder red robes, white coifs under close-fitting black caps and linen ruffs behind a raised wooden bench. One leans forward to study the demand. Their colleagues recede into the tobacco-brown darkness. Court observers in dark sober clothing press in at the edges, partly obscuring the view, faces curious, not posing. The parchment glows with luminous creamy impasto, echoed in the collars. A low shaft of winter light from a high leaded window to the left cuts through dusty air and grazes oak paneling and the listeners' faces. Restrained drama, unresolved tension, human scale. Entirely original historical evocation, imagined faces, no portrait likenesses, no exact replica. No powdered wigs, gavels, modern dress or modern furnishings.
+
+#### 4. Draft image
+
+Hampden grips a wooden rail as a clerk unrolls a pale document before judges in red robes in a crowded courtroom. Rights and final visual review are pending.
 
 ## Final sign-off
 

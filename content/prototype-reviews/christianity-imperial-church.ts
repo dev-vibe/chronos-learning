@@ -9,13 +9,14 @@ export const wh57Review: LessonPrototypeReview = {
       "sectionId": "section.wh57.story1",
       "kind": "reconstruction",
       "purpose": "A congregation returns to a modest meeting house as a Roman official unrolls an order outside.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh57.hero"
     },
     {
-      "sectionId": "section.wh57.story3",
+      "sectionId": "section.wh57.story5",
       "kind": "evidence",
-      "purpose": "Compare the recipient of the property order with the audience of the creed. Circle the different decisions each was meant to settle.",
-      "status": "planned"
+      "purpose": "“A governor and a congregation” uses a native reading activity in module.wh57.evidence. Match two readers to the messages below, each retold in plain words. A governor needs to settle a claim to a building. A church in Caesarea wants to know what its bishop agreed to at Nicaea. Which message would you send each reader? Then spot the word a later council wanted to drop.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

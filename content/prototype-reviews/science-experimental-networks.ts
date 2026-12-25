@@ -9,13 +9,14 @@ export const wh106Review: LessonPrototypeReview = {
       "sectionId": "section.wh106.story1",
       "kind": "reconstruction",
       "purpose": "Robert Hooke leans aside to let a second observer look through a small microscope at a meeting in London.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh106.hero"
     },
     {
-      "sectionId": "section.wh106.story3",
+      "sectionId": "section.wh106.story4",
       "kind": "evidence",
-      "purpose": "Put Hooke’s December 1677 letter beside the meeting record. Identify a change in the instrument and a result more than one observer reported.",
-      "status": "planned"
+      "purpose": "“What did the beginners see?” uses a native reading activity in module.wh106.evidence. You have two records to compare. Could you use them to say that beginners saw the swimmers stop and speed up? Find the change in the instrument, then decide which movements the records say more than one person saw.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

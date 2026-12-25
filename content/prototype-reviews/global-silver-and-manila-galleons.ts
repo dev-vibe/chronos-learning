@@ -9,13 +9,14 @@ export const wh103Review: LessonPrototypeReview = {
       "sectionId": "section.wh103.story1",
       "kind": "reconstruction",
       "purpose": "Merchants at a Cebu landing examine silver as folded silk is unwrapped beside their boats.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh103.hero"
     },
     {
-      "sectionId": "section.wh103.story2",
+      "sectionId": "section.wh103.story4",
       "kind": "evidence",
-      "purpose": "Trace a peso west and porcelain east. At Acapulco split the cargo’s possible destinations instead of drawing one inevitable loop.",
-      "status": "planned"
+      "purpose": "“Which way did the birds travel?” uses a native reading activity in module.wh103.evidence. You're drawing trade routes for a museum. Send a silver peso and a Chinese porcelain dish across the Pacific in opposite directions. Give the dish two possible destinations after Acapulco. Should you draw a blue-and-white chocolate jar aboard the ship carrying the dish?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

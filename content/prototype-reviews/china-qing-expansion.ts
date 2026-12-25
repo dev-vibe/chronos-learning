@@ -9,13 +9,14 @@ export const wh109Review: LessonPrototypeReview = {
       "sectionId": "section.wh109.story1",
       "kind": "reconstruction",
       "purpose": "Torghut herders guide animals toward summer grass while small cultivated plots lie below along the river.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh109.hero"
     },
     {
       "sectionId": "section.wh109.story4",
       "kind": "evidence",
-      "purpose": "Read the emperor’s description beside the evidence about rainfall and pasture assignments. Mark which part describes an action and which part judges it.",
-      "status": "planned"
+      "purpose": "“Put the poem on trial” uses a native reading activity in module.wh109.evidence. Which part of the emperor’s account describes an action, and which judges the herders? Pick the word in A or B that you would challenge. Use C and D to make your case.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

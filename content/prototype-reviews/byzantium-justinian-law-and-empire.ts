@@ -9,13 +9,14 @@ export const wh58Review: LessonPrototypeReview = {
       "sectionId": "section.wh58.story1",
       "kind": "reconstruction",
       "purpose": "Workmen on scaffolds appear tiny beneath the new dome of Hagia Sophia as daylight enters the unfinished church.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh58.hero"
     },
     {
-      "sectionId": "section.wh58.story5",
+      "sectionId": "section.wh58.story4",
       "kind": "evidence",
-      "purpose": "Place the Digest’s contents beside the changing control of Rome. Compare the labor needed to produce each result and the cost of maintaining it.",
-      "status": "planned"
+      "purpose": "“Why send the keys twice?” uses a native reading activity in module.wh58.evidence. Find the two years when a general sent keys to Justinian. What must have happened in between? Imagine a judge hearing the wine dispute in both years. Which part of the editors’ work could the judge skip?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

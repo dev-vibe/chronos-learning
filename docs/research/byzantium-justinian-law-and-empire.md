@@ -16,52 +16,81 @@ Shows continuity and transformation in the eastern Roman Empire through strong e
 
 ## Source ledger
 
-**source.wh58.ref1** · [Hagia Sophia, 532–37 - The Metropolitan Museum of Art](<https://www.metmuseum.org/essays/hagia-sophia-532-37>) · Metropolitan Museum of Art  
-Hagia Sophia, rebuilding and dome supports  
-Dates and structure. Distinguish the original dome from later repairs.
+**source.wh58.ref1** · [Hagia Sophia, 532–37 - The Metropolitan Museum of Art](<https://www.metmuseum.org/essays/hagia-sophia-532-37>) · 2026-12-25  
+Research and paraphrase only. Emma Wegner, opening five paragraphs. The name, Nika fire, inauguration on December 27, 537, span, arches and higher dome of 562.
 
-**source.wh58.ref2** · [Corpus Juris Civilis: The Justinian Law Code](<https://www.worldhistory.org/Corpus_Juris_Civilis/>) · World History Encyclopedia  
-Digestum, legal opinions in fifty books  
-Purpose and editing of the Digest. No proof of routine access for every subject.
+**source.wh58.ref2** · [Corpus Juris Civilis: The Justinian Law Code](<https://www.worldhistory.org/Corpus_Juris_Civilis/>) · 2026-12-25  
+Research and paraphrase only. Mark Cartwright, A New Law Code and Content, especially the Digestum entry. Editing earlier opinions, organization by subject and intended court use.
 
-**source.wh58.ref3** · [Justinian I](<https://www.worldhistory.org/Justinian_I/>) · World History Encyclopedia  
-Italian wars and return of hostilities in the east  
-Shows competing demands and reversals. No empire-wide balance sheet.
+**source.wh58.ref3** · [Justinian I](<https://www.worldhistory.org/Justinian_I/>) · 2026-12-25  
+Research and paraphrase only. Will Wyeth, introduction, Justinian & the Vandals and The Gothic War & Totila. North African expedition of 533–534, Italian campaign and competing demands of the Sasanian war.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh58.ref4** · [St. Sophia, Constantinople](<https://projects.mcah.columbia.edu/courses/medmil/pages/non-mma-pages/text_links/procopius>) · 2026-12-25  
+Research and paraphrase only. Columbia University, Procopius, Buildings I.1.23 ff., on four piers, arches, windows and triangles, notes 96–98. The Rebuilding of St. Sophia includes Agathias V.9.2–5 on brick and mortar and the steeper dome, Theophanes AM 6051 on damage and notes 106 and 110 on the dates.
+
+**source.wh58.ref5** · [Constitutio Tanta de confirmatione Digestorum](<https://droitromain.univ-grenoble-alpes.fr/Corpus/confirmatio.htm>) · 2026-12-25  
+Research and paraphrase only. Université Grenoble Alpes, Justinian, December 16, 533, preamble and §§1, 5–7, 9. Tribonian’s commission, fifty books of selections, division by subject and the names of collaborators.
+
+**source.wh58.ref6** · [Digesta Iustiniani, Liber 12](<https://droitromain.univ-grenoble-alpes.fr/Corpus/d-12.htm>) · 2026-12-25  
+Research and paraphrase only. Université Grenoble Alpes, Digest 12.1.3, Pomponius, Ad Sabinum 27. A loan of goods requires repayment in goods of the same kind and quality even without an explicit quality term. The example contrasts inferior new wine with old.
+
+**source.wh58.ref7** · [Procopius, History of the Wars](<https://topostext.org/work/666>) · 2026-12-25  
+Research and paraphrase only. ToposText, H. B. Dewing translation. II.14.7–9 and VI.22.17–21 on the eastern command, V.14.14 and VII.17–20 on the gates and famine, VII.24.1–34 on repairs, food and keys, VII.36.7–16 on unpaid guards, VIII.33 on Narses and the keys.
+
+**source.wh58.ref8** · [Procopius and Thucydides: Defining the Gothic War Year](<https://journals.akademicka.pl/cc/article/download/5504/5120>) · 2026-12-25  
+Research and paraphrase only. Brian Croke, Classica Cracoviensia 26 (2023), pp. 41–42, 53–54, 67–71, 78–79 and 126–127. The invitation into Rome in 536, Persian war in 540, Gothic capture in December 546, imperial return in 547 and the next Gothic capture.
 
 ## Claim ledger
 
 **claim.wh58.story1** · interpretation · moderate  
-In 532 CE crowds rioting in Constantinople burned the city’s great church.  
-source.wh58.ref1
+Justinian ordered a new church in Constantinople after the Nika revolt of 532 destroyed its predecessor.  
+source.wh58.ref1, source.wh58.ref4
 
 **claim.wh58.story2** · interpretation · moderate  
-The church was called Hagia Sophia, meaning Holy Wisdom.  
-source.wh58.ref1
+After the dome of Hagia Sophia partly collapsed in 558, builders raised a higher dome by 562.  
+source.wh58.ref1, source.wh58.ref4
 
 **claim.wh58.story3** · interpretation · moderate  
-Elsewhere in the capital, Justinian’s experts were wrestling with another Roman inheritance.  
-source.wh58.ref2
+In 533 Justinian issued the Digest, fifty books of selected Roman legal opinions edited by a team led by Tribonian.  
+source.wh58.ref2, source.wh58.ref5, source.wh58.ref6
 
 **claim.wh58.story4** · interpretation · moderate  
-Justinian ruled the eastern Roman Empire.  
-source.wh58.ref3
+In 536 Belisarius entered Rome through the Asinarian Gate, where the Goths later entered the city during the siege of 546.  
+source.wh58.ref3, source.wh58.ref7, source.wh58.ref8
 
 **claim.wh58.story5** · interpretation · moderate  
-While soldiers fought in Italy, war broke out again in the east with Sasanian Iran.  
-source.wh58.ref2, source.wh58.ref3
+In spring 541 Justinian sent Belisarius and officers who had served in Italy to fight the Persians in the east.  
+source.wh58.ref3, source.wh58.ref7, source.wh58.ref8
+
+**claim.wh58.clue1** · interpretation · moderate  
+533 · Book 12 — The editors kept a rule from the lawyer Pomponius. Borrowers must return wine just as good as the wine they borrowed, even if nobody mentioned quality.  
+source.wh58.ref5, source.wh58.ref6, source.wh58.ref7, source.wh58.ref8
+
+**claim.wh58.clue2** · interpretation · moderate  
+547 · Rome — The historian Procopius says Belisarius returned to Rome. His soldiers patched the walls. Boats brought food up the river. Once the new gates were in place, he sent their keys to Justinian.  
+source.wh58.ref5, source.wh58.ref6, source.wh58.ref7, source.wh58.ref8
+
+**claim.wh58.clue3** · interpretation · moderate  
+552 · Rome — Procopius reports that another general, Narses, took Rome from the Goths and sent the emperor the keys to its gates.  
+source.wh58.ref5, source.wh58.ref6, source.wh58.ref7, source.wh58.ref8
+
+**claim.wh58.finding** · interpretation · moderate  
+The Goths had taken Rome back between the two deliveries. Procopius says some guards who had gone unpaid for years let them in. We can’t tell from that report why their pay was missing. Justinian needed another army to recover Rome. A judge could use the same entry in Book 12 both times without sorting through centuries of opinions again.  
+source.wh58.ref5, source.wh58.ref6, source.wh58.ref7, source.wh58.ref8
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh58.story1 | source.wh58.ref1 | Passage — Hagia Sophia, rebuilding and dome supports | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh58.story2 | source.wh58.ref1 | Passage — Hagia Sophia, rebuilding and dome supports | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh58.story3 | source.wh58.ref2 | Passage — Digestum, legal opinions in fifty books | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh58.story4 | source.wh58.ref3 | Passage — Italian wars and return of hostilities in the east | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh58.story5 | source.wh58.ref2 | Passage — Digestum, legal opinions in fifty books | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh58.story5 | source.wh58.ref3 | Passage — Italian wars and return of hostilities in the east | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh58.story1 | source.wh58.ref1, source.wh58.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh58.story2 | source.wh58.ref1, source.wh58.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh58.story3 | source.wh58.ref2, source.wh58.ref5, source.wh58.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh58.story4 | source.wh58.ref3, source.wh58.ref7, source.wh58.ref8 | See source ledger for passages. Human review pending. |
+| claim.wh58.story5 | source.wh58.ref3, source.wh58.ref7, source.wh58.ref8 | See source ledger for passages. Human review pending. |
+| claim.wh58.clue1 | source.wh58.ref5, source.wh58.ref6, source.wh58.ref7, source.wh58.ref8 | See source ledger for passages. Human review pending. |
+| claim.wh58.clue2 | source.wh58.ref5, source.wh58.ref6, source.wh58.ref7, source.wh58.ref8 | See source ledger for passages. Human review pending. |
+| claim.wh58.clue3 | source.wh58.ref5, source.wh58.ref6, source.wh58.ref7, source.wh58.ref8 | See source ledger for passages. Human review pending. |
+| claim.wh58.finding | source.wh58.ref5, source.wh58.ref6, source.wh58.ref7, source.wh58.ref8 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -85,30 +114,59 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · A church rises from ashes** · prose  
-In 532 CE crowds rioting in Constantinople burned the city’s great church.
+Introduce the emperor’s rebuilding effort through a contemporary description of light.
 
 **2 · Holding up the dome** · prose  
-The church was called Hagia Sophia, meaning Holy Wisdom.
+Trace how the builders fitted a circle to a square and why they had to return.
 
 **3 · Fifty books of law** · prose  
-Elsewhere in the capital, Justinian’s experts were wrestling with another Roman inheritance.
+Show what a team of editors could do for a judge faced with conflicting advice.
 
-**4 · The armies move west** · prose  
-Justinian ruled the eastern Roman Empire.
+**4 · The armies move west** · prose · knowledge · prose  
+Follow the reversal at the very gate through which the imperial army entered Rome.
 
 **5 · Holding what he won** · prose  
-While soldiers fought in Italy, war broke out again in the east with Sasanian Iran.
+Use the transfer of officers to show the cost of defending distant lands at the same time.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 The editors compared older advice and worked out which rules judges should follow.
+
+## Knowledge Card
+
+**Hagia Sophia’s Second Dome** · After part of the first dome fell, builders raised a steeper one over the same great hall.
+
+- Hagia Sophia means Holy Wisdom.
+- A ring of windows helped the first dome seem to float above the church.
+- The curved triangles between the arches widen from a point at the bottom to an arc at the top.
+- Isidore the Younger and his team studied the surviving masonry before changing the design.
 
 ## Prototype review
 
-Workmen on scaffolds appear tiny beneath the new dome of Hagia Sophia as daylight enters the unfinished church.
+The approved prototype is preserved in the sign-off record below. This draft adds “Why send the keys twice?” to section 4. “Why send the keys twice?” uses a native reading activity in module.wh58.evidence. Find the two years when a general sent keys to Justinian. What must have happened in between? Imagine a judge hearing the wine dispute in both years. Which part of the editors’ work could the judge skip?
 
-Place the Digest’s contents beside the changing control of Rome. Compare the labor needed to produce each result and the cost of maintaining it.
+**Evidence limits** · The church opened in December 537, more than five years after the fire. The golden chain is Procopius’s comparison. The first dome differed from the rebuilt one. Justinian’s preface states editorial aims and cannot prove complete agreement or universal access. The wine jar is hypothetical. The key deliveries are a selected pair. Croke’s chronology takes precedence over automated event tags in ToposText and the overview’s date for the later Gothic capture. The guards’ missing pay is reported by Procopius. No local accounts here establish why payment failed or connect it directly to the eastern war. Neither the overall cost nor the effects of plague can be measured from this comparison.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh58.hero · Hagia Sophia’s Second Dome
+
+#### 1. Reasoning and source basis
+
+Workmen on scaffolds appear tiny beneath the new dome of Hagia Sophia as daylight enters the unfinished church. See source.wh58.ref1, source.wh58.ref4.
+
+#### 2. Reference image or reviewed data actually used
+
+Much of Justinian’s church survives, though its first dome partly collapsed in 558. The painter imagines the workers and their positions high inside the brickwork. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh58-hero.png) · Git blob cd447db74d452bbd907e599f343666c346ec7b08.
+
+> Extremely wide 2.35:1 panoramic historical oil painting. Museum art, masterful tactile unblended strokes, broad bold broken color, thick highlights, luminous natural light, deep indigo shadows, muted pigments and atmosphere. No cartoon, kitsch or photographic gloss. Center main action in middle half of width and height. No labels or legible writing. 537 CE Eastern Roman Constantinople. Look up inside a vast unfinished domed basilica inspired by the original low dome of Justinian's Hagia Sophia. Small builders on rough timber scaffolding at center, sunlight penetrating a ring of windows through suspended golden dust. No later additions, no lettering or figural mosaics.
+
+#### 4. Draft image
+
+Workers stand high on scaffolding inside a vast curving brick dome lit by daylight. Rights and final visual review are pending.
 
 ## Final sign-off
 

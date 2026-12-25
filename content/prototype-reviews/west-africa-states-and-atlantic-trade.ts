@@ -9,13 +9,14 @@ export const wh108Review: LessonPrototypeReview = {
       "sectionId": "section.wh108.story1",
       "kind": "reconstruction",
       "purpose": "An official at Ouidah watches local merchants meet European buyers at the edge of a busy coastal trading yard.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh108.hero"
     },
     {
-      "sectionId": "section.wh108.story3",
+      "sectionId": "section.wh108.story4",
       "kind": "evidence",
-      "purpose": "Put cloth exports and the duties of Ouidah’s trading official on separate sides of a map. Mark the difference between restricting sales and ending enslavement.",
-      "status": "planned"
+      "purpose": "“Repair two museum labels” uses a native reading activity in module.wh108.evidence. A museum map puts Dahomey in the west and the kingdom of Benin in the east. Its labels make two sweeping claims. In the west, the king made every sale. In the east, the king ended slavery. Find the clue on each side that proves the label wrong, then try rewriting it.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

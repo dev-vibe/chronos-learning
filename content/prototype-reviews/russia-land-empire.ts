@@ -9,13 +9,14 @@ export const wh105Review: LessonPrototypeReview = {
       "sectionId": "section.wh105.story1",
       "kind": "reconstruction",
       "purpose": "A Russian clerk counts folded sable pelts inside a rough timber fort on the Lena while Sakha visitors wait.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh105.hero"
     },
     {
-      "sectionId": "section.wh105.story3",
+      "sectionId": "section.wh105.story4",
       "kind": "evidence",
-      "purpose": "Read the 1633 tally alongside the report of hostages. Identify what the commander counted as a success and what a family might count as a loss.",
-      "status": "planned"
+      "purpose": "“What can the count prove?” uses a native reading activity in module.wh105.evidence. Test a proposed museum label. It says families willingly sold Beketov 2,471 sable pelts. Check the number, then decide which words you would change. What loss might a family add to the label?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

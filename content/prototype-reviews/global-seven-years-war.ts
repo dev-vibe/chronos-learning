@@ -9,13 +9,14 @@ export const wh112Review: LessonPrototypeReview = {
       "sectionId": "section.wh112.story1",
       "kind": "reconstruction",
       "purpose": "On the waterfront at Guadeloupe, workers roll sugar barrels toward waiting ships beneath a captured fort.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh112.hero"
     },
     {
-      "sectionId": "section.wh112.story3",
+      "sectionId": "section.wh112.story4",
       "kind": "evidence",
-      "purpose": "Mark changes in Articles IV, VIII, X and XI on one map using different symbols for territory, forts and commercial posts.",
-      "status": "planned"
+      "purpose": "“Which fort is missing?” uses a native reading activity in module.wh112.evidence. Build a map key in your head. Use a flag for territory, a tower for a fort and a crate for a trading post. One French merchant wants to add a new tower beside his crate. Where would the treaty forbid it? Which island should get both a French flag and a tower?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

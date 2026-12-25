@@ -16,53 +16,72 @@ Explains how institutions and networks stabilized new claims about nature.
 
 ## Source ledger
 
-**source.wh106.ref1** · [Hooke to Leeuwenhoek on pepper water](<https://www.lensonleeuwenhoek.net/content/hooke-wrote-letter-68-how-he-verified-l-observations-little-animals-in-pepper>) · Lens on Leeuwenhoek, Royal Society correspondence  
-Letter L-068, 1 December 1677, Early Letters H3.54  
-Hooke’s own account of checking the report. One correspondent’s view.
+**source.wh106.ref1** · [Hooke to Leeuwenhoek on pepper water](<https://www.lensonleeuwenhoek.net/content/hooke-wrote-letter-68-how-he-verified-l-observations-little-animals-in-pepper>) · 2026-12-25  
+Research and paraphrase only. Letter L-068, Royal Society Early Letters H3.54, paragraphs beginning “The papers” and “Having steeped”. Hooke describes restoring his instruments, comparing samples and observing changes in speed and direction. The date note differs from the transcription. See ref. 5.
 
-**source.wh106.ref2** · [Hooke’s microscope demonstration](<https://www.lensonleeuwenhoek.net/content/hooke-demonstrated-superiority-of-single-lens-over-double-lens>) · Lens on Leeuwenhoek  
-Birch, History of the Royal Society III, p. 348, comparison of two microscopes  
-Recorded demonstration and witnesses. Use the month only because the page gives conflicting dates.
+**source.wh106.ref2** · [Hooke’s microscope demonstration](<https://www.lensonleeuwenhoek.net/content/hooke-demonstrated-superiority-of-single-lens-over-double-lens>) · 2026-12-25  
+Research and paraphrase only. Birch, History of the Royal Society, vol. III, December 1677 entry beginning “Mr. HOOKE then shewed two microscopical experiments”. The first and second experiments distinguish the compound and single microscopes and describe the experience of novice observers.
 
-**source.wh106.ref3** · [The Spice Trade & the Age of Exploration](<https://www.worldhistory.org/article/1777/the-spice-trade--the-age-of-exploration/>) · World History Encyclopedia  
-Pepper imports and Dutch entry into the spice trade  
-Trade context. No chain of custody for these specimens.
+**source.wh106.ref3** · [The Spice Trade & the Age of Exploration](<https://www.worldhistory.org/article/1777/the-spice-trade--the-age-of-exploration/>) · 2026-12-25  
+Research and paraphrase only. Mark Cartwright, World History Encyclopedia. “The Search for Spices” and “A Maritime Route to Asia” cover Indian pepper and shipping around the Cape. The closing discussion describes Dutch attacks on Portuguese ports and spice imports into Europe.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh106.ref4** · [Hooke’s Three Tries](<https://www.lensonleeuwenhoek.net/content/hookes-three-tries>) · 2026-12-25  
+Research and paraphrase only. Lens on Leeuwenhoek. Opening account of Grew and Hooke, then the meeting records of 1, 8 and 15 November 1677 (Old Style) for the water samples, waiting times, shapes and witnesses. Hooke’s Microscopium, pp. 82–84, quoted below them, gives his doubts about instrument, season and place.
+
+**source.wh106.ref5** · [The Collected Letters of Antoni van Leeuwenhoek, volume 20, L-068](<https://pure.knaw.nl/portal/files/1786699160/2024-Leeuwenhoek_Collected_Letters-Vol._20-Def.pdf#page=48>) · 2026-12-25  
+Research and paraphrase only. Royal Netherlands Academy of Arts and Sciences, pp. 22–24, manuscript description, remarks, text and note 12. The editors head the letter 11 February 1678 and report a manuscript date of 1 December 1677. Hooke compares motions, abundance and relative size.
 
 ## Claim ledger
 
 **claim.wh106.story1** · interpretation · moderate  
-In 1677 Robert Hooke took out some microscopes he had left sitting unused in London.  
-source.wh106.ref1
+In 1677 the Royal Society asked Robert Hooke to repeat Antoni van Leeuwenhoek’s observations after Nehemiah Grew had failed to show the tiny creatures.  
+source.wh106.ref1, source.wh106.ref4, source.wh106.ref5
 
 **claim.wh106.story2** · interpretation · moderate  
-Pepper came to northern Europe over long trade routes from Asia.  
-source.wh106.ref1, source.wh106.ref3
+By the seventeenth century Dutch merchants were bringing Asian spices to Europe by sea.  
+source.wh106.ref1, source.wh106.ref3, source.wh106.ref4
 
 **claim.wh106.story3** · interpretation · moderate  
-Leeuwenhoek was unusually skilled at making tiny lenses.  
-source.wh106.ref1
+At a November 1677 meeting Hooke showed no creatures in pepper water, but at the following meeting witnesses saw many in a sample that had stood longer.  
+source.wh106.ref4
 
 **claim.wh106.story4** · interpretation · moderate  
-In December Hooke showed members of London's Royal Society what they could see through two different microscopes.  
-source.wh106.ref2
+In December 1677 Royal Society members examined pepper water with a compound microscope and a single-lens microscope and judged the single-lens view clearer.  
+source.wh106.ref2, source.wh106.ref4
 
 **claim.wh106.story5** · interpretation · moderate  
-In a letter to Leeuwenhoek, Hooke described his own work.  
-source.wh106.ref1, source.wh106.ref2
+Hooke reported to Leeuwenhoek that the pepper water held more tiny swimmers than any of the other samples he had examined.  
+source.wh106.ref1, source.wh106.ref5
+
+**claim.wh106.clue1** · interpretation · moderate  
+Hooke’s letter to Delft — Hooke described swimmers that turned, stopped, sped up and slowed down.  
+source.wh106.ref1, source.wh106.ref2, source.wh106.ref5
+
+**claim.wh106.clue2** · interpretation · moderate  
+December meeting · first view — Several members looked through an improved compound microscope. The creatures appeared larger and clearer than before.  
+source.wh106.ref1, source.wh106.ref2, source.wh106.ref5
+
+**claim.wh106.clue3** · interpretation · moderate  
+December meeting · second view — With a single lens, even people new to microscopes could see the creatures’ shapes, sizes and movement back and forth.  
+source.wh106.ref1, source.wh106.ref2, source.wh106.ref5
+
+**claim.wh106.finding** · interpretation · moderate  
+The switch from several lenses to one gave even beginners a clear view of the swimmers moving back and forth. Hooke’s letter adds stops, turns and changes of speed. The meeting record doesn’t tell us whether the beginners picked out those details too.  
+source.wh106.ref1, source.wh106.ref2, source.wh106.ref5
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh106.story1 | source.wh106.ref1 | Passage — Letter L-068, 1 December 1677, Early Letters H3.54 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh106.story2 | source.wh106.ref1 | Passage — Letter L-068, 1 December 1677, Early Letters H3.54 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh106.story2 | source.wh106.ref3 | Passage — Pepper imports and Dutch entry into the spice trade | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh106.story3 | source.wh106.ref1 | Passage — Letter L-068, 1 December 1677, Early Letters H3.54 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh106.story4 | source.wh106.ref2 | Passage — Birch, History of the Royal Society III, p. 348, comparison of two microscopes | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh106.story5 | source.wh106.ref1 | Passage — Letter L-068, 1 December 1677, Early Letters H3.54 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh106.story5 | source.wh106.ref2 | Passage — Birch, History of the Royal Society III, p. 348, comparison of two microscopes | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh106.story1 | source.wh106.ref1, source.wh106.ref4, source.wh106.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh106.story2 | source.wh106.ref1, source.wh106.ref3, source.wh106.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh106.story3 | source.wh106.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh106.story4 | source.wh106.ref2, source.wh106.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh106.story5 | source.wh106.ref1, source.wh106.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh106.clue1 | source.wh106.ref1, source.wh106.ref2, source.wh106.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh106.clue2 | source.wh106.ref1, source.wh106.ref2, source.wh106.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh106.clue3 | source.wh106.ref1, source.wh106.ref2, source.wh106.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh106.finding | source.wh106.ref1, source.wh106.ref2, source.wh106.ref5 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -86,30 +105,60 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · A letter about pepper** · prose  
-In 1677 Robert Hooke took out some microscopes he had left sitting unused in London.
+Introduce the puzzle of an observation that another skilled observer could miss.
 
 **2 · How the pepper got there** · prose  
-Pepper came to northern Europe over long trade routes from Asia.
+Connect a long-distance trade in spices to the possibility of repeating the observation in London.
 
 **3 · A second look in London** · prose  
-Leeuwenhoek was unusually skilled at making tiny lenses.
+Show why an empty view left several explanations open and how changing the glass could help.
 
-**4 · A roomful of witnesses** · prose  
-In December Hooke showed members of London's Royal Society what they could see through two different microscopes.
+**4 · A roomful of witnesses** · prose · knowledge · prose  
+Explain what each person looking through the instrument could add to the evidence.
 
 **5 · Who could check the story** · prose  
-In a letter to Leeuwenhoek, Hooke described his own work.
+Trace the reply to Delft and distinguish a repeated observation from an identification.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 The copies repeat one person's report. Another observer could check whether the creatures appeared again.
+
+## Knowledge Card
+
+**The swimmers in pepper water** · A letter from Delft gave observers in London a discovery they could test with their own instruments.
+
+- An early London test used plain pump water and revealed no swimmers.
+- At a later meeting the pepper had soaked for nine or ten days.
+- Witnesses described clear ovals swimming broad end first.
+- Beginners could follow the swimmers through a single lens.
 
 ## Prototype review
 
-Robert Hooke leans aside to let a second observer look through a small microscope at a meeting in London.
+The approved prototype is preserved in the sign-off record below. This draft adds “What did the beginners see?” to section 4. “What did the beginners see?” uses a native reading activity in module.wh106.evidence. You have two records to compare. Could you use them to say that beginners saw the swimmers stop and speed up? Find the change in the instrument, then decide which movements the records say more than one person saw.
 
-Put Hooke’s December 1677 letter beside the meeting record. Identify a change in the instrument and a result more than one observer reported.
+**Evidence limits** · Use December 1677 for the instrument comparison. The date on Hooke’s manuscript and the editorial date differ, so the narrative leaves his reply undated. The letter and minutes describe related work. They cannot identify species, isolate the effect of waiting longer or establish where these peppercorns grew. A lens flaw is a possible objection for learners, not a quotation from Hooke. The painting imagines the people, device and setting. The distant dome is speculative.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh106.hero · The swimmers in pepper water
+
+#### 1. Reasoning and source basis
+
+Robert Hooke leans aside to let a second observer look through a small microscope at a meeting in London. See source.wh106.ref1, source.wh106.ref4, source.wh106.ref5.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined view of Robert Hooke sharing his microscope at a Royal Society meeting in London, December 1677. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh106-hero.png) · Git blob 473efa5eea3aa11513ff4d6ead592f5069202467.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+A brief, intimate moment at a Royal Society demonstration of pepper water in London, England, in December 1677. View from just above a polished oak tabletop at the level of a very small early microscope. The demonstration is changing hands. Just to left of center an invented representation of the experimenter Robert Hooke, slight, about 42, in sober dark russet with loose chestnut curls falling to his shoulders and white linen neckcloth, leans aside, one open hand motioning to the instrument, watching the other man's reaction. Just right of center, a second English gentleman wearing a deep ink blue wool coat, linen cuffs and long dark Restoration curls bends very low with one eye right up against a small microscope. Show this second man in clear three-quarter profile, his brow furrowed in intense concentration, braced with one hand on the table. Make a bright triangular composition of the two faces and the glint of amber brass between them. Plausible hand-crafted early compound microscope, small angled leather-wrapped cylinder about a handspan long with brass rings, one eyepiece at its upper end, supported by a slender upright rod and a tiny clamp over a round wooden foot. A slim glass tube below the lens. No modern equipment or binoculars. Edge of a folded blank letter, a small blue and white glazed dish of whole black peppercorns and a handblown bottle of pale water catch the light on the near table. From the far left a tall leaded casement admits cold winter daylight, bouncing warm gold off the oak. A pair of other curious fellows lean forward from the surrounding darkness in a plain paneled room. Let the lateral edges dissolve into loose, broad, audacious sweeps of paint. An imagined scene, no exact replicas, no known portrait likenesses, no diagram or enlarged inset.
+
+#### 4. Draft image
+
+Hooke gestures toward a brass-trimmed microscope as a man in blue bends to look. Two men lean in behind them. A dish of peppercorns sits on the table. Rights and final visual review are pending.
 
 ## Final sign-off
 

@@ -9,13 +9,14 @@ export const wh107Review: LessonPrototypeReview = {
       "sectionId": "section.wh107.story1",
       "kind": "reconstruction",
       "purpose": "John Hampden faces the judges in a crowded English courtroom as a clerk unrolls the demand for money.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh107.hero"
     },
     {
       "sectionId": "section.wh107.story4",
       "kind": "evidence",
-      "purpose": "Compare the 1637 ship money challenge with section 4 of the Bill of Rights. Check whether changing the length of a tax mattered as much as starting one.",
-      "status": "planned"
+      "purpose": "“The extra day” uses a native reading activity in module.wh107.evidence. Imagine a collector brings two bills after 1689. Bill A is a new tax for ships, ordered by the king alone. Bill B continues a tax Parliament approved through Saturday. The collector wants one last payment for Sunday. Which bills can you challenge? Find the words that decide each case.",
+      "status": "not-needed"
     }
   ],
   "productReview": {
