@@ -16,47 +16,61 @@ Explains modern China's social transformation and the costs of Maoist campaigns.
 
 ## Source ledger
 
-**source.wh169.ref1** · [The Great Leap Forward: Anatomy of a Central Planning Disaster](<https://www3.nd.edu/~nmark/ChinaCourse/TheWeeks/Li_Yang_GLF_JPE.pdf#page=2>) · www3.nd.edu  
-Table 1 and grain procurement discussion  
-Economic reconstruction of output and procurement, with national aggregates and competing causes.
+**source.wh169.ref1** · [The Great Leap Forward: Anatomy of a Central Planning Disaster](<https://www3.nd.edu/~nmark/ChinaCourse/TheWeeks/Li_Yang_GLF_JPE.pdf#page=2>) · 2026-12-25  
+Research and paraphrase only. Wei Li and Dennis Tao Yang, pp. 841–848, especially p. 845 on communes, competing claims and the two 1958 crop revisions, Table 1 (p. 846), columns 1–3 on output, collections and grain retained, and p. 847, note 13 citing Becker on Guangshan. Pages 843 and 847–848 cover weather, diverted labor, hunger and the next crop. Estimates of deaths vary (p. 841, note 1).
 
-**source.wh169.ref2** · [Student Attacks Against Teachers: The Revolution of 1966](<https://ywang.uchicago.edu/history/1966teacher.htm>) · ywang.uchicago.edu  
-Wang Youqin, 1966 school investigations and interview sample  
-School-level evidence of persecution. The documented schools do not represent every student.
+**source.wh169.ref2** · [Student Attacks Against Teachers: The Revolution of 1966](<https://ywang.uchicago.edu/history/1966teacher.htm>) · 2026-12-25  
+Research and paraphrase only. Youqin Wang, introduction and “Investigating Absent History” on dates, Red Guards and interviews. “The Scale and Degree of Violence Against Teachers” gives Bian’s position, years at the school and date of attack. “Teacher Reaction to the Violent Prosecution” describes the anonymous letter and disguised writing.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh169.ref3** · [Chen Village and Its Leaders](<https://content.ucpress.edu/title/9780520259317/9780520259317_one.pdf>) · 2026-12-25  
+Research and paraphrase only. University of California Press, chapter 1, “The 1950s in Chen Village” and pp. 23–25. The authors trace land redistribution, the appeal of pooling flood risk to poorer households, pressure on others to join, and an interviewee’s recollection of the risk of challenging commune orders.
 
 ## Claim ledger
 
 **claim.wh169.story1** · interpretation · moderate  
-In 1959 China’s farmers harvested less grain than they had two years earlier.  
+Local officials in Guangshan County launched a campaign against supposed grain hiding after collections fell short of their target.  
 source.wh169.ref1
 
 **claim.wh169.story2** · interpretation · moderate  
-Under Mao Zedong the Chinese Communist Party had taken land from landlords and given it to farmers.  
-source.wh169.ref1
+In 1958 China’s government merged smaller farming cooperatives into communes that could include thousands of households.  
+source.wh169.ref1, source.wh169.ref3
 
 **claim.wh169.story3** · interpretation · moderate  
-Officials had powerful reasons to report huge harvests.  
-source.wh169.ref1
+One account puts Guangshan County’s grain target at 75,500 metric tons against a harvest of roughly 88,400 tons.  
+source.wh169.ref1, source.wh169.ref3
 
 **claim.wh169.story4** · interpretation · moderate  
-In 1957 the state collected about 46 million metric tons of grain.  
+China’s national grain harvest fell from 195 million metric tons in 1957 to 170 million in 1959 while state collections rose from 46 million to 64 million.  
 source.wh169.ref1
 
 **claim.wh169.story5** · interpretation · moderate  
-In 1966 Mao launched the Cultural Revolution.  
+After students killed Beijing vice-principal Bian Zhongyun in August 1966, a teacher sent her husband an unsigned letter of sympathy in disguised handwriting.  
 source.wh169.ref2
+
+**claim.wh169.clue1** · interpretation · moderate  
+1957 · China — Farmers harvested 195 million metric tons of grain. The state collected 46 million.  
+source.wh169.ref1
+
+**claim.wh169.clue2** · interpretation · moderate  
+1959 · China — Farmers harvested 170 million metric tons of grain. The state collected 64 million.  
+source.wh169.ref1
+
+**claim.wh169.finding** · interpretation · moderate  
+In 1957, 195 − 46 left 149 million tons. In 1959, 170 − 64 left 106 million. The gap was 43 million tons. The smaller harvest accounts for 25 million and the increase in collections accounts for the other 18 million. Those national totals can’t tell us how much any one family ate.  
+source.wh169.ref1
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh169.story1 | source.wh169.ref1 | Passage — Table 1 and grain procurement discussion | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh169.story2 | source.wh169.ref1 | Passage — Table 1 and grain procurement discussion | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh169.story3 | source.wh169.ref1 | Passage — Table 1 and grain procurement discussion | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh169.story4 | source.wh169.ref1 | Passage — Table 1 and grain procurement discussion | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh169.story5 | source.wh169.ref2 | Passage — Wang Youqin, 1966 school investigations and interview sample | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh169.story1 | source.wh169.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh169.story2 | source.wh169.ref1, source.wh169.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh169.story3 | source.wh169.ref1, source.wh169.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh169.story4 | source.wh169.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh169.story5 | source.wh169.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh169.clue1 | source.wh169.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh169.clue2 | source.wh169.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh169.finding | source.wh169.ref1 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -80,30 +94,61 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · Grain leaving the village** · prose  
-In 1959 China’s farmers harvested less grain than they had two years earlier.
+Ask how a village could face accusations of hiding grain even if every sack was weighed correctly.
 
 **2 · A bigger harvest on paper** · prose  
-Under Mao Zedong the Chinese Communist Party had taken land from landlords and given it to farmers.
+Trace how families who gained land soon found themselves farming together.
 
 **3 · The danger of good news** · prose  
-Officials had powerful reasons to report huge harvests.
+Compare a county’s reported crop with the amount farmers could actually deliver.
 
-**4 · Less food to go around** · prose  
-In 1957 the state collected about 46 million metric tons of grain.
+**4 · Less food to go around** · prose · knowledge · prose  
+Distinguish a fall in harvests from the government’s decision to collect more grain.
 
 **5 · A campaign in the schools** · prose  
-In 1966 Mao launched the Cultural Revolution.
+Explore why a teacher might conceal even a private expression of sympathy.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 The state took more grain in 1959 despite the smaller harvest. That decision left less for the people who grew it.
+
+## Knowledge Card
+
+**The 1958 grain harvest** · Officials used exaggerated reports to decide how much grain they could take and how many farmers could leave the fields.
+
+- The first official figure was 375 million metric tons.
+- In August 1959 the estimate fell to 250 million.
+- In 1979 the figure fell again to 200 million.
+- That left a gain of only 5 million tons over 1957.
 
 ## Prototype review
 
-At a village grain collection point in the late 1950s, a bookkeeper checks a ledger while a family watches sacks being weighed.
+The approved prototype is preserved in the sign-off record below. This draft adds “How big was the gap?” to section 4. “How big was the gap?” uses a native reading activity in module.wh169.evidence. The harvest shrank by 25 million metric tons. Did the amount left in rural China fall by 25 million too? Subtract what the state collected from each harvest, then compare the two results.
 
-Read the 1957 and 1959 rows of the grain table. Compare what was harvested with what was collected. Then hear how another campaign reached schools.
+**Evidence limits** · The opening is imagined. Guangshan figures come from a secondary account, with reported and actual crops rounded. The quota differs from what was collected. National totals mask local variation and do not measure family consumption. Chen Village is one local study. Wang’s interviews do not represent all schools or students, and the account gives no direct statement of the letter writer’s motives.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh169.hero · The 1958 grain harvest
+
+#### 1. Reasoning and source basis
+
+At a village grain collection point in the late 1950s, a bookkeeper checks a ledger while a family watches sacks being weighed. See source.wh169.ref1.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined grain collection yard in northern China in 1959. A family watches a sack being weighed for the state. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh169-hero.png) · Git blob 186497f5ab622d38567a3370d68a3add38904ac3.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+
+Imaginative reconstruction of a village grain collection yard in the North China Plain in early autumn 1959. A moment of quiet suspense seen across the edge of a rough wooden table from just behind the seated bookkeeper on the left of center. His hand holds a pencil over an open paper ledger, its page marks indistinct. Just beyond him at the very center, a single plump tied burlap sack sits on a low old-fashioned mechanical platform scale with a horizontal balance beam. The helper bends to slide a weight on the beam. At center right a farm mother with her school-age son lean forward slightly side by side and watch the weighing intently. These four people have distinct natural Chinese faces and period faded indigo, warm grey and dull umber cloth jackets, loose trousers, black cloth shoes, mother's hair tied with a kerchief. Humble earthen brick walls with a dark tiled granary roof and a wooden handcart at the periphery. A few more sacks half in shadow on the far left. Open gateway at right with a glimpse of golden fields and distant poplars. Raking autumn sunlight from the gate catches the child's cheek, the folds of coarse sacking and a page corner. Cool deep blue shadows opposed to straw gold and russet. Restrained, candid, ordinary working people caught in a pause. No identifiable historical figures, no propaganda, no symbols, no banners, no uniforms, no modern equipment.
+
+#### 4. Draft image
+
+A woman and boy lean forward as a worker adjusts a scale holding a sack of grain. A seated bookkeeper records the weight. Rights and final visual review are pending.
 
 ## Final sign-off
 

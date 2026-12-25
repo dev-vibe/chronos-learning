@@ -2,7 +2,7 @@
 
 [Approved prototype record](./world-history-review-115.md) · [Play the reviewed versions](https://chronos-learning-9dbtwu9ws-dev-vibes-projects.vercel.app/review.html)
 
-Carlin approved these 115 prototypes on December 24, 2026. Each row pairs a planned opening reconstruction with an evidence activity. The source numbers follow each lesson’s research note. They link to research material. Permission to reproduce an image or document must be checked separately.
+Carlin approved these 115 prototypes on December 24, 2026. Each row pairs a planned opening reconstruction with an evidence activity. The numbers in the proposal table refer to the original research notes. For the revised sources, follow the links in the current review table. They link to research material. Permission to reproduce an image or document must be checked separately.
 
 ## Production methods
 
@@ -12,7 +12,7 @@ Carlin approved these 115 prototypes on December 24, 2026. Each row pairs a plan
 - **Diagram**. Derive geometry, comparisons and dates from verified material. Supply the same relationships in accessible text.
 - **Text**. Verify the passage and its context. Distinguish paraphrase from quotation and identify the speaker and intended audience where known.
 
-These are proposed methods. Record final assets and rights in the individual notes before registration. The first three lessons below have six draft images in the catalog and two source activities rendered as text. 101 additional illustrated drafts are in this review build. See the [lesson numbers](./world-history-openings.json) and individual notes for the evidence activities and provenance. The table below preserves the original proposals. Run `npm run review:art` before local checks in a clean checkout. The preview build does this automatically. Publication checks remain open.
+These are proposed methods. Record final assets and rights in the individual notes before registration. The first three lessons below have six draft images in the catalog and two source activities rendered as text. The following 112 lessons each have a dedicated illustrated draft. The course order skips lessons outside this review. Use the review index on the preview deployment with the new drafts filter, or look up a source and its limitations below.
 
 ## Working on one lesson
 
@@ -24,7 +24,132 @@ Keep a separate conversation for each lesson across research, writing, illustrat
 - [51 · Aksum and the Red Sea](./africa-aksum-red-sea.md) compares three coin photographs with the record of a find across the sea.
 - [52 · Paper and numbers](./knowledge-paper-numbers-and-administration.md) gives a worked example of a number encoded in syllables and a second example to try.
 
-## Approved scenes and evidence tasks
+## Current review build
+
+The [112 lesson numbers](./world-history-openings.json) select the new paintings. Each draft has a reading activity and a separate payoff in its story, followed by the two original checks. A full source, claim and image record accompanies each lesson. The investigation uses text to put the evidence on the page. The opening painting is an illustration, so no conclusion needs to depend on a detail the artist invented.
+
+This preview branch uses the checked-in masters in `docs/research/art`. Run `npm run review:art` on a clean checkout before checking content. The preview build does that automatically. The script assembles the new drafts in isolated catalogs with the repository media builder and takes the fallback format from its quality selection. It makes no uploads. Source-image rights, independent review of claims, final image approval, Blob release and hosted publication checks remain open.
+
+Run `npm run review:check` after preparing the images. The walkthrough uses a simulated DOM and local progress. It checks the visible investigation title, submits the selection and a written answer, finishes each lesson and reads the saved state from a second gateway. Visual checks on phones and computers and signed-in card review are separate.
+
+| Lesson and evidence notes | Investigation | Knowledge Card |
+| --- | --- | --- |
+| [53 · Debate, Logic, and Knowledge in Classical India](./india-classical-debate-logic-and-knowledge.md#prototype-review) | Why did the river rise? | Smoke on the Hill |
+| [54 · Sasanian Iran and the Roman East](./iran-rome-frontier-empires.md#prototype-review) | How high did the earth reach? | The Synagogue at Dura |
+| [55 · Roman Crisis and Regional Reconfiguration](./rome-crisis-and-reconfiguration.md#prototype-review) | A silver coin from Milan | Constantinople |
+| [56 · Classic Maya Cities and Knowledge](./mesoamerica-classic-maya.md#prototype-review) | One stone, two dates | Caracol’s Ballcourt Altar |
+| [57 · Christianity and Imperial Power](./christianity-imperial-church.md#prototype-review) | A governor and a congregation | The Edict of Milan |
+| [58 · Justinian's Byzantium: Law, Building, and War](./byzantium-justinian-law-and-empire.md#prototype-review) | Why send the keys twice? | Hagia Sophia’s Second Dome |
+| [60 · The Origins of Islam](./islam-origins-and-community.md#prototype-review) | Could the scribe have written after 645? | The Hijra |
+| [62 · The Monsoon Indian Ocean](./indian-ocean-monsoon-network.md#prototype-review) | Which crew waits longer? | The Dated Changsha Bowl |
+| [63 · Buddhism and the Japanese Court State](./japan-buddhism-and-court-state.md#prototype-review) | Three dates for one Buddha | The Great Buddha of Nara |
+| [64 · Tang China and a Cosmopolitan Empire](./china-tang-cosmopolitan-empire.md#prototype-review) | Three commands, how many commanders? | Chang’an under the Tang |
+| [65 · Caliphates: Expansion, Rule, and Diversity](./caliphates-expansion-and-governance.md#prototype-review) | Could this dinar have paid the tax that year? | Whose faith is on the coin? |
+| [66 · Ghana and Trans-Saharan Exchange](./west-africa-ghana-and-sahara.md#prototype-review) | Two donkeys and a nugget | Paying for the same salt twice |
+| [67 · Baghdad and Abbasid Knowledge Networks](./baghdad-abbasid-knowledge-networks.md#prototype-review) | A missing book and a missing name | Whose name belongs on the page? |
+| [68 · Viking-Age Mobility and Exchange](./north-atlantic-viking-mobility.md#prototype-review) | The missing passenger list | A plank worth an ocean crossing |
+| [69 · Reason, Revelation, and Law in Islamic Worlds](./islam-reason-revelation-and-law.md#prototype-review) | Who needs a drink of water? | What can a flame prove? |
+| [70 · Khmer States, Water, and Angkor](./southeast-asia-khmer-water-and-power.md#prototype-review) | Two high spots, one likely kitchen | A kitchen beneath the trees |
+| [73 · Mississippian Cities and Cahokia](./north-america-mississippian-cities.md#prototype-review) | Does the corn come first? | Mississippian Cities and Cahokia |
+| [74 · Song China's Commercial Revolution](./china-song-commercial-revolution.md#prototype-review) | One deposit, two customers | Song China’s Commercial Revolution |
+| [75 · Song Neo-Confucian Renewal](./china-song-neo-confucian-renewal.md#prototype-review) | Two papers, one bag of grain | Zhu Xi and the last bag of grain |
+| [76 · Lords, Churches, and Growing Towns](./europe-lords-churches-and-towns.md#prototype-review) | Which two demands can you challenge? | The Boldon Book |
+| [78 · Faith, Reason, and the Medieval Schools](./medieval-faith-reason-and-schools.md#prototype-review) | The footprint that was always there | Aristotle on the reading list |
+| [79 · The Crusades and Mediterranean Contact](./mediterranean-crusades-and-contact.md#prototype-review) | Which payment belongs in Jerusalem? | The letter to Fustat |
+| [81 · Warrior Rule in Medieval Japan](./japan-warrior-rule.md#prototype-review) | Which complaint goes with the defense? | The Ategawa farmers’ petition |
+| [82 · The Delhi Sultanate](./india-delhi-sultanate.md#prototype-review) | Two colors, two dates | Daulatabad |
+| [83 · The Mongol Empire: Conquest and Exchange](./mongols-conquest-and-exchange.md#prototype-review) | Did the bird fly all the way? | The phoenix tile |
+| [84 · Mali, Mansa Musa, and a Scholarly Sahel](./west-africa-mali-and-mansa-musa.md#prototype-review) | Catch three slips in a museum label | Mansa Musa in Cairo |
+| [85 · The Ottoman Rise](./ottomans-frontier-to-empire.md#prototype-review) | Would a second chain help? | The Golden Horn chain |
+| [86 · Tenochtitlan and the Mexica Tribute Empire](./mesoamerica-tenochtitlan-and-tribute.md#prototype-review) | How many shields do three pictures make? | Codex Mendoza, folio 32r |
+| [87 · The Black Death Across Connected Worlds](./disease-black-death.md#prototype-review) | Whose tooth was it? | Sanmaq’s gravestone |
+| [88 · Ming Reconstruction and Zheng He's Voyages](./china-ming-reconstruction-and-voyages.md#prototype-review) | Did the giraffe sail on the fifth voyage? | Giraffe with Two Keepers |
+| [89 · The Inca Road Empire](./andes-inca-road-empire.md#prototype-review) | Which doorway for the maize? | The Inca colca |
+| [91 · Portuguese Route Building in African and Asian Seas](./oceans-african-and-asian-route-building.md#prototype-review) | Two voyages, three ports | Nina Chatu |
+| [92 · Printing and a New Information Scale](./printing-print-revolution.md#prototype-review) | The case of the 49 Bibles | Two ways to print Jikji |
+| [93 · The Ottoman Imperial Crossroads](./ottomans-imperial-crossroads.md#prototype-review) | Two journeys to Istanbul | Koza Han |
+| [95 · The Columbian Exchange](./columbian-exchange-people-plants-pathogens.md#prototype-review) | Fix the map key | The sugar mill on the Nigua River |
+| [96 · The Atlantic Slave Trade Becomes a System](./atlantic-slavery-system.md#prototype-review) | Would a sale prove anything? | Afonso’s letters of 1526 |
+| [97 · A New Cosmos from Observation and Calculation](./science-observation-and-cosmos.md#prototype-review) | The two half planets | Galileo’s December letter |
+| [98 · Safavid Iran and a Shi'a State](./iran-safavid-state.md#prototype-review) | Catch two mistakes at the market gate | New Julfa |
+| [99 · Christian Reformations and Religious Conflict](./christianity-reformations.md#prototype-review) | Correct the printer’s headline | The Ninety-Five Theses |
+| [100 · Allies, Disease, and the Conquest of Mexico](./americas-conquest-mexico.md#prototype-review) | Where did the food get stuck? | The fleet that crossed the mountains |
+| [101 · Civil War, Disease, and the Conquest of the Inca Empire](./americas-conquest-andes.md#prototype-review) | Repair two labels | The siege of Cusco |
+| [102 · The Mughal Empire and Akbar's Court](./india-mughal-empire.md#prototype-review) | Which place paid more? | The bamboo measure |
+| [103 · Silver, Manila, and the First Global Trade Circuit](./global-silver-and-manila-galleons.md#prototype-review) | Which way did the birds travel? | Mahomar of Manila |
+| [104 · Tokugawa Order and Controlled Connections](./japan-tokugawa-order.md#prototype-review) | Which deal can go ahead? | The VOC plate |
+| [105 · Russia Becomes a Eurasian Land Empire](./russia-land-empire.md#prototype-review) | What can the count prove? | Beketov’s fur tally |
+| [106 · Experimental Science and Knowledge Networks](./science-experimental-networks.md#prototype-review) | What did the beginners see? | The swimmers in pepper water |
+| [107 · Taxation, War, and Constitutional States](./states-taxation-war-and-constitutions.md#prototype-review) | The extra day | John Hampden’s twenty shillings |
+| [108 · West African States in an Atlantic Age](./west-africa-states-and-atlantic-trade.md#prototype-review) | Repair two museum labels | Ouidah |
+| [109 · Qing Expansion and a Multiethnic Empire](./china-qing-expansion.md#prototype-review) | Put the poem on trial | Six thousand sheep |
+| [111 · Enlightenment Arguments: Reason, Rights, and Limits](./enlightenment-reason-rights-and-limits.md#prototype-review) | Which clue gives away the year? | The Massachusetts Freedom Petition of 1777 |
+| [112 · The Seven Years' War: A Global Imperial Conflict](./global-seven-years-war.md#prototype-review) | Which fort is missing? | The £300,000 question |
+| [113 · The American Revolution and a Contested Constitution](./america-revolution-and-constitution.md#prototype-review) | A seat or a visit? | The Fort Pitt wampum belt |
+| [115 · Company Rule and Rebellion in India](./india-company-rule-and-rebellion.md#prototype-review) | Which cartridges were they? | The 85 at Meerut |
+| [116 · Coal, Steam, and Factories](./industry-coal-steam-and-factories.md#prototype-review) | Which workshop gets the order? | Murrays’ Mills |
+| [118 · Settler Empires: Land and Dispossession](./settler-empires-land-and-dispossession.md#prototype-review) | Two captions under review | The Mangatāwhiri Stream |
+| [119 · The French Revolution](./france-revolution.md#prototype-review) | When could the deputies go home? | Jean-Sylvain Bailly |
+| [120 · The Haitian Revolution and Emancipation](./haiti-revolution-and-emancipation.md#prototype-review) | What could cross the sea? | Haiti’s Declaration of Independence |
+| [121 · Vaccination and Public Health](./health-vaccination-and-public-health.md#prototype-review) | Find the missing result | James Phipps |
+| [122 · Napoleon: War, Law, and Empire](./napoleon-war-law-and-empire.md#prototype-review) | Who gets to inherit? | Westphalia’s constitution |
+| [123 · Factory Labor and Industrial Capital](./industry-factory-labor-and-capital.md#prototype-review) | Can you prove Harriet kept $1.65? | Harriet Hanson and the Lowell walkout |
+| [124 · Independence and New States in Latin America](./latin-america-independence.md#prototype-review) | Two shoemakers, one vote? | The Plan of Iguala |
+| [125 · 1848 and New National Politics](./nationalism-1848-and-new-politics.md#prototype-review) | Who could stop the plan? | Eduard Simson |
+| [126 · The Opium War and the Treaty System](./china-opium-war-and-treaty-system.md#prototype-review) | Could a consul cancel the tax? | The Treaty of Nanjing |
+| [127 · The Taiping War and the Qing Crisis](./china-taiping-and-qing-crisis.md#prototype-review) | Who gets the best soil? | The Xiang Army |
+| [128 · The Meiji Transformation](./japan-meiji-transformation.md#prototype-review) | Two labels for one engine | Perry’s miniature railway |
+| [129 · Civil War, Emancipation, and Reconstruction](./united-states-civil-war-and-emancipation.md#prototype-review) | Where did Lincoln’s order apply? | Camp Nelson |
+| [130 · Fossil Energy and Planetary Change](./environment-fossil-energy-and-planetary-change.md#prototype-review) | Two dates on one piece of ice | The Law Dome ice cores |
+| [131 · Women's Movements and Political Rights](./rights-womens-movements.md#prototype-review) | What would you leave out? | The 1893 suffrage petition |
+| [132 · Railways, Telegraphs, and Canals](./networks-rail-telegraph-and-canals.md#prototype-review) | Ten words and a piece of cloth | Two free words |
+| [133 · Urbanization and Mass Migration](./society-urbanization-and-mass-migration.md#prototype-review) | Which journey can you prove? | The remittance letter |
+| [134 · Evolution, Germs, and Modern Medicine](./science-evolution-germs-and-modern-medicine.md#prototype-review) | The blue grandchild and the failed remedy | A clue to common ancestry |
+| [135 · Labor, Socialism, and Mass Parties](./politics-labor-socialism-and-mass-parties.md#prototype-review) | Could the shearers give orders now? | The Queensland shearers’ strike |
+| [136 · Steel, Electricity, and Corporate Industry](./industry-steel-electricity-and-corporations.md#prototype-review) | Can iron do both jobs? | The Pearl Street Jumbo |
+| [137 · High Imperialism and Colonial Rule](./imperialism-high-imperial-rule.md#prototype-review) | What could Casement see? | The ironworker’s empty basket |
+| [138 · African Resistance and State Change](./imperialism-african-resistance-and-state-change.md#prototype-review) | How long is always? | The Golden Stool |
+| [139 · Latin American Export Economies and Revolution](./latin-america-export-economies-and-revolution.md#prototype-review) | Two villages, one plan | The Plan of Ayala |
+| [140 · Asian Empires, Reform, and Resistance](./asia-empire-and-resistance.md#prototype-review) | The missing names | Kalayaan |
+| [141 · Japan Becomes an Imperial Power](./japan-imperial-power.md#prototype-review) | Who could speak for Korea? | Korea’s three envoys at The Hague |
+| [142 · Reform, Republic, and New Culture in China](./china-reform-republic-and-new-culture.md#prototype-review) | A governor’s new school rules | Telegrams on the eve of May Fourth |
+| [143 · Why the First World War Began](./world-war-one-causes-and-crisis.md#prototype-review) | Eighteen days, then two | The July Crisis |
+| [144 · The First World War as Global Industrial War](./world-war-one-global-industrial-war.md#prototype-review) | The censor and the artist | The censors’ weekly reports |
+| [145 · Armenian Genocide and Ottoman Collapse](./ottoman-genocide-and-collapse.md#prototype-review) | Which record supports each claim? | Hayastan Maghakian Terzian |
+| [146 · The Russian Revolution and the Soviet State](./russia-revolution-and-soviet-state.md#prototype-review) | A sack of rye for a length of cloth | The Tauride Palace |
+| [147 · The Influenza Pandemic](./disease-influenza-pandemic.md#prototype-review) | A blank log and a zero | The radio message from Pago Pago |
+| [148 · Versailles, Mandates, and the League](./postwar-versailles-mandates-and-league.md#prototype-review) | Votes, land and iron | The Upper Silesian border |
+| [149 · Anticolonial Nationalism Between the Wars](./anticolonial-nationalism-between-wars.md#prototype-review) | Keep the campaign going | The Salt March |
+| [150 · Fascism, Nazism, and Stalinism](./dictatorships-fascism-nazism-and-stalinism.md#prototype-review) | Two photographs, a law and a vote | Article 6 of Italy’s 1925 law |
+| [151 · The Great Depression](./economy-great-depression.md#prototype-review) | Which way did the cash go? | The Bank Holiday of 1933 |
+| [152 · Japanese Empire and War in China](./japan-empire-and-war-in-china.md#prototype-review) | Two labels for one interview | Xia Shuqin |
+| [153 · The Holocaust: Persecution to Genocide](./holocaust-persecution-to-genocide.md#prototype-review) | Who was at 6 Niska Street? | The Oneg Shabbat archive |
+| [154 · The Second World War as a Global War](./world-war-two-global-war.md#prototype-review) | Who reached Milestone 109? | The Imphal airlift |
+| [155 · Science, Production, and Home Fronts](./world-war-two-science-production-and-home-fronts.md#prototype-review) | Where did the shift end? | The Rubel Ice Plant |
+| [156 · The United Nations and a Postwar Economic Order](./postwar-un-and-global-economic-order.md#prototype-review) | Can 30 out of 45 win while 10 out of 11 lose? | The UN Charter of 1945 |
+| [158 · The Green Revolution and the Politics of Food](./food-green-revolution.md#prototype-review) | The case of the missing hectares | The Green Revolution |
+| [159 · Computers, Networks, and the World Wide Web](./digital-computers-networks-and-web.md#prototype-review) | Which trail leads to a name? | The first website |
+| [160 · The Chinese Revolution and the People's Republic](./china-revolution-and-peoples-republic.md#prototype-review) | Where should the letter go? | The Huaihai Campaign |
+| [161 · The Cold War and a Nuclear Bipolar Order](./cold-war-nuclear-bipolar-order.md#prototype-review) | A day’s coal or a day’s food? | The Berlin Airlift |
+| [162 · Korea: Division and War](./korea-division-and-war.md#prototype-review) | A city that switched sides | The Korean Armistice |
+| [163 · Decolonization Across Asia, Africa, and the Caribbean](./decolonization-asia-africa-and-caribbean.md#prototype-review) | Two headlines that went too far | The prisoner who won Accra Central |
+| [164 · Civil Rights and Global Freedom Struggles](./rights-civil-rights-and-global-freedom-struggles.md#prototype-review) | Which order would open the gate? | The Wednesday swim at Moree Baths |
+| [165 · Vietnam, Decolonization, and Cold War](./cold-war-vietnam-and-third-world.md#prototype-review) | Could a family wait for the vote? | 300 days to move |
+| [166 · Independence and Partition in South Asia](./south-asia-independence-and-partition.md#prototype-review) | Was this train going to Lahore? | The flag over Gurdaspur |
+| [168 · Ending Apartheid in South Africa](./south-africa-apartheid-ends.md#prototype-review) | The missing years in the photograph | From passbook to ballot |
+| [169 · Maoist Transformation and the Cultural Revolution](./china-maoist-transformation-and-cultural-revolution.md#prototype-review) | How big was the gap? | The 1958 grain harvest |
+| [170 · Modern Environmentalism and Climate Evidence](./environment-modern-environmentalism.md#prototype-review) | Could one summer erase thirty years? | The Warren County protests |
+| [172 · The Space Race and the View of Earth](./space-space-race-and-earth-view.md#prototype-review) | Rewind the Moon | Earthrise |
+| [173 · The Cuban Missile Crisis](./cold-war-cuban-missile-crisis.md#prototype-review) | What could go on the air? | Dobrynin’s telegram |
+| [174 · Globalization: Production, Finance, and Inequality](./globalization-production-finance-and-inequality.md#prototype-review) | Which promise goes missing first? | Back-to-back letters of credit |
+| [176 · 1989 and the Soviet Collapse](./cold-war-1989-and-soviet-collapse.md#prototype-review) | Two meanings of “right away” | The bridge at Bornholmer Straße |
+| [177 · The HIV/AIDS Pandemic](./health-hiv-aids-pandemic.md#prototype-review) | Two hospitals, one province | The Treatment Action Campaign |
+| [178 · The Climate Crisis and Global Response](./climate-climate-crisis-and-global-response.md#prototype-review) | Which estimate fits the warming? | The Paris Agreement |
+| [182 · The Global Financial Crisis](./economy-global-financial-crisis.md#prototype-review) | Where does the money stop? | The Northern Rock bank run |
+
+## Original scene proposals and evidence tasks
+
+The following table preserves the prototype proposals for comparison, with the source identification corrected for lesson 154. The individual notes above describe the implemented activities.
 
 | Lesson | Opening painting | Evidence placement and task | Proposed method | Sources |
 |---|---|---|---|---|

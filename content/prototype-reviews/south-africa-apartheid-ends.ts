@@ -9,13 +9,14 @@ export const wh168Review: LessonPrototypeReview = {
       "sectionId": "section.wh168.story1",
       "kind": "reconstruction",
       "purpose": "An elderly voter lowers a folded ballot into a box in a sunlit South African polling station in April 1994, with a queue beyond the door.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh168.hero"
     },
     {
       "sectionId": "section.wh168.story5",
       "kind": "evidence",
-      "purpose": "Use Paul Weinberg’s photograph and a timeline of organizing. How much of the work behind the ballot is outside the frame?",
-      "status": "planned"
+      "purpose": "“The missing years in the photograph” uses a native reading activity in module.wh168.evidence. Test the claim that once Mandela left prison in 1990, leaders settled everything on their own. Put these four clues in time order. Which clue most directly challenges the claim?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

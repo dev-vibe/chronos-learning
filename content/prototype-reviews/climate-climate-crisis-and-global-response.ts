@@ -9,13 +9,14 @@ export const wh178Review: LessonPrototypeReview = {
       "sectionId": "section.wh178.story1",
       "kind": "reconstruction",
       "purpose": "Two technicians checking a weather station beside a dry field, a water storage tank and cultivated hills in the distance.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh178.hero"
     },
     {
-      "sectionId": "section.wh178.story2",
+      "sectionId": "section.wh178.story4",
       "kind": "evidence",
-      "purpose": "Read the comparison of climate drivers, then classify a cleaner power supply and a drought plan by the problem each addresses.",
-      "status": "planned"
+      "purpose": "“Which estimate fits the warming?” uses a native reading activity in module.wh178.evidence. Imagine two labels have fallen off a climate display. One says “Sun and volcanoes” and the other says “human activity.” Match them to A and B. Then decide which project tackles the bigger source of warming and which protects the harvest.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

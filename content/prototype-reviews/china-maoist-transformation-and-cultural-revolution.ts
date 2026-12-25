@@ -9,13 +9,14 @@ export const wh169Review: LessonPrototypeReview = {
       "sectionId": "section.wh169.story1",
       "kind": "reconstruction",
       "purpose": "At a village grain collection point in the late 1950s, a bookkeeper checks a ledger while a family watches sacks being weighed.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh169.hero"
     },
     {
-      "sectionId": "section.wh169.story3",
+      "sectionId": "section.wh169.story4",
       "kind": "evidence",
-      "purpose": "Read the 1957 and 1959 rows of the grain table. Compare what was harvested with what was collected. Then hear how another campaign reached schools.",
-      "status": "planned"
+      "purpose": "“How big was the gap?” uses a native reading activity in module.wh169.evidence. The harvest shrank by 25 million metric tons. Did the amount left in rural China fall by 25 million too? Subtract what the state collected from each harvest, then compare the two results.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

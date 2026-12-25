@@ -9,13 +9,14 @@ export const wh177Review: LessonPrototypeReview = {
       "sectionId": "section.wh177.story1",
       "kind": "reconstruction",
       "purpose": "Campaigners outside a South African courthouse in 2002 waiting for news, one passing a folded newspaper to a neighbor.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh177.hero"
     },
     {
       "sectionId": "section.wh177.story4",
       "kind": "evidence",
-      "purpose": "Compare the offer of free medicine with the pilot-site rule. Identify why a hospital outside the program still could not routinely provide it.",
-      "status": "planned"
+      "purpose": "“Two hospitals, one province” uses a native reading activity in module.wh177.evidence. Imagine two public hospitals in the same province. Both have doctors, testing and counseling. Hospital A belongs to the pilot program. Hospital B does not. Would another five years of free medicine let both offer it routinely under the original rule? Find the clue that decides it.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

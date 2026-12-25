@@ -9,13 +9,14 @@ export const wh172Review: LessonPrototypeReview = {
       "sectionId": "section.wh172.story1",
       "kind": "reconstruction",
       "purpose": "The curved blue Earth just above the gray lunar horizon beyond an Apollo 8 window, a gloved hand bringing a camera into position.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh172.hero"
     },
     {
-      "sectionId": "section.wh172.story3",
+      "sectionId": "section.wh172.story4",
       "kind": "evidence",
-      "purpose": "Compare the famous color photograph with the automatic camera’s timed frames. Use the lunar surface to work out when the view appeared.",
-      "status": "planned"
+      "purpose": "“Rewind the Moon” uses a native reading activity in module.wh172.evidence. You’re editing a replay that ends with the famous color photo. Should you start three or four camera ticks earlier to catch the first time Anders calls out about Earth? Use the craters to work out how long a tick lasts.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

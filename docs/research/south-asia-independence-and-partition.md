@@ -16,48 +16,66 @@ A central decolonization case showing freedom, state formation, and human cost t
 
 ## Source ledger
 
-**source.wh166.ref1** · [The Railways and Partition — Google Arts & Culture](<https://artsandculture.google.com/story/the-railways-and-partition-partition-museum/WgVBowz-A3aTIw?hl=en>) · artsandculture.google.com  
-Train roofs and Railway Gazette photographs, October 1947  
-The Partition Museum documents crowded travel and displacement, with limited individual identification.
+**source.wh166.ref1** · [The Railways and Partition — Google Arts & Culture](<https://artsandculture.google.com/story/the-railways-and-partition-partition-museum/WgVBowz-A3aTIw?hl=en>) · 2026-12-25  
+Research and paraphrase only. The opening exhibition text and the Centre for South Asian Studies roof photograph (c. 1947) document overcrowding. The November 1947 Eastern Punjab Railway report lists four Lahore-bound trains. The exhibits on escorts and attacks cover the danger. Remnants of a Lost Home identifies the utensils and gives Sudershana Kumari’s family history.
 
-**source.wh166.ref2** · [Independence and Partition, 1947 | National Army Museum](<https://www.nam.ac.uk/explore/independence-and-partition-1947>) · nam.ac.uk  
-Refugee movements and attacks on trains  
-British military retrospective, useful for corroboration but limited as a family history.
+**source.wh166.ref2** · [Independence and Partition, 1947 | National Army Museum](<https://www.nam.ac.uk/explore/independence-and-partition-1947>) · 2026-12-25  
+Research and paraphrase only. Self-government and Partition cover the political deadlock and Pakistan’s geography. Bloodbath records the directions of flight and attacks in Punjab. End of Empire dates independence.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh166.ref3** · [The Partition — Partition Museum](<https://www.partitionmuseum.org/partition-of-india>) · 2026-12-25  
+Research and paraphrase only. Background covers the parties’ positions, minority safeguards and boundary commissions. Punjab recounts violence before independence and the 17 August decision in Gurdaspur. Bengal and Assam documents the different pace of migration, the April 1948 agreement and later displacement.
 
 ## Claim ledger
 
 **claim.wh166.story1** · interpretation · moderate  
-In a photograph from 1947, people sit shoulder to shoulder on the roof of a railway carriage.  
+During Partition some refugees rode on carriage roofs because the trains were full.  
 source.wh166.ref1
 
 **claim.wh166.story2** · interpretation · moderate  
-In August 1947 Britain gave up its rule over British India.  
-source.wh166.ref2
+In August 1947 British rule ended as India and Pakistan became independent.  
+source.wh166.ref2, source.wh166.ref3
 
 **claim.wh166.story3** · interpretation · moderate  
-Pakistan had two parts with India between them.  
-source.wh166.ref2
+The boundaries dividing Punjab and Bengal became public on 17 August 1947, after independence.  
+source.wh166.ref2, source.wh166.ref3
 
 **claim.wh166.story4** · interpretation · moderate  
-Amid threats and terrible attacks, millions fled.  
-source.wh166.ref1, source.wh166.ref2
+Violence in Punjab drove many Muslims toward Pakistan and many Hindus and Sikhs toward India.  
+source.wh166.ref1, source.wh166.ref2, source.wh166.ref3
 
 **claim.wh166.story5** · interpretation · moderate  
-A photographer could capture a crowd, a bundle, a hand gripping the carriage.  
+The Partition Museum records that serving milk or lassi in the glass packed by Sudershana Kumari’s mother showed respect.  
+source.wh166.ref1
+
+**claim.wh166.clue1** · interpretation · moderate  
+Photograph from around 1947 — People are seated on top of a railway carriage.  
+source.wh166.ref1
+
+**claim.wh166.clue2** · interpretation · moderate  
+Partition Museum exhibit — With trains full, some refugees climbed onto roofs so they could leave sooner.  
+source.wh166.ref1
+
+**claim.wh166.clue3** · interpretation · moderate  
+Railway report from November 1947 — The report lists four trains carrying refugees from Jullundur City to Lahore. It gives passenger counts for each train.  
+source.wh166.ref1
+
+**claim.wh166.finding** · interpretation · moderate  
+The photo confirms where people sat. Attribute the reason for riding there to the museum, since the camera cannot record a decision. Cross out Lahore. The report tells us where four trains went, but nothing here connects the photograph to any of those four.  
 source.wh166.ref1
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh166.story1 | source.wh166.ref1 | Passage — Train roofs and Railway Gazette photographs, October 1947 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh166.story2 | source.wh166.ref2 | Passage — Refugee movements and attacks on trains | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh166.story3 | source.wh166.ref2 | Passage — Refugee movements and attacks on trains | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh166.story4 | source.wh166.ref1 | Passage — Train roofs and Railway Gazette photographs, October 1947 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh166.story4 | source.wh166.ref2 | Passage — Refugee movements and attacks on trains | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh166.story5 | source.wh166.ref1 | Passage — Train roofs and Railway Gazette photographs, October 1947 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh166.story1 | source.wh166.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh166.story2 | source.wh166.ref2, source.wh166.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh166.story3 | source.wh166.ref2, source.wh166.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh166.story4 | source.wh166.ref1, source.wh166.ref2, source.wh166.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh166.story5 | source.wh166.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh166.clue1 | source.wh166.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh166.clue2 | source.wh166.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh166.clue3 | source.wh166.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh166.finding | source.wh166.ref1 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -81,30 +99,59 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · On the roof of a train** · prose  
-In a photograph from 1947, people sit shoulder to shoulder on the roof of a railway carriage.
+Introduce the difficult choices a crowded train forced on families.
 
 **2 · Two new countries** · prose  
-In August 1947 Britain gave up its rule over British India.
+Explain how demands for self-rule and disagreements over political power led to division.
 
 **3 · A border through a province** · prose  
-Pakistan had two parts with India between them.
+Show why a family could be uncertain which country its home would belong to even after independence.
 
-**4 · Trains going both ways** · prose  
-Amid threats and terrible attacks, millions fled.
+**4 · Trains going both ways** · prose · knowledge · prose  
+Explain why families fled in opposite directions in Punjab and how the timing differed in Bengal.
 
 **5 · What a photograph preserves** · prose  
-A photographer could capture a crowd, a bundle, a hand gripping the carriage.
+Use one family’s account to show what a photograph alone cannot reveal.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 A question about hoping to return or about the people left behind could bring out a story the photograph misses.
+
+## Knowledge Card
+
+**The flag over Gurdaspur** · In part of Punjab, independence arrived before residents knew which country would govern them.
+
+- Gurdaspur was a district in Punjab.
+- The boundary decision became public on August 17, 1947.
+- India received the three subdistricts east of the Ravi River.
+- Shakargarh, on the west bank, went to Pakistan.
 
 ## Prototype review
 
-A station platform in Punjab in 1947 with families holding small bundles beside a packed train, viewed from the height of a child.
+The approved prototype is preserved in the sign-off record below. This draft adds “Was this train going to Lahore?” to section 4. “Was this train going to Lahore?” uses a native reading activity in module.wh166.evidence. A draft caption says, “These passengers rode on the roof to avoid waiting. Their train was bound for Lahore.” Sort its three claims into what the camera caught, what the museum explains, and what still needs proof.
 
-Study the Partition Museum’s photograph of roof passengers. Compare what the image shows with what the exhibit says about the journeys.
+**Evidence limits** · The scene is an imagined reconstruction. The museum does not link the roof photograph to the named family or to the four reported trains. The exhibit explains a general reason for roof travel. Individual motives and destinations remain unknown. Regional patterns do not describe every family.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh166.hero · The flag over Gurdaspur
+
+#### 1. Reasoning and source basis
+
+A station platform in Punjab in 1947 with families holding small bundles beside a packed train, viewed from the height of a child. See source.wh166.ref1.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined platform in Punjab during Partition in 1947. Families wait with bundles and a trunk beside a crowded train. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh166-hero.png) · Git blob bf7ddc8fc8c64c157c7c52a9f8c122fc76c3bdaf.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame. Original interpretive scene of the 1947 Partition of British India in Punjab, a railway station platform in late summer. Seen through a gap in the crowd from the eye height of a seven-year-old, looking slightly upward along a packed stationary steam-era colonial passenger train of long worn reddish-brown wooden carriages with open square windows, packed with people, and more passengers seated in clusters on the curved carriage roof, receding from upper right into the hazy left distance. A simple, intimate gesture in the center, a Punjabi woman in faded indigo cotton salwar kameez and pale marigold dupatta over her hair bends low to take the hand of a fully dressed child who clutches a little cloth bundle, both poised to approach the crowded carriage door. Behind and beside them other Punjabi families wait carrying small tied bundles and a low tin trunk, men in cream kurtas and some wrapped turbans, women in restrained madder red and teal with head scarves. Keep the scene human and dignified with quiet urgency, oblique faces, no one posing. An iron canopy column frames the far left, low sunlight across dust and cloth, broad cool shadows. No flags, modern items, graphic harm, soldiers, dramatic spectacle, identifiable historical subjects, or attempt to duplicate an archival photograph.
+
+#### 4. Draft image
+
+A woman in a yellow scarf holds a child’s hand beside a crowded red train. The child carries a bundle. Passengers sit along the roof. Rights and final visual review are pending.
 
 ## Final sign-off
 

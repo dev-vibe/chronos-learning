@@ -9,13 +9,14 @@ export const wh170Review: LessonPrototypeReview = {
       "sectionId": "section.wh170.story1",
       "kind": "reconstruction",
       "purpose": "High on Mauna Loa, a scientist examines a paper record at a remote observatory above a low bank of clouds.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh170.hero"
     },
     {
-      "sectionId": "section.wh170.story2",
+      "sectionId": "section.wh170.story4",
       "kind": "evidence",
-      "purpose": "Read a raw and a seasonally adjusted curve. Then switch to the landfill location. Which question can each record answer?",
-      "status": "planned"
+      "purpose": "“Could one summer erase thirty years?” uses a native reading activity in module.wh170.evidence. Test two claims. First, the summer drop in 1990 wiped out thirty years of rising carbon dioxide. Second, Afton residents agreed to take the waste. Which claim can you rule out with these records? What else would you need to check the other?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

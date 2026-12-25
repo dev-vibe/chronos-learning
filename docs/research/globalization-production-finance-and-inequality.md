@@ -16,47 +16,74 @@ Explains the material systems behind late twentieth-century interdependence.
 
 ## Source ledger
 
-**source.wh174.ref1** · [Bangladesh Bank · Annual Report 2005–06, Chapter 9](<https://documents1.worldbank.org/curated/en/376241468219569121/pdf/Tales-from-the-development-frontier.pdf#page=411>) · documents1.worldbank.org  
-How the garment industry flourished, linked letters of credit  
-World Bank case follows payment mechanics, not working conditions.
+**source.wh174.ref1** · [Bangladesh Bank · Annual Report 2005–06, Chapter 9](<https://documents1.worldbank.org/curated/en/376241468219569121/pdf/Tales-from-the-development-frontier.pdf#page=411>) · 2026-12-25  
+Research and paraphrase only. Chapter 9, pp. 384–85, Desh’s first exports and “How the garment industry flourished.” The account gives the 1980 shirt total and follows the two letters, the roughly 180-day term, imported fabric and final payment.
 
-**source.wh174.ref2** · [Tales from the Development Frontier](<https://www.bb.org.bd/pub/annual/anreport/ar0506/chap9.pdf#page=4>) · bb.org.bd  
-Bangladesh Bank chapter 9, §9.9 and quota discussion  
-FY05 to FY06 sector earnings and market position, not household incomes.
+**source.wh174.ref2** · [Tales from the Development Frontier](<https://www.bb.org.bd/pub/annual/anreport/ar0506/chap9.pdf#page=4>) · 2026-12-25  
+Research and paraphrase only. Box 9.1, p. 78, table 1 and accompanying discussion. The final quotas ended January 1, 2005. Ready-made garment exports rose from US$6,417.70 million in FY05 to US$7,900.80 million in FY06, up 23.11 percent and accounting for 75.06 percent of total export earnings.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh174.ref3** · [International Monetary Fund · Bangladesh, 2005 Article IV Consultation, Country Report 05/241](<https://www.imf.org/external/pubs/ft/scr/2005/cr05241.pdf#page=35>) · 2026-12-25  
+Research and paraphrase only. Table 8, printed p. 33, revised program baseline with policy adjustment, RMG exports row for 2005/06. The forecast of US$5,798 million implied a 1 percent decline. The activity compares that projection with the later recorded value for the same year.
+
+**source.wh174.ref4** · [U.S. International Trade Administration · Letter of Credit](<https://www.trade.gov/letter-credit>) · 2026-12-25  
+Research and paraphrase only. “What is a Letter of Credit?” and “How to Apply for a Letter of Credit,” steps 1–5, explain the buyer’s bank commitment, transmission to the exporter’s bank and checks on shipping documents.
 
 ## Claim ledger
 
 **claim.wh174.story1** · interpretation · moderate  
-A clothing exporter may need to pay for imported cloth before the buyer pays for the finished shirts.  
+The Bangladeshi manufacturer Desh exported 43,000 shirts in 1980.  
 source.wh174.ref1
 
 **claim.wh174.story2** · interpretation · moderate  
-An arrangement used by Bangladeshi clothing exporters started with the buyer’s bank.  
-source.wh174.ref1
+Bangladeshi garment exporters used a buyer’s letter of credit to secure bank backing for imported materials.  
+source.wh174.ref1, source.wh174.ref4
 
 **claim.wh174.story3** · interpretation · moderate  
-The second bank could see that money was due to come in.  
-source.wh174.ref1
+A second letter of credit could give garment exporters about 180 days to pay for imported materials.  
+source.wh174.ref1, source.wh174.ref4
 
 **claim.wh174.story4** · interpretation · moderate  
-For years, rules called quotas limited how much clothing different countries could sell in certain markets.  
-source.wh174.ref2
+The final quotas under the international Agreement on Textiles and Clothing ended on January 1, 2005.  
+source.wh174.ref1, source.wh174.ref2
 
 **claim.wh174.story5** · interpretation · moderate  
-Bangladesh’s central bank compared clothing sales abroad before and after the change.  
+Bangladesh Bank recorded a 23.11 percent rise in the value of ready-made garment exports from fiscal 2005 to fiscal 2006.  
 source.wh174.ref2
+
+**claim.wh174.clue1** · interpretation · moderate  
+Coming into Bangladesh — The overseas shop’s bank sends a promise of payment for finished shirts to the factory’s bank.  
+source.wh174.ref1, source.wh174.ref2, source.wh174.ref3
+
+**claim.wh174.clue2** · interpretation · moderate  
+Going out of Bangladesh — The factory’s bank uses the first letter to back a second promise to the overseas cloth seller.  
+source.wh174.ref1, source.wh174.ref2, source.wh174.ref3
+
+**claim.wh174.clue3** · interpretation · moderate  
+Forecast made in 2005 — The International Monetary Fund predicted a 1 percent drop in Bangladesh’s clothing exports, to about $5.8 billion in the 2005–06 financial year.  
+source.wh174.ref1, source.wh174.ref2, source.wh174.ref3
+
+**claim.wh174.clue4** · interpretation · moderate  
+Sales recorded in 2006 — Bangladesh Bank reported about $7.9 billion in clothing exports for that same financial year.  
+source.wh174.ref1, source.wh174.ref2, source.wh174.ref3
+
+**claim.wh174.finding** · interpretation · moderate  
+Without the shirt order, the shop’s bank has no reason to issue the first letter. That leaves the cloth purchase without its backing. Across Bangladesh, sales beat the forecast by about $2.1 billion. The national total can’t tell us which factory got the next order.  
+source.wh174.ref1, source.wh174.ref2, source.wh174.ref3
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh174.story1 | source.wh174.ref1 | Passage — How the garment industry flourished, linked letters of credit | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh174.story2 | source.wh174.ref1 | Passage — How the garment industry flourished, linked letters of credit | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh174.story3 | source.wh174.ref1 | Passage — How the garment industry flourished, linked letters of credit | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh174.story4 | source.wh174.ref2 | Passage — Bangladesh Bank chapter 9, §9.9 and quota discussion | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh174.story5 | source.wh174.ref2 | Passage — Bangladesh Bank chapter 9, §9.9 and quota discussion | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh174.story1 | source.wh174.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh174.story2 | source.wh174.ref1, source.wh174.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh174.story3 | source.wh174.ref1, source.wh174.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh174.story4 | source.wh174.ref1, source.wh174.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh174.story5 | source.wh174.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh174.clue1 | source.wh174.ref1, source.wh174.ref2, source.wh174.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh174.clue2 | source.wh174.ref1, source.wh174.ref2, source.wh174.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh174.clue3 | source.wh174.ref1, source.wh174.ref2, source.wh174.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh174.clue4 | source.wh174.ref1, source.wh174.ref2, source.wh174.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh174.finding | source.wh174.ref1, source.wh174.ref2, source.wh174.ref3 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -80,30 +107,61 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · An order before the cloth** · prose  
-A clothing exporter may need to pay for imported cloth before the buyer pays for the finished shirts.
+Picture the cost of buying fabric for thousands of shirts before any of them can be sold.
 
 **2 · A bank makes a promise** · prose  
-An arrangement used by Bangladeshi clothing exporters started with the buyer’s bank.
+Follow the first promise from an overseas buyer to the factory’s bank.
 
 **3 · Two promises for one order** · prose  
-The second bank could see that money was due to come in.
+Show how the supplier could release fabric while the factory still had time to make the shirts.
 
-**4 · A rule disappears** · prose  
-For years, rules called quotas limited how much clothing different countries could sell in certain markets.
+**4 · A rule disappears** · prose · knowledge · prose  
+Connect the next order at one factory to a change in international trade rules.
 
 **5 · What the sales figures say** · prose  
-Bangladesh’s central bank compared clothing sales abroad before and after the change.
+Distinguish national export earnings from the pay of the people who sewed the clothes.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 I would compare pay records for the workers before and after sales rose. The extra money might have gone elsewhere.
+
+## Knowledge Card
+
+**Back-to-back letters of credit** · Two linked bank promises let a factory use a future sale to buy the materials it needed today.
+
+- Desh exported 43,000 shirts from Bangladesh in 1980.
+- An import letter could allow about 180 days for payment.
+- The last quotas under the international clothing agreement expired on January 1, 2005.
+- In 2005–06, clothing brought in about three quarters of Bangladesh’s export earnings.
 
 ## Prototype review
 
-Rolls of imported cloth being checked against an order sheet in a Bangladeshi garment workshop, sewing machines receding toward sunlit windows.
+The approved prototype is preserved in the sign-off record below. This draft adds “Which promise goes missing first?” to section 4. “Which promise goes missing first?” uses a native reading activity in module.wh174.evidence. Follow the two letters if the shop buys from your factory. Which promise would you miss first if the order went elsewhere? Then test the forecast for the whole country. By roughly how much did it miss, and in which direction?
 
-Trace two bank promises in opposite directions, then compare the 2005 forecast with the central bank’s 2006 record.
+**Evidence limits** · The 1980 Desh figure establishes scale. The later striped-shirt order, its possible loss and the workshop scene are imagined examples. Terms varied by transaction. The IMF projection was conditional, and the forecast gap alone cannot establish the effect of quota removal. Export values do not establish wages, hours or purchasing power.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh174.hero · Back-to-back letters of credit
+
+#### 1. Reasoning and source basis
+
+Rolls of imported cloth being checked against an order sheet in a Bangladeshi garment workshop, sewing machines receding toward sunlit windows. See source.wh174.ref1.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined cloth inspection in a Dhaka garment workshop around 2004. Two workers check a roll of striped fabric against the order. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh174-hero.png) · Git blob 57ddb8bcea90a2152e17db6efaa725e58d3a6683.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+
+Dhaka, Bangladesh, about 2004. Imagined scene in a busy export garment workshop seen from the near end of a big wooden fabric inspection table. In the exact center two adult Bengali women in their thirties are checking a delivery of imported shirting against a single off-white paper order sheet on the table. One in a muted vermilion cotton salwar kameez, dupatta neatly looped around her shoulders, bends intent on the order and indicates a line on the page with a pencil. Her colleague in deep teal with hair in a low bun lifts the luminous loose edge of a long bolt of finely striped pale blue shirting beside the page to compare it with a small pinned swatch. Natural, absorbed, capable expressions. Keep both women's profiles, hands, sheet and fabric together in the middle of a wide view. Foreground stacks of long rolls of pale ivory, indigo and celadon fabric, round cardboard tube ends catching slanting sunlight, lead the eye toward the sheet. Beyond them, rows of beige industrial sewing machines set into worktables with upright thread cones and adult operators recede into a hazy golden distance, concrete pillars and ceiling fans under a low ceiling, broad sunlit steel casement windows along the rear wall, humid light from the city. Rich ochre reflected light and cool violet shadows. Ordinary, practical, unposed day at work, no posed portraits, no lettering.
+
+#### 4. Draft image
+
+One woman points a pencil at an order sheet while another lifts blue striped cloth beside a matching swatch. Sewing machines fill the sunlit room behind them. Rights and final visual review are pending.
 
 ## Final sign-off
 

@@ -9,13 +9,14 @@ export const wh173Review: LessonPrototypeReview = {
       "sectionId": "section.wh173.story1",
       "kind": "reconstruction",
       "purpose": "Two men facing each other across a desk in Washington during the confidential October 27 meeting, a shaded lamp lighting the space between them.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh173.hero"
     },
     {
       "sectionId": "section.wh173.story4",
       "kind": "evidence",
-      "purpose": "Compare the public account with Ambassador Dobrynin’s cable. Mark the promise that would have been hard for the public to see.",
-      "status": "planned"
+      "purpose": "“What could go on the air?” uses a native reading activity in module.wh173.evidence. You edit a radio bulletin on October 27. Compare these three records. Which two can you use that night? Mark the promise you would have to leave out and find the clue that proves why.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

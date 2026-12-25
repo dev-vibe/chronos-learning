@@ -9,13 +9,14 @@ export const wh166Review: LessonPrototypeReview = {
       "sectionId": "section.wh166.story1",
       "kind": "reconstruction",
       "purpose": "A station platform in Punjab in 1947 with families holding small bundles beside a packed train, viewed from the height of a child.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh166.hero"
     },
     {
       "sectionId": "section.wh166.story4",
       "kind": "evidence",
-      "purpose": "Study the Partition Museum’s photograph of roof passengers. Compare what the image shows with what the exhibit says about the journeys.",
-      "status": "planned"
+      "purpose": "“Was this train going to Lahore?” uses a native reading activity in module.wh166.evidence. A draft caption says, “These passengers rode on the roof to avoid waiting. Their train was bound for Lahore.” Sort its three claims into what the camera caught, what the museum explains, and what still needs proof.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

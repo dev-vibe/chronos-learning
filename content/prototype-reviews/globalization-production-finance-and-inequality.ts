@@ -9,13 +9,14 @@ export const wh174Review: LessonPrototypeReview = {
       "sectionId": "section.wh174.story1",
       "kind": "reconstruction",
       "purpose": "Rolls of imported cloth being checked against an order sheet in a Bangladeshi garment workshop, sewing machines receding toward sunlit windows.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh174.hero"
     },
     {
-      "sectionId": "section.wh174.story2",
+      "sectionId": "section.wh174.story4",
       "kind": "evidence",
-      "purpose": "Trace two bank promises in opposite directions, then compare the 2005 forecast with the central bank’s 2006 record.",
-      "status": "planned"
+      "purpose": "“Which promise goes missing first?” uses a native reading activity in module.wh174.evidence. Follow the two letters if the shop buys from your factory. Which promise would you miss first if the order went elsewhere? Then test the forecast for the whole country. By roughly how much did it miss, and in which direction?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

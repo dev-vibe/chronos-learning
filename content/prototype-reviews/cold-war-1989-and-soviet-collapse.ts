@@ -9,13 +9,14 @@ export const wh176Review: LessonPrototypeReview = {
       "sectionId": "section.wh176.story1",
       "kind": "reconstruction",
       "purpose": "An East German spokesman at a 1989 press conference peers down through his glasses at a loose page as journalists raise their hands.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh176.hero"
     },
     {
-      "sectionId": "section.wh176.story3",
+      "sectionId": "section.wh176.story4",
       "kind": "evidence",
-      "purpose": "Read the reporter’s question beside the official’s hesitant reply. Put a second pin on the timeline for Ukraine’s declaration.",
-      "status": "planned"
+      "purpose": "“Two meanings of “right away”” uses a native reading activity in module.wh176.evidence. Put two dates on an imaginary timeline, one for Berlin’s announcement and one for Ukraine’s declaration. Which date belongs beside a passport application? Which belongs beside a vote on who makes the laws? Find a clue in each record that explains what could change right away.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

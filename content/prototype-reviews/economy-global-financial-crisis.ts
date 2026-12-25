@@ -9,13 +9,14 @@ export const wh182Review: LessonPrototypeReview = {
       "sectionId": "section.wh182.story1",
       "kind": "reconstruction",
       "purpose": "A line of customers in coats outside a Northern Rock branch on a British high street in September 2007.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh182.hero"
     },
     {
       "sectionId": "section.wh182.story4",
       "kind": "evidence",
-      "purpose": "Draw the route from a mortgage payment to an investor. On a separate line mark where Northern Rock needed to borrow again.",
-      "status": "planned"
+      "purpose": "“Where does the money stop?” uses a native reading activity in module.wh182.evidence. Trace two routes. On the American route, suppose $80 fails to arrive in a pool’s payments. How much does each investor lose? On the British route, suppose every homebuyer pays on time. Mark where money could still stop coming in.",
+      "status": "not-needed"
     }
   ],
   "productReview": {
