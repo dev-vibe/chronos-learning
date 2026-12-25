@@ -147,4 +147,12 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'At Dreros, people put a limit on a judge’s power in writing. Would you keep their rule?',
     reasoningSkill: 'Compare a story, a public rule and an argument that anyone could check against the sky.',
   },
+  'lesson.greece.polis-citizenship-exclusion': {
+    "retrieve": {
+      "lessonId": "lesson.greece.epic-law-and-public-argument",
+      "prompt": "In the town on Achilles' shield, people shouted for both sides. Who got to judge the case?"
+    },
+    "extend": "Compare the crowd on Achilles' shield with the men shouting in Sparta. Whose shouts counted as votes?",
+    "reasoningSkill": "Tell the difference between helping to change a decision and having the right to vote on it."
+  },
 };
