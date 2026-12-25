@@ -16,56 +16,70 @@ Connects Latin America to the global economy and new mass politics.
 
 ## Source ledger
 
-**source.wh139.ref1** · [The Reign of “King Henequen”: The Rise and Fall of Yucatán’s Export Crop from the Pre-Columbian Era through 1930](<https://scarab.bates.edu/cgi/viewcontent.cgi?article=1107&context=honorstheses#page=50>) · Bates College, honors thesis  
-Discussion of Evans, binder twine and US import demand, notes 57–58  
-Connection between harvest machinery and trade. Follow through to export records for scale.
+**source.wh139.ref2** · [Mexico During the Porfiriato - The Mexican Revolution and the United States | Exhibitions - Library of Congress](<https://www.loc.gov/exhibits/mexican-revolution-and-the-united-states/mexico-during-the-porfiriato.html>) · 2026-12-25  
+Research and paraphrase only. Introduction, Railroads in Mexico (1884–1885) and The Consequences of Progress describe troops enforcing seizures of village land, 10,000 miles of track by 1910 and international investment in mines and railways.
 
-**source.wh139.ref2** · [Mexico During the Porfiriato - The Mexican Revolution and the United States | Exhibitions - Library of Congress](<https://www.loc.gov/exhibits/mexican-revolution-and-the-united-states/mexico-during-the-porfiriato.html>) · Library of Congress  
-Railroads in Mexico and section on foreign investment  
-Railways, mining and agribusiness. National description lacks household outcomes.
+**source.wh139.ref4** · [History of Mexico, Morelos and Emiliano Zapata](<https://www.houstonculture.org/mexico/morelos2.html>) · 2026-12-25  
+Research and paraphrase only. Opening account drawing on Samuel Brunk describes community ownership and the May–June corn calendar. The 1909 governor episode, first rebel action in 1910, Díaz’s departure and the November 1911 plan follow.
 
-**source.wh139.ref3** · [plan of ayala](<https://www.laii.unm.edu/information-for/k-12-educators/assets/documents/mexican-revolution/plan-of-ayala.pdf#page=5>) · University of New Mexico, Latin American and Iberian Institute  
-Plan of Ayala, clauses 6–7, English and Spanish  
-Movement's legal demands, no proof of delivery.
+**source.wh139.ref8** · [Plan of Ayala — University of New Mexico, Latin American and Iberian Institute](<https://laii.unm.edu/information-for/k-12-educators/assets/documents/mexican-revolution/plan-of-ayala.pdf#page=3>) · 2026-12-25  
+Research and paraphrase only. English text, PDF pp. 3–4, clauses 6 and 7. Title holders are to regain possession immediately and rivals may appeal to special courts after victory. A separate clause proposes expropriating a third of monopolized holdings after compensation.
 
-**source.wh139.ref4** · [History of Mexico, Morelos and Emiliano Zapata](<https://www.houstonculture.org/mexico/morelos2.html>) · Houston Institute for Culture  
-Anenecuilco lands and the 1909 governor visit  
-Secondary synthesis of Zapata’s experience in one village.
+**source.wh139.ref5** · [Men & Milestones — The Farm Index, March 1976](<https://esmis.nal.usda.gov/sites/default/release-files/3t945q772/9p290d19b/sn00b195k/TFI-03-13-1976.pdf#page=20>) · 2026-12-25  
+Research and paraphrase only. USDA historical feature, Beloit, Wisconsin, 1878. Appleby’s wire binder posed a risk to cattle eating straw. The article describes the rye field demonstration, twine knotter and manufacturer licenses.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh139.ref6** · [David B. Danbom, review of Sterling Evans, Bound in Twine — Journal of American History](<https://academic.oup.com/jah/article-abstract/96/1/238/738235>) · 2026-12-25  
+Research and paraphrase only. Opening two paragraphs, pp. 238–239, connect demand for binder twine on the Great Plains to Yucatán henequen, planter wealth and debt peonage among some workers.
+
+**source.wh139.ref7** · [Lyster H. Dewey, Fiber Production in the Western Hemisphere — USDA Miscellaneous Publication 518](<https://www.lysterdewey.com/wp-content/uploads/2016/12/LH-Dewey-fiber-production-Pub518-1943.pdf#page=18>) · 2026-12-25  
+Research and paraphrase only. Henequen, printed pp. 8–10 and figure 5. Hand cutting, trimming, tying, scraping pulp, mechanical cleaning and baling. The uses section identifies binder twine for small grains.
 
 ## Claim ledger
 
 **claim.wh139.story1** · interpretation · moderate  
-A machine cutting wheat on a North American farm needed a surprising amount of string.  
-source.wh139.ref1
+In 1878 John Appleby demonstrated a machine in Wisconsin that tied bundles of grain with twine.  
+source.wh139.ref5, source.wh139.ref6
 
 **claim.wh139.story2** · interpretation · moderate  
-On the Yucatán Peninsula, long pointed leaves spread out from the center of a plant called henequen.  
-source.wh139.ref1
+Planters in Yucatán grew rich supplying henequen fiber for grain twine while some workers were bound to estates by debt.  
+source.wh139.ref6, source.wh139.ref7
 
 **claim.wh139.story3** · interpretation · moderate  
-Under President Porfirio Díaz, investors from abroad put money into Mexican mines, railroads and large farms.  
-source.wh139.ref2
+During Porfirio Díaz’s presidency, foreign investment helped build railways that carried Mexican goods to market.  
+source.wh139.ref2, source.wh139.ref6
 
 **claim.wh139.story4** · interpretation · moderate  
-In Morelos, a different part of Mexico, families in Emiliano Zapata’s village grew food on plots of land the community owned together.  
+In 1909 villagers in Anenecuilco chose Emiliano Zapata to seek help from the governor of Morelos over land taken by a nearby estate.  
 source.wh139.ref4
 
 **claim.wh139.story5** · interpretation · moderate  
-Revolution broke out the next year.  
-source.wh139.ref3, source.wh139.ref4
+Clause 6 of the 1911 Plan of Ayala called for dispossessed villages and citizens with titles to take back their property immediately.  
+source.wh139.ref8, source.wh139.ref4
+
+**claim.wh139.clue1** · interpretation · moderate  
+Clause 6 · The papers — Villages or individuals with titles could immediately reclaim property taken from them. Rivals could argue their case in special courts after the revolution won.  
+source.wh139.ref8
+
+**claim.wh139.clue2** · interpretation · moderate  
+Clause 7 · The share — Where a few powerful owners controlled land, woods and water, the plan proposed taking a third of those holdings to provide land for others. The owners would first receive payment.  
+source.wh139.ref8
+
+**claim.wh139.finding** · interpretation · moderate  
+The first village could use clause 6 to recover its own field. Clause 7 could help the second village get a field for the first time. Only clause 7 requires paying the owners first. The plan tells us what Zapata’s allies demanded. To find out who actually got a field, we’d need a later land record.  
+source.wh139.ref8
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh139.story1 | source.wh139.ref1 | Passage — Discussion of Evans, binder twine and US import demand, notes 57–58 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh139.story2 | source.wh139.ref1 | Passage — Discussion of Evans, binder twine and US import demand, notes 57–58 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh139.story3 | source.wh139.ref2 | Passage — Railroads in Mexico and section on foreign investment | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh139.story4 | source.wh139.ref4 | Passage — Anenecuilco lands and the 1909 governor visit | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh139.story5 | source.wh139.ref3 | Passage — Plan of Ayala, clauses 6–7, English and Spanish | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh139.story5 | source.wh139.ref4 | Passage — Anenecuilco lands and the 1909 governor visit | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh139.story1 | source.wh139.ref5, source.wh139.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh139.story2 | source.wh139.ref6, source.wh139.ref7 | See source ledger for passages. Human review pending. |
+| claim.wh139.story3 | source.wh139.ref2, source.wh139.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh139.story4 | source.wh139.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh139.story5 | source.wh139.ref8, source.wh139.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh139.clue1 | source.wh139.ref8 | See source ledger for passages. Human review pending. |
+| claim.wh139.clue2 | source.wh139.ref8 | See source ledger for passages. Human review pending. |
+| claim.wh139.finding | source.wh139.ref8 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -89,30 +103,60 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · String for a wheat harvest** · prose  
-A machine cutting wheat on a North American farm needed a surprising amount of string.
+Follow a knot in a wheat field back to its surprising source.
 
 **2 · The fields of Yucatán** · prose  
-On the Yucatán Peninsula, long pointed leaves spread out from the center of a plant called henequen.
+Find out who supplied the fiber and who profited from the trade.
 
 **3 · Money flows into Mexico** · prose  
-Under President Porfirio Díaz, investors from abroad put money into Mexican mines, railroads and large farms.
+Connect the railway boom to the question of who could sell a crop.
 
 **4 · A village asks for help** · prose  
-In Morelos, a different part of Mexico, families in Emiliano Zapata’s village grew food on plots of land the community owned together.
+See what losing a village field meant as planting time approached.
 
-**5 · A demand becomes a plan** · prose  
-Revolution broke out the next year.
+**5 · A demand becomes a plan** · prose · knowledge · prose  
+Discover how the revolutionaries proposed to change who had to wait for a hearing.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 If an estate had taken their field, the family could have no crop to put on the train.
+
+## Knowledge Card
+
+**The Plan of Ayala** · Zapata’s allies wanted villages to be able to plant again while their opponents waited for a hearing.
+
+- Anenecuilco families prepared corn plots in May and planted in June.
+- Zapata and his allies issued the plan in November 1911.
+- Clause 6 covered woods and water as well as fields.
+- Clause 7 proposed paying powerful owners before taking a third of the holdings they monopolized.
 
 ## Prototype review
 
-A worker draws pale fibers from a thick henequen leaf in the low light of a Yucatán field.
+The approved prototype is preserved in the sign-off record below. This draft adds “Two villages, one plan” to section 5. “Two villages, one plan” uses a native reading activity in module.wh139.evidence. Imagine two villages asking for fields. One has a title to a field that an estate seized. The other has never owned a field, and a few families control nearly all the farmland nearby. Which clause could each village use? Which claim would require a payment first?
 
-Read clauses 6 and 7 of the plan. Separate a claim that land had been taken from a demand to redistribute concentrated holdings.
+**Evidence limits** · The Yucatán trade and Morelos land claim are distinct. No evidence links twine orders to this particular seizure. The planting dilemma is an inference from the crop calendar. The two puzzle villages are hypothetical. The plan records demands, not outcomes. The 1943 USDA survey describes techniques, not a dated scene. The painting imagines a worker examining one leaf. Commercial processing also used machinery. The Bates thesis link was inaccessible, so refs 5–7 independently support the opening.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh139.hero · The Plan of Ayala
+
+#### 1. Reasoning and source basis
+
+A worker draws pale fibers from a thick henequen leaf in the low light of a Yucatán field. See source.wh139.ref5, source.wh139.ref6.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined moment in a Yucatán field around 1900. Fibers like these became twine for tying bundles of grain. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh139-hero.png) · Git blob 21b133f5423761436410ad3c765dbbf51dfdc7c5.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+Northern Yucatán, Mexico around 1900, flat limestone plain in low slanting afternoon light. Our eye is close, just above the level of cut leaves, looking through two dark spiny agave leaves at the margins. In the center a Yucatec Maya field worker, adult man with a woven palm hat and loose off-white cotton work shirt, leans forward in three-quarter view, face intent in soft shadow, studying a single freshly split thick henequen leaf held horizontally. His left hand braces its pared green base, his other hand draws out a small tuft of long silky cream plant fibers from the torn end, fingers spaced a handspan apart. Threads anchored in the torn leaf, glowing pale gold against a deep green shadow, the sharpest and brightest strokes in the painting. He is examining one leaf, no tools required. On the ground a tied bundle of trimmed leaves. Behind him the rhythmic blue-green spears of planted henequen rosettes diminish to a narrow horizon of scrub, a small distant ochre hacienda chimney and pearly sky. Rich terracotta earth flecked with pale limestone. Make an intimate, dignified imagined moment of labor, anonymous, no pose or eye contact. No mountains, cactus pads, modern objects or text.
+
+#### 4. Draft image
+
+A worker in a straw hat pulls pale fibers from a thick green leaf amid rows of spiky henequen plants. Rights and final visual review are pending.
 
 ## Final sign-off
 

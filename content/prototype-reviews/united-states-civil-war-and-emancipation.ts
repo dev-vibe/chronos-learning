@@ -9,13 +9,14 @@ export const wh129Review: LessonPrototypeReview = {
       "sectionId": "section.wh129.story1",
       "kind": "reconstruction",
       "purpose": "Black families approach a Union encampment as soldiers make space along a muddy road.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh129.hero"
     },
     {
       "sectionId": "section.wh129.story3",
       "kind": "evidence",
-      "purpose": "Compare the Mississippi declaration with the proclamation's exclusions and enlistment provision. Track what military victory could change.",
-      "status": "planned"
+      "purpose": "“Where did Lincoln’s order apply?” uses a native reading activity in module.wh129.evidence. Imagine Union troops take a town in Mississippi in 1863. Another Union unit already holds New Orleans, Louisiana. Where could soldiers enforce Lincoln’s order to free an enslaved child? Find the clue that rules out one place, then work out how enlistment could upset Mississippi’s plans.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

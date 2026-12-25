@@ -16,56 +16,75 @@ Connects evidence-driven advances to social consequences and ideological distort
 
 ## Source ledger
 
-**source.wh134.ref1** · [On the origin of species by means of natural selection, or, The preservation of favoured races in the struggle for life](<https://darwin-online.org.uk/converted/pdf/1860_Origin_F379.pdf#page=33>) · Darwin Online  
-Origin of Species, chapter I, domestic pigeons and rock-pigeon passage  
-Darwin's case for common ancestry. Domestic selection is an analogy.
+**source.wh134.ref1** · [On the origin of species by means of natural selection, or, The preservation of favoured races in the struggle for life](<https://darwin-online.org.uk/converted/pdf/1860_Origin_F379.pdf#page=33>) · 2026-12-25  
+Research and paraphrase only. Original ledger edition, chapter I, domestic pigeons and rock-pigeon ancestry. The PDF was inaccessible during review. The corresponding passages were checked directly in the 1859 first edition, ref 5.
 
-**source.wh134.ref2** · [Historical Perspectives Centennial: Koch's Discovery of the Tubercle Bacillus](<https://www.cdc.gov/mmwr/preview/mmwrhtml/00000222.htm>) · CDC historical archive  
-Centennial account, March 1882 announcement and tuberculin outcome  
-Disease attribution and unsuccessful treatment, historical overview only.
+**source.wh134.ref2** · [Historical Perspectives Centennial: Koch's Discovery of the Tubercle Bacillus](<https://www.cdc.gov/mmwr/preview/mmwrhtml/00000222.htm>) · 2026-12-25  
+Research and paraphrase only. CDC historical review, opening three paragraphs and paragraph on diagnosis. The March 1882 Berlin announcement, recurring bacterium, failure of the 1890 treatment and later diagnostic use of tuberculin, including skin testing in 1907–08.
 
-**source.wh134.ref3** · [Eugenics and Scientific Racism](<https://www.genome.gov/about-genomics/fact-sheets/Eugenics-and-Scientific-Racism>) · National Human Genome Research Institute  
-Eugenics and Scientific Racism, definition and inheritance claims  
-Why simple claims about complex human traits were unsound.
+**source.wh134.ref3** · [Eugenics and Scientific Racism](<https://www.genome.gov/about-genomics/fact-sheets/Eugenics-and-Scientific-Racism>) · 2026-12-25  
+Research and paraphrase only. NHGRI, “The Big Picture” and “What are eugenics and scientific racism?” document false claims about simple inheritance of complex qualities and coercive efforts to control reproduction.
 
-**source.wh134.ref4** · [Pulmonary Tuberculosis – Virtual Museum](<https://museum.aarc.org/galleries/pulmonary-tuberculosis/>) · AARC Virtual Museum  
-Christmas Seals, 1907  
-Delaware fundraising campaign.
+**source.wh134.ref4** · [Pulmonary Tuberculosis – Virtual Museum](<https://museum.aarc.org/galleries/pulmonary-tuberculosis/>) · 2026-12-25  
+Research and paraphrase only. AARC Virtual Museum, Christmas Seals entry describing the 1908 seal. Emily Bissell sold penny seals in 1907 for the Brandywine tuberculosis sanatorium in Delaware.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh134.ref5** · [Charles Darwin, On the Origin of Species (1859, first edition)](<https://darwin-online.org.uk/converted/published/1859_Origin_F373/1859_Origin_F373.html>) · 2026-12-25  
+Research and paraphrase only. Darwin Online, chapter I, pp. 20–22, 25–27 and 29–32. London clubs, feather counts, the carrier, the blue grandchild of white fantails and black barbs, shared ancestry and cumulative selection. Chapter IV, pp. 80–81, describes natural selection through differences in survival and reproduction.
+
+**source.wh134.ref6** · [1907 Indiana Eugenics Law](<https://www.in.gov/history/state-historical-markers/find-a-marker/1907-indiana-eugenics-law/>) · 2026-12-25  
+Research and paraphrase only. Indiana Historical Bureau, marker side one and annotated notes 1–3 on the belief that poverty was inherited and the March 1907 compulsory sterilization law for certain people in state custody.
 
 ## Claim ledger
 
 **claim.wh134.story1** · interpretation · moderate  
-One pigeon spread its tail like a fan.  
-source.wh134.ref1
+Charles Darwin argued in 1859 that domestic pigeon breeds shared a wild ancestor, the rock pigeon.  
+source.wh134.ref1, source.wh134.ref5
 
 **claim.wh134.story2** · interpretation · moderate  
-Pigeon keepers had been choosing which birds would have young.  
-source.wh134.ref1
+Darwin observed that the number of tail feathers varied even among fantails.  
+source.wh134.ref1, source.wh134.ref5
 
 **claim.wh134.story3** · interpretation · moderate  
-In the wild, no keeper has to make the choice.  
-source.wh134.ref1
+Darwin proposed that inherited variations could spread when they helped individuals survive and leave more offspring.  
+source.wh134.ref5
 
 **claim.wh134.story4** · interpretation · moderate  
-Darwin could see differences between birds with his own eyes.  
+Robert Koch announced the cause of tuberculosis in Berlin in 1882, but his proposed remedy of 1890 failed as a treatment.  
 source.wh134.ref2, source.wh134.ref4
 
 **claim.wh134.story5** · interpretation · moderate  
-Some people claimed they could improve humanity by deciding who should have children.  
-source.wh134.ref3
+In 1907 Indiana passed a eugenics law that required the forced sterilization of certain people in state custody.  
+source.wh134.ref3, source.wh134.ref6
+
+**claim.wh134.clue1** · interpretation · moderate  
+The 1890 remedy — Tuberculin later proved useful in a skin test, even though it had failed to heal patients.  
+source.wh134.ref2, source.wh134.ref5
+
+**claim.wh134.clue2** · interpretation · moderate  
+The unexpected feathers — The young of white fantails and black pigeons called barbs had speckled brown and black feathers. One grandchild was blue with two black bars on each wing and a white patch above its tail. Darwin recognized the pattern of a wild rock pigeon.  
+source.wh134.ref2, source.wh134.ref5
+
+**claim.wh134.clue3** · interpretation · moderate  
+The same germ — Koch reported the same bacterium across the cases of tuberculosis he examined in 1882.  
+source.wh134.ref2, source.wh134.ref5
+
+**claim.wh134.finding** · interpretation · moderate  
+Put tuberculin under detection. The blue grandchild belongs under ancestry because several markings of a wild ancestor reappeared together. Koch’s repeated finding helped him identify the cause. Leave “A cure” empty. That claim needs evidence that a treatment actually helped sick people recover.  
+source.wh134.ref2, source.wh134.ref5
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh134.story1 | source.wh134.ref1 | Passage — Origin of Species, chapter I, domestic pigeons and rock-pigeon passage | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh134.story2 | source.wh134.ref1 | Passage — Origin of Species, chapter I, domestic pigeons and rock-pigeon passage | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh134.story3 | source.wh134.ref1 | Passage — Origin of Species, chapter I, domestic pigeons and rock-pigeon passage | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh134.story4 | source.wh134.ref2 | Passage — Centennial account, March 1882 announcement and tuberculin outcome | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh134.story4 | source.wh134.ref4 | Passage — Christmas Seals, 1907 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh134.story5 | source.wh134.ref3 | Passage — Eugenics and Scientific Racism, definition and inheritance claims | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh134.story1 | source.wh134.ref1, source.wh134.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh134.story2 | source.wh134.ref1, source.wh134.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh134.story3 | source.wh134.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh134.story4 | source.wh134.ref2, source.wh134.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh134.story5 | source.wh134.ref3, source.wh134.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh134.clue1 | source.wh134.ref2, source.wh134.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh134.clue2 | source.wh134.ref2, source.wh134.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh134.clue3 | source.wh134.ref2, source.wh134.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh134.finding | source.wh134.ref2, source.wh134.ref5 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -89,30 +108,60 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · Birds that hardly look related** · prose  
-One pigeon spread its tail like a fan.
+Look for a family resemblance in two very different birds.
 
 **2 · Small differences add up** · prose  
-Pigeon keepers had been choosing which birds would have young.
+Explain how a keeper’s eye for small differences could transform a breed.
 
 **3 · Change without a breeder** · prose  
-In the wild, no keeper has to make the choice.
+Follow the fate of an inherited difference in a wild population.
 
-**4 · Finding the cause of tuberculosis** · prose  
-Darwin could see differences between birds with his own eyes.
+**4 · Finding the cause of tuberculosis** · prose · knowledge · prose  
+Distinguish the discovery of a disease’s cause from the search for a cure.
 
 **5 · Claims about human families** · prose  
-Some people claimed they could improve humanity by deciding who should have children.
+Recognize a misuse of inheritance claims and its human cost.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 If every bird can open the seeds, a powerful beak may no longer help a bird feed more chicks.
+
+## Knowledge Card
+
+**A clue to common ancestry** · Several markings reappeared together in one bird, giving Darwin a clue to the shared ancestry of very different breeds.
+
+- Darwin joined two pigeon clubs in London.
+- The grandparents were white fantails and black pigeons called barbs.
+- Their immediate offspring had patches of brown and black.
+- One blue grandchild had paired wing bars and a white patch above its tail.
 
 ## Prototype review
 
-A fan-tailed pigeon and a long-beaked pigeon stand side by side on a wooden ledge in a Victorian loft.
+The approved prototype is preserved in the sign-off record below. This draft adds “The blue grandchild and the failed remedy” to section 4. “The blue grandchild and the failed remedy” uses a native reading activity in module.wh134.evidence. Match each clue to one of three questions. Where did the pigeons come from? What caused tuberculosis? What could help doctors detect infection? Then decide whether any clue belongs under a fourth heading, “A cure.”
 
-Pair Darwin's argument for a common ancestor with the distinction between identifying a disease and curing it. What did each finding actually explain?
+**Evidence limits** · The loft is an imagined comparison of breeds. The pictured carrier is distinct from the black barb in Darwin’s family record. The prize keeper and island birds are illustrations of selection. The grandchild was one clue among several. Koch’s finding is a historical summary of part of his evidence. The schooling example illustrates shared circumstances.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh134.hero · A clue to common ancestry
+
+#### 1. Reasoning and source basis
+
+A fan-tailed pigeon and a long-beaked pigeon stand side by side on a wooden ledge in a Victorian loft. See source.wh134.ref1, source.wh134.ref5.
+
+#### 2. Reference image or reviewed data actually used
+
+A fantail and an English carrier share a ledge in an imagined pigeon loft in Victorian England. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh134-hero.png) · Git blob 3abf5658f49643a6940acbefe649ae9186d1a4cd.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+A Victorian pigeon loft in the Kent countryside, England, about 1858, seen at the birds’ eye level. Just two pigeons standing close together on the same rough wooden shelf form a striking double portrait at the very center of this broad canvas. Left, a snow-white English fantail pigeon turned slightly towards us, its wide circular fan of tail feathers held high behind its small head like an open ivory folding fan, light filtering through their delicate edges. Right, a lean slate-blue English carrier pigeon in clear left-facing profile with an unusually long straight stout pale beak and pronounced pale knobbly cere at its base, orange eye, viridian and violet shimmer at the throat and two dark bars on folded wing. Both whole birds, pink toes grasping wood, beaks almost meeting. A tiny down feather floats in the still air. A shaft of warm morning light from the right skims the ledge. Rich dark umber shadows of timber nesting boxes and straw at left and a soft glimpse of distant Kentish fields through an open wooden shutter at far right. Painted from imagination with conviction and restraint. No people or other animals.
+
+#### 4. Draft image
+
+A white pigeon raises a broad fan of feathers beside a long-beaked gray pigeon with two dark wing bars on a sunlit wooden ledge. Rights and final visual review are pending.
 
 ## Final sign-off
 

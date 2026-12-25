@@ -9,13 +9,14 @@ export const wh141Review: LessonPrototypeReview = {
       "sectionId": "section.wh141.story1",
       "kind": "reconstruction",
       "purpose": "Three Korean envoys stand together in formal dark clothes outside a European meeting hall in 1907.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh141.hero"
     },
     {
       "sectionId": "section.wh141.story4",
       "kind": "evidence",
-      "purpose": "Compare what the Portsmouth agreement recognized with what the Korean envoys tried to contest. Find which governments had a seat at each negotiation.",
-      "status": "planned"
+      "purpose": "“Who could speak for Korea?” uses a native reading activity in module.wh141.evidence. A newspaper editor has drafted a headline, “Korea Chose Japan to Speak for It at Portsmouth.” Check it against four records. Who had a seat at both international meetings? Where does a Korean official’s name actually appear, and what can his signature prove?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

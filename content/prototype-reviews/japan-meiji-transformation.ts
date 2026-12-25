@@ -9,13 +9,14 @@ export const wh128Review: LessonPrototypeReview = {
       "sectionId": "section.wh128.story1",
       "kind": "reconstruction",
       "purpose": "A miniature working steam train draws a crowd of Japanese officials against the dark hulls of Perry’s fleet.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh128.hero"
     },
     {
-      "sectionId": "section.wh128.story2",
+      "sectionId": "section.wh128.story4",
       "kind": "evidence",
-      "purpose": "Compare Perry's model locomotive with the final article of the Charter Oath. Ask what each side wanted knowledge to achieve.",
-      "status": "planned"
+      "purpose": "“Two labels for one engine” uses a native reading activity in module.wh128.evidence. A museum needs two labels for the model train. One reads “Showing off a skill.” The other reads “Making a skill our own.” Match one to Perry’s mission and one to the Meiji government. Which clue shows whether a promise became reality?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

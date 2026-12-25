@@ -15,7 +15,7 @@ export const wh79Review: LessonPrototypeReview = {
     {
       "sectionId": "section.wh79.story4",
       "kind": "evidence",
-      "purpose": "“Two payments, one mixed-up label” uses a native reading activity in module.wh79.evidence. Imagine you’re checking this draft museum label, “When crusaders entered Jerusalem, people fled through the streets, paid a tax and traveled safely to Acre.” Use the three records to find where the label goes wrong. What kind of payment belongs in the story of Jerusalem?",
+      "purpose": "“Which payment belongs in Jerusalem?” uses a native reading activity in module.wh79.evidence. Someone has spliced together two journeys. “When crusaders entered Jerusalem, people fled through the streets, paid a tax and traveled safely to Acre.” Where would you cut the sentence in two? Find the payment that belongs with the siege.",
       "status": "not-needed"
     }
   ],

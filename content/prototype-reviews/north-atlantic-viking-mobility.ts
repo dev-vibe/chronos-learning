@@ -15,7 +15,7 @@ export const wh68Review: LessonPrototypeReview = {
     {
       "sectionId": "section.wh68.story4",
       "kind": "evidence",
-      "purpose": "“The missing passenger list” uses a native reading activity in module.wh68.evidence. You have four headings for a museum notebook. Match each clue to the heading it best supports. Which heading should you leave blank?\n\nShelter in Newfoundland · Sewing in Newfoundland · Slave trading in Europe · Passengers on the Newfoundland voyage",
+      "purpose": "“The missing passenger list” uses a native reading activity in module.wh68.evidence. Draw four columns in a notebook. Match each clue to the heading it best supports. Which heading should you leave blank?\n\nShelter in Newfoundland · Sewing in Newfoundland · Slave trading in Europe · Passengers on the Newfoundland voyage",
       "status": "not-needed"
     }
   ],

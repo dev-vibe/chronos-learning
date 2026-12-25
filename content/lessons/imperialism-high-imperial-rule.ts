@@ -1,4 +1,5 @@
 import type { AuthoredContentModule } from '../assemble';
+import { mediaLocator } from '../shared/media-locator';
 
 export const wh137Content: AuthoredContentModule = {
   "lessons": [
@@ -22,17 +23,19 @@ export const wh137Content: AuthoredContentModule = {
         {
           "id": "section.wh137.story1",
           "heading": "The size of a basket",
-          "purpose": "A Congolese man brought out an empty basket to show a visitor how much rubber people in his village had to collect.",
+          "purpose": "Introduce the ironworker who used a basket to explain why people had fled their homes.",
           "modules": [
             {
               "id": "module.wh137.story1",
               "type": "prose",
-              "body": "A Congolese man brought out an empty basket to show a visitor how much rubber people in his village had to collect. It reached nearly to the handle of the visitor’s walking stick. Then came the number that made the size of that basket matter. The village owed twenty loads at a time.",
+              "body": "In July 1903, five men stopped work in a blacksmith’s shed in the Congo basin in central Africa. A visitor wanted to know why so many people had left their homes. Men and women called out the same answer. They had fled the rubber tax.\n\nOne man had been hammering iron. To explain the tax, he brought out an empty basket. Its rim almost reached the handle of the visitor’s walking stick.\n\nThat was the size of one load, he said. His village owed twenty at a time.",
               "claimIds": [
                 "claim.wh137.story1"
               ],
               "sourceIds": [
-                "source.wh137.ref2"
+                "source.wh137.ref2",
+                "source.wh137.ref5",
+                "source.wh137.ref6"
               ]
             }
           ]
@@ -40,12 +43,12 @@ export const wh137Content: AuthoredContentModule = {
         {
           "id": "section.wh137.story2",
           "heading": "Who claimed the Congo",
-          "purpose": "In the 1880s King Leopold II of Belgium persuaded foreign governments to recognize his control over a vast part of central Africa.",
+          "purpose": "Explain how a European monarch gained personal control of the Congo Free State.",
           "modules": [
             {
               "id": "module.wh137.story2",
               "type": "prose",
-              "body": "In the 1880s King Leopold II of Belgium persuaded foreign governments to recognize his control over a vast part of central Africa. He called it the Congo Free State. The people living there had little say in that decision. Leopold needed money to keep his project going. Far away, a new kind of tire was about to make rubber very valuable.",
+              "body": "In the 1880s, European powers competed for control of land in Africa. King Leopold II of Belgium used their rivalry to win support for a plan of his own. He promised traders from every country free access to the Congo.\n\nIn 1885 the United States recognized Leopold as ruler of the Congo Free State. He now ruled a vast stretch of the Congo basin as his personal colony. Building a government there was costing him a fortune.",
               "claimIds": [
                 "claim.wh137.story2"
               ],
@@ -59,18 +62,19 @@ export const wh137Content: AuthoredContentModule = {
         {
           "id": "section.wh137.story3",
           "heading": "A demand for rubber",
-          "purpose": "Manufacturers needed rubber for tires filled with air.",
+          "purpose": "Trace the link between air-filled tires and forced collection in the forest.",
           "modules": [
             {
               "id": "module.wh137.story3",
               "type": "prose",
-              "body": "Manufacturers needed rubber for tires filled with air. Rubber grew wild in the forests of the Congo basin. Leopold gave companies the right to gather it in huge areas. Armed guards and soldiers forced villagers to supply it. A [[quota]] set how much they had to bring in. Falling short could cost people their lives.",
+              "body": "A new kind of tire offered Leopold a way to make money. Manufacturers needed rubber to make tires that held air. As orders grew, the price of natural rubber soared. In the Congo forests, rubber came from wild vines.\n\nIn 1892 Leopold gave private companies the right to collect rubber across huge areas. His government shared in the profits. Company guards and government soldiers forced villagers to pay a tax in rubber. A [[quota]] set the amount due by a deadline. People who fell short risked violent punishment.",
               "claimIds": [
                 "claim.wh137.story3"
               ],
               "sourceIds": [
                 "source.wh137.ref3",
-                "source.wh137.ref4"
+                "source.wh137.ref4",
+                "source.wh137.ref6"
               ]
             }
           ]
@@ -78,17 +82,67 @@ export const wh137Content: AuthoredContentModule = {
         {
           "id": "section.wh137.story4",
           "heading": "Days in the forest",
-          "purpose": "The man with the basket told the visitor, a British official named Roger Casement, that his village had to deliver its loads four times a month.",
+          "purpose": "Use one witness’s account to follow the cost of the tax in food, time and pay.",
           "modules": [
             {
               "id": "module.wh137.story4",
               "type": "prose",
-              "body": "The man with the basket told the visitor, a British official named Roger Casement, that his village had to deliver its loads four times a month. As rubber grew harder to find, the size of a load went down. The trips kept coming. Cloth and salt came back to the village, he said, but the chief kept the goods. The people doing the work received nothing.",
+              "body": "The visitor in the shed was Roger Casement, a British official. His report calls the ironworker N N. The man recalled four deliveries a month. Gathering twenty loads could take ten days.\n\nAs rubber grew scarce, the official in charge demanded less per load. But the collectors had to walk farther into the forest to find vines. Women had to leave their fields and gardens untended. Families went hungry.\n\nCasement asked about pay. People called out that they got nothing. N N explained that cloth and salt did reach the village. The chief kept both.",
               "claimIds": [
                 "claim.wh137.story4"
               ],
               "sourceIds": [
-                "source.wh137.ref2"
+                "source.wh137.ref2",
+                "source.wh137.ref5",
+                "source.wh137.ref6"
+              ]
+            },
+            {
+              "id": "module.wh137.evidence",
+              "type": "knowledge",
+              "eyebrow": "What could Casement see?",
+              "title": "What could Casement see?",
+              "body": "Imagine you’re writing a report about the basket. Start one sentence with “Casement saw” and another with “Workers told him.” Which record doesn’t fit either sentence?",
+              "items": [
+                {
+                  "label": "A president’s letter",
+                  "detail": "In 1885 the US president wrote to Leopold as ruler of the Congo Free State."
+                },
+                {
+                  "label": "A note in parentheses",
+                  "detail": "Casement interrupted his account of N N’s words to compare the basket’s height with his walking stick."
+                },
+                {
+                  "label": "An answer about pay",
+                  "detail": "N N said the chief received a length of cloth and a little salt for each large basketful. The collectors received none."
+                }
+              ],
+              "sourceIds": [
+                "source.wh137.ref1",
+                "source.wh137.ref2",
+                "source.wh137.ref6"
+              ],
+              "claimIds": [
+                "claim.wh137.clue1",
+                "claim.wh137.clue2",
+                "claim.wh137.clue3",
+                "claim.wh137.finding"
+              ]
+            },
+            {
+              "id": "module.wh137.finding",
+              "type": "prose",
+              "body": "Casement saw how tall the basket was. He had to ask people where the payment went. The letter shows whose rule the US recognized. It tells us nothing about whether the workers agreed to collect rubber.",
+              "sourceIds": [
+                "source.wh137.ref1",
+                "source.wh137.ref2",
+                "source.wh137.ref6"
+              ],
+              "claimIds": [
+                "claim.wh137.clue1",
+                "claim.wh137.clue2",
+                "claim.wh137.clue3",
+                "claim.wh137.finding"
               ]
             }
           ]
@@ -96,17 +150,20 @@ export const wh137Content: AuthoredContentModule = {
         {
           "id": "section.wh137.story5",
           "heading": "A change of rulers",
-          "purpose": "In 1908 Belgium took over the territory from Leopold.",
+          "purpose": "Distinguish the end of Leopold’s personal rule from the end of colonial rule.",
           "modules": [
             {
               "id": "module.wh137.story5",
               "type": "prose",
-              "body": "In 1908 Belgium took over the territory from Leopold. The king’s personal control ended. Colonial rule continued, with laws that treated people differently according to their supposed race and position. The distant buyers of a rubber tire might never see the village where the rubber came from. Their demand helped decide how people there spent their days.",
+              "body": "Reports of abuse in the Congo caused outrage abroad. In 1908 Belgium took over the colony from Leopold. The Belgian government continued to rule the Congolese people under unequal laws that divided them by supposed race and social standing.\n\nN N’s basket helps us see what the distant demand for tires could mean at home. Even a smaller load could take people farther from the fields that fed them.",
               "claimIds": [
                 "claim.wh137.story5"
               ],
               "sourceIds": [
-                "source.wh137.ref3"
+                "source.wh137.ref1",
+                "source.wh137.ref3",
+                "source.wh137.ref4",
+                "source.wh137.ref6"
               ]
             }
           ]
@@ -147,7 +204,8 @@ export const wh137Content: AuthoredContentModule = {
           ],
           "sourceIds": [
             "source.wh137.ref3",
-            "source.wh137.ref4"
+            "source.wh137.ref4",
+            "source.wh137.ref6"
           ]
         }
       ],
@@ -164,35 +222,48 @@ export const wh137Content: AuthoredContentModule = {
         "claim.wh137.story2",
         "claim.wh137.story3",
         "claim.wh137.story4",
-        "claim.wh137.story5"
+        "claim.wh137.story5",
+        "claim.wh137.clue1",
+        "claim.wh137.clue2",
+        "claim.wh137.clue3",
+        "claim.wh137.finding"
       ],
       "sourceIds": [
-        "source.wh137.ref1",
         "source.wh137.ref2",
-        "source.wh137.ref3",
-        "source.wh137.ref4"
+        "source.wh137.ref5",
+        "source.wh137.ref6",
+        "source.wh137.ref1",
+        "source.wh137.ref4",
+        "source.wh137.ref3"
       ],
-      "mediaIds": [],
+      "mediaIds": [
+        "media.wh137.hero"
+      ],
       "promptIds": [
         "prompt.wh137.read",
         "prompt.wh137.apply"
-      ]
+      ],
+      "heroMediaId": "media.wh137.hero",
+      "heroLabel": "Historical reconstruction",
+      "heroCaption": "An imagined view of the July 1903 interview. The ironworker used an empty basket to show Roger Casement the size of one rubber load."
     }
   ],
   "claims": [
     {
       "id": "claim.wh137.story1",
-      "statement": "A Congolese man brought out an empty basket to show a visitor how much rubber people in his village had to collect.",
+      "statement": "In July 1903 a Congolese ironworker showed Roger Casement an empty basket almost as tall as his walking stick.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
-        "source.wh137.ref2"
+        "source.wh137.ref2",
+        "source.wh137.ref5",
+        "source.wh137.ref6"
       ],
       "reviewStatus": "editorial-review-required"
     },
     {
       "id": "claim.wh137.story2",
-      "statement": "In the 1880s King Leopold II of Belgium persuaded foreign governments to recognize his control over a vast part of central Africa.",
+      "statement": "In 1885 the United States recognized Leopold II as ruler of the Congo Free State.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -203,32 +274,86 @@ export const wh137Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh137.story3",
-      "statement": "Manufacturers needed rubber for tires filled with air.",
+      "statement": "From 1892 Leopold granted companies rights to collect rubber in large regions where armed men enforced quotas.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
         "source.wh137.ref3",
-        "source.wh137.ref4"
+        "source.wh137.ref4",
+        "source.wh137.ref6"
       ],
       "reviewStatus": "editorial-review-required"
     },
     {
       "id": "claim.wh137.story4",
-      "statement": "The man with the basket told the visitor, a British official named Roger Casement, that his village had to deliver its loads four times a month.",
+      "statement": "The witness identified as N N told Casement that the chief kept the cloth and salt intended as payment for rubber.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
-        "source.wh137.ref2"
+        "source.wh137.ref2",
+        "source.wh137.ref5",
+        "source.wh137.ref6"
       ],
       "reviewStatus": "editorial-review-required"
     },
     {
       "id": "claim.wh137.story5",
-      "statement": "In 1908 Belgium took over the territory from Leopold.",
+      "statement": "In 1908 Belgium took over the Congo Free State as a colony.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
-        "source.wh137.ref3"
+        "source.wh137.ref1",
+        "source.wh137.ref3",
+        "source.wh137.ref4",
+        "source.wh137.ref6"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh137.clue1",
+      "statement": "A president’s letter — In 1885 the US president wrote to Leopold as ruler of the Congo Free State.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh137.ref1",
+        "source.wh137.ref2",
+        "source.wh137.ref6"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh137.clue2",
+      "statement": "A note in parentheses — Casement interrupted his account of N N’s words to compare the basket’s height with his walking stick.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh137.ref1",
+        "source.wh137.ref2",
+        "source.wh137.ref6"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh137.clue3",
+      "statement": "An answer about pay — N N said the chief received a length of cloth and a little salt for each large basketful. The collectors received none.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh137.ref1",
+        "source.wh137.ref2",
+        "source.wh137.ref6"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh137.finding",
+      "statement": "Casement saw how tall the basket was. He had to ask people where the payment went. The letter shows whose rule the US recognized. It tells us nothing about whether the workers agreed to collect rubber.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh137.ref1",
+        "source.wh137.ref2",
+        "source.wh137.ref6"
       ],
       "reviewStatus": "editorial-review-required"
     }
@@ -239,8 +364,8 @@ export const wh137Content: AuthoredContentModule = {
       "title": "The Congo Free State* - Countries - Office of the Historian",
       "publisher": "US Department of State, Office of the Historian",
       "url": "https://history.state.gov/countries/congo-free-state",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. Creation and recognition of the Congo Free State. Diplomatic chronology. Recognition does not prove consent.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. The US Office of the Historian, sections on recognition and the state’s demise. On 11 September 1885 President Cleveland addressed Leopold as sovereign. Belgium annexed the colony on 15 November 1908 after reports of abuses prompted outrage.",
       "reviewStatus": "review-required"
     },
     {
@@ -248,8 +373,8 @@ export const wh137Content: AuthoredContentModule = {
       "title": "Correspondence and Report from His Majesty's Consul at Boma Respecting the Administration of the Independent State of the Congo [and Further Correspondence] - Roger Casement - Page №48",
       "publisher": "Roger Casement, UK consular report, digital transcription",
       "url": "https://bitlit.ru/page/en/roger-casement/correspondence-and-report-from-his-majestys-consul-at-boma-respecting-the-administration-of-the-independent-state-of-the-congo-and-further-corresponde/48",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. Page 48, N N, basket and payment passages. Mediated testimony with anonymized people. Compare original printing before quoting.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Roger Casement, Inclosure 1 in No. 3, online page 48. N N demonstrates the first load size, gives the number and frequency of deliveries and explains who received the cloth and salt. Cross-checked with the printed extract in ref. 6.",
       "reviewStatus": "review-required"
     },
     {
@@ -257,8 +382,8 @@ export const wh137Content: AuthoredContentModule = {
       "title": "BOOKLET OF EXHIBITION TEXTS",
       "publisher": "Royal Museum for Central Africa",
       "url": "https://independance.africamuseum.be/sites/independance.africamuseum.be/files/files/booklet_independance_en.pdf#page=17",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. Exhibition texts, Congo Free State rubber and Colonial Charter categories. Resource extraction and separate later colonial classifications. Institutional retrospective.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Royal Museum for Central Africa, Indépendance !, pp. 14 and 82. The Colonial Charter and subsequent classifications distinguished people by race and status. The chronology records rubber exploitation under Leopold and Belgian annexation in 1908.",
       "reviewStatus": "review-required"
     },
     {
@@ -266,9 +391,27 @@ export const wh137Content: AuthoredContentModule = {
       "title": "King Leopold’s ghost · The legacy of labour coercion in the DRC",
       "publisher": "Sara Lowes and Eduardo Montero",
       "url": "https://scholar.harvard.edu/files/slowes/files/lowes_montero_voxeu_2017.pdf#page=2",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. pp. 75–77, concessions, tires, forced collection. Confirms armed coercion and industrial demand.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Sara Lowes and Eduardo Montero, pp. 75–78, especially History of the CFS rubber concessions. Rivalries, free trade promises, air-filled tires, 1892 company grants, profit sharing and armed enforcement of rubber quotas.",
       "reviewStatus": "review-required"
+    },
+    {
+      "id": "source.wh137.ref5",
+      "title": "Roger Casement, Notes on Refugee Tribes Encountered in July 1903, page 47",
+      "publisher": "Roger Casement, Notes on Refugee Tribes Encountered in July 1903, page 47",
+      "url": "https://bitlit.ru/page/en/roger-casement/correspondence-and-report-from-his-majestys-consul-at-boma-respecting-the-administration-of-the-independent-state-of-the-congo-and-further-corresponde/47",
+      "reviewStatus": "review-required",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Inclosure 1 in No. 3, opening paragraphs. Five workers stop in a smithy, refugees identify the rubber tax as their reason for leaving, and the first speaker had been hammering iron."
+    },
+    {
+      "id": "source.wh137.ref6",
+      "title": "Consul Casement’s Report, printed extracts, University Library Frankfurt",
+      "publisher": "Consul Casement’s Report, printed extracts, University Library Frankfurt",
+      "url": "https://sammlungen.ub.uni-frankfurt.de/download/pdf/5337376.pdf#page=7",
+      "reviewStatus": "review-required",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Facsimile, p. 7, left column, N N’s account. The basket comparison, twenty loads, four deliveries per month, ten days of gathering, reduced load size, chief’s receipt of goods, longer searches for vines and loss of time for growing food."
     }
   ],
   "prompts": [
@@ -308,6 +451,62 @@ export const wh137Content: AuthoredContentModule = {
       "question": "Imagine a company reports that it paid for every basket of rubber. Why might the collectors still go home empty-handed?",
       "hint": "Look again at “Days in the forest”. Who took the cloth and salt in the witness’s village?",
       "explanation": "A company could hand goods to a chief who kept them instead of paying the workers."
+    }
+  ],
+  "cards": [
+    {
+      "id": "card.wh137.story",
+      "title": "The ironworker’s empty basket",
+      "category": "artifact",
+      "cardClass": "witness",
+      "date": {
+        "startYear": 1870,
+        "endYear": 1914,
+        "display": "c. 1870–1914 CE",
+        "approximate": true
+      },
+      "place": "The Congo basin in central Africa",
+      "significance": "A Congolese ironworker used an everyday object to show how a tax in rubber consumed a village’s time.",
+      "revealTitle": "The ironworker’s empty basket",
+      "revealBody": "Once nearby rubber grew scarce, collectors had to search deeper in the forest. The amount due per load fell, but each trip still took time away from growing food.",
+      "depictionLabel": "Reconstruction · The ironworker’s empty basket",
+      "facts": [
+        "The ironworker spoke in a smithy in July 1903.",
+        "The basket nearly reached the handle of Casement’s walking stick.",
+        "The village owed twenty loads at each delivery.",
+        "The witness said gathering twenty loads could take ten days."
+      ],
+      "lessonIds": [
+        "lesson.imperialism.high-imperial-rule"
+      ],
+      "sourceIds": [
+        "source.wh137.ref2",
+        "source.wh137.ref5",
+        "source.wh137.ref6",
+        "source.wh137.ref1",
+        "source.wh137.ref4",
+        "source.wh137.ref3"
+      ],
+      "mediaId": "media.wh137.hero",
+      "unlockLessonId": "lesson.imperialism.high-imperial-rule",
+      "recallPrompt": "How could a smaller load still mean a longer walk?"
+    }
+  ],
+  "media": [
+    {
+      "id": "media.wh137.hero",
+      "locator": mediaLocator('media.wh137.hero'),
+      "alt": "A Congolese ironworker steadies a tall empty basket beside a visitor’s upright walking stick while two men listen under a thatched roof.",
+      "depictionMode": "evidence-based-reconstruction",
+      "depictionLabel": "The ironworker’s empty basket",
+      "rightsLabel": "Chronos · AI-assisted historical reconstruction",
+      "sourceIds": [
+        "source.wh137.ref2",
+        "source.wh137.ref5",
+        "source.wh137.ref6"
+      ],
+      "reviewStatus": "provenance-review-required",
+      "visualBriefRef": "docs/research/imperialism-high-imperial-rule.md#image-lifecycle"
     }
   ]
 };

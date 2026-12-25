@@ -9,13 +9,14 @@ export const wh135Review: LessonPrototypeReview = {
       "sectionId": "section.wh135.story1",
       "kind": "reconstruction",
       "purpose": "Australian shearers stand outside a timber shed while men hired to replace them approach under guard.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh135.hero"
     },
     {
-      "sectionId": "section.wh135.story3",
+      "sectionId": "section.wh135.story4",
       "kind": "evidence",
-      "purpose": "Compare the photograph of police removing shearers with the 1891 election results. What could a union do at the shed and a representative do in the chamber?",
-      "status": "planned"
+      "purpose": "“Could the shearers give orders now?” uses a native reading activity in module.wh135.evidence. Imagine a newspaper headline announcing a victory. “The shearers won a majority and could now give orders to the police who took them away.” Use the seat count and the place names to find two mistakes.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

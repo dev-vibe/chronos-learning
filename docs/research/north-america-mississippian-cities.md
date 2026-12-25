@@ -75,7 +75,7 @@ A growing city — Cahokia’s rapid growth from village to city began around 10
 source.wh73.ref2, source.wh73.ref3, source.wh73.ref6, source.wh73.ref7
 
 **claim.wh73.finding** · interpretation · moderate  
-Only three pieces were corn. “After 900” alone leaves you guessing whether they came before or after 1050. The diet study puts the jump in corn eating around 950–1000, roughly 50 to 100 years before the city’s growth spurt. The label got the order right.  
+Only three pieces were corn. “After 900” alone leaves you guessing whether they came before or after 1050. The diet study puts the jump in corn eating around 950–1000, roughly 50 to 100 years before the city’s growth spurt.  
 source.wh73.ref2, source.wh73.ref3, source.wh73.ref6, source.wh73.ref7
 
 ## Central claim support
@@ -142,7 +142,7 @@ Families might have to look for more food instead of carrying earth, and workers
 
 ## Prototype review
 
-The approved prototype is preserved in the sign-off record below. This draft adds “Fix the museum label” to section 4. “Fix the museum label” uses a native reading activity in module.wh73.evidence. Imagine a museum label that reads, “Six pieces of corn prove people here ate it often before Cahokia grew into a city.” Check the count. Then choose the two clues that tell you whether the timing is right.
+The approved prototype is preserved in the sign-off record below. This draft adds “Does the corn come first?” to section 4. “Does the corn come first?” uses a native reading activity in module.wh73.evidence. Which came first, a sharp rise in corn eating or Cahokia’s growth spurt? You find a report of six ancient pieces of corn. Check the count. Then choose the two clues that settle the order of events.
 
 **Evidence limits** · The diet dates are regional estimates from a single research team. The Holding site retest is a separate study. The spring meal and museum label are imagined. Evidence of storage and food consumption cannot establish how individual builders obtained meals or whether leaders collected tribute. Proposed image text follows the approved scene and awaits comparison with the existing artwork.
 

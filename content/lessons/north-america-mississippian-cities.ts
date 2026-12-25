@@ -100,9 +100,9 @@ export const wh73Content: AuthoredContentModule = {
             {
               "id": "module.wh73.evidence",
               "type": "knowledge",
-              "eyebrow": "Fix the museum label",
-              "title": "Fix the museum label",
-              "body": "Imagine a museum label that reads, “Six pieces of corn prove people here ate it often before Cahokia grew into a city.” Check the count. Then choose the two clues that tell you whether the timing is right.",
+              "eyebrow": "Does the corn come first?",
+              "title": "Does the corn come first?",
+              "body": "Which came first, a sharp rise in corn eating or Cahokia’s growth spurt? You find a report of six ancient pieces of corn. Check the count. Then choose the two clues that settle the order of events.",
               "items": [
                 {
                   "label": "Six finds at the Holding site",
@@ -133,7 +133,7 @@ export const wh73Content: AuthoredContentModule = {
             {
               "id": "module.wh73.finding",
               "type": "prose",
-              "body": "Only three pieces were corn. “After 900” alone leaves you guessing whether they came before or after 1050. The diet study puts the jump in corn eating around 950–1000, roughly 50 to 100 years before the city’s growth spurt. The label got the order right.",
+              "body": "Only three pieces were corn. “After 900” alone leaves you guessing whether they came before or after 1050. The diet study puts the jump in corn eating around 950–1000, roughly 50 to 100 years before the city’s growth spurt.",
               "sourceIds": [
                 "source.wh73.ref2",
                 "source.wh73.ref3",
@@ -350,7 +350,7 @@ export const wh73Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh73.finding",
-      "statement": "Only three pieces were corn. “After 900” alone leaves you guessing whether they came before or after 1050. The diet study puts the jump in corn eating around 950–1000, roughly 50 to 100 years before the city’s growth spurt. The label got the order right.",
+      "statement": "Only three pieces were corn. “After 900” alone leaves you guessing whether they came before or after 1050. The diet study puts the jump in corn eating around 950–1000, roughly 50 to 100 years before the city’s growth spurt.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

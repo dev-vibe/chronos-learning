@@ -124,7 +124,7 @@ A date and a close match might put the disease at another stop along a possible 
 
 ## Prototype review
 
-The approved prototype is preserved in the sign-off record below. This draft adds “Whose tooth was it?” to section 4. “Whose tooth was it?” uses a native reading activity in module.wh87.evidence. Check a proposed museum label for Sanmaq’s stone. “DNA from Sanmaq’s tooth links his death to the Black Death in Europe.” Find the mistake and rewrite the label using the strongest evidence you have.
+The approved prototype is preserved in the sign-off record below. This draft adds “Whose tooth was it?” to section 4. “Whose tooth was it?” uses a native reading activity in module.wh87.evidence. Make two lists. In one, write what we know about Sanmaq himself. In the other, write what we know about people buried near him. Where does the DNA belong? Try explaining Sanmaq’s death without moving a clue from one list to the other.
 
 **Evidence limits** · The stonecutter is imagined. Sanmaq’s personal diagnosis, the first human infection and the exact route west remain uncertain. The 1342 grave is hypothetical. Pollen records land use and can only indirectly suggest population losses.
 

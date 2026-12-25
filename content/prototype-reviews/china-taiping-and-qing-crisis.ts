@@ -9,13 +9,14 @@ export const wh127Review: LessonPrototypeReview = {
       "sectionId": "section.wh127.story1",
       "kind": "reconstruction",
       "purpose": "A Taiping land plan lies open beside a patchwork of flooded and dry fields outside Nanjing.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh127.hero"
     },
     {
       "sectionId": "section.wh127.story4",
       "kind": "evidence",
-      "purpose": "Try the household example in the land program. Then ask what sort of record would show that a family actually received fields.",
-      "status": "planned"
+      "purpose": "“Who gets the best soil?” uses a native reading activity in module.wh127.evidence. Try the Taiping plan with six adults. You’ve assigned two shares of rich soil and two of poor soil. What should the last two shares be? Then decide what evidence you’d need to show that a family actually received this mix.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

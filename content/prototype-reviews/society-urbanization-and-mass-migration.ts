@@ -9,13 +9,14 @@ export const wh133Review: LessonPrototypeReview = {
       "sectionId": "section.wh133.story1",
       "kind": "reconstruction",
       "purpose": "Sunday visitors in work clothes gather at a Chinatown shop counter while a bookkeeper unfolds a letter.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh133.hero"
     },
     {
-      "sectionId": "section.wh133.story3",
+      "sectionId": "section.wh133.story4",
       "kind": "evidence",
-      "purpose": "Place a remittance receipt from the Qiaopi collection alongside the annexation clause. Track the different journeys open to money and to people.",
-      "status": "planned"
+      "purpose": "“Which journey can you prove?” uses a native reading activity in module.wh133.evidence. Try to stamp each claim as confirmed, ruled out or unknown. Did Yu’s letter arrive? Did it leave from Honolulu? Did annexation alone give Chinese workers in Hawaiʻi permission to enter the US mainland?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

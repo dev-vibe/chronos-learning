@@ -9,13 +9,14 @@ export const wh139Review: LessonPrototypeReview = {
       "sectionId": "section.wh139.story1",
       "kind": "reconstruction",
       "purpose": "A worker draws pale fibers from a thick henequen leaf in the low light of a Yucatán field.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh139.hero"
     },
     {
       "sectionId": "section.wh139.story5",
       "kind": "evidence",
-      "purpose": "Read clauses 6 and 7 of the plan. Separate a claim that land had been taken from a demand to redistribute concentrated holdings.",
-      "status": "planned"
+      "purpose": "“Two villages, one plan” uses a native reading activity in module.wh139.evidence. Imagine two villages asking for fields. One has a title to a field that an estate seized. The other has never owned a field, and a few families control nearly all the farmland nearby. Which clause could each village use? Which claim would require a payment first?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

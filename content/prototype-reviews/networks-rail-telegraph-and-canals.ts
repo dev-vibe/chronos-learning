@@ -9,13 +9,14 @@ export const wh132Review: LessonPrototypeReview = {
       "sectionId": "section.wh132.story1",
       "kind": "reconstruction",
       "purpose": "Cable workers haul a heavy dark line from the surf onto a Cornish beach in 1870.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh132.hero"
     },
     {
-      "sectionId": "section.wh132.story2",
+      "sectionId": "section.wh132.story4",
       "kind": "evidence",
-      "purpose": "Compare the cable company's route map with the 1874 postal correspondence catalog entry. Which medium could carry a physical parcel?",
-      "status": "planned"
+      "purpose": "“Ten words and a piece of cloth” uses a native reading activity in module.wh132.evidence. You have two jobs. Write the price warning in ten words or fewer. Then choose how to send a parcel of cloth samples. Can you promise the parcel will pass through Suez?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

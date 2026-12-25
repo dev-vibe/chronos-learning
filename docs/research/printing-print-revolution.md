@@ -78,7 +78,7 @@ The count centuries later — The library counts 49 copies that survived into th
 source.wh92.ref1, source.wh92.ref2, source.wh92.ref4
 
 **claim.wh92.finding** · interpretation · moderate  
-The workshop printed about 180 Bibles. Add the 145 paper copies and the 35 vellum copies. The number 49 tells us how many survived into the 1900s. Of those, 28 were incomplete. Jikji came about 78 years earlier. Its one surviving volume can tell us the date even though it can’t tell us how many copies the printers made.  
+The workshop printed about 180 Bibles. Add the 145 paper copies and the 35 vellum copies. The number 49 tells us how many survived into the 1900s. That leaves about 131 copies unaccounted for. Of the 49 survivors, 28 were incomplete. Jikji came about 78 years earlier. Its one surviving volume can tell us the date even though it can’t tell us how many copies the printers made.  
 source.wh92.ref1, source.wh92.ref2, source.wh92.ref4
 
 ## Central claim support
@@ -145,7 +145,7 @@ The printer could take the letters apart and put them in a new order for the son
 
 ## Prototype review
 
-The approved prototype is preserved in the sign-off record below. This draft adds “The case of the 49 Bibles” to section 4. “The case of the 49 Bibles” uses a native reading activity in module.wh92.evidence. A museum label says Gutenberg printed just 49 Bibles, all complete. Use the records to fix the label. Then work out roughly how many years earlier the Korean printers made Jikji.
+The approved prototype is preserved in the sign-off record below. This draft adds “The case of the 49 Bibles” to section 4. “The case of the 49 Bibles” uses a native reading activity in module.wh92.evidence. A count made centuries after Gutenberg’s death turns up 49 Bibles. How many copies are missing from the original print run? Before you subtract, check whether every surviving copy is complete. Then work out roughly how many years before Gutenberg the Korean printers made Jikji.
 
 **Evidence limits** · Dates document surviving editions, not the invention of metal type or a route to Mainz. The Bible counts follow the Library of Congress’s historical estimate and twentieth-century survival figures, not a current census. Student demand is a plausible business reason, not a record of Froben’s motives or sales. The monk, tools and temple interior are imagined.
 

@@ -66,7 +66,7 @@ Ibn Jubayr’s travels · 1184 — Muslim merchants traveled from Damascus to Ac
 source.wh79.ref1, source.wh79.ref2, source.wh79.ref3
 
 **claim.wh79.finding** · interpretation · moderate  
-Stop the label after “streets.” The tax comes from a merchant route out of Damascus 85 years later. For Jerusalem, the letter gives us a different ending. Some survivors were taken captive, and helpers paid ransom to get them out. The records give us no reason to put those survivors on the road to Acre.  
+Cut the sentence after “streets.” The tax comes from a merchant route out of Damascus 85 years later. For Jerusalem, the letter gives us a different ending. Some survivors were taken captive, and helpers paid ransom to get them out. The records give us no reason to put those survivors on the road to Acre.  
 source.wh79.ref1, source.wh79.ref2, source.wh79.ref3
 
 ## Central claim support
@@ -133,7 +133,7 @@ A clerk could discuss cargo with Arabic-speaking traders and write down what the
 
 ## Prototype review
 
-The approved prototype is preserved in the sign-off record below. This draft adds “Two payments, one mixed-up label” to section 4. “Two payments, one mixed-up label” uses a native reading activity in module.wh79.evidence. Imagine you’re checking this draft museum label, “When crusaders entered Jerusalem, people fled through the streets, paid a tax and traveled safely to Acre.” Use the three records to find where the label goes wrong. What kind of payment belongs in the story of Jerusalem?
+The approved prototype is preserved in the sign-off record below. This draft adds “Which payment belongs in Jerusalem?” to section 4. “Which payment belongs in Jerusalem?” uses a native reading activity in module.wh79.evidence. Someone has spliced together two journeys. “When crusaders entered Jerusalem, people fled through the streets, paid a tax and traveled safely to Acre.” Where would you cut the sentence in two? Find the payment that belongs with the siege.
 
 **Evidence limits** · The Posen introduction gives Alexandria as the place of dispatch. Princeton identifies the senders with Ashqelon. The lesson uses the shared destination, Fustat. Abu Sa’d’s reported speech is secondhand and the letter leaves his fate open. Fulcher is not treated as an eyewitness or a source for a death toll. Ibn Jubayr describes specific routes in a later generation. The painted reader, room and coins are imagined.
 

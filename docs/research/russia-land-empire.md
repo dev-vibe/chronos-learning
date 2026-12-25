@@ -127,7 +127,7 @@ Ask whether the hunter could refuse the deal or had to make a yearly payment und
 
 ## Prototype review
 
-The approved prototype is preserved in the sign-off record below. This draft adds “What can the count prove?” to section 4. “What can the count prove?” uses a native reading activity in module.wh105.evidence. Test a proposed museum label. It says families willingly sold Beketov 2,471 sable pelts. Check the number, then decide which words you would change. What loss might a family add to the label?
+The approved prototype is preserved in the sign-off record below. This draft adds “What can the count prove?” to section 4. “What can the count prove?” uses a native reading activity in module.wh105.evidence. Suppose a trader claims that families willingly sold Beketov 2,471 sable pelts. Check his arithmetic first. Then check his choice of words. What might a family have lost that never enters his tally?
 
 **Evidence limits** · Beketov addressed the tsar. His account gives us Ineno-Oiun’s reported response. It cannot establish his exact words or lasting allegiance. The tally covers several peoples on the expedition. The axe and the hunter’s choice are illustrative. Hostage procedures and food pressures are regional evidence. The sources differ on the fort’s founding year, so the story uses the early 1630s.
 

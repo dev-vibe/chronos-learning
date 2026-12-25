@@ -142,7 +142,7 @@ Indigenous peoples already knew this coast thousands of years before Norse crews
 
 ## Prototype review
 
-The approved prototype is preserved in the sign-off record below. This draft adds “The missing passenger list” to section 4. “The missing passenger list” uses a native reading activity in module.wh68.evidence. You have four headings for a museum notebook. Match each clue to the heading it best supports. Which heading should you leave blank?
+The approved prototype is preserved in the sign-off record below. This draft adds “The missing passenger list” to section 4. “The missing passenger list” uses a native reading activity in module.wh68.evidence. Draw four columns in a notebook. Match each clue to the heading it best supports. Which heading should you leave blank?
 
 Shelter in Newfoundland · Sewing in Newfoundland · Slave trading in Europe · Passengers on the Newfoundland voyage
 

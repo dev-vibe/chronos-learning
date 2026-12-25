@@ -15,7 +15,7 @@ export const wh92Review: LessonPrototypeReview = {
     {
       "sectionId": "section.wh92.story4",
       "kind": "evidence",
-      "purpose": "“The case of the 49 Bibles” uses a native reading activity in module.wh92.evidence. A museum label says Gutenberg printed just 49 Bibles, all complete. Use the records to fix the label. Then work out roughly how many years earlier the Korean printers made Jikji.",
+      "purpose": "“The case of the 49 Bibles” uses a native reading activity in module.wh92.evidence. A count made centuries after Gutenberg’s death turns up 49 Bibles. How many copies are missing from the original print run? Before you subtract, check whether every surviving copy is complete. Then work out roughly how many years before Gutenberg the Korean printers made Jikji.",
       "status": "not-needed"
     }
   ],

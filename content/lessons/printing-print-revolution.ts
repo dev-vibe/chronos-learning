@@ -102,7 +102,7 @@ export const wh92Content: AuthoredContentModule = {
               "type": "knowledge",
               "eyebrow": "The case of the 49 Bibles",
               "title": "The case of the 49 Bibles",
-              "body": "A museum label says Gutenberg printed just 49 Bibles, all complete. Use the records to fix the label. Then work out roughly how many years earlier the Korean printers made Jikji.",
+              "body": "A count made centuries after Gutenberg’s death turns up 49 Bibles. How many copies are missing from the original print run? Before you subtract, check whether every surviving copy is complete. Then work out roughly how many years before Gutenberg the Korean printers made Jikji.",
               "items": [
                 {
                   "label": "Cheongju, 1377",
@@ -132,7 +132,7 @@ export const wh92Content: AuthoredContentModule = {
             {
               "id": "module.wh92.finding",
               "type": "prose",
-              "body": "The workshop printed about 180 Bibles. Add the 145 paper copies and the 35 vellum copies. The number 49 tells us how many survived into the 1900s. Of those, 28 were incomplete. Jikji came about 78 years earlier. Its one surviving volume can tell us the date even though it can’t tell us how many copies the printers made.",
+              "body": "The workshop printed about 180 Bibles. Add the 145 paper copies and the 35 vellum copies. The number 49 tells us how many survived into the 1900s. That leaves about 131 copies unaccounted for. Of the 49 survivors, 28 were incomplete. Jikji came about 78 years earlier. Its one surviving volume can tell us the date even though it can’t tell us how many copies the printers made.",
               "sourceIds": [
                 "source.wh92.ref1",
                 "source.wh92.ref2",
@@ -346,7 +346,7 @@ export const wh92Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh92.finding",
-      "statement": "The workshop printed about 180 Bibles. Add the 145 paper copies and the 35 vellum copies. The number 49 tells us how many survived into the 1900s. Of those, 28 were incomplete. Jikji came about 78 years earlier. Its one surviving volume can tell us the date even though it can’t tell us how many copies the printers made.",
+      "statement": "The workshop printed about 180 Bibles. Add the 145 paper copies and the 35 vellum copies. The number 49 tells us how many survived into the 1900s. That leaves about 131 copies unaccounted for. Of the 49 survivors, 28 were incomplete. Jikji came about 78 years earlier. Its one surviving volume can tell us the date even though it can’t tell us how many copies the printers made.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

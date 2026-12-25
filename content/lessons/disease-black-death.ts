@@ -96,7 +96,7 @@ export const wh87Content: AuthoredContentModule = {
               "type": "knowledge",
               "eyebrow": "Whose tooth was it?",
               "title": "Whose tooth was it?",
-              "body": "Check a proposed museum label for Sanmaq’s stone. “DNA from Sanmaq’s tooth links his death to the Black Death in Europe.” Find the mistake and rewrite the label using the strongest evidence you have.",
+              "body": "Make two lists. In one, write what we know about Sanmaq himself. In the other, write what we know about people buried near him. Where does the DNA belong? Try explaining Sanmaq’s death without moving a clue from one list to the other.",
               "items": [
                 {
                   "label": "The stone",

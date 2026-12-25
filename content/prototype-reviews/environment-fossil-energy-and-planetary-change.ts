@@ -9,13 +9,14 @@ export const wh130Review: LessonPrototypeReview = {
       "sectionId": "section.wh130.story1",
       "kind": "reconstruction",
       "purpose": "A miner raises a lump of coal beneath a shaft of light, with a loaded wagon behind him.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh130.hero"
     },
     {
-      "sectionId": "section.wh130.story3",
+      "sectionId": "section.wh130.story4",
       "kind": "evidence",
-      "purpose": "Compare the early portions of the fuel series and NOAA's air record. Mark which graph counts fuel, which counts emissions and which measures concentration.",
-      "status": "planned"
+      "purpose": "“Two dates on one piece of ice” uses a native reading activity in module.wh130.evidence. Three graph titles have fallen off. Match A, B and C to fuel energy, yearly emissions and concentration in air. Then decide where to plot the reading of 301 parts per million. Does it belong near 1882 or 1913?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

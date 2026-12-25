@@ -9,13 +9,14 @@ export const wh136Review: LessonPrototypeReview = {
       "sectionId": "section.wh136.story1",
       "kind": "reconstruction",
       "purpose": "A crew maneuvers a huge generator between new support columns inside the Pearl Street station.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh136.hero"
     },
     {
-      "sectionId": "section.wh136.story2",
+      "sectionId": "section.wh136.story4",
       "kind": "evidence",
-      "purpose": "Read the dynamo-room description against the Electric Tube Company record. Find one problem a stronger building solved and another that insulation solved.",
-      "status": "planned"
+      "purpose": "“Can iron do both jobs?” uses a native reading activity in module.wh136.evidence. Imagine a builder who trusts iron. He wants to rest the machines on iron columns and pack bare copper rods tightly together inside iron pipes. Approve one idea and reject the other. What could go wrong?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

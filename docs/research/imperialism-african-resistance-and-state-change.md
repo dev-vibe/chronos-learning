@@ -16,63 +16,83 @@ Prevents imperial expansion from becoming a one-sided European action story.
 
 ## Source ledger
 
-**source.wh138.ref1** · [Emperor Menelik II of Ethiopia and the Battle of Adwa: A Pictorial History | 4 Corners of the World](<https://blogs.loc.gov/international-collections/2020/03/emperor-menelik-ii-of-ethiopia-and-the-battle-of-adwa-a-pictorial-history/?loclr=fbint>) · Library of Congress  
-Wuchale image, Adwa and Charles Léandre caricature  
-Chronology and competing depictions. Colonial caricatures are partisan.
+**source.wh138.ref1** · [Emperor Menelik II of Ethiopia and the Battle of Adwa: A Pictorial History | 4 Corners of the World](<https://blogs.loc.gov/international-collections/2020/03/emperor-menelik-ii-of-ethiopia-and-the-battle-of-adwa-a-pictorial-history/?loclr=fbint>) · 2026-12-25  
+Research and paraphrase only. The paragraph following the 1889 L’Illustrazione Italiana illustration describes the May agreement, the hope of avoiding war and the cross inside a star. The following Adwa discussion confirms the 1896 victory.
 
-**source.wh138.ref2** · [Kumasi Fort and Military Museum – Ghana Museums and Monuments Board](<https://gmmb.gov.gh/kumasi-fort-and-military-museum/>) · Ghana Museums and Monuments Board  
-Kumasi Fort and Military Museum, siege and exile  
-Site account identifying Yaa Asantewaa's office and leadership.
+**source.wh138.ref2** · [Kumasi Fort and Military Museum – Ghana Museums and Monuments Board](<https://gmmb.gov.gh/kumasi-fort-and-military-museum/>) · 2026-12-25  
+Research and paraphrase only. The museum’s opening history describes destruction in 1874, rebuilding in 1897, the encirclement in 1900 and the imprisonment and exile of the Queen Mother of Ejisu.
 
-**source.wh138.ref3** · [Female Warriors Who Led African Empires and Armies | HISTORY](<https://www.history.com/articles/african-female-warriors>) · History  
-Yaa Asantewaa, British reinforcements and siege  
-Secondary comparison only. Use Ghana museum for the precise title.
+**source.wh138.ref3** · [Female Warriors Who Led African Empires and Armies | HISTORY](<https://www.history.com/articles/african-female-warriors>) · 2026-12-25  
+Research and paraphrase only. The Yaa Asantewaa section, paragraph beginning “For months”, reports British reinforcements and artillery. Used only for the response to the siege.
 
-**source.wh138.ref4** · [Grade 12 History · The Treaty of Wuchale and the Battle of Adwa](<https://www.ethiopiafederalmejlis.org/downloads/G12-%20history-%20text%20book%20%40Ethiopian_Digital_Library.pdf#page=78>) · Ethiopian Grade 12 history textbook  
-pp. 71–72, article 17 and Adwa campaign  
-Accounts of translation dispute and mobilization, not a diplomatic edition.
+**source.wh138.ref4** · [Grade 12 History · The Treaty of Wuchale and the Battle of Adwa](<https://www.ethiopiafederalmejlis.org/downloads/G12-%20history-%20text%20book%20%40Ethiopian_Digital_Library.pdf#page=78>) · 2026-12-25  
+Research and paraphrase only. Printed pp. 71–73, lesson on Wuchale and Adwa. Article 17, replies to letters, the 1891 circular, the 1893 rejection, changing alliances, Taytu’s control of water at Mekelle, the campaign and the October settlement. Page 76 identifies Italy’s envoy.
 
-**source.wh138.ref5** · [GENERAL HISTORY OF AFRICA- VII](<https://unesdoc.unesco.org/in/rest/annotationSVC/DownloadWatermarkedAttachment/attach_import_a3e2c52b-d5f9-46ed-b4e3-824ac3da4282?_=184296engo.pdf&from=1&to=889#page=167>) · UNESCO General History of Africa VII  
-Asante uprising and Golden Stool  
-Asante resistance and the object’s significance.
+**source.wh138.ref5** · [GENERAL HISTORY OF AFRICA- VII](<https://unesdoc.unesco.org/in/rest/annotationSVC/DownloadWatermarkedAttachment/attach_import_a3e2c52b-d5f9-46ed-b4e3-824ac3da4282?_=184296engo.pdf&from=1&to=889#page=167>) · 2026-12-25  
+Research and paraphrase only. Chapter 6, p. 143, Asante passage near note 64. The governor’s demand, the Stool’s significance, leadership of Yaa Asantewaa and the governor’s escape from Kumasi Fort.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh138.ref6** · [Olufunmilayo B. Arewa, Disrupting Africa, chapter 3, Relationships and Accountability](<https://www.imtfi.uci.edu/files/docs/2022/Arewa-Disrupting%20Africa-chapter3.pdf>) · 2026-12-25  
+Research and paraphrase only. Printed pp. 50–51, notes 45–53. The Stool symbolizes unity. British authorities exiled Prempeh in 1896. The governor spoke in Kumasi on 28 March 1900. British annexation followed, but the Asante never surrendered the Stool.
+
+**source.wh138.ref7** · [The Bright Continent: African Art History, chapter 4.6, Kingdom-based art](<https://pressbooks.ulib.csuohio.edu/bright-continent/chapter/chapter-4-6-kingdom-based-art/>) · 2026-12-25  
+Research and paraphrase only. Asante discussion around figure 814. The Golden Stool represents the soul of the nation. It has a throne of its own and no one sits on it.
 
 ## Claim ledger
 
 **claim.wh138.story1** · interpretation · moderate  
-In 1889 Ethiopia’s ruler Menelik II signed an agreement with Italy at Wuchale.  
+Menelik II and an Italian envoy signed the Treaty of Wuchale on 2 May 1889.  
 source.wh138.ref1, source.wh138.ref4
 
 **claim.wh138.story2** · interpretation · moderate  
-The Amharic wording allowed Menelik to ask Italy for help dealing with other governments.  
+Italy treated the use of Italian officials in Ethiopia’s foreign relations as compulsory, while the Amharic text left that decision to Menelik.  
 source.wh138.ref4
 
 **claim.wh138.story3** · interpretation · moderate  
-Regional leaders rallied troops from many parts of Ethiopia.  
+Ethiopian forces defeated Italy’s invading army at Adwa on 1 March 1896.  
 source.wh138.ref1, source.wh138.ref4
 
 **claim.wh138.story4** · interpretation · moderate  
-Across Africa, in the Asante kingdom, a British governor demanded in 1900 that he be allowed to sit on the Golden Stool.  
-source.wh138.ref2, source.wh138.ref5
+In March 1900 the British governor demanded to sit on the Asante Golden Stool at Kumasi.  
+source.wh138.ref5, source.wh138.ref6, source.wh138.ref7
 
 **claim.wh138.story5** · interpretation · moderate  
-Asante forces surrounded the British fort in Kumasi for weeks.  
-source.wh138.ref2, source.wh138.ref3
+The Asante kept the Golden Stool out of British hands despite their military defeat.  
+source.wh138.ref2, source.wh138.ref3, source.wh138.ref4, source.wh138.ref5, source.wh138.ref6
+
+**claim.wh138.clue1** · interpretation · moderate  
+An Italian magazine, 1889 — An illustration celebrates the Wuchale peace treaty. A cross sits inside a star in the upper left corner.  
+source.wh138.ref1, source.wh138.ref2, source.wh138.ref4
+
+**claim.wh138.clue2** · interpretation · moderate  
+A second treaty, 1896 — After the battle at Adwa, Italy and Ethiopia signed a new agreement in Addis Ababa that canceled the first one.  
+source.wh138.ref1, source.wh138.ref2, source.wh138.ref4
+
+**claim.wh138.clue3** · interpretation · moderate  
+The fort’s builders — Ghana’s museum says an Asante king built the first fort at Kumasi. British troops destroyed it in 1874. The fort was rebuilt in 1897.  
+source.wh138.ref1, source.wh138.ref2, source.wh138.ref4
+
+**claim.wh138.clue4** · interpretation · moderate  
+Inside the walls, 1900 — The museum records that Asante forces trapped Britons inside the rebuilt fort for weeks.  
+source.wh138.ref1, source.wh138.ref2, source.wh138.ref4
+
+**claim.wh138.finding** · interpretation · moderate  
+The illustration celebrates a hope for peace. The second treaty came after a war, so “lasting” has to go. Britons held the rebuilt fort during the siege. The first fort belonged to an Asante king, so “always” has to go too.  
+source.wh138.ref1, source.wh138.ref2, source.wh138.ref4
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh138.story1 | source.wh138.ref1 | Passage — Wuchale image, Adwa and Charles Léandre caricature | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh138.story1 | source.wh138.ref4 | Passage — pp. 71–72, article 17 and Adwa campaign | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh138.story2 | source.wh138.ref4 | Passage — pp. 71–72, article 17 and Adwa campaign | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh138.story3 | source.wh138.ref1 | Passage — Wuchale image, Adwa and Charles Léandre caricature | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh138.story3 | source.wh138.ref4 | Passage — pp. 71–72, article 17 and Adwa campaign | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh138.story4 | source.wh138.ref2 | Passage — Kumasi Fort and Military Museum, siege and exile | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh138.story4 | source.wh138.ref5 | Passage — Asante uprising and Golden Stool | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh138.story5 | source.wh138.ref2 | Passage — Kumasi Fort and Military Museum, siege and exile | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh138.story5 | source.wh138.ref3 | Passage — Yaa Asantewaa, British reinforcements and siege | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh138.story1 | source.wh138.ref1, source.wh138.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh138.story2 | source.wh138.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh138.story3 | source.wh138.ref1, source.wh138.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh138.story4 | source.wh138.ref5, source.wh138.ref6, source.wh138.ref7 | See source ledger for passages. Human review pending. |
+| claim.wh138.story5 | source.wh138.ref2, source.wh138.ref3, source.wh138.ref4, source.wh138.ref5, source.wh138.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh138.clue1 | source.wh138.ref1, source.wh138.ref2, source.wh138.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh138.clue2 | source.wh138.ref1, source.wh138.ref2, source.wh138.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh138.clue3 | source.wh138.ref1, source.wh138.ref2, source.wh138.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh138.clue4 | source.wh138.ref1, source.wh138.ref2, source.wh138.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh138.finding | source.wh138.ref1, source.wh138.ref2, source.wh138.ref4 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -96,30 +116,61 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · Two versions of a treaty** · prose  
-In 1889 Ethiopia’s ruler Menelik II signed an agreement with Italy at Wuchale.
+Introduce the dispute through the journey of a letter.
 
 **2 · A choice or an order** · prose  
-The Amharic wording allowed Menelik to ask Italy for help dealing with other governments.
+Trace how two readings of Article 17 affected Ethiopia’s ability to speak for itself.
 
 **3 · The battle of Adwa** · prose  
-Regional leaders rallied troops from many parts of Ethiopia.
+Connect changing alliances and access to supplies to the defense of Ethiopian independence.
 
 **4 · The Golden Stool** · prose  
-Across Africa, in the Asante kingdom, a British governor demanded in 1900 that he be allowed to sit on the Golden Stool.
+Explain why a British demand challenged Asante authority.
 
-**5 · The siege of Kumasi** · prose  
-Asante forces surrounded the British fort in Kumasi for weeks.
+**5 · The siege of Kumasi** · prose · knowledge · prose  
+Compare the two struggles by asking what each side had managed to defend.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 Taking the seat could be a way for the governor to claim the right to rule the Asante.
+
+## Knowledge Card
+
+**The Golden Stool** · The Asante protected a symbol of their unity even as Britain took control of their territory.
+
+- The Stool has its own throne.
+- For the Asante it holds the spirit of their people.
+- The governor made his demand in Kumasi in March 1900.
+- Yaa Asantewaa, Queen Mother of Ejisu, helped lead the resistance.
 
 ## Prototype review
 
-Ethiopian messengers and mounted soldiers converge on the highlands below the ridges of Adwa.
+The approved prototype is preserved in the sign-off record below. This draft adds “How long is always?” to section 5. “How long is always?” uses a native reading activity in module.wh138.evidence. Try to knock down two words. “The treaty brought lasting peace.” “The British always held Kumasi Fort.” Which dates make you doubt “lasting” and “always”? What can you still say about each place?
 
-Put the treaty illustration beside the Kumasi Fort account. Ask why a peace image and a surviving fort each tell only part of what followed.
+**Evidence limits** · Article 17 is paraphrased from an Ethiopian textbook. Italy’s reading is distinguished from the wording, with no claim about intent. UNESCO p. 143 was accessible through indexed text only. The Ghana museum supplies Yaa Asantewaa’s title. No disputed speech is quoted. The painting imagines a meeting during mobilization. The two campaigns illustrate distinct outcomes and cannot stand for all of Africa.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh138.hero · The Golden Stool
+
+#### 1. Reasoning and source basis
+
+Ethiopian messengers and mounted soldiers converge on the highlands below the ridges of Adwa. See source.wh138.ref1, source.wh138.ref4.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined meeting in the highlands near Adwa as Ethiopian forces gathered in 1896. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh138-hero.png) · Git blob 1e57e266feb6433ccd4ab82aaa1463d86b2706db.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+
+Adwa highlands of Tigray, northern Ethiopia, late February 1896, a quiet charged encounter before the battle. A human-scale reconstruction looking along a stony mountain path at a fork. At the heart of the canvas an Ethiopian messenger on foot in a white shamma with a fine woven red border points out a pass to a mounted Ethiopian soldier. The rider, on a compact chestnut horse in profile, leans to listen, his expressive face in half-shadow. A second messenger hurries up the slope behind them. Other Ethiopian horsemen and infantry converge on the two winding paths far below. Men of the Ethiopian highlands with short tightly curled hair, brown skin, varied individual faces, cotton tunics and loose white trousers with woven wraps, simple leather bridles, a few long wood-stock period rifles slung over shoulders, a round dark hide shield. The convergence feels spontaneous. Visible through gaps in the ochre dust are the distinctive jagged volcanic peaks of Adwa, blue mauve ridges receding beyond straw-colored grasses and dark rocks, scattered thorn trees. A shaft of early light breaks over the ridge and catches the white folds of the messenger’s moving cloth and the horse’s mane. Preserve a sweeping asymmetrical panorama with expressive dark foreground stones framing the vista. A singular imagined moment, no identifiable historical portraits, no copied compositions, no modern equipment, no combat or wounds.
+
+#### 4. Draft image
+
+A messenger in white points across a rocky valley as a rider leans toward him. More Ethiopian troops climb winding paths below jagged peaks. Rights and final visual review are pending.
 
 ## Final sign-off
 

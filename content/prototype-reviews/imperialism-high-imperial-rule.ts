@@ -9,13 +9,14 @@ export const wh137Review: LessonPrototypeReview = {
       "sectionId": "section.wh137.story1",
       "kind": "reconstruction",
       "purpose": "A Congolese witness holds a tall empty woven basket beside a visitor’s walking stick.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh137.hero"
     },
     {
-      "sectionId": "section.wh137.story3",
+      "sectionId": "section.wh137.story4",
       "kind": "evidence",
-      "purpose": "Read just the non-graphic basket and payment passages in Casement's report. Compare what one witness saw with the language of diplomatic recognition.",
-      "status": "planned"
+      "purpose": "“What could Casement see?” uses a native reading activity in module.wh137.evidence. Imagine you’re writing a report about the basket. Start one sentence with “Casement saw” and another with “Workers told him.” Which record doesn’t fit either sentence?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

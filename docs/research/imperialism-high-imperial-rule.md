@@ -16,57 +16,75 @@ Provides essential causes for global inequality, resistance, and the First World
 
 ## Source ledger
 
-**source.wh137.ref1** · [The Congo Free State* - Countries - Office of the Historian](<https://history.state.gov/countries/congo-free-state>) · US Department of State, Office of the Historian  
-Creation and recognition of the Congo Free State  
-Diplomatic chronology. Recognition does not prove consent.
+**source.wh137.ref1** · [The Congo Free State* - Countries - Office of the Historian](<https://history.state.gov/countries/congo-free-state>) · 2026-12-25  
+Research and paraphrase only. The US Office of the Historian, sections on recognition and the state’s demise. On 11 September 1885 President Cleveland addressed Leopold as sovereign. Belgium annexed the colony on 15 November 1908 after reports of abuses prompted outrage.
 
-**source.wh137.ref2** · [Correspondence and Report from His Majesty's Consul at Boma Respecting the Administration of the Independent State of the Congo [and Further Correspondence] - Roger Casement - Page №48](<https://bitlit.ru/page/en/roger-casement/correspondence-and-report-from-his-majestys-consul-at-boma-respecting-the-administration-of-the-independent-state-of-the-congo-and-further-corresponde/48>) · Roger Casement, UK consular report, digital transcription  
-Page 48, N N, basket and payment passages  
-Mediated testimony with anonymized people. Compare original printing before quoting.
+**source.wh137.ref2** · [Correspondence and Report from His Majesty's Consul at Boma Respecting the Administration of the Independent State of the Congo [and Further Correspondence] - Roger Casement - Page №48](<https://bitlit.ru/page/en/roger-casement/correspondence-and-report-from-his-majestys-consul-at-boma-respecting-the-administration-of-the-independent-state-of-the-congo-and-further-corresponde/48>) · 2026-12-25  
+Research and paraphrase only. Roger Casement, Inclosure 1 in No. 3, online page 48. N N demonstrates the first load size, gives the number and frequency of deliveries and explains who received the cloth and salt. Cross-checked with the printed extract in ref. 6.
 
-**source.wh137.ref3** · [BOOKLET OF EXHIBITION TEXTS](<https://independance.africamuseum.be/sites/independance.africamuseum.be/files/files/booklet_independance_en.pdf#page=17>) · Royal Museum for Central Africa  
-Exhibition texts, Congo Free State rubber and Colonial Charter categories  
-Resource extraction and separate later colonial classifications. Institutional retrospective.
+**source.wh137.ref3** · [BOOKLET OF EXHIBITION TEXTS](<https://independance.africamuseum.be/sites/independance.africamuseum.be/files/files/booklet_independance_en.pdf#page=17>) · 2026-12-25  
+Research and paraphrase only. Royal Museum for Central Africa, Indépendance !, pp. 14 and 82. The Colonial Charter and subsequent classifications distinguished people by race and status. The chronology records rubber exploitation under Leopold and Belgian annexation in 1908.
 
-**source.wh137.ref4** · [King Leopold’s ghost · The legacy of labour coercion in the DRC](<https://scholar.harvard.edu/files/slowes/files/lowes_montero_voxeu_2017.pdf#page=2>) · Sara Lowes and Eduardo Montero  
-pp. 75–77, concessions, tires, forced collection  
-Confirms armed coercion and industrial demand.
+**source.wh137.ref4** · [King Leopold’s ghost · The legacy of labour coercion in the DRC](<https://scholar.harvard.edu/files/slowes/files/lowes_montero_voxeu_2017.pdf#page=2>) · 2026-12-25  
+Research and paraphrase only. Sara Lowes and Eduardo Montero, pp. 75–78, especially History of the CFS rubber concessions. Rivalries, free trade promises, air-filled tires, 1892 company grants, profit sharing and armed enforcement of rubber quotas.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh137.ref5** · [Roger Casement, Notes on Refugee Tribes Encountered in July 1903, page 47](<https://bitlit.ru/page/en/roger-casement/correspondence-and-report-from-his-majestys-consul-at-boma-respecting-the-administration-of-the-independent-state-of-the-congo-and-further-corresponde/47>) · 2026-12-25  
+Research and paraphrase only. Inclosure 1 in No. 3, opening paragraphs. Five workers stop in a smithy, refugees identify the rubber tax as their reason for leaving, and the first speaker had been hammering iron.
+
+**source.wh137.ref6** · [Consul Casement’s Report, printed extracts, University Library Frankfurt](<https://sammlungen.ub.uni-frankfurt.de/download/pdf/5337376.pdf#page=7>) · 2026-12-25  
+Research and paraphrase only. Facsimile, p. 7, left column, N N’s account. The basket comparison, twenty loads, four deliveries per month, ten days of gathering, reduced load size, chief’s receipt of goods, longer searches for vines and loss of time for growing food.
 
 ## Claim ledger
 
 **claim.wh137.story1** · interpretation · moderate  
-A Congolese man brought out an empty basket to show a visitor how much rubber people in his village had to collect.  
-source.wh137.ref2
+In July 1903 a Congolese ironworker showed Roger Casement an empty basket almost as tall as his walking stick.  
+source.wh137.ref2, source.wh137.ref5, source.wh137.ref6
 
 **claim.wh137.story2** · interpretation · moderate  
-In the 1880s King Leopold II of Belgium persuaded foreign governments to recognize his control over a vast part of central Africa.  
+In 1885 the United States recognized Leopold II as ruler of the Congo Free State.  
 source.wh137.ref1, source.wh137.ref4
 
 **claim.wh137.story3** · interpretation · moderate  
-Manufacturers needed rubber for tires filled with air.  
-source.wh137.ref3, source.wh137.ref4
+From 1892 Leopold granted companies rights to collect rubber in large regions where armed men enforced quotas.  
+source.wh137.ref3, source.wh137.ref4, source.wh137.ref6
 
 **claim.wh137.story4** · interpretation · moderate  
-The man with the basket told the visitor, a British official named Roger Casement, that his village had to deliver its loads four times a month.  
-source.wh137.ref2
+The witness identified as N N told Casement that the chief kept the cloth and salt intended as payment for rubber.  
+source.wh137.ref2, source.wh137.ref5, source.wh137.ref6
 
 **claim.wh137.story5** · interpretation · moderate  
-In 1908 Belgium took over the territory from Leopold.  
-source.wh137.ref3
+In 1908 Belgium took over the Congo Free State as a colony.  
+source.wh137.ref1, source.wh137.ref3, source.wh137.ref4, source.wh137.ref6
+
+**claim.wh137.clue1** · interpretation · moderate  
+A president’s letter — In 1885 the US president wrote to Leopold as ruler of the Congo Free State.  
+source.wh137.ref1, source.wh137.ref2, source.wh137.ref6
+
+**claim.wh137.clue2** · interpretation · moderate  
+A note in parentheses — Casement interrupted his account of N N’s words to compare the basket’s height with his walking stick.  
+source.wh137.ref1, source.wh137.ref2, source.wh137.ref6
+
+**claim.wh137.clue3** · interpretation · moderate  
+An answer about pay — N N said the chief received a length of cloth and a little salt for each large basketful. The collectors received none.  
+source.wh137.ref1, source.wh137.ref2, source.wh137.ref6
+
+**claim.wh137.finding** · interpretation · moderate  
+Casement saw how tall the basket was. He had to ask people where the payment went. The letter shows whose rule the US recognized. It tells us nothing about whether the workers agreed to collect rubber.  
+source.wh137.ref1, source.wh137.ref2, source.wh137.ref6
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh137.story1 | source.wh137.ref2 | Passage — Page 48, N N, basket and payment passages | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh137.story2 | source.wh137.ref1 | Passage — Creation and recognition of the Congo Free State | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh137.story2 | source.wh137.ref4 | Passage — pp. 75–77, concessions, tires, forced collection | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh137.story3 | source.wh137.ref3 | Passage — Exhibition texts, Congo Free State rubber and Colonial Charter categories | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh137.story3 | source.wh137.ref4 | Passage — pp. 75–77, concessions, tires, forced collection | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh137.story4 | source.wh137.ref2 | Passage — Page 48, N N, basket and payment passages | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh137.story5 | source.wh137.ref3 | Passage — Exhibition texts, Congo Free State rubber and Colonial Charter categories | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh137.story1 | source.wh137.ref2, source.wh137.ref5, source.wh137.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh137.story2 | source.wh137.ref1, source.wh137.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh137.story3 | source.wh137.ref3, source.wh137.ref4, source.wh137.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh137.story4 | source.wh137.ref2, source.wh137.ref5, source.wh137.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh137.story5 | source.wh137.ref1, source.wh137.ref3, source.wh137.ref4, source.wh137.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh137.clue1 | source.wh137.ref1, source.wh137.ref2, source.wh137.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh137.clue2 | source.wh137.ref1, source.wh137.ref2, source.wh137.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh137.clue3 | source.wh137.ref1, source.wh137.ref2, source.wh137.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh137.finding | source.wh137.ref1, source.wh137.ref2, source.wh137.ref6 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -90,30 +108,60 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · The size of a basket** · prose  
-A Congolese man brought out an empty basket to show a visitor how much rubber people in his village had to collect.
+Introduce the ironworker who used a basket to explain why people had fled their homes.
 
 **2 · Who claimed the Congo** · prose  
-In the 1880s King Leopold II of Belgium persuaded foreign governments to recognize his control over a vast part of central Africa.
+Explain how a European monarch gained personal control of the Congo Free State.
 
 **3 · A demand for rubber** · prose  
-Manufacturers needed rubber for tires filled with air.
+Trace the link between air-filled tires and forced collection in the forest.
 
-**4 · Days in the forest** · prose  
-The man with the basket told the visitor, a British official named Roger Casement, that his village had to deliver its loads four times a month.
+**4 · Days in the forest** · prose · knowledge · prose  
+Use one witness’s account to follow the cost of the tax in food, time and pay.
 
 **5 · A change of rulers** · prose  
-In 1908 Belgium took over the territory from Leopold.
+Distinguish the end of Leopold’s personal rule from the end of colonial rule.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 A company could hand goods to a chief who kept them instead of paying the workers.
+
+## Knowledge Card
+
+**The ironworker’s empty basket** · A Congolese ironworker used an everyday object to show how a tax in rubber consumed a village’s time.
+
+- The ironworker spoke in a smithy in July 1903.
+- The basket nearly reached the handle of Casement’s walking stick.
+- The village owed twenty loads at each delivery.
+- The witness said gathering twenty loads could take ten days.
 
 ## Prototype review
 
-A Congolese witness holds a tall empty woven basket beside a visitor’s walking stick.
+The approved prototype is preserved in the sign-off record below. This draft adds “What could Casement see?” to section 4. “What could Casement see?” uses a native reading activity in module.wh137.evidence. Imagine you’re writing a report about the basket. Start one sentence with “Casement saw” and another with “Workers told him.” Which record doesn’t fit either sentence?
 
-Read just the non-graphic basket and payment passages in Casement's report. Compare what one witness saw with the language of diplomatic recognition.
+**Evidence limits** · Casement recorded a group interview after the refugees had fled. His report conceals names. The timing and payment details come from N N’s recollection, not a work log. The ten days and four deliveries cannot establish an exact monthly total of days worked. The testimony concerns a government tax and does not identify a particular company. The painting imagines clothing, poses and setting.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh137.hero · The ironworker’s empty basket
+
+#### 1. Reasoning and source basis
+
+A Congolese witness holds a tall empty woven basket beside a visitor’s walking stick. See source.wh137.ref2, source.wh137.ref5, source.wh137.ref6.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined view of the July 1903 interview. The ironworker used an empty basket to show Roger Casement the size of one rubber load. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh137-hero.png) · Git blob 7c74f7035cc83412b5f54fb76c4f7a399f9b5842.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+Congo basin, central Africa, July 1903. A quiet, serious moment of demonstration in the open shade of a village smithy. Paint an imagined reconstruction, no identifiable portrait. At the very center, a Black Congolese adult ironworker in an indigo cotton waist wrap with a muted russet shoulder cloth has crouched behind a single exceptionally tall EMPTY upright woven palm-fiber basket to steady its rim and show the original size of a rubber load. His steady, thoughtful gaze is turned to a visitor. Low seated observer’s perspective, just high enough to clearly see the empty dark oval opening and the contrasting rim lit like honey. Immediately alongside the basket, standing on the same ground, one plain slender dark wooden walking stick whose curved handle is just above the basket's rim. The stick is held upright by a European visitor in a pale linen jacket seated at the right and seen mostly from behind, face obscured. He listens. Strong emphasis on the Congolese speaker, his face, his hand touching the woven edge and the two comparable heights, tightly grouped in the center. Two other adult Congolese workers listen in soft shadow to the left. A small iron hammer at rest in the foreground, rough wooden posts and deep thatch eaves, beyond them a sunlit yard and a haze of lush forest greens. Shafts of warm sun rake across basketry and red earth, subtle lavender reflected light in deep shadows. Human dignity, intimate and unposed. No violence, weapons, uniforms, hats, rubber in basket, lettering or modern objects.
+
+#### 4. Draft image
+
+A Congolese ironworker steadies a tall empty basket beside a visitor’s upright walking stick while two men listen under a thatched roof. Rights and final visual review are pending.
 
 ## Final sign-off
 

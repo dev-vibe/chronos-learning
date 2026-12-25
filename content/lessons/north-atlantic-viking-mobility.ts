@@ -101,7 +101,7 @@ export const wh68Content: AuthoredContentModule = {
               "type": "knowledge",
               "eyebrow": "The missing passenger list",
               "title": "The missing passenger list",
-              "body": "You have four headings for a museum notebook. Match each clue to the heading it best supports. Which heading should you leave blank?\n\nShelter in Newfoundland · Sewing in Newfoundland · Slave trading in Europe · Passengers on the Newfoundland voyage",
+              "body": "Draw four columns in a notebook. Match each clue to the heading it best supports. Which heading should you leave blank?\n\nShelter in Newfoundland · Sewing in Newfoundland · Slave trading in Europe · Passengers on the Newfoundland voyage",
               "items": [
                 {
                   "label": "A small tool",

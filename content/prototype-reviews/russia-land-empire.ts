@@ -15,7 +15,7 @@ export const wh105Review: LessonPrototypeReview = {
     {
       "sectionId": "section.wh105.story4",
       "kind": "evidence",
-      "purpose": "“What can the count prove?” uses a native reading activity in module.wh105.evidence. Test a proposed museum label. It says families willingly sold Beketov 2,471 sable pelts. Check the number, then decide which words you would change. What loss might a family add to the label?",
+      "purpose": "“What can the count prove?” uses a native reading activity in module.wh105.evidence. Suppose a trader claims that families willingly sold Beketov 2,471 sable pelts. Check his arithmetic first. Then check his choice of words. What might a family have lost that never enters his tally?",
       "status": "not-needed"
     }
   ],

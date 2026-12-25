@@ -15,7 +15,7 @@ export const wh88Review: LessonPrototypeReview = {
     {
       "sectionId": "section.wh88.story4",
       "kind": "evidence",
-      "purpose": "“Did the giraffe sail on the fifth voyage?” uses a native reading activity in module.wh88.evidence. A museum needs your help. Should its label say Zheng He brought Bengal’s giraffe home from Africa on his fifth voyage? Test that label. Trace the animal’s journey in words, then trace the fleet’s. Which clue makes the label impossible?",
+      "purpose": "“Did the giraffe sail on the fifth voyage?” uses a native reading activity in module.wh88.evidence. Trace the giraffe’s journey in words, starting with the gift from Bengal. Then trace the fleet’s fifth voyage. Could the animal have been aboard when the ships came home? Find the dates that settle it.",
       "status": "not-needed"
     }
   ],

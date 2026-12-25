@@ -16,52 +16,75 @@ Explains rapid institutional change and its link to later Japanese empire.
 
 ## Source ledger
 
-**source.wh128.ref1** · [The United States and the Opening to Japan](<https://history.state.gov/milestones/1830-1860/opening-to-japan>) · US Department of State, Office of the Historian  
-Perry, coaling stations and gifts  
-US intentions and earlier contacts. Diplomatic retrospective.
+**source.wh128.ref1** · [The United States and the Opening to Japan](<https://history.state.gov/milestones/1830-1860/opening-to-japan>) · 2026-12-25  
+Research and paraphrase only. U.S. Office of the Historian, paragraphs on Dutch and Chinese trade, coaling stations en route to China, Perry’s gifts and the Treaty of Kanagawa. The agreement of 1854 opened Shimoda and Hakodate for supplies and fuel. The commercial treaty followed in 1858.
 
-**source.wh128.ref2** · [charter_oath_1868](<https://afe.easia.columbia.edu/ps/japan/charter_oath_1868.pdf#page=1>) · Columbia University, Asia for Educators  
-Charter Oath, 1868, clause 5  
-Declared purpose of acquiring knowledge. No measure of support.
+**source.wh128.ref2** · [charter_oath_1868](<https://afe.easia.columbia.edu/ps/japan/charter_oath_1868.pdf#page=1>) · 2026-12-25  
+Research and paraphrase only. Columbia University, Asia for Educators, page 1, introduction and article 5. Fifteen-year-old emperor, samurai authors and the declared aim of seeking knowledge worldwide to bolster imperial rule.
 
-**source.wh128.ref3** · [Key Points | Asia for Educators | Columbia University](<https://afe.easia.columbia.edu/main_pop/kpct/kp_1750-1919.htm>) · Columbia University, Asia for Educators  
-Japan and the West, military service, education and Korean relations  
-Timing and institutional shifts. National summary.
+**source.wh128.ref3** · [Key Points | Asia for Educators | Columbia University](<https://afe.easia.columbia.edu/main_pop/kpct/kp_1750-1919.htm>) · 2026-12-25  
+Research and paraphrase only. Columbia University, Asia for Educators, Japan and the West, Meiji Restoration, and Korea sections. Perry’s steamers, loss of trust in the shogunate, centralized education, industrial growth, military conscription and unequal privileges under the 1876 treaty. For 1854 port rights see the more precise distinction in source 1.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh128.ref4** · [Perry in Japan · The Miniature Train [Scroll 7]](<https://library.brown.edu/cds/perry/scroll7_Forkin.html>) · 2026-12-25  
+Research and paraphrase only. Brown University, Matt Forkin, opening paragraphs and comparison of a Japanese scroll with an American expedition account. The quarter-scale train operated at Yokohama, an official gripping the carriage roof, his clothing blowing and the purpose of a display of American technology.
+
+**source.wh128.ref5** · [Express Train to Industrialization: Japan’s First Railway Line](<https://www.nippon.com/en/articles/-/12679>) · 2026-12-25  
+Research and paraphrase only. Kawai Atsushi, “Model Trains” and “British Influences” on the circular track, the Saga model and the choice to keep control of the railway. “Rails Across the Water” records Meiji’s 1872 ride. “Private Expansion and Nationalization” describes the 1880 tunnel built by Japanese engineers.
+
+**source.wh128.ref6** · [End of an Era: Transforming Language and Society in Japan, Korea, and Vietnam, c. 1870–1950](<https://www.cambridge.org/core/journals/european-journal-of-sociology-archives-europeennes-de-sociologie/article/end-of-an-era-transforming-language-and-society-in-japan-korea-and-vietnam-c-18701950/F82649A33D5A3AF7C97BE21E7558C317>) · 2026-12-25  
+Research and paraphrase only. European Journal of Sociology, “Korea,” first two paragraphs. Naval force accompanying the Japanese diplomatic mission to Kanghwa Bay in 1876, trade in Korean ports and the comparison to Perry’s tactics.
 
 ## Claim ledger
 
 **claim.wh128.story1** · interpretation · moderate  
-The American ships carried a little railroad.  
-source.wh128.ref1
+In 1854 Japanese officials rode on the roof of a working model train that Commodore Matthew Perry brought to Yokohama.  
+source.wh128.ref1, source.wh128.ref3, source.wh128.ref4, source.wh128.ref5
 
 **claim.wh128.story2** · interpretation · moderate  
-Steamships could keep going even when the wind died.  
-source.wh128.ref1
+The 1854 Treaty of Kanagawa gave American ships access to two Japanese ports for fuel and supplies.  
+source.wh128.ref1, source.wh128.ref3
 
 **claim.wh128.story3** · interpretation · moderate  
-Many Japanese leaders argued over how to face the foreign powers.  
-source.wh128.ref2, source.wh128.ref3
+In 1868 the new government pledged in the Charter Oath to seek knowledge worldwide to strengthen imperial rule.  
+source.wh128.ref2, source.wh128.ref3, source.wh128.ref5
 
 **claim.wh128.story4** · interpretation · moderate  
-Full-sized trains began carrying passengers between Japanese cities.  
-source.wh128.ref3
+Japan’s government used British engineering help to open the Tokyo–Yokohama railway in 1872 while retaining control of the line.  
+source.wh128.ref3, source.wh128.ref5
 
 **claim.wh128.story5** · interpretation · moderate  
-Perry’s arrival had shown how hard it was to resist a foreign fleet.  
-source.wh128.ref3
+In 1876 Japan backed negotiations with gunboats and obtained special trading rights in Korean ports under the Treaty of Ganghwa.  
+source.wh128.ref1, source.wh128.ref3, source.wh128.ref6
+
+**claim.wh128.clue1** · interpretation · moderate  
+The demonstration, 1854 — During talks over access to ports, Americans assembled and ran the miniature train for Japanese officials. Perry’s gifts also included a telescope and a telegraph.  
+source.wh128.ref1, source.wh128.ref2, source.wh128.ref4, source.wh128.ref5
+
+**claim.wh128.clue2** · interpretation · moderate  
+The fifth promise, 1868 — The last article of the Charter Oath called for a worldwide search for knowledge that could strengthen the emperor’s government.  
+source.wh128.ref1, source.wh128.ref2, source.wh128.ref4, source.wh128.ref5
+
+**claim.wh128.clue3** · interpretation · moderate  
+A tunnel, 1880 — On the line from Kyoto to Ōtsu, Japanese engineers built a railway tunnel through the hills without outside help.  
+source.wh128.ref1, source.wh128.ref2, source.wh128.ref4, source.wh128.ref5
+
+**claim.wh128.finding** · interpretation · moderate  
+Perry wanted the display of American skill to impress the officials deciding his request. Making a skill their own fits the Meiji leaders’ goal. British engineers had helped with Japan’s first line. The tunnel shows what Japanese engineers could later do independently. The oath alone could only tell us what the leaders hoped for.  
+source.wh128.ref1, source.wh128.ref2, source.wh128.ref4, source.wh128.ref5
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh128.story1 | source.wh128.ref1 | Passage — Perry, coaling stations and gifts | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh128.story2 | source.wh128.ref1 | Passage — Perry, coaling stations and gifts | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh128.story3 | source.wh128.ref2 | Passage — Charter Oath, 1868, clause 5 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh128.story3 | source.wh128.ref3 | Passage — Japan and the West, military service, education and Korean relations | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh128.story4 | source.wh128.ref3 | Passage — Japan and the West, military service, education and Korean relations | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh128.story5 | source.wh128.ref3 | Passage — Japan and the West, military service, education and Korean relations | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh128.story1 | source.wh128.ref1, source.wh128.ref3, source.wh128.ref4, source.wh128.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh128.story2 | source.wh128.ref1, source.wh128.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh128.story3 | source.wh128.ref2, source.wh128.ref3, source.wh128.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh128.story4 | source.wh128.ref3, source.wh128.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh128.story5 | source.wh128.ref1, source.wh128.ref3, source.wh128.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh128.clue1 | source.wh128.ref1, source.wh128.ref2, source.wh128.ref4, source.wh128.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh128.clue2 | source.wh128.ref1, source.wh128.ref2, source.wh128.ref4, source.wh128.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh128.clue3 | source.wh128.ref1, source.wh128.ref2, source.wh128.ref4, source.wh128.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh128.finding | source.wh128.ref1, source.wh128.ref2, source.wh128.ref4, source.wh128.ref5 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -85,30 +108,62 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · A train and warships** · prose  
-The American ships carried a little railroad.
+Follow one passenger around a tiny track on the shore of Edo Bay.
 
 **2 · Why the ships needed land** · prose  
-Steamships could keep going even when the wind died.
+Find the weakness in a fleet that could travel without wind.
 
 **3 · The emperor’s new government** · prose  
-Many Japanese leaders argued over how to face the foreign powers.
+Explore how learning from foreign powers could help Japan rely on its own crews.
 
-**4 · A railway big enough to ride** · prose  
-Full-sized trains began carrying passengers between Japanese cities.
+**4 · A railway big enough to ride** · prose · knowledge · prose  
+See who controlled Japan’s first railway and what reform meant for families.
 
 **5 · Pressure on another coast** · prose  
-Perry’s arrival had shown how hard it was to resist a foreign fleet.
+Identify the choice Japan’s leaders made when they had gunboats of their own.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 Learning to run or repair engines would let local crews operate ships themselves.
+
+## Knowledge Card
+
+**Perry’s miniature railway** · The journey from a demonstration track to a railway under Japanese control took eighteen years.
+
+- Perry’s train was built at quarter scale.
+- An official held on to the roof as the train circled the track.
+- A team in Saga tested its own model in 1855.
+- Britain supplied the engines for the Tokyo–Yokohama line.
 
 ## Prototype review
 
-A miniature working steam train draws a crowd of Japanese officials against the dark hulls of Perry’s fleet.
+The approved prototype is preserved in the sign-off record below. This draft adds “Two labels for one engine” to section 4. “Two labels for one engine” uses a native reading activity in module.wh128.evidence. A museum needs two labels for the model train. One reads “Showing off a skill.” The other reads “Making a skill our own.” Match one to Perry’s mission and one to the Meiji government. Which clue shows whether a promise became reality?
 
-Compare Perry's model locomotive with the final article of the Charter Oath. Ask what each side wanted knowledge to achieve.
+**Evidence limits** · The roof ride is attested. The shoreline view, arrangement of the fleet and expressions are imagined. The oath states leaders’ aims and cannot establish popular agreement or a direct influence from Perry’s model. The two museum labels are a sorting exercise. The account ends with the 1876 treaty and leaves annexation and Korean responses for lesson 141.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh128.hero · Perry’s miniature railway
+
+#### 1. Reasoning and source basis
+
+A miniature working steam train draws a crowd of Japanese officials against the dark hulls of Perry’s fleet. See source.wh128.ref1, source.wh128.ref3, source.wh128.ref4, source.wh128.ref5.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined view of Perry’s model railway at Yokohama in 1854. A Japanese scroll and an American account both record the ride on the roof. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh128-hero.png) · Git blob 3a175700aa5fabcf1e74b88dbbf809105837f9b4.
+
+> Yokohama village on the shore of Edo Bay, Japan, a cold windy afternoon in March 1854. A vivid moment of discovery and uneasy diplomacy. Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+View from about waist height across the curve of a tiny temporary circular railway on a level expanse of pale packed earth beside the bay. At the very center, seen side-on moving right, a gleaming knee-high miniature 1850s American steam locomotive on narrow rails, quarter-scale, brass fittings, black flared smokestack, dark red spoked driving wheels, a small tender and one low, enclosed wooden miniature passenger carriage on the left. A dignified Japanese samurai official is seated astride the ROOF of that tiny carriage, firmly holding its edge, knees bent and feet off the ground, an involuntary smile as his sleeves flutter. A curl of white steam caught in sunlight. Distinct clusters of curious Japanese officials in beautifully varied restrained indigo, warm grey and moss silk haori, striped hakama, shaved pates and traditional topknots lean in behind the train with space between them, a few sheathed paired swords at waists. One blue-jacketed American sailor stands to one side. Frame with two cropped backs turned toward the rider at the far edges. Beyond the figures, through a gap, the dark broad hulls of Matthew Perry’s American sidewheel steam frigates anchored in silver water, tall rigged masts, furled sails, black funnels trailing coal smoke, a pale headland receding into pearl haze. Counterpoint of tiny engine and immense fleet. Loose contemporary painterly reconstruction, imaginary people, no recognizable portraits or replicas, no modern railway station, no adult-sized train.
+
+Edit this same panoramic oil painting with a very small correction, retaining the scenery, composition, colors, figure arrangement, landscape format and proportions. Paint out the tiny bearded man at center right seated on the tender immediately behind the miniature train engine. Replace him with a few small lumps of dark coal visible inside the open black tender, with the hems of the existing full-sized onlookers’ dark robes behind that coal tender. The ONLY rider left on the model train is the full-sized Japanese man on the roof. Make the carriage windows dark brown, with faint light reflections, and EMPTY. Keep all full-sized adults unchanged including the seated Japanese man with his hands on the carriage roof, standing sailor to the right, the steam engine, spectators and the ships. No miniature humans. Preserve brushwork. No text or frame.
+
+#### 4. Draft image
+
+A grinning official rides on the roof of a tiny train as onlookers lean in. Two dark paddle steamers lie offshore. Rights and final visual review are pending.
 
 ## Final sign-off
 

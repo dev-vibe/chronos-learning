@@ -9,13 +9,14 @@ export const wh134Review: LessonPrototypeReview = {
       "sectionId": "section.wh134.story1",
       "kind": "reconstruction",
       "purpose": "A fan-tailed pigeon and a long-beaked pigeon stand side by side on a wooden ledge in a Victorian loft.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh134.hero"
     },
     {
-      "sectionId": "section.wh134.story3",
+      "sectionId": "section.wh134.story4",
       "kind": "evidence",
-      "purpose": "Pair Darwin's argument for a common ancestor with the distinction between identifying a disease and curing it. What did each finding actually explain?",
-      "status": "planned"
+      "purpose": "“The blue grandchild and the failed remedy” uses a native reading activity in module.wh134.evidence. Match each clue to one of three questions. Where did the pigeons come from? What caused tuberculosis? What could help doctors detect infection? Then decide whether any clue belongs under a fourth heading, “A cure.”",
+      "status": "not-needed"
     }
   ],
   "productReview": {

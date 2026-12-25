@@ -15,7 +15,7 @@ export const wh73Review: LessonPrototypeReview = {
     {
       "sectionId": "section.wh73.story4",
       "kind": "evidence",
-      "purpose": "“Fix the museum label” uses a native reading activity in module.wh73.evidence. Imagine a museum label that reads, “Six pieces of corn prove people here ate it often before Cahokia grew into a city.” Check the count. Then choose the two clues that tell you whether the timing is right.",
+      "purpose": "“Does the corn come first?” uses a native reading activity in module.wh73.evidence. Which came first, a sharp rise in corn eating or Cahokia’s growth spurt? You find a report of six ancient pieces of corn. Check the count. Then choose the two clues that settle the order of events.",
       "status": "not-needed"
     }
   ],

@@ -9,13 +9,14 @@ export const wh131Review: LessonPrototypeReview = {
       "sectionId": "section.wh131.story1",
       "kind": "reconstruction",
       "purpose": "Women join sheets of signatures at a long wooden table as a great roll of paper grows at one end.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh131.hero"
     },
     {
       "sectionId": "section.wh131.story4",
       "kind": "evidence",
-      "purpose": "Choose one line from the Declaration of Sentiments and a sheet of the New Zealand petition. Compare what a list of grievances and a list of names could accomplish.",
-      "status": "planned"
+      "purpose": "“What would you leave out?” uses a native reading activity in module.wh131.evidence. A museum has room for just two of these three pieces of evidence. Can you show both why women objected to the way laws were made and that women in two New Zealand cities backed a change? Try leaving one piece out.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

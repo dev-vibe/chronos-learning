@@ -16,55 +16,93 @@ Creates the long causal prerequisite for the modern climate crisis.
 
 ## Source ledger
 
-**source.wh130.ref1** · [Fossil Fuels](<https://ourworldindata.org/fossil-fuels?trk=article-ssr-frontend-pulse_little-text-block>) · Our World in Data  
-Global fossil fuel consumption since 1800 and source note  
-Historical fuel mix based on Smil. Reconstructed energy rather than direct air measurements.
+**source.wh130.ref1** · [Fossil Fuels](<https://ourworldindata.org/fossil-fuels?trk=article-ssr-frontend-pulse_little-text-block>) · 2026-12-25  
+Research and paraphrase only. Our World in Data, ‘Global fossil fuel consumption’ and its source note. The global coal, oil and gas series begins in 1800 and draws on Smil’s historical estimates. Coal dominates its opening years.
 
-**source.wh130.ref2** · [Climate change: atmospheric carbon dioxide | NOAA Climate.gov](<https://www.climate.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide>) · NOAA Climate.gov  
-Industrial-era graph and air bubbles in ice cores  
-Atmospheric record and origin of fossil carbon. No individual factory attribution.
+**source.wh130.ref2** · [Climate change: atmospheric carbon dioxide | NOAA Climate.gov](<https://www.climate.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide>) · 2026-12-25  
+Research and paraphrase only. ‘Fossil fuels overwhelm Earth’s natural carbon cycle’ covers ancient plant carbon, the graph from 1750 and uptake by land and sea. The heat discussion explains absorption and re-emission. The ice-core passage gives the preindustrial baseline.
 
-**source.wh130.ref3** · [CO₂ emissions from fossil fuels and land-use change](<https://ourworldindata.org/grapher/co2-fossil-plus-land-use?tab=table&time=1850..2025>) · Our World in Data  
-Stacked annual emissions from fossil fuels and land-use change  
-Separate modeled categories. Do not infer early values from chart labels.
+**source.wh130.ref3** · [CO₂ emissions from fossil fuels and land-use change](<https://ourworldindata.org/grapher/co2-fossil-plus-land-use?tab=table&time=1850..2025>) · 2026-12-25  
+Research and paraphrase only. Our World in Data, table and chart description. The two categories begin in 1850 and are measured in tonnes of CO₂ per year. No early numerical values inferred from the chart.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh130.ref4** · [Why do carbon dioxide emissions weigh more than the fuel they originated from?](<https://www.eia.gov/tools/faqs/faq.php?id=82>) · 2026-12-25  
+Research and paraphrase only. US Energy Information Administration, opening explanation and coal example. One carbon atom joins two oxygen atoms. Their combined mass ratio of 44 to 12 gives 11 grams of CO₂ per 3 grams of carbon fully oxidized.
+
+**source.wh130.ref5** · [Law Dome, Antarctica 2000 Year Ice Core CO₂, CH₄, N₂O and d13C-CO₂ Data](<https://www.ncei.noaa.gov/pub/data/paleo/icecore/antarctica/law/law2018co2.txt>) · 2026-12-25  
+Research and paraphrase only. NOAA NCEI, Rubino et al., CO₂ file. Using age_ice, age_CO2 and CO2ppm, sample DSS 014 gives 1692, 1752 and 278.0 ± 0.6 ppm. DE08 239 gives 1882, 1913 and 301.3 ± 0.6 ppm. Gas dates are estimates.
+
+**source.wh130.ref6** · [Coal and Wales: An Introduction](<https://museum.wales/media/59735/COAL-AND-WALES--An-Introduction-3.pdf>) · 2026-12-25  
+Research and paraphrase only. Amgueddfa Cymru, account of coal formation and mining tools, ‘The Power of Steam’, ‘Coal Power Everywhere’ and the Cardiff docks discussion. Includes the Lewis Merthyr miner with drams around 1890 and Cardiff’s 1862 and 1913 export figures.
+
+**source.wh130.ref7** · [What Makes Steam Locomotive 1385 Work?](<https://npgallery.nps.gov/GetAsset/b35bfd48-8ce8-4a06-84ec-b7d4cfd10d3e#page=19>) · 2026-12-25  
+Research and paraphrase only. US National Register documentation, description and operating diagram for the 1907 locomotive. Hand firing, boiler, expanding steam, pistons and driving wheels support the general mechanism only.
+
+**source.wh130.ref8** · [Revised records of atmospheric trace gases over the last 2000 years from Law Dome, Antarctica](<https://essd.copernicus.org/articles/11/473/2019/index.html>) · 2026-12-25  
+Research and paraphrase only. Rubino et al., Earth System Science Data (2019), discussion of rapid snow accumulation and bubble closure near Figures 2a and 3a. The authors describe modeled mean gas ages and the spread around each date.
+
+**source.wh130.ref9** · [Fossil fuel supply by source](<https://ourworldindata.org/grapher/energy-mix?metric=by_source&overlay=download-data&source=fossil_fuels>) · 2026-12-25  
+Research and paraphrase only. Our World in Data, world chart and unit description. Energy from fossil fuels is expressed in terawatt-hours, including historical estimates from 1800.
+
+**source.wh130.ref10** · [The Carbon Cycle](<https://science.nasa.gov/earth/earth-observatory/the-carbon-cycle/>) · 2026-12-25  
+Research and paraphrase only. NASA Earth Observatory, ‘Changes in the Carbon Cycle’ and land-use discussion. Removing forests for crops reduces storage. Fire releases carbon dioxide and vegetation regrowth removes it.
+
+**source.wh130.ref11** · [Global Carbon Budget 2021](<https://essd.copernicus.org/articles/14/1917/2022/>) · 2026-12-25  
+Research and paraphrase only. Friedlingstein et al., abstract, cumulative emissions discussion and Appendix C on modeling land-use change. Energy statistics and reconstructions of land clearance support separate estimates with substantial land-use uncertainty.
+
+**source.wh130.ref12** · [An Impressionist in Wales](<https://museum.wales/media/50687/An-Impressionist-in-Wales-PDF_compressed.pdf#page=16>) · 2026-12-25  
+Research and paraphrase only. Amgueddfa Cymru, ‘Docks and coal, coal and docks’. Steam locomotives hauled coal from the South Wales coalfield to the docks in the late Victorian period.
 
 ## Claim ledger
 
 **claim.wh130.story1** · interpretation · moderate  
-Bubbles in old ice preserve samples of air from before industrialization.  
-source.wh130.ref2
+Ice at Law Dome in Antarctica preserves air from the mid-1700s.  
+source.wh130.ref2, source.wh130.ref4, source.wh130.ref5, source.wh130.ref6
 
 **claim.wh130.story2** · interpretation · moderate  
-Follow a lump of coal from a mine into the fire beneath a locomotive’s boiler.  
-source.wh130.ref1, source.wh130.ref2
+By the 1840s coal was the main fuel on Britain’s expanding railways.  
+source.wh130.ref4, source.wh130.ref6, source.wh130.ref7, source.wh130.ref12
 
 **claim.wh130.story3** · interpretation · moderate  
-Coal contains carbon from plants that grew long ago.  
-source.wh130.ref1, source.wh130.ref2
+Complete combustion of three grams of carbon produces about eleven grams of carbon dioxide.  
+source.wh130.ref2, source.wh130.ref4, source.wh130.ref6
 
 **claim.wh130.story4** · interpretation · moderate  
-People also cleared forests to make room for fields.  
-source.wh130.ref2, source.wh130.ref3
+Coal exports from Cardiff rose from 2 million tons in 1862 to nearly 11 million in 1913.  
+source.wh130.ref1, source.wh130.ref3, source.wh130.ref6, source.wh130.ref10, source.wh130.ref11
 
 **claim.wh130.story5** · interpretation · moderate  
-Snow that slowly packs into ice traps bubbles.  
-source.wh130.ref2, source.wh130.ref3
+Air samples from Law Dome dated to about 1752 and 1913 contain roughly 278 and 301 parts per million of carbon dioxide, respectively.  
+source.wh130.ref2, source.wh130.ref5, source.wh130.ref8
+
+**claim.wh130.clue1** · interpretation · moderate  
+A · The world in 1800 — The scale uses terawatt-hours, a unit of energy. Coal accounts for almost the entire fossil fuel total at the start of this record.  
+source.wh130.ref1, source.wh130.ref2, source.wh130.ref3, source.wh130.ref5, source.wh130.ref8, source.wh130.ref9, source.wh130.ref11
+
+**claim.wh130.clue2** · interpretation · moderate  
+B · Law Dome sample DE08 239 — The snow fell around 1882. Scientists date the trapped air to about 1913. They found about 301 carbon dioxide molecules per million molecules of dry air.  
+source.wh130.ref1, source.wh130.ref2, source.wh130.ref3, source.wh130.ref5, source.wh130.ref8, source.wh130.ref9, source.wh130.ref11
+
+**claim.wh130.clue3** · interpretation · moderate  
+C · Two columns from 1850 — One column covers fossil fuels and industry, the other changes in land use. Both estimate tonnes of carbon dioxide per year.  
+source.wh130.ref1, source.wh130.ref2, source.wh130.ref3, source.wh130.ref5, source.wh130.ref8, source.wh130.ref9, source.wh130.ref11
+
+**claim.wh130.finding** · interpretation · moderate  
+A tracks fuel energy. B measures concentration in air. C estimates yearly emissions. Plot 301 near 1913, the date of the trapped air. Using 1882 would put the reading 31 years too early. How did the air get inside snow that had fallen decades before?  
+source.wh130.ref1, source.wh130.ref2, source.wh130.ref3, source.wh130.ref5, source.wh130.ref8, source.wh130.ref9, source.wh130.ref11
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh130.story1 | source.wh130.ref2 | Passage — Industrial-era graph and air bubbles in ice cores | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh130.story2 | source.wh130.ref1 | Passage — Global fossil fuel consumption since 1800 and source note | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh130.story2 | source.wh130.ref2 | Passage — Industrial-era graph and air bubbles in ice cores | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh130.story3 | source.wh130.ref1 | Passage — Global fossil fuel consumption since 1800 and source note | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh130.story3 | source.wh130.ref2 | Passage — Industrial-era graph and air bubbles in ice cores | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh130.story4 | source.wh130.ref2 | Passage — Industrial-era graph and air bubbles in ice cores | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh130.story4 | source.wh130.ref3 | Passage — Stacked annual emissions from fossil fuels and land-use change | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh130.story5 | source.wh130.ref2 | Passage — Industrial-era graph and air bubbles in ice cores | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh130.story5 | source.wh130.ref3 | Passage — Stacked annual emissions from fossil fuels and land-use change | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh130.story1 | source.wh130.ref2, source.wh130.ref4, source.wh130.ref5, source.wh130.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh130.story2 | source.wh130.ref4, source.wh130.ref6, source.wh130.ref7, source.wh130.ref12 | See source ledger for passages. Human review pending. |
+| claim.wh130.story3 | source.wh130.ref2, source.wh130.ref4, source.wh130.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh130.story4 | source.wh130.ref1, source.wh130.ref3, source.wh130.ref6, source.wh130.ref10, source.wh130.ref11 | See source ledger for passages. Human review pending. |
+| claim.wh130.story5 | source.wh130.ref2, source.wh130.ref5, source.wh130.ref8 | See source ledger for passages. Human review pending. |
+| claim.wh130.clue1 | source.wh130.ref1, source.wh130.ref2, source.wh130.ref3, source.wh130.ref5, source.wh130.ref8, source.wh130.ref9, source.wh130.ref11 | See source ledger for passages. Human review pending. |
+| claim.wh130.clue2 | source.wh130.ref1, source.wh130.ref2, source.wh130.ref3, source.wh130.ref5, source.wh130.ref8, source.wh130.ref9, source.wh130.ref11 | See source ledger for passages. Human review pending. |
+| claim.wh130.clue3 | source.wh130.ref1, source.wh130.ref2, source.wh130.ref3, source.wh130.ref5, source.wh130.ref8, source.wh130.ref9, source.wh130.ref11 | See source ledger for passages. Human review pending. |
+| claim.wh130.finding | source.wh130.ref1, source.wh130.ref2, source.wh130.ref3, source.wh130.ref5, source.wh130.ref8, source.wh130.ref9, source.wh130.ref11 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -88,30 +126,60 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · Air from another century** · prose  
-Bubbles in old ice preserve samples of air from before industrialization.
+Connect an apparent puzzle about weight to the surviving evidence in Antarctic ice.
 
 **2 · A train burns coal** · prose  
-Follow a lump of coal from a mine into the fire beneath a locomotive’s boiler.
+Follow coal from a Welsh mine onto a railway and distinguish the fuel from the water it heats.
 
 **3 · Carbon leaves the engine** · prose  
-Coal contains carbon from plants that grew long ago.
+Explain why the gas can weigh more than the coal that produced it.
 
-**4 · More than one cause** · prose  
-People also cleared forests to make room for fields.
+**4 · More than one cause** · prose · knowledge · prose  
+Use the scale of trade and a second source of carbon to explain the need for separate records.
 
 **5 · What stayed in the air** · prose  
-Snow that slowly packs into ice traps bubbles.
+Use air trapped in snow to trace the buildup and explain its effect on escaping heat.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 People might clear and burn more forest in the second year.
+
+## Knowledge Card
+
+**The Law Dome ice cores** · The air trapped at Law Dome lets scientists measure how the atmosphere changed as industries burned more coal.
+
+- At Law Dome, a sample of air from around 1752 held about 278 parts per million of carbon dioxide.
+- Snow from 1882 held air dated to about 1913.
+- That later sample contained about 301 parts per million of carbon dioxide.
+- Fuel records and estimates of forest clearing help explain the rise recorded in the ice.
 
 ## Prototype review
 
-A miner raises a lump of coal beneath a shaft of light, with a loaded wagon behind him.
+The approved prototype is preserved in the sign-off record below. This draft adds “Two dates on one piece of ice” to section 4. “Two dates on one piece of ice” uses a native reading activity in module.wh130.evidence. Three graph titles have fallen off. Match A, B and C to fuel energy, yearly emissions and concentration in air. Then decide where to plot the reading of 301 parts per million. Does it belong near 1882 or 1913?
 
-Compare the early portions of the fuel series and NOAA's air record. Mark which graph counts fuel, which counts emissions and which measures concentration.
+**Evidence limits** · The miner and journey are imagined. Cardiff figures describe exports, not combustion. The mass calculation applies to fully burned carbon, not an equal mass of mixed coal. Law Dome readings are rounded individual samples with estimated mean gas ages, not precise annual global averages. These records cannot identify an individual emitter or apportion the rise without other evidence. No isotope-based attribution, temperature estimate or post-1914 trend is claimed.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh130.hero · The Law Dome ice cores
+
+#### 1. Reasoning and source basis
+
+A miner raises a lump of coal beneath a shaft of light, with a loaded wagon behind him. See source.wh130.ref2, source.wh130.ref4, source.wh130.ref5, source.wh130.ref6.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined scene at a South Wales mine around 1890. Miners called small coal wagons like this one drams. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh130-hero.png) · Git blob 23ada8919c0956b036c418c994be6eacc637cbac.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+An imagined quiet moment just outside a hillside drift coal mine in South Wales, Britain around 1890. The viewer is down beside the little tram rails, looking across a wet yard under a rough timber shelter. A single adult Welsh coal miner in worn charcoal cloth cap, blue-grey collarless loose linen shirt with sleeves rolled to the elbows and battered brown waistcoat stands slightly left of centre, waist up, three quarter profile, head tipped down, concentrating. He raises a single angular fist-sized chunk of glossy black coal in one coal-blackened hand at chest height, straight into a narrow, diagonal shaft of pale golden daylight through a gap in the shelter. Catch the silver-blue fractured facets of that coal against the warm light and the grit in his palm. His face and the glinting rock are close together in the centre. Just behind his raised hand on the right, clearly visible in the middle distance, stands a waist-high squat rectangular wooden mine wagon banded with iron on little iron wheels and rails, heaped with similarly angular black coal. Subtle glints in the wet ground, a dark pit entrance to the left, a hazy glimpse of green Welsh valley and distant colliery smoke to far right. Keep the left and right edges broad and loose in the shadow. An intimate industrial landscape with the feeling of a real working day. No modern tools, no hardhat or electric light, no posing for the viewer.
+
+#### 4. Draft image
+
+A miner in a cloth cap studies a piece of coal in a sunbeam beside a wooden wagon heaped with coal. Rights and final visual review are pending.
 
 ## Final sign-off
 

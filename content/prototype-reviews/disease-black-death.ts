@@ -15,7 +15,7 @@ export const wh87Review: LessonPrototypeReview = {
     {
       "sectionId": "section.wh87.story4",
       "kind": "evidence",
-      "purpose": "“Whose tooth was it?” uses a native reading activity in module.wh87.evidence. Check a proposed museum label for Sanmaq’s stone. “DNA from Sanmaq’s tooth links his death to the Black Death in Europe.” Find the mistake and rewrite the label using the strongest evidence you have.",
+      "purpose": "“Whose tooth was it?” uses a native reading activity in module.wh87.evidence. Make two lists. In one, write what we know about Sanmaq himself. In the other, write what we know about people buried near him. Where does the DNA belong? Try explaining Sanmaq’s death without moving a clue from one list to the other.",
       "status": "not-needed"
     }
   ],

@@ -16,55 +16,78 @@ Explains the new scale of productive and destructive capacity before the world w
 
 ## Source ledger
 
-**source.wh136.ref1** · [PEARL STREET CENTRAL STATION](<https://edison.rutgers.edu/images/archive/innovations/EL/PearlStreetHeadnote.pdf#page=4>) · Thomas A. Edison Papers, Rutgers University  
-Pearl Street Central Station, pp. 423–424, Lieb recollection and dynamo room  
-Structural limits, machines and voltage controls. Includes later changes.
+**source.wh136.ref1** · [PEARL STREET CENTRAL STATION](<https://edison.rutgers.edu/images/archive/innovations/EL/PearlStreetHeadnote.pdf#page=4>) · 2026-12-25  
+Research and paraphrase only. Thomas A. Edison Papers, Rutgers University, pp. 423–426, John Lieb’s recollection and Dynamo Room illustration and text. Documents the independent iron frame, concrete footings, six assemblies, approximate weights and lamp ratings, crane, colored indicators, manual controls and test lamps. Page 426 and notes 9 and 11 cover digging delays, customer connections, the summer trial offer and September 4 opening.
 
-**source.wh136.ref2** · [EDISON’S MANUFACTURING OPERATIONS](<https://edison.rutgers.edu/images/archive/innovations/EL/ManufacturingShopsHeadnote.pdf#page=6>) · Thomas A. Edison Papers, Rutgers University  
-Electric Tube Company, opening paragraph  
-Manufacture of underground conductors for New York. Corporate records.
+**source.wh136.ref2** · [EDISON’S MANUFACTURING OPERATIONS](<https://edison.rutgers.edu/images/archive/innovations/EL/ManufacturingShopsHeadnote.pdf#page=6>) · 2026-12-25  
+Research and paraphrase only. Thomas A. Edison Papers, Rutgers University, opening paragraphs on four firms and combined employment. Electric Tube Company, pp. 664–665, documents manufacture of insulated conductors and installation in trenches serving the New York district.
 
-**source.wh136.ref3** · [Edison's Electric Lighting System - Thomas Edison National Historical Park (U.S. National Park Service)](<https://www.nps.gov/edis/year-of-innovation-jan.htm>) · US National Park Service  
-Electric lighting system, first central stations  
-Scale of Edison's companies. Short institutional overview.
+**source.wh136.ref3** · [Edison's Electric Lighting System - Thomas Edison National Historical Park (U.S. National Park Service)](<https://www.nps.gov/edis/year-of-innovation-jan.htm>) · 2026-12-25  
+Research and paraphrase only. Thomas Edison National Historical Park, US National Park Service, opening paragraph on the system of electric lighting and the role of Pearl Street and Edison’s companies in early utility service.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh136.ref4** · [Two-Core Edison Tube](<https://collection.sciencemuseumgroup.org.uk/objects/co8615769>) · 2026-12-25  
+Research and paraphrase only. Science Museum Group, description of the 1882 tube later used in Brisbane. The entry identifies the same type at Pearl Street and describes copper rods, cardboard spacers, bituminous insulation, iron casing and junction boxes.
+
+**source.wh136.ref5** · [Edison Jumbo Enginedriver Dynamo](<https://www.asme.org/about-asme/engineering-history/landmarks/48-edison-jumbo-engine-driver-dynamo>) · 2026-12-25  
+Research and paraphrase only. American Society of Mechanical Engineers, landmark 48, 1882 entry. Explains the elephant nickname, direct coupling to a steam engine without belts, six generators and commercial opening.
+
+**source.wh136.ref6** · [Underground Conductor, US Patent 251,552](<https://edison.rutgers.edu/images/archive/patents/00251552.PDF#page=2>) · 2026-12-25  
+Research and paraphrase only. Thomas A. Edison, December 27, 1881, specification and description of figures 1–2. Explains outgoing and return conductors, pasteboard spacers and asphalt insulation preventing electrical contact between rods or with the outer metal pipe.
+
+**source.wh136.ref7** · [Armington & Sims Steam Engine Used with Edison Jumbo Dynamo, 1882](<https://www.thehenryford.org/collections/explore/artifact/425754>) · 2026-12-25  
+Research and paraphrase only. The Henry Ford, object 30.1505.1, Artifact Details, Material. Lists steel and cast iron for this preserved engine only.
 
 ## Claim ledger
 
 **claim.wh136.story1** · interpretation · moderate  
-Thomas Edison’s team had found a building for a new electric station on Pearl Street in New York City.  
-source.wh136.ref1
+The original second floor of 257 Pearl Street could not support the planned engines and dynamos.  
+source.wh136.ref1, source.wh136.ref5
 
 **claim.wh136.story2** · interpretation · moderate  
-A shopkeeper who wanted electric light could hardly be expected to put a huge engine behind the counter.  
-source.wh136.ref1, source.wh136.ref3
+An independent iron frame supported six engine and dynamo pairs at Pearl Street.  
+source.wh136.ref1, source.wh136.ref3, source.wh136.ref5
 
 **claim.wh136.story3** · interpretation · moderate  
-Inside the station, engines turned machines called generators that produced an electric current.  
-source.wh136.ref1
+Pearl Street used red and blue indicator lamps to alert operators to high and low voltage.  
+source.wh136.ref1, source.wh136.ref5, source.wh136.ref7
 
 **claim.wh136.story4** · interpretation · moderate  
-Electricity also needed a path to each shop.  
-source.wh136.ref2, source.wh136.ref3
+The Electric Tube Company supplied insulated underground conductors for the Pearl Street district.  
+source.wh136.ref1, source.wh136.ref2, source.wh136.ref4, source.wh136.ref6
 
 **claim.wh136.story5** · interpretation · moderate  
-Somewhere under the street a connection breaks, and a whole row of shops goes dark.  
-source.wh136.ref1, source.wh136.ref2, source.wh136.ref3
+In 1882 the company offered district customers a trial with wiring and connection charges waived if they declined permanent service.  
+source.wh136.ref1, source.wh136.ref5
+
+**claim.wh136.clue1** · interpretation · moderate  
+Beneath the engines — The station’s iron columns stood on broad plates. Under the plates lay three feet of solid concrete.  
+source.wh136.ref1, source.wh136.ref2, source.wh136.ref4, source.wh136.ref6
+
+**claim.wh136.clue2** · interpretation · moderate  
+Inside a factory tube — The Electric Tube Company made insulated pipes for Pearl Street. In one surviving example of this design, cardboard spacers hold the copper rods apart. A thick, tar-like mixture fills the gaps.  
+source.wh136.ref1, source.wh136.ref2, source.wh136.ref4, source.wh136.ref6
+
+**claim.wh136.clue3** · interpretation · moderate  
+A clue from the patent — Edison’s design calls for a filling that blocks electric current. Both copper and iron let current pass.  
+source.wh136.ref1, source.wh136.ref2, source.wh136.ref4, source.wh136.ref6
+
+**claim.wh136.finding** · interpretation · moderate  
+Keep the columns. They carry the load down to the concrete. Reject the bare rods touching each other. Current could take a shortcut straight from the outgoing rod to the return rod, bypassing the lamps. The spacers and filling act as insulation, keeping the rods apart from each other and from the iron pipe.  
+source.wh136.ref1, source.wh136.ref2, source.wh136.ref4, source.wh136.ref6
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh136.story1 | source.wh136.ref1 | Passage — Pearl Street Central Station, pp. 423–424, Lieb recollection and dynamo room | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh136.story2 | source.wh136.ref1 | Passage — Pearl Street Central Station, pp. 423–424, Lieb recollection and dynamo room | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh136.story2 | source.wh136.ref3 | Passage — Electric lighting system, first central stations | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh136.story3 | source.wh136.ref1 | Passage — Pearl Street Central Station, pp. 423–424, Lieb recollection and dynamo room | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh136.story4 | source.wh136.ref2 | Passage — Electric Tube Company, opening paragraph | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh136.story4 | source.wh136.ref3 | Passage — Electric lighting system, first central stations | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh136.story5 | source.wh136.ref1 | Passage — Pearl Street Central Station, pp. 423–424, Lieb recollection and dynamo room | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh136.story5 | source.wh136.ref2 | Passage — Electric Tube Company, opening paragraph | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh136.story5 | source.wh136.ref3 | Passage — Electric lighting system, first central stations | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh136.story1 | source.wh136.ref1, source.wh136.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh136.story2 | source.wh136.ref1, source.wh136.ref3, source.wh136.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh136.story3 | source.wh136.ref1, source.wh136.ref5, source.wh136.ref7 | See source ledger for passages. Human review pending. |
+| claim.wh136.story4 | source.wh136.ref1, source.wh136.ref2, source.wh136.ref4, source.wh136.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh136.story5 | source.wh136.ref1, source.wh136.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh136.clue1 | source.wh136.ref1, source.wh136.ref2, source.wh136.ref4, source.wh136.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh136.clue2 | source.wh136.ref1, source.wh136.ref2, source.wh136.ref4, source.wh136.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh136.clue3 | source.wh136.ref1, source.wh136.ref2, source.wh136.ref4, source.wh136.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh136.finding | source.wh136.ref1, source.wh136.ref2, source.wh136.ref4, source.wh136.ref6 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -88,30 +111,59 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · A floor too weak** · prose  
-Thomas Edison’s team had found a building for a new electric station on Pearl Street in New York City.
+Make the size of the station’s machinery tangible.
 
 **2 · Building on Pearl Street** · prose  
-A shopkeeper who wanted electric light could hardly be expected to put a huge engine behind the counter.
+Connect the building work to the advantages of sharing a station.
 
 **3 · Keeping the lamps steady** · prose  
-Inside the station, engines turned machines called generators that produced an electric current.
+Show how station workers responded to changes in demand.
 
-**4 · A factory for wires** · prose  
-Electricity also needed a path to each shop.
+**4 · A factory for wires** · prose · knowledge · prose  
+Trace how specialized factories and street crews linked the station to customers.
 
 **5 · At the shop counter** · prose  
-Somewhere under the street a connection breaks, and a whole row of shops goes dark.
+Use the company’s trial offer to weigh the benefits and risks of shared power.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 I’d check the lamp or wires in that shop because the station is still supplying the neighbors.
+
+## Knowledge Card
+
+**The Pearl Street Jumbo** · Testing a single Jumbo meant finding a way to imitate a whole neighborhood’s demand for power.
+
+- The Jumbo generator took its nickname from a famous circus elephant.
+- A steam engine drove it directly, without a belt.
+- Each engine and generator together weighed about 30 tons.
+- The station’s top floor held 1,000 test lamps.
 
 ## Prototype review
 
-A crew maneuvers a huge generator between new support columns inside the Pearl Street station.
+The approved prototype is preserved in the sign-off record below. This draft adds “Can iron do both jobs?” to section 4. “Can iron do both jobs?” uses a native reading activity in module.wh136.evidence. Imagine a builder who trusts iron. He wants to rest the machines on iron columns and pack bare copper rods tightly together inside iron pipes. Approve one idea and reject the other. What could go wrong?
 
-Read the dynamo-room description against the Electric Tube Company record. Find one problem a stronger building solved and another that insulation solved.
+**Evidence limits** · The lifting scene and shop outage are imagined. The station account describes iron framing. Steel is attested for the preserved Armington & Sims engine, which is not identified here as an opening-day engine. The tube in the museum came from Brisbane and illustrates the design, not a recovered New York specimen. The 1,200 lamps are a rating per unit, not a customer count.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh136.hero · The Pearl Street Jumbo
+
+#### 1. Reasoning and source basis
+
+A crew maneuvers a huge generator between new support columns inside the Pearl Street station. See source.wh136.ref1, source.wh136.ref5.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined installation at Pearl Street, New York, in 1882. The new floor had to carry six generators and their engines. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh136-hero.png) · Git blob 400dae6ecb02da356a73aafe424b6b0e0b7a8078.
+
+> Lower Manhattan, New York City, early summer 1882. Inside the narrow second-floor machine room at 257 Pearl Street, a crew maneuvers an enormous early Edison Jumbo electrical generator between newly fitted iron support columns. An imagined fleeting moment of teamwork as it just clears the column. Close, oblique low view from beside a timber skid. In the center a lean mechanic in rolled-up ivory shirtsleeves, charcoal waistcoat and dark wool trousers braces his boots on the planks and holds out one hand to signal a halt, studying the inch of clearance. To his left two more adult New York riggers in faded blue shirts with braces and small work caps pull taut guide ropes, balancing the huge suspended weight just above the skids. Taut dark chain slings rise from the heavy bedplate to a traveling hoist beam above. The very early dynamo is a broad heavy, chestnut-black rectangular cast iron machine slightly taller than a man, rounded corners, stacked long parallel horizontal cylindrical field magnets, short projecting horizontal shaft with copper collar on near end. Daylight streams through tall many-paned side windows, catches copper and dust in warm amber slashes across a cool slate-blue interior. Dark vertical columns framing the narrow view. Low ceiling, pale plastered brick, timber plank floor, tightly packed industrial space in an adapted commercial building. Original interpretation, no recognizable people, no modern equipment or hard hats. Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+
+#### 4. Draft image
+
+Two workers pull a rope as a third guides a chain-slung generator past an iron column in a sunlit machine room. Rights and final visual review are pending.
 
 ## Final sign-off
 

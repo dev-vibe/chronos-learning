@@ -16,56 +16,69 @@ Explains organized responses to industrial inequality and expanding political pa
 
 ## Source ledger
 
-**source.wh135.ref1** · [Shearers’ Strike 1891 | State Library of Queensland](<https://www.slq.qld.gov.au/about/news-and-media/news/shearers-strike-1891>) · State Library of Queensland  
-Wool prices, piece rate and strikebreakers  
-Queensland dispute and response. No national wage inference.
+**source.wh135.ref1** · [Shearers’ Strike 1891 | State Library of Queensland](<https://www.slq.qld.gov.au/about/news-and-media/news/shearers-strike-1891>) · 2026-12-25  
+Research and paraphrase only. Opening account of wool prices and £1 per hundred sheep, followed by the protected replacements, arrests at Barcaldine and defeat of the strike.
 
-**source.wh135.ref2** · [National Museum of Australia - ALP forms](<https://www.nma.gov.au/defining-moments/resources/alp-forms>) · National Museum of Australia  
-Maritime and shearers' strikes, labor leagues and 1891 election returns  
-Cross-colony organizing and parliamentary leverage. Multiple origins.
+**source.wh135.ref2** · [National Museum of Australia - ALP forms](<https://www.nma.gov.au/defining-moments/resources/alp-forms>) · 2026-12-25  
+Research and paraphrase only. The 1890 maritime strike account describes police helping replacements. The photograph caption directly above “1891 shearers’ strike” identifies the removal of shearers. That section covers Jondaryan and Rockhampton, Logan Downs and racial exclusion, arrests, 22 camps and June hardship. “Formation of the Australian Labor Party” documents separate leagues, 35 of 141 seats and the balance of power.
 
-**source.wh135.ref3** · [The Erfurt Program 1891](<https://www.marxists.org/history/international/social-democracy/1891/erfurt-program-alt.htm>) · German Social Democratic Party via Marxists Internet Archive  
-Opening political struggle and demand 1  
-Socialist position, not a record of implementation.
+**source.wh135.ref3** · [The Erfurt Program 1891](<https://www.marxists.org/history/international/social-democracy/1891/erfurt-program-alt.htm>) · 2026-12-25  
+Research and paraphrase only. The paragraphs on social ownership and political power identify the German party’s aims. Demand 1 proposes equal voting rights for men and women over twenty.
 
-**source.wh135.ref4** · [New Perspectives on Anarchism, Labour and Syndicalism: The Individual, the National and the Transnational](<https://files.libcom.org/files/David_Berry_and_Constance_Bantman%2C_David_Berry%2C_Constance_Bantman_New_perspectives_on_anarchism%2C_labour_and_syndicalism__the_individual%2C_the_national_and_the_transnational.pdf#page=130>) · Berry and Bantman, editors  
-Italian labour organizing, Gori resolution  
-Competing positions on organizing and parliament, not a single view.
-
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh135.ref4** · [New Perspectives on Anarchism, Labour and Syndicalism: The Individual, the National and the Transnational](<https://files.libcom.org/files/David_Berry_and_Constance_Bantman%2C_David_Berry%2C_Constance_Bantman_New_perspectives_on_anarchism%2C_labour_and_syndicalism__the_individual%2C_the_national_and_the_transnational.pdf#page=130>) · 2026-12-25  
+Research and paraphrase only. Chapter 6, “The 1896 London Congress: Epilogue or Prologue?”, printed pp. 113–114, especially note 9 and its preceding paragraph on Gori’s 1895 resolution and advocacy of a general strike.
 
 ## Claim ledger
 
 **claim.wh135.story1** · interpretation · moderate  
-For a sheep shearer in Queensland, reaching the hundredth sheep mattered.  
+Queensland sheep owners proposed cutting the rate of £1 per hundred sheep as wool prices fell.  
 source.wh135.ref1
 
 **claim.wh135.story2** · interpretation · moderate  
-Shearers had formed a union, a group of workers who could bargain together over pay and working conditions.  
-source.wh135.ref1
+At Logan Downs in January 1891, shearers refused a new contract and went on strike to keep their existing rate of pay.  
+source.wh135.ref1, source.wh135.ref2
 
 **claim.wh135.story3** · interpretation · moderate  
-The owners had a way to fight back.  
-source.wh135.ref1
+Police and troops protected nonunion replacements during the 1891 Queensland strike.  
+source.wh135.ref1, source.wh135.ref2
 
 **claim.wh135.story4** · interpretation · moderate  
-Workers in several Australian colonies were also trying to get a say in making laws.  
+The Labor Electoral League won 35 of 141 seats in New South Wales in 1891 and held the balance of power.  
 source.wh135.ref2
 
 **claim.wh135.story5** · interpretation · moderate  
-Workers elsewhere argued about these choices too.  
-source.wh135.ref3, source.wh135.ref4
+Italian anarchist Pietro Gori promoted a general strike in an 1895 resolution opposing reliance on parliamentary politics.  
+source.wh135.ref2, source.wh135.ref3, source.wh135.ref4
+
+**claim.wh135.clue1** · interpretation · moderate  
+Strike photograph · 1891 — The National Museum of Australia identifies the scene as police taking shearers away during the Queensland strike.  
+source.wh135.ref1, source.wh135.ref2
+
+**claim.wh135.clue2** · interpretation · moderate  
+Election result · 1891 — In New South Wales, the Labor Electoral League won 35 of the 141 seats. A majority would take 71.  
+source.wh135.ref1, source.wh135.ref2
+
+**claim.wh135.clue3** · interpretation · moderate  
+Separate elections — Queensland and New South Wales each had its own parliament. Labor groups ran candidates in each colony.  
+source.wh135.ref1, source.wh135.ref2
+
+**claim.wh135.finding** · interpretation · moderate  
+Labor held about a quarter of the seats, and those seats were in a different colony. The union could ask shearers to put down their shears in Queensland. Labor members could bargain over laws in New South Wales. Their votes there gave them no authority over Queensland’s police.  
+source.wh135.ref1, source.wh135.ref2
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh135.story1 | source.wh135.ref1 | Passage — Wool prices, piece rate and strikebreakers | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh135.story2 | source.wh135.ref1 | Passage — Wool prices, piece rate and strikebreakers | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh135.story3 | source.wh135.ref1 | Passage — Wool prices, piece rate and strikebreakers | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh135.story4 | source.wh135.ref2 | Passage — Maritime and shearers' strikes, labor leagues and 1891 election returns | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh135.story5 | source.wh135.ref3 | Passage — Opening political struggle and demand 1 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh135.story5 | source.wh135.ref4 | Passage — Italian labour organizing, Gori resolution | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh135.story1 | source.wh135.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh135.story2 | source.wh135.ref1, source.wh135.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh135.story3 | source.wh135.ref1, source.wh135.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh135.story4 | source.wh135.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh135.story5 | source.wh135.ref2, source.wh135.ref3, source.wh135.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh135.clue1 | source.wh135.ref1, source.wh135.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh135.clue2 | source.wh135.ref1, source.wh135.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh135.clue3 | source.wh135.ref1, source.wh135.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh135.finding | source.wh135.ref1, source.wh135.ref2 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -89,30 +102,59 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · A hundred sheep** · prose  
-For a sheep shearer in Queensland, reaching the hundredth sheep mattered.
+Put a shearer’s earnings at stake in the decision to sign a contract.
 
 **2 · The sheds fall quiet** · prose  
-Shearers had formed a union, a group of workers who could bargain together over pay and working conditions.
+Show why refusing a contract together could work and whom the strikers wanted to exclude.
 
 **3 · The owners fight back** · prose  
-The owners had a way to fight back.
+Explain how the government’s intervention changed which side could afford to wait.
 
-**4 · Workers run for office** · prose  
-Workers in several Australian colonies were also trying to get a say in making laws.
+**4 · Workers run for office** · prose · knowledge · prose  
+Connect distinct colonial campaigns to the bargaining power of a small group of legislators.
 
 **5 · Arguments over how to win** · prose  
-Workers elsewhere argued about these choices too.
+Compare a socialist campaign for political power with an anarchist proposal for a general strike.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 They could offer their votes in exchange for changes that help workers.
+
+## Knowledge Card
+
+**The Queensland shearers’ strike** · Defeats at work helped persuade Australian union organizers to seek a voice in government.
+
+- The going rate in Queensland was £1 for every hundred sheep shorn.
+- Shearers at Logan Downs rejected a new contract in January 1891.
+- By April, some 8,500 strikers had gathered in 22 camps.
+- In neighboring New South Wales, Labor won 35 seats that year.
 
 ## Prototype review
 
-Australian shearers stand outside a timber shed while men hired to replace them approach under guard.
+The approved prototype is preserved in the sign-off record below. This draft adds “Could the shearers give orders now?” to section 4. “Could the shearers give orders now?” uses a native reading activity in module.wh135.evidence. Imagine a newspaper headline announcing a victory. “The shearers won a majority and could now give orders to the police who took them away.” Use the seat count and the place names to find two mistakes.
 
-Compare the photograph of police removing shearers with the 1891 election results. What could a union do at the shed and a representative do in the chamber?
+**Evidence limits** · The painting imagines an encounter. The activity describes the museum caption without inferring the exact location or identity of anyone photographed. The parliamentary bargain and closing wool shipment are hypothetical. Several campaigns shaped Australian Labor. Gori spoke for one anarchist current, and the Erfurt program set out aims.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh135.hero · The Queensland shearers’ strike
+
+#### 1. Reasoning and source basis
+
+Australian shearers stand outside a timber shed while men hired to replace them approach under guard. See source.wh135.ref1.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined encounter during Queensland’s 1891 strike. A mounted guard escorts replacement workers toward a shearing shed. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh135-hero.png) · Git blob 4ac6957a3dae984cb0559f257504006f30782588.
+
+> Central Queensland, Australia, 1891, a wool station in the district around Barcaldine. A still and fraught moment seen just outside a rough timber shearing shed. At centre-left two young adult striking shearers, in a faded indigo rolled-sleeve shirt and a cream sleeveless undershirt, high-waisted dark moleskin trousers, battered broad felt hats, stand idle together in the shed's cool violet shadow. One leans on the split rail fence, the other turns to watch. Across a thin lane of ochre sunlight at centre-right, walking toward them through the dust, a handful of equally weary replacement workers in worn shirts, carrying rolled blanket swags over their shoulders, escorted by a single mounted colonial police trooper in a dark tunic and pale pith helmet on a bay horse. The gaze of the leading newcomer meets the waiting shearer's. Human dignity on both sides. A few heavy fleeced pale merino sheep crowd behind the low rail at lower left. Keep the action clear, candid and asymmetrical. Edges dissolve into the grey weathered shed boards at left and shimmering sunlit grassland with sparse eucalyptus and a pale blue sky at right, level horizon. No violence, no identifiable portraits, an imagined historical reconstruction. Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+
+#### 4. Draft image
+
+Two shearers by a wooden shed and a pen of sheep watch men carrying rolled blankets approach with a mounted guard. Rights and final visual review are pending.
 
 ## Final sign-off
 

@@ -9,13 +9,14 @@ export const wh138Review: LessonPrototypeReview = {
       "sectionId": "section.wh138.story1",
       "kind": "reconstruction",
       "purpose": "Ethiopian messengers and mounted soldiers converge on the highlands below the ridges of Adwa.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh138.hero"
     },
     {
-      "sectionId": "section.wh138.story2",
+      "sectionId": "section.wh138.story5",
       "kind": "evidence",
-      "purpose": "Put the treaty illustration beside the Kumasi Fort account. Ask why a peace image and a surviving fort each tell only part of what followed.",
-      "status": "planned"
+      "purpose": "“How long is always?” uses a native reading activity in module.wh138.evidence. Try to knock down two words. “The treaty brought lasting peace.” “The British always held Kumasi Fort.” Which dates make you doubt “lasting” and “always”? What can you still say about each place?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

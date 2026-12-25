@@ -100,9 +100,9 @@ export const wh79Content: AuthoredContentModule = {
             {
               "id": "module.wh79.evidence",
               "type": "knowledge",
-              "eyebrow": "Two payments, one mixed-up label",
-              "title": "Two payments, one mixed-up label",
-              "body": "Imagine you’re checking this draft museum label, “When crusaders entered Jerusalem, people fled through the streets, paid a tax and traveled safely to Acre.” Use the three records to find where the label goes wrong. What kind of payment belongs in the story of Jerusalem?",
+              "eyebrow": "Which payment belongs in Jerusalem?",
+              "title": "Which payment belongs in Jerusalem?",
+              "body": "Someone has spliced together two journeys. “When crusaders entered Jerusalem, people fled through the streets, paid a tax and traveled safely to Acre.” Where would you cut the sentence in two? Find the payment that belongs with the siege.",
               "items": [
                 {
                   "label": "Fulcher’s history · Jerusalem, 1099",
@@ -132,7 +132,7 @@ export const wh79Content: AuthoredContentModule = {
             {
               "id": "module.wh79.finding",
               "type": "prose",
-              "body": "Stop the label after “streets.” The tax comes from a merchant route out of Damascus 85 years later. For Jerusalem, the letter gives us a different ending. Some survivors were taken captive, and helpers paid ransom to get them out. The records give us no reason to put those survivors on the road to Acre.",
+              "body": "Cut the sentence after “streets.” The tax comes from a merchant route out of Damascus 85 years later. For Jerusalem, the letter gives us a different ending. Some survivors were taken captive, and helpers paid ransom to get them out. The records give us no reason to put those survivors on the road to Acre.",
               "sourceIds": [
                 "source.wh79.ref1",
                 "source.wh79.ref2",
@@ -347,7 +347,7 @@ export const wh79Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh79.finding",
-      "statement": "Stop the label after “streets.” The tax comes from a merchant route out of Damascus 85 years later. For Jerusalem, the letter gives us a different ending. Some survivors were taken captive, and helpers paid ransom to get them out. The records give us no reason to put those survivors on the road to Acre.",
+      "statement": "Cut the sentence after “streets.” The tax comes from a merchant route out of Damascus 85 years later. For Jerusalem, the letter gives us a different ending. Some survivors were taken captive, and helpers paid ransom to get them out. The records give us no reason to put those survivors on the road to Acre.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
