@@ -147,4 +147,12 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'At Dreros, people put a limit on a judge’s power in writing. Would you keep their rule?',
     reasoningSkill: 'Compare a story, a public rule and an argument that anyone could check against the sky.',
   },
+  'lesson.india.buddhist-jain-challenges': {
+    "retrieve": {
+      "lessonId": "lesson.greece.epic-law-and-public-argument",
+      "prompt": "What bothered the Greek poet Xenophanes about the way Homer’s gods behaved?"
+    },
+    "extend": "Try looking at the path through a Jain monk’s eyes. What could he do before the accident the Buddha asks Upali to imagine?",
+    "reasoningSkill": "Use a Jain walking rule to explain how a monk could prevent the accident in a Buddhist story."
+  },
 };
