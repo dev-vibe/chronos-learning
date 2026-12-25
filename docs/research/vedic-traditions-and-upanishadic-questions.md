@@ -1,6 +1,6 @@
 # Vedic Traditions and Upanishadic Questions research and editorial note
 
-> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+> Carlin approved the research direction on 2026-12-24. The prototype was approved the same day. See the product decision below. Earlier decision fields below preserve the original proposal.
 
 ## Owner decision card (Stage 3B)
 
@@ -134,7 +134,7 @@ Web searches across approximately 1976–2026 included “Janaka cows gold”, �
 
 ## Direction approval
 
-Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+Carlin approved the research direction on 2026-12-24. The prototype was approved the same day. See the product decision below.
 
 [Approved packet](https://github.com/dev-vibe/chronos-learning/blob/2854d5e634c9160c1824a0a3ab4709f1faaac42d/docs/research/vedic-traditions-and-upanishadic-questions.md)
 
@@ -204,7 +204,7 @@ Completion versus mastery: Both attempts count. Look for the reasoning in this e
 
 ## Prototype review
 
-Owner decision pending. Media intentions only.
+Prototype approved. Media intentions await implementation.
 
 Opening painting — From just behind a pupil’s shoulder, a herd streams away across the plain. Gold catches the light on the nearest horns. Beyond the moving cattle, scholars turn on the one teacher who has stayed put. Reconstruct the action without inventing coins or a palace.
 
@@ -237,7 +237,7 @@ Independent editorial reader with learner export, feedback, intended section poi
 | words | “The priest’s voice and the fire are one” needs a cue that the teacher links speech to fire in the ceremony. “Has a grip on us” leaves the link to deeds shaping people implicit. “Their talk” fits better than “the two scholars’ argument”. |
 | questions | Q1 is clear and its retries point to the passage. Q2’s “to win the king’s praise” names the desire learners should infer. Ask them to explain how refusing the herd could still come from desire, with an example of their own. |
 
-Distinguished the king’s second offer and clarified the priest’s claim within the ceremony. Kept the named desire in the imagined refusal because applying the teaching to a refusal is the reasoning task. The full text title is in the source record. Two revisions clarified that the priest chants on the king’s behalf and reduced abstract terms. Even the third reader found speech and fire puzzling. Keep this open for Carlin. All three retold the central reversal correctly. Final retelling — This teacher sent his pupil off with a thousand cows with gold on their horns before anyone even asked him a question to see if he deserved them! Then he taught the king that what you want shapes what you do, and if you die still wanting stuff, you might have to live another life. I bet he took the cows when the king offered them again, but I couldn’t figure out how the priest talking into a fire could stop the king from dying. I’d tap Upanishads because I didn’t know what the Vedas were yet. I didn’t need hints for either question. The part about the priest’s words and the fire being one lost me. Does beating death mean the king’s body stays alive forever? That made C look possible for a second, but the last part is about coming back for another life. I guessed the teacher took the cows again, even though it never says. The terminal showed replacement characters. Verified the UTF-8 export uses centered dots.
+Distinguished the king’s second offer and clarified the priest’s claim within the ceremony. Kept the named desire in the imagined refusal because applying the teaching to a refusal is the reasoning task. The full text title is in the source record. Two revisions clarified that the priest chants on the king’s behalf and reduced abstract terms. Even the third reader found speech and fire puzzling. Carry this into the late editorial sweep. All three retold the central reversal correctly. Final retelling — This teacher sent his pupil off with a thousand cows with gold on their horns before anyone even asked him a question to see if he deserved them! Then he taught the king that what you want shapes what you do, and if you die still wanting stuff, you might have to live another life. I bet he took the cows when the king offered them again, but I couldn’t figure out how the priest talking into a fire could stop the king from dying. I’d tap Upanishads because I didn’t know what the Vedas were yet. I didn’t need hints for either question. The part about the priest’s words and the fire being one lost me. Does beating death mean the king’s body stays alive forever? That made C look possible for a second, but the last part is about coming back for another life. I guessed the teacher took the cows again, even though it never says. The terminal showed replacement characters. Verified the UTF-8 export uses centered dots.
 
 ### Kid read (Stage 14C)
 
@@ -277,4 +277,10 @@ Codex • 2026-12-24. Checked in the combined Learn preview. Final media and chi
 | Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
 | Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
 
-Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.
+### Product decision
+
+Carlin approved all 16 playable prototypes on 2026-12-24, including this lesson at [the reviewed revision](https://github.com/dev-vibe/chronos-learning/commit/5aa146b4b523c21d660faf65b40e0fd1ecea42bd). Final media and publication work are authorized. The hosted release check is still pending. The card remains optional.
+
+### Late editorial sweep
+
+Flagged for review with integrated media and layout. Check that the reader can say who chants for whom, distinguish the teacher’s claim about speech and fire from physical immortality, and follow the turn to desire and rebirth. Record the revision, evidence and disposition in the lesson note. Continue production while the review is queued.

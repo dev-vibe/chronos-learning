@@ -49,6 +49,9 @@ export const wh34Review: LessonPrototypeReview = {
     }
   ],
   "productReview": {
-    "state": "pending"
+    "state": "approved",
+    "reviewedBy": "Carlin",
+    "reviewedOn": "2026-12-24",
+    "notes": "Approved with the 16 World History prototypes in PR #145 for final media and publication work. Hosted release check remains separate. Late editorial sweep requested. Check that the reader can say who chants for whom, distinguish the teacher’s claim about speech and fire from physical immortality, and follow the turn to desire and rebirth."
   }
 };
