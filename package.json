@@ -27,7 +27,12 @@
     "test:domain": "vitest run tests/domain tests/content tests/legacy tests/lesson",
     "test:hero-delivery": "node scripts/verify-hero-delivery.mjs",
     "test": "vitest run",
-    "typecheck:chronos": "tsc --noEmit -p tsconfig.chronos.json"
+    "typecheck:chronos": "tsc --noEmit -p tsconfig.chronos.json",
+    "review:art": "node scripts/media/review-openings.mjs",
+    "predev": "npm run review:art",
+    "prebuild": "npm run review:art && npm run review:check",
+    "review:check": "npm run validate:content && npm run typecheck:chronos && tsx scripts/lesson/check-illustrated.ts && npm run lesson:check-questions -- --all && npm run review:walkthrough",
+    "review:walkthrough": "vitest run tests/lesson/illustrated.test.tsx --bail 1"
   },
   "dependencies": {
     "@fontsource/inter": "^5.2.8",

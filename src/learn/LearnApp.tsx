@@ -239,7 +239,7 @@ export function LearnApp({ lessonId, gatewayFactory = createProgressGateway }: {
     let active = true;
     setPrototypeReview(undefined);
     setSectionId(undefined);
-    if (!import.meta.env.DEV || !unlockPreviewLessonsEnabled()) return () => { active = false; };
+    if (!(import.meta.env.DEV || import.meta.env.MODE === 'lesson-review') || !unlockPreviewLessonsEnabled()) return () => { active = false; };
     import('../../content/prototype-reviews').then(({ chronosPrototypeReviews }) => {
       if (active) setPrototypeReview(chronosPrototypeReviews.find((review) => review.lessonId === lessonId));
     });
