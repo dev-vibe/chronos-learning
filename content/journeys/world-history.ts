@@ -64,6 +64,7 @@ export const worldHistoryJourney: Journey = {
         { id: 'entry.world-history.zhou-mandate-and-order', lessonId: 'lesson.china.zhou-mandate-and-order', position: 2, required: true, framing: "Read a king’s orders inside a bronze pot and find the danger in his family’s story of victory." },
         { id: 'entry.world-history.empire-and-deportation', lessonId: 'lesson.assyria.empire-and-deportation', position: 3, required: true, framing: "Read a governor’s plea for help feeding 6,000 prisoners, then follow a family out of a captured city." },
         { id: 'entry.world-history.epic-law-and-public-argument', lessonId: 'lesson.greece.epic-law-and-public-argument', position: 4, required: true, framing: "Follow a rainbow from Homer’s battle scene to a traveling poet who challenged his stories about the gods." },
+        { id: 'entry.world-history.republic-and-expansion', lessonId: 'lesson.rome.republic-and-expansion', position: 5, required: true, framing: "Follow a Roman voter up a narrow platform, then find out why it took two votes to give poorer citizens a chance at a farm." },
       ],
     },
   ],
