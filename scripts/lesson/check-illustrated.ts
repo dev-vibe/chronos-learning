@@ -7,7 +7,7 @@ import { chronosPrototypeReviews } from '../../content/prototype-reviews';
 import { validateLessonGate } from './gate-validation';
 
 const digest = (bytes: Buffer) => createHash('sha256').update(bytes).digest('hex');
-const imageChecks = [];
+const imageChecks: Array<{ id: string; master: string; source: string; fallback: string; path: string }> = [];
 const implementationErrors: string[] = [];
 const releaseChecks: Record<string,string[]> = {};
 const manifest: { assets: { id: string; source: { sha256: string } }[] } =
