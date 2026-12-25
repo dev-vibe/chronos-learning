@@ -1,6 +1,6 @@
 # The Achaemenid Persian Empire research and editorial note
 
-> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+> Carlin approved the research direction on 2026-12-24. The prototype was approved the same day. See the product decision below. Earlier decision fields below preserve the original proposal.
 
 ## Owner decision card (Stage 3B)
 
@@ -115,7 +115,7 @@ Packet prepared 2026-12-24 for [draft PR #134](https://github.com/dev-vibe/chron
 
 ## Direction approval
 
-Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+Carlin approved the research direction on 2026-12-24. The prototype was approved the same day. See the product decision below.
 
 [Approved packet](https://github.com/dev-vibe/chronos-learning/blob/25f0fa7da11e308a1d1573b81127f8377a311c41/docs/research/the-achaemenid-persian-empire.md)
 
@@ -181,7 +181,7 @@ Completion versus mastery: Both attempts count. Look for the reasoning in this e
 
 ## Prototype review
 
-Owner decision pending. Media intentions only.
+Prototype approved. Media intentions await implementation.
 
 Opening painting — Paint the animals bunching and wheeling in the dust as Dakizidda steadies a lead rope and turns toward a supplier with the flour. Let a camel’s great head loom against the pale sky, the others streaming away into the distance. Reconstruct the delivery without assigning the caravan a destination.
 
@@ -254,4 +254,6 @@ Codex • 2026-12-24. Checked in the combined Learn preview. Final media and chi
 | Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
 | Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
 
-Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.
+### Product decision
+
+Carlin approved all 16 playable prototypes on 2026-12-24, including this lesson at [the reviewed revision](https://github.com/dev-vibe/chronos-learning/commit/1f5d7d5767034137d9532b3ebf4d64f5ab77b338). Final media and publication work are authorized. The hosted release check is still pending. The card remains optional.
