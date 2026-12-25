@@ -18,3 +18,16 @@ Use when the owner asks for parallel lesson production. The master is the curren
 **Lesson author** — Receive the canonical ID, nearest available neighbors, approved note and current checkpoint. Follow the runbook from there. Give a twelve-year-old a real problem with stakes, a scene worth picturing and a reason to care. Preserve uncertainty and agency. Pick a distinctive, historically supportable opening painting that works at phone size. Keep final art pending until the prototype decision. Return the PR head, evidence, media plan, checks and open questions.
 
 **Master** — Arrange independent editorial, blind and feedback passes using the [review protocol](review.md). Keep cold readers separate from author conversations. Check content, lesson behavior, chronology and navigation in the integrated reader, including both themes and screen sizes. Report exceptions explicitly. Send the owner a grouped list of direct links and a small set of decisions. Continue using the original lesson PRs and notes as the durable record.
+
+## Late editorial sweep
+
+Approval carries the batch into production, including lessons marked for another look. Keep the specific concern in the lesson research note under **Late editorial sweep**. Use the original PR for follow-up. An unresolved reader question can travel with an approved lesson without holding up its neighbors.
+
+When a flagged lesson first has its artwork and layout integrated, revisit the passage in the actual Learn view. Catch any outstanding flags again at release candidate review. Skip unchanged sections already checked at this revision.
+
+1. Have a fresh reader retell the story and explain the disputed transition before showing the original critique. Test the prompts and wrong-answer guidance. Label agent reads as editorial proxies.
+2. Compare the retelling with the intended meaning and the source passages. Look for an inference that the text or the illustration invites but the sources cannot support.
+3. Inspect the image, caption and surrounding prose at phone and desktop sizes. Distinguish what a reader can infer from the visible material from what only becomes clear in notes. Record any unverified checks.
+4. Record the reviewed revision, concrete evidence and a keep or revise decision in the same note. For a revision, name the smallest supported change and repeat the affected checks under the existing review protocol. Send the owner one concise assessment of changed findings.
+
+A review flag is not a new sign-off. Retain the original approval and the existing hosted release check. Do not clear a flag just because the lesson was approved or merged.
