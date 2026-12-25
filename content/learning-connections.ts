@@ -147,4 +147,12 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'At Dreros, people put a limit on a judge’s power in writing. Would you keep their rule?',
     reasoningSkill: 'Compare a story, a public rule and an argument that anyone could check against the sky.',
   },
+  'lesson.greece.socrates-plato-and-good-life': {
+    "retrieve": {
+      "lessonId": "lesson.greece.epic-law-and-public-argument",
+      "prompt": "In the Greek town of Dreros, what happened to a judge’s decisions if he took the job again too soon?"
+    },
+    "extend": "Socrates would keep asking questions even if a court told him to stop. How could he say that and still refuse to escape?",
+    "reasoningSkill": "Weigh Crito’s worry as a father’s friend against the answer Socrates imagines the Laws giving him."
+  },
 };
