@@ -96,7 +96,7 @@ export const wh91Content: AuthoredContentModule = {
             {
               "id": "module.wh91.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Two voyages, three ports",
               "title": "Two voyages, three ports",
               "body": "Hold both hands out, fingers pointing north. Let your left hand stand for Sumatra and your right for the Malay Peninsula. Leave a gap for the strait. Point first to the port where Nina Chatu worked after the conquest. Then try both routes a merchant avoiding that port could take a generation later. Which route keeps you on the same side?",
               "items": [

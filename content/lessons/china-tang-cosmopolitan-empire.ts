@@ -99,7 +99,7 @@ export const wh64Content: AuthoredContentModule = {
             {
               "id": "module.wh64.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Three commands, how many commanders?",
               "title": "Three commands, how many commanders?",
               "body": "Imagine a map with three frontier districts marked on it. Their names are Pinglu, Fanyang and Hedong. A friend says, “If one commander disobeys the emperor, the other two can stop him.” What would you check before you trusted that plan?",
               "items": [

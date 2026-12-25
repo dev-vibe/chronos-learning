@@ -102,7 +102,7 @@ export const wh118Content: AuthoredContentModule = {
             {
               "id": "module.wh118.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Two captions under review",
               "title": "Two captions under review",
               "body": "A museum has drafted two captions. A says “All Cherokee people agreed to leave.” B says “British soldiers climbed a steep bank.” Which caption does the evidence contradict? Which tells a true but incomplete story? Use two clues for each.",
               "items": [

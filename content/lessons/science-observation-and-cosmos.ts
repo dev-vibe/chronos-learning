@@ -98,7 +98,7 @@ export const wh97Content: AuthoredContentModule = {
             {
               "id": "module.wh97.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "The two half planets",
               "title": "The two half planets",
               "body": "Put these four views in order from October to late December 1610. They’re reconstructed from Galileo’s account and calculations of what Venus looked like. Venus was coming closer to Earth throughout this stretch. Which two views would be hardest to sort if you knew only the shape?",
               "items": [

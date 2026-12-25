@@ -100,7 +100,7 @@ export const wh89Content: AuthoredContentModule = {
             {
               "id": "module.wh89.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Which doorway for the maize?",
               "title": "Which doorway for the maize?",
               "body": "Imagine taking maize to Huánuco Pampa, high in Peru. Trace a possible route from a field to a storehouse. Would you look for a round building or a rectangular one? Find one clue that helps preserve food but can’t settle the choice.",
               "items": [

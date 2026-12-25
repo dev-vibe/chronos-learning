@@ -100,7 +100,7 @@ export const wh115Content: AuthoredContentModule = {
             {
               "id": "module.wh115.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Which cartridges were they?",
               "title": "Which cartridges were they?",
               "body": "A museum needs a caption for a photograph. Someone suggests “The cartridges the 85 men refused at Meerut.” Find two clues that put that claim in doubt. Then decide what the photograph alone would leave out.",
               "items": [

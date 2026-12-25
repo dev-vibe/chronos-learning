@@ -97,7 +97,7 @@ export const wh103Content: AuthoredContentModule = {
             {
               "id": "module.wh103.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Which way did the birds travel?",
               "title": "Which way did the birds travel?",
               "body": "You're drawing trade routes for a museum. Send a silver peso and a Chinese porcelain dish across the Pacific in opposite directions. Give the dish two possible destinations after Acapulco. Should you draw a blue-and-white chocolate jar aboard the ship carrying the dish?",
               "items": [

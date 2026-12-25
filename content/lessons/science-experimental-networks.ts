@@ -98,7 +98,7 @@ export const wh106Content: AuthoredContentModule = {
             {
               "id": "module.wh106.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "What did the beginners see?",
               "title": "What did the beginners see?",
               "body": "You have two records to compare. Could you use them to say that beginners saw the swimmers stop and speed up? Find the change in the instrument, then decide which movements the records say more than one person saw.",
               "items": [

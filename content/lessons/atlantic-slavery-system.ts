@@ -77,7 +77,7 @@ export const wh96Content: AuthoredContentModule = {
             {
               "id": "module.wh96.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Would a sale prove anything?",
               "title": "Would a sale prove anything?",
               "body": "Imagine a buyer can prove he paid for a person he plans to put aboard a ship. Test his proof against both of Afonso’s plans. Which plan still leaves a way for the shipment to go ahead? What else must the buyer obtain?",
               "items": [

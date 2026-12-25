@@ -95,7 +95,7 @@ export const wh101Content: AuthoredContentModule = {
             {
               "id": "module.wh101.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Repair two labels",
               "title": "Repair two labels",
               "body": "A museum has mixed up two dates on its labels. One says “1572 • Wayna Qhapaq dies of smallpox.” The other says “1532 • Last siege of Cusco ends.” Which date belongs to the writers? Which belongs to a capture? Fix both labels using the clues.",
               "items": [

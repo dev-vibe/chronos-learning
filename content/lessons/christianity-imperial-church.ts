@@ -122,7 +122,7 @@ export const wh57Content: AuthoredContentModule = {
             {
               "id": "module.wh57.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "A governor and a congregation",
               "title": "A governor and a congregation",
               "body": "Match two readers to the messages below, each retold in plain words. A governor needs to settle a claim to a building. A church in Caesarea wants to know what its bishop agreed to at Nicaea. Which message would you send each reader? Then spot the word a later council wanted to drop.",
               "items": [

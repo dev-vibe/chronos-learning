@@ -99,7 +99,7 @@ export const wh104Content: AuthoredContentModule = {
             {
               "id": "module.wh104.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Which deal can go ahead?",
               "title": "Which deal can go ahead?",
               "body": "You have three proposals to check. A captain wants to sail a Japanese ship full of plates to another country. A samurai wants to buy imported silk straight from a Chinese merchant in Nagasaki. A Japanese supplier wants to sell plates to the Dutch at Deshima. Match each proposal to a clue. Which two must you stop?",
               "items": [

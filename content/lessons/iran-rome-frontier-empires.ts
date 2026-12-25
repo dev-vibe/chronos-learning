@@ -128,7 +128,7 @@ export const wh54Content: AuthoredContentModule = {
             {
               "id": "module.wh54.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "How high did the earth reach?",
               "title": "How high did the earth reach?",
               "body": "Picture the room with the city wall on your left. Use these clues from the Yale excavation to trace the top of the surviving paintings in the air. Which end of the room lay deepest under the earth?",
               "items": [

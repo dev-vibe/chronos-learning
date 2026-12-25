@@ -99,7 +99,7 @@ export const wh83Content: AuthoredContentModule = {
             {
               "id": "module.wh83.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Did the bird fly all the way?",
               "title": "Did the bird fly all the way?",
               "body": "Trace two journeys. Which two had to reach Iran from China? Choose from the letter, the first horse, the bird design and the tile maker.",
               "items": [

@@ -100,7 +100,7 @@ export const wh66Content: AuthoredContentModule = {
             {
               "id": "module.wh66.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Two donkeys and a nugget",
               "title": "Two donkeys and a nugget",
               "body": "Two loaded donkeys enter Ghana together. One leaves its salt with a local buyer. The other carries its salt out of Ghana. That day a miner in Ghana finds a gold nugget. Under al-Bakri’s rules, what could the king collect? What would he lose if both donkeys went around Ghana instead?",
               "items": [

@@ -100,7 +100,7 @@ export const wh121Content: AuthoredContentModule = {
             {
               "id": "module.wh121.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Find the missing result",
               "title": "Find the missing result",
               "body": "Match each clue to one of three questions. What could officials pay for? What got built? Who stayed well? Then decide which answer is still missing for Sunderland.",
               "items": [

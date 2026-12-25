@@ -99,7 +99,7 @@ export const wh102Content: AuthoredContentModule = {
             {
               "id": "module.wh102.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Which place paid more?",
               "title": "Which place paid more?",
               "body": "Compare two entries from the Kalinjar district in the Ain-i Akbari. Which place had more measured land? Which faced the bigger tax bill? Can you tell which paid more? The figures are rounded.",
               "items": [

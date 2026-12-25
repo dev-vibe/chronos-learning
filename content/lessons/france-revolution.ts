@@ -60,7 +60,7 @@ export const wh119Content: AuthoredContentModule = {
             {
               "id": "module.wh119.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "When could the deputies go home?",
               "title": "When could the deputies go home?",
               "body": "Imagine that a new tax covers every coin the king needs by June 21. Could the deputies go home for good and still keep their promise? Find the words that decide the case.",
               "items": [

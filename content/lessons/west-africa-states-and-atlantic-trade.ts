@@ -100,7 +100,7 @@ export const wh108Content: AuthoredContentModule = {
             {
               "id": "module.wh108.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Repair two museum labels",
               "title": "Repair two museum labels",
               "body": "A museum map puts Dahomey in the west and the kingdom of Benin in the east. Its labels make two sweeping claims. In the west, the king made every sale. In the east, the king ended slavery. Find the clue on each side that proves the label wrong, then try rewriting it.",
               "items": [

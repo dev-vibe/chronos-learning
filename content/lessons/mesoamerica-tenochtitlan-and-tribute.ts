@@ -101,7 +101,7 @@ export const wh86Content: AuthoredContentModule = {
             {
               "id": "module.wh86.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "How many shields do three pictures make?",
               "title": "How many shields do three pictures make?",
               "body": "A reader labels folio 32r “Three shields bought at market.” Check both the number and the word “bought.” What label would you give the page?",
               "items": [

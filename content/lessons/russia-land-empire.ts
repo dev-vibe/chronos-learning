@@ -96,7 +96,7 @@ export const wh105Content: AuthoredContentModule = {
             {
               "id": "module.wh105.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "What can the count prove?",
               "title": "What can the count prove?",
               "body": "Test a proposed museum label. It says families willingly sold Beketov 2,471 sable pelts. Check the number, then decide which words you would change. What loss might a family add to the label?",
               "items": [

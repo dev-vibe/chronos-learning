@@ -104,7 +104,7 @@ export const wh120Content: AuthoredContentModule = {
             {
               "id": "module.wh120.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "What could cross the sea?",
               "title": "What could cross the sea?",
               "body": "Match a danger to each leader. Who feared a return to slavery? Who feared an uprising? Which clue tells you whether Dessalines wanted to send fighters to other islands?",
               "items": [

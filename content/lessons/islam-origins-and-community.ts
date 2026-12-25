@@ -82,7 +82,7 @@ export const wh60Content: AuthoredContentModule = {
             {
               "id": "module.wh60.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Could the scribe have written after 645?",
               "title": "Could the scribe have written after 645?",
               "body": "Read the shelf mark, the library’s code for this early copy of the Qur’an. Identify the three surahs, or chapters, that survive in part. Place the Hijra between the two ends of the lab’s date range. How many years separate it from the later date? Decide whether that date also sets a limit on when the scribe could have written.",
               "items": [

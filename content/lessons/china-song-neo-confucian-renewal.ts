@@ -118,7 +118,7 @@ export const wh75Content: AuthoredContentModule = {
             {
               "id": "module.wh75.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Two papers, one bag of grain",
               "title": "Two papers, one bag of grain",
               "body": "Imagine two students turn in equally fine answers about sharing food. One has practiced being fair. The other has practiced sounding fair. Can you tell which is which? Decide what each clue lets you judge.",
               "items": [

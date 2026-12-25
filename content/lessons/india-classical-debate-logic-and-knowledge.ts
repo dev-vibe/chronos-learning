@@ -96,7 +96,7 @@ export const wh53Content: AuthoredContentModule = {
             {
               "id": "module.wh53.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Why did the river rise?",
               "title": "Why did the river rise?",
               "body": "Around 450 CE, a Nyāya writer named Vātsyāyana discussed a puzzle about a river. Try it with your friend. Where can you keep the clue but throw out the rule, at the hill or at the river?",
               "items": [

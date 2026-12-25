@@ -99,7 +99,7 @@ export const wh85Content: AuthoredContentModule = {
             {
               "id": "module.wh85.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Would a second chain help?",
               "title": "Would a second chain help?",
               "body": "Imagine a second barrier at the mouth of the Golden Horn. Trace both journeys with your right index finger. Which ships would have to cross both chains, and which could avoid them entirely?",
               "items": [

@@ -9,13 +9,14 @@ export const wh123Review: LessonPrototypeReview = {
       "sectionId": "section.wh123.story1",
       "kind": "reconstruction",
       "purpose": "A girl steps out of the mill doorway to join older women streaming past the brick walls in 1836.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh123.hero"
     },
     {
       "sectionId": "section.wh123.story4",
       "kind": "evidence",
-      "purpose": "Put the 1835 wage report beside Harriet's later account. Compare the 1851 bell schedule as a later example of factory time.",
-      "status": "planned"
+      "purpose": "“Can you prove Harriet kept $1.65?” uses a native reading activity in module.wh123.evidence. Try to make $1.65 from two of these records. Keep wages steady and change only the cost of board. Which record measures something else entirely?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

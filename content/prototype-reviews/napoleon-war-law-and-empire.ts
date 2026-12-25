@@ -9,13 +9,14 @@ export const wh122Review: LessonPrototypeReview = {
       "sectionId": "section.wh122.story1",
       "kind": "reconstruction",
       "purpose": "A tailor measures cloth for soldiers’ coats in Magdeburg as French troops pass the open door.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh122.hero"
     },
     {
       "sectionId": "section.wh122.story4",
       "kind": "evidence",
-      "purpose": "Compare Articles 5, 6 and 10–12 of the 1807 constitution. Circle who gained a right and who took on a cost.",
-      "status": "planned"
+      "purpose": "“Who gets to inherit?” uses a native reading activity in module.wh122.evidence. A reader claims Westphalia ended every family advantage. Pick one article that supports a farmer’s claim to equal rights and another that limits family privileges. Which article proves the reader went too far? Who had to pay the soldiers?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

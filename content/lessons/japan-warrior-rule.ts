@@ -99,7 +99,7 @@ export const wh81Content: AuthoredContentModule = {
             {
               "id": "module.wh81.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Which complaint goes with the defense?",
               "title": "Which complaint goes with the defense?",
               "body": "Trace two routes from Ategawa. Match each complaint to either Enman’in or Rokuhara. Then decide which one belongs in the same case file as the steward’s reply.",
               "items": [

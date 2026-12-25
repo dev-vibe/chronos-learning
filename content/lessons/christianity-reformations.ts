@@ -103,7 +103,7 @@ export const wh99Content: AuthoredContentModule = {
             {
               "id": "module.wh99.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Correct the printer’s headline",
               "title": "Correct the printer’s headline",
               "body": "Imagine a printer has set this headline in type for news from the Council of Trent in 1563.\n\n“Bishops order an end to indulgences”\n\nCompare two parts of the bishops’ decree, retold below. Keep the beginning of the headline. What words would you put after “an end to” so that both parts hold true?",
               "items": [

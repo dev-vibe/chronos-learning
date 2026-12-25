@@ -99,7 +99,7 @@ export const wh74Content: AuthoredContentModule = {
             {
               "id": "module.wh74.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "One deposit, two customers",
               "title": "One deposit, two customers",
               "body": "In this imaginary market, two people come to collect the same coins. Follow the receipt. Who should leave with the money, and whose promise would matter if the paper were an early government note?",
               "items": [

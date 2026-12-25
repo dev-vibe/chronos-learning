@@ -99,7 +99,7 @@ export const wh58Content: AuthoredContentModule = {
             {
               "id": "module.wh58.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Why send the keys twice?",
               "title": "Why send the keys twice?",
               "body": "Find the two years when a general sent keys to Justinian. What must have happened in between? Imagine a judge hearing the wine dispute in both years. Which part of the editors’ work could the judge skip?",
               "items": [

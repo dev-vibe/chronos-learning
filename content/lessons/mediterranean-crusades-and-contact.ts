@@ -100,7 +100,7 @@ export const wh79Content: AuthoredContentModule = {
             {
               "id": "module.wh79.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Two payments, one mixed-up label",
               "title": "Two payments, one mixed-up label",
               "body": "Imagine you’re checking this draft museum label, “When crusaders entered Jerusalem, people fled through the streets, paid a tax and traveled safely to Acre.” Use the three records to find where the label goes wrong. What kind of payment belongs in the story of Jerusalem?",
               "items": [

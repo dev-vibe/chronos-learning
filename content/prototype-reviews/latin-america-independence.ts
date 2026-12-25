@@ -9,13 +9,14 @@ export const wh124Review: LessonPrototypeReview = {
       "sectionId": "section.wh124.story1",
       "kind": "reconstruction",
       "purpose": "A former royal officer enters Mexico City under the new army’s three-colored banners in 1821.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh124.hero"
     },
     {
       "sectionId": "section.wh124.story4",
       "kind": "evidence",
-      "purpose": "Compare the 1821 Plan of Iguala's promise of equality with the voting rules summarized for Gran Colombia. Who could actually choose a government?",
-      "status": "planned"
+      "purpose": "“Two shoemakers, one vote?” uses a native reading activity in module.wh124.evidence. Imagine two brothers in Gran Colombia. Both are free Colombian men aged 30. Neither owns land or a building. One rents a workshop and runs his own shoe business. The other works for him by the day. Which brother could vote locally? Can Mexico’s promise of equality settle the question?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

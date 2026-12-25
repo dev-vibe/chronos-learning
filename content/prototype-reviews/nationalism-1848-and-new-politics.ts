@@ -9,13 +9,14 @@ export const wh125Review: LessonPrototypeReview = {
       "sectionId": "section.wh125.story1",
       "kind": "reconstruction",
       "purpose": "An elected delegation faces the standing Prussian king in a high-ceilinged room, April 1849.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh125.hero"
     },
     {
-      "sectionId": "section.wh125.story5",
+      "sectionId": "section.wh125.story4",
       "kind": "evidence",
-      "purpose": "Study the 1849 engraving of the delegation, then the French account of the workshop closure. Locate the power to say no in each case.",
-      "status": "planned"
+      "purpose": "“Who could stop the plan?” uses a native reading activity in module.wh125.evidence. Could Frankfurt’s vote alone make the king emperor? Could organized workers keep the Paris workshops open? For each city, pick the clue that best shows whose decision would stick.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

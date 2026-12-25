@@ -100,7 +100,7 @@ export const wh73Content: AuthoredContentModule = {
             {
               "id": "module.wh73.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Fix the museum label",
               "title": "Fix the museum label",
               "body": "Imagine a museum label that reads, “Six pieces of corn prove people here ate it often before Cahokia grew into a city.” Check the count. Then choose the two clues that tell you whether the timing is right.",
               "items": [

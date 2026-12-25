@@ -100,7 +100,7 @@ export const wh62Content: AuthoredContentModule = {
             {
               "id": "module.wh62.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Which crew waits longer?",
               "title": "Which crew waits longer?",
               "body": "Trace the two wind arrows with your finger. Two imaginary crews have sold their goods in India. Pick the wind that helps them get home to East Africa. If both set sail on January 1, count how many months each crew waits.",
               "items": [

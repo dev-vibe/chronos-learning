@@ -99,7 +99,7 @@ export const wh78Content: AuthoredContentModule = {
             {
               "id": "module.wh78.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "The footprint that was always there",
               "title": "The footprint that was always there",
               "body": "Sort three claims as Aquinas would. Which could reason establish? Which did he take on faith? Which did he reject? Use these clues from his essay.",
               "items": [

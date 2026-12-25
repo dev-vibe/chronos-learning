@@ -98,7 +98,7 @@ export const wh116Content: AuthoredContentModule = {
             {
               "id": "module.wh116.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Which workshop gets the order?",
               "title": "Which workshop gets the order?",
               "body": "Imagine a mill with a working boiler and steam engine, a roomful of raw cotton and an empty spinning floor. Who should get the next order, a boiler maker, a machine builder or a spinner? Use these records from different years to decide what each could supply.",
               "items": [

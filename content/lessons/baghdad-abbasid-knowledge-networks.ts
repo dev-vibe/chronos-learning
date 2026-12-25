@@ -79,7 +79,7 @@ export const wh67Content: AuthoredContentModule = {
             {
               "id": "module.wh67.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "A missing book and a missing name",
               "title": "A missing book and a missing name",
               "body": "Use these clues from the US National Library of Medicine to put the three languages in order. Give each a blue mark if its text survives and a gold mark if we know it only from an account. Whose work would you miss if you went by the name on the Arabic page alone?",
               "items": [

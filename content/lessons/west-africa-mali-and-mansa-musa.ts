@@ -97,7 +97,7 @@ export const wh84Content: AuthoredContentModule = {
             {
               "id": "module.wh84.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Catch three slips in a museum label",
               "title": "Catch three slips in a museum label",
               "body": "A draft label reads, “Musa spoke no Arabic. A map made the year he visited Cairo shows his gold. All three of Timbuktu’s famous mosques already stood then.” Use one clue to fix each sentence.",
               "items": [

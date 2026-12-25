@@ -16,47 +16,83 @@ Creates a concept bridge from revolutionary politics to nation-states and mass m
 
 ## Source ledger
 
-**source.wh125.ref1** · [The Crown of a German Kaiser is presented to Friedrich Wilhelm IV (1849) | German History in Documents and Images](<https://germanhistorydocs.org/en/from-vormaerz-to-prussian-dominance-1815-1866/ghdi%3Aimage-318>) · German History in Documents and Images  
-April 3, 1849, wood engraving and caption  
-Offer, refusal and changing power. The scene cannot disclose private motives.
+**source.wh125.ref1** · [The Crown of a German Kaiser is presented to Friedrich Wilhelm IV (1849) | German History in Documents and Images](<https://germanhistorydocs.org/en/from-vormaerz-to-prussian-dominance-1815-1866/ghdi%3Aimage-318>) · 2026-12-25  
+Research and paraphrase only. Abstract, both paragraphs, and wood engraving. Simson’s April 3 visit, earlier public support for unity and restored royal control. The image shows a seated uniformed ruler above the standing delegates and an outstretched hand.
 
-**source.wh125.ref2** · [Les Ateliers nationaux - Histoire analysée en images et œuvres d’art | http://histoire-image.org/](<https://histoire-image.org/etudes/ateliers-nationaux>) · L’Histoire par l’image  
-Historical context, February to June 21–26, 1848  
-Jobs, elections and repression. Avoid contested counts.
+**source.wh125.ref2** · [Les Ateliers nationaux - Histoire analysée en images et œuvres d’art | http://histoire-image.org/](<https://histoire-image.org/etudes/ateliers-nationaux>) · 2026-12-25  
+Research and paraphrase only. Alexandre Sumpf, Contexte historique, paragraphs 1–4, and Analyse des images, paragraphs 2–4. February revolution, right to work, government wages, recruitment, electoral change, June closure and suppression, Champ de Mars earthworks and work squads.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh125.ref3** · [An Announcement by Friedrich Wilhelm IV on March 21, 1848 (1848) | German History in Documents and Images](<https://germanhistorydocs.org/en/from-vormaerz-to-prussian-dominance-1815-1866/an-announcement-by-frederick-william-iv-march-21-1848>) · 2026-12-25  
+Research and paraphrase only. Abstract, paragraphs 1–3. March fighting, proclamation of unity, black, red and gold armband, and identification of Prince William as the king’s brother and successor.
+
+**source.wh125.ref4** · [April 1849 | Bundesarchiv](<https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/schlaglichter-einer-revolution/april-1849/>) · 2026-12-25  
+Research and paraphrase only. Opening paragraph and account following the gallery. Simson’s presidency, April 3 evasive response, April 14 joint appeal of 28 states, the king’s understanding of divine right and final refusal on April 28.
+
+**source.wh125.ref5** · [Revolution and the National Assembly in Frankfurt am Main 1848/1849 | German Bundestag](<https://www.bundestag.de/en/parliament/history/parliamentarism/1848>) · 2026-12-25  
+Research and paraphrase only. Opening overview, The German National Assembly in Frankfurt am Main, Creation of parliamentary groups and Fundamental rights and the Imperial Constitution. Elections, May meeting, competing plans and the emperor’s and legislature’s proposed powers.
+
+**source.wh125.ref6** · [Juni 1849 | Bundesarchiv](<https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/schlaglichter-einer-revolution/juni-1849/>) · 2026-12-25  
+Research and paraphrase only. First five paragraphs following the gallery. Move to Stuttgart, soldiers blocking the remaining assembly on June 18 and Prince William’s command of troops in the Palatinate.
+
+**source.wh125.ref7** · [Vor 150 Jahren – Eröffnung des deutschen Reichstages am 21. März 1871 | Deutscher Bundestag](<https://www.bundestag.de/resource/blob/827942/Eroeffnung-Reichstag.pdf>) · 2026-12-25  
+Research and paraphrase only. Wissenschaftliche Dienste, Nr. 04/21, page 1 final paragraphs and page 2 opening paragraphs. Simson’s repeat mission to Versailles, William’s December 1870 response citing princely consent, parliamentary ratification and the January 1871 proclamation.
 
 ## Claim ledger
 
 **claim.wh125.story1** · interpretation · moderate  
-In April 1849 a group of visitors came to Berlin with an offer for the king of Prussia.  
-source.wh125.ref1
+On April 3, 1849, Frederick William IV gave the Frankfurt delegation no firm answer to its offer of the imperial crown.  
+source.wh125.ref1, source.wh125.ref3, source.wh125.ref4
 
 **claim.wh125.story2** · interpretation · moderate  
-A year earlier, uprisings had swept across Europe.  
-source.wh125.ref2
+In February 1848 the new French republic opened National Workshops to give paid work to unemployed workers and craftspeople.  
+source.wh125.ref2, source.wh125.ref5
 
 **claim.wh125.story3** · interpretation · moderate  
-The number of people needing jobs grew.  
+The June 21, 1848 announcement closing the National Workshops triggered an uprising in Paris that troops suppressed.  
 source.wh125.ref2
 
 **claim.wh125.story4** · interpretation · moderate  
-In Paris, workers had learned how little power they had over the new government.  
-source.wh125.ref1
+The Frankfurt assembly’s March 1849 constitution gave a hereditary emperor power to appoint the government and a parliament power over the budget.  
+source.wh125.ref3, source.wh125.ref5
 
 **claim.wh125.story5** · interpretation · moderate  
-The king of Prussia challenged the right of the elected Frankfurt assembly to offer him a crown.  
-source.wh125.ref1
+Frederick William IV finally rejected the crown on April 28, 1849, disputing an elected parliament’s authority to confer it.  
+source.wh125.ref1, source.wh125.ref3, source.wh125.ref4, source.wh125.ref6, source.wh125.ref7
+
+**claim.wh125.clue1** · interpretation · moderate  
+Berlin · The 1849 engraving — A spokesman stretches out an empty hand. The delegates stand below the steps of a throne where the king sits in uniform.  
+source.wh125.ref1, source.wh125.ref2, source.wh125.ref4
+
+**claim.wh125.clue2** · interpretation · moderate  
+Berlin · The wait — On April 14, eleven days after the visit, 28 smaller German states publicly urged the king to accept. They were still waiting for his decision.  
+source.wh125.ref1, source.wh125.ref2, source.wh125.ref4
+
+**claim.wh125.clue3** · interpretation · moderate  
+Paris · The work crews — The workshops organized men into squads of eleven. Many workers also served in the National Guard.  
+source.wh125.ref1, source.wh125.ref2, source.wh125.ref4
+
+**claim.wh125.clue4** · interpretation · moderate  
+Paris · The orders — The government announced the closure on June 21. By June 26, General Cavaignac’s troops had put down the uprising.  
+source.wh125.ref1, source.wh125.ref2, source.wh125.ref4
+
+**claim.wh125.finding** · interpretation · moderate  
+The wait and the orders give the strongest clues. The throne shows how the artist pictured rank. The appeal eleven days later shows the vote alone could not make the king emperor. In Paris the government had troops to enforce its decision, even against organized resistance.  
+source.wh125.ref1, source.wh125.ref2, source.wh125.ref4
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh125.story1 | source.wh125.ref1 | Passage — April 3, 1849, wood engraving and caption | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh125.story2 | source.wh125.ref2 | Passage — Historical context, February to June 21–26, 1848 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh125.story3 | source.wh125.ref2 | Passage — Historical context, February to June 21–26, 1848 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh125.story4 | source.wh125.ref1 | Passage — April 3, 1849, wood engraving and caption | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh125.story5 | source.wh125.ref1 | Passage — April 3, 1849, wood engraving and caption | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh125.story1 | source.wh125.ref1, source.wh125.ref3, source.wh125.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh125.story2 | source.wh125.ref2, source.wh125.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh125.story3 | source.wh125.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh125.story4 | source.wh125.ref3, source.wh125.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh125.story5 | source.wh125.ref1, source.wh125.ref3, source.wh125.ref4, source.wh125.ref6, source.wh125.ref7 | See source ledger for passages. Human review pending. |
+| claim.wh125.clue1 | source.wh125.ref1, source.wh125.ref2, source.wh125.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh125.clue2 | source.wh125.ref1, source.wh125.ref2, source.wh125.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh125.clue3 | source.wh125.ref1, source.wh125.ref2, source.wh125.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh125.clue4 | source.wh125.ref1, source.wh125.ref2, source.wh125.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh125.finding | source.wh125.ref1, source.wh125.ref2, source.wh125.ref4 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -80,30 +116,59 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · An unwanted crown** · prose  
-In April 1849 a group of visitors came to Berlin with an offer for the king of Prussia.
+Set up the puzzle of a king who publicly backed German unity yet hesitated to lead a united Germany.
 
 **2 · Paris promises work** · prose  
-A year earlier, uprisings had swept across Europe.
+Show what the right to work could mean to a family in revolutionary Paris.
 
 **3 · The workshops close** · prose  
-The number of people needing jobs grew.
+Trace how an election changed the prospects of workers who depended on the republic.
 
-**4 · A parliament in Frankfurt** · prose  
-In Paris, workers had learned how little power they had over the new government.
+**4 · A parliament in Frankfurt** · prose · knowledge · prose  
+Explore how supporters of German unity disagreed about who should govern.
 
 **5 · Who could make an emperor** · prose  
-The king of Prussia challenged the right of the elected Frankfurt assembly to offer him a crown.
+Explain why an elected parliament’s choice failed in 1849 and why Simson’s second mission went differently.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 The assembly could stop a tax even if the king wanted it.
+
+## Knowledge Card
+
+**Eduard Simson** · Simson’s two missions show how much the support of German rulers mattered to unification.
+
+- Simson became president of the Frankfurt assembly in December 1848.
+- His first mission took him to the royal palace in Berlin.
+- He led the second delegation to Versailles in France.
+- William had commanded Prussian troops against revolutionaries in 1849.
 
 ## Prototype review
 
-An elected delegation faces the standing Prussian king in a high-ceilinged room, April 1849.
+The approved prototype is preserved in the sign-off record below. This draft adds “Who could stop the plan?” to section 4. “Who could stop the plan?” uses a native reading activity in module.wh125.evidence. Could Frankfurt’s vote alone make the king emperor? Could organized workers keep the Paris workshops open? For each city, pick the clue that best shows whose decision would stick.
 
-Study the 1849 engraving of the delegation, then the French account of the workshop closure. Locate the power to say no in each case.
+**Evidence limits** · The opening imagines a standing greeting. The period engraving used in the activity shows the king seated. Neither image establishes private motives. The account distinguishes the April 3 response from the April 28 refusal, avoids contested casualty figures and treats the tax question as hypothetical.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh125.hero · Eduard Simson
+
+#### 1. Reasoning and source basis
+
+An elected delegation faces the standing Prussian king in a high-ceilinged room, April 1849. See source.wh125.ref1, source.wh125.ref3, source.wh125.ref4.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined greeting at the royal palace in Berlin on April 3, 1849. Eduard Simson leads the delegation from Frankfurt. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh125-hero.png) · Git blob 5b34319b31f715481e9da7a5e1d2d66848ec2aa5.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame. Berlin Royal Palace, Prussia, noon on 3 April 1849. Imagine the first greeting of the Frankfurt parliament deputation, before the speech, in the grand high-ceilinged Baroque Knights Hall. Paint the charged instant from just behind the left shoulder of a delegate. A close-knit group of German civilian men in immaculate 1849 black formal tailcoats and contrasting ivory waistcoats, high white cravats, some with contemporary sideburns, stand bareheaded to the left. Near center left their young middle-aged spokesman steps forward making one modest open palm gesture as he meets the gaze of the standing Prussian king near center right across a short but distinct sliver of sunlit parquet. The stocky middle-aged king with receding hairline and short sideburns stands upright alone at the low step in dark Prussian blue military tunic, red collar, diagonal pale orange silk sash and silver breast star. An empty carved ceremonial seat behind him and two uniformed courtiers well back in shadow. A high bank of luminous windows at left, deep red silk canopy with gilded tassels high on right, silvery glints off a distant display of fine silver urns, spatially grand vertical fluted moldings. Cold spring sunlight falling across the faces, pearl-grey and honey-gold reflections against decisive black shapes. Intimate human tension, restrained gestures. A verbal offer only, no visible crown, no exchange of objects, no posed group, no likenesses of identifiable individuals, no exact copy of any engraving.
+
+#### 4. Draft image
+
+A delegate in a black coat extends an open hand toward the uniformed Prussian king standing beside a gilded throne in a sunlit hall. Rights and final visual review are pending.
 
 ## Final sign-off
 

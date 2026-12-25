@@ -102,7 +102,7 @@ export const wh100Content: AuthoredContentModule = {
             {
               "id": "module.wh100.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Where did the food get stuck?",
               "title": "Where did the food get stuck?",
               "body": "Imagine taking a basket of food to the island in 1521. At the bridge, would you go on foot or by canoe? Find a risk on your route. Then look back at 1520. Why might even a successful delivery have failed to save someone?",
               "items": [

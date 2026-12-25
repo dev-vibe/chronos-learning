@@ -105,7 +105,7 @@ export const wh95Content: AuthoredContentModule = {
             {
               "id": "module.wh95.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Fix the map key",
               "title": "Fix the map key",
               "body": "Picture the Americas on the left, Europe and Africa on the right. Trace each crossing with a finger. Which arrow points east? Give the three westbound arrows separate labels to show what was grown on purpose, what spread by accident and who was forced to travel.",
               "items": [

@@ -94,7 +94,7 @@ export const wh109Content: AuthoredContentModule = {
             {
               "id": "module.wh109.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Put the poem on trial",
               "title": "Put the poem on trial",
               "body": "Which part of the emperor’s account describes an action, and which judges the herders? Pick the word in A or B that you would challenge. Use C and D to make your case.",
               "items": [

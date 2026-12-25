@@ -9,13 +9,14 @@ export const wh126Review: LessonPrototypeReview = {
       "sectionId": "section.wh126.story1",
       "kind": "reconstruction",
       "purpose": "Chinese officials oversee the surrender of wooden opium chests on the Guangdong coast in 1839.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh126.hero"
     },
     {
       "sectionId": "section.wh126.story4",
       "kind": "evidence",
-      "purpose": "Read the verbs in Articles II and III of the Treaty of Nanjing. Who could settle, appoint officials or govern?",
-      "status": "planned"
+      "purpose": "“Could a consul cancel the tax?” uses a native reading activity in module.wh126.evidence. Imagine a British merchant in Shanghai asking a British official called a consul to cancel a Chinese tax the merchant owes on tea. Read these clues from the treaty. Which verb might make the merchant think the consul had that power? Which clue settles the case?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

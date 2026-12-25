@@ -96,7 +96,7 @@ export const wh111Content: AuthoredContentModule = {
             {
               "id": "module.wh111.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Which clue gives away the year?",
               "title": "Which clue gives away the year?",
               "body": "Imagine you find three undated notes comparing the two petitions. Find the one note that belongs only to 1777. Then pick the note that turns a belief about freedom into a rule a lawmaker could put to a vote.",
               "items": [

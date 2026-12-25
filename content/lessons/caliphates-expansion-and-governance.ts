@@ -59,7 +59,7 @@ export const wh65Content: AuthoredContentModule = {
             {
               "id": "module.wh65.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Could this dinar have paid the tax that year?",
               "title": "Could this dinar have paid the tax that year?",
               "body": "Decide whether to keep this museum label or replace it. “An Egyptian taxpayer could have used this dinar the year the governor issued the order.” Compare the dates. Who ordered the tax, and who chose the coin design?",
               "items": [

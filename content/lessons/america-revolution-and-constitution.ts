@@ -98,7 +98,7 @@ export const wh113Content: AuthoredContentModule = {
             {
               "id": "module.wh113.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "A seat or a visit?",
               "title": "A seat or a visit?",
               "body": "Imagine finding a record of Lenape delegates speaking to Congress. Does that prove they held seats as lawmakers? Sort the clues into a possibility, a counting rule and a federal power. Which clue tells you what to look for next?",
               "items": [

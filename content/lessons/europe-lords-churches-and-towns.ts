@@ -95,7 +95,7 @@ export const wh76Content: AuthoredContentModule = {
             {
               "id": "module.wh76.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Which two demands can you challenge?",
               "title": "Which two demands can you challenge?",
               "body": "Which two demands below break a written rule? Find the words that protect each person.\n\n1. A Boldon booth builder must help put up a stall.\n2. A Lorris resident must pay to measure grain she grew.\n3. A Lorris family must take the king’s wine to a city other than Orléans.\n4. A member of St Omer’s guild who lives outside town must pay a toll at Gravelines.",
               "items": [

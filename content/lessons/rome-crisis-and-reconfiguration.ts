@@ -108,7 +108,7 @@ export const wh55Content: AuthoredContentModule = {
             {
               "id": "module.wh55.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "A silver coin from Milan",
               "title": "A silver coin from Milan",
               "body": "The Ashmolean Museum has a silver coin barely more than a centimeter across. It was made in Italy while Odoacer was king. Whose face would you expect to find on it? Follow the two cities through time, then try to explain the name on the coin.",
               "items": [

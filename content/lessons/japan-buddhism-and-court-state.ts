@@ -97,7 +97,7 @@ export const wh63Content: AuthoredContentModule = {
             {
               "id": "module.wh63.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Three dates for one Buddha",
               "title": "Three dates for one Buddha",
               "body": "A museum label says the Great Buddha was cast in 752. Check it against Tōdai-ji’s history. Match 743, 749 and 752 to the three events below. Which date belongs on the label?",
               "items": [

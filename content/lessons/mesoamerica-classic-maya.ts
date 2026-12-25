@@ -101,7 +101,7 @@ export const wh56Content: AuthoredContentModule = {
             {
               "id": "module.wh56.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "One stone, two dates",
               "title": "One stone, two dates",
               "body": "Put these Long Counts in order. Compare numbers from the left. At the first difference, the smaller number comes first. Which Caracol event falls near the start of Tikal’s gap? What could ashes from a cooking fire dated to that gap tell you?",
               "items": [

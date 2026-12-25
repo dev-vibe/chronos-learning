@@ -102,7 +102,7 @@ export const wh107Content: AuthoredContentModule = {
             {
               "id": "module.wh107.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "The extra day",
               "title": "The extra day",
               "body": "Imagine a collector brings two bills after 1689. Bill A is a new tax for ships, ordered by the king alone. Bill B continues a tax Parliament approved through Saturday. The collector wants one last payment for Sunday. Which bills can you challenge? Find the words that decide each case.",
               "items": [

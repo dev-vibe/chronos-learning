@@ -94,7 +94,7 @@ export const wh69Content: AuthoredContentModule = {
             {
               "id": "module.wh69.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Who needs a drink of water?",
               "title": "Who needs a drink of water?",
               "body": "One of these writers challenged a claim about what fire can do alone. The other challenged a ban on studying old books. Match each writer to his argument. Then place the water clue with one of them. What does the water stand for?",
               "items": [

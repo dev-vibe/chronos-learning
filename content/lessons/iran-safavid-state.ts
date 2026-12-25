@@ -96,7 +96,7 @@ export const wh98Content: AuthoredContentModule = {
             {
               "id": "module.wh98.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Catch two mistakes at the market gate",
               "title": "Catch two mistakes at the market gate",
               "body": "Stand at the market gate facing the royal mosque. A guide says the palace is on your left and the painting behind you shows Abbas defeating the Ottomans. Check both claims. Which way are you facing, and what should the guide say?",
               "items": [

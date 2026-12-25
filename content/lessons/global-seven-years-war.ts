@@ -98,7 +98,7 @@ export const wh112Content: AuthoredContentModule = {
             {
               "id": "module.wh112.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Which fort is missing?",
               "title": "Which fort is missing?",
               "body": "Build a map key in your head. Use a flag for territory, a tower for a fort and a crate for a trading post. One French merchant wants to add a new tower beside his crate. Where would the treaty forbid it? Which island should get both a French flag and a tower?",
               "items": [

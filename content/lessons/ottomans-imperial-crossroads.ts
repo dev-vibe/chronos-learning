@@ -97,7 +97,7 @@ export const wh93Content: AuthoredContentModule = {
             {
               "id": "module.wh93.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Two journeys to Istanbul",
               "title": "Two journeys to Istanbul",
               "body": "Three clues belong to two journeys to Istanbul. Match the pair that goes together. What traveled in each case? Which clue is left over, and what decision could a family make?",
               "items": [

@@ -101,7 +101,7 @@ export const wh82Content: AuthoredContentModule = {
             {
               "id": "module.wh82.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Two colors, two dates",
               "title": "Two colors, two dates",
               "body": "A student spots stripes over a patch of orange on a history map. She thinks two rulers shared the same land in 1335. Use these clues to test her idea. Which capital was closer to the disputed land?",
               "items": [

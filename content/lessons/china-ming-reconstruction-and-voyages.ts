@@ -97,7 +97,7 @@ export const wh88Content: AuthoredContentModule = {
             {
               "id": "module.wh88.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Did the giraffe sail on the fifth voyage?",
               "title": "Did the giraffe sail on the fifth voyage?",
               "body": "A museum needs your help. Should its label say Zheng He brought Bengal’s giraffe home from Africa on his fifth voyage? Test that label. Trace the animal’s journey in words, then trace the fleet’s. Which clue makes the label impossible?",
               "items": [

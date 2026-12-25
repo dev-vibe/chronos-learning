@@ -100,7 +100,7 @@ export const wh92Content: AuthoredContentModule = {
             {
               "id": "module.wh92.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "The case of the 49 Bibles",
               "title": "The case of the 49 Bibles",
               "body": "A museum label says Gutenberg printed just 49 Bibles, all complete. Use the records to fix the label. Then work out roughly how many years earlier the Korean printers made Jikji.",
               "items": [

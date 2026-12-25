@@ -96,7 +96,7 @@ export const wh70Content: AuthoredContentModule = {
             {
               "id": "module.wh70.evidence",
               "type": "knowledge",
-              "eyebrow": "Evidence",
+              "eyebrow": "Two high spots, one likely kitchen",
               "title": "Two high spots, one likely kitchen",
               "body": "Give each feature a map symbol. Use a wave for water, a footprint for a crossing and a pot for a likely home. You can use a symbol twice. Which two features rise above water but need different symbols?",
               "items": [
