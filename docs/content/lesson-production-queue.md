@@ -102,7 +102,7 @@ Carlin authorized a readiness review across the existing World History roster on
 
 | Production order | Lesson | Spine position | Teaching focus | Production dependencies or review needed | Status | PR / optional references |
 | ---: | --- | ---: | --- | --- | --- | --- |
-| 360 | `lesson.hellenistic.connected-world` — Alexander's Conquests and a Hellenistic World | 41 | Trace a consequence of conquest into a successor city. Include local choices and unequal power. | — | `Ready` | — |
+| 360 | `lesson.hellenistic.connected-world` — Alexander's Conquests and a Hellenistic World | 41 | Trace a consequence of conquest into a successor city. Include local choices and unequal power. | — | `Active` | — |
 | 370 | `lesson.greece.aristotle-and-hellenistic-schools` — Aristotle and the Hellenistic Schools | 42 | Compare how the schools organized inquiry and advised people living under larger kingdoms. | — | `Ready` | — |
 | 380 | `lesson.india.maurya-and-ashoka` — The Mauryan Empire and Ashoka | 43 | Read an edict beside the consequences of conquest. Ask what a ruler could change by inscription. | — | `Ready` | — |
 | 390 | `lesson.china.qin-unification` — Qin Unification and Its Costs | 44 | Weigh common standards against the labor and coercion required to impose them. | — | `Ready` | — |
