@@ -49,6 +49,9 @@ export const wh35Review: LessonPrototypeReview = {
     }
   ],
   "productReview": {
-    "state": "pending"
+    "state": "approved",
+    "reviewedBy": "Carlin",
+    "reviewedOn": "2026-12-24",
+    "notes": "Approved with the 16 World History prototypes in PR #145 for final media and publication work. Hosted release check remains separate."
   }
 };
