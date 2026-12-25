@@ -1,6 +1,6 @@
 # Han Synthesis: Classics, Statecraft, and Empire research and editorial note
 
-> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+> Carlin approved the research direction on 2026-12-24. The prototype was approved the same day. See the product decision below. Earlier decision fields below preserve the original proposal.
 
 ## Owner decision card (Stage 3B)
 
@@ -92,7 +92,7 @@ Owner touchpoint 1 pending on [PR #142](https://github.com/dev-vibe/chronos-lear
 
 ## Direction approval
 
-Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+Carlin approved the research direction on 2026-12-24. The prototype was approved the same day. See the product decision below.
 
 [Approved packet](https://github.com/dev-vibe/chronos-learning/blob/8a5e07db6de1c67eb513107e3f9828632685d697/docs/research/han-synthesis-classics-statecraft-and-empire.md)
 
@@ -161,7 +161,7 @@ Completion versus mastery: Both attempts count. Look for the reasoning in this e
 
 ## Prototype review
 
-Owner decision pending. Media intentions only.
+Prototype approved. Media intentions await implementation.
 
 Opening painting — A reconstructed street outside the imperial school at Luoyang in the late second century CE. Look past the hub of a stalled cart down a dusty lane packed with drivers and horses. Through a gap, a reader checks a line on a tall stone while a companion copies it with a brush. Keep the stones and readers sharp in a shaft of low sunlight. Base any legible writing on the surviving Han fragment.
 
@@ -234,4 +234,6 @@ Codex • 2026-12-24. Checked in the combined Learn preview. Final media and chi
 | Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
 | Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
 
-Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.
+### Product decision
+
+Carlin approved all 16 playable prototypes on 2026-12-24, including this lesson at [the reviewed revision](https://github.com/dev-vibe/chronos-learning/commit/0a3d0af1350682aa20729a92348ff9bf8c4144c8). Final media and publication work are authorized. The hosted release check is still pending. The card remains optional.
