@@ -9,13 +9,14 @@ export const wh160Review: LessonPrototypeReview = {
       "sectionId": "section.wh160.story1",
       "kind": "reconstruction",
       "purpose": "A market seller counting a thick stack of notes beside a small basket of food in a Chinese city in the late 1940s.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh160.hero"
     },
     {
       "sectionId": "section.wh160.story4",
       "kind": "evidence",
-      "purpose": "Place the wartime alliances and the 1949 seats of government on separate maps. Follow which institutions survived.",
-      "status": "planned"
+      "purpose": "“Where should the letter go?” uses a native reading activity in module.wh160.evidence. It’s December 1949. You’re sorting mail. An envelope says “Ministry of Foreign Affairs, Republic of China.” The city is missing. Use these clues to choose between Beijing and Taipei. Which single word added to the country’s name would change your answer?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

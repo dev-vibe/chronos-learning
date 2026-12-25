@@ -9,13 +9,14 @@ export const wh159Review: LessonPrototypeReview = {
       "sectionId": "section.wh159.story1",
       "kind": "reconstruction",
       "purpose": "A student at a bulky terminal in a UCLA lab in 1969, telephone close at hand and large equipment filling the room.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh159.hero"
     },
     {
       "sectionId": "section.wh159.story3",
       "kind": "evidence",
-      "purpose": "Compare the two-letter transmission with the purpose of CERN’s first website. Which task needed a web page?",
-      "status": "planned"
+      "purpose": "“Which trail leads to a name?” uses a native reading activity in module.wh159.evidence. Try two checks. First, did the Stanford Research Institute receive an O? Then, who wrote the original line-mode browser, a program for reading web pages? Decide which check needs a web page and which link you’d follow.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

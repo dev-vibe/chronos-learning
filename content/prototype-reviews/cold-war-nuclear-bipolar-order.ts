@@ -9,13 +9,14 @@ export const wh161Review: LessonPrototypeReview = {
       "sectionId": "section.wh161.story1",
       "kind": "reconstruction",
       "purpose": "A transport plane low over the roofs near Tempelhof, framed by two Berliners hauling a cart of coal through a cold street.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh161.hero"
     },
     {
       "sectionId": "section.wh161.story3",
       "kind": "evidence",
-      "purpose": "Read Tempelhof’s cargo list. Choose what would have to keep arriving even after a family had dinner.",
-      "status": "planned"
+      "purpose": "“A day’s coal or a day’s food?” uses a native reading activity in module.wh161.evidence. Tempelhof’s cargo list includes food and coal. A doctor studying the airlift compared deliveries across West Berlin for the first nine months. Imagine setting aside enough room on tomorrow’s flights for one extra day of food. Could those planes carry a whole day’s coal instead, or only half a day’s? Why would that matter after dinner?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

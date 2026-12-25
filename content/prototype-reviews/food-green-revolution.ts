@@ -9,13 +9,14 @@ export const wh158Review: LessonPrototypeReview = {
       "sectionId": "section.wh158.story1",
       "kind": "reconstruction",
       "purpose": "In a wheat field in northern India, a farmer kneels beside an irrigation channel, examining heads of grain at eye level.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh158.hero"
     },
     {
       "sectionId": "section.wh158.story3",
       "kind": "evidence",
-      "purpose": "Pair wheat production with yield per hectare. Mark which one changes if a farmer simply plants more land.",
-      "status": "planned"
+      "purpose": "“The case of the missing hectares” uses a native reading activity in module.wh158.evidence. A reporter says India’s wheat harvest grew in 1974–75 because farmers planted more land. Check the figures from India’s farm records. Which number rules out that explanation? Which one explains how the harvest grew?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

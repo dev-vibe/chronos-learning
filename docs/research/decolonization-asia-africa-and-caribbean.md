@@ -16,51 +16,77 @@ Explains a worldwide transfer of sovereignty without treating it as a single Eur
 
 ## Source ledger
 
-**source.wh163.ref1** · [SECTION 3 NATIONALISM AND THE JOURNEY TO INDEPENDENCE](<https://curriculumresources.edu.gh/wp-content/uploads/2025/10/LM-History-book-2-LVersion.pdf#page=158>) · curriculumresources.edu.gh  
-Election result and release of Nkrumah  
-Ghanaian curriculum account, distinguishes elected seats from all seats.
+**source.wh163.ref2** · [The Evian Accords: An Uncertain Peace | OSU eHistory](<https://ehistory.osu.edu/videos/evian-accords-uncertain-peace>) · 2026-12-25  
+Research and paraphrase only. Andrew H. Bellisari’s transcript on French administration of the coast, settlers in 1954, conscription, opposition to the talks, the March 18 signature, orders at noon the next day and the July referendum and recognition.
 
-**source.wh163.ref2** · [The Evian Accords: An Uncertain Peace | OSU eHistory](<https://ehistory.osu.edu/videos/evian-accords-uncertain-peace>) · ehistory.osu.edu  
-Opening and threats during the Évian talks  
-Historical account of armed opposition and a fragile ceasefire.
+**source.wh163.ref4** · [Ghana @ 100 • National Development Planning Commission](<https://ndpc.gov.gh/media/Ghana_100_Final.pdf#page=19>) · 2026-12-25  
+Research and paraphrase only. Printed pp. 9–10, from the Positive Action campaign through independence. Identifies James Fort, Accra Central, 34 of 38 elected seats, 22 additional supporters in the 84-member assembly, Nkrumah’s office and the 1957 date.
 
-**source.wh163.ref3** · [The Jamaica Constitution, 1962](<https://jis.gov.jm/media/constit.pdf#page=1>) · jis.gov.jm  
-Opening paragraphs, Independence Act  
-Establishes the constitutional route, not popular attitudes.
+**source.wh163.ref5** · [Was the Gold Coast ‘decolonised’ or did Ghana win its independence? • University of Oxford](<https://www.history.ox.ac.uk/files/teachingresourceghanasindependencepdf#page=1>) · 2026-12-25  
+Research and paraphrase only. Final paragraphs on p. 1 and opening of p. 2 describe the rise in Nkrumah’s popularity in prison, his electoral victory, release by the governor and their six years of collaboration.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh163.ref6** · [The University of Algiers Library Bombing • Origins](<https://origins.osu.edu/read/university-algiers-library-bombing>) · 2026-12-25  
+Research and paraphrase only. Catalina Mackaman-Lofland’s opening account and discussion of the OAS campaign identify the June 7 attack, revised estimate of library losses, FLN uprising and opponents’ effort to prevent independence.
+
+**source.wh163.ref7** · [The Jamaica Constitution in Brief • National Library of Jamaica](<https://nlj.gov.jm/jamaica-constitution-brief/>) · 2026-12-25  
+Research and paraphrase only. Opening paragraph on the bipartisan committee of 1961–62 and the Independence Act. Chapter 5, Parliament, describes the two houses and the 13 and eight Senate nominations.
 
 ## Claim ledger
 
 **claim.wh163.story1** · interpretation · moderate  
-In 1951, British officials on the West African coast had a problem.  
-source.wh163.ref1
+In February 1951, Kwame Nkrumah won the Accra Central seat from prison while his Convention People’s Party took 34 of the 38 elected seats.  
+source.wh163.ref4, source.wh163.ref5
 
 **claim.wh163.story2** · interpretation · moderate  
-Britain called the colony the Gold Coast.  
-source.wh163.ref1
+Nkrumah worked with the British governor for six years before the Gold Coast became independent as Ghana in 1957.  
+source.wh163.ref4, source.wh163.ref5
 
 **claim.wh163.story3** · interpretation · moderate  
-Across the Sahara, France treated Algeria as part of France itself.  
-source.wh163.ref2
+In 1954 the National Liberation Front began a war for independence in Algeria, where more than a million settlers of European descent lived.  
+source.wh163.ref2, source.wh163.ref6
 
 **claim.wh163.story4** · interpretation · moderate  
-In March 1962, after long negotiations, representatives of France and the independence movement agreed at Évian to stop fighting.  
-source.wh163.ref2
+On June 7, 1962, opponents of Algerian independence bombed the University of Algiers after France and the FLN had agreed to a ceasefire.  
+source.wh163.ref2, source.wh163.ref6
 
 **claim.wh163.story5** · interpretation · moderate  
-Jamaica gained independence from Britain in 1962.  
-source.wh163.ref3
+Jamaican legislators from both major parties drafted the constitution that took effect with independence in 1962.  
+source.wh163.ref7
+
+**claim.wh163.clue1** · interpretation · moderate  
+Gold Coast • Election count — Nkrumah’s party won 34 of the 38 seats up for election in 1951.  
+source.wh163.ref2, source.wh163.ref4, source.wh163.ref5, source.wh163.ref6
+
+**claim.wh163.clue2** · interpretation · moderate  
+Gold Coast • Assembly roll — The assembly had 84 seats in all. Another 22 members backed Nkrumah’s party, giving it support from 56 members.  
+source.wh163.ref2, source.wh163.ref4, source.wh163.ref5, source.wh163.ref6
+
+**claim.wh163.clue3** · interpretation · moderate  
+Évian • March 18, 1962 — Representatives of France and the FLN signed the agreement. The Secret Army Organization opposed the talks.  
+source.wh163.ref2, source.wh163.ref4, source.wh163.ref5, source.wh163.ref6
+
+**claim.wh163.clue4** · interpretation · moderate  
+Algeria • March 19, 1962 — French and FLN commanders ordered their forces to hold their positions at noon.  
+source.wh163.ref2, source.wh163.ref4, source.wh163.ref5, source.wh163.ref6
+
+**claim.wh163.finding** · interpretation · moderate  
+Try “Nkrumah’s party wins 34 elected seats” and “France and the FLN agree to stop fighting.” The election put pressure on the governor to free Nkrumah. It took allies to give his party a majority in the full assembly. The agreement halted fighting between the two sides that signed. The Secret Army Organization had made no such promise.  
+source.wh163.ref2, source.wh163.ref4, source.wh163.ref5, source.wh163.ref6
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh163.story1 | source.wh163.ref1 | Passage — Election result and release of Nkrumah | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh163.story2 | source.wh163.ref1 | Passage — Election result and release of Nkrumah | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh163.story3 | source.wh163.ref2 | Passage — Opening and threats during the Évian talks | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh163.story4 | source.wh163.ref2 | Passage — Opening and threats during the Évian talks | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh163.story5 | source.wh163.ref3 | Passage — Opening paragraphs, Independence Act | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh163.story1 | source.wh163.ref4, source.wh163.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh163.story2 | source.wh163.ref4, source.wh163.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh163.story3 | source.wh163.ref2, source.wh163.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh163.story4 | source.wh163.ref2, source.wh163.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh163.story5 | source.wh163.ref7 | See source ledger for passages. Human review pending. |
+| claim.wh163.clue1 | source.wh163.ref2, source.wh163.ref4, source.wh163.ref5, source.wh163.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh163.clue2 | source.wh163.ref2, source.wh163.ref4, source.wh163.ref5, source.wh163.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh163.clue3 | source.wh163.ref2, source.wh163.ref4, source.wh163.ref5, source.wh163.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh163.clue4 | source.wh163.ref2, source.wh163.ref4, source.wh163.ref5, source.wh163.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh163.finding | source.wh163.ref2, source.wh163.ref4, source.wh163.ref5, source.wh163.ref6 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -84,30 +110,60 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · An election from prison** · prose  
-In 1951, British officials on the West African coast had a problem.
+Put the governor’s choice in the hands of the reader.
 
 **2 · The Gold Coast becomes Ghana** · prose  
-Britain called the colony the Gold Coast.
+Distinguish the power to help govern from independence.
 
 **3 · A war in Algeria** · prose  
-Across the Sahara, France treated Algeria as part of France itself.
+Explain why French leaders fought to hold Algeria and why support for war weakened.
 
-**4 · What a signature could do** · prose  
-In March 1962, after long negotiations, representatives of France and the independence movement agreed at Évian to stop fighting.
+**4 · What a signature could do** · prose · knowledge · prose  
+Test the agreement against what happened at the University of Algiers.
 
 **5 · Another path in Jamaica** · prose  
-Jamaica gained independence from Britain in 1962.
+Find the role of political rivals in the rules of independent Jamaica.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 Opponents of independence continued to use violence even after the negotiators agreed to stop fighting.
+
+## Knowledge Card
+
+**The prisoner who won Accra Central** · A landslide made a jailed organizer a partner in government while Britain still ruled the Gold Coast.
+
+- Nkrumah called his 1950 campaign of strikes and protests Positive Action.
+- He won Accra Central while imprisoned at James Fort.
+- He took the title Leader of Government Business in 1951.
+- The Gold Coast became independent as Ghana on March 6, 1957.
 
 ## Prototype review
 
-People gathering outside a colonial prison in the Gold Coast as election news spreads in 1951.
+The approved prototype is preserved in the sign-off record below. This draft adds “Two headlines that went too far” to section 4. “Two headlines that went too far” uses a native reading activity in module.wh163.evidence. Two headlines arrive at your newspaper. One reads “Nkrumah’s party wins all 84 seats.” The other reads “Every armed group in Algeria agrees to stop fighting.” Which words would you change in each headline before it goes to print?
 
-Compare what the 1951 result could immediately change with what the 1962 ceasefire could actually stop.
+**Evidence limits** · Original ledger PDFs 1 and 3 could not be reopened. Ghana’s National Development Planning Commission and Oxford corroborate the election and release sequence, but accounts differ on exact February dates, so the text uses the month. The National Library of Jamaica supports the constitutional account. The crowd, cyclist and prison exterior are imagined. Asian cases remain in their own lessons as approved.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh163.hero · The prisoner who won Accra Central
+
+#### 1. Reasoning and source basis
+
+People gathering outside a colonial prison in the Gold Coast as election news spreads in 1951. See source.wh163.ref4, source.wh163.ref5.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined gathering outside James Fort in Accra as news of the Gold Coast election spreads in February 1951. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh163-hero.png) · Git blob adade13f49ef081cc6ed5b33ffb2fca4a45dd723.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+Accra on the Atlantic coast of West Africa in February 1951, at street level among Gold Coast townspeople gathering outside a British colonial prison as news of an astonishing election result spreads. An evocative imaginative reconstruction. The narrow shut dark gate and weathered ochre-white masonry walls of a low coastal fort with high small barred openings behind them. Central intimate triangle in oblique view, a youthful Black Ghanaian man in a faded sky-blue open collar shirt with sleeves rolled up, dismounted from his period black bicycle, leaning forward to eagerly tell two women the news, turning his head towards the gate just behind them. One woman in patterned indigo cotton and a warm saffron headwrap bows toward him to hear, another turns her gaze toward the shut gate. Surrounding them a dozen local women and men in mid-century Accra clothing, fitted print blouses with wrap skirts, short-sleeve collared shirts and loose high waist trousers, passing news between small groups in the sunlit haze. A swell of excitement and suspense, no staged posing. Slanting coastal light catches faces in the cool shadow of the prison, warm luminous wall recedes diagonally toward a glint of the sea at far left. Realistic anatomy and strong distinct individual faces. No flags, modern objects, celebrities, identifiable historical figures or exact replicas.
+
+#### 4. Draft image
+
+A man holding a bicycle talks to a woman in a gold headwrap as others watch a closed prison gate by the sea. Rights and final visual review are pending.
 
 ## Final sign-off
 

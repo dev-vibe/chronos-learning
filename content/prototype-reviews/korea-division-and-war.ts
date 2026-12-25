@@ -9,13 +9,14 @@ export const wh162Review: LessonPrototypeReview = {
       "sectionId": "section.wh162.story1",
       "kind": "reconstruction",
       "purpose": "Two delegations seated across a long table at Panmunjom with copies of the agreement laid out in front of them.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh162.hero"
     },
     {
       "sectionId": "section.wh162.story5",
       "kind": "evidence",
-      "purpose": "Compare the original 38th parallel with the armistice line. Use a later family reunion agreement to show what crossing came to require.",
-      "status": "planned"
+      "purpose": "“A city that switched sides” uses a native reading activity in module.wh162.evidence. Imagine a brother who stayed in Kaesong and a sister who fled to Seoul. Test two guesses. Did they both end up in South Korea? Would a family selected for the 2015 reunions meet at Panmunjom?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

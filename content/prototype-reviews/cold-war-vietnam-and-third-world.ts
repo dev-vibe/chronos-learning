@@ -9,13 +9,14 @@ export const wh165Review: LessonPrototypeReview = {
       "sectionId": "section.wh165.story1",
       "kind": "reconstruction",
       "purpose": "A map table in Geneva in 1954 with two delegations opposite each other and a finger tracing the narrow middle of Vietnam.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh165.hero"
     },
     {
       "sectionId": "section.wh165.story4",
       "kind": "evidence",
-      "purpose": "Read the proposed election date beside the temporary regrouping line. Identify what the agreement left undecided.",
-      "status": "planned"
+      "purpose": "“Could a family wait for the vote?” uses a native reading activity in module.wh165.evidence. It’s July 1954. A family wants to see who wins the election before asking officials for help moving south. Use the two Geneva documents to decide whether the family can count on that help. What did the line settle, and what did it leave open?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

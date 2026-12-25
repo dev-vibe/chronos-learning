@@ -9,13 +9,14 @@ export const wh164Review: LessonPrototypeReview = {
       "sectionId": "section.wh164.story1",
       "kind": "reconstruction",
       "purpose": "At the entrance to Moree Baths in 1965, Aboriginal children with towels stand beside parents and students, a glimpse of bright blue water past the gate.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh164.hero"
     },
     {
       "sectionId": "section.wh164.story4",
       "kind": "evidence",
-      "purpose": "Put the US ruling beside the Moree council rule. Find where officials were ignoring a right and where a rule itself had to change.",
-      "status": "planned"
+      "purpose": "“Which order would open the gate?” uses a native reading activity in module.wh164.evidence. You have two instructions to deliver. One says “Enforce the ruling. Make people follow it.” The other says “Repeal the rule. Get rid of it.” Send one to the US officials responsible for interstate buses and one to Moree’s council. Which goes where? Use the Wednesday swim to check your choice.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

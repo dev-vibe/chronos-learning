@@ -9,13 +9,14 @@ export const wh163Review: LessonPrototypeReview = {
       "sectionId": "section.wh163.story1",
       "kind": "reconstruction",
       "purpose": "People gathering outside a colonial prison in the Gold Coast as election news spreads in 1951.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh163.hero"
     },
     {
-      "sectionId": "section.wh163.story1",
+      "sectionId": "section.wh163.story4",
       "kind": "evidence",
-      "purpose": "Compare what the 1951 result could immediately change with what the 1962 ceasefire could actually stop.",
-      "status": "planned"
+      "purpose": "“Two headlines that went too far” uses a native reading activity in module.wh163.evidence. Two headlines arrive at your newspaper. One reads “Nkrumah’s party wins all 84 seats.” The other reads “Every armed group in Algeria agrees to stop fighting.” Which words would you change in each headline before it goes to print?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

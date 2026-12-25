@@ -22,11 +22,11 @@ const pending = drafts.filter(n => !ids.has('media.wh' + n + '.hero'));
 if (!pending.length) process.exit(0);
 if (pending.some(n => !Number.isInteger(n) || n < 53 || n > 182)) throw Error('Unexpected review number');
 await mkdir('tmp', { recursive: true });
-async function prepare(numbers) {
+async function prepare(n) {
   const base = await mkdtemp(resolve('tmp/world-history-'));
   const assets = [];
   try {
-    for (const n of numbers) {
+    {
       const collection = 'wh' + n;
       const sourcePath = 'public/images/' + collection + '/hero.jpg';
       const fallbackPath = '/images/optimized/' + collection + '/hero.optimized.jpg';
@@ -46,8 +46,17 @@ async function prepare(numbers) {
     }
     await save(join(base,catalog), {schemaVersion:1, assets});
     const build = resolve('scripts/media/build.ts');
-    const {stdout} = await run(process.execPath, ['--import','tsx',build], {cwd:base});
-    console.log(stdout.trim().split('\n').at(-1));
+    const generate = () => run(process.execPath, ['--import','tsx',build], {cwd:base});
+    try {
+      await generate();
+    } catch (error) {
+      // The quality policy can choose WebP over the source JPEG, even at full resolution.
+      const asset = assets[0];
+      if (!error.stderr?.includes(asset.id + ' fallback extension must be .webp for the selected candidate')) throw error;
+      asset.fallbackPath = asset.fallbackPath.replace(/\.jpg$/, '.webp');
+      await save(join(base,catalog), {schemaVersion:1, assets});
+      await generate();
+    }
     for (const asset of assets) {
       for (const path of [asset.sourcePath, 'public'+asset.fallbackPath]) {
         await mkdir(dirname(path), {recursive:true});
@@ -64,10 +73,15 @@ async function prepare(numbers) {
 }
 
 // Use disjoint working directories. Do not replace a manifest unless every group passes.
-const size = Math.ceil(pending.length / 3);
-const jobs = [];
-for (let i=0; i<pending.length; i+=size) jobs.push(prepare(pending.slice(i, i+size)));
-const groups = await Promise.all(jobs);
+const queue = [...pending];
+const groups = [];
+async function worker() {
+  while (queue.length) {
+    const number = queue.shift();
+    groups.push(await prepare(number));
+  }
+}
+await Promise.all([worker(),worker(),worker()]);
 for (const path of [runtime,release,catalog]) {
   const previous = await load(path);
   for (const group of groups) previous.assets.push(...group[path]);
