@@ -1,6 +1,6 @@
 # Aristotle and the Hellenistic Schools research and editorial note
 
-> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+> Carlin approved the research direction on 2026-12-24. The prototype was approved the same day. See the product decision below. Earlier decision fields below preserve the original proposal.
 
 ## Owner decision card (Stage 3B)
 
@@ -105,7 +105,7 @@ Packet prepared 2026-12-24 for [#138](https://github.com/dev-vibe/chronos-learni
 
 ## Direction approval
 
-Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+Carlin approved the research direction on 2026-12-24. The prototype was approved the same day. See the product decision below.
 
 [Approved packet](https://github.com/dev-vibe/chronos-learning/blob/b80a8d847572804e043630f3f174c8e846562409/docs/research/aristotle-and-the-hellenistic-schools.md)
 
@@ -169,7 +169,7 @@ Completion versus mastery: Both attempts count. Look for the reasoning in this e
 
 ## Prototype review
 
-Owner decision pending. Media intentions only.
+Prototype approved. Media intentions await implementation.
 
 Opening painting — In the story told in the Iliad, old King Priam drops to his knees before Achilles and lifts the startled warrior’s hands to his lips. Firelight catches their faces and the bronze gear hanging behind them. Beyond the open shelter, the Greek camp stretches away into the night. Keep the king’s grip and the two men’s eyes in close focus.
 
@@ -242,4 +242,6 @@ Codex • 2026-12-24. Checked in the combined Learn preview. Final media and chi
 | Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
 | Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
 
-Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.
+### Product decision
+
+Carlin approved all 16 playable prototypes on 2026-12-24, including this lesson at [the reviewed revision](https://github.com/dev-vibe/chronos-learning/commit/e7289a3f400dc56accafc777d3e8f2577e576320). Final media and publication work are authorized. The hosted release check is still pending. The card remains optional.
