@@ -1,6 +1,6 @@
 # Peopling the Americas research and editorial note
 
-> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+> Carlin approved the research direction on 2026-12-24. The prototype was approved the same day. See the product decision below. Earlier decision fields below preserve the original proposal.
 
 ## Owner decision card (Stage 3B)
 
@@ -141,7 +141,7 @@ Searched 1976–2026 with earlier origins traced through ice22. Queries included
 
 ## Direction approval
 
-Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+Carlin approved the research direction on 2026-12-24. The prototype was approved the same day. See the product decision below.
 
 [Approved packet](https://github.com/dev-vibe/chronos-learning/blob/9abf709aa7b337b3e2a0fc99e93a90e331a2466a/docs/research/peopling-the-americas.md)
 
@@ -206,7 +206,7 @@ Completion versus mastery: Both attempts count. Look for the reasoning in this e
 
 ## Prototype review
 
-Owner decision pending. Media intentions only.
+Prototype approved. Media intentions await implementation.
 
 Opening painting — Sweep across the Ice Age lake at White Sands from the level of a large canid just lifting a wet paw out of a human track. The animal fills one side of the painting in profile, wind in its coat. Beyond it the lake shines under storm clouds and the distant mountains catch the last sun. Show no humans or chase. Check the overlap against TH3, and label the animal’s appearance as imagined.
 
@@ -279,4 +279,6 @@ Codex • 2026-12-24. Checked in the combined Learn preview. Final media and chi
 | Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
 | Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
 
-Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.
+### Product decision
+
+Carlin approved all 16 playable prototypes on 2026-12-24, including this lesson at [the reviewed revision](https://github.com/dev-vibe/chronos-learning/commit/b37acbf6ae36fab5b1748ad71e6e931c5b695da6). Final media and publication work are authorized. The hosted release check is still pending. The card remains optional.
