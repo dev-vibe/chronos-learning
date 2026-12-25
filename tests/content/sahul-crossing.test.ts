@@ -32,11 +32,17 @@ describe('Crossing to Sahul published lesson', () => {
       'lesson.humans.migrations-and-interbreeding',
       LESSON_ID,
       'lesson.humans.ice-age-lifeways',
+      'lesson.humans.peopling-americas',
       'lesson.farming.multiple-origins',
       'lesson.farming.settlements',
       'lesson.animals.domestication-and-pastoralism',
     ]);
-    expect(entries).not.toContain('lesson.humans.peopling-americas');
+    const draft = chronosContent.lessons.find(item => item.id === 'lesson.humans.peopling-americas')!;
+    expect(draft.status).toBe('draft');
+    setUnlockPreviewLessonsForTests(false);
+    expect(isLessonOpenable(draft)).toBe(false);
+    setUnlockPreviewLessonsForTests(true);
+    expect(isLessonOpenable(draft)).toBe(true);
   });
 
   it('offers Sahul after Migrations in production and preview', () => {

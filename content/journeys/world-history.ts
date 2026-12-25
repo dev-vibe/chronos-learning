@@ -28,9 +28,10 @@ export const worldHistoryJourney: Journey = {
         { id: 'entry.world-history.migrations-and-interbreeding', lessonId: 'lesson.humans.migrations-and-interbreeding', position: 1, required: true, framing: 'The shape of a bone offers one clue. DNA inside it can reveal a relative.' },
         { id: 'entry.world-history.sahul-crossing', lessonId: 'lesson.humans.sahul-crossing', position: 2, required: true, framing: 'The first travellers left no boats for us to inspect. The water between the islands gives us a way to test the trip.' },
         { id: 'entry.world-history.ice-age-lifeways', lessonId: 'lesson.humans.ice-age-lifeways', position: 3, required: true, framing: "After a sea crossing, follow a shorter trip back to an Ice Age camp where hunters could repair their weapons." },
-        { id: 'entry.world-history.multiple-origins', lessonId: 'lesson.farming.multiple-origins', position: 4, required: true, framing: 'Compare wheat that breaks apart in your hand with the buried gardens of New Guinea.' },
-        { id: 'entry.world-history.farming', lessonId: 'lesson.farming.settlements', position: 5, required: true, framing: 'Follow a ladder from a crowded rooftop to a quiet room full of food.' },
-        { id: 'entry.world-history.animals-herding', lessonId: 'lesson.animals.domestication-and-pastoralism', position: 6, required: true, framing: 'A print puts an animal in the village. A pile of bones reveals which animals people kept alive.' },
+        { id: 'entry.world-history.peopling-americas', lessonId: 'lesson.humans.peopling-americas', position: 4, required: true, framing: "Go back a few thousand years before the camp in Jordan and follow a set of footprints on the other side of the world." },
+        { id: 'entry.world-history.multiple-origins', lessonId: 'lesson.farming.multiple-origins', position: 5, required: true, framing: 'Compare wheat that breaks apart in your hand with the buried gardens of New Guinea.' },
+        { id: 'entry.world-history.farming', lessonId: 'lesson.farming.settlements', position: 6, required: true, framing: 'Follow a ladder from a crowded rooftop to a quiet room full of food.' },
+        { id: 'entry.world-history.animals-herding', lessonId: 'lesson.animals.domestication-and-pastoralism', position: 7, required: true, framing: 'A print puts an animal in the village. A pile of bones reveals which animals people kept alive.' },
       ],
     },
     {

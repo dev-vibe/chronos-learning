@@ -147,4 +147,12 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'At Dreros, people put a limit on a judge’s power in writing. Would you keep their rule?',
     reasoningSkill: 'Compare a story, a public rule and an argument that anyone could check against the sky.',
   },
+  'lesson.humans.peopling-americas': {
+    "retrieve": {
+      "lessonId": "lesson.humans.sahul-crossing",
+      "prompt": "When the sea was lower, what still stood between the island travellers and Sahul?"
+    },
+    "extend": "Draw the shore in winter and summer. Mark one place where freezing water could help people travel and one where open water could help them eat.",
+    "reasoningSkill": "Compare the age of a footprint with the date a path opened to see whether people could have used it in time."
+  },
 };
