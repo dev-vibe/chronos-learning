@@ -1,6 +1,6 @@
 # The Han State and Early Silk Roads research and editorial note
 
-> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+> Carlin approved the research direction on 2026-12-24. The prototype was approved the same day. See the product decision below. Earlier decision fields below preserve the original proposal.
 
 ## Owner decision card (Stage 3B)
 
@@ -93,7 +93,7 @@ Product-owner response: Pending. Stop at Stage 3B. No drafting or follow-up auth
 
 ## Direction approval
 
-Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+Carlin approved the research direction on 2026-12-24. The prototype was approved the same day. See the product decision below.
 
 [Approved packet](https://github.com/dev-vibe/chronos-learning/blob/e570bf133c47b8fc4728f403705ee069d658ab94/docs/research/the-han-state-and-early-silk-roads.md)
 
@@ -158,7 +158,7 @@ Completion versus mastery: Both attempts count. Look for the reasoning in this e
 
 ## Prototype review
 
-Owner decision pending. Media intentions only.
+Prototype approved. Media intentions await implementation.
 
 Opening painting — Reconstruct a busy city market in Bactria at shoulder height. A seller shakes out a length of russet cloth, briefly framing Zhang Qian’s face against the sunlit fabric. Jointed bamboo walking sticks stand out sharply in the foreground as buyers squeeze past.
 
@@ -231,4 +231,6 @@ Codex • 2026-12-24. Checked in the combined Learn preview. Final media and chi
 | Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
 | Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
 
-Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.
+### Product decision
+
+Carlin approved all 16 playable prototypes on 2026-12-24, including this lesson at [the reviewed revision](https://github.com/dev-vibe/chronos-learning/commit/ecdba03980aeb494f75a0a943242932df37495cd). Final media and publication work are authorized. The hosted release check is still pending. The card remains optional.
