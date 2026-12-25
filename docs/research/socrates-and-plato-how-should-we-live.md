@@ -1,6 +1,6 @@
 # Socrates and Plato: How Should We Live? research and editorial note
 
-> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+> Carlin approved the research direction on 2026-12-24. The prototype was approved the same day. See the product decision below. Earlier decision fields below preserve the original proposal.
 
 ## Owner decision card (Stage 3B)
 
@@ -108,7 +108,7 @@ Follow-up research and disposition: Await direction before Stage 4.
 
 ## Direction approval
 
-Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+Carlin approved the research direction on 2026-12-24. The prototype was approved the same day. See the product decision below.
 
 [Approved packet](https://github.com/dev-vibe/chronos-learning/blob/911f9a429f02764ce3f441207f803178b8241753/docs/research/socrates-and-plato-how-should-we-live.md)
 
@@ -171,7 +171,7 @@ Completion versus mastery: Both attempts count. Look for the reasoning in this e
 
 ## Prototype review
 
-Owner decision pending. Media intentions only.
+Prototype approved. Media intentions await implementation.
 
 Opening painting — Reconstruct the moment before Socrates wakes in Plato’s account. A gray-haired Crito sits close beside his sleeping friend in the dim prison. Catch the first light on Crito’s face and keep the two men alone in the frame.
 
@@ -244,4 +244,6 @@ Codex • 2026-12-24. Checked in the combined Learn preview. Final media and chi
 | Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
 | Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
 
-Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.
+### Product decision
+
+Carlin approved all 16 playable prototypes on 2026-12-24, including this lesson at [the reviewed revision](https://github.com/dev-vibe/chronos-learning/commit/821e4cba6151da747d97b27426b615165ecef784). Final media and publication work are authorized. The hosted release check is still pending. The card remains optional.
