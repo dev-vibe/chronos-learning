@@ -253,7 +253,7 @@ export const wh67Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How did Hubaysh turn Galen’s work into Arabic?",
-      "hint": "Look again at “Three languages for one work”. Which language did Hunayn translate the Greek into first?",
+      "hint": "Look again at “Three languages for one work”.",
       "explanation": "The Syriac translation connected Galen’s Greek to his nephew’s Arabic version.",
       "options": [
         {

@@ -253,7 +253,7 @@ export const wh63Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How did Shōmu involve people who lived far from Nara in his plans?",
-      "hint": "Look again at “Temples in the provinces”. Where would a monk far from the capital live and pray?",
+      "hint": "Look again at “Temples in the provinces”.",
       "explanation": "Monasteries brought the court’s project into communities across Japan.",
       "options": [
         {

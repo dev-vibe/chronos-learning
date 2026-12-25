@@ -263,7 +263,7 @@ export const wh56Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why does the altar at Caracol matter to the story of Tikal?",
-      "hint": "Look again at “A rival claims victory”. Compare the date on the altar with the start of the gap.",
+      "hint": "Look again at “A rival claims victory”.",
       "explanation": "Caracol’s victory connects the break in Tikal’s monuments to a struggle between cities.",
       "options": [
         {

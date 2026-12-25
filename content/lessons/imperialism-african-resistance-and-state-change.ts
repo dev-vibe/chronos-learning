@@ -292,7 +292,7 @@ export const wh138Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did Menelik object to Italy’s reading of the treaty?",
-      "hint": "Look again at “A choice or an order”. Who got to decide whether Ethiopia used Italy’s help?",
+      "hint": "Look again at “A choice or an order”.",
       "explanation": "Menelik understood that help as a choice. Italy treated it as a requirement.",
       "options": [
         {

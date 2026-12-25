@@ -271,7 +271,7 @@ export const wh51Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "What changed on Ezana’s coins when he became a Christian?",
-      "hint": "Look again at “A king changes his coins”. Compare the designs on the two coins. Which feature changed?",
+      "hint": "Look again at “A king changes his coins”.",
       "explanation": "The cross carried news of Ezana’s new faith to people who handled his money.",
       "options": [
         {

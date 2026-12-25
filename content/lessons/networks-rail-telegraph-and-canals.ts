@@ -288,7 +288,7 @@ export const wh132Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why could news of an order reach Bombay before the cloth?",
-      "hint": "Look again at “Words travel under water”. What did an operator in Malta receive and pass along?",
+      "hint": "Look again at “Words travel under water”.",
       "explanation": "The message could travel electrically while the cloth still needed a ship.",
       "options": [
         {

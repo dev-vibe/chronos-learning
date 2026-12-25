@@ -260,7 +260,7 @@ export const wh122Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did the king of Westphalia owe money to French soldiers?",
-      "hint": "Look again at “An army on the payroll”. Who provided the soldiers, and who had to pay for them?",
+      "hint": "Look again at “An army on the payroll”.",
       "explanation": "France supplied the troops at Magdeburg, but the constitution put Westphalia in charge of their pay and supplies.",
       "options": [
         {

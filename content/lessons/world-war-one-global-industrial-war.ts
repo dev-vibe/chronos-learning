@@ -263,7 +263,7 @@ export const wh144Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did soldiers use words like black pepper in letters home?",
-      "hint": "Look again at “Who read the mail”. Who might read the letter before the family did?",
+      "hint": "Look again at “Who read the mail”.",
       "explanation": "Writing in code gave soldiers a way to try to get news past a censor.",
       "options": [
         {

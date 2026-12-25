@@ -256,7 +256,7 @@ export const wh124Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why could former supporters of Spain back Iturbide’s plan?",
-      "hint": "Look again at “Iturbide’s bargain”. What parts of the bargain might appeal to different groups?",
+      "hint": "Look again at “Iturbide’s bargain”.",
       "explanation": "Iturbide offered a new country that kept a form of rule many powerful people liked.",
       "options": [
         {

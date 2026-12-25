@@ -267,7 +267,7 @@ export const wh141Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why was it so hard for the Korean envoys to make their case at The Hague?",
-      "hint": "Look again at “Who could speak for Korea”. What power had the treaty given Japan?",
+      "hint": "Look again at “Who could speak for Korea”.",
       "explanation": "To take part officially, the envoys needed the very right to speak for Korea that Japan had taken.",
       "options": [
         {

@@ -259,7 +259,7 @@ export const wh153Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did the Warsaw team save drawings and ration cards alongside German orders?",
-      "hint": "Look again at “A secret team of writers”. What would you learn from seeing a family’s food allowance?",
+      "hint": "Look again at “A secret team of writers”.",
       "explanation": "Everyday papers preserved parts of Jewish life that official orders left out.",
       "options": [
         {

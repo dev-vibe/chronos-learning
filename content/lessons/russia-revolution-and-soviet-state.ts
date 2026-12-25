@@ -269,7 +269,7 @@ export const wh146Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why could the Petrograd council challenge the temporary government?",
-      "hint": "Look again at “Two claims to power”. Whose orders would a soldier trust after the protests?",
+      "hint": "Look again at “Two claims to power”.",
       "explanation": "The council included people the soldiers themselves had chosen to speak for them.",
       "options": [
         {

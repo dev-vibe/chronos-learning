@@ -253,7 +253,7 @@ export const wh176Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "What happened in Berlin on November 9, 1989?",
-      "hint": "Look again at “The night of the announcement”. What could a family do that night after hearing the announcement?",
+      "hint": "Look again at “The night of the announcement”.",
       "explanation": "The border opened in Berlin. The struggle over the Soviet Union continued into 1991.",
       "options": [
         {

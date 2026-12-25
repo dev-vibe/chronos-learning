@@ -267,7 +267,7 @@ export const wh112Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did a writer argue that keeping Guadeloupe could be costly for Britain?",
-      "hint": "Look again at “Counting the cost of sugar”. What would still cost money after the fighting ended?",
+      "hint": "Look again at “Counting the cost of sugar”.",
       "explanation": "A valuable crop did little to reduce the cost of paying soldiers and keeping ships nearby.",
       "options": [
         {

@@ -258,7 +258,7 @@ export const wh81Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did the monk take his complaint to a warrior court?",
-      "hint": "Look again at “Two centers of power”. Which government had power over the stewards?",
+      "hint": "Look again at “Two centers of power”.",
       "explanation": "The warriors’ court could hear complaints involving its own officials.",
       "options": [
         {

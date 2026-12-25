@@ -265,7 +265,7 @@ export const wh178Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did scientists include human activity in their tests?",
-      "hint": "Look again at “Testing a world without us”. Compare the first set of tests with the thermometer record.",
+      "hint": "Look again at “Testing a world without us”.",
       "explanation": "Sunlight and volcanoes alone failed to account for the long temperature rise. Adding human activity brought the results closer.",
       "options": [
         {

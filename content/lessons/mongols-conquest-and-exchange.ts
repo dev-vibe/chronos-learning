@@ -253,7 +253,7 @@ export const wh83Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How did relay stations help rulers send orders across the empire?",
-      "hint": "Look again at “Keeping distant rulers in touch”. What had to be ready when a rider arrived?",
+      "hint": "Look again at “Keeping distant rulers in touch”.",
       "explanation": "A chain of stations let messengers keep moving while their earlier horses rested.",
       "options": [
         {

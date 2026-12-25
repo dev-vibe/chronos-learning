@@ -255,7 +255,7 @@ export const wh160Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did some poor farmers help the Communists?",
-      "hint": "Look again at “The struggle for villages”. Think about what a family paid to use someone else’s fields.",
+      "hint": "Look again at “The struggle for villages”.",
       "explanation": "A promise of land mattered to people who had to pay rent to farm.",
       "options": [
         {

@@ -285,7 +285,7 @@ export const wh79Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did the writers of the letter ask people in Egypt for money?",
-      "hint": "Look again at “Different news of the conquest”. What did the helpers have to learn about the people still being held?",
+      "hint": "Look again at “Different news of the conquest”.",
       "explanation": "The captors wanted payment before they would release people.",
       "options": [
         {

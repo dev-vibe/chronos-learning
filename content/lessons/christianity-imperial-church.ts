@@ -271,7 +271,7 @@ export const wh57Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How did Constantine try to settle the disagreement about Jesus?",
-      "hint": "Look again at “An emperor calls a meeting”. Think about who traveled to Nicaea.",
+      "hint": "Look again at “An emperor calls a meeting”.",
       "explanation": "Constantine could gather church leaders to argue over their beliefs and write a creed.",
       "options": [
         {

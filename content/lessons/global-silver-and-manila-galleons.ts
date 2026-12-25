@@ -279,7 +279,7 @@ export const wh103Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How did merchants from the Philippines help the Spaniards trade American silver for Chinese goods?",
-      "hint": "Look again at “Before Manila changed hands”. What had already happened in Cebu before 1571?",
+      "hint": "Look again at “Before Manila changed hands”.",
       "explanation": "Sailors from Mindoro and Luzon brought established trading partners into a new exchange.",
       "options": [
         {

@@ -280,7 +280,7 @@ export const wh151Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How could a bank in trouble cost someone a job across town?",
-      "hint": "Look again at “How trouble spread to shops”. What did the cloth shop need before its busy season?",
+      "hint": "Look again at “How trouble spread to shops”.",
       "explanation": "A shop that couldn’t borrow might buy less and cut its workers’ hours.",
       "options": [
         {

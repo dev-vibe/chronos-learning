@@ -263,7 +263,7 @@ export const wh155Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did the Allies ask companies for help with penicillin?",
-      "hint": "Look again at “From Brooklyn to Normandy”. Trace the medicine from the tanks to the soldiers.",
+      "hint": "Look again at “From Brooklyn to Normandy”.",
       "explanation": "The factory could make enough medicine for large numbers of wounded soldiers.",
       "options": [
         {

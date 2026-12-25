@@ -267,7 +267,7 @@ export const wh115Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How did winning battles in Bengal help the company pay for more soldiers?",
-      "hint": "Look again at “A company collects taxes”. Where could the company get money besides selling goods?",
+      "hint": "Look again at “A company collects taxes”.",
       "explanation": "Winning the right to collect taxes gave the company income from the lands it ruled.",
       "options": [
         {

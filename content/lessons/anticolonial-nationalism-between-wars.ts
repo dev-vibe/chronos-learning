@@ -265,7 +265,7 @@ export const wh149Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did Gandhi choose salt for a protest?",
-      "hint": "Look again at “A protest people could copy”. Think about how people could take part without traveling to Dandi.",
+      "hint": "Look again at “A protest people could copy”.",
       "explanation": "Salt mattered in almost every household, and the protest could spread beyond the march itself.",
       "options": [
         {

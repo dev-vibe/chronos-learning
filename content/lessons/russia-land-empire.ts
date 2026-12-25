@@ -268,7 +268,7 @@ export const wh105Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did Russian commanders hold some hunters' relatives hostage?",
-      "hint": "Look again at “A price for peace”. What did a family risk if a hunter refused to pay?",
+      "hint": "Look again at “A price for peace”.",
       "explanation": "The danger to relatives could force a hunter to deliver furs even without agreeing to a sale.",
       "options": [
         {

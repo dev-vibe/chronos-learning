@@ -258,7 +258,7 @@ export const wh161Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did the Western Allies send planes instead of forcing open a road?",
-      "hint": "Look again at “A dangerous choice”. Which routes were still open to the city?",
+      "hint": "Look again at “A dangerous choice”.",
       "explanation": "An airlift could keep West Berlin supplied while avoiding a fight at a roadblock.",
       "options": [
         {

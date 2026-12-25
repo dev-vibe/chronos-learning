@@ -272,7 +272,7 @@ export const wh108Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How could Benin earn money overseas while restricting the sale of male captives?",
-      "hint": "Look again at “Buyers on the coast”. What did Benin’s traders offer visitors?",
+      "hint": "Look again at “Buyers on the coast”.",
       "explanation": "Selling goods such as woven cloth gave Benin another way to earn money from visiting ships.",
       "options": [
         {

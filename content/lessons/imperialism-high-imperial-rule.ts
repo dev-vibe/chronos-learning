@@ -78,12 +78,12 @@ export const wh137Content: AuthoredContentModule = {
         {
           "id": "section.wh137.story4",
           "heading": "Days in the forest",
-          "purpose": "The man with the basket told the visitor, a British official named Roger Casement, that collecting twenty loads took ten days.",
+          "purpose": "The man with the basket told the visitor, a British official named Roger Casement, that his village had to deliver its loads four times a month.",
           "modules": [
             {
               "id": "module.wh137.story4",
               "type": "prose",
-              "body": "The man with the basket told the visitor, a British official named Roger Casement, that collecting twenty loads took ten days. As rubber grew harder to find, the size of a load went down. The trips kept coming. Cloth and salt came back to the village, he said, but the chief kept the goods. The people doing the work received nothing.",
+              "body": "The man with the basket told the visitor, a British official named Roger Casement, that his village had to deliver its loads four times a month. As rubber grew harder to find, the size of a load went down. The trips kept coming. Cloth and salt came back to the village, he said, but the chief kept the goods. The people doing the work received nothing.",
               "claimIds": [
                 "claim.wh137.story4"
               ],
@@ -214,7 +214,7 @@ export const wh137Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh137.story4",
-      "statement": "The man with the basket told the visitor, a British official named Roger Casement, that collecting twenty loads took ten days.",
+      "statement": "The man with the basket told the visitor, a British official named Roger Casement, that his village had to deliver its loads four times a month.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -278,7 +278,7 @@ export const wh137Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did the demand for tires change daily life in the Congo?",
-      "hint": "Look again at “A demand for rubber”. Follow the demand from the tire maker to the company guards.",
+      "hint": "Look again at “A demand for rubber”.",
       "explanation": "Companies could force people to meet quotas when buyers wanted more rubber.",
       "options": [
         {

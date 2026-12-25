@@ -272,7 +272,7 @@ export const wh143Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How did Germany’s promise change the risk for Austria-Hungary?",
-      "hint": "Look again at “A promise from Germany”. Think about why Austria-Hungary asked for help before sending its demands.",
+      "hint": "Look again at “A promise from Germany”.",
       "explanation": "Germany’s backing made a wider fight seem less risky to leaders in Vienna.",
       "options": [
         {

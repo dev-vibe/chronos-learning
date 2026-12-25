@@ -267,7 +267,7 @@ export const wh164Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did the Australian riders return to Moree?",
-      "hint": "Look again at “A different rule in Moree”. Think about what might happen after a single visit.",
+      "hint": "Look again at “A different rule in Moree”.",
       "explanation": "A lasting change meant removing the rule that could keep the children out again.",
       "options": [
         {

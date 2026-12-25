@@ -283,7 +283,7 @@ export const wh100Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "What made the return to Tenochtitlan in 1521 so dangerous for the city?",
-      "hint": "Look again at “Cutting off the capital”. How did people get food into the city before the siege?",
+      "hint": "Look again at “Cutting off the capital”.",
       "explanation": "Blocking roads and stopping supply canoes left the island with fewer ways to get food.",
       "options": [
         {

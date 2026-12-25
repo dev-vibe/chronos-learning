@@ -256,7 +256,7 @@ export const wh65Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How did so many Christians come to live under a Muslim ruler in Egypt?",
-      "hint": "Look again at “Armies leave Arabia”. Think about what changed in the 640s.",
+      "hint": "Look again at “Armies leave Arabia”.",
       "explanation": "A new government could start collecting taxes before people changed their religion.",
       "options": [
         {

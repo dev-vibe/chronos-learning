@@ -275,7 +275,7 @@ export const wh84Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "In the official’s story, why might Musa have hesitated to bow?",
-      "hint": "Look again at “Two rulers and a bow”. What might a bow to another ruler mean?",
+      "hint": "Look again at “Two rulers and a bow”.",
       "explanation": "Musa found a way to honor God without treating the sultan as his master.",
       "options": [
         {

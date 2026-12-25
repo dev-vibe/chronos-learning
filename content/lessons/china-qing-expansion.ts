@@ -267,7 +267,7 @@ export const wh109Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why might a herder leave a field during the growing season?",
-      "hint": "Look again at “Grass or grain”. What could move when the ground dried out?",
+      "hint": "Look again at “Grass or grain”.",
       "explanation": "A herd could reach better pasture elsewhere, while crops stayed rooted in place.",
       "options": [
         {

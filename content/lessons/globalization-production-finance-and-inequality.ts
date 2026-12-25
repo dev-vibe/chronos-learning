@@ -253,7 +253,7 @@ export const wh174Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did a bank in Bangladesh agree to pay the cloth seller?",
-      "hint": "Look again at “A bank makes a promise”. Follow the paperwork from the first bank to Bangladesh.",
+      "hint": "Look again at “A bank makes a promise”.",
       "explanation": "The promise of payment for the shirts gave the bank a reason to back the cloth purchase.",
       "options": [
         {

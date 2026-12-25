@@ -289,7 +289,7 @@ export const wh118Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did most Cherokee people reject the Treaty of New Echota?",
-      "hint": "Look again at “Signatures at New Echota”. What did John Ross question about the signatures?",
+      "hint": "Look again at “Signatures at New Echota”.",
       "explanation": "A few people had signed away land that belonged to a whole nation without its agreement.",
       "options": [
         {

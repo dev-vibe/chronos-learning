@@ -45,7 +45,7 @@ Compare a spring reading with one from the following autumn and the line might f
 source.wh170.ref1, source.wh170.ref2
 
 **claim.wh170.story4** · interpretation · moderate  
-In 1982, across the United States in Warren County, North Carolina, people were asking where polluted soil would go.  
+Keeling’s instruments could measure a change in the air.  
 source.wh170.ref3
 
 **claim.wh170.story5** · interpretation · moderate  
@@ -94,7 +94,7 @@ Leaves take carbon dioxide out of the air as plants grow.
 Compare a spring reading with one from the following autumn and the line might fall.
 
 **4 · A different environmental question** · prose  
-In 1982, across the United States in Warren County, North Carolina, people were asking where polluted soil would go.
+Keeling’s instruments could measure a change in the air.
 
 **5 · Who bears the risk** · prose  
 Residents and their allies protested.

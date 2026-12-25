@@ -271,7 +271,7 @@ export const wh55Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did losing land make it harder for western emperors to keep their armies?",
-      "hint": "Look again at “Two Roman courts”. Think about what paid for an army.",
+      "hint": "Look again at “Two Roman courts”.",
       "explanation": "Kings who took over land could collect money the emperor once used to pay soldiers.",
       "options": [
         {

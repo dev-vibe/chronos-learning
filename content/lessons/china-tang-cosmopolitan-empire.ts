@@ -256,7 +256,7 @@ export const wh64Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why could An Lushan threaten the emperor who had trusted him?",
-      "hint": "Look again at “Serving the emperor”. What did the emperor need a commander to do far from the capital?",
+      "hint": "Look again at “Serving the emperor”.",
       "explanation": "Defending the frontier put soldiers under a commander who could turn them against the court.",
       "options": [
         {

@@ -263,7 +263,7 @@ export const wh93Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How could a trader help pay a teacher in a school he had never visited?",
-      "hint": "Look again at “Paying for a public kitchen”. What did the shopkeeper pay each year?",
+      "hint": "Look again at “Paying for a public kitchen”.",
       "explanation": "A donor could arrange for rent from shops to pay a school's bills.",
       "options": [
         {

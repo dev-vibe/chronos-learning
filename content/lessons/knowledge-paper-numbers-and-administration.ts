@@ -253,7 +253,7 @@ export const wh52Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did Aryabhata use different vowels with a consonant?",
-      "hint": "Look again at “Numbers in a poem”. Think about how he fit large numbers into a short verse.",
+      "hint": "Look again at “Numbers in a poem”.",
       "explanation": "The vowel told a reader how much to multiply the consonant’s value by.",
       "options": [
         {

@@ -255,7 +255,7 @@ export const wh126Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "What did Britain gain in Shanghai in 1842?",
-      "hint": "Look again at “What Britain demanded”. Look for what merchants and their families could do.",
+      "hint": "Look again at “What Britain demanded”.",
       "explanation": "Shanghai opened to British trade while remaining under Chinese rule.",
       "options": [
         {

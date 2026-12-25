@@ -253,7 +253,7 @@ export const wh49Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did the supper in Corinth upset Paul?",
-      "hint": "Look again at “Waiting for each other”. Think about who could bring a feast.",
+      "hint": "Look again at “Waiting for each other”.",
       "explanation": "Eating separately left people who had little to bring out of a meal meant for everyone.",
       "options": [
         {

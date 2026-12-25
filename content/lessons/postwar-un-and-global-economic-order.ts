@@ -253,7 +253,7 @@ export const wh156Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why could one country stop a plan that many others backed?",
-      "hint": "Look again at “Five countries with special power”. Look for the special power that went with five seats.",
+      "hint": "Look again at “Five countries with special power”.",
       "explanation": "A permanent member could block a major Council decision with a vote against it.",
       "options": [
         {

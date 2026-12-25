@@ -49,7 +49,7 @@ Manufacturers needed rubber for tires filled with air.
 source.wh137.ref3, source.wh137.ref4
 
 **claim.wh137.story4** · interpretation · moderate  
-The man with the basket told the visitor, a British official named Roger Casement, that collecting twenty loads took ten days.  
+The man with the basket told the visitor, a British official named Roger Casement, that his village had to deliver its loads four times a month.  
 source.wh137.ref2
 
 **claim.wh137.story5** · interpretation · moderate  
@@ -99,7 +99,7 @@ In the 1880s King Leopold II of Belgium persuaded foreign governments to recogni
 Manufacturers needed rubber for tires filled with air.
 
 **4 · Days in the forest** · prose  
-The man with the basket told the visitor, a British official named Roger Casement, that collecting twenty loads took ten days.
+The man with the basket told the visitor, a British official named Roger Casement, that his village had to deliver its loads four times a month.
 
 **5 · A change of rulers** · prose  
 In 1908 Belgium took over the territory from Leopold.

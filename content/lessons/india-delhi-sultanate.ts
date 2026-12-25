@@ -256,7 +256,7 @@ export const wh82Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why might Daulatabad have looked like a useful capital?",
-      "hint": "Look again at “A court in the Deccan”. Compare the journeys south from each city.",
+      "hint": "Look again at “A court in the Deccan”.",
       "explanation": "A court in the Deccan could reach southern commanders more quickly.",
       "options": [
         {

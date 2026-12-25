@@ -253,7 +253,7 @@ export const wh60Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did the Hijra change Muhammad’s work?",
-      "hint": "Look again at “A new home in Medina”. Think about what the newcomers and their neighbors needed.",
+      "hint": "Look again at “A new home in Medina”.",
       "explanation": "In Medina, Muhammad took on public responsibilities as well as teaching about God.",
       "options": [
         {

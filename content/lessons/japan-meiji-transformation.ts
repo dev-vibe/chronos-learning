@@ -265,7 +265,7 @@ export const wh128Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did American steamships need places to stop in Japan?",
-      "hint": "Look again at “Why the ships needed land”. Think about what a steam engine used up on the way.",
+      "hint": "Look again at “Why the ships needed land”.",
       "explanation": "Steamships could travel without wind as long as they could get enough fuel.",
       "options": [
         {

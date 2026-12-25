@@ -269,7 +269,7 @@ export const wh78Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did Aquinas separate the need for a creator from the question of a first day?",
-      "hint": "Look again at “A cause and a beginning”. Look at the two different things Aquinas wanted to know.",
+      "hint": "Look again at “A cause and a beginning”.",
       "explanation": "Dependence on God could last for any length of time, so it wouldn’t give a starting date.",
       "options": [
         {

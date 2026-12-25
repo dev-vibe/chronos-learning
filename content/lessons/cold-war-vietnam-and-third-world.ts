@@ -282,7 +282,7 @@ export const wh165Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did the line drawn in 1954 last so long?",
-      "hint": "Look again at “The fighting spreads”. What did the two governments want after the planned election fell through?",
+      "hint": "Look again at “The fighting spreads”.",
       "explanation": "The proposed vote never happened, and rival governments tried to decide the outcome by force.",
       "options": [
         {

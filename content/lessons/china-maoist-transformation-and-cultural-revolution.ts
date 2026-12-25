@@ -253,7 +253,7 @@ export const wh169Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How could a village owe more grain than its people could spare?",
-      "hint": "Look again at “The danger of good news”. Think about the gap between a report and a real harvest.",
+      "hint": "Look again at “The danger of good news”.",
       "explanation": "The state asked for grain based on inflated reports even when actual harvests fell.",
       "options": [
         {

@@ -277,7 +277,7 @@ export const wh68Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why would a family starting a farm want a broad trading ship?",
-      "hint": "Look again at “Room for a cargo”. What would the family have to take along?",
+      "hint": "Look again at “Room for a cargo”.",
       "explanation": "The wider hull could carry tools and other bulky supplies.",
       "options": [
         {

@@ -282,7 +282,7 @@ export const wh123Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did higher charges for board upset the mill workers?",
-      "hint": "Look again at “A smaller payday”. Follow one worker’s money from payday to her room.",
+      "hint": "Look again at “A smaller payday”.",
       "explanation": "The company could leave wages unchanged and still take more back for board.",
       "options": [
         {

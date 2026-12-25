@@ -275,7 +275,7 @@ export const wh135Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did the Queensland strike lose much of its force?",
-      "hint": "Look again at “The owners fight back”. What happened to the wool after the owners responded?",
+      "hint": "Look again at “The owners fight back”.",
       "explanation": "Owners could wait longer for strikers to return when replacements kept the sheds working.",
       "options": [
         {

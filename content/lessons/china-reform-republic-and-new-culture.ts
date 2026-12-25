@@ -280,7 +280,7 @@ export const wh142Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did Chen want more changes after the emperor was gone?",
-      "hint": "Look again at “Who makes a republic work”. Who did Chen think had to take responsibility for government?",
+      "hint": "Look again at “Who makes a republic work”.",
       "explanation": "A republic needed citizens willing to make choices and question their leaders.",
       "options": [
         {

@@ -41,7 +41,7 @@ The number of people needing jobs grew.
 source.wh125.ref2
 
 **claim.wh125.story4** · interpretation · moderate  
-In the German lands another argument was unfolding.  
+In Paris, workers had learned how little power they had over the new government.  
 source.wh125.ref1
 
 **claim.wh125.story5** · interpretation · moderate  
@@ -89,7 +89,7 @@ A year earlier, uprisings had swept across Europe.
 The number of people needing jobs grew.
 
 **4 · A parliament in Frankfurt** · prose  
-In the German lands another argument was unfolding.
+In Paris, workers had learned how little power they had over the new government.
 
 **5 · Who could make an emperor** · prose  
 That was the offer the visitors brought to Berlin.

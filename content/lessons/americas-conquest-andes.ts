@@ -279,7 +279,7 @@ export const wh101Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How did the Spaniards survive the attack on Cusco?",
-      "hint": "Look again at “Two sides at Cusco”. Who fought on the Spanish side inside Cusco?",
+      "hint": "Look again at “Two sides at Cusco”.",
       "explanation": "Different Andean groups chose different sides. Some helped the Spaniards hold Cusco.",
       "options": [
         {

@@ -256,7 +256,7 @@ export const wh91Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How did some merchants keep trading after Portugal captured Malacca?",
-      "hint": "Look again at “A buyer in Aceh”. What changed for buyers in Aceh?",
+      "hint": "Look again at “A buyer in Aceh”.",
       "explanation": "Merchants could make deals in Aceh or Johor instead.",
       "options": [
         {

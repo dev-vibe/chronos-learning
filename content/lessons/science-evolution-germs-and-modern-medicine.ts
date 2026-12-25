@@ -76,12 +76,12 @@ export const wh134Content: AuthoredContentModule = {
         {
           "id": "section.wh134.story4",
           "heading": "Finding the cause of tuberculosis",
-          "purpose": "Another change in science came from looking at things too small to see unaided.",
+          "purpose": "Darwin could see differences between birds with his own eyes.",
           "modules": [
             {
               "id": "module.wh134.story4",
               "type": "prose",
-              "body": "Another change in science came from looking at things too small to see unaided. In 1882 Robert Koch announced that a particular bacterium caused tuberculosis, a deadly disease. His later attempt to cure it failed. People were still raising money to care for patients in 1907, when a woman in Delaware sold Christmas seals for a penny each.",
+              "body": "Darwin could see differences between birds with his own eyes. A doctor looking for the cause of a disease might need a microscope to spot the difference between healthy and sick tissue. In 1882 Robert Koch announced that a particular bacterium caused tuberculosis, a deadly disease. His later attempt to cure it failed. People were still raising money to care for patients in 1907, when a woman in Delaware sold Christmas seals for a penny each.",
               "claimIds": [
                 "claim.wh134.story4"
               ],
@@ -210,7 +210,7 @@ export const wh134Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh134.story4",
-      "statement": "Another change in science came from looking at things too small to see unaided.",
+      "statement": "Darwin could see differences between birds with his own eyes.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -275,7 +275,7 @@ export const wh134Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How could stronger beaks become common without anyone choosing which birds breed?",
-      "hint": "Look again at “Change without a breeder”. Compare two birds faced with the same hard shells.",
+      "hint": "Look again at “Change without a breeder”.",
       "explanation": "If a helpful beak shape runs in families, birds with it can leave more young that share it.",
       "options": [
         {

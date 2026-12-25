@@ -76,12 +76,12 @@ export const wh125Content: AuthoredContentModule = {
         {
           "id": "section.wh125.story4",
           "heading": "A parliament in Frankfurt",
-          "purpose": "In the German lands another argument was unfolding.",
+          "purpose": "In Paris, workers had learned how little power they had over the new government.",
           "modules": [
             {
               "id": "module.wh125.story4",
               "type": "prose",
-              "body": "In the German lands another argument was unfolding. People who spoke German lived under many different rulers. Representatives gathered in Frankfurt to draw up a [[constitution]], a set of rules for a united country. They wanted a powerful ruler at its head. They also wanted the right to decide what powers that ruler would have.",
+              "body": "In Paris, workers had learned how little power they had over the new government. In Frankfurt, elected representatives were about to test how much power they had over a king. People who spoke German lived under many different rulers. Representatives gathered in Frankfurt to draw up a [[constitution]], a set of rules for a united country. They wanted a powerful ruler at its head. They also wanted the right to decide what powers that ruler would have.",
               "claimIds": [
                 "claim.wh125.story4"
               ],
@@ -207,7 +207,7 @@ export const wh125Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh125.story4",
-      "statement": "In the German lands another argument was unfolding.",
+      "statement": "In Paris, workers had learned how little power they had over the new government.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -253,7 +253,7 @@ export const wh125Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "What made the crown from Frankfurt unusual?",
-      "hint": "Look again at “Who could make an emperor”. Who believed they had the right to offer the crown?",
+      "hint": "Look again at “Who could make an emperor”.",
       "explanation": "The assembly claimed a power that kings and princes guarded closely.",
       "options": [
         {

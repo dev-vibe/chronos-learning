@@ -275,7 +275,7 @@ export const wh95Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did sugar growers on Hispaniola need mills?",
-      "hint": "Look again at “Cane reaches the Caribbean”. Follow the cane from the field to the boiling pot.",
+      "hint": "Look again at “Cane reaches the Caribbean”.",
       "explanation": "Workers crushed the stalks for juice and boiled it down into sugar.",
       "options": [
         {

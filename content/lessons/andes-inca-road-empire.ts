@@ -258,7 +258,7 @@ export const wh89Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How could the Inca feed an army far from home?",
-      "hint": "Look again at “Inside a mountain storehouse”. How long could food wait after the carriers went home?",
+      "hint": "Look again at “Inside a mountain storehouse”.",
       "explanation": "Food could stay dry in a colca until an army needed it.",
       "options": [
         {

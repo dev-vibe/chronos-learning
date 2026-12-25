@@ -268,7 +268,7 @@ export const wh158Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Which farm got a higher yield than last year?",
-      "hint": "Look again at “Measuring a bigger crop”. Compare how much grew on each patch of land.",
+      "hint": "Look again at “Measuring a bigger crop”.",
       "explanation": "A higher yield means more grain from the same area.",
       "options": [
         {

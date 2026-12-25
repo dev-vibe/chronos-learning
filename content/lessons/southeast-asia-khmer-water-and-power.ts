@@ -255,7 +255,7 @@ export const wh70Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How did researchers spot likely neighborhoods beneath the trees?",
-      "hint": "Look again at “Neighborhoods built around water”. Which shapes keep showing up together on the map?",
+      "hint": "Look again at “Neighborhoods built around water”.",
       "explanation": "Small rises in the land grouped around water helped reveal places where houses could stand.",
       "options": [
         {

@@ -272,7 +272,7 @@ export const wh162Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did families still have trouble meeting after the fighting stopped?",
-      "hint": "Look again at “A long separation”. What did the officers leave unsettled? Think about why reunions took so much work.",
+      "hint": "Look again at “A long separation”.",
       "explanation": "An armistice stopped the fighting while leaving Korea divided.",
       "options": [
         {

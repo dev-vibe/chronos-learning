@@ -277,7 +277,7 @@ export const wh177Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did South African campaigners go to court?",
-      "hint": "Look again at “A fight over access”. Look at what was different about the test sites.",
+      "hint": "Look again at “A fight over access”.",
       "explanation": "The campaigners wanted public hospitals outside those sites to be allowed to provide the medicine too.",
       "options": [
         {

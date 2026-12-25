@@ -277,7 +277,7 @@ export const wh145Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did the American ambassador warn that the government was trying to destroy a people?",
-      "hint": "Look again at “Who was taken away”. Think about the ages of the people taken away and where they lived.",
+      "hint": "Look again at “Who was taken away”.",
       "explanation": "Children and older people far from any battlefield faced the same organized violence.",
       "options": [
         {

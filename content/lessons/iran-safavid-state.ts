@@ -268,7 +268,7 @@ export const wh98Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did the Ottoman sultan worry about the Safavids even inside his own lands?",
-      "hint": "Look again at “Loyalties across a border”. What could pass across the border even when the armies stayed put?",
+      "hint": "Look again at “Loyalties across a border”.",
       "explanation": "People who owed obedience to the sultan could also be loyal to his rival across the frontier.",
       "options": [
         {

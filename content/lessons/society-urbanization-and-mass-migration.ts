@@ -268,7 +268,7 @@ export const wh133Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why would a sugar worker take a family letter into Honolulu?",
-      "hint": "Look again at “Behind the shop counter”. Think of two jobs someone behind the counter could do.",
+      "hint": "Look again at “Behind the shop counter”.",
       "explanation": "A shop could help a worker understand a request from home and answer it.",
       "options": [
         {

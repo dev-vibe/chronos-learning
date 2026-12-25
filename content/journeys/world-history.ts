@@ -860,7 +860,7 @@ export const worldHistoryJourney: Journey = {
           "lessonId": "lesson.south-asia.independence-and-partition",
           "position": 8,
           "required": true,
-          "framing": "How could a family become refugees without ever moving house first?"
+          "framing": "How could a new border force a family to flee?"
         },
         {
           "id": "entry.world-history.apartheid-ends",

@@ -255,7 +255,7 @@ export const wh54Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did the defenders bury the synagogue paintings?",
-      "hint": "Look again at “The siege of Dura”. Think about where the building stood during the siege.",
+      "hint": "Look again at “The siege of Dura”.",
       "explanation": "The synagogue was so close to the wall that the bank of earth filled its rooms.",
       "options": [
         {

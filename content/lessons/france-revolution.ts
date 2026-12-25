@@ -257,7 +257,7 @@ export const wh119Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did a dispute over taxes become a fight about who spoke for France?",
-      "hint": "Look again at “Three groups come to Versailles”. How many votes could the clergy and nobles cast together?",
+      "hint": "Look again at “Three groups come to Versailles”.",
       "explanation": "If each estate had a vote, nobles and clergy together could beat the much larger Third Estate.",
       "options": [
         {

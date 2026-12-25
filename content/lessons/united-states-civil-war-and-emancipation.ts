@@ -292,7 +292,7 @@ export const wh129Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did slavery survive in Kentucky after Lincoln’s 1863 order?",
-      "hint": "Look again at “Freedom across the lines”. What did the places covered by the order have in common? Compare Kentucky in the opening.",
+      "hint": "Look again at “Freedom across the lines”.",
       "explanation": "Kentucky stayed in the Union, outside the area named in the order.",
       "options": [
         {

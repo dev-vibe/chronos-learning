@@ -77,12 +77,12 @@ export const wh170Content: AuthoredContentModule = {
         {
           "id": "section.wh170.story4",
           "heading": "A different environmental question",
-          "purpose": "In 1982, across the United States in Warren County, North Carolina, people were asking where polluted soil would go.",
+          "purpose": "Keeling’s instruments could measure a change in the air.",
           "modules": [
             {
               "id": "module.wh170.story4",
               "type": "prose",
-              "body": "In 1982, across the United States in Warren County, North Carolina, people were asking where polluted soil would go. Someone had illegally dumped chemicals along roads. The state planned to move the contaminated soil into a landfill in a small, mostly Black community. Removing a danger from one place meant asking another community to live beside it.",
+              "body": "Keeling’s instruments could measure a change in the air. They could never tell you who should live with pollution. In 1982 that question brought people into the streets in Warren County, North Carolina. Someone had illegally dumped chemicals along roads. The state planned to move the contaminated soil into a landfill in a small, mostly Black community. Removing a danger from one place meant asking another community to live beside it.",
               "claimIds": [
                 "claim.wh170.story4"
               ],
@@ -210,7 +210,7 @@ export const wh170Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh170.story4",
-      "statement": "In 1982, across the United States in Warren County, North Carolina, people were asking where polluted soil would go.",
+      "statement": "Keeling’s instruments could measure a change in the air.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -265,7 +265,7 @@ export const wh170Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Which readings would help you spot a rise lasting many years?",
-      "hint": "Look again at “Where the gas went”. What happens to the readings as leaves grow? Read on to see how Keeling compared years.",
+      "hint": "Look again at “Where the gas went”.",
       "explanation": "Comparing the same month each year helps keep the seasonal swing from hiding a long rise.",
       "options": [
         {

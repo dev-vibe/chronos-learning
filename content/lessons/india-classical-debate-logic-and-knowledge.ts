@@ -257,7 +257,7 @@ export const wh53Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why bring up a kitchen when the argument is about a hill?",
-      "hint": "Look again at “A fire in the kitchen”. Think about the two things you can see together in a kitchen.",
+      "hint": "Look again at “A fire in the kitchen”.",
       "explanation": "A familiar fire makes the link clear before you use it where the flames are hidden.",
       "options": [
         {

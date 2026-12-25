@@ -266,7 +266,7 @@ export const wh99Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did divisions remain after the bishops condemned dishonest sales?",
-      "hint": "Look again at “Who could settle the argument”. Who had the final say for Luther and for Catholic leaders?",
+      "hint": "Look again at “Who could settle the argument”.",
       "explanation": "Even agreement about money left a dispute about the power of the Church.",
       "options": [
         {

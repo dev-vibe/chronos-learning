@@ -267,7 +267,7 @@ export const wh104Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why could the Dutch company still buy Japanese dishes?",
-      "hint": "Look again at “The view from Deshima”. What could officials keep an eye on at Deshima?",
+      "hint": "Look again at “The view from Deshima”.",
       "explanation": "Keeping traders at Deshima gave officials a way to supervise foreign business.",
       "options": [
         {

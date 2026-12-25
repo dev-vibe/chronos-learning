@@ -253,7 +253,7 @@ export const wh87Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How did scientists link deaths near the lake to the Black Death in Europe?",
-      "hint": "Look again at “A family tree for plague”. What did scientists use to work out the branches of the tree?",
+      "hint": "Look again at “A family tree for plague”.",
       "explanation": "Small differences in the bacteria’s DNA put the two outbreaks on the same family tree.",
       "options": [
         {

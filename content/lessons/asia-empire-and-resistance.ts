@@ -263,7 +263,7 @@ export const wh140Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How could a shopper join the campaign against dividing Bengal?",
-      "hint": "Look again at “A purchase becomes a protest”. Which customers did British sellers stand to lose?",
+      "hint": "Look again at “A purchase becomes a protest”.",
       "explanation": "By refusing imports, buyers could put pressure on businesses that sold British goods.",
       "options": [
         {

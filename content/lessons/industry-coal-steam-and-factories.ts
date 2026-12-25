@@ -253,7 +253,7 @@ export const wh116Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How did Watt's change save coal?",
-      "hint": "Look again at “A problem with steam”. Which part needed warming up again in an older engine?",
+      "hint": "Look again at “A problem with steam”.",
       "explanation": "Keeping the cylinder hot saved fuel that had gone into heating it again after every stroke.",
       "options": [
         {

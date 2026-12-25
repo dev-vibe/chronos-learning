@@ -277,7 +277,7 @@ export const wh147Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did nearby American Samoa escape the worst outbreak in 1918?",
-      "hint": "Look again at “A different decision nearby”. Compare the rules in American Samoa with what happened in the opening at Apia.",
+      "hint": "Look again at “A different decision nearby”.",
       "explanation": "Limiting contact with arrivals helped keep the infection out during that wave.",
       "options": [
         {

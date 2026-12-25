@@ -253,7 +253,7 @@ export const wh69Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "What did al-Ghazali question about the burning cotton?",
-      "hint": "Look again at “What an observer sees”. Which part of the scene could a person see directly?",
+      "hint": "Look again at “What an observer sees”.",
       "explanation": "He accepted the familiar sequence but questioned what it proved about the power of fire.",
       "options": [
         {

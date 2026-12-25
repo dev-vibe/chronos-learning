@@ -269,12 +269,12 @@ export const wh86Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How did tribute differ from an ordinary sale at the market?",
-      "hint": "Look again at “Three cities join forces”. Think about the relationship between the towns and the three cities.",
+      "hint": "Look again at “Three cities join forces”.",
       "explanation": "The victors demanded regular deliveries whether or not the town wanted to sell anything.",
       "options": [
         {
           "label": "Only farmers near the capital had to pay tribute.",
-          "feedback": "Look again at “Three cities join forces”. Think about the relationship between the towns and the three cities.",
+          "feedback": "Look again at “Three cities join forces”. What happened between the towns and the three cities before the deliveries began?",
           "id": "option.wh86.choice3"
         },
         {
@@ -284,7 +284,7 @@ export const wh86Content: AuthoredContentModule = {
         },
         {
           "label": "Only market sellers could send grain by canoe.",
-          "feedback": "Look again at “Three cities join forces”. Think about the relationship between the towns and the three cities.",
+          "feedback": "Look again at “Three cities join forces”. What happened between the towns and the three cities before the deliveries began?",
           "id": "option.wh86.choice2"
         }
       ],

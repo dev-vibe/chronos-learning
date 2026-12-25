@@ -269,7 +269,7 @@ export const wh113Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Who gained power when enslaved people were counted for House seats?",
-      "hint": "Look again at “Who counted for seats”. Try the calculation for 5,000 people. Whose numbers grew?",
+      "hint": "Look again at “Who counted for seats”.",
       "explanation": "The count increased a state's seats while denying the people held in slavery a vote.",
       "options": [
         {

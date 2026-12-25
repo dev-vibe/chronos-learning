@@ -293,7 +293,7 @@ export const wh150Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How could Mussolini stop Italian lawmakers from challenging him in Parliament?",
-      "hint": "Look again at “Who sets the agenda”. What did lawmakers need before they could discuss a problem?",
+      "hint": "Look again at “Who sets the agenda”.",
       "explanation": "He could block a debate before it started by keeping a problem off the agenda.",
       "options": [
         {

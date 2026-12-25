@@ -41,7 +41,7 @@ After James recovered from cowpox, Jenner deliberately exposed him to smallpox.
 source.wh121.ref1
 
 **claim.wh121.story4** · interpretation · moderate  
-Other threats to health called for a different kind of decision.  
+A doctor could vaccinate one child at a time.  
 source.wh121.ref2
 
 **claim.wh121.story5** · interpretation · moderate  
@@ -89,7 +89,7 @@ Smallpox could leave deep scars or kill.
 After James recovered from cowpox, Jenner deliberately exposed him to smallpox.
 
 **4 · Water beyond the front door** · prose  
-Other threats to health called for a different kind of decision.
+A doctor could vaccinate one child at a time.
 
 **5 · Who paid for the pipes** · prose  
 Britain's Public Health Act of 1848 gave towns such as Sunderland powers to improve water supplies and drains.

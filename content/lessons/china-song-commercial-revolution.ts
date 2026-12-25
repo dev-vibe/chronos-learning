@@ -253,7 +253,7 @@ export const wh74Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "When could a receipt start working as money?",
-      "hint": "Look again at “Paying a second merchant”. What did the cloth seller agree to take?",
+      "hint": "Look again at “Paying a second merchant”.",
       "explanation": "The paper could pass between traders because they trusted the promise behind it.",
       "options": [
         {

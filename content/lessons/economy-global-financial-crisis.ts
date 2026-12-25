@@ -267,7 +267,7 @@ export const wh182Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did Northern Rock need new loans so often?",
-      "hint": "Look again at “A bank that borrowed”. Compare how long each side had to pay back its loan.",
+      "hint": "Look again at “A bank that borrowed”.",
       "explanation": "The bank borrowed for short periods and lent to families for years. It needed new loans to cover the gap.",
       "options": [
         {

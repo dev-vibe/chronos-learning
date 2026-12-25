@@ -255,7 +255,7 @@ export const wh88Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why could a giraffe from Bengal make the Chinese emperor look good?",
-      "hint": "Look again at “What the court saw”. What did people at court think the giraffe looked like?",
+      "hint": "Look again at “What the court saw”.",
       "explanation": "A qilin was said to appear when a country had a particularly good ruler.",
       "options": [
         {

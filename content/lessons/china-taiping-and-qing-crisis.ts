@@ -265,7 +265,7 @@ export const wh127Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did the Qing rulers let Zeng recruit his own troops?",
-      "hint": "Look again at “An army recruited close to home”. Think about what was going wrong for the emperor.",
+      "hint": "Look again at “An army recruited close to home”.",
       "explanation": "The government needed fighting forces that local commanders could put together quickly.",
       "options": [
         {

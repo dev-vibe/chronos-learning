@@ -263,7 +263,7 @@ export const wh163Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did British officials free Nkrumah after the election?",
-      "hint": "Look again at “An election from prison”. Look at how many of the elected seats went to his party.",
+      "hint": "Look again at “An election from prison”.",
       "explanation": "The British needed to work with the election winners, whose leader was in prison.",
       "options": [
         {

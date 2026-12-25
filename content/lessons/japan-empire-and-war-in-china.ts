@@ -258,7 +258,7 @@ export const wh152Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why had war already reached Xia’s home before the attack on Pearl Harbor?",
-      "hint": "Look again at “The fighting widens”. Compare the year of the fighting near Beijing with the date of Pearl Harbor in the last section.",
+      "hint": "Look again at “The fighting widens”.",
       "explanation": "The Japanese invasion of China brought fighting to Nanjing in 1937, years before Pearl Harbor.",
       "options": [
         {

@@ -61,7 +61,7 @@ source.wh166.ref1
 
 ## Content triage
 
-How could a family become refugees without ever moving house first?
+How could a new border force a family to flee?
 
 When British rule ended, new borders cut through Punjab and Bengal. Independence for two countries brought danger and forced journeys for millions.
 

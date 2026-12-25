@@ -260,7 +260,7 @@ export const wh120Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did fighters who had served France later fight a French army?",
-      "hint": "Look again at “Fighting against France”. What could people lose if Napoleon's army won?",
+      "hint": "Look again at “Fighting against France”.",
       "explanation": "Serving France had once helped protect freedom. The new expedition threatened to take it away.",
       "options": [
         {

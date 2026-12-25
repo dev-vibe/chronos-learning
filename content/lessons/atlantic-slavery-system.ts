@@ -266,7 +266,7 @@ export const wh96Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did Afonso put three officials in charge of checking captives?",
-      "hint": "Look again at “Two answers from Afonso”. What decision could the three officials make about a sale?",
+      "hint": "Look again at “Two answers from Afonso”.",
       "explanation": "Afonso demanded checks on who could be sold while his court still allowed some sales.",
       "options": [
         {

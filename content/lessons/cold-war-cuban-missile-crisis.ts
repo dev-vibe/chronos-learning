@@ -284,7 +284,7 @@ export const wh173Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why does Turkey matter in a story about missiles in Cuba?",
-      "hint": "Look again at “A bargain in two parts”. What did Robert Kennedy tell the ambassador?",
+      "hint": "Look again at “A bargain in two parts”.",
       "explanation": "The promise about Turkey gave the Soviet leader a reason to agree that the public could only learn about later.",
       "options": [
         {

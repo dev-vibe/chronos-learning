@@ -287,7 +287,7 @@ export const wh148Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did the final border in Upper Silesia divide the region?",
-      "hint": "Look again at “Mines on the Polish side”. Look at what officials had to weigh besides the overall vote.",
+      "hint": "Look again at “Mines on the Polish side”.",
       "explanation": "The overall vote favored Germany, but officials also had to look at individual towns and how they made a living.",
       "options": [
         {

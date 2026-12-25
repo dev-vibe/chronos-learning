@@ -263,7 +263,7 @@ export const wh76Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did some families at Boldon put up stalls for the bishop?",
-      "hint": "Look again at “The bishop’s records”. Look at the list of duties on the estate. Why were stalls on it?",
+      "hint": "Look again at “The bishop’s records”.",
       "explanation": "The bishop accepted certain jobs as part of what tenants owed him.",
       "options": [
         {

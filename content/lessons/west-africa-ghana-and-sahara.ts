@@ -257,7 +257,7 @@ export const wh66Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How did Ghana’s rulers earn money from salt dug far away?",
-      "hint": "Look again at “Paying for the same salt twice”. Follow one load of salt into Ghana and out again.",
+      "hint": "Look again at “Paying for the same salt twice”.",
       "explanation": "A fee on each load let rulers earn money from trade passing through their kingdom.",
       "options": [
         {

@@ -265,7 +265,7 @@ export const wh58Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "What made it hard to hold the land Justinian won in Italy?",
-      "hint": "Look again at “Holding what he won”. What happens to the defense of Italy when soldiers leave?",
+      "hint": "Look again at “Holding what he won”.",
       "explanation": "Soldiers sent east could hardly defend an Italian city at the same time.",
       "options": [
         {

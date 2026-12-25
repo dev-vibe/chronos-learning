@@ -76,12 +76,12 @@ export const wh121Content: AuthoredContentModule = {
         {
           "id": "section.wh121.story4",
           "heading": "Water beyond the front door",
-          "purpose": "Other threats to health called for a different kind of decision.",
+          "purpose": "A doctor could vaccinate one child at a time.",
           "modules": [
             {
               "id": "module.wh121.story4",
               "type": "prose",
-              "body": "Other threats to health called for a different kind of decision. A family in a crowded town might need clean water and a way to carry waste away. Who would dig up the street, lay the pipes and pay for them? One household could hardly build a whole town's drains.",
+              "body": "A doctor could vaccinate one child at a time. But what if the danger came from a water supply that everyone on the street shared? A family in a crowded town might need clean water and a way to carry waste away. Who would dig up the street, lay the pipes and pay for them? One household could hardly build a whole town's drains.",
               "claimIds": [
                 "claim.wh121.story4"
               ],
@@ -207,7 +207,7 @@ export const wh121Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh121.story4",
-      "statement": "Other threats to health called for a different kind of decision.",
+      "statement": "A doctor could vaccinate one child at a time.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -253,7 +253,7 @@ export const wh121Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why would families want to know what happened to other children besides James?",
-      "hint": "Look again at “What happened to James”. How many children did the report about James describe?",
+      "hint": "Look again at “What happened to James”.",
       "explanation": "Results from many children could tell families whether the same thing kept happening.",
       "options": [
         {

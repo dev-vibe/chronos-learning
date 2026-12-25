@@ -263,7 +263,7 @@ export const wh159Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How could Kline send letters before web pages existed?",
-      "hint": "Look again at “Getting two computers talking”. Where did the letters LO end up?",
+      "hint": "Look again at “Getting two computers talking”.",
       "explanation": "The distant computer received them over a network decades before the Web.",
       "options": [
         {

@@ -267,7 +267,7 @@ export const wh106Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did Hooke look at pepper water through different microscopes?",
-      "hint": "Look again at “A second look in London”. What if something about one piece of glass made the shapes appear?",
+      "hint": "Look again at “A second look in London”.",
       "explanation": "Seeing movement through different instruments made a fault in one lens a weaker explanation.",
       "options": [
         {

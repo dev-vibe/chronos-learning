@@ -280,7 +280,7 @@ export const wh131Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "How did the petition help women who were barred from voting?",
-      "hint": "Look again at “Inside Parliament at last”. What could John Hall show the lawmakers?",
+      "hint": "Look again at “Inside Parliament at last”.",
       "explanation": "John Hall could present the request and show how widely people backed it.",
       "options": [
         {

@@ -266,7 +266,7 @@ export const wh107Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did ship money worry members of Parliament?",
-      "hint": "Look again at “Hampden loses his case”. Who decided when the country faced danger?",
+      "hint": "Look again at “Hampden loses his case”.",
       "explanation": "If the king could declare an emergency himself, he could keep demanding money without a vote in Parliament.",
       "options": [
         {

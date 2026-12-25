@@ -271,7 +271,7 @@ export const wh136Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did Edison’s team need a big building on Pearl Street?",
-      "hint": "Look again at “Building on Pearl Street”. What did the new beams and columns have to support?",
+      "hint": "Look again at “Building on Pearl Street”.",
       "explanation": "A central station let many shops share the machinery needed to produce electricity.",
       "options": [
         {

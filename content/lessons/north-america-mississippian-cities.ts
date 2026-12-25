@@ -265,7 +265,7 @@ export const wh73Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did researchers study bones as well as old corn kernels?",
-      "hint": "Look again at “From crop to daily meal”. What could bones tell you that a burnt kernel could never show?",
+      "hint": "Look again at “From crop to daily meal”.",
       "explanation": "The chemical traces help distinguish having corn around from eating a lot of it.",
       "options": [
         {

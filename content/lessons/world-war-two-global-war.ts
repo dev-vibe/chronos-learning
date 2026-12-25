@@ -255,7 +255,7 @@ export const wh154Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why could Allied troops stay at Imphal when Japanese forces cut the roads?",
-      "hint": "Look again at “A way around the roadblocks”. What still reached the town after the roads were cut?",
+      "hint": "Look again at “A way around the roadblocks”.",
       "explanation": "Planes could carry food and equipment across ground the army couldn’t cross by road.",
       "options": [
         {

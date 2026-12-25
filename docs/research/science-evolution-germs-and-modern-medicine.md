@@ -49,7 +49,7 @@ In the wild, no keeper has to make the choice.
 source.wh134.ref1
 
 **claim.wh134.story4** · interpretation · moderate  
-Another change in science came from looking at things too small to see unaided.  
+Darwin could see differences between birds with his own eyes.  
 source.wh134.ref2, source.wh134.ref4
 
 **claim.wh134.story5** · interpretation · moderate  
@@ -98,7 +98,7 @@ Pigeon keepers had been choosing which birds would have young.
 In the wild, no keeper has to make the choice.
 
 **4 · Finding the cause of tuberculosis** · prose  
-Another change in science came from looking at things too small to see unaided.
+Darwin could see differences between birds with his own eyes.
 
 **5 · Claims about human families** · prose  
 Some people claimed they could improve humanity by deciding who should have children.

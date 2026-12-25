@@ -268,7 +268,7 @@ export const wh111Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did the petitioners bring up the American fight against Britain?",
-      "hint": "Look again at “Freedom in Massachusetts”. What did the petitioners see in the struggle with Britain?",
+      "hint": "Look again at “Freedom in Massachusetts”.",
       "explanation": "Americans demanded liberty from Britain while people in Massachusetts were still denied their freedom.",
       "options": [
         {

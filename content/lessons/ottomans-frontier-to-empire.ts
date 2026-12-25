@@ -255,7 +255,7 @@ export const wh85Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did Mehmed send ships over land?",
-      "hint": "Look again at “Ships on a hillside”. What kept the ships from entering by water?",
+      "hint": "Look again at “Ships on a hillside”.",
       "explanation": "Going around the barrier opened a new place for Ottoman ships to threaten the city.",
       "options": [
         {

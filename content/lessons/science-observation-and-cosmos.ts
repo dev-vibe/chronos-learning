@@ -277,7 +277,7 @@ export const wh97Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did a nearly full Venus rule out one old picture of the sky?",
-      "hint": "Look again at “Where the sunlight falls”. Where must Venus go for us to see almost all its bright side?",
+      "hint": "Look again at “Where the sunlight falls”.",
       "explanation": "The old picture gave Venus no way to reach the far side of the Sun.",
       "options": [
         {

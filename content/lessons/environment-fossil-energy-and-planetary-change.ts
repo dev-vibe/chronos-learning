@@ -272,7 +272,7 @@ export const wh130Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did burning coal add carbon dioxide to the air?",
-      "hint": "Look again at “Carbon leaves the engine”. Follow the carbon in a lump of coal as it burns.",
+      "hint": "Look again at “Carbon leaves the engine”.",
       "explanation": "The engine used the heat while carbon escaped as part of a gas.",
       "options": [
         {

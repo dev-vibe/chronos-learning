@@ -258,7 +258,7 @@ export const wh75Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did future officials spend so much time on Zhu Xi’s Four Books?",
-      "hint": "Look again at “A reading list becomes powerful”. What could studying those books help a student become?",
+      "hint": "Look again at “A reading list becomes powerful”.",
       "explanation": "The Yuan rulers made knowledge of these texts important for people seeking office.",
       "options": [
         {

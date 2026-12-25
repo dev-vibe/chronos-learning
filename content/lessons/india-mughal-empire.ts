@@ -265,7 +265,7 @@ export const wh102Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did Akbar's officials check crop prices as well as the size of a field?",
-      "hint": "Look again at “Measuring a harvest”. In what form did officials write the tax demand?",
+      "hint": "Look again at “Measuring a harvest”.",
       "explanation": "The size and usual harvest gave an amount of grain. Prices helped turn it into money.",
       "options": [
         {

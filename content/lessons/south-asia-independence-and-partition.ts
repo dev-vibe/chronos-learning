@@ -15,7 +15,7 @@ export const wh166Content: AuthoredContentModule = {
         "display": "1947–1948 CE",
         "approximate": false
       },
-      "significance": "How could a family become refugees without ever moving house first?",
+      "significance": "How could a new border force a family to flee?",
       "learningOutcome": "When British rule ended, new borders cut through Punjab and Bengal. Independence for two countries brought danger and forced journeys for millions.",
       "orientationPlacement": "after-opening",
       "sections": [
@@ -255,7 +255,7 @@ export const wh166Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did trains carry families in opposite directions across Punjab?",
-      "hint": "Look again at “Trains going both ways”. Think about where different families hoped to be safe.",
+      "hint": "Look again at “Trains going both ways”.",
       "explanation": "Many Muslims fled toward Pakistan while many Hindus and Sikhs fled toward India.",
       "options": [
         {

@@ -263,7 +263,7 @@ export const wh172Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did scientists take a second look at the zero counts?",
-      "hint": "Look again at “A puzzling silence”. Think about what the instrument was trying to count.",
+      "hint": "Look again at “A puzzling silence”.",
       "explanation": "A flood of particles could overwhelm the counter. Later observations confirmed a region full of them.",
       "options": [
         {

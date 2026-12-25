@@ -257,7 +257,7 @@ export const wh168Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did the 1994 vote matter to so many people?",
-      "hint": "Look again at “Who could choose the government”. Look at who could vote and what the vote decided.",
+      "hint": "Look again at “Who could choose the government”.",
       "explanation": "Millions of people who had been shut out of national elections could finally choose their leaders.",
       "options": [
         {

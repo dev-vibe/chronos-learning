@@ -265,7 +265,7 @@ export const wh92Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why might a Basel printer spend money printing centuries-old laws?",
-      "hint": "Look again at “An old book sells again”. Who might buy another copy of church laws?",
+      "hint": "Look again at “An old book sells again”.",
       "explanation": "An existing group of readers made it easier to sell enough copies to pay for printing.",
       "options": [
         {

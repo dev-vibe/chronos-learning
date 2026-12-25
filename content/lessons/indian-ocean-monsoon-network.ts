@@ -263,7 +263,7 @@ export const wh62Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why might a crew from East Africa spend months in India after selling its cargo?",
-      "hint": "Look again at “A wind that turns”. Which way did the summer wind blow?",
+      "hint": "Look again at “A wind that turns”.",
       "explanation": "The wind that helped the crew reach India could work against them on the way back.",
       "options": [
         {

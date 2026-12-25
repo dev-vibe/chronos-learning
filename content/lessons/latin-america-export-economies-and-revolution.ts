@@ -63,7 +63,7 @@ export const wh139Content: AuthoredContentModule = {
             {
               "id": "module.wh139.story3",
               "type": "prose",
-              "body": "Under President Porfirio Díaz, investors from abroad put money into Mexican mines, railroads and large farms. A railway could make it worth selling goods to a customer hundreds of miles away. Goods sold abroad are called [[exports]]. On a map of Mexico’s growing trade you could trace new railway lines. You couldn’t see who had the right to farm the land beside them.",
+              "body": "Under President Porfirio Díaz, investors from abroad put money into Mexican mines, railroads and large farms. A railway could make it worth selling goods to a customer hundreds of miles away. Goods sold abroad, like the fiber that went into that string, are called [[exports]]. On a map of Mexico’s growing trade you could trace new railway lines. You couldn’t see who had the right to farm the land beside them.",
               "claimIds": [
                 "claim.wh139.story3"
               ],
@@ -275,7 +275,7 @@ export const wh139Content: AuthoredContentModule = {
       "kind": "supported-selection",
       "required": true,
       "question": "Why did people in Morelos want their old land papers to count?",
-      "hint": "Look again at “A demand becomes a plan”. What could villages do with their papers under the plan?",
+      "hint": "Look again at “A demand becomes a plan”.",
       "explanation": "The plan would let villages use their papers to get back land they had lost.",
       "options": [
         {
