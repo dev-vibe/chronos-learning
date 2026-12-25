@@ -147,4 +147,12 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'At Dreros, people put a limit on a judge’s power in writing. Would you keep their rule?',
     reasoningSkill: 'Compare a story, a public rule and an argument that anyone could check against the sky.',
   },
+  'lesson.rome.mediterranean-empire': {
+    "retrieve": {
+      "lessonId": "lesson.egypt.nile-state",
+      "prompt": "What jobs did people do when a boat carrying grain reached a landing on the Nile?"
+    },
+    "extend": "You unload ships carrying timber in Alexandria. What would you tell the officer if you wanted permission to stay?",
+    "reasoningSkill": "Use the rights listed in a soldier's grant to work out how citizenship could change what a family owed in taxes."
+  },
 };
