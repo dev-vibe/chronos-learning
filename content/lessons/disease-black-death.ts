@@ -40,7 +40,7 @@ export const wh87Content: AuthoredContentModule = {
         {
           "id": "section.wh87.story2",
           "heading": "A name for the illness",
-          "purpose": "Several diseases could fit that description.",
+          "purpose": "Researchers recovered DNA from plague bacteria in teeth from burials near Lake Issyk Kul.",
           "modules": [
             {
               "id": "module.wh87.story2",
@@ -187,7 +187,7 @@ export const wh87Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh87.story2",
-      "statement": "Several diseases could fit that description.",
+      "statement": "Researchers recovered DNA from plague bacteria in teeth from burials near Lake Issyk Kul.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

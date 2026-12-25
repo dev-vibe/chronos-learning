@@ -76,7 +76,7 @@ export const wh60Content: AuthoredContentModule = {
         {
           "id": "section.wh60.story4",
           "heading": "The return to Mecca",
-          "purpose": "The move didn’t end the conflict.",
+          "purpose": "Muhammad and his followers returned to Mecca in 630.",
           "modules": [
             {
               "id": "module.wh60.story4",
@@ -207,7 +207,7 @@ export const wh60Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh60.story4",
-      "statement": "The move didn’t end the conflict.",
+      "statement": "Muhammad and his followers returned to Mecca in 630.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

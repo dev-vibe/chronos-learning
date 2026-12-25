@@ -22,7 +22,7 @@ export const wh127Content: AuthoredContentModule = {
         {
           "id": "section.wh127.story1",
           "heading": "Six people and a farm",
-          "purpose": "A family of six needs farmland.",
+          "purpose": "The Taiping land program proposed giving a household a share of both higher and lower quality farmland.",
           "modules": [
             {
               "id": "module.wh127.story1",
@@ -76,7 +76,7 @@ export const wh127Content: AuthoredContentModule = {
         {
           "id": "section.wh127.story4",
           "heading": "An army recruited close to home",
-          "purpose": "The Qing rulers had problems of their own.",
+          "purpose": "Qing officials allowed Zeng Guofan to raise an army that drew on personal and local ties.",
           "modules": [
             {
               "id": "module.wh127.story4",
@@ -179,7 +179,7 @@ export const wh127Content: AuthoredContentModule = {
   "claims": [
     {
       "id": "claim.wh127.story1",
-      "statement": "A family of six needs farmland.",
+      "statement": "The Taiping land program proposed giving a household a share of both higher and lower quality farmland.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -209,7 +209,7 @@ export const wh127Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh127.story4",
-      "statement": "The Qing rulers had problems of their own.",
+      "statement": "Qing officials allowed Zeng Guofan to raise an army that drew on personal and local ties.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

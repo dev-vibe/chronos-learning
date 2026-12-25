@@ -59,7 +59,7 @@ export const wh89Content: AuthoredContentModule = {
         {
           "id": "section.wh89.story3",
           "heading": "Work owed to the Inca",
-          "purpose": "Moving all that food took roads.",
+          "purpose": "Inca authorities drew on labor owed by communities for road work and storage.",
           "modules": [
             {
               "id": "module.wh89.story3",
@@ -77,7 +77,7 @@ export const wh89Content: AuthoredContentModule = {
         {
           "id": "section.wh89.story4",
           "heading": "Inside a mountain storehouse",
-          "purpose": "Follow one possible load of potatoes.",
+          "purpose": "Air circulating through an Inca storehouse helped keep stored food dry.",
           "modules": [
             {
               "id": "module.wh89.story4",
@@ -201,7 +201,7 @@ export const wh89Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh89.story3",
-      "statement": "Moving all that food took roads.",
+      "statement": "Inca authorities drew on labor owed by communities for road work and storage.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -211,7 +211,7 @@ export const wh89Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh89.story4",
-      "statement": "Follow one possible load of potatoes.",
+      "statement": "Air circulating through an Inca storehouse helped keep stored food dry.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

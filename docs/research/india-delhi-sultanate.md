@@ -33,7 +33,7 @@ In the fourteenth century a ruler in Delhi decided that his capital ought to be 
 source.wh82.ref1
 
 **claim.wh82.story2** · interpretation · moderate  
-The story began over a century earlier.  
+A succession of ruling families governed from Delhi beginning in 1206.  
 source.wh82.ref2
 
 **claim.wh82.story3** · interpretation · moderate  
@@ -84,7 +84,7 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 In the fourteenth century a ruler in Delhi decided that his capital ought to be hundreds of miles farther south.
 
 **2 · How Delhi gained power** · prose  
-The story began over a century earlier.
+A succession of ruling families governed from Delhi beginning in 1206.
 
 **3 · An army far from home** · prose  
 A Muslim ruler called a sultan headed the government.

@@ -33,7 +33,7 @@ In a cemetery near Lake Issyk Kul in Central Asia, a strange thing happened to t
 source.wh87.ref1
 
 **claim.wh87.story2** · interpretation · moderate  
-Several diseases could fit that description.  
+Researchers recovered DNA from plague bacteria in teeth from burials near Lake Issyk Kul.  
 source.wh87.ref1
 
 **claim.wh87.story3** · interpretation · moderate  
@@ -83,7 +83,7 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 In a cemetery near Lake Issyk Kul in Central Asia, a strange thing happened to the dates on the gravestones.
 
 **2 · A name for the illness** · prose  
-Several diseases could fit that description.
+Researchers recovered DNA from plague bacteria in teeth from burials near Lake Issyk Kul.
 
 **3 · A family tree for plague** · prose  
 Small differences in DNA let scientists sort the bacteria into branches of a family tree.

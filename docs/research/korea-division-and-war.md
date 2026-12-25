@@ -45,7 +45,7 @@ North Korean troops invaded South Korea on June 25, 1950.
 source.wh162.ref1, source.wh162.ref2
 
 **claim.wh162.story4** · interpretation · moderate  
-They pushed toward the border with China.  
+South Korean and UN forces crossed the old dividing line and advanced toward the border with China.  
 source.wh162.ref1, source.wh162.ref2
 
 **claim.wh162.story5** · interpretation · moderate  
@@ -97,7 +97,7 @@ Japan had ruled Korea until its defeat in 1945.
 North Korean troops invaded South Korea on June 25, 1950.
 
 **4 · The front moves north** · prose  
-They pushed toward the border with China.
+South Korean and UN forces crossed the old dividing line and advanced toward the border with China.
 
 **5 · A long separation** · prose  
 The agreement at Panmunjom was an armistice.

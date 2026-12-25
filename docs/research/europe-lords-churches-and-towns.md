@@ -45,7 +45,7 @@ Across the English Channel, the people of a French town called Lorris had a diff
 source.wh76.ref2
 
 **claim.wh76.story4** · interpretation · moderate  
-There was another line in the grant at Lorris.  
+The grant at Lorris still required people to help carry the king’s wine twice a year.  
 source.wh76.ref2
 
 **claim.wh76.story5** · interpretation · moderate  
@@ -93,7 +93,7 @@ The bishop was a church leader and a great landowner.
 Across the English Channel, the people of a French town called Lorris had a different set of rules.
 
 **4 · A job for the king** · prose  
-There was another line in the grant at Lorris.
+The grant at Lorris still required people to help carry the king’s wine twice a year.
 
 **5 · Who travels for free?** · prose  
 In St Omer, merchants could join a group called a guild.

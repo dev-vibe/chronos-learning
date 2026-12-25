@@ -49,7 +49,7 @@ Across the empire, people who used the same markets spoke different languages an
 source.wh93.ref3
 
 **claim.wh93.story5** · interpretation · moderate  
-There were decisions families could lose altogether.  
+Ottoman officials took boys from some Christian villages to train for the sultan’s service.  
 source.wh93.ref3
 
 ## Central claim support
@@ -96,7 +96,7 @@ In the 1500s Sultan Süleyman and other wealthy Ottomans paid for great building
 Across the empire, people who used the same markets spoke different languages and prayed in different ways.
 
 **5 · An order from the sultan** · prose  
-There were decisions families could lose altogether.
+Ottoman officials took boys from some Christian villages to train for the sultan’s service.
 
 **6 · Your turn** · prompt  
 With less silk to sell, traders could have trouble paying the rent that bought food.

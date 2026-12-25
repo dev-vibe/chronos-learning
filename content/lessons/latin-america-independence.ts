@@ -76,7 +76,7 @@ export const wh124Content: AuthoredContentModule = {
         {
           "id": "section.wh124.story4",
           "heading": "Iturbide’s bargain",
-          "purpose": "Iturbide offered another way out.",
+          "purpose": "Iturbide’s plan combined independence from Spain with retaining a monarchy.",
           "modules": [
             {
               "id": "module.wh124.story4",
@@ -209,7 +209,7 @@ export const wh124Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh124.story4",
-      "statement": "Iturbide offered another way out.",
+      "statement": "Iturbide’s plan combined independence from Spain with retaining a monarchy.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

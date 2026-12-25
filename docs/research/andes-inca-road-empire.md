@@ -37,11 +37,11 @@ In the 1400s Inca rulers built an empire along the mountains of western South Am
 source.wh89.ref1, source.wh89.ref2
 
 **claim.wh89.story3** · interpretation · moderate  
-Moving all that food took roads.  
+Inca authorities drew on labor owed by communities for road work and storage.  
 source.wh89.ref2
 
 **claim.wh89.story4** · interpretation · moderate  
-Follow one possible load of potatoes.  
+Air circulating through an Inca storehouse helped keep stored food dry.  
 source.wh89.ref1, source.wh89.ref2
 
 **claim.wh89.story5** · interpretation · moderate  
@@ -88,10 +88,10 @@ High in the Andes, the Inca kept potatoes in pots inside buildings designed to l
 In the 1400s Inca rulers built an empire along the mountains of western South America.
 
 **3 · Work owed to the Inca** · prose  
-Moving all that food took roads.
+Inca authorities drew on labor owed by communities for road work and storage.
 
 **4 · Inside a mountain storehouse** · prose  
-Follow one possible load of potatoes.
+Air circulating through an Inca storehouse helped keep stored food dry.
 
 **5 · Two claims on the food** · prose  
 If a nearby harvest failed, officials could send stored food to hungry families.

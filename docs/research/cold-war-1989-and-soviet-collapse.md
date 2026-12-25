@@ -37,11 +37,11 @@ For weeks, East Germans had protested or tried to leave through other countries.
 source.wh176.ref1
 
 **claim.wh176.story3** · interpretation · moderate  
-That night guards let people through.  
+On the night of November 9, 1989, border guards in Berlin let crowds through the crossings.  
 source.wh176.ref1
 
 **claim.wh176.story4** · interpretation · moderate  
-The Soviet Union still existed.  
+The Soviet Union continued to exist after the opening of the Berlin Wall.  
 source.wh176.ref2
 
 **claim.wh176.story5** · interpretation · moderate  
@@ -86,10 +86,10 @@ On November 9, 1989, a reporter asked an East German official a short question.
 For weeks, East Germans had protested or tried to leave through other countries.
 
 **3 · The night of the announcement** · prose  
-That night guards let people through.
+On the night of November 9, 1989, border guards in Berlin let crowds through the crossings.
 
 **4 · A different struggle in Moscow** · prose  
-The Soviet Union still existed.
+The Soviet Union continued to exist after the opening of the Berlin Wall.
 
 **5 · The end of the union** · prose  
 In August 1991 opponents of reform attempted a coup against Gorbachev.

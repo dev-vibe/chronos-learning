@@ -49,7 +49,7 @@ In the east a great capital grew up at Constantinople, where ships passed betwee
 source.wh55.ref1, source.wh55.ref3
 
 **claim.wh55.story5** · interpretation · moderate  
-In Italy, soldiers wanted land.  
+Odoacer won the support of soldiers in Italy and took power there.  
 source.wh55.ref1, source.wh55.ref2, source.wh55.ref3
 
 ## Central claim support
@@ -100,7 +100,7 @@ The emperor Diocletian tried sharing command.
 In the east a great capital grew up at Constantinople, where ships passed between the Mediterranean and the Black Sea.
 
 **5 · A king in Italy** · prose  
-In Italy, soldiers wanted land.
+Odoacer won the support of soldiers in Italy and took power there.
 
 **6 · Your turn** · prompt  
 Italy had a king, yet a Roman emperor was still ruling from Constantinople.

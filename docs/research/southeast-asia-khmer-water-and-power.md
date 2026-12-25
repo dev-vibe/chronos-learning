@@ -45,7 +45,7 @@ On the map, small patches of raised ground line up beside ponds.
 source.wh70.ref2
 
 **claim.wh70.story5** · interpretation · moderate  
-Every season brought more work.  
+Clogged channels and damaged banks could interrupt the supply of water in Angkor.  
 source.wh70.ref2
 
 ## Central claim support
@@ -93,7 +93,7 @@ Researchers flew over Angkor sending pulses of laser light toward the ground.
 On the map, small patches of raised ground line up beside ponds.
 
 **5 · Keeping the city working** · prose  
-Every season brought more work.
+Clogged channels and damaged banks could interrupt the supply of water in Angkor.
 
 **6 · Your turn** · prompt  
 A nearby pond would save families from carrying heavy water such a long way.

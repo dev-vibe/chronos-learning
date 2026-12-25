@@ -78,7 +78,7 @@ export const wh162Content: AuthoredContentModule = {
         {
           "id": "section.wh162.story4",
           "heading": "The front moves north",
-          "purpose": "They pushed toward the border with China.",
+          "purpose": "South Korean and UN forces crossed the old dividing line and advanced toward the border with China.",
           "modules": [
             {
               "id": "module.wh162.story4",
@@ -215,7 +215,7 @@ export const wh162Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh162.story4",
-      "statement": "They pushed toward the border with China.",
+      "statement": "South Korean and UN forces crossed the old dividing line and advanced toward the border with China.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

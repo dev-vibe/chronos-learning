@@ -41,7 +41,7 @@ Zhu Xi studied the teachings of Confucius and later Chinese thinkers.
 source.wh75.ref1
 
 **claim.wh75.story4** · interpretation · moderate  
-There was a whole library of older writing to explore.  
+Zhu Xi selected four books for study and wrote explanations of difficult passages.  
 source.wh75.ref1, source.wh75.ref2
 
 **claim.wh75.story5** · interpretation · moderate  
@@ -91,7 +91,7 @@ In twelfth-century China a teacher named Zhu Xi wanted students to become people
 Zhu Xi studied the teachings of Confucius and later Chinese thinkers.
 
 **4 · Four books to begin with** · prose  
-There was a whole library of older writing to explore.
+Zhu Xi selected four books for study and wrote explanations of difficult passages.
 
 **5 · A reading list becomes powerful** · prose  
 In the early 1300s, long after Zhu Xi died, rulers of the Yuan dynasty made his Four Books and their explanations central to exams for government jobs.

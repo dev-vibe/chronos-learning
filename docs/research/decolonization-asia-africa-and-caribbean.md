@@ -49,7 +49,7 @@ In March 1962, after long negotiations, representatives of France and the indepe
 source.wh163.ref2
 
 **claim.wh163.story5** · interpretation · moderate  
-That same year, across the Atlantic, Jamaica gained independence from Britain.  
+Jamaica gained independence from Britain in 1962.  
 source.wh163.ref3
 
 ## Central claim support
@@ -96,7 +96,7 @@ Across the Sahara, France treated Algeria as part of France itself.
 In March 1962, after long negotiations, representatives of France and the independence movement agreed at Évian to stop fighting.
 
 **5 · Another path in Jamaica** · prose  
-That same year, across the Atlantic, Jamaica gained independence from Britain.
+Jamaica gained independence from Britain in 1962.
 
 **6 · Your turn** · prompt  
 Opponents of independence continued to use violence even after the negotiators agreed to stop fighting.

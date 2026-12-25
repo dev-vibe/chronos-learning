@@ -37,7 +37,7 @@ In the kingdom of Benin, rulers once restricted the sale of male captives to buy
 source.wh108.ref1, source.wh108.ref3
 
 **claim.wh108.story2** · interpretation · moderate  
-There is a trick to locating these kingdoms on a map today.  
+The kingdom of Benin lay in present-day Nigeria, while Dahomey grew in what is now the Republic of Benin.  
 source.wh108.ref1, source.wh108.ref3
 
 **claim.wh108.story3** · interpretation · moderate  
@@ -91,7 +91,7 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 In the kingdom of Benin, rulers once restricted the sale of male captives to buyers overseas.
 
 **2 · Where to find Benin** · prose  
-There is a trick to locating these kingdoms on a map today.
+The kingdom of Benin lay in present-day Nigeria, while Dahomey grew in what is now the Republic of Benin.
 
 **3 · Buyers on the coast** · prose  
 Benin's traders could offer buyers woven cloth and pepper.

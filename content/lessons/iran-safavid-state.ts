@@ -95,7 +95,7 @@ export const wh98Content: AuthoredContentModule = {
         {
           "id": "section.wh98.story5",
           "heading": "The workers of New Julfa",
-          "purpose": "Across the river lay New Julfa.",
+          "purpose": "Shah Abbas forced Armenian families to move to New Julfa.",
           "modules": [
             {
               "id": "module.wh98.story5",
@@ -222,7 +222,7 @@ export const wh98Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh98.story5",
-      "statement": "Across the river lay New Julfa.",
+      "statement": "Shah Abbas forced Armenian families to move to New Julfa.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

@@ -45,8 +45,8 @@ East of Tikal, at Caracol in present-day Belize, a carved altar records a victor
 source.wh56.ref1
 
 **claim.wh56.story4** · interpretation · moderate  
-Away from the palaces, families in Tikal had other concerns.  
-source.wh56.ref3
+Dated settlement evidence can help test whether people stayed in Tikal during the gap in the monument record.  
+source.wh56.ref3, source.wh56.ref2
 
 **claim.wh56.story5** · interpretation · moderate  
 The rulers of Tikal fought rivals again during those quiet years on the monuments.  
@@ -60,6 +60,7 @@ source.wh56.ref1
 | claim.wh56.story2 | source.wh56.ref1 | Passage — Calendar, Hiatus and Caracol altar paragraphs | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
 | claim.wh56.story3 | source.wh56.ref1 | Passage — Calendar, Hiatus and Caracol altar paragraphs | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
 | claim.wh56.story4 | source.wh56.ref3 | Passage — Land use assessment, reservoir and agricultural evidence | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| claim.wh56.story4 | source.wh56.ref2 | Passage — Abstract, opening on independent evidence for the hiatus | Chronos AI research pass, abstract close-reviewed 2026-12-24. The study supports this limited comparison. Detailed results require a full-text check. |
 | claim.wh56.story5 | source.wh56.ref1 | Passage — Calendar, Hiatus and Caracol altar paragraphs | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
 
 ## Content triage
@@ -93,7 +94,7 @@ Maya scribes could write down a ruler’s name, when he took power and whom he f
 East of Tikal, at Caracol in present-day Belize, a carved altar records a victory over Tikal in 562.
 
 **4 · Water for the city** · prose  
-Away from the palaces, families in Tikal had other concerns.
+Dated settlement evidence can help test whether people stayed in Tikal during the gap in the monument record.
 
 **5 · Tikal fights again** · prose  
 The rulers of Tikal fought rivals again during those quiet years on the monuments.

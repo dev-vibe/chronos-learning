@@ -58,7 +58,7 @@ export const wh159Content: AuthoredContentModule = {
         {
           "id": "section.wh159.story3",
           "heading": "Getting two computers talking",
-          "purpose": "Kline faced a different challenge.",
+          "purpose": "ARPANET linked the computer at UCLA to the distant computer that Kline tried to use.",
           "modules": [
             {
               "id": "module.wh159.story3",
@@ -198,7 +198,7 @@ export const wh159Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh159.story3",
-      "statement": "Kline faced a different challenge.",
+      "statement": "ARPANET linked the computer at UCLA to the distant computer that Kline tried to use.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

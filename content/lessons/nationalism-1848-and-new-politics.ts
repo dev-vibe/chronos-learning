@@ -94,7 +94,7 @@ export const wh125Content: AuthoredContentModule = {
         {
           "id": "section.wh125.story5",
           "heading": "Who could make an emperor",
-          "purpose": "That was the offer the visitors brought to Berlin.",
+          "purpose": "The king of Prussia challenged the right of the elected Frankfurt assembly to offer him a crown.",
           "modules": [
             {
               "id": "module.wh125.story5",
@@ -217,7 +217,7 @@ export const wh125Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh125.story5",
-      "statement": "That was the offer the visitors brought to Berlin.",
+      "statement": "The king of Prussia challenged the right of the elected Frankfurt assembly to offer him a crown.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

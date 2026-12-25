@@ -94,7 +94,7 @@ export const wh67Content: AuthoredContentModule = {
         {
           "id": "section.wh67.story5",
           "heading": "A reader adds a summary",
-          "purpose": "Someone has added a summary.",
+          "purpose": "A surviving copy of Galen’s work includes an added summary near the end of book fourteen.",
           "modules": [
             {
               "id": "module.wh67.story5",
@@ -217,7 +217,7 @@ export const wh67Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh67.story5",
-      "statement": "Someone has added a summary.",
+      "statement": "A surviving copy of Galen’s work includes an added summary near the end of book fourteen.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

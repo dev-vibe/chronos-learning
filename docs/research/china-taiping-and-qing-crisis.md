@@ -33,7 +33,7 @@ Research use only. The AI research pass reviewed these records on 2026-12-24. Hu
 ## Claim ledger
 
 **claim.wh127.story1** · interpretation · moderate  
-A family of six needs farmland.  
+The Taiping land program proposed giving a household a share of both higher and lower quality farmland.  
 source.wh127.ref1
 
 **claim.wh127.story2** · interpretation · moderate  
@@ -45,7 +45,7 @@ The Taiping set down rules for their new kingdom.
 source.wh127.ref1
 
 **claim.wh127.story4** · interpretation · moderate  
-The Qing rulers had problems of their own.  
+Qing officials allowed Zeng Guofan to raise an army that drew on personal and local ties.  
 source.wh127.ref2
 
 **claim.wh127.story5** · interpretation · moderate  
@@ -85,7 +85,7 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · Six people and a farm** · prose  
-A family of six needs farmland.
+The Taiping land program proposed giving a household a share of both higher and lower quality farmland.
 
 **2 · A new heavenly kingdom** · prose  
 The rebels followed Hong Xiuquan, a man who believed God had given him a mission to change the world.
@@ -94,7 +94,7 @@ The rebels followed Hong Xiuquan, a man who believed God had given him a mission
 The Taiping set down rules for their new kingdom.
 
 **4 · An army recruited close to home** · prose  
-The Qing rulers had problems of their own.
+Qing officials allowed Zeng Guofan to raise an army that drew on personal and local ties.
 
 **5 · The dynasty survives** · prose  
 In 1864 the Qing side took back Nanjing.

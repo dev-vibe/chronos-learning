@@ -77,7 +77,7 @@ export const wh122Content: AuthoredContentModule = {
         {
           "id": "section.wh122.story4",
           "heading": "An army on the payroll",
-          "purpose": "Turn back a few lines to Article 5.",
+          "purpose": "Westphalia had to pay for 12,500 French troops stationed at Magdeburg.",
           "modules": [
             {
               "id": "module.wh122.story4",
@@ -212,7 +212,7 @@ export const wh122Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh122.story4",
-      "statement": "Turn back a few lines to Article 5.",
+      "statement": "Westphalia had to pay for 12,500 French troops stationed at Magdeburg.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

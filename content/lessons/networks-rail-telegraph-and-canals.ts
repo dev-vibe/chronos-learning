@@ -59,7 +59,7 @@ export const wh132Content: AuthoredContentModule = {
         {
           "id": "section.wh132.story3",
           "heading": "A shortcut for ships",
-          "purpose": "The cloth had a new route too.",
+          "purpose": "The Suez Canal opened in 1869, connecting the Mediterranean and the Red Sea.",
           "modules": [
             {
               "id": "module.wh132.story3",
@@ -204,7 +204,7 @@ export const wh132Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh132.story3",
-      "statement": "The cloth had a new route too.",
+      "statement": "The Suez Canal opened in 1869, connecting the Mediterranean and the Red Sea.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

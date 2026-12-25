@@ -40,7 +40,7 @@ export const wh62Content: AuthoredContentModule = {
         {
           "id": "section.wh62.story2",
           "heading": "A ship held by stitches",
-          "purpose": "The ship itself held another surprise.",
+          "purpose": "The shipbuilders stitched the planks of the hull together with plant fiber cords.",
           "modules": [
             {
               "id": "module.wh62.story2",
@@ -188,7 +188,7 @@ export const wh62Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh62.story2",
-      "statement": "The ship itself held another surprise.",
+      "statement": "The shipbuilders stitched the planks of the hull together with plant fiber cords.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

@@ -41,7 +41,7 @@ In 1771 thousands of Torghut Mongol families left the region of the Volga River 
 source.wh109.ref1
 
 **claim.wh109.story3** · interpretation · moderate  
-The journey cost many lives.  
+Attacks during the Torghut migration separated families and led to the taking of captives.  
 source.wh109.ref1
 
 **claim.wh109.story4** · interpretation · moderate  
@@ -92,7 +92,7 @@ The Qing emperor Qianlong wrote a poem about Mongol herders and their crops.
 In 1771 thousands of Torghut Mongol families left the region of the Volga River in the Russian Empire.
 
 **3 · Families divided on the way** · prose  
-The journey cost many lives.
+Attacks during the Torghut migration separated families and led to the taking of captives.
 
 **4 · Grass or grain** · prose  
 Qing officials assigned pasture to groups of newcomers around the Ili region.

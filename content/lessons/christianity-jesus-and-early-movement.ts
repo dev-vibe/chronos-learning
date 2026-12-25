@@ -22,7 +22,7 @@ export const wh49Content: AuthoredContentModule = {
         {
           "id": "section.wh49.story1",
           "heading": "A supper in Corinth",
-          "purpose": "Some diners had already drunk too much wine.",
+          "purpose": "Paul’s letter describes some diners going hungry while others became drunk at the same gathering in Corinth.",
           "modules": [
             {
               "id": "module.wh49.story1",
@@ -40,7 +40,7 @@ export const wh49Content: AuthoredContentModule = {
         {
           "id": "section.wh49.story2",
           "heading": "Jesus and his followers",
-          "purpose": "About twenty years earlier, far across the Mediterranean, Jesus had been teaching in Galilee.",
+          "purpose": "Jesus taught in Galilee under Roman rule.",
           "modules": [
             {
               "id": "module.wh49.story2",
@@ -177,7 +177,7 @@ export const wh49Content: AuthoredContentModule = {
   "claims": [
     {
       "id": "claim.wh49.story1",
-      "statement": "Some diners had already drunk too much wine.",
+      "statement": "Paul’s letter describes some diners going hungry while others became drunk at the same gathering in Corinth.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -187,7 +187,7 @@ export const wh49Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh49.story2",
-      "statement": "About twenty years earlier, far across the Mediterranean, Jesus had been teaching in Galilee.",
+      "statement": "Jesus taught in Galilee under Roman rule.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

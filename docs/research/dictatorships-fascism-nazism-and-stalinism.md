@@ -41,7 +41,7 @@ Research use only. The AI research pass reviewed these records on 2026-12-24. Hu
 ## Claim ledger
 
 **claim.wh150.story1** · interpretation · moderate  
-By the end of 1925 you needed permission from one man just to put it on the agenda.  
+By the end of 1925 Mussolini could prevent an issue from reaching the agenda of Italy’s Parliament.  
 source.wh150.ref1
 
 **claim.wh150.story2** · interpretation · moderate  
@@ -96,7 +96,7 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · Who sets the agenda** · prose  
-By the end of 1925 you needed permission from one man just to put it on the agenda.
+By the end of 1925 Mussolini could prevent an issue from reaching the agenda of Italy’s Parliament.
 
 **2 · Loyalty to a leader** · prose  
 Mussolini had come to power in 1922.

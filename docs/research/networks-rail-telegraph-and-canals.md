@@ -49,7 +49,7 @@ A telegraph turned a message into electrical signals.
 source.wh132.ref1, source.wh132.ref2
 
 **claim.wh132.story3** · interpretation · moderate  
-The cloth had a new route too.  
+The Suez Canal opened in 1869, connecting the Mediterranean and the Red Sea.  
 source.wh132.ref4
 
 **claim.wh132.story4** · interpretation · moderate  
@@ -100,7 +100,7 @@ In 1870 workers brought a cable ashore on a beach in Cornwall, England.
 A telegraph turned a message into electrical signals.
 
 **3 · A shortcut for ships** · prose  
-The cloth had a new route too.
+The Suez Canal opened in 1869, connecting the Mediterranean and the Red Sea.
 
 **4 · Which route for the mail** · prose  
 A letter written on paper still had to make the whole journey.

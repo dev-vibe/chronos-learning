@@ -76,7 +76,7 @@ export const wh75Content: AuthoredContentModule = {
         {
           "id": "section.wh75.story4",
           "heading": "Four books to begin with",
-          "purpose": "There was a whole library of older writing to explore.",
+          "purpose": "Zhu Xi selected four books for study and wrote explanations of difficult passages.",
           "modules": [
             {
               "id": "module.wh75.story4",
@@ -210,7 +210,7 @@ export const wh75Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh75.story4",
-      "statement": "There was a whole library of older writing to explore.",
+      "statement": "Zhu Xi selected four books for study and wrote explanations of difficult passages.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

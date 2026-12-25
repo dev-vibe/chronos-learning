@@ -45,7 +45,7 @@ Baghdad was the capital of the Abbasid caliphs.
 source.wh67.ref2
 
 **claim.wh67.story5** · interpretation · moderate  
-Someone has added a summary.  
+A surviving copy of Galen’s work includes an added summary near the end of book fourteen.  
 source.wh67.ref1
 
 ## Central claim support
@@ -92,7 +92,7 @@ Hunayn knew Greek and Syriac, a language used by many Christian scholars in the 
 Baghdad was the capital of the Abbasid caliphs.
 
 **5 · A reader adds a summary** · prose  
-Someone has added a summary.
+A surviving copy of Galen’s work includes an added summary near the end of book fourteen.
 
 **6 · Your turn** · prompt  
 A doctor might catch a word that sounds right but describes the wrong part of the body.

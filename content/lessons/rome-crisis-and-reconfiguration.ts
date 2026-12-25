@@ -96,7 +96,7 @@ export const wh55Content: AuthoredContentModule = {
         {
           "id": "section.wh55.story5",
           "heading": "A king in Italy",
-          "purpose": "In Italy, soldiers wanted land.",
+          "purpose": "Odoacer won the support of soldiers in Italy and took power there.",
           "modules": [
             {
               "id": "module.wh55.story5",
@@ -224,7 +224,7 @@ export const wh55Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh55.story5",
-      "statement": "In Italy, soldiers wanted land.",
+      "statement": "Odoacer won the support of soldiers in Italy and took power there.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

@@ -33,7 +33,7 @@ A drawing of a street in Manchester shows two factories side by side.
 source.wh116.ref2
 
 **claim.wh116.story2** · interpretation · moderate  
-Part of the answer began with wasted heat.  
+Cooling the cylinder of an early steam engine meant that steam had to heat the metal again on each cycle.  
 source.wh116.ref1
 
 **claim.wh116.story3** · interpretation · moderate  
@@ -83,7 +83,7 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 A drawing of a street in Manchester shows two factories side by side.
 
 **2 · A problem with steam** · prose  
-Part of the answer began with wasted heat.
+Cooling the cylinder of an early steam engine meant that steam had to heat the metal again on each cycle.
 
 **3 · Two jobs in separate places** · prose  
 James Watt found a way to keep the cylinder hot.

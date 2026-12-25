@@ -41,7 +41,7 @@ The emperors Constantine and Licinius agreed that people should be free to follo
 source.wh57.ref1
 
 **claim.wh57.story3** · interpretation · moderate  
-He wanted Christians to agree about what they believed, and he could do something few people in the empire could manage.  
+In 325 Constantine summoned bishops from across the empire to meet at Nicaea.  
 source.wh57.ref2
 
 **claim.wh57.story4** · interpretation · moderate  
@@ -93,7 +93,7 @@ In 313 CE, people across the Roman Empire faced just that possibility.
 The emperors Constantine and Licinius agreed that people should be free to follow the religion they chose.
 
 **3 · An emperor calls a meeting** · prose  
-He wanted Christians to agree about what they believed, and he could do something few people in the empire could manage.
+In 325 Constantine summoned bishops from across the empire to meet at Nicaea.
 
 **4 · A dispute about Jesus** · prose  
 The bishops faced a question about Jesus, whom Christians called the Son of God.

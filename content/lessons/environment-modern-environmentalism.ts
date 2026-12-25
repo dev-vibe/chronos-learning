@@ -95,7 +95,7 @@ export const wh170Content: AuthoredContentModule = {
         {
           "id": "section.wh170.story5",
           "heading": "Who bears the risk",
-          "purpose": "Residents and their allies protested.",
+          "purpose": "Protests over the Warren County landfill helped draw attention to environmental justice.",
           "modules": [
             {
               "id": "module.wh170.story5",
@@ -220,7 +220,7 @@ export const wh170Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh170.story5",
-      "statement": "Residents and their allies protested.",
+      "statement": "Protests over the Warren County landfill helped draw attention to environmental justice.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

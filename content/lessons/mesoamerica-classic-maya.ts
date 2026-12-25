@@ -76,7 +76,7 @@ export const wh56Content: AuthoredContentModule = {
         {
           "id": "section.wh56.story4",
           "heading": "Water for the city",
-          "purpose": "Away from the palaces, families in Tikal had other concerns.",
+          "purpose": "Dated settlement evidence can help test whether people stayed in Tikal during the gap in the monument record.",
           "modules": [
             {
               "id": "module.wh56.story4",
@@ -86,7 +86,8 @@ export const wh56Content: AuthoredContentModule = {
                 "claim.wh56.story4"
               ],
               "sourceIds": [
-                "source.wh56.ref3"
+                "source.wh56.ref3",
+                "source.wh56.ref2"
               ]
             }
           ]
@@ -208,11 +209,12 @@ export const wh56Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh56.story4",
-      "statement": "Away from the palaces, families in Tikal had other concerns.",
+      "statement": "Dated settlement evidence can help test whether people stayed in Tikal during the gap in the monument record.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
-        "source.wh56.ref3"
+        "source.wh56.ref3",
+        "source.wh56.ref2"
       ],
       "reviewStatus": "editorial-review-required"
     },

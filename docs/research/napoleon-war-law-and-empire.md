@@ -41,7 +41,7 @@ Under the constitution, families could lose special legal advantages they had en
 source.wh122.ref1
 
 **claim.wh122.story4** · interpretation · moderate  
-Turn back a few lines to Article 5.  
+Westphalia had to pay for 12,500 French troops stationed at Magdeburg.  
 source.wh122.ref1, source.wh122.ref2
 
 **claim.wh122.story5** · interpretation · moderate  
@@ -92,7 +92,7 @@ Napoleon rose to power in France after years of revolution.
 Under the constitution, families could lose special legal advantages they had enjoyed for generations.
 
 **4 · An army on the payroll** · prose  
-Turn back a few lines to Article 5.
+Westphalia had to pay for 12,500 French troops stationed at Magdeburg.
 
 **5 · Two ways to test a promise** · prose  
 Napoleon's wars carried changes in law across borders.

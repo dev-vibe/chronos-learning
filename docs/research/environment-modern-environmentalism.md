@@ -49,7 +49,7 @@ Keeling’s instruments could measure a change in the air.
 source.wh170.ref3
 
 **claim.wh170.story5** · interpretation · moderate  
-Residents and their allies protested.  
+Protests over the Warren County landfill helped draw attention to environmental justice.  
 source.wh170.ref3
 
 ## Central claim support
@@ -97,7 +97,7 @@ Compare a spring reading with one from the following autumn and the line might f
 Keeling’s instruments could measure a change in the air.
 
 **5 · Who bears the risk** · prose  
-Residents and their allies protested.
+Protests over the Warren County landfill helped draw attention to environmental justice.
 
 **6 · Your turn** · prompt  
 Ask where the waste will go and whether the people who live there had a say in that decision.

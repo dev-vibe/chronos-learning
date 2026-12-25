@@ -16,7 +16,7 @@ Adds a consequential North American city tradition often absent from broad surve
 
 ## Source ledger
 
-**source.wh73.ref1** · [Cahokia Mounds State Historic Site - UNESCO World Heritage Centre](<https://whc.unesco.org/en/list/198%2F>) · UNESCO World Heritage Centre  
+**source.wh73.ref1** · [Cahokia Mounds State Historic Site - UNESCO World Heritage Centre](<https://whc.unesco.org/en/list/198/>) · UNESCO World Heritage Centre  
 Site description, Monks Mound and satellite communities  
 Scale and settlement pattern. A maximum footprint gives no exact number of workers.
 
@@ -37,7 +37,7 @@ Monks Mound at Cahokia rises about thirty meters above the broad Mississippi Riv
 source.wh73.ref1
 
 **claim.wh73.story2** · interpretation · moderate  
-Around a thousand years ago, Cahokia grew into a great city near present-day St.  
+Around a thousand years ago, Cahokia grew into a great city near present-day St. Louis.  
 source.wh73.ref1
 
 **claim.wh73.story3** · interpretation · moderate  
@@ -45,8 +45,8 @@ One way to follow the food is to look for maize, the grain we also call corn.
 source.wh73.ref2
 
 **claim.wh73.story4** · interpretation · moderate  
-Finding a kernel tells you that somebody had corn.  
-source.wh73.ref2
+Researchers comparing dates for maize kernels with chemical traces in human remains identified a sharp rise in maize consumption around 900–1000 CE.  
+source.wh73.ref2, source.wh73.ref3
 
 **claim.wh73.story5** · interpretation · moderate  
 When people turned out to build a mound, crops still needed care.  
@@ -60,6 +60,7 @@ source.wh73.ref1, source.wh73.ref2
 | claim.wh73.story2 | source.wh73.ref1 | Passage — Site description, Monks Mound and satellite communities | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
 | claim.wh73.story3 | source.wh73.ref2 | Passage — Report on directly dated kernels and dietary analysis | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
 | claim.wh73.story4 | source.wh73.ref2 | Passage — Report on directly dated kernels and dietary analysis | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| claim.wh73.story4 | source.wh73.ref3 | Passage — Abstract, first two sentences on the rise of maize consumption | Chronos AI research pass, abstract close-reviewed 2026-12-24. The study supports this limited comparison. Detailed results require a full-text check. |
 | claim.wh73.story5 | source.wh73.ref1 | Passage — Site description, Monks Mound and satellite communities | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
 | claim.wh73.story5 | source.wh73.ref2 | Passage — Report on directly dated kernels and dietary analysis | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
 
@@ -88,13 +89,13 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 Monks Mound at Cahokia rises about thirty meters above the broad Mississippi River plain.
 
 **2 · The city around the mound** · prose  
-Around a thousand years ago, Cahokia grew into a great city near present-day St.
+Around a thousand years ago, Cahokia grew into a great city near present-day St. Louis.
 
 **3 · A kernel survives a fire** · prose  
 One way to follow the food is to look for maize, the grain we also call corn.
 
 **4 · From crop to daily meal** · prose  
-Finding a kernel tells you that somebody had corn.
+Researchers comparing dates for maize kernels with chemical traces in human remains identified a sharp rise in maize consumption around 900–1000 CE.
 
 **5 · Feeding the mound builders** · prose  
 When people turned out to build a mound, crops still needed care.

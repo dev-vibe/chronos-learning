@@ -45,7 +45,7 @@ The smaller Security Council could make decisions that members agreed to carry o
 source.wh156.ref1
 
 **claim.wh156.story5** · interpretation · moderate  
-A permanent member votes against it.  
+A permanent member’s vote against a substantive Security Council proposal can prevent its adoption despite majority support.  
 source.wh156.ref1
 
 ## Central claim support
@@ -92,7 +92,7 @@ The following year, governments wrote a different set of rules for keeping the p
 The smaller Security Council could make decisions that members agreed to carry out.
 
 **5 · Two votes on one dispute** · prose  
-A permanent member votes against it.
+A permanent member’s vote against a substantive Security Council proposal can prevent its adoption despite majority support.
 
 **6 · Your turn** · prompt  
 The World Bank was designed to lend for rebuilding projects like a bridge.

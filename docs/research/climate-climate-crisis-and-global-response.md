@@ -37,7 +37,7 @@ Scientists studying why Earth has warmed have a problem.
 source.wh178.ref1
 
 **claim.wh178.story2** · interpretation · moderate  
-They built computer models using what we know about how air, oceans, ice and sunlight work.  
+Models using changes in sunlight and volcanic eruptions alone fell short of explaining the long rise in recorded temperatures.  
 source.wh178.ref1
 
 **claim.wh178.story3** · interpretation · moderate  
@@ -88,7 +88,7 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 Scientists studying why Earth has warmed have a problem.
 
 **2 · Testing a world without us** · prose  
-They built computer models using what we know about how air, oceans, ice and sunlight work.
+Models using changes in sunlight and volcanic eruptions alone fell short of explaining the long rise in recorded temperatures.
 
 **3 · Adding human activity** · prose  
 When scientists included gases released by people, the models came much closer to the measured warming.

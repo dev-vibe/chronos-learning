@@ -94,7 +94,7 @@ export const wh156Content: AuthoredContentModule = {
         {
           "id": "section.wh156.story5",
           "heading": "Two votes on one dispute",
-          "purpose": "A permanent member votes against it.",
+          "purpose": "A permanent member’s vote against a substantive Security Council proposal can prevent its adoption despite majority support.",
           "modules": [
             {
               "id": "module.wh156.story5",
@@ -217,7 +217,7 @@ export const wh156Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh156.story5",
-      "statement": "A permanent member votes against it.",
+      "statement": "A permanent member’s vote against a substantive Security Council proposal can prevent its adoption despite majority support.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

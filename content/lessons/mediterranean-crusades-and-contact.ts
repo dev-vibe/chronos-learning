@@ -97,7 +97,7 @@ export const wh79Content: AuthoredContentModule = {
         {
           "id": "section.wh79.story5",
           "heading": "Different reasons to negotiate",
-          "purpose": "War continued in the region.",
+          "purpose": "The crusaders lost the port of Acre in 1291.",
           "modules": [
             {
               "id": "module.wh79.story5",
@@ -229,7 +229,7 @@ export const wh79Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh79.story5",
-      "statement": "War continued in the region.",
+      "statement": "The crusaders lost the port of Acre in 1291.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

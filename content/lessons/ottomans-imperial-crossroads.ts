@@ -94,7 +94,7 @@ export const wh93Content: AuthoredContentModule = {
         {
           "id": "section.wh93.story5",
           "heading": "An order from the sultan",
-          "purpose": "There were decisions families could lose altogether.",
+          "purpose": "Ottoman officials took boys from some Christian villages to train for the sultan’s service.",
           "modules": [
             {
               "id": "module.wh93.story5",
@@ -218,7 +218,7 @@ export const wh93Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh93.story5",
-      "statement": "There were decisions families could lose altogether.",
+      "statement": "Ottoman officials took boys from some Christian villages to train for the sultan’s service.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

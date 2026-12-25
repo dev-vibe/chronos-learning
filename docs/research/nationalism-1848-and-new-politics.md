@@ -45,7 +45,7 @@ In Paris, workers had learned how little power they had over the new government.
 source.wh125.ref1
 
 **claim.wh125.story5** · interpretation · moderate  
-That was the offer the visitors brought to Berlin.  
+The king of Prussia challenged the right of the elected Frankfurt assembly to offer him a crown.  
 source.wh125.ref1
 
 ## Central claim support
@@ -92,7 +92,7 @@ The number of people needing jobs grew.
 In Paris, workers had learned how little power they had over the new government.
 
 **5 · Who could make an emperor** · prose  
-That was the offer the visitors brought to Berlin.
+The king of Prussia challenged the right of the elected Frankfurt assembly to offer him a crown.
 
 **6 · Your turn** · prompt  
 The assembly could stop a tax even if the king wanted it.

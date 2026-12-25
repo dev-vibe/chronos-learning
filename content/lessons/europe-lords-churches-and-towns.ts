@@ -76,7 +76,7 @@ export const wh76Content: AuthoredContentModule = {
         {
           "id": "section.wh76.story4",
           "heading": "A job for the king",
-          "purpose": "There was another line in the grant at Lorris.",
+          "purpose": "The grant at Lorris still required people to help carry the king’s wine twice a year.",
           "modules": [
             {
               "id": "module.wh76.story4",
@@ -208,7 +208,7 @@ export const wh76Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh76.story4",
-      "statement": "There was another line in the grant at Lorris.",
+      "statement": "The grant at Lorris still required people to help carry the king’s wine twice a year.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

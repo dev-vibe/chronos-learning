@@ -22,7 +22,7 @@ export const wh174Content: AuthoredContentModule = {
         {
           "id": "section.wh174.story1",
           "heading": "An order before the cloth",
-          "purpose": "A shop overseas wants thousands of shirts.",
+          "purpose": "A clothing exporter may need to pay for imported cloth before the buyer pays for the finished shirts.",
           "modules": [
             {
               "id": "module.wh174.story1",
@@ -177,7 +177,7 @@ export const wh174Content: AuthoredContentModule = {
   "claims": [
     {
       "id": "claim.wh174.story1",
-      "statement": "A shop overseas wants thousands of shirts.",
+      "statement": "A clothing exporter may need to pay for imported cloth before the buyer pays for the finished shirts.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

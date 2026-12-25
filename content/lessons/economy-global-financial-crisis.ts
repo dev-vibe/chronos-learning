@@ -58,7 +58,7 @@ export const wh182Content: AuthoredContentModule = {
         {
           "id": "section.wh182.story3",
           "heading": "Who owned the payments",
-          "purpose": "Many lenders had sold mortgages on.",
+          "purpose": "Financial companies combined mortgages and sold investors rights to shares of the repayments.",
           "modules": [
             {
               "id": "module.wh182.story3",
@@ -200,7 +200,7 @@ export const wh182Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh182.story3",
-      "statement": "Many lenders had sold mortgages on.",
+      "statement": "Financial companies combined mortgages and sold investors rights to shares of the repayments.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

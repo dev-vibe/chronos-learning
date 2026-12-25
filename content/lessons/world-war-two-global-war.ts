@@ -77,7 +77,7 @@ export const wh154Content: AuthoredContentModule = {
         {
           "id": "section.wh154.story4",
           "heading": "A way around the roadblocks",
-          "purpose": "In earlier battles that could force Allied soldiers to pull back.",
+          "purpose": "Aircraft carried supplies and troops to Imphal after Japanese forces cut roads.",
           "modules": [
             {
               "id": "module.wh154.story4",
@@ -209,7 +209,7 @@ export const wh154Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh154.story4",
-      "statement": "In earlier battles that could force Allied soldiers to pull back.",
+      "statement": "Aircraft carried supplies and troops to Imphal after Japanese forces cut roads.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

@@ -37,7 +37,7 @@ Research use only. The AI research pass reviewed these records on 2026-12-24. Hu
 ## Claim ledger
 
 **claim.wh142.story1** · interpretation · moderate  
-China had thrown out its emperor.  
+In 1916 Chen Duxiu criticized people who expected a handful of leaders to build a republic for them.  
 source.wh142.ref2
 
 **claim.wh142.story2** · interpretation · moderate  
@@ -91,7 +91,7 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · A republic waiting for orders** · prose  
-China had thrown out its emperor.
+In 1916 Chen Duxiu criticized people who expected a handful of leaders to build a republic for them.
 
 **2 · The last emperor** · prose  
 Five years earlier, in October 1911, an uprising had broken out in Wuchang on the Yangtze River.

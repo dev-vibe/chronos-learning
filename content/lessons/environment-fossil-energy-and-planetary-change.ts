@@ -22,7 +22,7 @@ export const wh130Content: AuthoredContentModule = {
         {
           "id": "section.wh130.story1",
           "heading": "Air from another century",
-          "purpose": "There are places where you can still find a little of the air people breathed before steam engines spread across the world.",
+          "purpose": "Bubbles in old ice preserve samples of air from before industrialization.",
           "modules": [
             {
               "id": "module.wh130.story1",
@@ -183,7 +183,7 @@ export const wh130Content: AuthoredContentModule = {
   "claims": [
     {
       "id": "claim.wh130.story1",
-      "statement": "There are places where you can still find a little of the air people breathed before steam engines spread across the world.",
+      "statement": "Bubbles in old ice preserve samples of air from before industrialization.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

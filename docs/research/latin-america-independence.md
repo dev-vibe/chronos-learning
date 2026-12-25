@@ -41,7 +41,7 @@ In Mexico the fight grew far beyond those families.
 source.wh124.ref1
 
 **claim.wh124.story4** · interpretation · moderate  
-Iturbide offered another way out.  
+Iturbide’s plan combined independence from Spain with retaining a monarchy.  
 source.wh124.ref1, source.wh124.ref2
 
 **claim.wh124.story5** · interpretation · moderate  
@@ -90,7 +90,7 @@ In 1808 French troops occupied Spain and Napoleon put his brother on the Spanish
 In Mexico the fight grew far beyond those families.
 
 **4 · Iturbide’s bargain** · prose  
-Iturbide offered another way out.
+Iturbide’s plan combined independence from Spain with retaining a monarchy.
 
 **5 · Voting in Gran Colombia** · prose  
 Farther south, revolutionaries united much of northern South America in a republic called Gran Colombia.

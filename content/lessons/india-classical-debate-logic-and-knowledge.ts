@@ -22,7 +22,7 @@ export const wh53Content: AuthoredContentModule = {
         {
           "id": "section.wh53.story1",
           "heading": "Smoke above a hill",
-          "purpose": "Something gray is curling up beyond the top.",
+          "purpose": "The Nyaya hill example asks whether smoke on a hill gives a reason to infer a fire that is out of sight.",
           "modules": [
             {
               "id": "module.wh53.story1",
@@ -179,7 +179,7 @@ export const wh53Content: AuthoredContentModule = {
   "claims": [
     {
       "id": "claim.wh53.story1",
-      "statement": "Something gray is curling up beyond the top.",
+      "statement": "The Nyaya hill example asks whether smoke on a hill gives a reason to infer a fire that is out of sight.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

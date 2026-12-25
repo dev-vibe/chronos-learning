@@ -94,7 +94,7 @@ export const wh163Content: AuthoredContentModule = {
         {
           "id": "section.wh163.story5",
           "heading": "Another path in Jamaica",
-          "purpose": "That same year, across the Atlantic, Jamaica gained independence from Britain.",
+          "purpose": "Jamaica gained independence from Britain in 1962.",
           "modules": [
             {
               "id": "module.wh163.story5",
@@ -218,7 +218,7 @@ export const wh163Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh163.story5",
-      "statement": "That same year, across the Atlantic, Jamaica gained independence from Britain.",
+      "statement": "Jamaica gained independence from Britain in 1962.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

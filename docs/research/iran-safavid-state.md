@@ -49,7 +49,7 @@ Shah Abbas made Isfahan his capital.
 source.wh98.ref1, source.wh98.ref2
 
 **claim.wh98.story5** · interpretation · moderate  
-Across the river lay New Julfa.  
+Shah Abbas forced Armenian families to move to New Julfa.  
 source.wh98.ref2, source.wh98.ref3
 
 ## Central claim support
@@ -98,7 +98,7 @@ Sunni and Shi'a Muslims shared a faith in Islam but disagreed about who had the 
 Shah Abbas made Isfahan his capital.
 
 **5 · The workers of New Julfa** · prose  
-Across the river lay New Julfa.
+Shah Abbas forced Armenian families to move to New Julfa.
 
 **6 · Your turn** · prompt  
 Armenian Christians in New Julfa helped produce and trade the silk that made Isfahan wealthy.

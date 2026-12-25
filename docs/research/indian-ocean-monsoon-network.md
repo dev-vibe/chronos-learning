@@ -37,7 +37,7 @@ On the seabed near Belitung, an island in Indonesia, divers found the remains of
 source.wh62.ref1
 
 **claim.wh62.story2** · interpretation · moderate  
-The ship itself held another surprise.  
+The shipbuilders stitched the planks of the hull together with plant fiber cords.  
 source.wh62.ref1
 
 **claim.wh62.story3** · interpretation · moderate  
@@ -87,7 +87,7 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 On the seabed near Belitung, an island in Indonesia, divers found the remains of a ship loaded with Chinese bowls.
 
 **2 · A ship held by stitches** · prose  
-The ship itself held another surprise.
+The shipbuilders stitched the planks of the hull together with plant fiber cords.
 
 **3 · Routes between two empires** · prose  
 In those days the Tang family ruled China.

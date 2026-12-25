@@ -29,7 +29,7 @@ Research use only. The AI research pass reviewed these records on 2026-12-24. Hu
 ## Claim ledger
 
 **claim.wh53.story1** · interpretation · moderate  
-Something gray is curling up beyond the top.  
+The Nyaya hill example asks whether smoke on a hill gives a reason to infer a fire that is out of sight.  
 source.wh53.ref1
 
 **claim.wh53.story2** · interpretation · moderate  
@@ -82,7 +82,7 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · Smoke above a hill** · prose  
-Something gray is curling up beyond the top.
+The Nyaya hill example asks whether smoke on a hill gives a reason to infer a fire that is out of sight.
 
 **2 · A problem for debaters** · prose  
 Teachers in ancient India used puzzles like this one to train people to argue carefully.

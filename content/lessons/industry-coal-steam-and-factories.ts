@@ -40,7 +40,7 @@ export const wh116Content: AuthoredContentModule = {
         {
           "id": "section.wh116.story2",
           "heading": "A problem with steam",
-          "purpose": "Part of the answer began with wasted heat.",
+          "purpose": "Cooling the cylinder of an early steam engine meant that steam had to heat the metal again on each cycle.",
           "modules": [
             {
               "id": "module.wh116.story2",
@@ -187,7 +187,7 @@ export const wh116Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh116.story2",
-      "statement": "Part of the answer began with wasted heat.",
+      "statement": "Cooling the cylinder of an early steam engine meant that steam had to heat the metal again on each cycle.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

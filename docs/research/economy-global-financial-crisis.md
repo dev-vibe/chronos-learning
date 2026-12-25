@@ -41,7 +41,7 @@ A mortgage lets someone buy a home with borrowed money.
 source.wh182.ref1
 
 **claim.wh182.story3** · interpretation · moderate  
-Many lenders had sold mortgages on.  
+Financial companies combined mortgages and sold investors rights to shares of the repayments.  
 source.wh182.ref1, source.wh182.ref3
 
 **claim.wh182.story4** · interpretation · moderate  
@@ -92,7 +92,7 @@ In September 2007, customers in Britain stood in long lines to get their savings
 A mortgage lets someone buy a home with borrowed money.
 
 **3 · Who owned the payments** · prose  
-Many lenders had sold mortgages on.
+Financial companies combined mortgages and sold investors rights to shares of the repayments.
 
 **4 · A bank that borrowed** · prose  
 Northern Rock made home loans that families would repay over many years.

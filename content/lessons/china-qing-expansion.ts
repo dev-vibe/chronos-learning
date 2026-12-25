@@ -58,7 +58,7 @@ export const wh109Content: AuthoredContentModule = {
         {
           "id": "section.wh109.story3",
           "heading": "Families divided on the way",
-          "purpose": "The journey cost many lives.",
+          "purpose": "Attacks during the Torghut migration separated families and led to the taking of captives.",
           "modules": [
             {
               "id": "module.wh109.story3",
@@ -200,7 +200,7 @@ export const wh109Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh109.story3",
-      "statement": "The journey cost many lives.",
+      "statement": "Attacks during the Torghut migration separated families and led to the taking of captives.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

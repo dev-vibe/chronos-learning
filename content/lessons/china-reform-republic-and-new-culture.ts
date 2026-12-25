@@ -22,7 +22,7 @@ export const wh142Content: AuthoredContentModule = {
         {
           "id": "section.wh142.story1",
           "heading": "A republic waiting for orders",
-          "purpose": "China had thrown out its emperor.",
+          "purpose": "In 1916 Chen Duxiu criticized people who expected a handful of leaders to build a republic for them.",
           "modules": [
             {
               "id": "module.wh142.story1",
@@ -183,7 +183,7 @@ export const wh142Content: AuthoredContentModule = {
   "claims": [
     {
       "id": "claim.wh142.story1",
-      "statement": "China had thrown out its emperor.",
+      "statement": "In 1916 Chen Duxiu criticized people who expected a handful of leaders to build a republic for them.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

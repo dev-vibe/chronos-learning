@@ -45,7 +45,7 @@ At the port, goods could change hands and change how they traveled.
 source.wh51.ref3
 
 **claim.wh51.story4** · interpretation · moderate  
-A ship’s cargo might be worth a fortune.  
+The portrait and writing on Aksumite coins helped identify the ruler who issued them.  
 source.wh51.ref1, source.wh51.ref2
 
 **claim.wh51.story5** · interpretation · moderate  
@@ -97,7 +97,7 @@ Ezana ruled from Aksum, high in the hills of what is now Ethiopia.
 At the port, goods could change hands and change how they traveled.
 
 **4 · A message from Aksum** · prose  
-A ship’s cargo might be worth a fortune.
+The portrait and writing on Aksumite coins helped identify the ruler who issued them.
 
 **5 · Another ruler in gold** · prose  
 A century later, a gold coin shows a different king, Ebana.

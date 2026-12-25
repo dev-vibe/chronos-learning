@@ -40,7 +40,7 @@ export const wh82Content: AuthoredContentModule = {
         {
           "id": "section.wh82.story2",
           "heading": "How Delhi gained power",
-          "purpose": "The story began over a century earlier.",
+          "purpose": "A succession of ruling families governed from Delhi beginning in 1206.",
           "modules": [
             {
               "id": "module.wh82.story2",
@@ -189,7 +189,7 @@ export const wh82Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh82.story2",
-      "statement": "The story began over a century earlier.",
+      "statement": "A succession of ruling families governed from Delhi beginning in 1206.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

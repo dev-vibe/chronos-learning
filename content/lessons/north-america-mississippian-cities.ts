@@ -40,7 +40,7 @@ export const wh73Content: AuthoredContentModule = {
         {
           "id": "section.wh73.story2",
           "heading": "The city around the mound",
-          "purpose": "Around a thousand years ago, Cahokia grew into a great city near present-day St.",
+          "purpose": "Around a thousand years ago, Cahokia grew into a great city near present-day St. Louis.",
           "modules": [
             {
               "id": "module.wh73.story2",
@@ -76,7 +76,7 @@ export const wh73Content: AuthoredContentModule = {
         {
           "id": "section.wh73.story4",
           "heading": "From crop to daily meal",
-          "purpose": "Finding a kernel tells you that somebody had corn.",
+          "purpose": "Researchers comparing dates for maize kernels with chemical traces in human remains identified a sharp rise in maize consumption around 900–1000 CE.",
           "modules": [
             {
               "id": "module.wh73.story4",
@@ -86,7 +86,8 @@ export const wh73Content: AuthoredContentModule = {
                 "claim.wh73.story4"
               ],
               "sourceIds": [
-                "source.wh73.ref2"
+                "source.wh73.ref2",
+                "source.wh73.ref3"
               ]
             }
           ]
@@ -189,7 +190,7 @@ export const wh73Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh73.story2",
-      "statement": "Around a thousand years ago, Cahokia grew into a great city near present-day St.",
+      "statement": "Around a thousand years ago, Cahokia grew into a great city near present-day St. Louis.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -209,11 +210,12 @@ export const wh73Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh73.story4",
-      "statement": "Finding a kernel tells you that somebody had corn.",
+      "statement": "Researchers comparing dates for maize kernels with chemical traces in human remains identified a sharp rise in maize consumption around 900–1000 CE.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
-        "source.wh73.ref2"
+        "source.wh73.ref2",
+        "source.wh73.ref3"
       ],
       "reviewStatus": "editorial-review-required"
     },
@@ -234,7 +236,7 @@ export const wh73Content: AuthoredContentModule = {
       "id": "source.wh73.ref1",
       "title": "Cahokia Mounds State Historic Site - UNESCO World Heritage Centre",
       "publisher": "UNESCO World Heritage Centre",
-      "url": "https://whc.unesco.org/en/list/198%2F",
+      "url": "https://whc.unesco.org/en/list/198/",
       "accessedOn": "2026-12-24",
       "licenseOrUse": "Research and paraphrase only. Site description, Monks Mound and satellite communities. Scale and settlement pattern. A maximum footprint gives no exact number of workers.",
       "reviewStatus": "review-required"

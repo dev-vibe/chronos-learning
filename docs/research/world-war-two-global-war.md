@@ -41,7 +41,7 @@ In March 1944 Japan’s army pushed from Burma toward Imphal in northeastern Ind
 source.wh154.ref2
 
 **claim.wh154.story4** · interpretation · moderate  
-In earlier battles that could force Allied soldiers to pull back.  
+Aircraft carried supplies and troops to Imphal after Japanese forces cut roads.  
 source.wh154.ref2
 
 **claim.wh154.story5** · interpretation · moderate  
@@ -90,7 +90,7 @@ Japan was already fighting in China when Germany invaded Poland in 1939.
 In March 1944 Japan’s army pushed from Burma toward Imphal in northeastern India.
 
 **4 · A way around the roadblocks** · prose  
-In earlier battles that could force Allied soldiers to pull back.
+Aircraft carried supplies and troops to Imphal after Japanese forces cut roads.
 
 **5 · An advance runs out of food** · prose  
 The Japanese commanders had counted on capturing supplies.

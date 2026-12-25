@@ -95,7 +95,7 @@ export const wh70Content: AuthoredContentModule = {
         {
           "id": "section.wh70.story5",
           "heading": "Keeping the city working",
-          "purpose": "Every season brought more work.",
+          "purpose": "Clogged channels and damaged banks could interrupt the supply of water in Angkor.",
           "modules": [
             {
               "id": "module.wh70.story5",
@@ -219,7 +219,7 @@ export const wh70Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh70.story5",
-      "statement": "Every season brought more work.",
+      "statement": "Clogged channels and damaged banks could interrupt the supply of water in Angkor.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

@@ -41,7 +41,7 @@ As Muhammad gained followers, powerful people in Mecca opposed his teaching.
 source.wh60.ref1
 
 **claim.wh60.story4** · interpretation · moderate  
-The move didn’t end the conflict.  
+Muhammad and his followers returned to Mecca in 630.  
 source.wh60.ref1
 
 **claim.wh60.story5** · interpretation · moderate  
@@ -89,7 +89,7 @@ Mecca drew worshippers to a sanctuary called the Kaaba.
 As Muhammad gained followers, powerful people in Mecca opposed his teaching.
 
 **4 · The return to Mecca** · prose  
-The move didn’t end the conflict.
+Muhammad and his followers returned to Mecca in 630.
 
 **5 · Two early pages survive** · prose  
 Muslims know the revelations Muhammad received as the Qur’an.

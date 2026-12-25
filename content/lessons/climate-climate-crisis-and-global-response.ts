@@ -40,7 +40,7 @@ export const wh178Content: AuthoredContentModule = {
         {
           "id": "section.wh178.story2",
           "heading": "Testing a world without us",
-          "purpose": "They built computer models using what we know about how air, oceans, ice and sunlight work.",
+          "purpose": "Models using changes in sunlight and volcanic eruptions alone fell short of explaining the long rise in recorded temperatures.",
           "modules": [
             {
               "id": "module.wh178.story2",
@@ -189,7 +189,7 @@ export const wh178Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh178.story2",
-      "statement": "They built computer models using what we know about how air, oceans, ice and sunlight work.",
+      "statement": "Models using changes in sunlight and volcanic eruptions alone fell short of explaining the long rise in recorded temperatures.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

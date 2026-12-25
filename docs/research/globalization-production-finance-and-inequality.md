@@ -29,7 +29,7 @@ Research use only. The AI research pass reviewed these records on 2026-12-24. Hu
 ## Claim ledger
 
 **claim.wh174.story1** · interpretation · moderate  
-A shop overseas wants thousands of shirts.  
+A clothing exporter may need to pay for imported cloth before the buyer pays for the finished shirts.  
 source.wh174.ref1
 
 **claim.wh174.story2** · interpretation · moderate  
@@ -80,7 +80,7 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · An order before the cloth** · prose  
-A shop overseas wants thousands of shirts.
+A clothing exporter may need to pay for imported cloth before the buyer pays for the finished shirts.
 
 **2 · A bank makes a promise** · prose  
 An arrangement used by Bangladeshi clothing exporters started with the buyer’s bank.

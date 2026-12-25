@@ -29,11 +29,11 @@ Research use only. The AI research pass reviewed these records on 2026-12-24. Hu
 ## Claim ledger
 
 **claim.wh49.story1** · interpretation · moderate  
-Some diners had already drunk too much wine.  
+Paul’s letter describes some diners going hungry while others became drunk at the same gathering in Corinth.  
 source.wh49.ref1
 
 **claim.wh49.story2** · interpretation · moderate  
-About twenty years earlier, far across the Mediterranean, Jesus had been teaching in Galilee.  
+Jesus taught in Galilee under Roman rule.  
 source.wh49.ref2
 
 **claim.wh49.story3** · interpretation · moderate  
@@ -80,10 +80,10 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · A supper in Corinth** · prose  
-Some diners had already drunk too much wine.
+Paul’s letter describes some diners going hungry while others became drunk at the same gathering in Corinth.
 
 **2 · Jesus and his followers** · prose  
-About twenty years earlier, far across the Mediterranean, Jesus had been teaching in Galilee.
+Jesus taught in Galilee under Roman rule.
 
 **3 · An execution in Jerusalem** · prose  
 In Jerusalem, Roman authorities had Jesus crucified, a punishment that killed him on a cross.

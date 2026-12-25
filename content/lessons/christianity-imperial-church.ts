@@ -58,7 +58,7 @@ export const wh57Content: AuthoredContentModule = {
         {
           "id": "section.wh57.story3",
           "heading": "An emperor calls a meeting",
-          "purpose": "He wanted Christians to agree about what they believed, and he could do something few people in the empire could manage.",
+          "purpose": "In 325 Constantine summoned bishops from across the empire to meet at Nicaea.",
           "modules": [
             {
               "id": "module.wh57.story3",
@@ -203,7 +203,7 @@ export const wh57Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh57.story3",
-      "statement": "He wanted Christians to agree about what they believed, and he could do something few people in the empire could manage.",
+      "statement": "In 325 Constantine summoned bishops from across the empire to meet at Nicaea.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

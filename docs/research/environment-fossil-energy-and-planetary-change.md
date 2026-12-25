@@ -33,7 +33,7 @@ Research use only. The AI research pass reviewed these records on 2026-12-24. Hu
 ## Claim ledger
 
 **claim.wh130.story1** · interpretation · moderate  
-There are places where you can still find a little of the air people breathed before steam engines spread across the world.  
+Bubbles in old ice preserve samples of air from before industrialization.  
 source.wh130.ref2
 
 **claim.wh130.story2** · interpretation · moderate  
@@ -88,7 +88,7 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · Air from another century** · prose  
-There are places where you can still find a little of the air people breathed before steam engines spread across the world.
+Bubbles in old ice preserve samples of air from before industrialization.
 
 **2 · A train burns coal** · prose  
 Follow a lump of coal from a mine into the fire beneath a locomotive’s boiler.

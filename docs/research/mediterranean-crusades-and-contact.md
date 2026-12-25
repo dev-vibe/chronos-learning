@@ -53,7 +53,7 @@ A Muslim traveler named Ibn Jubayr reached Acre, a busy port under Christian rul
 source.wh79.ref3
 
 **claim.wh79.story5** · interpretation · moderate  
-War continued in the region.  
+The crusaders lost the port of Acre in 1291.  
 source.wh79.ref2, source.wh79.ref3, source.wh79.ref4
 
 ## Central claim support
@@ -105,7 +105,7 @@ A Christian writer named Fulcher of Chartres celebrated the victory and describe
 A Muslim traveler named Ibn Jubayr reached Acre, a busy port under Christian rule.
 
 **5 · Different reasons to negotiate** · prose  
-War continued in the region.
+The crusaders lost the port of Acre in 1291.
 
 **6 · Your turn** · prompt  
 A clerk could discuss cargo with Arabic-speaking traders and write down what they brought.

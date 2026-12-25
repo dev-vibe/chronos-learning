@@ -41,7 +41,7 @@ export const wh108Content: AuthoredContentModule = {
         {
           "id": "section.wh108.story2",
           "heading": "Where to find Benin",
-          "purpose": "There is a trick to locating these kingdoms on a map today.",
+          "purpose": "The kingdom of Benin lay in present-day Nigeria, while Dahomey grew in what is now the Republic of Benin.",
           "modules": [
             {
               "id": "module.wh108.story2",
@@ -194,7 +194,7 @@ export const wh108Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh108.story2",
-      "statement": "There is a trick to locating these kingdoms on a map today.",
+      "statement": "The kingdom of Benin lay in present-day Nigeria, while Dahomey grew in what is now the Republic of Benin.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

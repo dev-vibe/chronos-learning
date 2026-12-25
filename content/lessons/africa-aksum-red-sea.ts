@@ -77,7 +77,7 @@ export const wh51Content: AuthoredContentModule = {
         {
           "id": "section.wh51.story4",
           "heading": "A message from Aksum",
-          "purpose": "A ship’s cargo might be worth a fortune.",
+          "purpose": "The portrait and writing on Aksumite coins helped identify the ruler who issued them.",
           "modules": [
             {
               "id": "module.wh51.story4",
@@ -213,7 +213,7 @@ export const wh51Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh51.story4",
-      "statement": "A ship’s cargo might be worth a fortune.",
+      "statement": "The portrait and writing on Aksumite coins helped identify the ruler who issued them.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

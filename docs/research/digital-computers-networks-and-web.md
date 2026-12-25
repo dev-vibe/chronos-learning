@@ -41,7 +41,7 @@ A photograph of an early electronic computer called ENIAC shows two mathematicia
 source.wh159.ref3
 
 **claim.wh159.story3** · interpretation · moderate  
-Kline faced a different challenge.  
+ARPANET linked the computer at UCLA to the distant computer that Kline tried to use.  
 source.wh159.ref1
 
 **claim.wh159.story4** · interpretation · moderate  
@@ -90,7 +90,7 @@ On October 29, 1969, a student in California tried to send the word LOGIN to a c
 A photograph of an early electronic computer called ENIAC shows two mathematicians, Frances Bilas and Betty Jean Jennings, at its controls.
 
 **3 · Getting two computers talking** · prose  
-Kline faced a different challenge.
+ARPANET linked the computer at UCLA to the distant computer that Kline tried to use.
 
 **4 · A problem for scientists** · prose  
 Twenty years later, scientists working together around the world had another headache.

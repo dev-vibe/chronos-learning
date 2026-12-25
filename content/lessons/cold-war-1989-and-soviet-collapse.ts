@@ -58,7 +58,7 @@ export const wh176Content: AuthoredContentModule = {
         {
           "id": "section.wh176.story3",
           "heading": "The night of the announcement",
-          "purpose": "That night guards let people through.",
+          "purpose": "On the night of November 9, 1989, border guards in Berlin let crowds through the crossings.",
           "modules": [
             {
               "id": "module.wh176.story3",
@@ -76,7 +76,7 @@ export const wh176Content: AuthoredContentModule = {
         {
           "id": "section.wh176.story4",
           "heading": "A different struggle in Moscow",
-          "purpose": "The Soviet Union still existed.",
+          "purpose": "The Soviet Union continued to exist after the opening of the Berlin Wall.",
           "modules": [
             {
               "id": "module.wh176.story4",
@@ -197,7 +197,7 @@ export const wh176Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh176.story3",
-      "statement": "That night guards let people through.",
+      "statement": "On the night of November 9, 1989, border guards in Berlin let crowds through the crossings.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -207,7 +207,7 @@ export const wh176Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh176.story4",
-      "statement": "The Soviet Union still existed.",
+      "statement": "The Soviet Union continued to exist after the opening of the Berlin Wall.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [

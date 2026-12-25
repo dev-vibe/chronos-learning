@@ -22,7 +22,7 @@ export const wh150Content: AuthoredContentModule = {
         {
           "id": "section.wh150.story1",
           "heading": "Who sets the agenda",
-          "purpose": "By the end of 1925 you needed permission from one man just to put it on the agenda.",
+          "purpose": "By the end of 1925 Mussolini could prevent an issue from reaching the agenda of Italy’s Parliament.",
           "modules": [
             {
               "id": "module.wh150.story1",
@@ -186,7 +186,7 @@ export const wh150Content: AuthoredContentModule = {
   "claims": [
     {
       "id": "claim.wh150.story1",
-      "statement": "By the end of 1925 you needed permission from one man just to put it on the agenda.",
+      "statement": "By the end of 1925 Mussolini could prevent an issue from reaching the agenda of Italy’s Parliament.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
