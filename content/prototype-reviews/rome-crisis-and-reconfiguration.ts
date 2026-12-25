@@ -9,13 +9,14 @@ export const wh55Review: LessonPrototypeReview = {
       "sectionId": "section.wh55.story1",
       "kind": "reconstruction",
       "purpose": "A Roman messenger at the water’s edge sees Constantinople rising across the strait.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh55.hero"
     },
     {
       "sectionId": "section.wh55.story4",
       "kind": "evidence",
-      "purpose": "Put the milestones for 330 and 476 on two city timelines. Track who could still collect resources, command troops or recognize a new ruler.",
-      "status": "planned"
+      "purpose": "“A silver coin from Milan” uses a native reading activity in module.wh55.evidence. The Ashmolean Museum has a silver coin barely more than a centimeter across. It was made in Italy while Odoacer was king. Whose face would you expect to find on it? Follow the two cities through time, then try to explain the name on the coin.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

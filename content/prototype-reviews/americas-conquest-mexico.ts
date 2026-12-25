@@ -9,13 +9,14 @@ export const wh100Review: LessonPrototypeReview = {
       "sectionId": "section.wh100.story1",
       "kind": "reconstruction",
       "purpose": "Canoes and Spanish-built sailing vessels crowd the lake beside a long causeway into the island city.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh100.hero"
     },
     {
       "sectionId": "section.wh100.story4",
       "kind": "evidence",
-      "purpose": "Pair the Florentine Codex account of illness with Cortés’s third letter about keeping the city surrounded. Locate the lake approaches each force needed.",
-      "status": "planned"
+      "purpose": "“Where did the food get stuck?” uses a native reading activity in module.wh100.evidence. Imagine taking a basket of food to the island in 1521. At the bridge, would you go on foot or by canoe? Find a risk on your route. Then look back at 1520. Why might even a successful delivery have failed to save someone?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

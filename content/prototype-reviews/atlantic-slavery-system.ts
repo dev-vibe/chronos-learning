@@ -9,13 +9,14 @@ export const wh96Review: LessonPrototypeReview = {
       "sectionId": "section.wh96.story1",
       "kind": "reconstruction",
       "purpose": "King Afonso of Kongo dictates a letter at court while a clerk records the complaint for the Portuguese king.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh96.hero"
     },
     {
       "sectionId": "section.wh96.story3",
       "kind": "evidence",
-      "purpose": "Compare Afonso’s two proposed remedies before turning to the 1662 Virginia statute. Who claimed the power to decide whether a person was free?",
-      "status": "planned"
+      "purpose": "“Would a sale prove anything?” uses a native reading activity in module.wh96.evidence. Imagine a buyer can prove he paid for a person he plans to put aboard a ship. Test his proof against both of Afonso’s plans. Which plan still leaves a way for the shipment to go ahead? What else must the buyer obtain?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

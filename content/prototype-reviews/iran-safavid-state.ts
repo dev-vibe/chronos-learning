@@ -9,13 +9,14 @@ export const wh98Review: LessonPrototypeReview = {
       "sectionId": "section.wh98.story1",
       "kind": "reconstruction",
       "purpose": "A silk seller emerges from the painted bazaar gateway onto the broad square of Isfahan with the royal mosque opposite.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh98.hero"
     },
     {
-      "sectionId": "section.wh98.story3",
+      "sectionId": "section.wh98.story4",
       "kind": "evidence",
-      "purpose": "Orient the four sides of the square and inspect the subject of the bazaar murals. Distinguish the Uzbeks shown there from the Ottomans.",
-      "status": "planned"
+      "purpose": "“Catch two mistakes at the market gate” uses a native reading activity in module.wh98.evidence. Stand at the market gate facing the royal mosque. A guide says the palace is on your left and the painting behind you shows Abbas defeating the Ottomans. Check both claims. Which way are you facing, and what should the guide say?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

@@ -9,13 +9,14 @@ export const wh91Review: LessonPrototypeReview = {
       "sectionId": "section.wh91.story1",
       "kind": "reconstruction",
       "purpose": "A trading vessel changes course outside Malacca as work goes on at a new Portuguese waterfront fort.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh91.hero"
     },
     {
       "sectionId": "section.wh91.story4",
       "kind": "evidence",
-      "purpose": "Plot the fortified harbor and the alternatives on either side of the strait. Track one merchant who stayed and one group that left.",
-      "status": "planned"
+      "purpose": "“Two voyages, three ports” uses a native reading activity in module.wh91.evidence. Hold both hands out, fingers pointing north. Let your left hand stand for Sumatra and your right for the Malay Peninsula. Leave a gap for the strait. Point first to the port where Nina Chatu worked after the conquest. Then try both routes a merchant avoiding that port could take a generation later. Which route keeps you on the same side?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

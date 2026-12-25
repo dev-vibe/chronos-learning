@@ -9,13 +9,14 @@ export const wh56Review: LessonPrototypeReview = {
       "sectionId": "section.wh56.story1",
       "kind": "reconstruction",
       "purpose": "In a clearing, a sculptor sets the final bars of a carved date beside a Maya ruler’s portrait.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh56.hero"
     },
     {
-      "sectionId": "section.wh56.story3",
+      "sectionId": "section.wh56.story4",
       "kind": "evidence",
-      "purpose": "Match the Caracol victory record to the gap at Tikal, then ask what a dated household deposit could add.",
-      "status": "planned"
+      "purpose": "“One stone, two dates” uses a native reading activity in module.wh56.evidence. Put these Long Counts in order. Compare numbers from the left. At the first difference, the smaller number comes first. Which Caracol event falls near the start of Tikal’s gap? What could ashes from a cooking fire dated to that gap tell you?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

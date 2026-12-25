@@ -16,53 +16,74 @@ Explains a durable political-religious transformation in West Asia.
 
 ## Source ledger
 
-**source.wh98.ref1** · [4.3 The Safavid Empire](<https://openstax.org/books/world-history-volume-2/pages/4-3-the-safavid-empire>) · OpenStax, World History II  
-§4.3 Qizilbash, Ottoman invasion and new capital  
-State religion, military rivalry and city users. General account of a diverse population.
+**source.wh98.ref1** · [4.3 The Safavid Empire](<https://openstax.org/books/world-history-volume-2/pages/4-3-the-safavid-empire>) · 2026-12-25  
+Research and paraphrase only. §4.3, Figure 4.19 and The Rise of the Safavid Empire cover the rival frontiers, red hats, Ismail’s youth and recruitment in Anatolia. The discussion of Twelver Islam covers succession, education, forced conversion and Armenian Christian silk producers.
 
-**source.wh98.ref2** · [Shah ‘Abbas and the Arts of Isfahan](<https://www.metmuseum.org/it/essays/shah-cabbas-and-the-arts-of-isfahan>) · Metropolitan Museum of Art  
-Maidan-i Shah and its four sides  
-Functions and imagery of buildings. Interpretation reflects a royal commission.
+**source.wh98.ref2** · [Shah ‘Abbas and the Arts of Isfahan](<https://www.metmuseum.org/it/essays/shah-cabbas-and-the-arts-of-isfahan>) · 2026-12-25  
+Research and paraphrase only. Marika Sardar’s paragraphs on the capital move and Maidan-i Shah specify the two-kilometer market, all four sides of the square and the Uzbek subjects of the gateway murals. The opening discusses foreign trade and New Julfa.
 
-**source.wh98.ref3** · [Silk Textiles from Safavid Iran, 1501–1722](<https://www.metmuseum.org/essays/silk-textiles-from-safavid-iran-1501-1722>) · Metropolitan Museum of Art  
-New Julfa, Armenian textile workers  
-Relocation and production. No individual worker testimony.
+**source.wh98.ref3** · [Silk Textiles from Safavid Iran, 1501–1722](<https://www.metmuseum.org/essays/silk-textiles-from-safavid-iran-1501-1722>) · 2026-12-25  
+Research and paraphrase only. Nazanin Hedayat Munroe’s opening discussion of silk production identifies the Armenian workforce and the work of dyers, weavers and embroiderers. The discussion of floral designs and the panel with birds among flowering vines inform the imagined cloth.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh98.ref4** · [JULFA i. SAFAVID PERIOD](<https://www.iranicaonline.org/articles/julfa-i-safavid-period/>) · 2026-12-25  
+Research and paraphrase only. Encyclopaedia Iranica’s account of the 1604 deportations distinguishes the three days’ notice given to Julfa’s merchant community. The next paragraphs describe settlement on the river in 1605 and Pietro Della Valle’s church count. The trade discussion documents raw silk exports to Europe.
 
 ## Claim ledger
 
 **claim.wh98.story1** · interpretation · moderate  
-Step out of the covered market in Isfahan, in Iran.  
-source.wh98.ref2
+The market gateway and the Shah Mosque faced each other across the royal square in Isfahan.  
+source.wh98.ref2, source.wh98.ref3, source.wh98.ref4
 
 **claim.wh98.story2** · interpretation · moderate  
-A century earlier, the Safavids were leaders of a religious movement.  
+In 1501 Ismail made Twelver Shi'a Islam the official religion of a mostly Sunni Iran.  
 source.wh98.ref1
 
 **claim.wh98.story3** · interpretation · moderate  
-Sunni and Shi'a Muslims shared a faith in Islam but disagreed about who had the right to lead the Muslim community after Muhammad.  
+Ismail recruited fighters in eastern Anatolia from among people the Ottoman sultan sought to rule.  
 source.wh98.ref1
 
 **claim.wh98.story4** · interpretation · moderate  
-Shah Abbas made Isfahan his capital.  
+Shah Abbas I linked Isfahan’s old center to his new square with a bazaar two kilometers long.  
 source.wh98.ref1, source.wh98.ref2
 
 **claim.wh98.story5** · interpretation · moderate  
-Shah Abbas forced Armenian families to move to New Julfa.  
-source.wh98.ref2, source.wh98.ref3
+In 1605 Armenian merchants forced from Julfa began building New Julfa across the river from Isfahan.  
+source.wh98.ref1, source.wh98.ref2, source.wh98.ref3, source.wh98.ref4
+
+**claim.wh98.clue1** · interpretation · moderate  
+North and south — The market opens onto the north end of the square. The Shah Mosque stands at the south end.  
+source.wh98.ref1, source.wh98.ref2
+
+**claim.wh98.clue2** · interpretation · moderate  
+East and west — The Mosque of Shaikh Lutfallah stands on the east side. The shah received guests at Ali Qapu Palace on the west.  
+source.wh98.ref1, source.wh98.ref2
+
+**claim.wh98.clue3** · interpretation · moderate  
+Two frontiers — Safavid rulers fought the Ottomans to the west and Uzbek rulers to the northeast.  
+source.wh98.ref1, source.wh98.ref2
+
+**claim.wh98.clue4** · interpretation · moderate  
+The painted victory — The Metropolitan Museum of Art identifies the defeated side in the gateway paintings as the Uzbeks.  
+source.wh98.ref1, source.wh98.ref2
+
+**claim.wh98.finding** · interpretation · moderate  
+You face south, so west is on your right. That’s where to find the palace. Behind you, the paintings celebrate victories over the Uzbeks. The Ottoman wars were real, but shoppers saw victories from Iran’s northeastern frontier.  
+source.wh98.ref1, source.wh98.ref2
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh98.story1 | source.wh98.ref2 | Passage — Maidan-i Shah and its four sides | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh98.story2 | source.wh98.ref1 | Passage — §4.3 Qizilbash, Ottoman invasion and new capital | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh98.story3 | source.wh98.ref1 | Passage — §4.3 Qizilbash, Ottoman invasion and new capital | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh98.story4 | source.wh98.ref1 | Passage — §4.3 Qizilbash, Ottoman invasion and new capital | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh98.story4 | source.wh98.ref2 | Passage — Maidan-i Shah and its four sides | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh98.story5 | source.wh98.ref2 | Passage — Maidan-i Shah and its four sides | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh98.story5 | source.wh98.ref3 | Passage — New Julfa, Armenian textile workers | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh98.story1 | source.wh98.ref2, source.wh98.ref3, source.wh98.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh98.story2 | source.wh98.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh98.story3 | source.wh98.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh98.story4 | source.wh98.ref1, source.wh98.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh98.story5 | source.wh98.ref1, source.wh98.ref2, source.wh98.ref3, source.wh98.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh98.clue1 | source.wh98.ref1, source.wh98.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh98.clue2 | source.wh98.ref1, source.wh98.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh98.clue3 | source.wh98.ref1, source.wh98.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh98.clue4 | source.wh98.ref1, source.wh98.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh98.finding | source.wh98.ref1, source.wh98.ref2 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -86,30 +107,60 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · A market facing a mosque** · prose  
-Step out of the covered market in Isfahan, in Iran.
+Follow a silk seller into the royal square and look for a missing part of the city’s story.
 
 **2 · The fighters in red** · prose  
-A century earlier, the Safavids were leaders of a religious movement.
+Trace how the leaders of a religious movement gained the power to set a state religion.
 
 **3 · Loyalties across a border** · prose  
-Sunni and Shi'a Muslims shared a faith in Islam but disagreed about who had the right to lead the Muslim community after Muhammad.
+Consider whose call a fighter living in Ottoman territory might answer.
 
-**4 · A capital built around trade** · prose  
-Shah Abbas made Isfahan his capital.
+**4 · A capital built around trade** · prose · knowledge · prose  
+See why a shopper would encounter royal victories at a market entrance.
 
 **5 · The workers of New Julfa** · prose  
-Shah Abbas forced Armenian families to move to New Julfa.
+Connect the silk trade to the choices Armenian families faced under Shah Abbas.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 Armenian Christians in New Julfa helped produce and trade the silk that made Isfahan wealthy.
+
+## Knowledge Card
+
+**New Julfa** · New Julfa’s name keeps the forced journey of Armenian silk merchants in the history of Iran’s royal capital.
+
+- Julfa’s merchants had three days’ notice before their forced departure in 1604.
+- Families began building New Julfa in 1605.
+- An Italian visitor reported ten churches there during a visit between 1617 and 1619.
+- New Julfa’s merchants exported Iranian raw silk to Europe.
 
 ## Prototype review
 
-A silk seller emerges from the painted bazaar gateway onto the broad square of Isfahan with the royal mosque opposite.
+The approved prototype is preserved in the sign-off record below. This draft adds “Catch two mistakes at the market gate” to section 4. “Catch two mistakes at the market gate” uses a native reading activity in module.wh98.evidence. Stand at the market gate facing the royal mosque. A guide says the palace is on your left and the painting behind you shows Abbas defeating the Ottomans. Check both claims. Which way are you facing, and what should the guide say?
 
-Orient the four sides of the square and inspect the subject of the bazaar murals. Distinguish the Uzbeks shown there from the Ottomans.
+**Evidence limits** · The seller and bird-patterned silk are imagined. Three days’ notice applies specifically to Julfa’s merchant community. Other Armenian families experienced different journeys, and some artisans moved to New Julfa decades later. The scene shows the square after Abbas I’s lifetime. The architecture and mural placement are interpretive.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh98.hero · New Julfa
+
+#### 1. Reasoning and source basis
+
+A silk seller emerges from the painted bazaar gateway onto the broad square of Isfahan with the royal mosque opposite. See source.wh98.ref2, source.wh98.ref3, source.wh98.ref4.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined view from Isfahan’s bazaar toward the Shah Mosque around 1670. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh98-hero.png) · Git blob 774bb905124e700fa3ead91a064e124edf3051a3.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+A moment in Safavid Isfahan, Iran, about 1670. The viewer walks close behind a silk seller just as he emerges into slanting sunlight from the painted Qaysariyya bazaar gateway, looking SOUTH into the immense long rectangular royal square. Our focus slightly left of centre on a single Iranian merchant in three-quarter back view, dark beard in profile, modest wide elliptical ivory wrapped turban, indigo wrap coat with a woven sash. He balances a few folded textiles draped over one forearm. A single loose fold of vivid madder-red figured silk with a sparing gold pattern of small birds among flowering vines catches the sun. Dark cool shade of the tall brick gateway fills the outer edges with glimpses of a faded wall painting of tiny galloping horsemen and turquoise tilework. A bright opening broad as a stage. In the distant sunlit centre-right, the Shah Mosque rises from the far short end of the square, a recessed tall pointed blue-tiled entrance flanked by two thin Persian minarets with a turquoise patterned dome offset to viewer's RIGHT above and behind it. Low two-storey apricot brick arcades on both long sides converge in deep perspective across the expansive flat dusty ochre ground, scattered pedestrians in period dress and a pack mule, small shady awnings and violet mountains dissolving into a pale hot sky. No modern lawns or pools or vehicles. Authentic human scale and spatial distance, imaginative historical reconstruction, anonymous people, no portraits, no exact replicas.
+
+#### 4. Draft image
+
+A merchant carrying red silk patterned with gold birds passes painted horsemen under an arch. A blue-domed mosque stands across the sunlit square. Rights and final visual review are pending.
 
 ## Final sign-off
 

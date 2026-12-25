@@ -1,4 +1,5 @@
 import type { AuthoredContentModule } from '../assemble';
+import { mediaLocator } from '../shared/media-locator';
 
 export const wh93Content: AuthoredContentModule = {
   "lessons": [
@@ -22,17 +23,18 @@ export const wh93Content: AuthoredContentModule = {
         {
           "id": "section.wh93.story1",
           "heading": "A night at an inn",
-          "purpose": "The inn could give a whole caravan, a company of travelers moving together, a secure place to spend the night.",
+          "purpose": "Ask why an inn in Bursa mattered to people in another city.",
           "modules": [
             {
               "id": "module.wh93.story1",
               "type": "prose",
-              "body": "Imagine a merchant arriving at a roadside inn with animals to feed and valuable goods to protect. The inn could give a whole [[caravan]], a company of travelers moving together, a secure place to spend the night. In the Ottoman Empire, money earned from an inn could also help pay for a stranger's meal somewhere else.",
+              "body": "Imagine arriving in Bursa, in what is now Türkiye, around 1530. Your [[caravan]] files through an arched gateway. Two men ease a bundle of silk off a mule. You need a room for the night and a stable for the mule.\n\nAt the inn we call Koza Han today, you could find both. Here’s a puzzle. Why would anyone at a mosque in Istanbul, across the Sea of Marmara, care whether those rooms stood empty?",
               "claimIds": [
                 "claim.wh93.story1"
               ],
               "sourceIds": [
-                "source.wh93.ref2"
+                "source.wh93.ref1",
+                "source.wh93.ref4"
               ]
             }
           ]
@@ -40,12 +42,12 @@ export const wh93Content: AuthoredContentModule = {
         {
           "id": "section.wh93.story2",
           "heading": "Silk comes to Bursa",
-          "purpose": "Take the city of Bursa in what is now Türkiye.",
+          "purpose": "Follow raw silk from Iranian producers to buyers in Bursa.",
           "modules": [
             {
               "id": "module.wh93.story2",
               "type": "prose",
-              "body": "Take the city of Bursa in what is now Türkiye. Merchants brought raw silk overland from Iran. Some sold it to buyers bound for Europe. Others found customers right there in Bursa, where weavers turned the fine threads into richly patterned cloth. A workshop could lose its supply when fighting interrupted trade across the frontier.",
+              "body": "Open the bundle. Inside you might find coils of undyed silk thread from northern Iran. Officials weighed the silk on government scales. Italian merchants bought some to take to Europe. Bursa’s own weavers could turn the thread into velvet, sometimes adding glints of metal among the silk.\n\nAround the middle of the 1500s, fighting cut the flow of Iranian silk. With fewer bundles to sell, a shopkeeper could struggle to cover the rent.",
               "claimIds": [
                 "claim.wh93.story2"
               ],
@@ -58,17 +60,19 @@ export const wh93Content: AuthoredContentModule = {
         {
           "id": "section.wh93.story3",
           "heading": "Paying for a public kitchen",
-          "purpose": "In the 1500s Sultan Süleyman and other wealthy Ottomans paid for great building projects.",
+          "purpose": "Explain how a donor could make trade support public services year after year.",
           "modules": [
             {
               "id": "module.wh93.story3",
               "type": "prose",
-              "body": "In the 1500s Sultan Süleyman and other wealthy Ottomans paid for great building projects. Schools and kitchens needed money long after the builders went home. A donor could set aside shops and inns to earn it. Rent paid by traders could keep food cooking and teachers at work year after year.",
+              "body": "Sultan Bayezid II had the Bursa inn built around 1490 to earn money for his mosque in Istanbul. The busier the inn, the more people there were to pay for rooms.\n\nA donor could set aside property for a charitable foundation called a vakıf. Say the donor gave it a row of shops. Each year the traders paid rent. The foundation could use that money to pay a teacher or buy rice for a public kitchen.\n\nIn Istanbul, the accounts of Sultan Süleyman’s foundation list both shop rents and kitchen bills. In 1585–86 the price of rice went up while the price of honey fell.",
               "claimIds": [
                 "claim.wh93.story3"
               ],
               "sourceIds": [
-                "source.wh93.ref2"
+                "source.wh93.ref2",
+                "source.wh93.ref4",
+                "source.wh93.ref7"
               ]
             }
           ]
@@ -76,17 +80,72 @@ export const wh93Content: AuthoredContentModule = {
         {
           "id": "section.wh93.story4",
           "heading": "Decisions close to home",
-          "purpose": "Across the empire, people who used the same markets spoke different languages and prayed in different ways.",
+          "purpose": "Identify one family decision that could stay within a religious community.",
           "modules": [
             {
               "id": "module.wh93.story4",
               "type": "prose",
-              "body": "Across the empire, people who used the same markets spoke different languages and prayed in different ways. In some Christian communities religious leaders could settle disputes over family affairs. People could live under a Muslim sultan and still turn to a local church official for important decisions.",
+              "body": "The sultans also had to govern people who spoke different languages and followed different religions. Who decided a family argument over an inheritance?\n\nIn the Balkans, in southeastern Europe, some Orthodox Christian families could ask their own church leaders to settle it. The sultan’s government gave those leaders authority over marriages too. Customs varied from place to place. Some Christians took family matters to an Ottoman judge.",
               "claimIds": [
                 "claim.wh93.story4"
               ],
               "sourceIds": [
-                "source.wh93.ref3"
+                "source.wh93.ref3",
+                "source.wh93.ref6"
+              ]
+            },
+            {
+              "id": "module.wh93.evidence",
+              "type": "knowledge",
+              "eyebrow": "Evidence",
+              "title": "Two journeys to Istanbul",
+              "body": "Three clues belong to two journeys to Istanbul. Match the pair that goes together. What traveled in each case? Which clue is left over, and what decision could a family make?",
+              "items": [
+                {
+                  "label": "A mosque’s income",
+                  "detail": "Bayezid II chose a market inn in Bursa to earn money for his mosque in the capital."
+                },
+                {
+                  "label": "A church leader’s authority",
+                  "detail": "In parts of the Balkans, Orthodox families could bring inheritance disputes to their own religious leaders."
+                },
+                {
+                  "label": "Red travel clothes",
+                  "detail": "Officers dressed boys selected for the sultan’s service in red clothes and pointed red hats so they would be easy to spot on the road to Istanbul."
+                },
+                {
+                  "label": "A stable yard",
+                  "detail": "At Koza Han, traders could leave pack animals in a second courtyard beside the rooms that earned the inn money."
+                }
+              ],
+              "sourceIds": [
+                "source.wh93.ref4",
+                "source.wh93.ref5",
+                "source.wh93.ref6"
+              ],
+              "claimIds": [
+                "claim.wh93.clue1",
+                "claim.wh93.clue2",
+                "claim.wh93.clue3",
+                "claim.wh93.clue4",
+                "claim.wh93.finding"
+              ]
+            },
+            {
+              "id": "module.wh93.finding",
+              "type": "prose",
+              "body": "The stable yard and mosque belong together. Bayezid directed income from the inn to Istanbul. The red clothes mark a different journey. Imperial officers took boys to the capital for service. The church clue stands apart. A family could ask a church leader to settle an inheritance. That authority gave the leader no power to redirect the inn’s income or cancel a recruitment order.",
+              "sourceIds": [
+                "source.wh93.ref4",
+                "source.wh93.ref5",
+                "source.wh93.ref6"
+              ],
+              "claimIds": [
+                "claim.wh93.clue1",
+                "claim.wh93.clue2",
+                "claim.wh93.clue3",
+                "claim.wh93.clue4",
+                "claim.wh93.finding"
               ]
             }
           ]
@@ -94,17 +153,18 @@ export const wh93Content: AuthoredContentModule = {
         {
           "id": "section.wh93.story5",
           "heading": "An order from the sultan",
-          "purpose": "Ottoman officials took boys from some Christian villages to train for the sultan’s service.",
+          "purpose": "Use a Bursa register to distinguish families’ wishes from their power to refuse.",
           "modules": [
             {
               "id": "module.wh93.story5",
               "type": "prose",
-              "body": "There were decisions families could lose altogether. Ottoman officials came to some Christian villages and took boys away to train for the sultan's service. Some became soldiers, others powerful officials. For a family facing the loss of a son, the right to settle local disputes offered little protection against an order from the capital.",
+              "body": "In October 1603, an officer arrived in Bursa with an order to select boys from Christian families. Under a system called devshirme, the state enslaved the boys, converted them to Islam and sent them to Istanbul for training. Many became soldiers. A few rose to high office.\n\nSome parents hoped for that chance. Others tried to hide their sons. Families had no guaranteed right to refuse.\n\nOne register lists the boys’ old and new names, even the spots where they had scars. It leaves us guessing what each boy wanted.",
               "claimIds": [
                 "claim.wh93.story5"
               ],
               "sourceIds": [
-                "source.wh93.ref3"
+                "source.wh93.ref3",
+                "source.wh93.ref5"
               ]
             }
           ]
@@ -144,7 +204,8 @@ export const wh93Content: AuthoredContentModule = {
             "claim.wh93.story1"
           ],
           "sourceIds": [
-            "source.wh93.ref2"
+            "source.wh93.ref1",
+            "source.wh93.ref4"
           ]
         }
       ],
@@ -161,34 +222,49 @@ export const wh93Content: AuthoredContentModule = {
         "claim.wh93.story2",
         "claim.wh93.story3",
         "claim.wh93.story4",
-        "claim.wh93.story5"
+        "claim.wh93.story5",
+        "claim.wh93.clue1",
+        "claim.wh93.clue2",
+        "claim.wh93.clue3",
+        "claim.wh93.clue4",
+        "claim.wh93.finding"
       ],
       "sourceIds": [
         "source.wh93.ref1",
+        "source.wh93.ref4",
         "source.wh93.ref2",
-        "source.wh93.ref3"
+        "source.wh93.ref7",
+        "source.wh93.ref3",
+        "source.wh93.ref6",
+        "source.wh93.ref5"
       ],
-      "mediaIds": [],
+      "mediaIds": [
+        "media.wh93.hero"
+      ],
       "promptIds": [
         "prompt.wh93.read",
         "prompt.wh93.apply"
-      ]
+      ],
+      "heroMediaId": "media.wh93.hero",
+      "heroLabel": "Historical reconstruction",
+      "heroCaption": "An imagined arrival at a Bursa inn around 1530. Workers unload raw silk from Iran beneath two levels of arched galleries."
     }
   ],
   "claims": [
     {
       "id": "claim.wh93.story1",
-      "statement": "The inn could give a whole caravan, a company of travelers moving together, a secure place to spend the night.",
+      "statement": "Sultan Bayezid II commissioned the inn now called Koza Han in Bursa to earn income for his mosque in Istanbul.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
-        "source.wh93.ref2"
+        "source.wh93.ref1",
+        "source.wh93.ref4"
       ],
       "reviewStatus": "editorial-review-required"
     },
     {
       "id": "claim.wh93.story2",
-      "statement": "Take the city of Bursa in what is now Türkiye.",
+      "statement": "Political conflict reduced exports of Iranian raw silk in the mid-1500s.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -198,31 +274,95 @@ export const wh93Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh93.story3",
-      "statement": "In the 1500s Sultan Süleyman and other wealthy Ottomans paid for great building projects.",
+      "statement": "The Süleymaniye foundation in Istanbul collected shop rents and bought food for its public kitchen.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
-        "source.wh93.ref2"
+        "source.wh93.ref2",
+        "source.wh93.ref4",
+        "source.wh93.ref7"
       ],
       "reviewStatus": "editorial-review-required"
     },
     {
       "id": "claim.wh93.story4",
-      "statement": "Across the empire, people who used the same markets spoke different languages and prayed in different ways.",
+      "statement": "Ottoman authorities allowed Serbian Orthodox church leaders to handle marriage and inheritance matters within their community.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
-        "source.wh93.ref3"
+        "source.wh93.ref3",
+        "source.wh93.ref6"
       ],
       "reviewStatus": "editorial-review-required"
     },
     {
       "id": "claim.wh93.story5",
-      "statement": "Ottoman officials took boys from some Christian villages to train for the sultan’s service.",
+      "statement": "An Ottoman register from 1603–04 records boys taken from the Bursa region for compulsory imperial service.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
-        "source.wh93.ref3"
+        "source.wh93.ref3",
+        "source.wh93.ref5"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh93.clue1",
+      "statement": "A mosque’s income — Bayezid II chose a market inn in Bursa to earn money for his mosque in the capital.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh93.ref4",
+        "source.wh93.ref5",
+        "source.wh93.ref6"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh93.clue2",
+      "statement": "A church leader’s authority — In parts of the Balkans, Orthodox families could bring inheritance disputes to their own religious leaders.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh93.ref4",
+        "source.wh93.ref5",
+        "source.wh93.ref6"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh93.clue3",
+      "statement": "Red travel clothes — Officers dressed boys selected for the sultan’s service in red clothes and pointed red hats so they would be easy to spot on the road to Istanbul.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh93.ref4",
+        "source.wh93.ref5",
+        "source.wh93.ref6"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh93.clue4",
+      "statement": "A stable yard — At Koza Han, traders could leave pack animals in a second courtyard beside the rooms that earned the inn money.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh93.ref4",
+        "source.wh93.ref5",
+        "source.wh93.ref6"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh93.finding",
+      "statement": "The stable yard and mosque belong together. Bayezid directed income from the inn to Istanbul. The red clothes mark a different journey. Imperial officers took boys to the capital for service. The church clue stands apart. A family could ask a church leader to settle an inheritance. That authority gave the leader no power to redirect the inn’s income or cancel a recruitment order.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh93.ref4",
+        "source.wh93.ref5",
+        "source.wh93.ref6"
       ],
       "reviewStatus": "editorial-review-required"
     }
@@ -233,8 +373,8 @@ export const wh93Content: AuthoredContentModule = {
       "title": "Silks from Ottoman Turkey",
       "publisher": "Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/fr/essays/silks-from-ottoman-turkey",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. Bursa trade and sixteenth-century silk disruptions. Shifting trade and workshops. Luxury textiles favor wealthy consumers.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Opening paragraph and “Silk Trade and Production,” first three paragraphs. Northern Iranian thread, state scales, Italian buyers, Bursa velvet, metal threads and the mid-sixteenth-century disruption.",
       "reviewStatus": "review-required"
     },
     {
@@ -242,8 +382,8 @@ export const wh93Content: AuthoredContentModule = {
       "title": "The Age of Süleyman “the Magnificent” (r. 1520–1566)",
       "publisher": "Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/essays/the-age-of-suleyman-the-magnificent-r-1520-1566",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. Sinan and the endowments supporting public buildings. Commercial revenue and services. No transaction for an individual traveler.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Final two paragraphs on the Süleymaniye complex and commercial properties supporting schools and soup kitchens.",
       "reviewStatus": "review-required"
     },
     {
@@ -251,9 +391,45 @@ export const wh93Content: AuthoredContentModule = {
       "title": "4.2 The Ottoman Empire",
       "publisher": "OpenStax, World History II",
       "url": "https://openstax.org/books/world-history-volume-2/pages/4-2-the-ottoman-empire",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. §4.2 Christian communities and devshirme. Limited autonomy and forced recruitment. Group categories varied over time.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. “Culture and Society,” paragraphs after Figure 4.12 on local religious authority, enslavement, conversion, Janissaries and palace training. “Science and Technology” identifies charitable endowments in Istanbul.",
       "reviewStatus": "review-required"
+    },
+    {
+      "id": "source.wh93.ref4",
+      "title": "Koza Hanı",
+      "publisher": "Koza Hanı",
+      "url": "https://next.archnet.org/sites/2759",
+      "reviewStatus": "review-required",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Archnet site description, paragraphs 1–3. Bayezid II’s 1490–91 commission, Istanbul beneficiary, two-story arcade, elevated octagonal mosque and adjoining stable yard."
+    },
+    {
+      "id": "source.wh93.ref5",
+      "title": "The Devshirme System and the Levied Children of Bursa in 1603–4 A.D.",
+      "publisher": "The Devshirme System and the Levied Children of Bursa in 1603–4 A.D.",
+      "url": "https://belleten.gov.tr/eng/full-text-pdf/248/eng",
+      "reviewStatus": "review-required",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Gülay Yılmaz, Bursa decree on hiding children and conclusion on selection and transfer, discussion around notes 24–28 and “Runaways,” then “A Closer Look at the Boys from Bursa” and the paragraph before “The Ages of the Boys.” Covers family resistance, willing applicants, red clothing, names and scars."
+    },
+    {
+      "id": "source.wh93.ref6",
+      "title": "Rethinking global Catholicism from Ottoman Europe: Catholic missions and local agency in the early modern world",
+      "publisher": "Rethinking global Catholicism from Ottoman Europe: Catholic missions and local agency in the early modern world",
+      "url": "https://www.cambridge.org/core/journals/journal-of-global-history/article/rethinking-global-catholicism-from-ottoman-europe-catholic-missions-and-local-agency-in-the-early-modern-world/A7EA612F67CEB4D70C1B649BCD3B76EB",
+      "reviewStatus": "review-required",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Discussion around notes 41–43 on Serbian Orthodox authority after 1557 and notes 64–70 on specific cases, limited evidence for regular courts and Christian use of Ottoman judges."
+    },
+    {
+      "id": "source.wh93.ref7",
+      "title": "The Magnificent Süleymaniye Owed a Debt to the Butcher and the Grocer",
+      "publisher": "The Magnificent Süleymaniye Owed a Debt to the Butcher and the Grocer",
+      "url": "https://belleten.gov.tr/tam-metin-pdf/132/eng",
+      "reviewStatus": "review-required",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Kayhan Orbay, pp. 87–88 on charitable services and leases, discussion of Table I on urban rents as a minor share of income, and pp. 114–15 on rice, honey and other kitchen expenses."
     }
   ],
   "prompts": [
@@ -293,6 +469,62 @@ export const wh93Content: AuthoredContentModule = {
       "question": "A war blocks the silk road to Bursa. How could that hurt a kitchen that gets money from shops? Use the story to explain in one or two sentences.",
       "hint": "Look again at “Paying for a public kitchen”. If the shopkeepers lose business…",
       "explanation": "With less silk to sell, traders could have trouble paying the rent that bought food."
+    }
+  ],
+  "cards": [
+    {
+      "id": "card.wh93.story",
+      "title": "Koza Han",
+      "category": "place",
+      "cardClass": "witness",
+      "date": {
+        "startYear": 1453,
+        "endYear": 1700,
+        "display": "1453–c. 1700 CE",
+        "approximate": true
+      },
+      "place": "Bursa and Istanbul in the Ottoman Empire",
+      "significance": "The arrangement of one Bursa courtyard shows how Ottoman builders made room for both prayer and trade.",
+      "revealTitle": "Koza Han",
+      "revealBody": "Pack animals needed a clear path across the courtyard. Raising the prayer room on pillars kept worshippers above the passing animals. An even more distant mosque benefited from the inn’s business.",
+      "depictionLabel": "Reconstruction · Koza Han",
+      "facts": [
+        "Bayezid II commissioned the inn around 1490.",
+        "Two floors of rooms surround the main courtyard.",
+        "The raised prayer room has eight sides.",
+        "The inn earned income for Bayezid’s mosque in Istanbul."
+      ],
+      "lessonIds": [
+        "lesson.ottomans.imperial-crossroads"
+      ],
+      "sourceIds": [
+        "source.wh93.ref1",
+        "source.wh93.ref4",
+        "source.wh93.ref2",
+        "source.wh93.ref7",
+        "source.wh93.ref3",
+        "source.wh93.ref6",
+        "source.wh93.ref5"
+      ],
+      "mediaId": "media.wh93.hero",
+      "unlockLessonId": "lesson.ottomans.imperial-crossroads",
+      "recallPrompt": "Why would a builder put a little mosque up on pillars in the middle of a busy inn?"
+    }
+  ],
+  "media": [
+    {
+      "id": "media.wh93.hero",
+      "locator": mediaLocator('media.wh93.hero'),
+      "alt": "Two porters lift a rope-bound bale of pale silk from a mule as another loaded animal passes through a brick arch into the inn’s courtyard.",
+      "depictionMode": "evidence-based-reconstruction",
+      "depictionLabel": "Koza Han",
+      "rightsLabel": "Chronos · AI-assisted historical reconstruction",
+      "sourceIds": [
+        "source.wh93.ref1",
+        "source.wh93.ref4"
+      ],
+      "reviewStatus": "provenance-review-required",
+      "visualBriefRef": "docs/research/ottomans-imperial-crossroads.md#image-lifecycle"
     }
   ]
 };

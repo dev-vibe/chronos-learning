@@ -9,13 +9,14 @@ export const wh92Review: LessonPrototypeReview = {
       "sectionId": "section.wh92.story1",
       "kind": "reconstruction",
       "purpose": "A Korean printer sets individual pieces of metal type in rows to print a page of Buddhist teachings.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh92.hero"
     },
     {
       "sectionId": "section.wh92.story4",
       "kind": "evidence",
-      "purpose": "Compare the two books’ dates, then use the estimated Bible print run and surviving copies to distinguish production from survival.",
-      "status": "planned"
+      "purpose": "“The case of the 49 Bibles” uses a native reading activity in module.wh92.evidence. A museum label says Gutenberg printed just 49 Bibles, all complete. Use the records to fix the label. Then work out roughly how many years earlier the Korean printers made Jikji.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

@@ -16,56 +16,83 @@ Has extraordinary explanatory power for diets, populations, empires, and ecology
 
 ## Source ledger
 
-**source.wh95.ref1** · [2.4 New Worlds in the Americas: Labor, Commerce, and the Columbian Exchange - U.S. History](<https://openstax.org/books/us-history/pages/2-4-new-worlds-in-the-americas-labor-commerce-and-the-columbian-exchange>) · OpenStax, U.S. History  
-§2.4 Figure 2.15 and Hispaniola mills  
-Crop directions and sugar expansion. Simplified map omits local variation.
+**source.wh95.ref1** · [2.4 New Worlds in the Americas: Labor, Commerce, and the Columbian Exchange - U.S. History](<https://openstax.org/books/us-history/pages/2-4-new-worlds-in-the-americas-labor-commerce-and-the-columbian-exchange>) · 2026-12-25  
+Research and paraphrase only. OpenStax U.S. History §2.4, Labor Systems and Figures 2.15–2.16 with adjacent paragraphs. Spanish claims to Indigenous labor and land, crop directions, cane in 1493, mills and inadvertent transmission of infections.
 
-**source.wh95.ref2** · [Columbian Exchange (1492-1800) – History of Science in Latin America and the Caribbean](<https://sites.usnh.edu/hoslac/columbian-exchange-1492-1800/>) · University System of New Hampshire, HOSLAC  
-Eastward food crops and disease discussion  
-Crop movement and disease exposure. Omit broad mortality estimates.
+**source.wh95.ref2** · [Columbian Exchange (1492-1800) – History of Science in Latin America and the Caribbean](<https://sites.usnh.edu/hoslac/columbian-exchange-1492-1800/>) · 2026-12-25  
+Research and paraphrase only. HOSLAC, opening discussion of epidemics, war and enslavement and the eastward movement of food plants, plus Ear of Maize (1556). Supports maize reaching Europe and Africa and overlapping harms of colonization.
 
-**source.wh95.ref3** · [5.4 The Atlantic Slave Trade](<https://openstax.org/books/world-history-volume-2/pages/5-4-the-atlantic-slave-trade>) · OpenStax, World History II  
-§5.4 Caribbean and Brazilian plantation demand  
-Forced labor and colonial losses. Broad regional comparison.
+**source.wh95.ref3** · [5.4 The Atlantic Slave Trade](<https://openstax.org/books/world-history-volume-2/pages/5-4-the-atlantic-slave-trade>) · 2026-12-25  
+Research and paraphrase only. OpenStax World History Volume 2 §5.4, Slavery and the Triangular Trade, opening paragraphs and discussion of cutting and crushing cane. Taíno losses, forced Atlantic crossings, profit, plantation labor and the roughly one-day milling window.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh95.ref4** · [Aztec Ruins National Monument, Teachers Guide, Lesson 4 — Corn](<https://www.nps.gov/azru/learn/education/upload/Updated_Lesson4Corn.pdf>) · 2026-12-25  
+Research and paraphrase only. National Park Service, Background, pp. 22–23. Describes Ancestral Pueblo flour grinding, sealed pottery storage below floors, seed reserves, and the development of maize over millennia.
+
+**source.wh95.ref5** · [Primeros Ingenios Coloniales Azucareros de América](<https://whc.unesco.org/en/tentativelists/6291/>) · 2026-12-25  
+Research and paraphrase only. Dominican Republic’s submission to UNESCO, Description, Ingenio de Diego Caballero. Sixteenth-century hydraulic mill with a channel from the Nigua River and five furnace-and-pan stations. Criteria (ii) and (iv) address Indigenous and African labor.
+
+**source.wh95.ref6** · [The Santo Domingo Slave Revolt of 1521 and the Slave Laws of 1522](<https://www.ccny.cuny.edu/sites/default/files/2025-06/17%20WEB%20-%20The%20Santo%20Domingo%20Slave%20Revolt%20of%201521%20and%20the%20Slave%20Laws%20of%201522.pdf>) · 2026-12-25  
+Research and paraphrase only. CUNY Dominican Studies Institute, introduction and pp. 20–22, 41. Dating of the December 1521 uprising, forced crossings via Iberia and directly from Africa, Diego Colón’s ownership and Oviedo’s account of rebels joining allies.
+
+**source.wh95.ref7** · [World History for Us All, The Industrial Revolution as a World Event](<https://whfua.history.ucla.edu/units/seven/landscape/07_landscape1.pdf>) · 2026-12-25  
+Research and paraphrase only. Landscape Teaching Unit 7.1, Student Handout 2.2, pp. 15–16. General process of wood gathering, crushing, boiling juice and crystallizing sugar before spoilage. This later comparison supports the process only.
 
 ## Claim ledger
 
 **claim.wh95.story1** · interpretation · moderate  
-An ear of maize and a stalk of sugarcane could fit into one small boat.  
-source.wh95.ref1, source.wh95.ref2
+After 1492 maize crossed the Atlantic eastward from the Americas and sugarcane traveled west to the Caribbean.  
+source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref4, source.wh95.ref7
 
 **claim.wh95.story2** · interpretation · moderate  
-Indigenous farmers in the Americas had spent thousands of years developing different kinds of maize, also called corn.  
-source.wh95.ref1, source.wh95.ref2
+Ancestral Pueblo farmers stored dried maize kernels for food and future planting.  
+source.wh95.ref2, source.wh95.ref4
 
 **claim.wh95.story3** · interpretation · moderate  
-On Hispaniola, the island now shared by Haiti and the Dominican Republic, Spanish settlers planted sugarcane.  
-source.wh95.ref1
+A channel from the Nigua River supplied power to a sixteenth-century sugar mill on Hispaniola.  
+source.wh95.ref1, source.wh95.ref3, source.wh95.ref5, source.wh95.ref7
 
 **claim.wh95.story4** · interpretation · moderate  
-Settlers took Indigenous land and forced people to work.  
-source.wh95.ref1, source.wh95.ref2, source.wh95.ref3
+Spanish colonists on Hispaniola forced enslaved Africans to work on sugar estates, where some organized a revolt in 1521.  
+source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref5, source.wh95.ref6
 
 **claim.wh95.story5** · interpretation · moderate  
-Historians call this movement of living things between continents the Columbian Exchange.  
-source.wh95.ref1, source.wh95.ref3
+The Columbian Exchange included the spread of crops, animals and diseases across the Atlantic after 1492.  
+source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref6, source.wh95.ref7
+
+**claim.wh95.clue1** · interpretation · moderate  
+Maize — Farmers in Europe and Africa began growing a grain that people in the Americas had cultivated for thousands of years.  
+source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref4, source.wh95.ref6
+
+**claim.wh95.clue2** · interpretation · moderate  
+Sugarcane — In 1493 Columbus took cane on his second voyage from Europe to the Caribbean island of Hispaniola.  
+source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref4, source.wh95.ref6
+
+**claim.wh95.clue3** · interpretation · moderate  
+Smallpox — Travelers from Europe could carry the infection to the Americas without realizing it.  
+source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref4, source.wh95.ref6
+
+**claim.wh95.clue4** · interpretation · moderate  
+African captives — Slave traders put people aboard ships in Africa against their will and took them to Caribbean sugar estates.  
+source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref4, source.wh95.ref6
+
+**claim.wh95.finding** · interpretation · moderate  
+Maize points east. For the three westbound arrows, mark cane “planned planting,” smallpox “unintentional spread” and the captives’ crossing “forced migration.” Slave traders planned that voyage and denied the captives a choice.  
+source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref4, source.wh95.ref6
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh95.story1 | source.wh95.ref1 | Passage — §2.4 Figure 2.15 and Hispaniola mills | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh95.story1 | source.wh95.ref2 | Passage — Eastward food crops and disease discussion | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh95.story2 | source.wh95.ref1 | Passage — §2.4 Figure 2.15 and Hispaniola mills | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh95.story2 | source.wh95.ref2 | Passage — Eastward food crops and disease discussion | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh95.story3 | source.wh95.ref1 | Passage — §2.4 Figure 2.15 and Hispaniola mills | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh95.story4 | source.wh95.ref1 | Passage — §2.4 Figure 2.15 and Hispaniola mills | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh95.story4 | source.wh95.ref2 | Passage — Eastward food crops and disease discussion | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh95.story4 | source.wh95.ref3 | Passage — §5.4 Caribbean and Brazilian plantation demand | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh95.story5 | source.wh95.ref1 | Passage — §2.4 Figure 2.15 and Hispaniola mills | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh95.story5 | source.wh95.ref3 | Passage — §5.4 Caribbean and Brazilian plantation demand | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh95.story1 | source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref4, source.wh95.ref7 | See source ledger for passages. Human review pending. |
+| claim.wh95.story2 | source.wh95.ref2, source.wh95.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh95.story3 | source.wh95.ref1, source.wh95.ref3, source.wh95.ref5, source.wh95.ref7 | See source ledger for passages. Human review pending. |
+| claim.wh95.story4 | source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref5, source.wh95.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh95.story5 | source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref6, source.wh95.ref7 | See source ledger for passages. Human review pending. |
+| claim.wh95.clue1 | source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref4, source.wh95.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh95.clue2 | source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref4, source.wh95.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh95.clue3 | source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref4, source.wh95.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh95.clue4 | source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref4, source.wh95.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh95.finding | source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref4, source.wh95.ref6 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -89,30 +116,61 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · Two crossings in opposite directions** · prose  
-An ear of maize and a stalk of sugarcane could fit into one small boat.
+Compare how long two Atlantic crops could wait after harvest.
 
 **2 · A crop for new fields** · prose  
-Indigenous farmers in the Americas had spent thousands of years developing different kinds of maize, also called corn.
+Examine how a single harvest could feed a family and supply its next crop.
 
 **3 · Cane reaches the Caribbean** · prose  
-On Hispaniola, the island now shared by Haiti and the Dominican Republic, Spanish settlers planted sugarcane.
+Follow a bundle from the field through a water-powered mill.
 
-**4 · Who did the work** · prose  
-Settlers took Indigenous land and forced people to work.
+**4 · Who did the work** · prose · knowledge · prose  
+Distinguish settlers’ decisions, forced migration and the unintentional spread of disease.
 
 **5 · What the ships carried** · prose  
-Historians call this movement of living things between continents the Columbian Exchange.
+Separate the pressure to process cane quickly from the decision to enslave people.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 A map could show the same journey for settlers seeking land and captives forced to work on it.
+
+## Knowledge Card
+
+**The sugar mill on the Nigua River** · The remains of a mill on Hispaniola show how much power, fuel and human work went into making sugar.
+
+- The Diego Caballero mill operated on Hispaniola in the 1500s.
+- A channel carried water from the Nigua River.
+- Workers had about a day to crush freshly cut cane.
+- Five furnaces heated a row of five pans.
 
 ## Prototype review
 
-A Caribbean cane harvest converges on a mill while cut stalks lie bundled at the edge of the field.
+The approved prototype is preserved in the sign-off record below. This draft adds “Fix the map key” to section 4. “Fix the map key” uses a native reading activity in module.wh95.evidence. Picture the Americas on the left, Europe and Africa on the right. Trace each crossing with a finger. Which arrow points east? Give the three westbound arrows separate labels to show what was grown on purpose, what spread by accident and who was forced to travel.
 
-Trace the two crops on an exchange map. Add a separate line for people carried by force and distinguish it from an infection spreading unintentionally.
+**Evidence limits** · The maize storage example comes from Ancestral Pueblo communities in present-day New Mexico. It does not establish where Atlantic seed shipments began. The one-day target is approximate. The Diego Caballero mill and Diego Colón’s estate were separate sites. The revolt date follows CUNY’s reading of the 1522 ordinances. Routes simplify intermediate stops, and losses differed across communities. The painting imagines a harvest, with people, dress, buildings and layout reconstructed.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh95.hero · The sugar mill on the Nigua River
+
+#### 1. Reasoning and source basis
+
+A Caribbean cane harvest converges on a mill while cut stalks lie bundled at the edge of the field. See source.wh95.ref1, source.wh95.ref2, source.wh95.ref3, source.wh95.ref4, source.wh95.ref7.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined harvest on Hispaniola around 1550. Enslaved workers hurry cut cane to a water-powered mill before it spoils. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh95-hero.png) · Git blob d04a1fbbbbbb4dcc7857d5c98d3e5f3bf68a154b.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+
+An imagined moment of a sugarcane harvest at the edge of a field on Hispaniola in the Spanish Caribbean, about 1550, overlooking the Nigua river valley. View low from beside freshly cut cane: in the near foreground, the pale circular ends of long jointed green ochre cane stalks tied in heavy bundles with plant fibre. Their diagonals draw the eye toward the human heart of the composition. Mid-distance at center, two enslaved adult African field workers in plain loose unbleached linen, one wearing a faded indigo headcloth, a woman and a man, lifting a bundle together, weight felt in their stances, visibly tired, intent on coordinating the lift. Others bear cut stalks along an earth track toward the dark opening of a low stone and brick sugar mill under a weathered clay tile roof just right of center. A wooden waterwheel beside a small channel partly visible in shadow, woodsmoke drifting from a boiling house behind. Dense wall of blue-green sugarcane leaves to the left, palms, silvery stream glinting and steep humid blue hills beyond. Late amber light through a break in bruised violet rainclouds catches the cut stalks and worn cloth, alternating deep cool shadow with glancing light. Grave, unsentimental attention to the people and the urgency and strain of forced labor. No posed portraits or identifiable individuals, no graphic harm. No windmill, no industrial machinery, no modern objects.
+
+#### 4. Draft image
+
+Two workers lift a bundle of cut sugarcane while others carry stalks toward a stone mill with a wooden waterwheel. Rights and final visual review are pending.
 
 ## Final sign-off
 

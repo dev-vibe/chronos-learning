@@ -9,13 +9,14 @@ export const wh101Review: LessonPrototypeReview = {
       "sectionId": "section.wh101.story1",
       "kind": "reconstruction",
       "purpose": "An Inca army holds the slopes above Cusco while defenders gather behind stone walls below.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh101.hero"
     },
     {
       "sectionId": "section.wh101.story4",
       "kind": "evidence",
-      "purpose": "Compare the differing diagnoses in the chronicler table with a timeline of the succession and the two sieges.",
-      "status": "planned"
+      "purpose": "“Repair two labels” uses a native reading activity in module.wh101.evidence. A museum has mixed up two dates on its labels. One says “1572 • Wayna Qhapaq dies of smallpox.” The other says “1532 • Last siege of Cusco ends.” Which date belongs to the writers? Which belongs to a capture? Fix both labels using the clues.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

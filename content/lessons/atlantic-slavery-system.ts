@@ -1,4 +1,5 @@
 import type { AuthoredContentModule } from '../assemble';
+import { mediaLocator } from '../shared/media-locator';
 
 export const wh96Content: AuthoredContentModule = {
   "lessons": [
@@ -22,12 +23,12 @@ export const wh96Content: AuthoredContentModule = {
         {
           "id": "section.wh96.story1",
           "heading": "A king protests kidnappings",
-          "purpose": "In 1526 King Afonso of Kongo sent an urgent complaint to the king of Portugal.",
+          "purpose": "Use the kidnappers’ choice of darkness to ask whose freedom the king could protect.",
           "modules": [
             {
               "id": "module.wh96.story1",
               "type": "prose",
-              "body": "In 1526 King Afonso of Kongo sent an urgent complaint to the king of Portugal. Traders and their partners were seizing people in his kingdom in west central Africa and selling them overseas. Even relatives of powerful families were in danger. Yet Afonso's own court took part in selling [[captives]]. What line did he think people had crossed?",
+              "body": "Why take someone to a buyer in the dark? King Afonso I of Kongo gave a chilling answer in 1526. Someone passing by in daylight might recognize a neighbor who was legally free.\n\nAfonso ruled a kingdom in west central Africa. He wrote to the king of Portugal that people in Kongo were kidnapping others to sell to Portuguese merchants. Even his own relatives were at risk. Yet his court allowed traders to sell some [[captives]]. Where did Afonso draw the line?",
               "claimIds": [
                 "claim.wh96.story1"
               ],
@@ -41,17 +42,18 @@ export const wh96Content: AuthoredContentModule = {
         {
           "id": "section.wh96.story2",
           "heading": "Older routes and new buyers",
-          "purpose": "Long before these letters, traders had forced captives across the Sahara and around the Indian Ocean.",
+          "purpose": "Connect older trade routes to new incentives for raids and challenges to royal power.",
           "modules": [
             {
               "id": "module.wh96.story2",
               "type": "prose",
-              "body": "Long before these letters, traders had forced captives across the Sahara and around the Indian Ocean. War could turn people into prisoners who were then sold. Now ships on the Atlantic coast were carrying people toward a rapidly growing market across the ocean. Capturing someone for sale could bring valuable goods in return.",
+              "body": "For centuries, traders had forced prisoners of war across the Sahara and onto ships on the Indian Ocean. By Afonso’s time, European merchants were offering goods in exchange for people on Africa’s Atlantic coast. As plantations in the Americas grew, some African rulers went to war specifically to seize people for sale.\n\nIn Kongo, imported goods meant power. Afonso had used gifts to keep local leaders loyal. Now, he complained, some could get more goods from merchants than he could.",
               "claimIds": [
                 "claim.wh96.story2"
               ],
               "sourceIds": [
-                "source.wh96.ref1"
+                "source.wh96.ref1",
+                "source.wh96.ref3"
               ]
             }
           ]
@@ -59,17 +61,61 @@ export const wh96Content: AuthoredContentModule = {
         {
           "id": "section.wh96.story3",
           "heading": "Two answers from Afonso",
-          "purpose": "In one letter Afonso asked the Portuguese king to stop sending slave traders.",
+          "purpose": "Distinguish the king’s request to Portugal from the rule he described at home.",
           "modules": [
             {
               "id": "module.wh96.story3",
               "type": "prose",
-              "body": "In one letter Afonso asked the Portuguese king to stop sending slave traders. In another he described how three officials should check whether someone could legally be sold. Afonso challenged the kidnapping of free people and tried to decide who could leave his kingdom in chains. His letters give us his orders. Whether the traders obeyed is harder to tell.",
+              "body": "In one letter, Afonso asked Portugal to stop sending merchants. He wanted the trade in people out of Kongo to end.\n\nIn another letter, he described a law he had passed. Buyers had to notify three officials at his court. The officials would investigate whether a person was free under Kongo’s law. They could block the sale of a free person or let a trader take someone else aboard.\n\nThe letters tell us what Afonso ordered. How many families ever got someone back? He gives us no count.",
               "claimIds": [
                 "claim.wh96.story3"
               ],
               "sourceIds": [
                 "source.wh96.ref3"
+              ]
+            },
+            {
+              "id": "module.wh96.evidence",
+              "type": "knowledge",
+              "eyebrow": "Evidence",
+              "title": "Would a sale prove anything?",
+              "body": "Imagine a buyer can prove he paid for a person he plans to put aboard a ship. Test his proof against both of Afonso’s plans. Which plan still leaves a way for the shipment to go ahead? What else must the buyer obtain?",
+              "items": [
+                {
+                  "label": "The request to Portugal",
+                  "detail": "Afonso still welcomed teachers and priests. He asked the king to keep merchants away and end the shipment of enslaved people."
+                },
+                {
+                  "label": "A missing name",
+                  "detail": "Afonso reported that when guards stopped buyers, some claimed they had paid but could not identify the seller."
+                },
+                {
+                  "label": "The law in Kongo",
+                  "detail": "Three court officials had to investigate whether the person was free. Once they gave clearance, a trader could take the person aboard."
+                }
+              ],
+              "sourceIds": [
+                "source.wh96.ref3"
+              ],
+              "claimIds": [
+                "claim.wh96.clue1",
+                "claim.wh96.clue2",
+                "claim.wh96.clue3",
+                "claim.wh96.finding"
+              ]
+            },
+            {
+              "id": "module.wh96.finding",
+              "type": "prose",
+              "body": "Only the court check left a way for the sale to go ahead. Payment alone proved nothing about freedom. A buyer could have paid a kidnapper. He needed clearance from Afonso’s three officials. The request to Portugal would have stopped even shipments they approved.",
+              "sourceIds": [
+                "source.wh96.ref3"
+              ],
+              "claimIds": [
+                "claim.wh96.clue1",
+                "claim.wh96.clue2",
+                "claim.wh96.clue3",
+                "claim.wh96.finding"
               ]
             }
           ]
@@ -77,17 +123,18 @@ export const wh96Content: AuthoredContentModule = {
         {
           "id": "section.wh96.story4",
           "heading": "Captivity across the ocean",
-          "purpose": "In Brazil and the Caribbean, plantation owners bought large numbers of enslaved Africans to grow and process sugar.",
+          "purpose": "Follow the link between forced crossings, resistance and the demand for sugar.",
           "modules": [
             {
               "id": "module.wh96.story4",
               "type": "prose",
-              "body": "In Brazil and the Caribbean, plantation owners bought large numbers of enslaved Africans to grow and process sugar. The profits from selling sugar paid for further purchases. People fought back even on board ships, where crews faced uprisings by captives who had little room to move and nowhere easy to escape.",
+              "body": "Between 1651 and 1700 alone, traders forced an estimated 1.2 million people aboard ships in Africa for the Atlantic crossing. Crews chained people below deck. When sailors brought them up for air, some captives seized the chance to revolt.\n\nMany survivors reached sugar plantations in Brazil and the Caribbean. Once workers cut a stalk of cane, they had about a day to get it through the mill before it lost precious juice. Plantation owners forced people to cut, haul and crush cane in quick succession. Sales of sugar in Europe helped pay for more purchases of enslaved people.",
               "claimIds": [
                 "claim.wh96.story4"
               ],
               "sourceIds": [
-                "source.wh96.ref1"
+                "source.wh96.ref1",
+                "source.wh96.ref4"
               ]
             }
           ]
@@ -95,17 +142,18 @@ export const wh96Content: AuthoredContentModule = {
         {
           "id": "section.wh96.story5",
           "heading": "A law about children",
-          "purpose": "In 1662 lawmakers in Virginia, an English colony in North America, made a child's freedom depend on whether the mother was free.",
+          "purpose": "Show how one colony made slavery pass to a new generation at birth.",
           "modules": [
             {
               "id": "module.wh96.story5",
               "type": "prose",
-              "body": "In 1662 lawmakers in Virginia, an English colony in North America, made a child's freedom depend on whether the mother was free. An enslaved woman could give birth far from Africa, and the person claiming her labor could claim her baby's future labor too. In this colony the law carried slavery into another generation.",
+              "body": "In 1662, lawmakers in Virginia, an English colony in North America, faced a question about children born there. What if a child’s father was English and the mother was Black?\n\nThe assembly ruled that every child born in Virginia would follow the mother’s status. If she was free, the baby was free. If she was enslaved, her enslaver could claim the child too, even if the father was free.\n\nIn Kongo, kidnappers had hidden free people in the dark. In Virginia, the law itself could deny a child freedom from birth.",
               "claimIds": [
                 "claim.wh96.story5"
               ],
               "sourceIds": [
-                "source.wh96.ref2"
+                "source.wh96.ref2",
+                "source.wh96.ref3"
               ]
             }
           ]
@@ -163,24 +211,34 @@ export const wh96Content: AuthoredContentModule = {
         "claim.wh96.story2",
         "claim.wh96.story3",
         "claim.wh96.story4",
-        "claim.wh96.story5"
+        "claim.wh96.story5",
+        "claim.wh96.clue1",
+        "claim.wh96.clue2",
+        "claim.wh96.clue3",
+        "claim.wh96.finding"
       ],
       "sourceIds": [
         "source.wh96.ref1",
-        "source.wh96.ref2",
-        "source.wh96.ref3"
+        "source.wh96.ref3",
+        "source.wh96.ref4",
+        "source.wh96.ref2"
       ],
-      "mediaIds": [],
+      "mediaIds": [
+        "media.wh96.hero"
+      ],
       "promptIds": [
         "prompt.wh96.read",
         "prompt.wh96.apply"
-      ]
+      ],
+      "heroMediaId": "media.wh96.hero",
+      "heroLabel": "Historical reconstruction",
+      "heroCaption": "Kongo, 1526. This painting imagines Afonso I dictating a letter to the king of Portugal as a court clerk writes down his complaint."
     }
   ],
   "claims": [
     {
       "id": "claim.wh96.story1",
-      "statement": "In 1526 King Afonso of Kongo sent an urgent complaint to the king of Portugal.",
+      "statement": "In 1526 Afonso I of Kongo reported that kidnappers moved some free people at night to keep them from being recognized.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -191,17 +249,18 @@ export const wh96Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh96.story2",
-      "statement": "Long before these letters, traders had forced captives across the Sahara and around the Indian Ocean.",
+      "statement": "As Atlantic demand grew, some African rulers waged wars to take prisoners for sale to European traders.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
-        "source.wh96.ref1"
+        "source.wh96.ref1",
+        "source.wh96.ref3"
       ],
       "reviewStatus": "editorial-review-required"
     },
     {
       "id": "claim.wh96.story3",
-      "statement": "In one letter Afonso asked the Portuguese king to stop sending slave traders.",
+      "statement": "Afonso asked Portugal to stop sending merchants and also described a law permitting shipments of captives after a royal check.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -211,21 +270,63 @@ export const wh96Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh96.story4",
-      "statement": "In Brazil and the Caribbean, plantation owners bought large numbers of enslaved Africans to grow and process sugar.",
+      "statement": "Plantation owners in Brazil and the Caribbean forced enslaved Africans to harvest and process sugar cane.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
-        "source.wh96.ref1"
+        "source.wh96.ref1",
+        "source.wh96.ref4"
       ],
       "reviewStatus": "editorial-review-required"
     },
     {
       "id": "claim.wh96.story5",
-      "statement": "In 1662 lawmakers in Virginia, an English colony in North America, made a child's freedom depend on whether the mother was free.",
+      "statement": "Virginia’s General Assembly ruled in 1662 that a child born in the colony took the mother’s free or enslaved status.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
-        "source.wh96.ref2"
+        "source.wh96.ref2",
+        "source.wh96.ref3"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh96.clue1",
+      "statement": "The request to Portugal — Afonso still welcomed teachers and priests. He asked the king to keep merchants away and end the shipment of enslaved people.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh96.ref3"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh96.clue2",
+      "statement": "A missing name — Afonso reported that when guards stopped buyers, some claimed they had paid but could not identify the seller.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh96.ref3"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh96.clue3",
+      "statement": "The law in Kongo — Three court officials had to investigate whether the person was free. Once they gave clearance, a trader could take the person aboard.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh96.ref3"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh96.finding",
+      "statement": "Only the court check left a way for the sale to go ahead. Payment alone proved nothing about freedom. A buyer could have paid a kidnapper. He needed clearance from Afonso’s three officials. The request to Portugal would have stopped even shipments they approved.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh96.ref3"
       ],
       "reviewStatus": "editorial-review-required"
     }
@@ -236,8 +337,8 @@ export const wh96Content: AuthoredContentModule = {
       "title": "5.4 The Atlantic Slave Trade",
       "publisher": "OpenStax, World History II",
       "url": "https://openstax.org/books/world-history-volume-2/pages/5-4-the-atlantic-slave-trade",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. §5.4 older trade routes, Afonso of Kongo, shipboard resistance and sugar destinations. Political pressures, shipboard resistance and forced labor. Compare its narrow account of Afonso’s protest with both letters.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. OpenStax §5.4, Slavery and the Triangular Trade, opening paragraphs and discussion around fig. 5.21, for sugar destinations and resistance on deck. African and North American Slavery covers war captives, older routes and raids. The Economics of Slavery describes the 24-hour milling window and further purchases. Read its narrow summary of Afonso alongside both letters.",
       "reviewStatus": "review-required"
     },
     {
@@ -245,8 +346,8 @@ export const wh96Content: AuthoredContentModule = {
       "title": "Virginia’s 1662 act on the status of children",
       "publisher": "Virginia General Assembly via Encyclopedia Virginia",
       "url": "https://encyclopediavirginia.org/primary-documents/negro-womens-children-to-serve-according-to-the-condition-of-the-mother-1662/",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. December 1662 act, context and transcription. Maternal status in one colony. Legal wording does not show how every case was decided.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. December 1662 act, Hening 2:170. The opening question concerns English fathers and Black mothers. The operative clause specifies maternal status for all children born in the colony. The context note explains the effect on forced labor.",
       "reviewStatus": "review-required"
     },
     {
@@ -254,9 +355,18 @@ export const wh96Content: AuthoredContentModule = {
       "title": "Afonso I, letters to the king of Portugal, 1526",
       "publisher": "Robert Strayer, hosted at UC Santa Barbara",
       "url": "https://marcuse.faculty.history.ucsb.edu/classes/2c/2c14/StrayerChap14ocr.pdf#page=23",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. Chapter 14, Document 14.3, requests for an end to trading and a three-official inspection. The two remedies differ. These translated excerpts describe royal policy and cannot establish enforcement or the views of captives.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Strayer, ch. 14, document 14.3, PDF p. 23. First excerpt on imported goods, disobedience, relatives, teachers and ending trade. Second excerpt on night transfers, unnamed sellers, guards and the three officials’ power to clear embarkation.",
       "reviewStatus": "review-required"
+    },
+    {
+      "id": "source.wh96.ref4",
+      "title": "SlaveVoyages, Estimates: Trans-Atlantic Slave Trade",
+      "publisher": "SlaveVoyages, Estimates: Trans-Atlantic Slave Trade",
+      "url": "https://www.slavevoyages.org/assessment/estimates",
+      "reviewStatus": "review-required",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Estimates of people embarked by region of embarkation, 50-year intervals. The total for 1651–1700 is 1,207,745, rounded to 1.2 million. This figure counts those put aboard, including people who died during the voyage."
     }
   ],
   "prompts": [
@@ -296,6 +406,59 @@ export const wh96Content: AuthoredContentModule = {
       "question": "A child was born in Virginia in 1670 to an enslaved mother and a free father. Whose freedom mattered under the law? Use the story to explain in one or two sentences.",
       "hint": "Look again at “A law about children”. The child would… because…",
       "explanation": "Virginia followed the mother's status, so the child would be enslaved even with a free father."
+    }
+  ],
+  "cards": [
+    {
+      "id": "card.wh96.story",
+      "title": "Afonso’s letters of 1526",
+      "category": "artifact",
+      "cardClass": "witness",
+      "date": {
+        "startYear": 1500,
+        "endYear": 1750,
+        "display": "c. 1500–1750 CE",
+        "approximate": true
+      },
+      "place": "Kongo, the Atlantic and the Americas",
+      "significance": "A king who allowed some people to be sold struggled to protect even his own family from the trade.",
+      "revealTitle": "Afonso’s letters of 1526",
+      "revealBody": "A neighbor might recognize a free person being taken to a buyer. Afonso said kidnappers moved people at night to keep that from happening. His letters show how easily traders could hide the difference between a sale his court allowed and a kidnapping.",
+      "depictionLabel": "Reconstruction · Afonso’s letters of 1526",
+      "facts": [
+        "Afonso addressed his complaints to the king of Portugal.",
+        "He said imported goods helped local leaders challenge his authority.",
+        "He wanted teachers to come to Kongo even as he asked Portugal to keep merchants away.",
+        "He reported that some buyers could name no seller when guards stopped them."
+      ],
+      "lessonIds": [
+        "lesson.atlantic.slavery-system"
+      ],
+      "sourceIds": [
+        "source.wh96.ref1",
+        "source.wh96.ref3",
+        "source.wh96.ref4",
+        "source.wh96.ref2"
+      ],
+      "mediaId": "media.wh96.hero",
+      "unlockLessonId": "lesson.atlantic.slavery-system",
+      "recallPrompt": "Why might the sight of a familiar face in daylight have ruined a kidnapper’s plan?"
+    }
+  ],
+  "media": [
+    {
+      "id": "media.wh96.hero",
+      "locator": mediaLocator('media.wh96.hero'),
+      "alt": "A king in a woven cap and red robe gestures toward a sunlit sheet as a clerk writes with a quill. Green hills rise beyond the doorway.",
+      "depictionMode": "evidence-based-reconstruction",
+      "depictionLabel": "Afonso’s letters of 1526",
+      "rightsLabel": "Chronos · AI-assisted historical reconstruction",
+      "sourceIds": [
+        "source.wh96.ref1",
+        "source.wh96.ref3"
+      ],
+      "reviewStatus": "provenance-review-required",
+      "visualBriefRef": "docs/research/atlantic-slavery-system.md#image-lifecycle"
     }
   ]
 };

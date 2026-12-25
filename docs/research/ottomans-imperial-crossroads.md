@@ -16,51 +16,83 @@ Explains a durable state connecting the medieval and early modern worlds.
 
 ## Source ledger
 
-**source.wh93.ref1** · [Silks from Ottoman Turkey](<https://www.metmuseum.org/fr/essays/silks-from-ottoman-turkey>) · Metropolitan Museum of Art  
-Bursa trade and sixteenth-century silk disruptions  
-Shifting trade and workshops. Luxury textiles favor wealthy consumers.
+**source.wh93.ref1** · [Silks from Ottoman Turkey](<https://www.metmuseum.org/fr/essays/silks-from-ottoman-turkey>) · 2026-12-25  
+Research and paraphrase only. Opening paragraph and “Silk Trade and Production,” first three paragraphs. Northern Iranian thread, state scales, Italian buyers, Bursa velvet, metal threads and the mid-sixteenth-century disruption.
 
-**source.wh93.ref2** · [The Age of Süleyman “the Magnificent” (r. 1520–1566)](<https://www.metmuseum.org/essays/the-age-of-suleyman-the-magnificent-r-1520-1566>) · Metropolitan Museum of Art  
-Sinan and the endowments supporting public buildings  
-Commercial revenue and services. No transaction for an individual traveler.
+**source.wh93.ref2** · [The Age of Süleyman “the Magnificent” (r. 1520–1566)](<https://www.metmuseum.org/essays/the-age-of-suleyman-the-magnificent-r-1520-1566>) · 2026-12-25  
+Research and paraphrase only. Final two paragraphs on the Süleymaniye complex and commercial properties supporting schools and soup kitchens.
 
-**source.wh93.ref3** · [4.2 The Ottoman Empire](<https://openstax.org/books/world-history-volume-2/pages/4-2-the-ottoman-empire>) · OpenStax, World History II  
-§4.2 Christian communities and devshirme  
-Limited autonomy and forced recruitment. Group categories varied over time.
+**source.wh93.ref3** · [4.2 The Ottoman Empire](<https://openstax.org/books/world-history-volume-2/pages/4-2-the-ottoman-empire>) · 2026-12-25  
+Research and paraphrase only. “Culture and Society,” paragraphs after Figure 4.12 on local religious authority, enslavement, conversion, Janissaries and palace training. “Science and Technology” identifies charitable endowments in Istanbul.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh93.ref4** · [Koza Hanı](<https://next.archnet.org/sites/2759>) · 2026-12-25  
+Research and paraphrase only. Archnet site description, paragraphs 1–3. Bayezid II’s 1490–91 commission, Istanbul beneficiary, two-story arcade, elevated octagonal mosque and adjoining stable yard.
+
+**source.wh93.ref5** · [The Devshirme System and the Levied Children of Bursa in 1603–4 A.D.](<https://belleten.gov.tr/eng/full-text-pdf/248/eng>) · 2026-12-25  
+Research and paraphrase only. Gülay Yılmaz, Bursa decree on hiding children and conclusion on selection and transfer, discussion around notes 24–28 and “Runaways,” then “A Closer Look at the Boys from Bursa” and the paragraph before “The Ages of the Boys.” Covers family resistance, willing applicants, red clothing, names and scars.
+
+**source.wh93.ref6** · [Rethinking global Catholicism from Ottoman Europe: Catholic missions and local agency in the early modern world](<https://www.cambridge.org/core/journals/journal-of-global-history/article/rethinking-global-catholicism-from-ottoman-europe-catholic-missions-and-local-agency-in-the-early-modern-world/A7EA612F67CEB4D70C1B649BCD3B76EB>) · 2026-12-25  
+Research and paraphrase only. Discussion around notes 41–43 on Serbian Orthodox authority after 1557 and notes 64–70 on specific cases, limited evidence for regular courts and Christian use of Ottoman judges.
+
+**source.wh93.ref7** · [The Magnificent Süleymaniye Owed a Debt to the Butcher and the Grocer](<https://belleten.gov.tr/tam-metin-pdf/132/eng>) · 2026-12-25  
+Research and paraphrase only. Kayhan Orbay, pp. 87–88 on charitable services and leases, discussion of Table I on urban rents as a minor share of income, and pp. 114–15 on rice, honey and other kitchen expenses.
 
 ## Claim ledger
 
 **claim.wh93.story1** · interpretation · moderate  
-The inn could give a whole caravan, a company of travelers moving together, a secure place to spend the night.  
-source.wh93.ref2
+Sultan Bayezid II commissioned the inn now called Koza Han in Bursa to earn income for his mosque in Istanbul.  
+source.wh93.ref1, source.wh93.ref4
 
 **claim.wh93.story2** · interpretation · moderate  
-Take the city of Bursa in what is now Türkiye.  
+Political conflict reduced exports of Iranian raw silk in the mid-1500s.  
 source.wh93.ref1
 
 **claim.wh93.story3** · interpretation · moderate  
-In the 1500s Sultan Süleyman and other wealthy Ottomans paid for great building projects.  
-source.wh93.ref2
+The Süleymaniye foundation in Istanbul collected shop rents and bought food for its public kitchen.  
+source.wh93.ref2, source.wh93.ref4, source.wh93.ref7
 
 **claim.wh93.story4** · interpretation · moderate  
-Across the empire, people who used the same markets spoke different languages and prayed in different ways.  
-source.wh93.ref3
+Ottoman authorities allowed Serbian Orthodox church leaders to handle marriage and inheritance matters within their community.  
+source.wh93.ref3, source.wh93.ref6
 
 **claim.wh93.story5** · interpretation · moderate  
-Ottoman officials took boys from some Christian villages to train for the sultan’s service.  
-source.wh93.ref3
+An Ottoman register from 1603–04 records boys taken from the Bursa region for compulsory imperial service.  
+source.wh93.ref3, source.wh93.ref5
+
+**claim.wh93.clue1** · interpretation · moderate  
+A mosque’s income — Bayezid II chose a market inn in Bursa to earn money for his mosque in the capital.  
+source.wh93.ref4, source.wh93.ref5, source.wh93.ref6
+
+**claim.wh93.clue2** · interpretation · moderate  
+A church leader’s authority — In parts of the Balkans, Orthodox families could bring inheritance disputes to their own religious leaders.  
+source.wh93.ref4, source.wh93.ref5, source.wh93.ref6
+
+**claim.wh93.clue3** · interpretation · moderate  
+Red travel clothes — Officers dressed boys selected for the sultan’s service in red clothes and pointed red hats so they would be easy to spot on the road to Istanbul.  
+source.wh93.ref4, source.wh93.ref5, source.wh93.ref6
+
+**claim.wh93.clue4** · interpretation · moderate  
+A stable yard — At Koza Han, traders could leave pack animals in a second courtyard beside the rooms that earned the inn money.  
+source.wh93.ref4, source.wh93.ref5, source.wh93.ref6
+
+**claim.wh93.finding** · interpretation · moderate  
+The stable yard and mosque belong together. Bayezid directed income from the inn to Istanbul. The red clothes mark a different journey. Imperial officers took boys to the capital for service. The church clue stands apart. A family could ask a church leader to settle an inheritance. That authority gave the leader no power to redirect the inn’s income or cancel a recruitment order.  
+source.wh93.ref4, source.wh93.ref5, source.wh93.ref6
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh93.story1 | source.wh93.ref2 | Passage — Sinan and the endowments supporting public buildings | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh93.story2 | source.wh93.ref1 | Passage — Bursa trade and sixteenth-century silk disruptions | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh93.story3 | source.wh93.ref2 | Passage — Sinan and the endowments supporting public buildings | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh93.story4 | source.wh93.ref3 | Passage — §4.2 Christian communities and devshirme | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh93.story5 | source.wh93.ref3 | Passage — §4.2 Christian communities and devshirme | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh93.story1 | source.wh93.ref1, source.wh93.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh93.story2 | source.wh93.ref1 | See source ledger for passages. Human review pending. |
+| claim.wh93.story3 | source.wh93.ref2, source.wh93.ref4, source.wh93.ref7 | See source ledger for passages. Human review pending. |
+| claim.wh93.story4 | source.wh93.ref3, source.wh93.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh93.story5 | source.wh93.ref3, source.wh93.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh93.clue1 | source.wh93.ref4, source.wh93.ref5, source.wh93.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh93.clue2 | source.wh93.ref4, source.wh93.ref5, source.wh93.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh93.clue3 | source.wh93.ref4, source.wh93.ref5, source.wh93.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh93.clue4 | source.wh93.ref4, source.wh93.ref5, source.wh93.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh93.finding | source.wh93.ref4, source.wh93.ref5, source.wh93.ref6 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -84,30 +116,60 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · A night at an inn** · prose  
-The inn could give a whole caravan, a company of travelers moving together, a secure place to spend the night.
+Ask why an inn in Bursa mattered to people in another city.
 
 **2 · Silk comes to Bursa** · prose  
-Take the city of Bursa in what is now Türkiye.
+Follow raw silk from Iranian producers to buyers in Bursa.
 
 **3 · Paying for a public kitchen** · prose  
-In the 1500s Sultan Süleyman and other wealthy Ottomans paid for great building projects.
+Explain how a donor could make trade support public services year after year.
 
-**4 · Decisions close to home** · prose  
-Across the empire, people who used the same markets spoke different languages and prayed in different ways.
+**4 · Decisions close to home** · prose · knowledge · prose  
+Identify one family decision that could stay within a religious community.
 
 **5 · An order from the sultan** · prose  
-Ottoman officials took boys from some Christian villages to train for the sultan’s service.
+Use a Bursa register to distinguish families’ wishes from their power to refuse.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 With less silk to sell, traders could have trouble paying the rent that bought food.
+
+## Knowledge Card
+
+**Koza Han** · The arrangement of one Bursa courtyard shows how Ottoman builders made room for both prayer and trade.
+
+- Bayezid II commissioned the inn around 1490.
+- Two floors of rooms surround the main courtyard.
+- The raised prayer room has eight sides.
+- The inn earned income for Bayezid’s mosque in Istanbul.
 
 ## Prototype review
 
-Travelers lead pack animals under the vaulted gateway of a Bursa inn as workers unload bundles of Iranian silk.
+The approved prototype is preserved in the sign-off record below. This draft adds “Two journeys to Istanbul” to section 4. “Two journeys to Istanbul” uses a native reading activity in module.wh93.evidence. Three clues belong to two journeys to Istanbul. Match the pair that goes together. What traveled in each case? Which clue is left over, and what decision could a family make?
 
-Trace two separate flows, rent supporting a foundation and recruits sent into imperial service. Find which decisions families could make.
+**Evidence limits** · The arrival is imagined. Koza Han supported Bayezid’s Istanbul mosque. The Süleymaniye kitchen is a separate example with several sources of income. No individual rent payment can be traced to a particular meal. Church authority varied. The 1603–04 register records selection, not consent or personal feelings.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh93.hero · Koza Han
+
+#### 1. Reasoning and source basis
+
+Travelers lead pack animals under the vaulted gateway of a Bursa inn as workers unload bundles of Iranian silk. See source.wh93.ref1, source.wh93.ref4.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined arrival at a Bursa inn around 1530. Workers unload raw silk from Iran beneath two levels of arched galleries. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh93-hero.png) · Git blob a932440afb7d7900a04bdb75e46f3c15cb6cc083.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+Arrival at a busy Ottoman silk merchants’ inn in Bursa in northwest Anatolia about 1530. Seen obliquely from the cool shaded edge of the courtyard at eye height, a beautiful space of buff limestone and courses of red brick with a deep vaulted gateway. Through the arch at left of center, a traveler leads a long-eared mule by a loose rope into the light, a second laden pack animal behind him. The human center of the picture is a moment of shared weight. On the near flank of the first mule two adult porters steady a compact canvas-wrapped, cord-tied bale of Iranian silk as they lift it off a wood pack saddle. A loose fold of sacking reveals soft luminous ivory skeins of undyed silk catching one shaft of late sunshine. Sincere gestures, distinctive profiles of ordinary Anatolian and Iranian men, small wrapped linen turbans, felt caps, belted indigo and faded madder coats, work shirts, baggy trousers, simple leather shoes. Farther right two receding levels of arched galleries, dark timber doors, a few distant traders in shade. Deep umber, plum violet and teal shadows against sunlit ochres. Emphasize the tilt of the bale and the men's attention to their work. An imaginative reconstruction, no recognizable portraits or exact replica.
+
+#### 4. Draft image
+
+Two porters lift a rope-bound bale of pale silk from a mule as another loaded animal passes through a brick arch into the inn’s courtyard. Rights and final visual review are pending.
 
 ## Final sign-off
 

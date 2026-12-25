@@ -16,52 +16,79 @@ Connects religious change to information and political institutions.
 
 ## Source ledger
 
-**source.wh99.ref1** · [Research Guides: Martin Luther as Priest, Heretic and Outlaw: Luther the Priest](<https://guides.loc.gov/martin-luther-priest-heretic-outlaw/luther-the-priest>) · Library of Congress  
-Caption on depictions of the posting  
-How visual tradition shaped the event. A depiction cannot establish the action.
+**source.wh99.ref1** · [Research Guides: Martin Luther as Priest, Heretic and Outlaw: Luther the Priest](<https://guides.loc.gov/martin-luther-priest-heretic-outlaw/luther-the-priest>) · 2026-12-25  
+Research and paraphrase only. Library of Congress, opening discussion and “When the Coin in the Coffer Rings.” Identifies Luther’s post, Tetzel’s appeal, the invitation to debate and the copy sent to Albrecht of Mainz. The illustration dates to 1830.
 
-**source.wh99.ref2** · [5.1 The Protestant Reformation](<https://openstax.org/books/world-history-volume-2/pages/5-1-the-protestant-reformation>) · OpenStax, World History II  
-§5.1 Tetzel, printed writings, princes and Augsburg  
-Spread of debate and politics. Distinguish sellers’ appeals from formal teaching.
+**source.wh99.ref2** · [5.1 The Protestant Reformation](<https://openstax.org/books/world-history-volume-2/pages/5-1-the-protestant-reformation>) · 2026-12-25  
+Research and paraphrase only. “The Origins of the Protestant Reformation” and “In Their Own Words,” especially theses 35, 36, 41 and 43, support the dilemma, repentance and help to neighbors. The following passages cover excommunication, faith, Scripture and print. “Calvinists, Anabaptists, and Anglicans” covers the princes and Augsburg. Final paragraphs describe rivalries in the Thirty Years’ War and its end.
 
-**source.wh99.ref3** · [Council of Trent, Twenty-Fifth Session](<https://courses.washington.edu/hsteu402/Trent%20decrees.pdf#page=10>) · Council of Trent via University of Washington  
-Session XXV, Decree Concerning Indulgences, December 1563  
-The council’s own distinction between power and abuse. Decree alone cannot show enforcement.
+**source.wh99.ref3** · [Council of Trent, Twenty-Fifth Session](<https://courses.washington.edu/hsteu402/Trent%20decrees.pdf#page=10>) · 2026-12-25  
+Research and paraphrase only. December 4, 1563, printed pp. 253–254, PDF p. 10. Compare the first paragraph retaining indulgences and defending the power to grant them with the order against financial abuses across the page break. The text establishes instructions, not their enforcement.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh99.ref4** · [University of Arizona Libraries — 95 Theses Against Indulgences](<https://exhibits.lib.arizona.edu/items/show/1372>) · 2026-12-25  
+Research and paraphrase only. Berlin State Library copy, catalog fields for publisher, date and language. Hieronymus Höltzel, Nuremberg, 1517, Latin.
+
+**source.wh99.ref5** · [German History Intersections — Ius emigrandi of the Religious Peace of Augsburg (1555)](<https://germanhistory-intersections.org/en/migration/ghis:document-58>) · 2026-12-25  
+Research and paraphrase only. Abstract and §24 explain the two recognized confessions, family emigration, property sales and outstanding taxes. Serfs faced further restrictions.
+
+**source.wh99.ref6** · [Catechism of the Catholic Church — X. Indulgences](<https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/x_indulgences.html>) · 2026-12-25  
+Research and paraphrase only. Paragraphs 1471–1473 explain punishment after forgiveness, partial or full remission and application to the dead. Used for terminology, not evidence of a particular sales pitch.
+
+**source.wh99.ref7** · [Hanover Historical Texts Project — Council of Trent, selected decrees](<https://history.hanover.edu/courses/excerpts/161trent.html>) · 2026-12-25  
+Research and paraphrase only. Fourth Session, paragraph [2] on interpretation reserves judgment on the meaning of Scripture in matters of faith and morals to the Church.
+
+**source.wh99.ref8** · [Geheimes Staatsarchiv Preußischer Kulturbesitz — Der Thesendruck im kurfürstlichen Archiv](<https://gsta.preussischer-kulturbesitz.de/ueber-uns/newsroom/dossiers/reformation/der-kurfuerstlichen-thesendruck.html>) · 2026-12-25  
+Research and paraphrase only. Mathis Leibetseder, opening historical discussion after the byline, contrasts scholarly positions on whether the theses were posted on church doors. Used for the posting debate only.
+
+**source.wh99.ref9** · [UNESCO Memory of the World — A single-leaf print of the Ninety-Five Theses](<https://artsandculture.google.com/asset/a-single-leaf-print-of-the-ninety-five-theses-page-3-martin-luther/BgGdC7jv751mLQ?hl=en>) · 2026-12-25  
+Research and paraphrase only. Object description of the Berlin State Library item identifies the single-sheet Nuremberg edition printed before the end of 1517. The date refers to the early printing described, not the later reproduction.
 
 ## Claim ledger
 
 **claim.wh99.story1** · interpretation · moderate  
-In the early 1500s, a preacher called Johann Tetzel urged people to give money to the Catholic Church.  
-source.wh99.ref2
+Johann Tetzel promoted indulgences in the German lands as a way to help souls in purgatory.  
+source.wh99.ref1, source.wh99.ref2, source.wh99.ref6
 
 **claim.wh99.story2** · interpretation · moderate  
-The Church taught that it could reduce the punishment left over after a sin was forgiven.  
-source.wh99.ref1, source.wh99.ref2
+A printer in Nuremberg published all ninety-five of Luther’s theses on a single sheet in 1517.  
+source.wh99.ref1, source.wh99.ref2, source.wh99.ref4, source.wh99.ref6, source.wh99.ref8, source.wh99.ref9
 
 **claim.wh99.story3** · interpretation · moderate  
-Luther came to argue that even a pope could be wrong and that the Bible had the final say.  
-source.wh99.ref2
+Luther taught that Scripture alone was the final authority for Christian belief.  
+source.wh99.ref1, source.wh99.ref2, source.wh99.ref7
 
 **claim.wh99.story4** · interpretation · moderate  
-After years of fighting, a peace made at Augsburg in 1555 gave rulers in the Holy Roman Empire a choice between Catholic and Lutheran worship for their lands.  
-source.wh99.ref2
+The Peace of Augsburg allowed territorial princes to choose Catholicism or Lutheranism for their lands in 1555.  
+source.wh99.ref2, source.wh99.ref5
 
 **claim.wh99.story5** · interpretation · moderate  
-In 1563 Catholic bishops meeting at Trent condemned making improper profits from indulgences.  
+The Council of Trent condemned improper profits from indulgences in 1563 while affirming the Church’s power to grant them.  
+source.wh99.ref2, source.wh99.ref3
+
+**claim.wh99.clue1** · interpretation · moderate  
+Page 253 · The Church’s power — The Church must continue to grant indulgences. The council condemns anyone who denies that the Church has this power.  
+source.wh99.ref3
+
+**claim.wh99.clue2** · interpretation · moderate  
+Page 254 · The trade — The council orders an end to all improper profits from indulgences because the trade has caused so many abuses.  
+source.wh99.ref3
+
+**claim.wh99.finding** · interpretation · moderate  
+“Bishops order an end to dishonest profits from indulgences” fits both clauses. The first clause rules out abolishing indulgences. The second tells you exactly which part of the trade the bishops wanted to stop. Whether everyone obeyed would take more evidence.  
 source.wh99.ref3
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh99.story1 | source.wh99.ref2 | Passage — §5.1 Tetzel, printed writings, princes and Augsburg | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh99.story2 | source.wh99.ref1 | Passage — Caption on depictions of the posting | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh99.story2 | source.wh99.ref2 | Passage — §5.1 Tetzel, printed writings, princes and Augsburg | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh99.story3 | source.wh99.ref2 | Passage — §5.1 Tetzel, printed writings, princes and Augsburg | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh99.story4 | source.wh99.ref2 | Passage — §5.1 Tetzel, printed writings, princes and Augsburg | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh99.story5 | source.wh99.ref3 | Passage — Session XXV, Decree Concerning Indulgences, December 1563 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh99.story1 | source.wh99.ref1, source.wh99.ref2, source.wh99.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh99.story2 | source.wh99.ref1, source.wh99.ref2, source.wh99.ref4, source.wh99.ref6, source.wh99.ref8, source.wh99.ref9 | See source ledger for passages. Human review pending. |
+| claim.wh99.story3 | source.wh99.ref1, source.wh99.ref2, source.wh99.ref7 | See source ledger for passages. Human review pending. |
+| claim.wh99.story4 | source.wh99.ref2, source.wh99.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh99.story5 | source.wh99.ref2, source.wh99.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh99.clue1 | source.wh99.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh99.clue2 | source.wh99.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh99.finding | source.wh99.ref3 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -85,30 +112,64 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · Paying for the dead** · prose  
-In the early 1500s, a preacher called Johann Tetzel urged people to give money to the Catholic Church.
+Weigh two ways a family might spend its last spare coin in 1517.
 
 **2 · A dispute goes to print** · prose  
-The Church taught that it could reduce the punishment left over after a sin was forgiven.
+Find the answer a Wittenberg monk gave to the family’s question and trace how it traveled.
 
 **3 · Who could settle the argument** · prose  
-Luther came to argue that even a pope could be wrong and that the Bible had the final say.
+Compare two answers to the question of who could settle a disagreement over the Bible.
 
-**4 · A choice for princes** · prose  
-After years of fighting, a peace made at Augsburg in 1555 gave rulers in the Holy Roman Empire a choice between Catholic and Lutheran worship for their lands.
+**4 · A choice for princes** · prose · knowledge · prose  
+Work out what a prince’s decision could cost a family in his territory.
 
 **5 · An unexpected point of agreement** · prose  
-In 1563 Catholic bishops meeting at Trent condemned making improper profits from indulgences.
+Explain how agreement over money could leave Christians divided.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 The prince could choose for his lands. The family might have to move to a Catholic territory.
+
+## Knowledge Card
+
+**The Ninety-Five Theses** · Printing carried Luther’s arguments about money and faith far beyond the university where he taught.
+
+- Luther taught theology at Wittenberg University.
+- He sent a copy of the theses to Archbishop Albrecht of Mainz.
+- The Nuremberg printer Hieronymus Höltzel printed the list in Latin.
+- All 95 points fit on a single sheet in that edition.
 
 ## Prototype review
 
-A worker lifts a newly printed sheet of Luther’s arguments from a crowded German printshop table.
+The approved prototype is preserved in the sign-off record below. This draft adds “Correct the printer’s headline” to section 4. “Correct the printer’s headline” uses a native reading activity in module.wh99.evidence. Imagine a printer has set this headline in type for news from the Council of Trent in 1563.
 
-Put the two clauses of the 1563 decree side by side. Identify what the bishops defended and what they ordered corrected.
+“Bishops order an end to indulgences”
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+Compare two parts of the bishops’ decree, retold below. Keep the beginning of the headline. What words would you put after “an end to” so that both parts hold true?
+
+**Evidence limits** · The coin and the headline are hypothetical. The portrayal of Tetzel’s appeal is distinct from Church doctrine. Accounts differ on the door posting and the exact dating of early printings. The Nuremberg date follows the Arizona and UNESCO records. The Augsburg example concerns a princely territory, with different conditions for some cities and serfs. The decree is paraphrased and cannot establish compliance. The printshop and workers are imagined.
+
+## Image lifecycle
+
+### media.wh99.hero · The Ninety-Five Theses
+
+#### 1. Reasoning and source basis
+
+A worker lifts a newly printed sheet of Luther’s arguments from a crowded German printshop table. See source.wh99.ref1, source.wh99.ref2, source.wh99.ref6.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined Nuremberg printshop in 1517. A worker checks a fresh copy of Luther’s Ninety-Five Theses. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh99-hero.png) · Git blob 1af6e983522b2927a16e64fb7c420b02be44f226.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+Nuremberg, German lands, late 1517. We are standing just behind the crowded oak worktable in a printer’s shop, close enough to see the fingerprints. The heart of the composition is a young adult German journeyman at the middle of the canvas with a soft flat dark cap over ear-length brown hair, russet wool doublet, linen sleeves and stained apron, leaning over the table. His face lit by reflected paper light bends to examine the first impression as he lifts a single broad flexible cream rag-paper sheet of Martin Luther’s arguments off the worktable, carefully pinching the blank margins in his two ink-smudged hands. The low winter light passes through the raised, curling sheet. Only soft broken hints of dense little lines of ink in two columns show through the back, no readable letters. To one side ordered compartments of dull gray metal type and stacks of cut sheets, to the other a pair of round leather ink balls with wooden handles. At left a second worker at the massive oak upright screw printing press, half lost in blue shadow. Cold daylight slicing through leaded windows at right catches warm paper and cheek, smoke-black rafters, madder red and slate blue shadows. Irregular human gesture, real craft, concentrated stillness amid the bustle. Anonymous workers, imagined interior, no portrait, no modern machines, no monks, no church door.
+
+#### 4. Draft image
+
+A printer with ink-stained fingers lifts a sheet toward the window light. A worker operates a wooden press behind him, beside stacks of paper. Rights and final visual review are pending.
 
 ## Final sign-off
 

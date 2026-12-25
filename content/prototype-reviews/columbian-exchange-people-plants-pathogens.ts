@@ -9,13 +9,14 @@ export const wh95Review: LessonPrototypeReview = {
       "sectionId": "section.wh95.story1",
       "kind": "reconstruction",
       "purpose": "A Caribbean cane harvest converges on a mill while cut stalks lie bundled at the edge of the field.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh95.hero"
     },
     {
-      "sectionId": "section.wh95.story3",
+      "sectionId": "section.wh95.story4",
       "kind": "evidence",
-      "purpose": "Trace the two crops on an exchange map. Add a separate line for people carried by force and distinguish it from an infection spreading unintentionally.",
-      "status": "planned"
+      "purpose": "“Fix the map key” uses a native reading activity in module.wh95.evidence. Picture the Americas on the left, Europe and Africa on the right. Trace each crossing with a finger. Which arrow points east? Give the three westbound arrows separate labels to show what was grown on purpose, what spread by accident and who was forced to travel.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

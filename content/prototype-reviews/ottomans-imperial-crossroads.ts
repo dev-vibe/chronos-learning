@@ -9,13 +9,14 @@ export const wh93Review: LessonPrototypeReview = {
       "sectionId": "section.wh93.story1",
       "kind": "reconstruction",
       "purpose": "Travelers lead pack animals under the vaulted gateway of a Bursa inn as workers unload bundles of Iranian silk.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh93.hero"
     },
     {
-      "sectionId": "section.wh93.story3",
+      "sectionId": "section.wh93.story4",
       "kind": "evidence",
-      "purpose": "Trace two separate flows, rent supporting a foundation and recruits sent into imperial service. Find which decisions families could make.",
-      "status": "planned"
+      "purpose": "“Two journeys to Istanbul” uses a native reading activity in module.wh93.evidence. Three clues belong to two journeys to Istanbul. Match the pair that goes together. What traveled in each case? Which clue is left over, and what decision could a family make?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

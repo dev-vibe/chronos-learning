@@ -9,13 +9,14 @@ export const wh99Review: LessonPrototypeReview = {
       "sectionId": "section.wh99.story1",
       "kind": "reconstruction",
       "purpose": "A worker lifts a newly printed sheet of Luther’s arguments from a crowded German printshop table.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh99.hero"
     },
     {
-      "sectionId": "section.wh99.story3",
+      "sectionId": "section.wh99.story4",
       "kind": "evidence",
-      "purpose": "Put the two clauses of the 1563 decree side by side. Identify what the bishops defended and what they ordered corrected.",
-      "status": "planned"
+      "purpose": "“Correct the printer’s headline” uses a native reading activity in module.wh99.evidence. Imagine a printer has set this headline in type for news from the Council of Trent in 1563.\n\n“Bishops order an end to indulgences”\n\nCompare two parts of the bishops’ decree, retold below. Keep the beginning of the headline. What words would you put after “an end to” so that both parts hold true?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

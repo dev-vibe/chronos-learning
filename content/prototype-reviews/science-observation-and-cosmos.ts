@@ -9,13 +9,14 @@ export const wh97Review: LessonPrototypeReview = {
       "sectionId": "section.wh97.story1",
       "kind": "reconstruction",
       "purpose": "Galileo steadies his long telescope at twilight beside small ink sketches of Venus as a crescent and a disk.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh97.hero"
     },
     {
-      "sectionId": "section.wh97.story2",
+      "sectionId": "section.wh97.story4",
       "kind": "evidence",
-      "purpose": "Use the phases and apparent sizes together. A separate pair of circle diagrams illustrates the earlier mathematical puzzle.",
-      "status": "planned"
+      "purpose": "“The two half planets” uses a native reading activity in module.wh97.evidence. Put these four views in order from October to late December 1610. They’re reconstructed from Galileo’s account and calculations of what Venus looked like. Venus was coming closer to Earth throughout this stretch. Which two views would be hardest to sort if you knew only the shape?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

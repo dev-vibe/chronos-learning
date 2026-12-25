@@ -2,7 +2,9 @@
 // No store access, release receipts or production assets are changed.
 import { mkdir, readFile, writeFile, copyFile, mkdtemp, rm } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
-import { execFileSync } from 'node:child_process';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+const run = promisify(execFile);
 import sharp from 'sharp';
 
 const load = async path => JSON.parse(await readFile(path, 'utf8'));
@@ -20,44 +22,56 @@ const pending = drafts.filter(n => !ids.has('media.wh' + n + '.hero'));
 if (!pending.length) process.exit(0);
 if (pending.some(n => !Number.isInteger(n) || n < 53 || n > 182)) throw Error('Unexpected review number');
 await mkdir('tmp', { recursive: true });
-const base = await mkdtemp(resolve('tmp/world-history-'));
-const assets = [];
-try {
-  for (const n of pending) {
-    const collection = 'wh' + n;
-    const sourcePath = 'public/images/' + collection + '/hero.jpg';
-    const fallbackPath = '/images/optimized/' + collection + '/hero.optimized.jpg';
-    const id = 'media.' + collection + '.hero';
-    const original = 'docs/research/art/' + collection + '-hero.png';
-    const dest = join(base, sourcePath);
-    await mkdir(dirname(dest), { recursive: true });
-    let bytes;
-    for (const quality of [94,92,90,88,86,84]) {
-      bytes = await sharp(original).rotate().resize({width:1600,withoutEnlargement:true})
-        .jpeg({ quality, mozjpeg:true, chromaSubsampling:'4:4:4' }).toBuffer();
-      if (bytes.length <= 768*1024) break;
+async function prepare(numbers) {
+  const base = await mkdtemp(resolve('tmp/world-history-'));
+  const assets = [];
+  try {
+    for (const n of numbers) {
+      const collection = 'wh' + n;
+      const sourcePath = 'public/images/' + collection + '/hero.jpg';
+      const fallbackPath = '/images/optimized/' + collection + '/hero.optimized.jpg';
+      const id = 'media.' + collection + '.hero';
+      const original = 'docs/research/art/' + collection + '-hero.png';
+      const dest = join(base, sourcePath);
+      await mkdir(dirname(dest), { recursive: true });
+      let bytes;
+      for (const quality of [94,92,90,88,86,84]) {
+        bytes = await sharp(original).rotate().resize({width:1600,withoutEnlargement:true})
+          .jpeg({ quality, mozjpeg:true, chromaSubsampling:'4:4:4' }).toBuffer();
+        if (bytes.length <= 768*1024) break;
+      }
+      if (bytes.length > 768*1024) throw Error('Oversize opening ' + n);
+      await writeFile(dest, bytes);
+      assets.push({ id, collection, sourcePath, fallbackPath, preset:'photo', widths:[480,960,1600] });
     }
-    if (bytes.length > 768*1024) throw Error('Oversize opening ' + n);
-    await writeFile(dest, bytes);
-    assets.push({ id, collection, sourcePath, fallbackPath, preset:'photo', widths:[480,960,1600] });
-  }
-  await save(join(base,catalog), {schemaVersion:1, assets});
-  const build = resolve('scripts/media/build.ts');
-  execFileSync(process.execPath, ['--import','tsx',build], {cwd:base, stdio:'inherit'});
-  for (const asset of assets) {
-    for (const path of [asset.sourcePath, 'public'+asset.fallbackPath]) {
-      await mkdir(dirname(path), {recursive:true});
-      await copyFile(join(base,path),path);
+    await save(join(base,catalog), {schemaVersion:1, assets});
+    const build = resolve('scripts/media/build.ts');
+    const {stdout} = await run(process.execPath, ['--import','tsx',build], {cwd:base});
+    console.log(stdout.trim().split('\n').at(-1));
+    for (const asset of assets) {
+      for (const path of [asset.sourcePath, 'public'+asset.fallbackPath]) {
+        await mkdir(dirname(path), {recursive:true});
+        await copyFile(join(base,path),path);
+      }
     }
+  
+    const result = {};
+    for (const path of [runtime,release,catalog]) result[path] = (await load(join(base,path))).assets;
+    return result;
+  } finally {
+    await rm(base,{recursive:true,force:true});
   }
-  for (const path of [runtime,release,catalog]) {
-    const previous = await load(path);
-    const generated = await load(join(base,path));
-    previous.assets.push(...generated.assets);
-    previous.assets.sort((a,b) => a.id.localeCompare(b.id));
-    await save(path,previous);
-  }
-  console.log('Prepared', assets.length, 'draft opening paintings.');
-} finally {
-  await rm(base,{recursive:true,force:true});
 }
+
+// Use disjoint working directories. Do not replace a manifest unless every group passes.
+const size = Math.ceil(pending.length / 3);
+const jobs = [];
+for (let i=0; i<pending.length; i+=size) jobs.push(prepare(pending.slice(i, i+size)));
+const groups = await Promise.all(jobs);
+for (const path of [runtime,release,catalog]) {
+  const previous = await load(path);
+  for (const group of groups) previous.assets.push(...group[path]);
+  previous.assets.sort((a,b) => a.id.localeCompare(b.id));
+  await save(path,previous);
+}
+console.log('Prepared', pending.length, 'draft opening paintings.');
