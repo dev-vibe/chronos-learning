@@ -9,13 +9,14 @@ export const wh147Review: LessonPrototypeReview = {
       "sectionId": "section.wh147.story1",
       "kind": "reconstruction",
       "purpose": "The passenger ship Talune approaches Apia’s waterfront with a tender waiting offshore in November 1918.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh147.hero"
     },
     {
       "sectionId": "section.wh147.story4",
       "kind": "evidence",
-      "purpose": "Compare the ship's arrival record with the two entries in the Pacific mortality study. Separate the date of arrival from the number of deaths recorded.",
-      "status": "planned"
+      "purpose": "“A blank log and a zero” uses a native reading activity in module.wh147.evidence. A classmate writes that everyone aboard the Talune was healthy and nobody in American Samoa ever caught influenza. Use the records to correct both claims. Which numbers tell you when something happened, and which count deaths?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

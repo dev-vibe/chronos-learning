@@ -9,13 +9,14 @@ export const wh145Review: LessonPrototypeReview = {
       "sectionId": "section.wh145.story1",
       "kind": "reconstruction",
       "purpose": "A young Armenian visitor enters the courtyard of the American consulate in Mezre in 1915.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh145.hero"
     },
     {
       "sectionId": "section.wh145.story3",
       "kind": "evidence",
-      "purpose": "Pair only the farewell and separation in the testimony with the date, sender and warning in telegram 858. Give the two records different jobs.",
-      "status": "planned"
+      "purpose": "“Which record supports each claim?” uses a native reading activity in module.wh145.evidence. A museum has three notes to check. Which record tells us who stayed behind? Which shows that an American official warned of a wider campaign in 1915? Can either tell us the exact day of the farewell?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

@@ -16,49 +16,75 @@ Makes East Asian war central to the chronology of the Second World War.
 
 ## Source ledger
 
-**source.wh152.ref1** · [Nanjing Massacre Survivor Films Interview for New Dimensions in Testimony | USC Shoah Foundation](<https://sfi.usc.edu/news/2016/10/12485-nanjing-massacre-survivor-films-interview-new-dimensions-testimony>) · sfi.usc.edu  
-Opening account of the interview and December 13  
-Identifies Xia’s age, home and survival. Retrospective testimony.
+**source.wh152.ref1** · [Nanjing Massacre Survivor Films Interview for New Dimensions in Testimony | USC Shoah Foundation](<https://sfi.usc.edu/news/2016/10/12485-nanjing-massacre-survivor-films-interview-new-dimensions-testimony>) · 2026-12-25  
+Research and paraphrase only. Opening and December 13 account, then interview logistics. Xia’s age, the family and neighbors killed, her surviving sister, 2016 trip with her granddaughter, Mandarin interview and list of over 400 questions.
 
-**source.wh152.ref2** · [World War II in the Pacific | Holocaust Encyclopedia](<https://encyclopedia.ushmm.org/content/en/article/world-war-ii-in-the-pacific?series=7>) · encyclopedia.ushmm.org  
-Origins of war in Asia, Manchuria and July 1937  
-Provides chronology outside one household.
+**source.wh152.ref2** · [World War II in the Pacific | Holocaust Encyclopedia](<https://encyclopedia.ushmm.org/content/en/article/world-war-ii-in-the-pacific?series=7>) · 2026-12-25  
+Research and paraphrase only. “Japanese Territorial Expansion” and “Japan at War with China” trace the 1931 invasion, Japanese control of Manchukuo, the League’s response and the widening war in 1937. Key Fact 2 dates Pearl Harbor and US entry.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh152.ref3** · [Liberation in China and the Pacific | The National WWII Museum](<https://www.nationalww2museum.org/war/articles/liberation-china-and-pacific>) · 2026-12-25  
+Research and paraphrase only. Rana Mitter, “Origins of the War in Asia” and “Pearl Harbor and the US Response.” July 7 clash outside Beijing, inland retreat of the Nationalist government, Communist resistance in the northwest, prolonged war through 1945 and the attack in Hawaii.
+
+**source.wh152.ref4** · [East China (Nanjing) (1937-1938) | Kupferberg Holocaust Center](<https://khc.qcc.cuny.edu/blog/east-china-cs/>) · 2026-12-25  
+Research and paraphrase only. First four paragraphs trace the November capture of Shanghai and the advance inland to the capital. They identify disarmed soldiers and civilians among the victims. The following paragraphs document shelters in the International Safety Zone.
+
+**source.wh152.ref5** · [First Mandarin-Language New Dimensions in Testimony Exhibit Premieres at Nanjing Massacre Memorial Hall | USC Shoah Foundation](<https://sfi.usc.edu/news/2017/12/20506-first-mandarin-language-new-dimensions-testimony-exhibit-premieres-nanjing>) · 2026-12-25  
+Research and paraphrase only. Exhibit announcement and paragraphs on Cheng Fang’s interview. Five days of filming in October 2016, hundreds of responses in Mandarin, and the interactive exhibit in Nanjing in December 2017.
+
+**source.wh152.ref6** · [A Mosaic of Memory: The Nanjing Massacre 80 Years On | USC Shoah Foundation](<https://sfi.usc.edu/news/2017/12/20696-mosaic-memory-nanjing-massacre-80-years>) · 2026-12-25  
+Research and paraphrase only. Stephen Smith’s account following the photo of the student demonstration describes children watching Xia’s recorded answers and their guide trying to move the group along.
 
 ## Claim ledger
 
 **claim.wh152.story1** · interpretation · moderate  
-In 2016 Xia Shuqin traveled from China to a studio in Los Angeles.  
-source.wh152.ref1
+Xia Shuqin recorded a five-day interview in Mandarin in Los Angeles in October 2016.  
+source.wh152.ref1, source.wh152.ref5
 
 **claim.wh152.story2** · interpretation · moderate  
-To understand how war came to her home, start far to the north.  
+Japan invaded Manchuria in 1931 and established a state under Japanese control there in 1932.  
 source.wh152.ref2
 
 **claim.wh152.story3** · interpretation · moderate  
-In July 1937 fighting between Chinese and Japanese troops near Beijing grew into a much wider war.  
-source.wh152.ref2
+Japanese forces advanced inland toward Nanjing after capturing Shanghai in November 1937.  
+source.wh152.ref1, source.wh152.ref2, source.wh152.ref3, source.wh152.ref4
 
 **claim.wh152.story4** · interpretation · moderate  
-On December 13 Japanese soldiers entered Xia’s home.  
-source.wh152.ref1, source.wh152.ref2
+Xia Shuqin and her four-year-old sister survived the Japanese soldiers’ attack on their home on December 13, 1937.  
+source.wh152.ref1, source.wh152.ref3, source.wh152.ref4
 
 **claim.wh152.story5** · interpretation · moderate  
-Japan attacked Pearl Harbor in December 1941.  
-source.wh152.ref1, source.wh152.ref2
+In December 2017, visitors to the Nanjing Massacre Memorial Hall could ask questions and hear Xia’s recorded answers.  
+source.wh152.ref1, source.wh152.ref2, source.wh152.ref3, source.wh152.ref5, source.wh152.ref6
+
+**claim.wh152.clue1** · interpretation · moderate  
+Archive entry — Los Angeles, October 2016. Cheng Fang interviews Xia Shuqin in Mandarin.  
+source.wh152.ref1, source.wh152.ref2, source.wh152.ref3, source.wh152.ref5
+
+**claim.wh152.clue2** · interpretation · moderate  
+Military history of China — Japan invaded Manchuria in 1931. Chinese and Japanese troops clashed near Beijing on July 7, 1937.  
+source.wh152.ref1, source.wh152.ref2, source.wh152.ref3, source.wh152.ref5
+
+**claim.wh152.clue3** · interpretation · moderate  
+Childhood memory — The interview record dates the arrival of soldiers at Xia’s home in Nanjing to December 13, 1937.  
+source.wh152.ref1, source.wh152.ref2, source.wh152.ref3, source.wh152.ref5
+
+**claim.wh152.finding** · interpretation · moderate  
+File the recording under Los Angeles, October 2016, and the childhood event under Nanjing, December 13, 1937. Counting back five months takes you to the July clash near Beijing. The invasion of Manchuria was already six years in the past.  
+source.wh152.ref1, source.wh152.ref2, source.wh152.ref3, source.wh152.ref5
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh152.story1 | source.wh152.ref1 | Passage — Opening account of the interview and December 13 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh152.story2 | source.wh152.ref2 | Passage — Origins of war in Asia, Manchuria and July 1937 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh152.story3 | source.wh152.ref2 | Passage — Origins of war in Asia, Manchuria and July 1937 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh152.story4 | source.wh152.ref1 | Passage — Opening account of the interview and December 13 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh152.story4 | source.wh152.ref2 | Passage — Origins of war in Asia, Manchuria and July 1937 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh152.story5 | source.wh152.ref1 | Passage — Opening account of the interview and December 13 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh152.story5 | source.wh152.ref2 | Passage — Origins of war in Asia, Manchuria and July 1937 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh152.story1 | source.wh152.ref1, source.wh152.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh152.story2 | source.wh152.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh152.story3 | source.wh152.ref1, source.wh152.ref2, source.wh152.ref3, source.wh152.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh152.story4 | source.wh152.ref1, source.wh152.ref3, source.wh152.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh152.story5 | source.wh152.ref1, source.wh152.ref2, source.wh152.ref3, source.wh152.ref5, source.wh152.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh152.clue1 | source.wh152.ref1, source.wh152.ref2, source.wh152.ref3, source.wh152.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh152.clue2 | source.wh152.ref1, source.wh152.ref2, source.wh152.ref3, source.wh152.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh152.clue3 | source.wh152.ref1, source.wh152.ref2, source.wh152.ref3, source.wh152.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh152.finding | source.wh152.ref1, source.wh152.ref2, source.wh152.ref3, source.wh152.ref5 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -82,30 +108,61 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · An interview years later** · prose  
-In 2016 Xia Shuqin traveled from China to a studio in Los Angeles.
+Introduce Xia Shuqin and the challenge of preserving her answers for future visitors.
 
 **2 · Japan takes Manchuria** · prose  
-To understand how war came to her home, start far to the north.
+Trace Japan’s expansion to a region far northeast of Xia’s home.
 
-**3 · The fighting widens** · prose  
-In July 1937 fighting between Chinese and Japanese troops near Beijing grew into a much wider war.
+**3 · The fighting widens** · prose · knowledge · prose  
+Follow the widening war from a clash near Beijing to the capture of China’s capital.
 
 **4 · The Nanjing Massacre** · prose  
-On December 13 Japanese soldiers entered Xia’s home.
+Connect the two sisters’ survival to the killing of civilians and the continuing Chinese resistance.
 
 **5 · Questions for the future** · prose  
-Japan attacked Pearl Harbor in December 1941.
+Place US entry in the longer war and return to Xia’s recorded testimony in Nanjing.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 I’d add the takeover of Manchuria in 1931 because it shows how far back the invasion reached.
+
+## Knowledge Card
+
+**Xia Shuqin** · Xia’s testimony preserves what Japan’s invasion meant in one Chinese home almost four years before Pearl Harbor.
+
+- Xia was eight when Japanese soldiers entered her home on December 13, 1937.
+- She and her four-year-old sister survived.
+- Her granddaughter traveled with her to Los Angeles in 2016.
+- Children gathered to hear her recorded answers in Nanjing in 2017.
 
 ## Prototype review
 
-An older Chinese woman sits in a recording studio surrounded by a curved bank of cameras, lit softly for an interview.
+The approved prototype is preserved in the sign-off record below. This draft adds “Two labels for one interview” to section 3. “Two labels for one interview” uses a native reading activity in module.wh152.evidence. You’re filing Xia’s video in a museum. One label gives the place and date of the recording. The other gives the place and date of the event she remembers. Make both labels, then decide which of the two military events came about five months before that morning.
 
-Pair the date in Xia’s interview record with the two dates on the China map. Let the later act of recording close the story.
+**Evidence limits** · The household account comes from USC Shoah Foundation summaries of Xia’s retrospective testimony. No dialogue or exact death toll is supplied. The military chronology is independently sourced. USC accounts differ on the camera arc, so the painting imagines the studio layout, sitter and clothing. Human editorial and media rights review remain open.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh152.hero · Xia Shuqin
+
+#### 1. Reasoning and source basis
+
+An older Chinese woman sits in a recording studio surrounded by a curved bank of cameras, lit softly for an interview. See source.wh152.ref1, source.wh152.ref5.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined view of the Los Angeles studio where Xia Shuqin recorded her interview in 2016. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh152-hero.png) · Git blob 6cfb50811ed6dd40eda090d702c43779b0ca3c38.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+
+A quiet Los Angeles oral history recording studio, October 2016. The viewer sits just behind and to one side of an older Chinese woman who has come from Nanjing to give testimony. She sits upright in a simple armchair in the middle of a round light stage, facing slightly right, viewed in three-quarter back view with the slightest sliver of cheek visible, short softly waved silver hair, a muted mulberry knit cardigan and hands resting gently in her lap. She occupies about half the image height. Ahead and to either side of her a sweeping, clearly curved bank of small black digital video cameras with glints of glass lenses, each pointing inwards towards her, mounted at eye level on a circular metal rail with slender supports and sparse bundled cables. Soft broad diffused light from high left touches her hair, shoulder and hands in pale warm gold against cool deep petrol-blue and slate in the studio. A few out-of-focus cropped camera backs low at the extreme sides frame the scene. Make the sitter and her dignified stillness the unmistakable focus, the softly receding repeated lenses a secondary visual rhythm. A respectful imaginative reconstruction of an interview setting, no likeness of a particular individual, no recognizable features or replica of an actual photograph. No other people, flashbacks, violence, projections, lettering, or symbolic overlays.
+
+#### 4. Draft image
+
+Seen from behind, a silver-haired woman in a burgundy cardigan sits facing a curved row of cameras in a softly lit studio. Rights and final visual review are pending.
 
 ## Final sign-off
 

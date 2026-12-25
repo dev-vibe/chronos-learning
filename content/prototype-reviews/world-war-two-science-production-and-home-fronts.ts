@@ -9,13 +9,14 @@ export const wh155Review: LessonPrototypeReview = {
       "sectionId": "section.wh155.story1",
       "kind": "reconstruction",
       "purpose": "At the old ice factory in Brooklyn, workers in overalls cross a catwalk high above a row of immense steel tanks.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh155.hero"
     },
     {
       "sectionId": "section.wh155.story3",
       "kind": "evidence",
-      "purpose": "Compare a tank at a medicine plant with a plan of the underground works at Dora. Identify the people behind each output.",
-      "status": "planned"
+      "purpose": "“Where did the shift end?” uses a native reading activity in module.wh155.evidence. A museum has room for two labels. One belongs beside a Brooklyn tank, the other beside a plan of the underground factory at Dora. Match each group of workers to a site. Which clue proves that some people had to live inside their workplace?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

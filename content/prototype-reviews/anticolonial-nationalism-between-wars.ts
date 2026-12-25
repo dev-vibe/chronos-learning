@@ -9,13 +9,14 @@ export const wh149Review: LessonPrototypeReview = {
       "sectionId": "section.wh149.story1",
       "kind": "reconstruction",
       "purpose": "An organizer unfolds a petition in a village beside the Nile while neighbors gather around.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh149.hero"
     },
     {
       "sectionId": "section.wh149.story5",
       "kind": "evidence",
-      "purpose": "Compare the permission Egypt's delegates sought with the warning Gandhi sent the viceroy. Identify the action someone far from a capital could take in each movement.",
-      "status": "planned"
+      "purpose": "“Keep the campaign going” uses a native reading activity in module.wh149.evidence. You live in a coastal village and can’t travel. You have a pen, a petition and a pan of seawater. Choose what to use in each campaign. In which one could you do exactly what the leader promised, even if he went to prison?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

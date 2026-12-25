@@ -16,52 +16,75 @@ Builds the causal bridge from world war to post-1945 decolonization.
 
 ## Source ledger
 
-**source.wh149.ref1** · [Egypt (1.0)](<https://encyclopedia.1914-1918-online.net/article/egypt/?format=pdf#page=11>) · 1914–1918 Online  
-Egypt, Wafd petition, March 1919 uprising, rural interpretations and 1922 settlement  
-Political sequence and competing readings of participation.
+**source.wh149.ref1** · [Egypt (1.0)](<https://encyclopedia.1914-1918-online.net/article/egypt/?format=pdf#page=11>) · 2026-12-25  
+Research and paraphrase only. Christopher S. Rose, sections 2.3 and 3, especially the passages on taking pack animals from villages, the petition drive, exile to Malta, rural attacks and their disputed motives, Paris, the British inquiry and the 1922 settlement.
 
-**source.wh149.ref2** · [Salt March: Definition, Date & Gandhi | HISTORY](<https://www.history.com/articles/salt-march>) · History  
-Salt laws, March 2 letter, April 6 action and imprisonment  
-March and arrests. General account, not a participant record.
+**source.wh149.ref2** · [Salt March: Definition, Date & Gandhi | HISTORY](<https://www.history.com/articles/salt-march>) · 2026-12-25  
+Research and paraphrase only. Salt Tax, Gandhi Begins Salt March, Gandhi Arrested and Aftermath cover the monopoly, route, salt in the mud, protests in Bombay and Karachi, arrests, Naidu at Dharasana and the London talks.
 
-**source.wh149.ref3** · [Dandi March departure](<https://gandhiheritageportal.org/eventcontentdetail/OA%3D%3D/NzQxOQ%3D%3D>) · Gandhi Heritage Portal  
-Chronology entry March 12, 1930  
-Departure date only. Check the letter itself before quoting.
+**source.wh149.ref3** · [Dandi March departure](<https://gandhiheritageportal.org/eventcontentdetail/OA%3D%3D/NzQxOQ%3D%3D>) · 2026-12-25  
+Research and paraphrase only. Gandhi Heritage Portal chronology for March 12 and April 6, 1930, records departure and the breach of the salt law. The May 5 arrest and 1931 entries establish the order of imprisonment, release and talks.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh149.ref4** · [Independence and constitutionalism in Egypt 1919–1922](<https://www.cambridge.org/core/journals/international-journal-of-asian-studies/article/independence-and-constitutionalism-in-egypt-19191922/C25EE14B78C807566CE80F368F728DBF>) · 2026-12-25  
+Research and paraphrase only. Misako Ikeda, “The revolution of 1919,” opening paragraphs on the request for London travel, the planned Paris appeal, British objections to the delegates’ status, signatures authorizing the Wafd and the protests after the arrests.
+
+**source.wh149.ref5** · [Letter to Lord Irwin (March 2, 1930)](<https://leaf.bucknell.edu/group/living-gandhi-archive/letter-lord-irwin-march-2-1930>) · 2026-12-25  
+Research and paraphrase only. Gandhi’s letter, Living Gandhi Archive at Bucknell University, closing passage on the salt monopoly, its impact on poor people and his hope that thousands would risk punishment if he were arrested.
+
+**source.wh149.ref6** · [Egypt and Sudan](<https://www.nam.ac.uk/explore/egypt-and-sudan>) · 2026-12-25  
+Research and paraphrase only. National Army Museum, opening account of the canal’s construction and the shorter military and trade routes to India and East Asia.
 
 ## Claim ledger
 
 **claim.wh149.story1** · interpretation · moderate  
-After the First World War, Egypt’s leaders wanted to go to Paris.  
-source.wh149.ref1
+After British officials refused their travel request in November 1918, Saad Zaghlul and his allies sought signatures authorizing them to represent Egyptians.  
+source.wh149.ref1, source.wh149.ref4
 
 **claim.wh149.story2** · interpretation · moderate  
-Representatives visited towns and villages to gather signatures for independence.  
-source.wh149.ref1
+After British authorities exiled Wafd leaders to Malta in March 1919, protests spread across Egypt and some crowds attacked large estates.  
+source.wh149.ref1, source.wh149.ref4
 
 **claim.wh149.story3** · interpretation · moderate  
-The delegates eventually got to Paris, but the conference gave them no official seat.  
-source.wh149.ref1
+Britain recognized Egypt’s independence in 1922 while retaining control of the Suez Canal Zone.  
+source.wh149.ref1, source.wh149.ref4, source.wh149.ref6
 
 **claim.wh149.story4** · interpretation · moderate  
-In British India, Mohandas Gandhi chose a way to challenge British power that almost anyone could understand.  
-source.wh149.ref2, source.wh149.ref3
+Gandhi warned Lord Irwin that he intended to defy the salt laws before setting out for Dandi on March 12, 1930.  
+source.wh149.ref2, source.wh149.ref3, source.wh149.ref5
 
 **claim.wh149.story5** · interpretation · moderate  
-At Dandi on April 6, Gandhi broke the law by gathering salt from the shore.  
-source.wh149.ref2
+On April 6, 1930, Gandhi defied the salt laws at Dandi, and protesters in Bombay and Karachi also made salt.  
+source.wh149.ref2, source.wh149.ref3
+
+**claim.wh149.clue1** · interpretation · moderate  
+Cairo · The request — Zaghlul wanted permission to travel abroad to argue for independence. British officials questioned his right to speak for Egypt.  
+source.wh149.ref1, source.wh149.ref2, source.wh149.ref3, source.wh149.ref4, source.wh149.ref5
+
+**claim.wh149.clue2** · interpretation · moderate  
+Egyptian villages · The response — Wafd organizers collected names from people who agreed to let the delegates represent them.  
+source.wh149.ref1, source.wh149.ref2, source.wh149.ref3, source.wh149.ref4, source.wh149.ref5
+
+**claim.wh149.clue3** · interpretation · moderate  
+India · The warning — Gandhi wrote to the viceroy that he would defy the salt laws. If arrested, he hoped thousands would risk the same punishment.  
+source.wh149.ref1, source.wh149.ref2, source.wh149.ref3, source.wh149.ref4, source.wh149.ref5
+
+**claim.wh149.finding** · interpretation · moderate  
+In Egypt, use the pen to sign the petition. Your name backs the delegates’ right to speak. In India, let the water evaporate and collect the salt left in the pan. You’ve broken the law yourself. Gandhi’s prediction faced a real test in May, when Naidu led thousands to Dharasana while he was in prison.  
+source.wh149.ref1, source.wh149.ref2, source.wh149.ref3, source.wh149.ref4, source.wh149.ref5
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh149.story1 | source.wh149.ref1 | Passage — Egypt, Wafd petition, March 1919 uprising, rural interpretations and 1922 settlement | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh149.story2 | source.wh149.ref1 | Passage — Egypt, Wafd petition, March 1919 uprising, rural interpretations and 1922 settlement | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh149.story3 | source.wh149.ref1 | Passage — Egypt, Wafd petition, March 1919 uprising, rural interpretations and 1922 settlement | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh149.story4 | source.wh149.ref2 | Passage — Salt laws, March 2 letter, April 6 action and imprisonment | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh149.story4 | source.wh149.ref3 | Passage — Chronology entry March 12, 1930 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh149.story5 | source.wh149.ref2 | Passage — Salt laws, March 2 letter, April 6 action and imprisonment | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh149.story1 | source.wh149.ref1, source.wh149.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh149.story2 | source.wh149.ref1, source.wh149.ref4 | See source ledger for passages. Human review pending. |
+| claim.wh149.story3 | source.wh149.ref1, source.wh149.ref4, source.wh149.ref6 | See source ledger for passages. Human review pending. |
+| claim.wh149.story4 | source.wh149.ref2, source.wh149.ref3, source.wh149.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh149.story5 | source.wh149.ref2, source.wh149.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh149.clue1 | source.wh149.ref1, source.wh149.ref2, source.wh149.ref3, source.wh149.ref4, source.wh149.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh149.clue2 | source.wh149.ref1, source.wh149.ref2, source.wh149.ref3, source.wh149.ref4, source.wh149.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh149.clue3 | source.wh149.ref1, source.wh149.ref2, source.wh149.ref3, source.wh149.ref4, source.wh149.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh149.finding | source.wh149.ref1, source.wh149.ref2, source.wh149.ref3, source.wh149.ref4, source.wh149.ref5 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -85,30 +108,60 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · A delegation turned away** · prose  
-After the First World War, Egypt’s leaders wanted to go to Paris.
+Discover what a signature in an Egyptian village could mean at the peace talks in Paris.
 
 **2 · From a petition to a revolt** · prose  
-Representatives visited towns and villages to gather signatures for independence.
+Explore why Egyptians who joined the uprising might have wanted different things.
 
 **3 · Independence with limits** · prose  
-The delegates eventually got to Paris, but the conference gave them no official seat.
+Trace the route through Egypt that Britain insisted on guarding.
 
 **4 · A march toward the sea** · prose  
-In British India, Mohandas Gandhi chose a way to challenge British power that almost anyone could understand.
+Consider why an independence leader might tell British officials how he planned to break the law.
 
-**5 · A protest people could copy** · prose  
-At Dandi on April 6, Gandhi broke the law by gathering salt from the shore.
+**5 · A protest people could copy** · prose · knowledge · prose  
+Follow the salt protest beyond Dandi and see what happened when Gandhi went to prison.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 The campaigner might want Egypt to control a vital route through its own country.
+
+## Knowledge Card
+
+**The Salt March** · Making salt gave people along India’s coast a way to challenge British rule without traveling to Dandi.
+
+- Gandhi set out from near Ahmedabad on March 12, 1930.
+- The march to Dandi covered about 240 miles.
+- At Dandi, Gandhi picked salt out of the mud on April 6.
+- Crowds in Bombay and Karachi made their own salt.
 
 ## Prototype review
 
-An organizer unfolds a petition in a village beside the Nile while neighbors gather around.
+The approved prototype is preserved in the sign-off record below. This draft adds “Keep the campaign going” to section 5. “Keep the campaign going” uses a native reading activity in module.wh149.evidence. You live in a coastal village and can’t travel. You have a pen, a petition and a pan of seawater. Choose what to use in each campaign. In which one could you do exactly what the leader promised, even if he went to prison?
 
-Compare the permission Egypt's delegates sought with the warning Gandhi sent the viceroy. Identify the action someone far from a capital could take in each movement.
+**Evidence limits** · The village meeting is imagined. The narrative follows Ikeda’s distinction between the immediate London travel request and the intended Paris appeal. Rural motives remain disputed. The March 2 warning is dated from Gandhi’s own letter, accessed in indexed excerpts, and HISTORY. The heritage chronology lists a February 15 warning and is used only for later events. No single participant’s motives or final verdict on either campaign is assumed.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh149.hero · The Salt March
+
+#### 1. Reasoning and source basis
+
+An organizer unfolds a petition in a village beside the Nile while neighbors gather around. See source.wh149.ref1, source.wh149.ref4.
+
+#### 2. Reference image or reviewed data actually used
+
+An imagined gathering beside the Nile during the Wafd’s petition campaign for Egyptian independence, 1918–19. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh149-hero.png) · Git blob 736d9bb67e8350a197e02ef6a017fe0cd57e4a3c.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+A quiet, tense, intimate moment of choice in an Egyptian farming village beside the Nile in the winter of 1918–19. From within a small gathering, an onlooker’s view over a softly shadowed shoulder. In the center a young Egyptian organizer with a dark red tarboosh, neat moustache and dark suit stands in three-quarter view, unfolding a single modest cream-colored petition at chest level toward his neighbors. Across from him a weathered farmer with a white wrapped turban and indigo cotton galabeya leans to look, his expression thoughtful, an older woman in a simple dark draped head shawl looks intently at the organizer. Other villagers in earth-toned robes listen. The sun catches the folds of the partly opened paper and the farmer’s brow in a single clear shaft of warm afternoon light beneath a sycamore, setting their faces aglow against deep blue-purple shade. The viewer sees the back of the paper, no decipherable marks. At the edges, the framing ochre mud-brick wall of a village lane gives way to a glorious strip of Nile water, a small distant triangular felucca sail, winter-green fields and silvery date palms in river haze. Warm ochre and ultramarine, restrained vermilion accent. Candid unposed natural gestures, a moment caught mid-discussion. Imagined anonymous individuals, no famous likeness, no modern details, no flags, no pyramids.
+
+#### 4. Draft image
+
+A man in a red fez holds an unfolded sheet as neighbors gather under a tree. A sailboat crosses the river behind them. Rights and final visual review are pending.
 
 ## Final sign-off
 

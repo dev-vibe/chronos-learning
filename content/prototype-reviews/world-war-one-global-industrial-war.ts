@@ -9,13 +9,14 @@ export const wh144Review: LessonPrototypeReview = {
       "sectionId": "section.wh144.story1",
       "kind": "reconstruction",
       "purpose": "An Indian soldier bends over a letter in a sheltered corner behind the Western Front, rain on his greatcoat.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh144.hero"
     },
     {
       "sectionId": "section.wh144.story5",
       "kind": "evidence",
-      "purpose": "Compare a censor's account of pepper imagery with Airy's description of heat. What could each observer see that the other could not?",
-      "status": "planned"
+      "purpose": "“The censor and the artist” uses a native reading activity in module.wh144.evidence. Try sorting three clues. For each one, decide who could check it firsthand at work. Choose the mail censor, Anna Airy or neither.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

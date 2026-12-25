@@ -9,13 +9,14 @@ export const wh142Review: LessonPrototypeReview = {
       "sectionId": "section.wh142.story1",
       "kind": "reconstruction",
       "purpose": "A young reader holds an open issue of New Youth beside other students in a sunlit courtyard.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh142.hero"
     },
     {
       "sectionId": "section.wh142.story3",
       "kind": "evidence",
-      "purpose": "Compare the Qing edict's use of tradition in 140 with Chen's argument in Our Final Awakening. Where did each place the power to make changes?",
-      "status": "planned"
+      "purpose": "“A governor’s new school rules” uses a native reading activity in module.wh142.evidence. Imagine a province wants new school rules. A governor asks five skilled officials to choose the rules. Families will hear the result on Monday. Test the plan against two texts. Which one could the governor use to defend it? Change one step to meet the other text’s concern.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

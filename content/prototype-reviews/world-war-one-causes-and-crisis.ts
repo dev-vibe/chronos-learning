@@ -9,13 +9,14 @@ export const wh143Review: LessonPrototypeReview = {
       "sectionId": "section.wh143.story1",
       "kind": "reconstruction",
       "purpose": "A messenger carries a sealed dispatch along a crowded Viennese railway platform in July 1914.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh143.hero"
     },
     {
       "sectionId": "section.wh143.story3",
       "kind": "evidence",
-      "purpose": "Mark the dates of the German promise, ultimatum and declarations on a July calendar. At each gap identify one decision still open.",
-      "status": "planned"
+      "purpose": "“Eighteen days, then two” uses a native reading activity in module.wh143.evidence. Follow the four dates on this July calendar. In each gap, name one decision still open. Then test the claim that Serbia refused to investigate the murders. Which part of its reply settles the question?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

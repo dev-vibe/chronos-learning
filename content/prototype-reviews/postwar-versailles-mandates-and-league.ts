@@ -9,13 +9,14 @@ export const wh148Review: LessonPrototypeReview = {
       "sectionId": "section.wh148.story1",
       "kind": "reconstruction",
       "purpose": "Voters queue outside a polling place in Upper Silesia with industrial smokestacks above the roofs, 1921.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh148.hero"
     },
     {
-      "sectionId": "section.wh148.story3",
+      "sectionId": "section.wh148.story4",
       "kind": "evidence",
-      "purpose": "Compare the voting result with the settlement. Then underline who could legislate in Article 1 of the Palestine Mandate and whose wishes mattered in Article 22 of the Covenant.",
-      "status": "planned"
+      "purpose": "“Votes, land and iron” uses a native reading activity in module.wh148.evidence. Keep score for Germany and Poland in Upper Silesia. Who got the most votes, the most land and the most furnaces for making iron? Now compare the two articles. Whose wishes counted, and who could pass laws?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

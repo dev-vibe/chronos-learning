@@ -9,13 +9,14 @@ export const wh153Review: LessonPrototypeReview = {
       "sectionId": "section.wh153.story1",
       "kind": "reconstruction",
       "purpose": "A teacher and two young helpers fit papers into metal boxes in a cellar in the Warsaw ghetto.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh153.hero"
     },
     {
-      "sectionId": "section.wh153.story3",
+      "sectionId": "section.wh153.story4",
       "kind": "evidence",
-      "purpose": "Read the description of the milk can beside the archive’s postcards. Ask whose names the deportation lists alone would leave out.",
-      "status": "planned"
+      "purpose": "“Who was at 6 Niska Street?” uses a native reading activity in module.wh153.evidence. Can we add the Bams to a list of passengers on a deportation train from Płońsk, Poland? Check what each clue actually tells us.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

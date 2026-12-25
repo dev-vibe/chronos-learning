@@ -9,13 +9,14 @@ export const wh150Review: LessonPrototypeReview = {
       "sectionId": "section.wh150.story1",
       "kind": "reconstruction",
       "purpose": "A government clerk brings a parliamentary agenda to Mussolini’s office in Rome in the winter of 1925.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh150.hero"
     },
     {
-      "sectionId": "section.wh150.story1",
+      "sectionId": "section.wh150.story4",
       "kind": "evidence",
-      "purpose": "Set the Italian decree beside a Nazi parade photo and an official Soviet birthday photograph. Identify the legal power in the first and the display of unity in the others.",
-      "status": "planned"
+      "purpose": "“Two photographs, a law and a vote” uses a native reading activity in module.wh150.evidence. Match the first three records to two museum labels. Use “Power written into law” once and “A show of unity” twice. Then check a third label against the election result. Can the museum print “Most German voters backed Hitler’s party in July 1932”?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

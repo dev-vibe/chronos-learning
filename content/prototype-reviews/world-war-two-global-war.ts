@@ -9,13 +9,14 @@ export const wh154Review: LessonPrototypeReview = {
       "sectionId": "section.wh154.story1",
       "kind": "reconstruction",
       "purpose": "Supply parachutes open above West African soldiers in the Arakan region of Burma during 1944.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh154.hero"
     },
     {
       "sectionId": "section.wh154.story4",
       "kind": "evidence",
-      "purpose": "Compare the Arakan photograph with the Imphal road map. The picture comes from a different front in the same campaign.",
-      "status": "planned"
+      "purpose": "“Who reached Milestone 109?” uses a native reading activity in module.wh154.evidence. Two pictures tell different parts of the campaign. Which one shows troops from the unit that came along the road from Imphal? Work out which way they traveled to reach Milestone 109.",
+      "status": "not-needed"
     }
   ],
   "productReview": {

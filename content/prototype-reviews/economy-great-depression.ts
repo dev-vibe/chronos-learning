@@ -9,13 +9,14 @@ export const wh151Review: LessonPrototypeReview = {
       "sectionId": "section.wh151.story1",
       "kind": "reconstruction",
       "purpose": "Boston police explain a closed bank door to customers holding cash on a March morning in 1933.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh151.hero"
     },
     {
       "sectionId": "section.wh151.story3",
       "kind": "evidence",
-      "purpose": "Compare the order of March 6 with the Boston Post report and the reopening accounts. Look for which way people wanted the cash to go.",
-      "status": "planned"
+      "purpose": "“Which way did the cash go?” uses a native reading activity in module.wh151.evidence. Imagine a bank door at the edge of a table. Slide a coin onto the table for a deposit or off it for a withdrawal. Stop at the edge if the rules block it. Which clue gives the strongest evidence that people trusted banks with their cash again?",
+      "status": "not-needed"
     }
   ],
   "productReview": {

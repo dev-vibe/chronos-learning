@@ -1,4 +1,5 @@
 import type { AuthoredContentModule } from '../assemble';
+import { mediaLocator } from '../shared/media-locator';
 
 export const wh145Content: AuthoredContentModule = {
   "lessons": [
@@ -22,17 +23,18 @@ export const wh145Content: AuthoredContentModule = {
         {
           "id": "section.wh145.story1",
           "heading": "A visit to say goodbye",
-          "purpose": "Hayastan Maghakian Terzian went to say goodbye to her father.",
+          "purpose": "Follow a family visit that unexpectedly lasted seven years.",
           "modules": [
             {
               "id": "module.wh145.story1",
               "type": "prose",
-              "body": "Hayastan Maghakian Terzian went to say goodbye to her father. An American official had helped him escape danger and taken him to the American consulate, where the official worked. Now Hayastan was supposed to leave with the other Armenians being forced from their homes. Seeing her father in tears, the official asked her to stay.",
+              "body": "Hayastan Maghakian Terzian came to the American consulate in Mezre to say goodbye. She ended up living there for seven years.\n\nIt was 1915. Hayastan was about twelve. Back in her village of Pazamashen in eastern Anatolia, her father had hidden in a woodshed because a policeman threatened his life. Davis, the American official in charge of the consulate, had ridden out to bring him to safety.\n\nThen officials began forcing Armenian families to leave. Hayastan later recalled that her father cried during her visit. Davis saw him and asked her to stay.",
               "claimIds": [
                 "claim.wh145.story1"
               ],
               "sourceIds": [
-                "source.wh145.ref1"
+                "source.wh145.ref1",
+                "source.wh145.ref3"
               ]
             }
           ]
@@ -40,12 +42,12 @@ export const wh145Content: AuthoredContentModule = {
         {
           "id": "section.wh145.story2",
           "heading": "Orders from the capital",
-          "purpose": "In 1915 the Ottoman Empire was fighting in the First World War.",
+          "purpose": "Trace the orders that reached Armenian communities across the Ottoman Empire.",
           "modules": [
             {
               "id": "module.wh145.story2",
               "type": "prose",
-              "body": "In 1915 the Ottoman Empire was fighting in the First World War. Its leaders treated Armenians, a largely Christian people who had lived in the region for centuries, as enemies within the empire. From the capital, Constantinople, officials sent orders to remove Armenian families from their towns and villages. Forcing people to leave like this is called [[deportation]].",
+              "body": "The Ottoman Empire was fighting in the First World War. Its ruling party wanted a country dominated by Muslim Turks. Its leaders saw the large Armenian Christian communities of eastern Anatolia as standing in their way.\n\nOn April 24, 1915, officials arrested Armenian leaders in Constantinople, the capital, and sent them east. Forcing people from their homes by government order is called [[deportation]]. Starting in May, officials across the empire received orders from the capital to remove Armenian families.",
               "claimIds": [
                 "claim.wh145.story2"
               ],
@@ -58,17 +60,57 @@ export const wh145Content: AuthoredContentModule = {
         {
           "id": "section.wh145.story3",
           "heading": "Who was taken away",
-          "purpose": "Ottoman leaders claimed they needed to protect the army from danger.",
+          "purpose": "Test the government’s wartime explanation against the ages and locations of those it targeted.",
           "modules": [
             {
               "id": "module.wh145.story3",
               "type": "prose",
-              "body": "Ottoman leaders claimed they needed to protect the army from danger. But officials sent away children and older people, even in places far from the fighting. Soldiers and other groups murdered people on the roads. Those forced into the Syrian desert were left without enough food, water or shelter to survive.",
+              "body": "Ottoman leaders claimed that some Armenians were helping the enemy and that deportations would protect the army. Yet officials forced whole families onto the roads, including children and older people who lived far from any battlefield.\n\nGuards marched families south toward camps, including some in the deserts of present-day Syria. Ottoman forces and their helpers murdered many Armenians. Others died from hunger, thirst and disease before reaching the camps.\n\nOfficials had to report three counts to the government. How many Armenians had they sent away? How many homes had those families left behind? How many people reached the camps?",
               "claimIds": [
                 "claim.wh145.story3"
               ],
               "sourceIds": [
                 "source.wh145.ref3"
+              ]
+            },
+            {
+              "id": "module.wh145.evidence",
+              "type": "knowledge",
+              "eyebrow": "Which record supports each claim?",
+              "title": "Which record supports each claim?",
+              "body": "A museum has three notes to check. Which record tells us who stayed behind? Which shows that an American official warned of a wider campaign in 1915? Can either tell us the exact day of the farewell?",
+              "items": [
+                {
+                  "label": "Hayastan’s later account",
+                  "detail": "She went to say goodbye to her father and stayed with him. Her sisters and aunt were deported."
+                },
+                {
+                  "label": "Telegram 858",
+                  "detail": "On July 16, 1915, American ambassador Henry Morgenthau warned Washington that Armenians appeared to be facing a deliberate campaign to destroy them."
+                }
+              ],
+              "sourceIds": [
+                "source.wh145.ref1",
+                "source.wh145.ref2"
+              ],
+              "claimIds": [
+                "claim.wh145.clue1",
+                "claim.wh145.clue2",
+                "claim.wh145.finding"
+              ]
+            },
+            {
+              "id": "module.wh145.finding",
+              "type": "prose",
+              "body": "Hayastan identifies the relatives who were separated. The telegram dates the ambassador’s warning. Neither gives the day of the visit. Putting July 16 beside the farewell would give one event the date of another.",
+              "sourceIds": [
+                "source.wh145.ref1",
+                "source.wh145.ref2"
+              ],
+              "claimIds": [
+                "claim.wh145.clue1",
+                "claim.wh145.clue2",
+                "claim.wh145.finding"
               ]
             }
           ]
@@ -76,12 +118,12 @@ export const wh145Content: AuthoredContentModule = {
         {
           "id": "section.wh145.story4",
           "heading": "A warning reaches Washington",
-          "purpose": "In July 1915 the American ambassador in Constantinople sent an urgent message home.",
+          "purpose": "Connect a warning sent during the genocide with the evidence historians have gathered since.",
           "modules": [
             {
               "id": "module.wh145.story4",
               "type": "prose",
-              "body": "In July 1915 the American ambassador in Constantinople sent an urgent message home. Reports reaching him from different parts of the empire pointed to a deliberate effort to destroy the Armenian people. Today we call that crime genocide. The distance between the towns mattered. Officials were carrying out a common policy across a vast area.",
+              "body": "In Constantinople, American ambassador Henry Morgenthau read reports from eyewitnesses. On July 16, 1915, he sent telegram 858 to Washington. He warned that the attacks on peaceful Armenians pointed to a campaign to destroy a people.\n\nHistorians have since compared records from the Ottoman Empire and other countries. The orders behind those counts are part of the evidence that Ottoman leaders deliberately organized the destruction of Armenian communities. We call this crime the Armenian genocide. Hundreds of thousands of Armenians died in 1915 and 1916.",
               "claimIds": [
                 "claim.wh145.story4"
               ],
@@ -95,18 +137,19 @@ export const wh145Content: AuthoredContentModule = {
         {
           "id": "section.wh145.story5",
           "heading": "After the war",
-          "purpose": "The Ottoman sultan lost his throne in 1922.",
+          "purpose": "Compare what a treaty map records with what Hayastan remembered about her family.",
           "modules": [
             {
               "id": "module.wh145.story5",
               "type": "prose",
-              "body": "The Ottoman sultan lost his throne in 1922. The next year a peace treaty at Lausanne helped settle the borders of modern Turkey. Hayastan remembered a different ending. Her mother had escaped and joined her at the consulate. Her sisters and aunt had been deported. In 1922 the family members who remained left with a group of Armenian orphans bound for Aleppo.",
+              "body": "After the empire lost the war, rival governments competed for power. In November 1922, the assembly in Ankara ended the rule of the Ottoman sultans. The 1923 Treaty of Lausanne came with maps showing several of Turkey’s borders.\n\nBy then Hayastan had left Mezre. Her mother had escaped deportation and joined Hayastan and her father at the consulate. Her sisters and aunt had been deported. Her account leaves their later fate unknown.\n\nHayastan remembered the exact day she left with her parents, September 7, 1922. Her father, who had once needed a hiding place himself, now had the job of organizing the journey to Aleppo for 250 Armenian orphans.",
               "claimIds": [
                 "claim.wh145.story5"
               ],
               "sourceIds": [
                 "source.wh145.ref1",
-                "source.wh145.ref4"
+                "source.wh145.ref4",
+                "source.wh145.ref5"
               ]
             }
           ]
@@ -163,35 +206,45 @@ export const wh145Content: AuthoredContentModule = {
         "claim.wh145.story2",
         "claim.wh145.story3",
         "claim.wh145.story4",
-        "claim.wh145.story5"
+        "claim.wh145.story5",
+        "claim.wh145.clue1",
+        "claim.wh145.clue2",
+        "claim.wh145.finding"
       ],
       "sourceIds": [
         "source.wh145.ref1",
-        "source.wh145.ref2",
         "source.wh145.ref3",
-        "source.wh145.ref4"
+        "source.wh145.ref2",
+        "source.wh145.ref4",
+        "source.wh145.ref5"
       ],
-      "mediaIds": [],
+      "mediaIds": [
+        "media.wh145.hero"
+      ],
       "promptIds": [
         "prompt.wh145.read",
         "prompt.wh145.apply"
-      ]
+      ],
+      "heroMediaId": "media.wh145.hero",
+      "heroLabel": "Historical reconstruction",
+      "heroCaption": "An artist imagines a young Armenian visitor arriving at the American consulate in Mezre in 1915."
     }
   ],
   "claims": [
     {
       "id": "claim.wh145.story1",
-      "statement": "Hayastan Maghakian Terzian went to say goodbye to her father.",
+      "statement": "Hayastan Maghakian Terzian recalled that Consul Davis invited her to stay when she came to say goodbye to her father.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
-        "source.wh145.ref1"
+        "source.wh145.ref1",
+        "source.wh145.ref3"
       ],
       "reviewStatus": "editorial-review-required"
     },
     {
       "id": "claim.wh145.story2",
-      "statement": "In 1915 the Ottoman Empire was fighting in the First World War.",
+      "statement": "Starting in May 1915, the Ottoman government expanded the deportation of Armenian civilians beyond areas of combat.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -201,7 +254,7 @@ export const wh145Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh145.story3",
-      "statement": "Ottoman leaders claimed they needed to protect the army from danger.",
+      "statement": "Ottoman authorities deported Armenian children and older people even from communities far from the fighting.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -211,7 +264,7 @@ export const wh145Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh145.story4",
-      "statement": "In July 1915 the American ambassador in Constantinople sent an urgent message home.",
+      "statement": "On July 16, 1915, American ambassador Henry Morgenthau warned Washington that eyewitness reports indicated a campaign to destroy the Armenian people.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
@@ -222,12 +275,46 @@ export const wh145Content: AuthoredContentModule = {
     },
     {
       "id": "claim.wh145.story5",
-      "statement": "The Ottoman sultan lost his throne in 1922.",
+      "statement": "Hayastan recalled leaving for Aleppo with her family and 250 Armenian orphans in September 1922.",
       "kind": "interpretation",
       "certainty": "moderate",
       "sourceIds": [
         "source.wh145.ref1",
-        "source.wh145.ref4"
+        "source.wh145.ref4",
+        "source.wh145.ref5"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh145.clue1",
+      "statement": "Hayastan’s later account — She went to say goodbye to her father and stayed with him. Her sisters and aunt were deported.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh145.ref1",
+        "source.wh145.ref2"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh145.clue2",
+      "statement": "Telegram 858 — On July 16, 1915, American ambassador Henry Morgenthau warned Washington that Armenians appeared to be facing a deliberate campaign to destroy them.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh145.ref1",
+        "source.wh145.ref2"
+      ],
+      "reviewStatus": "editorial-review-required"
+    },
+    {
+      "id": "claim.wh145.finding",
+      "statement": "Hayastan identifies the relatives who were separated. The telegram dates the ambassador’s warning. Neither gives the day of the visit. Putting July 16 beside the farewell would give one event the date of another.",
+      "kind": "interpretation",
+      "certainty": "moderate",
+      "sourceIds": [
+        "source.wh145.ref1",
+        "source.wh145.ref2"
       ],
       "reviewStatus": "editorial-review-required"
     }
@@ -238,8 +325,8 @@ export const wh145Content: AuthoredContentModule = {
       "title": "Survivor Accounts - The Genocide Education Project",
       "publisher": "Genocide Education Project, iWitness oral history team",
       "url": "https://genocideeducation.org/resources/survivor_accounts/",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. Hayastan Maghakian Terzian, Pazamashen, second paragraph. First-person memory of separation, recorded later. Surrounding accounts require screening.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. iWitness, Hayastan Maghakian Terzian, Pazamashen, Kharpert, born 1903. Paragraphs 1–2 cover her father’s hiding place, Davis’s intervention, the farewell and the separation. Paragraphs 3–4 give the date of departure, the 250 orphans, her father’s assignment and the route through Aleppo.",
       "reviewStatus": "review-required"
     },
     {
@@ -247,8 +334,8 @@ export const wh145Content: AuthoredContentModule = {
       "title": "Report that Ottoman Turkey is seeking to exterminate the Armenian nation, July 16, 1915",
       "publisher": "Henry Morgenthau, Armenian National Institute transcription",
       "url": "https://www.armenian-genocide.org/sampledocs/us-7-16-15-text.htm",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. July 16, 1915, telegram 858, RG59 867.4016/76. Contemporaneous assessment based on reports. Diplomat did not see every event.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Telegram 858, RG59 867.4016/76. The heading and signature identify the sender, destination and July 16, 1915 date. The opening paragraph gives Morgenthau’s assessment of eyewitness reports.",
       "reviewStatus": "review-required"
     },
     {
@@ -256,8 +343,8 @@ export const wh145Content: AuthoredContentModule = {
       "title": "The Armenian Genocide (1915-16): In Depth | Holocaust Encyclopedia",
       "publisher": "United States Holocaust Memorial Museum",
       "url": "https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-in-depth",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. In Depth, expansion from May 1915 and government orders. Historical synthesis of policy, perpetrators and geographic scope.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Opening summary and sections “World War I,” “Massacres and Deportations” and “Centralized Orders” cover the ruling party’s aims, arrests on April 24, expansion in May, victims of all ages far from combat, conditions on the marches, government counts and evidence of intent.",
       "reviewStatus": "review-required"
     },
     {
@@ -265,9 +352,18 @@ export const wh145Content: AuthoredContentModule = {
       "title": "Ottoman Empire/Middle East | International Encyclopedia of the First World War (WW1)",
       "publisher": "1914–1918 Online",
       "url": "https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959478/pdf/1914-1918-Online-ottoman_empiremiddle_east-2014-12-19.pdf#page=19",
-      "accessedOn": "2026-12-24",
-      "licenseOrUse": "Research and paraphrase only. Ottoman Empire/Middle East, abolition of the sultanate and Lausanne. Political chronology. Separate question from individual losses.",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Yücel Yanıkdağ, final paragraph before the notes, p. 19. The rival governments were based in Istanbul and Ankara. The nationalist assembly abolished the sultanate in November 1922. The Treaty of Lausanne followed in 1923.",
       "reviewStatus": "review-required"
+    },
+    {
+      "id": "source.wh145.ref5",
+      "title": "Treaty of Lausanne, July 24, 1923",
+      "publisher": "Treaty of Lausanne, July 24, 1923",
+      "url": "https://ciram.unimc.it/it/focus/diritto-geopolitica-mare/delimitazioni-marittime-med/trattatodilosanna1923.pdf#page=4",
+      "reviewStatus": "review-required",
+      "accessedOn": "2026-12-25",
+      "licenseOrUse": "Research and paraphrase only. Articles 2–4 describe frontiers and explicitly refer to the attached maps. Article 3 leaves the Iraq border for later agreement."
     }
   ],
   "prompts": [
@@ -307,6 +403,60 @@ export const wh145Content: AuthoredContentModule = {
       "question": "A museum has a map of the new borders after the war. What would Hayastan’s story add to that map?",
       "hint": "Look again at “After the war”. Think about who could stay together and who was taken away.",
       "explanation": "Her story would show how deportation separated a family that once shared a home."
+    }
+  ],
+  "cards": [
+    {
+      "id": "card.wh145.story",
+      "title": "Hayastan Maghakian Terzian",
+      "category": "person",
+      "cardClass": "witness",
+      "date": {
+        "startYear": 1915,
+        "endYear": 1923,
+        "display": "1915–1923 CE",
+        "approximate": false
+      },
+      "place": "Pazamashen and the Ottoman Empire",
+      "significance": "Hayastan’s account preserves the family ties behind the official counts of people driven from home.",
+      "revealTitle": "Hayastan Maghakian Terzian",
+      "revealBody": "When the American consul saw Hayastan’s father crying, he asked her to stay. Her mother later reached them, too. Hayastan remembered both the relatives separated from her and the children her father helped years later.",
+      "depictionLabel": "Reconstruction · Hayastan Maghakian Terzian",
+      "facts": [
+        "Hayastan came from Pazamashen in eastern Anatolia.",
+        "Her father had hidden in a woodshed before Consul Davis came for him.",
+        "Her sisters and her mother’s sister were deported.",
+        "On September 7, 1922, her family set out with 250 Armenian orphans traveling by horse and wagon."
+      ],
+      "lessonIds": [
+        "lesson.ottoman.genocide-and-collapse"
+      ],
+      "sourceIds": [
+        "source.wh145.ref1",
+        "source.wh145.ref3",
+        "source.wh145.ref2",
+        "source.wh145.ref4",
+        "source.wh145.ref5"
+      ],
+      "mediaId": "media.wh145.hero",
+      "unlockLessonId": "lesson.ottoman.genocide-and-collapse",
+      "recallPrompt": "How did a visit to say goodbye turn into seven years at the consulate?"
+    }
+  ],
+  "media": [
+    {
+      "id": "media.wh145.hero",
+      "locator": mediaLocator('media.wh145.hero'),
+      "alt": "A girl in a red dress and pale headscarf steps through a wooden gate into a sunny courtyard. An American flag hangs above the doorway ahead.",
+      "depictionMode": "evidence-based-reconstruction",
+      "depictionLabel": "Hayastan Maghakian Terzian",
+      "rightsLabel": "Chronos · AI-assisted historical reconstruction",
+      "sourceIds": [
+        "source.wh145.ref1",
+        "source.wh145.ref3"
+      ],
+      "reviewStatus": "provenance-review-required",
+      "visualBriefRef": "docs/research/ottoman-genocide-and-collapse.md#image-lifecycle"
     }
   ]
 };

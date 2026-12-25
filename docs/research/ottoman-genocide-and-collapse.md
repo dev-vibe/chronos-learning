@@ -16,57 +16,67 @@ Includes consequential mass violence and the regional transformation it accompan
 
 ## Source ledger
 
-**source.wh145.ref1** · [Survivor Accounts - The Genocide Education Project](<https://genocideeducation.org/resources/survivor_accounts/>) · Genocide Education Project, iWitness oral history team  
-Hayastan Maghakian Terzian, Pazamashen, second paragraph  
-First-person memory of separation, recorded later. Surrounding accounts require screening.
+**source.wh145.ref1** · [Survivor Accounts - The Genocide Education Project](<https://genocideeducation.org/resources/survivor_accounts/>) · 2026-12-25  
+Research and paraphrase only. iWitness, Hayastan Maghakian Terzian, Pazamashen, Kharpert, born 1903. Paragraphs 1–2 cover her father’s hiding place, Davis’s intervention, the farewell and the separation. Paragraphs 3–4 give the date of departure, the 250 orphans, her father’s assignment and the route through Aleppo.
 
-**source.wh145.ref2** · [Report that Ottoman Turkey is seeking to exterminate the Armenian nation, July 16, 1915](<https://www.armenian-genocide.org/sampledocs/us-7-16-15-text.htm>) · Henry Morgenthau, Armenian National Institute transcription  
-July 16, 1915, telegram 858, RG59 867.4016/76  
-Contemporaneous assessment based on reports. Diplomat did not see every event.
+**source.wh145.ref2** · [Report that Ottoman Turkey is seeking to exterminate the Armenian nation, July 16, 1915](<https://www.armenian-genocide.org/sampledocs/us-7-16-15-text.htm>) · 2026-12-25  
+Research and paraphrase only. Telegram 858, RG59 867.4016/76. The heading and signature identify the sender, destination and July 16, 1915 date. The opening paragraph gives Morgenthau’s assessment of eyewitness reports.
 
-**source.wh145.ref3** · [The Armenian Genocide (1915-16): In Depth | Holocaust Encyclopedia](<https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-in-depth>) · United States Holocaust Memorial Museum  
-In Depth, expansion from May 1915 and government orders  
-Historical synthesis of policy, perpetrators and geographic scope.
+**source.wh145.ref3** · [The Armenian Genocide (1915-16): In Depth | Holocaust Encyclopedia](<https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-in-depth>) · 2026-12-25  
+Research and paraphrase only. Opening summary and sections “World War I,” “Massacres and Deportations” and “Centralized Orders” cover the ruling party’s aims, arrests on April 24, expansion in May, victims of all ages far from combat, conditions on the marches, government counts and evidence of intent.
 
-**source.wh145.ref4** · [Ottoman Empire/Middle East | International Encyclopedia of the First World War (WW1)](<https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959478/pdf/1914-1918-Online-ottoman_empiremiddle_east-2014-12-19.pdf#page=19>) · 1914–1918 Online  
-Ottoman Empire/Middle East, abolition of the sultanate and Lausanne  
-Political chronology. Separate question from individual losses.
+**source.wh145.ref4** · [Ottoman Empire/Middle East | International Encyclopedia of the First World War (WW1)](<https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959478/pdf/1914-1918-Online-ottoman_empiremiddle_east-2014-12-19.pdf#page=19>) · 2026-12-25  
+Research and paraphrase only. Yücel Yanıkdağ, final paragraph before the notes, p. 19. The rival governments were based in Istanbul and Ankara. The nationalist assembly abolished the sultanate in November 1922. The Treaty of Lausanne followed in 1923.
 
-Research use only. The AI research pass reviewed these records on 2026-12-24. Human editorial and media rights review remain open.
+**source.wh145.ref5** · [Treaty of Lausanne, July 24, 1923](<https://ciram.unimc.it/it/focus/diritto-geopolitica-mare/delimitazioni-marittime-med/trattatodilosanna1923.pdf#page=4>) · 2026-12-25  
+Research and paraphrase only. Articles 2–4 describe frontiers and explicitly refer to the attached maps. Article 3 leaves the Iraq border for later agreement.
 
 ## Claim ledger
 
 **claim.wh145.story1** · interpretation · moderate  
-Hayastan Maghakian Terzian went to say goodbye to her father.  
-source.wh145.ref1
+Hayastan Maghakian Terzian recalled that Consul Davis invited her to stay when she came to say goodbye to her father.  
+source.wh145.ref1, source.wh145.ref3
 
 **claim.wh145.story2** · interpretation · moderate  
-In 1915 the Ottoman Empire was fighting in the First World War.  
+Starting in May 1915, the Ottoman government expanded the deportation of Armenian civilians beyond areas of combat.  
 source.wh145.ref3
 
 **claim.wh145.story3** · interpretation · moderate  
-Ottoman leaders claimed they needed to protect the army from danger.  
+Ottoman authorities deported Armenian children and older people even from communities far from the fighting.  
 source.wh145.ref3
 
 **claim.wh145.story4** · interpretation · moderate  
-In July 1915 the American ambassador in Constantinople sent an urgent message home.  
+On July 16, 1915, American ambassador Henry Morgenthau warned Washington that eyewitness reports indicated a campaign to destroy the Armenian people.  
 source.wh145.ref2, source.wh145.ref3
 
 **claim.wh145.story5** · interpretation · moderate  
-The Ottoman sultan lost his throne in 1922.  
-source.wh145.ref1, source.wh145.ref4
+Hayastan recalled leaving for Aleppo with her family and 250 Armenian orphans in September 1922.  
+source.wh145.ref1, source.wh145.ref4, source.wh145.ref5
+
+**claim.wh145.clue1** · interpretation · moderate  
+Hayastan’s later account — She went to say goodbye to her father and stayed with him. Her sisters and aunt were deported.  
+source.wh145.ref1, source.wh145.ref2
+
+**claim.wh145.clue2** · interpretation · moderate  
+Telegram 858 — On July 16, 1915, American ambassador Henry Morgenthau warned Washington that Armenians appeared to be facing a deliberate campaign to destroy them.  
+source.wh145.ref1, source.wh145.ref2
+
+**claim.wh145.finding** · interpretation · moderate  
+Hayastan identifies the relatives who were separated. The telegram dates the ambassador’s warning. Neither gives the day of the visit. Putting July 16 beside the farewell would give one event the date of another.  
+source.wh145.ref1, source.wh145.ref2
 
 ## Central claim support
 
-| Claim | Source | Locator | Review |
-| --- | --- | --- | --- |
-| claim.wh145.story1 | source.wh145.ref1 | Passage — Hayastan Maghakian Terzian, Pazamashen, second paragraph | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh145.story2 | source.wh145.ref3 | Passage — In Depth, expansion from May 1915 and government orders | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh145.story3 | source.wh145.ref3 | Passage — In Depth, expansion from May 1915 and government orders | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh145.story4 | source.wh145.ref2 | Passage — July 16, 1915, telegram 858, RG59 867.4016/76 | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh145.story4 | source.wh145.ref3 | Passage — In Depth, expansion from May 1915 and government orders | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh145.story5 | source.wh145.ref1 | Passage — Hayastan Maghakian Terzian, Pazamashen, second paragraph | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
-| claim.wh145.story5 | source.wh145.ref4 | Passage — Ottoman Empire/Middle East, abolition of the sultanate and Lausanne | Chronos AI research pass, close-reviewed 2026-12-24. Human review pending. |
+| Claim | Supporting sources | Review |
+| --- | --- | --- |
+| claim.wh145.story1 | source.wh145.ref1, source.wh145.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh145.story2 | source.wh145.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh145.story3 | source.wh145.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh145.story4 | source.wh145.ref2, source.wh145.ref3 | See source ledger for passages. Human review pending. |
+| claim.wh145.story5 | source.wh145.ref1, source.wh145.ref4, source.wh145.ref5 | See source ledger for passages. Human review pending. |
+| claim.wh145.clue1 | source.wh145.ref1, source.wh145.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh145.clue2 | source.wh145.ref1, source.wh145.ref2 | See source ledger for passages. Human review pending. |
+| claim.wh145.finding | source.wh145.ref1, source.wh145.ref2 | See source ledger for passages. Human review pending. |
 
 ## Content triage
 
@@ -90,30 +100,61 @@ Completion versus mastery: Accept a sincere response. One sound line of reasonin
 ## Section/component storyboard
 
 **1 · A visit to say goodbye** · prose  
-Hayastan Maghakian Terzian went to say goodbye to her father.
+Follow a family visit that unexpectedly lasted seven years.
 
 **2 · Orders from the capital** · prose  
-In 1915 the Ottoman Empire was fighting in the First World War.
+Trace the orders that reached Armenian communities across the Ottoman Empire.
 
-**3 · Who was taken away** · prose  
-Ottoman leaders claimed they needed to protect the army from danger.
+**3 · Who was taken away** · prose · knowledge · prose  
+Test the government’s wartime explanation against the ages and locations of those it targeted.
 
 **4 · A warning reaches Washington** · prose  
-In July 1915 the American ambassador in Constantinople sent an urgent message home.
+Connect a warning sent during the genocide with the evidence historians have gathered since.
 
 **5 · After the war** · prose  
-The Ottoman sultan lost his throne in 1922.
+Compare what a treaty map records with what Hayastan remembered about her family.
 
-**6 · Your turn** · prompt  
+**6 · Your turn** · prompt · prompt  
 Her story would show how deportation separated a family that once shared a home.
+
+## Knowledge Card
+
+**Hayastan Maghakian Terzian** · Hayastan’s account preserves the family ties behind the official counts of people driven from home.
+
+- Hayastan came from Pazamashen in eastern Anatolia.
+- Her father had hidden in a woodshed before Consul Davis came for him.
+- Her sisters and her mother’s sister were deported.
+- On September 7, 1922, her family set out with 250 Armenian orphans traveling by horse and wagon.
 
 ## Prototype review
 
-A young Armenian visitor enters the courtyard of the American consulate in Mezre in 1915.
+The approved prototype is preserved in the sign-off record below. This draft adds “Which record supports each claim?” to section 3. “Which record supports each claim?” uses a native reading activity in module.wh145.evidence. A museum has three notes to check. Which record tells us who stayed behind? Which shows that an American official warned of a wider campaign in 1915? Can either tell us the exact day of the farewell?
 
-Pair only the farewell and separation in the testimony with the date, sender and warning in telegram 858. Give the two records different jobs.
+**Evidence limits** · Paraphrase only. Hayastan’s later account gives no exact farewell date or subsequent fate for her sisters and aunt. Her age is approximate. Telegram 858 reports an assessment based on eyewitness accounts and makes no mention of her family. The visitor, clothes and courtyard are imagined. The source pages include distressing material outside the selected passages.
 
-The two media items above are planned. See the [editorial and reader checks](./world-history-review-115.md).
+## Image lifecycle
+
+### media.wh145.hero · Hayastan Maghakian Terzian
+
+#### 1. Reasoning and source basis
+
+A young Armenian visitor enters the courtyard of the American consulate in Mezre in 1915. See source.wh145.ref1, source.wh145.ref3.
+
+#### 2. Reference image or reviewed data actually used
+
+An artist imagines a young Armenian visitor arriving at the American consulate in Mezre in 1915. The painting illustrates the setting. The activity uses the source ledger independently of this image.
+
+#### 3. Generation or transformation
+
+OpenAI ImageGen, 2026-12-25. [Original](./art/wh145-hero.png) · Git blob 255cc16d2bc128768a05f343b394668784a9cd58.
+
+> Extremely wide 2.35:1 edge-to-edge historical oil painting, luminous sophisticated museum art with bold visible broken brushwork and lost edges, tactile unblended strokes, atmospheric depth, dramatic natural light, layered muted pigments, never cartoon/kids book, no photographic gloss. Concentrate focal action in the central 50% width and middle half height for phone and desktop cropping. Natural local features and clothing. No legible writing, labels, typography or frame.
+
+An understated historical reconstruction in Mezre on the Kharpert plain, eastern Anatolia, Ottoman Empire, summer 1915. At child eye level from just outside a heavy open timber gate, look obliquely over the shoulder of a single young Armenian girl of about twelve walking into the quiet walled courtyard of the American consulate to visit her father. She is the center of gravity, in three-quarter rear view mid-step crossing the stone sill, a slim dark braid falling over her back from under a pale loosely knotted cotton kerchief, long-sleeved madder-russet dress, faded indigo woven vest, sturdy leather shoes. Show her whole figure at middle distance, about half the painting's height. The gate leaf takes up the left margin in cool deep shade. Sunlight spills across a pale dusty courtyard catching the edge of her kerchief. Ahead is a modest local two-storey house used as an office, cream lime plaster over masonry, thin dark timber windows and stone steps to an open shaded doorway. A few irregular vine shadows flicker across the wall. One very small furled American flag hangs from a short angled staff by a distant upper window. Dry blue mountains above the compound wall. Rich material contrasts of worn wood grain, dull copper highlights on a hinge and chalky walls. Restrained, dignified, documentary stillness. One anonymous visitor, no portrait likeness, imagined architecture and clothing, no modern objects, no distress, no violence, no soldiers.
+
+#### 4. Draft image
+
+A girl in a red dress and pale headscarf steps through a wooden gate into a sunny courtyard. An American flag hangs above the doorway ahead. Rights and final visual review are pending.
 
 ## Final sign-off
 

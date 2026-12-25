@@ -9,13 +9,14 @@ export const wh152Review: LessonPrototypeReview = {
       "sectionId": "section.wh152.story1",
       "kind": "reconstruction",
       "purpose": "An older Chinese woman sits in a recording studio surrounded by a curved bank of cameras, lit softly for an interview.",
-      "status": "planned"
+      "status": "ready",
+      "mediaId": "media.wh152.hero"
     },
     {
       "sectionId": "section.wh152.story3",
       "kind": "evidence",
-      "purpose": "Pair the date in Xia’s interview record with the two dates on the China map. Let the later act of recording close the story.",
-      "status": "planned"
+      "purpose": "“Two labels for one interview” uses a native reading activity in module.wh152.evidence. You’re filing Xia’s video in a museum. One label gives the place and date of the recording. The other gives the place and date of the event she remembers. Make both labels, then decide which of the two military events came about five months before that morning.",
+      "status": "not-needed"
     }
   ],
   "productReview": {
