@@ -147,4 +147,12 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'At Dreros, people put a limit on a judge’s power in writing. Would you keep their rule?',
     reasoningSkill: 'Compare a story, a public rule and an argument that anyone could check against the sky.',
   },
+  'lesson.china.confucian-daoist-legalist-debates': {
+    "retrieve": {
+      "lessonId": "lesson.china.zhou-mandate-and-order",
+      "prompt": "Why did the Zhou think Heaven might take away their right to rule?"
+    },
+    "extend": "Put yourself in the place of an official who must recommend an honest person. How would you decide whose name to send to Emperor Wu?",
+    "reasoningSkill": "Use competing ideas about governing to advise a king faced with dishonest officials."
+  },
 };
