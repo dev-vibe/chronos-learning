@@ -4,6 +4,8 @@ Start here and in the [production queue](lesson-production-queue.md). The [phase
 
 For an approved release, go directly to [Stage 18](lesson-production/publication.md#stage-18--publish-then-correct-when-needed). For published content, use [revision or correction](#changing-a-published-lesson). Process-only requests do not start a lesson.
 
+For a parallel batch, use [era coordination](lesson-production/era-coordination.md) to assign the World History dropdowns and their lesson threads.
+
 ## Chronos in brief
 
 - **What it is:** a history-learning app. Underneath, a knowledge graph; in use, a guided journey; over time, a personal illustrated atlas. The World History Spine teaches chronological orientation; optional Story Arcs, Idea Trails and Investigations go deeper. A lesson exists once and can appear in several journeys with journey-specific framing; completing it anywhere completes it everywhere.
