@@ -147,4 +147,12 @@ export const learningConnectionsByLessonId: Record<string, LearningConnection> =
     extend: 'At Dreros, people put a limit on a judge’s power in writing. Would you keep their rule?',
     reasoningSkill: 'Compare a story, a public rule and an argument that anyone could check against the sky.',
   },
+  'lesson.india.maurya-and-ashoka': {
+    "retrieve": {
+      "lessonId": "lesson.assyria.empire-and-deportation",
+      "prompt": "What happened to families the Assyrian army forced to leave a captured city?"
+    },
+    "extend": "Go back to the judges at Dhauli. Think of one question a visiting inspector could ask a prisoner's family about the judge's work.",
+    "reasoningSkill": "Compare the king's account of the war with the orders he gave his judges in the land he conquered."
+  },
 };

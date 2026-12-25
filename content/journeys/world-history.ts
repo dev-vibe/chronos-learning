@@ -66,5 +66,13 @@ export const worldHistoryJourney: Journey = {
         { id: 'entry.world-history.epic-law-and-public-argument', lessonId: 'lesson.greece.epic-law-and-public-argument', position: 4, required: true, framing: "Follow a rainbow from Homer’s battle scene to a traveling poet who challenged his stories about the gods." },
       ],
     },
+    {
+      id: 'chapter.world-history.continental-empires-and-belief-networks',
+      title: 'Continental Empires and Belief Networks',
+      position: 3,
+      entries: [
+        { id: 'entry.world-history.maurya-and-ashoka', lessonId: 'lesson.india.maurya-and-ashoka', position: 0, required: true, framing: "Follow a king's words from the story of a war he regretted to a warning for a tired judge." },
+      ],
+    },
   ],
 };
