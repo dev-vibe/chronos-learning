@@ -55,6 +55,9 @@ export const wh39Review: LessonPrototypeReview = {
     }
   ],
   "productReview": {
-    "state": "pending"
+    "state": "approved",
+    "reviewedBy": "Carlin",
+    "reviewedOn": "2026-12-24",
+    "notes": "Approved with the 16 World History prototypes in PR #145 for final media and publication work. Hosted release check remains separate. Late editorial sweep requested. Check whether the bridge from conquest and enslaved workers’ bread rations to the public land dispute makes the two votes clear without suggesting that rations caused the vote."
   }
 };

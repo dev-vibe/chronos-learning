@@ -1,6 +1,6 @@
 # The Roman Republic and Mediterranean Expansion research and editorial note
 
-> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+> Carlin approved the research direction on 2026-12-24. The prototype was approved the same day. See the product decision below. Earlier decision fields below preserve the original proposal.
 
 ## Owner decision card (Stage 3B)
 
@@ -94,7 +94,7 @@ Follow-up research and disposition: No separate queue condition. Stop before Sta
 
 ## Direction approval
 
-Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+Carlin approved the research direction on 2026-12-24. The prototype was approved the same day. See the product decision below.
 
 [Approved packet](https://github.com/dev-vibe/chronos-learning/blob/57f24067af7774a5b2d0ab10a753edcd6d45cf28/docs/research/the-roman-republic-and-mediterranean-expansion.md)
 
@@ -161,7 +161,7 @@ Completion versus mastery: Both attempts count. Look for the reasoning in this e
 
 ## Prototype review
 
-Owner decision pending. Media intentions only.
+Prototype approved. Media intentions await implementation.
 
 Opening painting — On Rome’s Capitol, a crowd at an election splits in two as a group surges toward Tiberius. Paint the faces nearest the break, startled mid-shout, with Tiberius briefly visible in a gap between shoulders. Hard Mediterranean light, wool folds and crosscurrents of motion. Stop before the blows. Reconstruct the confrontation without inventing weapons or the later imperial skyline.
 
@@ -234,4 +234,10 @@ Codex • 2026-12-24. Checked in the combined Learn preview. Final media and chi
 | Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
 | Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
 
-Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.
+### Product decision
+
+Carlin approved all 16 playable prototypes on 2026-12-24, including this lesson at [the reviewed revision](https://github.com/dev-vibe/chronos-learning/commit/f80c0a7e3ab03bbe443fa7a8102203895dd46085). Final media and publication work are authorized. The hosted release check is still pending. The card remains optional.
+
+### Late editorial sweep
+
+Flagged for review with integrated media and layout. Check whether the bridge from conquest and enslaved workers’ bread rations to the public land dispute makes the two votes clear without suggesting that rations caused the vote. Record the revision, evidence and disposition in the lesson note. Continue production while the review is queued.
