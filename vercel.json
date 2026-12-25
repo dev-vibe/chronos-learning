@@ -4,5 +4,6 @@
       "source": "/(.*)",
       "destination": "/index.html"
     }
-  ]
+  ],
+  "buildCommand": "if [ \"$VERCEL_ENV\" = preview ]; then VITE_SUPABASE_URL='' VITE_SUPABASE_ANON_KEY='' VITE_UNLOCK_PREVIEW_LESSONS=true npm run build -- --mode lesson-review; else npm run build; fi"
 }
