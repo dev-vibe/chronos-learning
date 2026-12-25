@@ -1,6 +1,6 @@
 # Qin Unification and Its Costs research and editorial note
 
-> Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized. Earlier decision fields below preserve the original proposal.
+> Carlin approved the research direction on 2026-12-24. The prototype was approved the same day. See the product decision below. Earlier decision fields below preserve the original proposal.
 
 ## Owner decision card (Stage 3B)
 
@@ -93,7 +93,7 @@ Keep the [audit](#recent-challenge-audit-stages-3a-3b) limits. Reserve the dispu
 
 ## Direction approval
 
-Carlin approved the research direction on 2026-12-24. The playable prototype awaits a separate decision. No final media or publication authorized.
+Carlin approved the research direction on 2026-12-24. The prototype was approved the same day. See the product decision below.
 
 [Approved packet](https://github.com/dev-vibe/chronos-learning/blob/a698b10e11e670a7f07c5b911ea2e8523e0dcdf9/docs/research/qin-unification-and-its-costs.md)
 
@@ -165,7 +165,7 @@ Completion versus mastery: Both attempts count. Look for the reasoning in this e
 
 ## Prototype review
 
-Owner decision pending. Media intentions only.
+Prototype approved. Media intentions await implementation.
 
 Opening painting — Reconstruct the burial pit near Xi’an while the terracotta army is taking shape. Look past a worker’s shoulder along a line of life-size clay soldiers. The nearest warrior’s folded collar catches the light. Farther down the aisle, workers position another figure among ranks of horses and infantry. Base the rows on Pit 1.
 
@@ -238,4 +238,6 @@ Codex • 2026-12-24. Checked in the combined Learn preview. Final media and chi
 | Rights, media and accessibility | pending final assets | No final assets used. Text reflows at 390 and 1366 px in both themes. Provenance, captioning, final contrast and keyboard checks still due for assets. |
 | Technical | pass | Content and prototype validation, retry, written response, explicit finish and reload. No card award in this draft. |
 
-Product review pending. The planned opening painting, locator and evidence view require approval before production. Card idea remains a proposal.
+### Product decision
+
+Carlin approved all 16 playable prototypes on 2026-12-24, including this lesson at [the reviewed revision](https://github.com/dev-vibe/chronos-learning/commit/e79793a2d26d6232b95fc3ae2bcf5a91b5c506c4). Final media and publication work are authorized. The hosted release check is still pending. The card remains optional.
